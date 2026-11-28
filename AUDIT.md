@@ -1610,3 +1610,19 @@ Flag: Freedom's Battle heads Gandhi's statement "18th March 1921"; the trial was
 ## Writing trim (27 Nov 2026)
 
 Paul: "I trust you, go ahead and trim some." 96 writing pieces cut, all added in the five plain-speech rounds of 26 and 27 Nov (LIT-2236 to 2597), none older. Reasons, as recorded on each record in `data/removed.json`: nursery rhyme with no pull for this site (17); proverb that is flat or repeats a stronger card (21); riddle that does not land without its answer (5); epitaph that repeats a stronger one (1); pull quote too flat to stand alone (20: mid-century openings, folk-tale lines, three speeches); scripture that is weaker or more doctrinal than its neighbours, or a fragment as a pull quote (32). Nothing was cut for its sourcing; all 96 can be restored from the file as they stand. Writing is 2,402.
+
+## Minneapolis round (28 Nov 2026)
+
+165 artworks from the Minneapolis Institute of Art (VAULT-8639 to 8803, `grow: 'mia'`), the first holder from the 28 Nov source hunt. Every record is the museum's own (search.artsmia.org), every image is marked Public Domain by the museum, and each auditNote carries the accession number, the holder's title and the holder's maker line.
+
+| By place made or shown | Works |
+|---|---|
+| Japan (screens, scrolls, ukiyo-e paintings) | 67 |
+| China | 12 |
+| India, Iran, Iraq | 12 |
+| Egypt, North Africa, Tanzania, Solomon Islands, Peru | 7 |
+| United States (with one Lakota and one Acoma work) | 26 |
+| Europe, Tahiti and Tangier as painted by Europeans | 41 |
+
+Calls: pre-1600 objects only when held by the museum since before 1970; no Tibetan or Nepalese paintings, temple fresco, Ethiopian icons without history, ritual sculpture, coffins or ceremonial objects; nothing with child nudity or sexual violence; no followers, imitators or undated works. Works whose free status rests on the museum's mark alone say so in the auditNote (Matisse, Derain, Parrish, Mondrian, Kandinsky, Kirchner, Couse, Tekkō, Little, Dawes, Miller, Old Bull). Left out on rights doubt: Grant Wood, Edgar Payne, Curry, Max Weber, Léger, de Staël, Omega Workshops, Kirchner's 1935 Bern.
+
