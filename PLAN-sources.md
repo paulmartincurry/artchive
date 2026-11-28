@@ -1,0 +1,53 @@
+# Open-access holders: the standing plan
+
+Paul, 28 Nov 2026, after the Minneapolis round: "make a plan to give yourself permission and a plan to do all of it vs having to stop each time."
+
+## The permission
+
+Claude works through the list below without checking in between holders. Each holder is one round: pick, merge, test, push, one short note to Paul, then the next. Claude makes the calls and logs them in CLAUDE.md and AUDIT.md. Paul can stop or redirect it at any point with one message.
+
+## The list, in order
+
+1. National Palace Museum, Taipei (credit line: `photoCredit`)
+2. ColBase, Japan's national museums (credit line: `photoCredit`)
+3. Walters Art Museum (CC0)
+4. Finnish National Gallery (CC0)
+5. Yale Center for British Art (public domain)
+6. Paris Musées (CC0; needs a free API key: if there is none, skip and list it for Paul)
+7. Birmingham Museums Trust (CC0)
+8. Barnes Foundation (public domain works only)
+9. Nationalmuseum Stockholm (public-domain files on Commons)
+
+Then the bench, each only after its own rights page has been read and says free to reuse, commercial use included: Yale University Art Gallery, Wien Museum, MKG Hamburg, Slovak National Gallery, National Museum in Warsaw, Indianapolis, Philadelphia, Princeton, RISD, Harvard. Parked: Te Papa (key), Belvedere (blocked), Nasjonalmuseet (its pages disagree).
+
+## The bar, every round
+
+- Chosen by eye from contact sheets, then looked at again larger. Colour and full-bleed first. The image has to show the work: no gallery snapshots, frames and mounts cropped off.
+- No quota. A holder that is thin for this site gets a small round or none, and the note says so. Rough ceiling: 200 per holder.
+- Lean non-Europe and high colour until Europe is back near half of the art. European holders (Finland, Yale British, Paris, Birmingham, Barnes, Stockholm) get the drama, the Symbolists and the names people search for, not another wall of portraits.
+- Free to use, proven per object by the holder's own mark. Credit-line holders carry `photoCredit`. Where the free tier rests on the holder's mark alone for a maker with an active estate, the auditNote says so. After 1930 with an active estate: leave it out.
+- The standing calls hold: provenance before 1970 for archaeological pieces, no human remains, no looted objects, no images of the Prophet, nothing a community restricts as secret or sacred, nothing that sexualises children, nothing whose point is hate, no ads. No followers, imitators, "after" copies or undated works.
+- Titles, makers, dates and mediums are the holder's. Label only unless the holder's record has a fact worth a note. Makers' names match the site's spellings.
+- Dedupe twice: by title and maker, and by picture against the whole site.
+- No writing rounds. That stop stands.
+
+## The round, step by step
+
+Pool from the holder's own API or data file; thumbnails; measure colour; contact sheets; pick; larger sheets; tags and hidden descriptions; crops; build; colour, embeddings, vectors, hubs, pairs, placards, pages; the headless pre-push pass plus four new works opened with real images; commit; push; update CLAUDE.md, AUDIT.md and the project brief. The scripts from the Minneapolis round are in `tools/round/` as the starting kit.
+
+## When Claude stops and asks
+
+- Anything that deletes or changes existing content, or changes the site's direction.
+- A holder that needs a sign-in, a payment, a key Paul has to request, or Paul's own Chrome: skip it, list it, go on to the next.
+- A holder whose terms turn out not to allow free reuse: skip it and say why.
+- A test that fails and cannot be fixed without touching how the site works.
+- Never route around a holder's limits. Slow down or skip.
+
+## Open, for Paul to overrule any time
+
+- The Minneapolis Matisses, Derain and Parrish stay, flagged, unless he says cut.
+- After the list: deep cuts round B and the art leads are still parked.
+
+## Log
+
+- 28 Nov 2026: Minneapolis done, 165 works.
