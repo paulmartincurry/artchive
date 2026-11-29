@@ -20,6 +20,8 @@ SCULPW = r'statue|figure|stele|stela|relief|head\b|bust|god\b|goddess|deity|budd
 def group(w):
     mm = w.get('macroMedium') or ''; med = (w.get('medium') or '') + ' ' + (w.get('mediumUnchecked') or ''); t = w.get('title') or ''; both = med + ' ' + t
     pl = w.get('place') or ''
+    if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
+        return {'Painting': 'Painting', 'Diagram, Cyanotype & Textile': 'Textile', 'Sculpture & Metalwork': 'Craft & Object'}.get(mm, 'Painting')
     if mm == 'Photograph & Film':
         return 'Film still' if (has(med, r'frame|still|silent film|recorded score|trailer|^\s*film,') or w.get('grow') == 'film') else 'Photograph'
     if has(med, PHOTO) and not has(med, PRINT + '|' + PAINTMS + '|from an original drawing'): return 'Photograph'

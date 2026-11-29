@@ -1646,3 +1646,25 @@ Calls made:
 - "Attributed to" on every named Song or Yuan painter. Two handscrolls under Emperor Huizong's name (the cats, dated 1124 by the record) are the likeliest to be later work; the label does not claim more than the holder's title.
 - Dropped where the museum's own description contradicts its title's dynasty (4), copies after older works (4), one in-copyright painter, one image that did not show its title, and about a dozen that were dim or surplus.
 - Not checked: the Download pile against the Taipei server; Paul's Chrome; a real phone.
+
+
+## ColBase round (29 Nov 2026)
+
+125 works, VAULT-8899 to 9023, `grow: 'colbase'`, free with a credit (ColBase's terms, CC BY 4.0 compatible; `photoCredit`). Method and rules in CLAUDE.md.
+
+| Holder | Works |
+|---|---|
+| Tokyo National Museum | 96 |
+| Kyoto National Museum | 13 |
+| Nara National Museum | 11 |
+| Kyushu National Museum | 5 |
+
+90 paintings, 22 textiles, 13 lacquer objects. By place: Japan 109, India 7, China 7, Korea 2.
+
+Calls made:
+- Kanzan's Yoroboshi (1915; he died in 1930) and Taikan's In the Shade of Willows (1913; he died in 1958) are in on ColBase's terms alone, flagged in their auditNotes. For Paul to overrule.
+- Every image is hosted (42 MB in `images/colbase/`): ColBase's addresses are signed and expire.
+- 16 works have no medium because Kyoto's English records give none.
+- Screens and sets show one part; each auditNote says so.
+- Left out: three works already here, prints, an advertising handbill, a spurious signature, an Ainu leader's portrait, a loosely dated batik, a screen whose image did not match its title, two 400 px files.
+- Not checked: Paul's Chrome; a real phone.
