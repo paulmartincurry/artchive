@@ -1690,3 +1690,14 @@ Calls made:
 - Picture dedupe against the whole site: nearest 0.94, a different Turner. No repeats.
 - Hidden descriptions were written from 300 to 500 px images and the holder's titles.
 - Not checked: Paul's Chrome, a real phone, Download pile against images.collections.yale.edu.
+
+## Birmingham Museums Trust round (29 Nov 2026)
+
+51 works, VAULT-9267 to 9317, `grow: 'bmt'`, label only, images hosted in `images/bmt/`.
+
+- Each asset page states Creative Commons 0; four picks whose pages carry no usage-rights line were dropped.
+- Free tier rests on the Trust's CC0 photograph and a pre-1931 date for makers who died after 1930: Joseph Southall (7 works, 1887 to 1925), J. D. Batten, Sidney Meteyard, George Clausen, Henry Tonks, W. J. Wainwright. Each auditNote says take down if asked. The death years for makers the record does not date are from memory and were used only to decide who gets that flag.
+- W. Allen (A Birmingham Prize Fight, 1789): the maker's dates are not on record.
+- 24 works have no medium in the record; sizes are not shown because the record mixes framed and unframed figures.
+- Hidden descriptions written from the full-size downloads on a contact sheet.
+- Not checked: Paul's Chrome, a real phone.
