@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=40f6821ed2"></script>
+  <script src="data/site.js?v=307a484ec7"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -5519,6 +5519,7 @@
     function smallImageUrl(u) {
       if (!u) return '';
       if (u.includes('/960px-')) return u.replace('/960px-', '/500px-');
+      if (u.includes('/lossy-page1-960px-')) return u.replace('/lossy-page1-960px-', '/lossy-page1-500px-');   // Commons TIFF renderings
       if (u.includes('artic.edu/iiif/') && u.includes('/full/843,/')) return u.replace('/full/843,/', '/full/400,/');
       if (u.includes('ids.si.edu/ids/deliveryService') && u.includes('max=960')) return u.replace('max=960', 'max=500');
       if (u.includes('kokoelma.kansallisgalleria.fi/media-assets/') && u.includes('/jpg/1000/')) return u.replace('/jpg/1000/', '/jpg/500/');
@@ -12955,6 +12956,7 @@
     // Commons serves only its standard widths: 1920 for a first look closer, 3840 for the deep end
     let m = u.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/)(\d+)px-([^/]+)$/);
     if (m) return m[1] + (level > 1 ? '3840' : '1920') + 'px-' + m[3];
+    if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/lossy-page1-\d+px-[^/]+$/.test(u)) return w.highResUrl || null;   // Commons TIFF renderings: the stored 1,920 px file
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(u)) return null;   // already the original
     if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;   // Taipei refuses upscaling: its full file is the big one
     if (/kokoelma\.kansallisgalleria\.fi\/media-assets\//.test(u)) return u.replace('/jpg/1000/', level > 1 ? '/jpg/4000/' : '/jpg/2000/');

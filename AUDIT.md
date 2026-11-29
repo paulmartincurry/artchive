@@ -1712,3 +1712,17 @@ Calls made:
 - Timeline years that are rough placings from a loose date line: Canaletto (mid-18th century, 1750), Davies's Flora (early 1890s, 1892), Courbet's Woman with Pigeons (mid-1860s, 1865), three manuscript leaves (1200, 1250, 1390).
 - CLIP dedupe against the whole site: no repeats (nearest 0.94, another Navajo weaving).
 - Not checked: Paul's Chrome, a real phone. The Barnes's image host sends no CORS header, so Download pile gives links for these.
+
+## Nationalmuseum Stockholm round (29 Nov 2026)
+
+140 works, VAULT-9450 to 9589, `grow: 'nms'`. Source: the files the Nationalmuseum gave Wikimedia Commons; the museum's Images page says they are public domain and free to use however you like. Label only.
+
+- Dates: from the Commons record where it has one (117 works); from a Wikidata claim that cites the Nationalmuseum (12: among them Zorn's Study of a Nude and By Lake Siljan, Cederström's Karl XII, Chardin's Washerwoman, Roslin's Baroness, van Kessel, Jan Brueghel, Bergh's Varberg, Josephson's Girl in Blue, Birger); from the Wikipedia article on the painting (3: Claudius Civilis, La Grenouillère, Truth, Time and History); "By 1899" for eight A Home watercolours (the album's year). Unreferenced Wikidata dates were not used.
+- Flagged, maker died after 1930: Liljefors (11), Osslund (2), Boberg (2), Cederström (2), Gallen-Kallela, Pauli, Ring, Rohde, Sohlberg, Johansen, Verkade.
+- Medium blank on 35 works whose record gives it only in Swedish.
+- Left out as undated, wanted back once the museum's own record can be read: La Tour's Penitent St Jerome, El Greco's St Peter and St Paul, Goya's Poetry and Poets, Josephson's Sketch for The Water Sprite and Ecstatic Heads, Hill's Last Human Beings and Figures on Golden Ground, Boberg's Northern Lights and Midnight Sun, Manet's A Parisian Lady, Chardin's Rabbit and Copper Pot, Courbet's Cascade, Corot's Blast, Tiepolo's Presentation, Bouts's Head of Christ, Spinello Aretino, Hubert Robert's fire, Meléndez's strawberries, Osias Beert's cherries, de Heem, Krohg's Setting Sail, Hammershøi's Sunshine in the Drawingroom III, Larsson's Lisbeth Reading.
+- Left out on the children line: Zorn's A Premiere, Larsson's Mamma's and the Small Girls' Room, Boucher's Triumph of Venus, Wertmüller's Danaë, Lagrenée.
+- One hosted crop: Claudius Civilis (white border on the museum's file).
+- CLIP dedupe against the whole site: no repeats.
+- Code: `smallImageUrl`, `bigSrc` (index.html) and `thumb()` (build_pages.py) read Commons' `lossy-page1-` TIFF renderings; medgroup.py keeps an oil on vellum from this round under Painting.
+- Not checked: Paul's Chrome, a real phone.
