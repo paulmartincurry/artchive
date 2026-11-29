@@ -1739,3 +1739,15 @@ Calls made:
 - Titles given a year or object number for the app's duplicate rule: Alexander Hamilton (1832), A Lion Attacking a Horse (1770), Portrait of a Man (1643), The Peaceable Kingdom (1829), Moonlight (1888), and the repeated textile titles.
 - Left for a later look: the Gallery's storage record shots hide good paintings (Abbey's studies, Chinese and Japanese scrolls) that would need the Gallery to rephotograph them.
 - Not checked: Paul's Chrome, a real phone.
+
+## Newfields round (29 Nov 2026)
+
+Indianapolis Museum of Art at Newfields, second holder off the bench in PLAN-sources.md. 204 works, VAULT-9727 to 9932 less 9732 and 9892, `grow: 'ima'`, label only.
+
+- **Rights.** Licensing Resources page read first: Open Access image files of public-domain objects, "no restrictions or conditions", credit "Courtesy of the Indianapolis Museum of Art at Newfields" (on every work as `photoCredit`). Per object: `rights` exactly ["Public Domain"] and `can_download` true.
+- **Pool.** 4,390 open-access works; 1,671 on contact sheets; 316 looked at larger; 204 in.
+- **Flagged, died after 1930 (42 works).** Émile Bernard (5), Victor Higgins (3), Frederick W. Bolas (3), Marsden Hartley (2), Henri Delavallée (2), Paul Signac (2), Édouard Vuillard (2), Maurice Denis (2), Margaret J. Patterson (2), and one each: Lawson, Hassam, Leigh, Vonnoh, Luks, Paxton, Benson, Miller, Massier's charger (decorator Lévy-Dhurmer), Frederick Wilson's Tiffany window, Luce, Huys, Morren, Lucien Pissarro, Kandinsky, Thorpe, Curtis, Hopkins, Rivière.
+- **Cut after merging.** VAULT-9732, George Washington at Princeton (Peale and Polk): 0.96 by picture with VAULT-5456, Polk's version at Washington. VAULT-9892, Dow's The Argilla Road: another impression is VAULT-3526.
+- **Dropped before merging.** Attributions, followers and copies; undated and lifespan-dated works (Kiitsu, Tōun, Gantai, Ju Lian: leads); about 250 Japanese woodblock prints; Dove, Sloan, Léger, Moholy-Nagy, Segal, Payne; d'Espagnat and Gearhart (© in the rights field); archaeological pieces with no history before 1970 (two Peruvian textiles, a Panamanian plate, a Maya vase, a Ming lacquer dish, an Egyptian relief, a Noh mask); a thangka, an African mask, a Joni, the San Baudelio frescoes; Cabanel's Daphnis and Chloe, Daingerfield's Diver, Guillemot's Mars and Venus; Audubon's bound volumes; four files under 710 px (a Qur'an page, a Krishna page, Harper's February, the Joan of Arc poster); May Milton and Marigold (already here).
+- **Calls.** The first image of a record is the main view (the largest is often a detail or the back). The Seurat is cropped to the canvas with its painted border; the wide blue frame round it is trimmed. The colour wheel (Charles Henry, Cercle Chromatique) is cropped to the wheel on its page. Region set by hand for Modigliani (France), Kandinsky (Germany), Cropsey (United States), which is tagging from general knowledge, not from the record. Sizes are in inches, as the museum gives them.
+- **Not checked.** Paul's Chrome, a real phone, the Download pile against this host.

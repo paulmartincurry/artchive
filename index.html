@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=2ce3e90a17"></script>
+  <script src="data/site.js?v=7bc6cd4884"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -5524,6 +5524,7 @@
       if (u.includes('ids.si.edu/ids/deliveryService') && u.includes('max=960')) return u.replace('max=960', 'max=500');
       if (u.includes('kokoelma.kansallisgalleria.fi/media-assets/') && u.includes('/jpg/1000/')) return u.replace('/jpg/1000/', '/jpg/500/');
       if (u.includes('images.collections.yale.edu/iiif/') && u.includes('/1200,/0/')) return u.replace('/1200,/0/', '/500,/0/');
+      if (u.includes('iiif.discovernewfields.org/iiif/') && u.includes('/1200,/0/')) return u.replace('/1200,/0/', '/500,/0/');
       return '';
     }
     function setTileImage(img, u, sizes) {
@@ -12959,6 +12960,7 @@
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/lossy-page1-\d+px-[^/]+$/.test(u)) return w.highResUrl || null;   // Commons TIFF renderings: the stored 1,920 px file
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(u)) return null;   // already the original
     if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;   // Taipei refuses upscaling: its full file is the big one
+    if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
     if (/kokoelma\.kansallisgalleria\.fi\/media-assets\//.test(u)) return u.replace('/jpg/1000/', level > 1 ? '/jpg/4000/' : '/jpg/2000/');
     m = u.match(/^(.*\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/)(!?\d*,\d*|\d+,|max|full)(\/0\/(?:default|native)\.\w+)$/);
     if (m) return m[1] + '2400,' + m[3];

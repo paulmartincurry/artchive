@@ -22,6 +22,8 @@ def group(w):
     pl = w.get('place') or ''
     if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
         return {'Painting': 'Painting', 'Diagram, Cyanotype & Textile': 'Textile', 'Sculpture & Metalwork': 'Craft & Object'}.get(mm, 'Painting')
+    if w.get('grow') == 'ima' and mm in ('Painting', 'Diagram, Cyanotype & Textile'):   # Newfields: the round set these from the museum's department
+        return 'Painting' if mm == 'Painting' else 'Textile'
     if w.get('grow') == 'nms' and mm == 'Painting':   # an oil on vellum (the Bat Painting) is a painting, not a manuscript
         return 'Painting'
     if mm == 'Photograph & Film':
