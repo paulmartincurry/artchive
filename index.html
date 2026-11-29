@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=340c123e86"></script>
+  <script src="data/site.js?v=6407a0f9d6"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -12965,6 +12965,7 @@
     if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;   // Taipei refuses upscaling: its full file is the big one
     if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;
     if (/risdmuseum\.cdn\.picturepark\.com\/d\//.test(u)) return w.highResUrl || null;   // RISD: the 3,000 px JPEG is the big one   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
+    if (/img\.webumenia\.sk\/preview\//.test(u)) return w.highResUrl || null;   // Web umenia: previews stop at 800 px; the download is the full file
     if (/kokoelma\.kansallisgalleria\.fi\/media-assets\//.test(u)) return u.replace('/jpg/1000/', level > 1 ? '/jpg/4000/' : '/jpg/2000/');
     m = u.match(/^(.*\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/)(!?\d*,\d*|\d+,|max|full)(\/0\/(?:default|native)\.\w+)$/);
     if (m) return m[1] + '2400,' + m[3];
