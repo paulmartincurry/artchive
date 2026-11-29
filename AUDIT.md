@@ -1679,3 +1679,14 @@ Calls made:
 - Picture dedupe against the whole site: no match at 0.92 or over.
 - The Walters was skipped this round: its hosts refuse the sandbox (403).
 - Not checked: Paul's Chrome, a real phone, Download pile against kokoelma.kansallisgalleria.fi.
+
+## Yale Center for British Art round (29 Nov 2026)
+
+144 paintings, VAULT-9123 to 9266, `grow: 'ycba'`, label only. Pool: the Center's 1,724 paintings marked both Free to Use and Public Domain in its own records.
+
+- Free tier rests on the Center's Public Domain mark alone for makers who died after 1930: Roger Fry (3 works, 1915–17), E. A. Hornel (1894), Paul Nash (1929), Charles Ginner (1912). Each auditNote says take down if asked.
+- Left out: attributed, "after" and unknown-hand works; studies for or second versions of works already on the site; Stubbs's enamel plaques (white corners); West's Ramsgate bathers (nude children); Ward's man seized by a snake; a caricature of a named man; most portraits and sporting pictures.
+- The catalogue refuses Python's default client and answers plain curl; records were pulled with curl, two at a time.
+- Picture dedupe against the whole site: nearest 0.94, a different Turner. No repeats.
+- Hidden descriptions were written from 300 to 500 px images and the holder's titles.
+- Not checked: Paul's Chrome, a real phone, Download pile against images.collections.yale.edu.

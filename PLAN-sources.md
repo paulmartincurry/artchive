@@ -55,3 +55,4 @@ Pool from the holder's own API or data file; thumbnails; measure colour; contact
 - 29 Nov 2026: ColBase done, 125 works (credit on each; images hosted). Flagged for Paul: Kanzan and Taikan. Next: the Walters.
 - 29 Nov 2026: The Walters skipped: every Walters host answers 403 from the sandbox, so it needs Paul's Chrome.
 - 29 Nov 2026: Finnish National Gallery done, 99 works (CC0; all European, taken for the Symbolists and the Kalevala). Flagged for Paul: thirteen Schjerfbecks and other makers who died after 1930. Next: Yale Center for British Art.
+- 29 Nov 2026: Yale Center for British Art done, 144 paintings (public domain, no credit). Flagged for Paul: Fry, Hornel, Nash, Ginner. Paul has said to use his Chrome when needed, so the Walters is back on: next, through Chrome. Then Paris Musées (key), Birmingham, Barnes, Stockholm.
