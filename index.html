@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=7bc6cd4884"></script>
+  <script src="data/site.js?v=f8281f4898"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -5518,6 +5518,8 @@
     // Smaller file for grid tiles: Commons 500px step, Chicago IIIF at 400px. The lightbox keeps the full imageUrl.
     function smallImageUrl(u) {
       if (!u) return '';
+      if (!window.__pvThumbOf) { window.__pvThumbOf = new Map(); for (const w of (window.SEED_WORKS || [])) if (w.thumbUrl && w.imageUrl) window.__pvThumbOf.set(w.imageUrl, w.thumbUrl); }   // holders whose small file has its own address (RISD)
+      if (window.__pvThumbOf.has(u)) return window.__pvThumbOf.get(u);
       if (u.includes('/960px-')) return u.replace('/960px-', '/500px-');
       if (u.includes('/lossy-page1-960px-')) return u.replace('/lossy-page1-960px-', '/lossy-page1-500px-');   // Commons TIFF renderings
       if (u.includes('artic.edu/iiif/') && u.includes('/full/843,/')) return u.replace('/full/843,/', '/full/400,/');
@@ -12593,6 +12595,7 @@
   if (lbAnchor) lbAnchor.parentNode.insertBefore(more, lbAnchor.nextSibling);
   function thumbUrl(w) {
     const u = w.imageUrl || '';
+    if (w.thumbUrl) return w.thumbUrl;
     if (/upload\.wikimedia\.org\/.*\/thumb\//.test(u)) return u.replace(/\/\d+px-/, '/330px-');
     if (/artic\.edu\/iiif/.test(u)) return u.replace(/\/full\/[^/]+\//, '/full/200,/');
     return u;
@@ -12960,7 +12963,8 @@
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/lossy-page1-\d+px-[^/]+$/.test(u)) return w.highResUrl || null;   // Commons TIFF renderings: the stored 1,920 px file
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(u)) return null;   // already the original
     if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;   // Taipei refuses upscaling: its full file is the big one
-    if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
+    if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;
+    if (/risdmuseum\.cdn\.picturepark\.com\/d\//.test(u)) return w.highResUrl || null;   // RISD: the 3,000 px JPEG is the big one   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
     if (/kokoelma\.kansallisgalleria\.fi\/media-assets\//.test(u)) return u.replace('/jpg/1000/', level > 1 ? '/jpg/4000/' : '/jpg/2000/');
     m = u.match(/^(.*\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/)(!?\d*,\d*|\d+,|max|full)(\/0\/(?:default|native)\.\w+)$/);
     if (m) return m[1] + '2400,' + m[3];

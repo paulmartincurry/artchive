@@ -36,6 +36,8 @@ def esc(s):
 
 def thumb(w):
     """A small picture for a row of neighbours: each holder's own 400 px size where it serves one (checked 25 Nov 2026)."""
+    if w.get('thumbUrl'):
+        return w['thumbUrl']                                                              # RISD: the small file has its own address
     u = w.get('imageUrl') or ''
     if not u.startswith('http'):
         return '../' + u if u else ''
