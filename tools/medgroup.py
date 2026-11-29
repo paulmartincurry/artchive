@@ -24,7 +24,7 @@ def group(w):
         return 'Film still' if (has(med, r'frame|still|silent film|recorded score|trailer|^\s*film,') or w.get('grow') == 'film') else 'Photograph'
     if has(med, PHOTO) and not has(med, PRINT + '|' + PAINTMS + '|from an original drawing'): return 'Photograph'
     if has(both, POSTERW) and mm in ('Print & Woodcut', 'Letterform, Score & Ephemera', 'Diagram, Cyanotype & Textile', 'Scroll & Paper'): return 'Poster & Graphic'
-    if has(t, MAPW) and mm in ('Diagram, Cyanotype & Textile', 'Print & Woodcut', 'Scroll & Paper', 'Letterform, Score & Ephemera'): return 'Map & Chart'
+    if has(t, MAPW) and not has(med, r'tapestry|embroider') and mm in ('Diagram, Cyanotype & Textile', 'Print & Woodcut', 'Scroll & Paper', 'Letterform, Score & Ephemera'): return 'Map & Chart'
     if mm not in ('Painting', 'Sculpture & Metalwork') and has(med, TEXT) and not has(med, PAINTMS + r'|on silk|on cotton|ink and colou?r'): return 'Textile'
     if mm == 'Sculpture & Metalwork':
         if has(t, BUILD) and not has(t, r'lamp|effigy|bust|figure|statue|model|vessel|box|tile|panel|plaque|fragment|relief from|cadaver|mourner|buddha|from the tomb'): return 'Building & Site'

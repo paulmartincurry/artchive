@@ -51,3 +51,4 @@ Pool from the holder's own API or data file; thumbnails; measure colour; contact
 ## Log
 
 - 28 Nov 2026: Minneapolis done, 165 works.
+- 28 Nov 2026: National Palace Museum, Taipei done, 95 works (CC BY 4.0, credit on each). Next: ColBase (its own site is a JavaScript shell from the sandbox; Japan Search's API answers).

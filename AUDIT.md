@@ -1626,3 +1626,23 @@ Paul: "I trust you, go ahead and trim some." 96 writing pieces cut, all added in
 
 Calls: pre-1600 objects only when held by the museum since before 1970; no Tibetan or Nepalese paintings, temple fresco, Ethiopian icons without history, ritual sculpture, coffins or ceremonial objects; nothing with child nudity or sexual violence; no followers, imitators or undated works. Works whose free status rests on the museum's mark alone say so in the auditNote (Matisse, Derain, Parrish, Mondrian, Kandinsky, Kirchner, Couse, Tekkō, Little, Dawes, Miller, Old Bull). Left out on rights doubt: Grant Wood, Edgar Payne, Curry, Max Weber, Léger, de Staël, Omega Workshops, Kirchner's 1935 Bern.
 
+
+
+## National Palace Museum round (28 Nov 2026)
+
+95 works, VAULT-8804 to 8898, `grow: 'npm'`, all China, all free with a credit (CC BY 4.0, `photoCredit`). Source: the museum's Open Data records and IIIF server; method and rules in CLAUDE.md.
+
+| Kind | Works |
+|---|---|
+| Imperial portraits (Song, Yuan, Ming) | 15 |
+| Giuseppe Castiglione | 13 |
+| Other Qing painters | 27 |
+| Song, Yuan and Ming paintings (named makers given as attributed; anonymous as Maker unknown) | 17 |
+| Silk tapestry and embroidery | 16 |
+| Enamels and carved lacquer | 7 |
+
+Calls made:
+- Makers and dates are thin in the English record, so they are read from the Chinese title (dynasty, then maker). Pinyin is mechanical; Western names only where the holder's text gives them.
+- "Attributed to" on every named Song or Yuan painter. Two handscrolls under Emperor Huizong's name (the cats, dated 1124 by the record) are the likeliest to be later work; the label does not claim more than the holder's title.
+- Dropped where the museum's own description contradicts its title's dynasty (4), copies after older works (4), one in-copyright painter, one image that did not show its title, and about a dozen that were dim or surplus.
+- Not checked: the Download pile against the Taipei server; Paul's Chrome; a real phone.
