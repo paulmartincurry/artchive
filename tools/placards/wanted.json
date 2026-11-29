@@ -247,12 +247,6 @@
 "n": 98
 },
 {
-"name": "Samuel Finley Breese Morse",
-"born": 1791,
-"died": 1872,
-"n": 98
-},
-{
 "name": "Terence",
 "born": -184,
 "died": -158,
@@ -1651,13 +1645,6 @@
 "maker": "Pieter Bruegel the Elder",
 "year": 1565,
 "holder": "The Lobkowicz Collections",
-"n": 19
-},
-{
-"name": "The Procession to Calvary",
-"maker": "Pieter Bruegel the Elder",
-"year": 1564,
-"holder": "Kunsthistorisches Museum",
 "n": 19
 },
 {
@@ -3142,13 +3129,6 @@
 "maker": "Vincent van Gogh",
 "year": 1888,
 "holder": null,
-"n": 14
-},
-{
-"name": "Luncheon in the Studio",
-"maker": "Édouard Manet",
-"year": 1868,
-"holder": "Bavarian State Painting Collections",
 "n": 14
 },
 {

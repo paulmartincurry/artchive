@@ -1726,3 +1726,16 @@ Calls made:
 - CLIP dedupe against the whole site: no repeats.
 - Code: `smallImageUrl`, `bigSrc` (index.html) and `thumb()` (build_pages.py) read Commons' `lossy-page1-` TIFF renderings; medgroup.py keeps an oil on vellum from this round under Painting.
 - Not checked: Paul's Chrome, a real phone.
+
+## Yale University Art Gallery round (29 Nov 2026)
+
+136 works, VAULT-9590 to 9726 (9626 unused), `grow: 'yuag'`. Source: the Gallery's IIIF manifests; every record's copyright statement reads Public domain, and the Gallery's Using Images page puts such images under Yale's Open-Access Policy (no application, authorization or fees). Label only.
+
+- Flagged, maker died after 1930: Joseph Stella (2), Florine Stettheimer (2), Vuillard (4), Kandinsky, Malevich, Mondrian, Klee (1929), Kirchner, Bonnard, Demuth, Tanner.
+- Cut after merging: Cranach's Crucifixion with the Converted Centurion (1538), a second version of VAULT-5767 (NGA, 1536).
+- Dated by century only and kept, with a rough yearNum: seven textiles, the Daoist robe, two Indian pages.
+- Fifteen textiles are loans to the Gallery (object numbers ILE…), marked Public domain by it.
+- Six IIIF crops: Morse's Dying Hercules, Pollaiuolo, Signorelli, Sargent's Moroccan street, Holbein, Tanner.
+- Titles given a year or object number for the app's duplicate rule: Alexander Hamilton (1832), A Lion Attacking a Horse (1770), Portrait of a Man (1643), The Peaceable Kingdom (1829), Moonlight (1888), and the repeated textile titles.
+- Left for a later look: the Gallery's storage record shots hide good paintings (Abbey's studies, Chinese and Japanese scrolls) that would need the Gallery to rephotograph them.
+- Not checked: Paul's Chrome, a real phone.
