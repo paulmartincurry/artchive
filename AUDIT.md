@@ -1668,3 +1668,14 @@ Calls made:
 - Screens and sets show one part; each auditNote says so.
 - Left out: three works already here, prints, an advertising handbill, a spurious signature, an Ainu leader's portrait, a loosely dated batik, a screen whose image did not match its title, two 400 px files.
 - Not checked: Paul's Chrome; a real phone.
+
+## Finnish National Gallery round (29 Nov 2026)
+
+99 artworks, VAULT-9024 to 9122, `grow: 'fng'`, label only. Source: the gallery's open data file (`kansallisgalleria.fi/api/v1/objects`), each image marked CC0 there.
+
+- Makers: Gallen-Kallela 22, Simberg 15, Schjerfbeck 13, Edelfelt 12, Järnefelt 7, von Wright 6, Halonen 5, Churberg 4, Enckell 4, Rissanen 2, and one each by Thesleff, Holmberg, Munsterhjelm, Westerholm, Ekman, Soldan-Brofeldt, Marcus Larson, Carl Larsson, Aivazovsky.
+- Free tier rests on the gallery's CC0 mark alone for makers who died after 1930 (Gallen-Kallela, Halonen, Järnefelt, Soldan-Brofeldt, Schjerfbeck, Rissanen, Thesleff); all works are before 1931; each auditNote says take down if asked.
+- Left out: works already here (The Wounded Angel, The Garden of Death); undated works; four with nude youths (Enckell's The Awakening and Awakening Faun, Gallen-Kallela's In the Sauna, a Simberg Fantasy); a copy after Leonardo; a doubtful von Wright attribution; Russian icons; post-1930 work.
+- Picture dedupe against the whole site: no match at 0.92 or over.
+- The Walters was skipped this round: its hosts refuse the sandbox (403).
+- Not checked: Paul's Chrome, a real phone, Download pile against kokoelma.kansallisgalleria.fi.

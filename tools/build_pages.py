@@ -40,6 +40,7 @@ def thumb(w):
     if not u.startswith('http'):
         return '../' + u if u else ''
     u = re.sub(r'/\d+,/0/default\.jpg$', '/400,/0/default.jpg', u)                      # IIIF: NGA, Chicago, Getty, Rijksmuseum, SMK, LoC, Wellcome, NYPL
+    u = u.replace('/media-assets/1/jpg/1000/', '/media-assets/1/jpg/500/') if 'kokoelma.kansallisgalleria.fi' in u else u   # Finnish National Gallery
     u = re.sub(r'([?&]max=)\d+', r'\g<1>400', u)                                      # Smithsonian
     u = re.sub(r'(upload\.wikimedia\.org/.*/thumb/.*/)\d+px-', r'\g<1>330px-', u)    # Commons serves only its standard widths
     return u
