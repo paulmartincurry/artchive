@@ -1701,3 +1701,14 @@ Calls made:
 - 24 works have no medium in the record; sizes are not shown because the record mixes framed and unframed figures.
 - Hidden descriptions written from the full-size downloads on a contact sheet.
 - Not checked: Paul's Chrome, a real phone.
+
+## Barnes Foundation round (29 Nov 2026)
+
+132 works, VAULT-9318 to 9449, `grow: 'barnes'`. Source: the Barnes's online collection API; every object carries the Barnes's Public Domain mark, and its Open Access page offers those images for any use, commercial or not. Label only.
+
+- Flagged, maker died after 1930 (free tier rests on the Barnes's mark; take down if asked): Matisse (Seated Riffian, Red Madras Headdress, Studio with Goldfish, The Music Lesson), Soutine (5), Maurer (5), Charles Prendergast (2), Demuth (2), John Kane (2, c. 1928), Bonnard, Marcoussis, Hartley, Lawson, Myers.
+- Left out: Le Bonheur de vivre (already here), attributions, school pieces and copies, Pippin and a 1939 Prendergast (after 1930), century-only dates, a Greek icon with no history, Lawson's Swimming Hole (nude boys), a Bonnard on a black backing, two Persian album pages.
+- Titles given a year to clear the app's duplicate rule: The Card Players (1890), Bathers (Baigneurs) (1902), Group of Dancers (1900), Serape (1875).
+- Timeline years that are rough placings from a loose date line: Canaletto (mid-18th century, 1750), Davies's Flora (early 1890s, 1892), Courbet's Woman with Pigeons (mid-1860s, 1865), three manuscript leaves (1200, 1250, 1390).
+- CLIP dedupe against the whole site: no repeats (nearest 0.94, another Navajo weaving).
+- Not checked: Paul's Chrome, a real phone. The Barnes's image host sends no CORS header, so Download pile gives links for these.
