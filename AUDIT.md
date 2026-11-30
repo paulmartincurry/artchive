@@ -1813,3 +1813,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Kraków round (30 Nov 2026)
 
 94 paintings from the National Museum in Kraków (VAULT-11429 to 11522, `grow: 'mnk'`, label only). Pool: 2,393 paintings under the CC0 filter, 1,613 after anonymous makers, copies, undated and post-1930 work were removed. Picked from sheets and by name; 107 picks became 94 after the larger look (four heavy frames, six dark or murky tiles, three missing files) and Lady with an Ermine (already on the site). CC0 asserted per record in the build. Three crops hosted. CLIP nearest 0.917, no repeats.
+
+## Lenbachhaus round (30 Nov 2026)
+
+69 paintings from the Lenbachhaus, Munich (VAULT-11523 to 11591, `grow: 'lenbachhaus'`, label only). 287 work pages read from the four curated collection pages; 235 CC0 and dated by 1930. 71 picked by eye; Blue Horse I (already on the site) and a bronze dropped. CLIP nearest 0.922.
