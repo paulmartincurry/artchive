@@ -4,7 +4,7 @@ P = 'data/works.js'
 def has(t, rx): return re.search(rx, t, re.I)
 FILM = r'\bfilm\b|film still|publicity still|frame at|motion picture'
 PHOTO = r'telescope|spacecraft|photograph|albumen|gelatin|daguerreotype|ambrotype|tintype|photogravure|cyanotype|platinum print|salted paper|collodion|autochrome|carbon print|negative|transparency|calotype|woodburytype|stereo'
-TEXT = r'\bsilk\b(?! paper)|wool|cotton|linen|embroider|tapestry|carpet|rug\b|kimono|robe|textile|velvet|brocade|damask|lace\b|sampler|quilt|ikat|batik|tunic|garment|skirt|dress\b|shawl|fukusa|weav|needlework|chintz|sidewall|wallpaper'
+TEXT = r'camelid|\bsilk\b(?! paper)|wool|cotton|linen|embroider|tapestry|carpet|rug\b|kimono|robe|textile|velvet|brocade|damask|lace\b|sampler|quilt|ikat|batik|tunic|garment|skirt|dress\b|shawl|fukusa|weav|needlework|chintz|sidewall|wallpaper'
 MS = r'manuscript|parchment|vellum|codex|illuminat|book of hours|psalter|qur.?an|gospel|folio|bound volume|binding|calligraph|incunab|printed book|book page'
 POSTER = r'poster|placard|broadside|handbill|comic|newspaper|magazine (page|cover)|sheet music|letterform|type specimen|typeface|alphabet|label|trade card|ephemera'
 MAP = r'\bmap\b|atlas|star chart|celestial|planisph|chart\b|diagram|globe\b|cosmograph|mappa'
@@ -28,9 +28,14 @@ def group(w):
         return 'Painting' if mm == 'Painting' else 'Textile'
     if w.get('grow') == 'provenance' and mm == 'Sculpture & Metalwork' and has(t, BUILD):   # Cleveland objects whose titles name a tomb or a tower (tomb guardians, a pottery watchtower)
         return 'Sculpture' if has(t, SCULPW) else 'Craft & Object'
-    if w.get('grow') == 'provenance' and w.get('museum') in ('Art Institute of Chicago','Minneapolis Institute of Art','J. Paul Getty Museum, Los Angeles') and mm == 'Sculpture & Metalwork':   # Chicago re-pull: vessels, ornaments, mosaics, tiles and the like are objects; figures, heads and reliefs are sculpture
-        if has(t, r'\b(dish|jar|bowl|vase|vessel|bottle|flask|cup|beaker|krater|amphora|pitcher|oinochoe|kantharos|rhyton|hydria|stamnos|pelike|loutrophoros|patera|kylix|aryballos|tile|mosaic|ewer|plate|box|basket|chest|doors|collar|ornament|pendant|bell|cauldron|tray|olla|shield|knife|cameo|amulet|inlays|stool|cross|pitcher|crown|basket|chair|drum|comb|flask|rhyton|aryballos|krater|pelike|skyphos|kalathos|cinerarium|urn|ring|necklace|earrings|gem|mirror|helmet|link|button|applique|appliqué|finial|mount|cabinet|shell|lamp|pillow|weight|dagger|hooks|frontal|kakebotoke|handle|support|prometopidion|jug|oinochoe|mosaic|fresco|fragment|panel)s?\b') and not has(t, r'buddha|in the form of a (warrior|seated|royal)|statue'):
+    if w.get('grow') == 'provenance' and (w.get('museum') in ('Art Institute of Chicago','Minneapolis Institute of Art','J. Paul Getty Museum, Los Angeles','Indianapolis Museum of Art at Newfields','RISD Museum, Providence') or 'Smithsonian' in (w.get('rights') or '')) and mm == 'Sculpture & Metalwork':   # Chicago re-pull: vessels, ornaments, mosaics, tiles and the like are objects; figures, heads and reliefs are sculpture
+        if has(t, r'\b(dish|jar|bowl|vase|vessel|bottle|flask|cup|beaker|krater|amphora|pitcher|oinochoe|kantharos|rhyton|hydria|stamnos|pelike|loutrophoros|patera|kylix|aryballos|tile|mosaic|ewer|plate|box|basket|chest|doors|collar|ornament|pendant|bell|cauldron|tray|olla|shield|knife|cameo|amulet|inlays|stool|cross|pitcher|crown|basket|chair|drum|comb|flask|rhyton|aryballos|krater|pelike|skyphos|kalathos|cinerarium|urn|ring|necklace|earrings|gem|mirror|helmet|link|button|applique|appliqué|finial|mount|cabinet|shell|lamp|pillow|weight|dagger|hooks|frontal|kakebotoke|handle|support|prometopidion|jug|oinochoe|mosaic|fresco|fragment|panel|tile|urn|saucer|dish|rug|vessel|stand|fabric|tunic|axe|cross|mirror|censer|incense burner|brick|stamnos)s?\b') and not has(t, r'buddha|in the form of a (warrior|seated|royal)|statue'):
             return 'Craft & Object'
+    if w.get('grow') == 'provenance' and w.get('museum') == 'Walters Art Museum, Baltimore':   # Walters re-pull: Tibetan and Nepalese paintings on cloth (some with gold), manuscript leaves, crosses as objects
+        if mm == 'Painting': return 'Painting'
+        if mm == 'Scroll & Paper': return 'Book & Manuscript'
+        if has(t, r'\bcross\b'): return 'Craft & Object'
+        return 'Sculpture'
     if w.get('grow') == 'nms' and mm == 'Painting':   # an oil on vellum (the Bat Painting) is a painting, not a manuscript
         return 'Painting'
     if mm == 'Photograph & Film':
