@@ -22,7 +22,7 @@ def group(w):
     pl = w.get('place') or ''
     if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
         return {'Painting': 'Painting', 'Diagram, Cyanotype & Textile': 'Textile', 'Sculpture & Metalwork': 'Craft & Object'}.get(mm, 'Painting')
-    if w.get('grow') == 'mkg':   # MKG records are German only and the medium is blank: the round set the group from the holder's own object type
+    if w.get('grow') in ('mkg', 'mnar'):   # MKG and Romanian records are German only and the medium is blank: the round set the group from the holder's own object type
         return mm or 'Craft & Object'
     if w.get('grow') in ('ima', 'risd') and mm in ('Painting', 'Diagram, Cyanotype & Textile'):   # Newfields, RISD: the round set these from the museum's own type
         return 'Painting' if mm == 'Painting' else 'Textile'

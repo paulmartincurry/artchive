@@ -1797,3 +1797,7 @@ Indianapolis Museum of Art at Newfields, second holder off the bench in PLAN-sou
 89 works, VAULT-10906 to 10994, from the Museum für Kunst und Gewerbe Hamburg through Europeana. Rights: the holder's mark on each record (85 CC0, 4 CC BY 3.0 with credit). Titles German as the holder gives them; medium blank. Makers who died after 1930 flagged per work. Dropped on the way: shunga, product ads, Greek vases acquired after 1970, undated Japanese prints, duplicates of works already here (Gismonda, Strawberry Thief), pictorialist photographs on beige mounts. CLIP check against the site: nearest 0.921, no repeats left. Not seen in Paul's Chrome or on a real phone.
 
 Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own pages say non-commercial), Paris Musées (token refused from the sandbox; retry), Čiurlionis museum on Europeana (photographs only).
+
+## Romania round (30 Nov 2026)
+
+42 works, VAULT-10995 to 11036, National Museum of Art of Romania through Europeana, CC BY-SA 4.0 with credit. The museum's licence is blanket (applied to works in copyright too), so only makers dead before 1931 with dated records were taken. CLIP nearest 0.894, no repeats. Brukenthal, the Athens School of Fine Arts and MOMus looked at and skipped (record shots and tags; student work and machine-translated makers; 403).
