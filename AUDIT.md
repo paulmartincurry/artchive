@@ -1817,3 +1817,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Lenbachhaus round (30 Nov 2026)
 
 69 paintings from the Lenbachhaus, Munich (VAULT-11523 to 11591, `grow: 'lenbachhaus'`, label only). 287 work pages read from the four curated collection pages; 235 CC0 and dated by 1930. 71 picked by eye; Blue Horse I (already on the site) and a bronze dropped. CLIP nearest 0.922.
+
+## Provenance round (30 Nov 2026)
+
+245 objects from the Cleveland Museum of Art (VAULT-11592 to 11837, less 11836, `grow: 'provenance'`), the first round under the 30 Nov provenance line. Pool: 1,440 on-view CC0 objects in the African, Americas, Chinese, Egyptian and Near Eastern, Greek and Roman, Indian and Southeast Asian and Islamic departments, not on the site, filtered for human remains, reliquaries, the Prophet, Kapoor, Koh Ker, returned or deaccessioned objects, and small finds. 258 picked by eye on 15 sheets; 13 dropped (four dated possibly after 1930, three more on date, Latchford's Shamvara, four near repeats, the second mosque lamp after the CLIP check). Notes only on the three Benin brasses (1938.6, 1953.425, 1999.1), from Cleveland's provenance. CLIP nearest after the cut 0.942.

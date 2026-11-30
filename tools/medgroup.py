@@ -26,6 +26,8 @@ def group(w):
         return mm or 'Craft & Object'
     if w.get('grow') in ('ima', 'risd') and mm in ('Painting', 'Diagram, Cyanotype & Textile'):   # Newfields, RISD: the round set these from the museum's own type
         return 'Painting' if mm == 'Painting' else 'Textile'
+    if w.get('grow') == 'provenance' and mm == 'Sculpture & Metalwork' and has(t, BUILD):   # Cleveland objects whose titles name a tomb or a tower (tomb guardians, a pottery watchtower)
+        return 'Sculpture' if has(t, SCULPW) else 'Craft & Object'
     if w.get('grow') == 'nms' and mm == 'Painting':   # an oil on vellum (the Bat Painting) is a painting, not a manuscript
         return 'Painting'
     if mm == 'Photograph & Film':
