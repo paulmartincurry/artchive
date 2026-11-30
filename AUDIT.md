@@ -1770,3 +1770,13 @@ Indianapolis Museum of Art at Newfields, second holder off the bench in PLAN-sou
 - Post-1930 deaths: about thirty makers (Galanda, Mallý, Erdélyi, Belányi, Pitthordt, Úprka, Frolka, Aba-Novák, Vaszary, Kernstok, Hanula, Straka, Majerník, Schubert, Kremlička, Katona, Čordák, Palugyay, Benyovszky, Halász-Hradil and others). Every such work is dated 1930 or earlier and flagged in its auditNote. The most flags of any round so far; Paul may want to read the list.
 - Cut after the picture check: VAULT-10262 and 10412 (anonymous Crucifixions), 10403 (Bust of Christ), 10266 (one of two Mallý mothers). None was a repeat of a work already here.
 - Not seen in Paul's Chrome or on a real phone.
+
+## National Museum in Warsaw round (29 Nov 2026)
+
+157 paintings (VAULT-10431 to 10587, `grow: 'mnw'`, label only) from the museum's catalogue (Cyfrowe MNW).
+
+- Rights: every record carries the Public Domain Mark ("Public domain", not restricted). No site terms page could be read from the sandbox, so the free tier rests on the per-object mark; every auditNote says so, and Paul was told before the round.
+- Calls: only plain painter or author roles taken (no copies, imitations, "author of the original", forgeries, workshop or school). Anonymous makers left out. Two works dated only "after 1920" left out. A Kisling (active estate), a maker with no death date, and Gérard's Napoleon (likely replica) left out. Two portraits whose titles use outdated racial terms left out.
+- Crops: 120 works cropped to the painting by an edge detector and checked on before-and-after sheets; hosted in `images/crops/mnw_<id>.jpg` at 1,400 px (38 MB).
+- Flags: makers who died after 1930 (Witkacy, Chwistek, Czyżewski, Pankiewicz, Mehoffer, Kossak, Okuń, Makowski, Waliszewski and others), all with works dated 1930 or earlier.
+- Not seen in Paul's Chrome or on a real phone.
