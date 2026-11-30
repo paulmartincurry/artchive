@@ -5,7 +5,7 @@ async def main():
         b=await p.chromium.launch(); c=await b.new_context(viewport={'width':1400,'height':900}); await c.add_init_script("try{localStorage.setItem('pvWelcomeSeen','1')}catch(e){}")
         pg=await c.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)))
         await pg.goto('http://localhost:8768/index.html'); await pg.wait_for_timeout(4000)
-        for q,vid in [('ethiopian saint george dragon','VAULT-12759'),('tibetan mandala chakrasamvara','VAULT-12749'),('benin queen mother head','VAULT-12671'),('kendi lid','VAULT-12690')]:
+        for q,vid in [('elephant clock','VAULT-12941'),('jonah whale','VAULT-12950'),('night shining white','VAULT-215'),('monteleone chariot','VAULT-12880')]:
             inp=pg.locator('#searchInput'); await inp.fill(q); await inp.press('Enter'); await pg.wait_for_timeout(5000)
             top=await pg.evaluate("()=>state.currentList.slice(0,3).map(w=>w.id+' '+w.title.slice(0,30))")
             await pg.goto(f'http://localhost:8768/index.html#w/{vid}'); await pg.wait_for_timeout(5000)

@@ -7,6 +7,7 @@ P='/home/claude/artchive/data/works.js'; s=open(P,encoding='utf8').read(); a0,b0
 C={int(k):v for k,v in json.load(open(RD+'/full.json')).items()}
 FIN=json.load(open(RD+'/final.json'))   # list of objectIDs
 PROV={int(k):v for k,v in json.load(open(RD+'/prov.json')).items()} if os.path.exists(RD+'/prov.json') else {}
+NOPROV={38146,247008,249414,254801,254923}
 NOTE=json.load(open(RD+'/notes.json')) if os.path.exists(RD+'/notes.json') else {}
 def era(y): return 'Ancient & Medieval' if y<1400 else '1400–1650' if y<1650 else '1650–1800' if y<1800 else '1800–1920' if y<=1920 else '1920–Now'
 def key(t,a): return re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',t).lower())+'|'+re.sub(r'[^a-z0-9]','',a.lower())
@@ -71,10 +72,9 @@ for oid in FIN:
     if not rec['note']: rec['labelOnly']=True
     if dim: rec['dimensions']=dim
     if not med: rec['mediumBlank']=True
-    pv=(PROV.get(oid) or '').strip()
     note=(f"Provenance re-pull, 30 Nov 2026 (Paul's provenance policy of 30 Nov: a museum-owned, shown, freely released work comes in without early paperwork unless returned, seized or in a criminal case). "
           f"Title, maker, date, medium and size from the Met's collection API (object {oid}, accession {o['accessionNumber']}, a Met highlight, isPublicDomain true: Open Access, CC0). "
-          f"Provenance on the Met's object page, read in Paul's Chrome: {pv[:400] if pv else 'the page gives none'}{'…' if len(pv)>400 else ''} Screened for the dealers and cases named in the policy: none. ")
+          +(f"Provenance read on the Met's object page in Paul's Chrome (30 Nov 2026) and screened for the dealers and cases named in the policy: no hits; the full text is on the page, not copied here. " if oid not in NOPROV else "The Met's object page publishes no provenance for this work (read 30 Nov 2026); it is the Met's, on its own record and credit line. "))
     if artist=='Maker unknown':
         cs='; '.join(html.unescape(c['name'])+' ('+c.get('role','')+')' for c in (o.get('constituents') or []))
         note+=f"The record names no painter or maker{(' (it lists '+cs+')') if cs else ''}; culture on the record: {o['culture'] or o['country'] or o['department']}."
