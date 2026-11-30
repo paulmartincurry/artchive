@@ -1785,3 +1785,8 @@ Indianapolis Museum of Art at Newfields, second holder off the bench in PLAN-sou
 ## Staatliche Kunsthalle Karlsruhe round (29 Nov 2026)
 
 146 paintings (VAULT-10588 to 10734, less 10590; `grow: 'skk'`, label only) from the museum's own collection data (expo.bsz-bw.de). Rights: the museum's CC0 page (free since 2019, any purpose) and each record's Public Domain Mark. German-only records: holder's German titles, no medium shown. 32 works by makers who died after 1930 flagged (Kirchner, Kandinsky, Beckmann, Schwitters, Scholz, Kanoldt, Babberger and others), all dated 1930 or earlier. Cut after merge: Macke's People by the Blue Lake (VAULT-10590; CLIP 0.95 with VAULT-4667, NGA's version). Left out: attributions, workshop, copies and followers; long or German date lines; ovals on white; framed shots; nude children (Cranach's Cupid, Thoma's May and June, Mueller). Full detail in CLAUDE.md.
+
+
+## Belvedere round, through Europeana (29 Nov 2026)
+
+166 paintings (VAULT-10735 to 10905, less 10849, 10880, 10881, 10885, 10895; `grow: 'belvedere'`). Rights: Belvedere Open Content (CC0) per its own page; Europeana says CC BY-SA 4.0, so credit carried. Cut after merge as already on the site: Judith I, Death and the Maiden, The Family, Schloss Kammer III, Napoleon at the Great St Bernard. For the collection review: VAULT-390 and VAULT-959 are both Klimt's Judith I. Full detail in CLAUDE.md.
