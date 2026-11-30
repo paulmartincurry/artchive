@@ -1821,3 +1821,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Provenance round (30 Nov 2026)
 
 245 objects from the Cleveland Museum of Art (VAULT-11592 to 11837, less 11836, `grow: 'provenance'`), the first round under the 30 Nov provenance line. Pool: 1,440 on-view CC0 objects in the African, Americas, Chinese, Egyptian and Near Eastern, Greek and Roman, Indian and Southeast Asian and Islamic departments, not on the site, filtered for human remains, reliquaries, the Prophet, Kapoor, Koh Ker, returned or deaccessioned objects, and small finds. 258 picked by eye on 15 sheets; 13 dropped (four dated possibly after 1930, three more on date, Latchford's Shamvara, four near repeats, the second mosque lamp after the CLIP check). Notes only on the three Benin brasses (1938.6, 1953.425, 1999.1), from Cleveland's provenance. CLIP nearest after the cut 0.942.
+
+## Pinakothek II (30 Nov 2026)
+
+152 paintings from the Bayerische Staatsgemäldesammlungen (VAULT-11838 to 11989, `grow: 'pinakothek'`), from the first round's leftover pool (968 colour-ranked candidates and 270 by named maker, all looked at on sheets). 168 picked, 16 dropped (child line, a copy, sketches, near repeats, per-maker balance). CLIP nearest 0.958, a different painting.
