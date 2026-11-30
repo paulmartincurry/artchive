@@ -1825,3 +1825,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Pinakothek II (30 Nov 2026)
 
 152 paintings from the Bayerische Staatsgemäldesammlungen (VAULT-11838 to 11989, `grow: 'pinakothek'`), from the first round's leftover pool (968 colour-ranked candidates and 270 by named maker, all looked at on sheets). 168 picked, 16 dropped (child line, a copy, sketches, near repeats, per-maker balance). CLIP nearest 0.958, a different painting.
+
+## Stockholm leads and Wien Museum (30 Nov 2026)
+
+Stockholm: 11 works dropped on 29 Nov for want of a date, now dated from the Nationalmuseum's own catalogue (VAULT-11990 to 12000). Wien Museum: 63 paintings (VAULT-12001 to 12063), CC BY 4.0 per object with photographer credit, 47 cropped and all hosted; 65 picked by eye from 1,721 dated open-content paintings, two dropped when the frame could not be cropped cleanly. CLIP nearest 0.929, a different painting.
