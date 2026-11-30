@@ -1805,3 +1805,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Pinakothek round (30 Nov 2026)
 
 218 paintings, VAULT-11037 to 11255 (less 11060), Bayerische Staatsgemäldesammlungen, CC BY-SA 4.0 with the holder's requested credit. Images hosted at 1,600 px in images/pinakothek/ (signed CDN addresses allow no other sizes). Copies ("Kopie nach", "nach", "Nachfolger") left out; attributed and workshop works kept as labelled. Chardin's Turnip Scraper cut after the CLIP check (0.947 with Washington's version). Post-1930 deaths flagged per work. Not seen in Paul's Chrome or on a real phone.
+
+## Städel round (30 Nov 2026)
+
+173 works from the Städel Museum, Frankfurt (VAULT-11256 to 11428, `grow: 'staedel'`, label only), from its LIDO OAI feed (1,042 records in the major set; 863 candidates after type, date and rights). Picked by eye from nine colour-ranked contact sheets, then looked at again in four sheets of picks; ten picks dropped on that second look (two child-model nudes, a putti debauch, the blank back of a Rubens panel, six pale or murky tiles) and two "succession painter" records dropped as followers. Two already on the site (The Geographer, The Blinding of Samson) dropped by title. Rights: work Public Domain Mark, image CC BY-SA 4.0 with credit, from each record. Death flags on every maker who died after 1930. CLIP nearest 0.947, no repeats. Notes label only; seeText hidden.
