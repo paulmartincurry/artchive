@@ -28,6 +28,9 @@ def group(w):
         return 'Painting' if mm == 'Painting' else 'Textile'
     if w.get('grow') == 'provenance' and mm == 'Sculpture & Metalwork' and has(t, BUILD):   # Cleveland objects whose titles name a tomb or a tower (tomb guardians, a pottery watchtower)
         return 'Sculpture' if has(t, SCULPW) else 'Craft & Object'
+    if w.get('grow') == 'provenance' and w.get('museum') == 'Art Institute of Chicago' and mm == 'Sculpture & Metalwork':   # Chicago re-pull: vessels, ornaments, mosaics, tiles and the like are objects; figures, heads and reliefs are sculpture
+        if has(t, r'\b(dish|jar|bowl|vase|vessel|bottle|flask|cup|beaker|krater|amphora|pitcher|oinochoe|kantharos|rhyton|hydria|stamnos|pelike|loutrophoros|patera|kylix|aryballos|tile|mosaic|ewer|plate|box|basket|chest|doors|collar|ornament|pendant|bell|cauldron|tray|olla|shield|knife|cameo|amulet|inlays|stool|cross)s?\b') and not has(t, r'buddha|in the form of a (warrior|seated|royal)|statue'):
+            return 'Craft & Object'
     if w.get('grow') == 'nms' and mm == 'Painting':   # an oil on vellum (the Bat Painting) is a painting, not a manuscript
         return 'Painting'
     if mm == 'Photograph & Film':
