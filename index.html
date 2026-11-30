@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=1ed3e66808"></script>
+  <script src="data/site.js?v=a614dcee5a"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -12969,7 +12969,8 @@
     if (/\/images\/pinakothek\//.test(u)) return w.highResUrl || null;   // Pinakothek: hosted 1,600 px copy; the holder's download file is the big one
     if (/sammlung\.belvedere\.at\/internal\/media\/dispatcher\//.test(u)) return null;   // Belvedere: the 1,123 px file is the only open size
     if (/img\.webumenia\.sk\/preview\//.test(u)) return w.highResUrl || null;   // Web umenia: previews stop at 800 px; the download is the full file
-    if (/cyfrowe-cdn\.mnw\.art\.pl\/upload\/cache\/multimedia_big\//.test(u)) return w.highResUrl || null;   // Warsaw: 1,024 px screen file; the original is the big one
+    if (/cyfrowe-cdn\.mnw\.art\.pl\/upload\/cache\/multimedia_big\//.test(u)) return w.highResUrl || null;
+    if (/cdn-zbiory\.mnk\.pl\/upload\/cache\/multimedia_big\//.test(u)) return w.highResUrl || null;   // Kraków: the same platform as Warsaw   // Warsaw: 1,024 px screen file; the original is the big one
     if (/kokoelma\.kansallisgalleria\.fi\/media-assets\//.test(u)) return u.replace('/jpg/1000/', level > 1 ? '/jpg/4000/' : '/jpg/2000/');
     m = u.match(/^(.*\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/)(!?\d*,\d*|\d+,|max|full)(\/0\/(?:default|native)\.\w+)$/);
     if (m) return m[1] + '2400,' + m[3];
