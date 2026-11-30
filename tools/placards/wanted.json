@@ -559,12 +559,6 @@
 "n": 52
 },
 {
-"name": "Carl Spitzweg",
-"born": 1808,
-"died": 1885,
-"n": 51
-},
-{
 "name": "Polykleitos",
 "born": -489,
 "died": -419,
@@ -689,12 +683,6 @@
 "born": 1873,
 "died": 1915,
 "n": 43
-},
-{
-"name": "Adolph von Menzel",
-"born": 1815,
-"died": 1905,
-"n": 42
 },
 {
 "name": "Agostino Carracci",
@@ -845,12 +833,6 @@
 "born": 1612,
 "died": 1695,
 "n": 38
-},
-{
-"name": "Hans Holbein the Elder",
-"born": 1465,
-"died": 1524,
-"n": 37
 },
 {
 "name": "Karel Hynek Mácha",
@@ -2759,13 +2741,6 @@
 "maker": "Caravaggio",
 "year": 1608,
 "holder": "Galleria Palatina",
-"n": 15
-},
-{
-"name": "Tempi Madonna",
-"maker": "Raphael",
-"year": 1508,
-"holder": "Bavarian State Painting Collections",
 "n": 15
 },
 {

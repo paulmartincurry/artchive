@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=37355076f9"></script>
+  <script src="data/site.js?v=33a9885829"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -12966,6 +12966,7 @@
     if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;
     if (/risdmuseum\.cdn\.picturepark\.com\/d\//.test(u)) return w.highResUrl || null;   // RISD: the 3,000 px JPEG is the big one   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
     if (/expodelivery\.bsz-bw\.de\/iiif\//.test(u)) return w.highResUrl || null;   // Karlsruhe: IIIF caps the pixel area, so 'max' is the big one
+    if (/\/images\/pinakothek\//.test(u)) return w.highResUrl || null;   // Pinakothek: hosted 1,600 px copy; the holder's download file is the big one
     if (/sammlung\.belvedere\.at\/internal\/media\/dispatcher\//.test(u)) return null;   // Belvedere: the 1,123 px file is the only open size
     if (/img\.webumenia\.sk\/preview\//.test(u)) return w.highResUrl || null;   // Web umenia: previews stop at 800 px; the download is the full file
     if (/cyfrowe-cdn\.mnw\.art\.pl\/upload\/cache\/multimedia_big\//.test(u)) return w.highResUrl || null;   // Warsaw: 1,024 px screen file; the original is the big one

@@ -1801,3 +1801,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Romania round (30 Nov 2026)
 
 42 works, VAULT-10995 to 11036, National Museum of Art of Romania through Europeana, CC BY-SA 4.0 with credit. The museum's licence is blanket (applied to works in copyright too), so only makers dead before 1931 with dated records were taken. CLIP nearest 0.894, no repeats. Brukenthal, the Athens School of Fine Arts and MOMus looked at and skipped (record shots and tags; student work and machine-translated makers; 403).
+
+## Pinakothek round (30 Nov 2026)
+
+218 paintings, VAULT-11037 to 11255 (less 11060), Bayerische Staatsgemäldesammlungen, CC BY-SA 4.0 with the holder's requested credit. Images hosted at 1,600 px in images/pinakothek/ (signed CDN addresses allow no other sizes). Copies ("Kopie nach", "nach", "Nachfolger") left out; attributed and workshop works kept as labelled. Chardin's Turnip Scraper cut after the CLIP check (0.947 with Washington's version). Post-1930 deaths flagged per work. Not seen in Paul's Chrome or on a real phone.
