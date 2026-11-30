@@ -20,13 +20,25 @@ Claude works through the list below without checking in between holders. Each ho
 
 Then the bench, each only after its own rights page has been read and says free to reuse, commercial use included: Yale University Art Gallery, Wien Museum, MKG Hamburg, Slovak National Gallery, National Museum in Warsaw, Indianapolis, Philadelphia, Princeton, RISD, Harvard. Parked: Te Papa (key), Belvedere (blocked), Nasjonalmuseet (its pages disagree).
 
+## Overnight queue (Paul, 29 Nov 2026, 21:03: "do that and all the others on your list", then went to sleep)
+
+Work down this list, one round each, no check-ins. Keys are in ~/.config/artchive (from private project memory `areas/artchive-keys.md` if the workspace is new). Paul plugged in his laptop and kept Chrome awake, so Chrome may answer; if it does not, skip the Chrome holders and go on.
+
+1. Paris Musées (key `parismusees_key`, quota 1,000 calls a day: page wide, fetch few records). Read the CC0 terms page first.
+2. Harvard Art Museums (key `harvard_key`). Read the image rights terms first: only objects the museum marks free for any use.
+3. Europeana providers, through the `api2demo` key, each rights page read first: Mauritshuis, National Museum of Art of Romania, Brukenthal, Athens School of Fine Arts (National Gallery collection), MOMus.
+4. Chrome holders, if Chrome answers: Wien Museum (read terms; its API may not be reused, so the website only), MKG Hamburg, the Stockholm undated leads (dates from the museum's own database).
+5. Mine the Open GLAM Survey (survey.glamelab.org, CC0 data with an API): list the art holders not yet tapped whose terms allow any use, commercial included, ranked by size; write the shortlist into this file and start rounds on the strongest that clear the bar.
+
+Stop conditions as above. Smaller rounds are fine; a holder that is thin gets none.
+
 ## The bar, every round
 
 - Chosen by eye from contact sheets, then looked at again larger. Colour and full-bleed first. The image has to show the work: no gallery snapshots, frames and mounts cropped off.
 - No quota. A holder that is thin for this site gets a small round or none, and the note says so. Rough ceiling: 200 per holder.
-- Lean non-Europe and high colour until Europe is back near half of the art. European holders (Finland, Yale British, Paris, Birmingham, Barnes, Stockholm) get the drama, the Symbolists and the names people search for, not another wall of portraits.
+- Watchout, not a target (Paul, 29 Nov 2026: don't overcorrect): keep an eye on Europe's share and on walls of portraits, but take the best work wherever it is. European holders get the drama, the Symbolists and the names people search for.
 - Free to use, proven per object by the holder's own mark. Credit-line holders carry `photoCredit`. Where the free tier rests on the holder's mark alone for a maker with an active estate, the auditNote says so. After 1930 with an active estate: leave it out.
-- The standing calls hold: provenance before 1970 for archaeological pieces, no human remains, no looted objects, no images of the Prophet, nothing a community restricts as secret or sacred, nothing that sexualises children, nothing whose point is hate, no ads. No followers, imitators, "after" copies or undated works.
+- The standing calls hold: provenance before 1970 for archaeological pieces, no human remains, no looted objects, no images of the Prophet, nothing a community restricts as secret or sacred, nothing that sexualises children, nothing whose point is hate, no ads. No imitators, "after" copies or undated works. Attributed, workshop and "school of" works are fine (Paul, 29 Nov 2026), labelled as the holder labels them.
 - Titles, makers, dates and mediums are the holder's. Label only unless the holder's record has a fact worth a note. Makers' names match the site's spellings.
 - Dedupe twice: by title and maker, and by picture against the whole site.
 - No writing rounds. That stop stands.
