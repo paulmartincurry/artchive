@@ -1829,3 +1829,7 @@ Skipped the same night: Harvard (non-commercial licence), Mauritshuis (its own p
 ## Stockholm leads and Wien Museum (30 Nov 2026)
 
 Stockholm: 11 works dropped on 29 Nov for want of a date, now dated from the Nationalmuseum's own catalogue (VAULT-11990 to 12000). Wien Museum: 63 paintings (VAULT-12001 to 12063), CC BY 4.0 per object with photographer credit, 47 cropped and all hosted; 65 picked by eye from 1,721 dated open-content paintings, two dropped when the frame could not be cropped cleanly. CLIP nearest 0.929, a different painting.
+
+## Provenance re-pull, every holder (30 Nov 2026)
+
+693 works under Paul's 30 Nov provenance policy, from Chicago (219), Minneapolis (107), the Getty (127), the Smithsonian (72), Newfields (83), RISD (13), Yale (24) and the Walters (48). Each pick's provenance comes from the holder's own record, is quoted or cited in its auditNote, and was run through the dealer screen. Out on the policy: the Getty's Victorious Youth (confiscation order), every dealer-screen hit (Symes and Hecht at the Getty, Doris Wiener at the Walters), Yale's ILE loans, the Walters skull cup. Out for quality: five small Yale files, a Walters near-repeat, a title that does not match its picture, repainted Safavid pages, a modern Ethiopian painting. Notes on four works state how they left their home, from the holder's record. The Met's 195 picks are built but not merged: their provenance read stopped when Paul's Chrome froze. Details in CLAUDE.md.
