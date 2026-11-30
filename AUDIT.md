@@ -1780,3 +1780,8 @@ Indianapolis Museum of Art at Newfields, second holder off the bench in PLAN-sou
 - Crops: 120 works cropped to the painting by an edge detector and checked on before-and-after sheets; hosted in `images/crops/mnw_<id>.jpg` at 1,400 px (38 MB).
 - Flags: makers who died after 1930 (Witkacy, Chwistek, Czyżewski, Pankiewicz, Mehoffer, Kossak, Okuń, Makowski, Waliszewski and others), all with works dated 1930 or earlier.
 - Not seen in Paul's Chrome or on a real phone.
+
+
+## Staatliche Kunsthalle Karlsruhe round (29 Nov 2026)
+
+146 paintings (VAULT-10588 to 10734, less 10590; `grow: 'skk'`, label only) from the museum's own collection data (expo.bsz-bw.de). Rights: the museum's CC0 page (free since 2019, any purpose) and each record's Public Domain Mark. German-only records: holder's German titles, no medium shown. 32 works by makers who died after 1930 flagged (Kirchner, Kandinsky, Beckmann, Schwitters, Scholz, Kanoldt, Babberger and others), all dated 1930 or earlier. Cut after merge: Macke's People by the Blue Lake (VAULT-10590; CLIP 0.95 with VAULT-4667, NGA's version). Left out: attributions, workshop, copies and followers; long or German date lines; ovals on white; framed shots; nude children (Cranach's Cupid, Thoma's May and June, Mueller). Full detail in CLAUDE.md.
