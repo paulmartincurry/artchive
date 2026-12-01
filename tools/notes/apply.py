@@ -7,6 +7,7 @@ at least one, and notes must avoid the words the voice rules out. Writes note, n
 drops labelOnly; evidence goes to data/wave3-notes-<n>.json. Usage: python3 tools/notes/apply.py <workdir> [--apply]
 """
 import glob, json, os, re, sys
+WAVE = os.environ.get('WAVE', '3')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BAN = re.compile(r'\b(masterpiece|stunning|breathtaking|iconic|haunting|evocative|beautiful|beautifully|celebrated|renowned|passed away|'
                  r'captures|invites|we see|you can|viewers?|symboli[sz]\w*|evokes?|poignant|remarkable|striking|vivid|testament)\b', re.I)
@@ -45,14 +46,18 @@ def main(wd, apply):
     for i, n in ok.items():
         w = by[i]
         w['note'] = n['note'].strip(); w['noteRev'] = 4
-        w['noteSource'] = n.get('src') or 'https://en.wikipedia.org/wiki/' + w['wikiWork'].replace(' ', '_')
+        src = n.get('src') or ''
+        su = (w.get('sourceUrl') or '').replace('http://', 'https://')
+        dom = lambda u: re.sub(r'^https?://(www\.)?', '', u).split('/')[0]
+        if src and su and dom(src) == dom(su) and 'wikipedia' not in src: src = su   # museum text: always the work's own record
+        w['noteSource'] = src or 'https://en.wikipedia.org/wiki/' + w['wikiWork'].replace(' ', '_')
         w.pop('labelOnly', None)
     k = 1
-    while os.path.exists(os.path.join(ROOT, 'data', f'wave3-notes-{k}.json')): k += 1
+    while os.path.exists(os.path.join(ROOT, 'data', f'wave{WAVE}-notes-{k}.json')): k += 1
     json.dump({i: {'note': n['note'], 'source': by[i]['noteSource'], 'evidence': n['ev']} for i, n in ok.items()},
-              open(os.path.join(ROOT, 'data', f'wave3-notes-{k}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+              open(os.path.join(ROOT, 'data', f'wave{WAVE}-notes-{k}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, 'data', 'works.js'), 'w', encoding='utf-8').write(src[:a0] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + src[a1:])
-    print('wrote', len(ok), 'to works.js; evidence in', f'data/wave3-notes-{k}.json')
+    print('wrote', len(ok), 'to works.js; evidence in', f'data/wave{WAVE}-notes-{k}.json')
 
 
 if __name__ == '__main__':

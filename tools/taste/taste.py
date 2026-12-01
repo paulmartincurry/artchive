@@ -85,7 +85,9 @@ def main(apply):
         mf = min(1, math.log1p(mn) / math.log1p(120)) if mn else (0.35 if anon else 0.15)
         t0 = w.get('title') or ''
         titles = {norm(re.sub(r'\([^)]*\)', '', t0)), norm(t0)} | {norm(x) for x in re.findall(r'\(([^)]*)\)', t0)}
-        titles |= {norm(x) for x in (w.get('aliases') or []) if isinstance(x, str)}
+        al = w.get('aliases') or []
+        if isinstance(al, str): al = al.split(',')
+        titles |= {norm(re.sub(r'\([^)]*\)', '', x)) for x in al if isinstance(x, str)} | {norm(x) for x in al if isinstance(x, str)}
         wn, wiki, wq = 0, None, None
         for c in [c for t in titles if len(t) > 2 for c in wk.get(t, [])]:
             cm = norm(c.get('maker') or '')
