@@ -42,6 +42,12 @@ CURATED = {'heroes', 'famous', 'dark', 'weird', 'steal', 'japan', 'occult', 'nat
 MOOD = {'Dread': 1.0, 'Fury': 1.0, 'Sublime': 0.85, 'Dark Humor': 0.75, 'Melancholy': 0.7, 'Yearning': 0.55, 'Resolve': 0.5}
 
 
+def commons_file(url):
+    m = re.search(r'upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)', url or '')
+    import urllib.parse
+    return urllib.parse.unquote(m.group(1)) if m else None
+
+
 def main(apply):
     src = open(os.path.join(ROOT, 'data', 'works.js'), encoding='utf-8').read()
     a0, a1 = src.index('['), src.rindex(']') + 1
@@ -53,46 +59,67 @@ def main(apply):
             k = norm(n)
             for kk in {k, re.sub(r'\b(the elder|the younger|sr|jr)\b', '', k).strip(), re.sub(r'\s+', ' ', k)}:
                 kk = re.sub(r'\s+', ' ', kk).strip()
-                if len(kk) > 3 and mk.get(kk, 0) < m['n']: mk[kk] = m['n']
+                if len(kk) > 3 and mk.get(kk, (0,))[0] < m['n']: mk[kk] = (m['n'], m['id'])
     wk = {}
     for w in fame['works']:
         for n in [w['name']] + w['aka']:
             k = norm(n)
             if len(k) > 2: wk.setdefault(k, []).append(w)
+    sig_path = os.path.join(HERE, 'signals.json')
+    SG = json.load(open(sig_path)) if os.path.exists(sig_path) else {}
+    for k in ('makerTitle', 'pvTitle', 'cuFile', 'leadImage', 'hl'): SG.setdefault(k, {})
     ih = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     foh = set(re.findall(r"'(VAULT-\d+)'", ih[ih.index('function frontOfHouse'):ih.index('function frontOfHouse') + 20000].split('};')[0]))
 
-    out, matched = {}, {'maker': 0, 'work': 0}
+    out, matched, match, sigs = {}, {'maker': 0, 'work': 0}, {}, {}
     for w in works:
         if w.get('itemType') == 'literature': continue
         keys = maker_keys(w.get('artist'))
         anon = not keys or keys[0].startswith('maker unknown') or keys[0] in ('anonymous', 'unknown')
-        mn = max([mk.get(k, 0) for k in keys] + [0])
+        mn, mq = max([mk.get(k, (0, None)) for k in keys] + [(0, None)])
         if not mn and not anon:   # "Rembrandt van Rijn" vs "Rembrandt": try first and last words
             for k in keys:
                 t = k.split()
-                if len(t) > 2: mn = max(mn, mk.get(t[0] + ' ' + t[-1], 0))
+                if len(t) > 2: mn, mq = max((mn, mq), mk.get(t[0] + ' ' + t[-1], (0, None)), key=lambda x: x[0])
         if mn: matched['maker'] += 1
         mf = min(1, math.log1p(mn) / math.log1p(120)) if mn else (0.35 if anon else 0.15)
         t0 = w.get('title') or ''
         titles = {norm(re.sub(r'\([^)]*\)', '', t0)), norm(t0)} | {norm(x) for x in re.findall(r'\(([^)]*)\)', t0)}
         titles |= {norm(x) for x in (w.get('aliases') or []) if isinstance(x, str)}
-        wn, wiki = 0, None
+        wn, wiki, wq = 0, None, None
         for c in [c for t in titles if len(t) > 2 for c in wk.get(t, [])]:
             cm = norm(c.get('maker') or '')
             ok = (not cm and anon and len(t0.split()) >= 3) or bool(cm and any(cm.split()[-1] in k.split() for k in keys))
-            if ok and c['n'] > wn: wn, wiki = c['n'], c.get('wiki')
+            if ok and c['n'] > wn: wn, wiki, wq = c['n'], c.get('wiki'), c['id']
         if wn: matched['work'] += 1
         wf = min(1, math.log1p(wn) / math.log1p(40)) if wn else 0
         cs = w.get('colourStrength') or [0] * 9
         pale = 1 if (len(cs) == 9 and cs[8] >= 55 and max(cs[:5]) < 15) else 0
         archival = 1 if w.get('mediumBlank') else 0
-        s = (0.30 * mf + 0.30 * wf + 0.10 * (w.get('grow') in CURATED or not w.get('grow')) + 0.12 * MOOD.get(w.get('emotionShort'), 0.5)
-             + 0.08 * bool((w.get('note') or '').strip()) + 0.10 * (w['id'] in foh) - 0.06 * archival - 0.06 * pale)
+        # extra signals (signals.py): attention now, image reach, the holder's own pick
+        mt = SG['makerTitle'].get(mq or '', '')
+        pvm = SG['pvTitle'].get(mt, 0) if mt else 0
+        pvw = SG['pvTitle'].get(wiki, 0) if wiki else 0
+        cf = commons_file(w.get('imageUrl')) or (SG['leadImage'].get(wiki or '') or None)
+        cuN = SG['cuFile'].get(cf, 0) if cf else 0
+        src_ = w.get('sourceUrl') or ''
+        hk = (('aic:' + re.search(r'artic\.edu/artworks/(\d+)', src_).group(1)) if 'artic.edu/artworks/' in src_ else
+              ('met:' + re.search(r'search/(\d+)', src_).group(1)) if 'metmuseum.org/art/collection/search/' in src_ else
+              ('cma:' + src_.rstrip('/').rsplit('/', 1)[1]) if 'clevelandart.org/art/' in src_ else '')
+        hl = 1 if SG['hl'].get(hk) else 0
+        mpv = min(1, math.log10(pvm + 1) / math.log10(2e6))
+        wpv = min(1, math.log10(pvw + 1) / math.log10(1e6))
+        cu = min(1, math.log1p(cuN) / math.log1p(200))
+        s = (0.18 * mf + 0.10 * mpv + 0.15 * wf + 0.12 * wpv + 0.08 * cu + 0.07 * hl
+             + 0.10 * (w.get('grow') in CURATED or not w.get('grow')) + 0.12 * MOOD.get(w.get('emotionShort'), 0.5)
+             + 0.06 * bool((w.get('note') or '').strip()) + 0.10 * (w['id'] in foh) - 0.06 * archival - 0.06 * pale)
+        sigs[w['id']] = (pvm, pvw, cuN, hl)
         out[w['id']] = (max(0, min(100, round(s * 100))), wn, wiki)
+        match[w['id']] = {'mq': mq, 'wq': wq, 'wiki': wiki}
     print('makers matched', matched['maker'], 'works matched', matched['work'], 'of', len(out))
     vals = sorted(v[0] for v in out.values())
     print('quartiles', [vals[int(len(vals) * q)] for q in (0.1, 0.25, 0.5, 0.75, 0.9, 0.99)])
+    json.dump(match, open(os.path.join(HERE, 'match.json'), 'w'))
     if apply:
         for w in works:
             if w['id'] in out:
@@ -100,7 +127,7 @@ def main(apply):
                 if out[w['id']][2]: w['wikiWork'] = out[w['id']][2]
                 else: w.pop('wikiWork', None)
         open(os.path.join(ROOT, 'data', 'works.js'), 'w', encoding='utf-8').write(src[:a0] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + src[a1:])
-    return works, out
+    return works, out, sigs
 
 
 if __name__ == '__main__':
