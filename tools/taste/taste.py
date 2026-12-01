@@ -15,6 +15,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
+# Work matches checked by hand and found to be another painting (1 Dec 2026)
+BAD_WORK = {'VAULT-11082',  # Munich Engelsturz matched to The Fall of the Damned
+            'VAULT-5211'}   # Washington Mystic Marriage matched to the Detroit version
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
     s = re.sub(r"[’'`]", '', s)
@@ -93,6 +97,7 @@ def main(apply):
             cm = norm(c.get('maker') or '')
             ok = (not cm and anon and len(t0.split()) >= 3) or bool(cm and any(cm.split()[-1] in k.split() for k in keys))
             if ok and c['n'] > wn: wn, wiki, wq = c['n'], c.get('wiki'), c['id']
+        if w['id'] in BAD_WORK: wn, wiki, wq = 0, None, None
         if wn: matched['work'] += 1
         wf = min(1, math.log1p(wn) / math.log1p(40)) if wn else 0
         cs = w.get('colourStrength') or [0] * 9
