@@ -46,11 +46,11 @@ def main(wd, apply):
     for i, n in ok.items():
         w = by[i]
         w['note'] = n['note'].strip(); w['noteRev'] = 4
-        src = n.get('src') or ''
+        nsrc = n.get('src') or ''
         su = (w.get('sourceUrl') or '').replace('http://', 'https://')
         dom = lambda u: re.sub(r'^https?://(www\.)?', '', u).split('/')[0]
-        if src and su and dom(src) == dom(su) and 'wikipedia' not in src: src = su   # museum text: always the work's own record
-        w['noteSource'] = src or 'https://en.wikipedia.org/wiki/' + w['wikiWork'].replace(' ', '_')
+        if nsrc and su and dom(nsrc) == dom(su) and 'wikipedia' not in nsrc: nsrc = su   # museum text: always the work's own record
+        w['noteSource'] = nsrc or 'https://en.wikipedia.org/wiki/' + w['wikiWork'].replace(' ', '_')
         w.pop('labelOnly', None)
     k = 1
     while os.path.exists(os.path.join(ROOT, 'data', f'wave{WAVE}-notes-{k}.json')): k += 1
