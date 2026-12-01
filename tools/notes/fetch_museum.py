@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Notes wave 3, second source (30 Nov 2026): the holder's own curatorial text for label-only artworks.
 
-Chicago (api.artic.edu `description`) and Cleveland (openaccess API `description`, `did_you_know`).
+Chicago (api.artic.edu `description`), Minneapolis (search.artsmia.org `text`, wave 4) and Cleveland (openaccess API `description`, `did_you_know`).
 Writes <workdir>/src/<id>.m.txt and <workdir>/sheet2.txt (header line carries the source URL).
 Usage: python3 tools/notes/fetch_museum.py <workdir> <n>
 """
@@ -25,7 +25,7 @@ def main(wd, n):
     src = open(os.path.join(ROOT, 'data', 'works.js'), encoding='utf-8').read()
     works = json.loads(src[src.index('['):src.rindex(']') + 1])
     cand = [w for w in works if w.get('itemType') != 'literature' and not (w.get('note') or '').strip()
-            and re.search(r'artic\.edu/artworks/\d+|clevelandart\.org/art/', w.get('sourceUrl') or '')]
+            and re.search(r'artic\.edu/artworks/\d+|clevelandart\.org/art/|artsmia\.org/art/\d+', w.get('sourceUrl') or '')]
     cand.sort(key=lambda w: -(w.get('taste') or 0))
     sheet, kept = [], 0
     for w in cand[:n]:
@@ -34,7 +34,10 @@ def main(wd, n):
         m = re.search(r'artic\.edu/artworks/(\d+)', su)
         try:
             if not os.path.exists(p):
-                if m:
+                mm = re.search(r'artsmia\.org/art/(\d+)', su)
+                if mm:
+                    txt = clean(get(f'https://search.artsmia.org/id/{mm.group(1)}').get('text'))
+                elif m:
                     d = get(f'https://api.artic.edu/api/v1/artworks/{m.group(1)}?fields=id,description,short_description')['data']
                     txt = clean(d.get('description')) or clean(d.get('short_description'))
                 else:
