@@ -96,7 +96,7 @@ def main():
         if m and not NO_MAKER.match(m):
             by_maker.setdefault((m, w.get('itemType') == 'literature'), []).append(w)
     for v in by_maker.values():
-        v.sort(key=lambda o: -float(o.get('fame') or o.get('iconicScore') or 0))
+        v.sort(key=lambda o: -float(o.get('fame') or o.get('taste') or o.get('iconicScore') or 0))
 
     out = os.path.join(ROOT, 'w')
     os.makedirs(out, exist_ok=True)
@@ -217,7 +217,10 @@ footer a{{margin-left:10px}}
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
-            'seeText', 'colorFamilyOld', 'paletteOld'}  # seeText ships separately in data/see.json, loaded after the wall
+            'seeText', 'colorFamilyOld', 'paletteOld', 'wikiWork'}  # seeText ships separately in data/see.json, loaded after the wall
+    DETAIL = ('note', 'searchTags', 'slug', 'sourceUrl', 'dimensions', 'highResUrl', 'colourStrength', 'rights', 'photoCredit',
+              'translator', 'originalScript', 'scriptName', 'auditNote', 'olderSourceUrl', 'olderTranslator', 'hookOld')
+    detail = {}
     slim = []
     texts = {}   # full texts ship in data/texts.json, loaded just after the wall appears (speed pass, 21 Nov 2026)
     for w in works:
@@ -234,9 +237,20 @@ footer a{{margin-left:10px}}
             for k, v in derived.items():
                 if k in r and v is not None and r[k] == v:
                     del r[k]
+        # Fields only the open work, search or the colour names read go to data/detail.json, fetched right after
+        # the wall is up (split load, 30 Nov 2026). The wall keeps the first two palette colours.
+        d = {k: r.pop(k) for k in DETAIL if k in r}
+        pal = r.get('palette')
+        if isinstance(pal, list) and len(pal) > 2:
+            d['palette'] = pal; r['palette'] = pal[:2]
+        if d: detail[r['id']] = d
         slim.append(r)
     site_js = 'window.SEED_WORKS=' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + ';\n'
     texts_json = json.dumps(texts, ensure_ascii=False, separators=(',', ':'))
+    detail_json = json.dumps(detail, ensure_ascii=False, separators=(',', ':'))
+    DET = os.path.join(ROOT, 'data', 'detail.json')
+    if not os.path.exists(DET) or open(DET, encoding='utf-8').read() != detail_json:
+        open(DET, 'w', encoding='utf-8').write(detail_json)
     TEXTS = os.path.join(ROOT, 'data', 'texts.json')
     if not os.path.exists(TEXTS) or open(TEXTS, encoding='utf-8').read() != texts_json:
         open(TEXTS, 'w', encoding='utf-8').write(texts_json)
@@ -248,7 +262,7 @@ footer a{{margin-left:10px}}
     # data/placards.json is fetched with the same stamp, so a change to it changes the stamp too
     PLAC = os.path.join(ROOT, 'data', 'placards.json')
     plac = open(PLAC, encoding='utf-8').read() if os.path.exists(PLAC) else ''
-    ver = hashlib.sha1((site_js + texts_json + plac).encode('utf-8')).hexdigest()[:10]
+    ver = hashlib.sha1((site_js + texts_json + detail_json + plac).encode('utf-8')).hexdigest()[:10]
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
     ih2 = re.sub(r'<script src="data/(?:works|site)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/site.js?v={ver}"></script>', ih)

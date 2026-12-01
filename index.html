@@ -4908,7 +4908,7 @@
 
 
 
-  <script src="data/site.js?v=c089188f84"></script>
+  <script src="data/site.js?v=284111544e"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -4996,9 +4996,9 @@
         out.push(pile.splice(k, 1)[0]);
       }
       const front = new Set(out.map(w => w.id));
-      // Everything after the hand-picked front is shuffled too, weighted toward the well-known (iconicScore for art,
-      // fame for writing), no maker twice in any run of five, and about one line of writing in every five tiles.
-      const weight = w => w.itemType === 'literature' ? 0.5 + (w.fame || 0) / 50 : 1 + Math.max(0, ((w.iconicScore || 200) - 200) / 30);
+      // Everything after the hand-picked front is shuffled too, weighted toward Paul's taste (taste for art, from
+      // tools/taste/taste.py; fame for writing), no maker twice in any run of five, about one line of writing in five tiles.
+      const weight = w => w.itemType === 'literature' ? 0.5 + (w.fame || 0) / 50 : 0.3 + Math.pow((w.taste == null ? 40 : w.taste) / 25, 2);
       const keyed = SEED_WORKS.filter(w => !front.has(w.id)).map(w => [Math.pow(rnd() || 1e-9, 1 / weight(w)), w]);
       keyed.sort((a, b) => b[0] - a[0]);
       const art = keyed.filter(k => k[1].itemType !== 'literature').map(k => k[1]);
@@ -5033,6 +5033,28 @@
       return textsPromise;
     }
     (window.requestIdleCallback || ((f) => setTimeout(f, 1200)))(() => ensureTexts());
+
+    // Split load (30 Nov 2026): site.js carries what the wall and filters need; notes, search tags, links, sizes,
+    // credits and full palettes come in data/detail.json right after. Event artchive:detail when merged.
+    let DETAIL_READY = false, detailPromise = null;
+    function ensureDetail() {
+      if (detailPromise) return detailPromise;
+      const v = ((document.querySelector('script[src*="data/site.js"]') || {}).src || '').split('?')[1] || '';
+      detailPromise = fetch('data/detail.json?' + v).then(r => r.json()).then(j => {
+        for (const w of SEED_WORKS) {
+          const d = j[w.id]; if (!d) continue;
+          if (d.searchTags && w.searchTags) d.searchTags = d.searchTags + ' ' + w.searchTags;   // see.json may have landed first
+          Object.assign(w, d);
+          if (w.itemType === 'literature' && !w.highResUrl) w.highResUrl = w.sourceUrl || '';
+          w._searchIdx = null;
+        }
+        DETAIL_READY = true;
+        document.dispatchEvent(new Event('artchive:detail'));
+      }).catch(() => { detailPromise = null; setTimeout(ensureDetail, 3000); });
+      return detailPromise;
+    }
+    setTimeout(ensureDetail, /#w\/|[?&]q=/.test(location.href) ? 0 : 400);
+    document.addEventListener('artchive:detail', () => { if ((state.query || '').trim()) filterWorks(false); });
 
     function matchCanonicalVerse(subjectShort, emotionShort, macroRegion, seedIndex) {
       const exactMatches = LIT_CANON.filter(l => l.subjectShort === subjectShort && l.emotionShort === emotionShort);
@@ -12559,7 +12581,7 @@
       if (!(state.query || '').trim() || state.onlySaved || sharedBoard) return out;
       const p = placardFor(state.query); if (!p || (show === 'writing' && !p.p) || (show === 'art' && p.p)) return out;
       const mine = WORKS.filter(w => w.artist === p.a && (w.itemType === 'literature') === !!p.p && !w._broken && window.pvPass(w))
-        .sort((a, b) => ((b.iconicScore || b.fame || 0) - (a.iconicScore || a.fame || 0))).slice(0, 12);
+        .sort((a, b) => ((b.taste ?? b.fame ?? 0) - (a.taste ?? a.fame ?? 0))).slice(0, 12);
       if (!mine.length) return out;
       const lead = new Set(mine);
       return mine.concat(out.filter(w => !lead.has(w)));
@@ -12717,6 +12739,11 @@
   if (typeof openLightbox === 'function') {
     const origOpenLb = openLightbox;
     openLightbox = function (index) { const r = origOpenLb(index); placeCredit(state.currentList[index]); showLike(state.currentList[index]); return r; };
+    // A work opened before data/detail.json arrived is drawn again with its note, links and credit.
+    document.addEventListener('artchive:detail', () => {
+      if (document.querySelector('.lightbox.open') && state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex]) openLightbox(state.activeWorkIndex);
+      if (sel.tone && sel.tone.size) refresh();
+    });
   }
 
   // Search by meaning. Word matches still come first (names, titles, quotes); works that match the
@@ -12857,7 +12884,10 @@
         const have = new Set(keep.map(x => x[0].id));
         keep = keep.concat(scored.filter(x => !have.has(x[0].id) && x[2] >= 0.06).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2])).slice(0, 40 - keep.length));
       }
-      const items = keep.sort((a, b) => (b[1] + b[2]) - (a[1] + a[2])).slice(0, 400).map(x => x[0]);
+      // Among close matches the stronger work goes first (taste, 30 Nov 2026): a nudge on order, never on what is found.
+      const tk = window.pvTasteK == null ? 0.04 : window.pvTasteK;
+      const tb = x => x[0].itemType === 'literature' ? tk * (x[0].fame || 40) / 100 : tk * (x[0].taste == null ? 40 : x[0].taste) / 100;
+      const items = keep.sort((a, b) => (b[1] + b[2] + tb(b)) - (a[1] + a[2] + tb(a))).slice(0, 400).map(x => x[0]);
       // Typos and odd names: if none of the words occur anywhere, the old search's typo matching leads,
       // and the meaning results follow it so there is always something to choose from.
       if (r.items.length && !r.relaxed && !scored.some(x => x[2] > 0)) {
