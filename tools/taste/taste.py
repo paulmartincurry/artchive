@@ -69,6 +69,8 @@ def main(apply):
         for n in [w['name']] + w['aka']:
             k = norm(n)
             if len(k) > 2: wk.setdefault(k, []).append(w)
+    inv_path = os.path.join(HERE, 'inv_match.json')
+    INV = json.load(open(inv_path)) if os.path.exists(inv_path) else {}
     sig_path = os.path.join(HERE, 'signals.json')
     SG = json.load(open(sig_path)) if os.path.exists(sig_path) else {}
     for k in ('makerTitle', 'pvTitle', 'cuFile', 'leadImage', 'hl'): SG.setdefault(k, {})
@@ -97,6 +99,8 @@ def main(apply):
             cm = norm(c.get('maker') or '')
             ok = (not cm and anon and len(t0.split()) >= 3) or bool(cm and any(cm.split()[-1] in k.split() for k in keys))
             if ok and c['n'] > wn: wn, wiki, wq = c['n'], c.get('wiki'), c['id']
+        iv = INV.get(w['id'])   # Wikidata item matched by the holder's inventory number (1 Dec 2026)
+        if iv and iv['n'] > wn: wn, wiki, wq = iv['n'], iv.get('wiki'), iv['wq']
         if w['id'] in BAD_WORK: wn, wiki, wq = 0, None, None
         if wn: matched['work'] += 1
         wf = min(1, math.log1p(wn) / math.log1p(40)) if wn else 0
