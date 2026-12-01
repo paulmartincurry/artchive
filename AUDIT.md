@@ -1857,3 +1857,7 @@ Chicago: 17 changed (Attributed to Ercole de' Roberti, Ugolino di Nerio, Hans Ma
 - Getty producer descriptions read for all 707 Getty works: 53 labels now carry the holder's qualifier (Workshop of, Follower of, Copy after, After, Circle of, Attributed to, "and workshop", "or workshop"), `artistWas` kept, the description quoted in auditNote. The new note for VAULT-6757 was reworded to "the painter" (circle of Gallego). VAULT-6622 is attributed to van Blommendael by the Getty, though its own description text still discusses Ter Brugghen: left as the attribution, no note written.
 - Broken images found by the Chrome sweep: seven IIIF works asked for 1,200 px from files smaller than that (the server refuses upscaling); now `/max/`.
 - Search aliases: 54 English names for German-titled works (Four Apostles, The Poor Poet, The Embrace, The Evil Mothers and others). Lexicon: euphoria narrowed, a stray "single figure" removed from loneliness, madness and insanity added.
+- Chrome image sweep finished: all 12,496 artworks loaded in Paul's browser, 17 failures, the seven real ones fixed (above), the rest host hiccups that loaded on retry.
+- Search test, fifth fresh set: 40/40 known items in the top five, open-query precision 0.951, no search under 40 results.
+- site.js is now column-major (1.08 MB gzipped, from 1.47); decoded array identical to the old one.
+- Paris Musées: token refused from Chrome as well as the sandbox. Not a block we route around; waits on Paul.

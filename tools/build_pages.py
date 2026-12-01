@@ -245,7 +245,16 @@ footer a{{margin-left:10px}}
             d['palette'] = pal; r['palette'] = pal[:2]
         if d: detail[r['id']] = d
         slim.append(r)
-    site_js = 'window.SEED_WORKS=' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    # Column-major (30 Nov 2026): one array per field, rebuilt into objects by a few lines of JS on load.
+    # About a quarter smaller gzipped than an array of objects; a missing field is null in its column and skipped.
+    keys = []
+    for r in slim:
+        for k in r:
+            if k not in keys: keys.append(k)
+    cols = {k: [r.get(k) for r in slim] for k in keys}
+    site_js = ('window.SEED_WORKS=(function(c){var ks=Object.keys(c),n=c[ks[0]].length,o=new Array(n);'
+               'for(var i=0;i<n;i++){var w={};for(var j=0;j<ks.length;j++){var v=c[ks[j]][i];if(v!==null)w[ks[j]]=v;}o[i]=w;}return o;})('
+               + json.dumps(cols, ensure_ascii=False, separators=(',', ':')) + ');\n')
     texts_json = json.dumps(texts, ensure_ascii=False, separators=(',', ':'))
     detail_json = json.dumps(detail, ensure_ascii=False, separators=(',', ':'))
     DET = os.path.join(ROOT, 'data', 'detail.json')
