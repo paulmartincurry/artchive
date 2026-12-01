@@ -25,7 +25,7 @@ def main(wd, apply):
     for i, n in notes.items():
         w = by.get(i)
         if not w: bad.append((i, 'no such work')); continue
-        if (w.get('note') or '').strip(): bad.append((i, 'already has a note')); continue
+        if (w.get('note') or '').strip() and not os.environ.get('REPLACE'): bad.append((i, 'already has a note')); continue  # REPLACE=1 rewrites an earlier note on purpose
         text = squash(' '.join(open(f, encoding='utf-8').read() for f in (os.path.join(wd, 'src', i + x) for x in ('.txt', '.m.txt', '.prov.txt', '.ins.txt')) if os.path.exists(f)))
         if not n.get('ev'): bad.append((i, 'no evidence')); continue
         # an evidence line copied from a shortened view of the fact sheet: take the whole sentence it begins
