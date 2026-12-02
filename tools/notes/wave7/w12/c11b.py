@@ -1,0 +1,5 @@
+from pc import P
+P('c11b',{
+'VAULT-4030':("The inscription says the quilt was presented to the Reverend Warvel by the class at Low Chapel, and each maker signed it in ink. Warvel had it in Hamilton, Ohio, about 1868; Emma Hodge of Chicago showed it in 1915 and gave it to the Art Institute in 1919.",["\"Presented to the Rev. G. C. Warvel / by / The Class at Low Chapel / Miami A.C.U.B.Ch.-\"","Individual signatures in sepia ink","Rev. G.C. Warvel (1826-1903), Hamilton, Ohio, about 1868","Emma B. Hodge (1860-1928; born Emma Blanxius), Chicago, by 1915","given to the Art Institute of Chicago, 1919."]),
+'VAULT-4035':("The inscription on the left gives the maker's maiden name, Miller, with the number 45. The quilt stayed in her family until 1959, when C. W. Henkel of Chicago gave it to the Art Institute.",["Inscription (left side): A. M. Miller, 45","The artist, Annie Maria Henkel (1827-1911; born Annie Maria Miller","with C. W. Henkel (1901-1982), Chicago","given to the Art Institute of Chicago, 1959."]),
+})
