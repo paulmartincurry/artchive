@@ -7,3 +7,4 @@ notes: for each label-only NGA work write src/<VAULT-id>.m.txt with those
 sections, then list by taste, skipping ids in w8/done.json. Batches g1, g2
 are done (VAULT-3397 .. VAULT-6153 in taste order); carry on from
 VAULT-6268. pc.py's P() matches evidence across whitespace changes.
+Progress: g1–g11 done (143–153); continue list.txt after VAULT-5462 (next: VAULT-5605).
