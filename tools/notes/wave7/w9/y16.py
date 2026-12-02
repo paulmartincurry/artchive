@@ -1,0 +1,27 @@
+from put import put,skip
+put('y16',{
+'VAULT-11921':("Uhde painted this around the time, about 1890, that he became a professor at the Munich Academy.",["In about 1890, Uhde became a professor at the Academy of Fine Arts in Munich."]),
+'VAULT-12024':("Waldmüller painted this in 1863; by then the Vienna art world had taken him back, and he was knighted two years later.",["By 1863 he had been accepted back into the art circles of Vienna, and was knighted in 1865."]),
+'VAULT-3678':("The photograph comes from Street Life in London, the monthly magazine Thomson produced in 1876–77.",["Together they collaborated in producing the monthly magazine, Street Life in London, from 1876 to 1877."]),
+'VAULT-4239':("Ribot made this etching in 1878, the year he received the Légion d'honneur.",["In 1878 Ribot received the Légion d'honneur."]),
+'VAULT-4779':("Ring painted this in 1895, the year he came back from Italy; from his brother's death in 1886 until then, death had filled his thoughts and his landscapes.",["After the death of the brother in 1886 and until the return from Italy in 1895 Ring was very preoccupied with death and that left traces in his world of motifs as well in the landscape paint"]),
+'VAULT-5702':("Wilkie painted this in 1841, the year he died at sea off Gibraltar on the voyage back to Britain, after falling ill at Malta.",["(18 November 1785 – 1 June 1841)","On his return voyage he suffered from an attack of illness at Malta, and remained ill for the remainder of the journey to Gibraltar, eventually dying at sea off Gibraltar"]),
+'VAULT-6102':("Harnett painted this in 1886, the last of six years he spent in Europe, most of them in Munich.",["Harnett spent the years 1880–1886 in Europe, staying in Munich from 1881 until early 1885."]),
+'VAULT-9066':("Halonen painted this in 1896, the year he went to Florence, Siena, Rome and Naples to study early Renaissance art.",["In 1896, he travelled to Florence, Siena, Rome and Naples to study early Renaissance art."]),
+'VAULT-9290':("Byam Shaw's Boer War picture, painted in 1901, is in the Birmingham Museum and Art Gallery.",["The Boer War (1901, City of Birmingham Museum and Art Gallery)."]),
+'VAULT-9575':("Kreuger painted this in 1896, the year he moved to Stockholm; he spent his summers on Öland painting cows and horses.",["In 1896, he moved to Stockholm, but visited Öland in the summers, where he painted cows and horses."]),
+'VAULT-9952':("Schiele drew Marga Boerner in 1917, after he was transferred that January to a military supply depot in Vienna with no particular duties.",["In January 1917, he was transferred to a military supply depot in Vienna and given no particular responsibilities."]),
+'VAULT-10457':("Krzyżanowski painted this in 1906, the year he married the painter Michalina, then a student at the academy.",["In 1906, Krzyżanowski married the artist Michalina Krzyżanowska (née Piotruszewski), a student at the academy."]),
+'VAULT-10535':("Stabrowski painted Taormina in 1922, the year he co-founded the artists' group Sursum Corda.",["In 1922, he co-founded the artist group Sursum Corda."]),
+'VAULT-10558':("Ciągliński painted this market on his journey to Turkestan in 1912, the year he was made a Court Counsellor.",["In 1912, he was honored with the title of Court Counselor."]),
+'VAULT-10581':("Krzyżanowski painted this in 1914, the year he and his wife came back to Warsaw from London and Paris and, when war broke out, went to her relatives in Volhynia.",["In 1914, they returned to Warsaw but, following the outbreak of World War I, went to live with Michalina's relatives in Volhynia."]),
+'VAULT-10715':("Thoma made this study in 1880, the year of his second trip to Italy.",["A second trip to Italy followed in 1880."]),
+'VAULT-10827':("The trumpeters belong to Makart's designs for the 1879 pageant for the imperial silver wedding.",["In 1879, Makart designed a pageant organised to celebrate the Imperial couple's silver wedding anniversary"]),
+'VAULT-10994':("Mucha drew this poster in 1912, the year he began The Slav Epic, twenty huge canvases he worked on until 1926.",["He created the twenty canvases between 1912 and 1926."]),
+'VAULT-11221':("Capet painted this in 1808, by which year she was regarded as a history painter in her own right.",["by 1808 she was regarded as a history painter in her own right"]),
+'VAULT-11581':("Schrimpf painted this in 1929, the year he showed again with the November Group.",["He participated with the November Group and was included in their exhibitions of 1919, 1920, 1924 and 1929."]),
+'VAULT-12017':("Gerstl painted this in 1906, by which time he had his own studio.",["by 1906, Gerstl had acquired his own studio"]),
+'VAULT-12052':("Amerling painted his grandfather in 1828, after two years in London studying Thomas Lawrence; from then on he worked for the Austrian court and the aristocracy.",["He spent 1827 and 1828 in London, where he was influenced by the portrait painter Thomas Lawrence.","after 1828 he worked for the Austrian court, the aristocracy and middle cl"]),
+'VAULT-4821':("Constantin Hansen painted Blunck in 1837, the year of his group portrait of Danish artists there.",["A Group of Danish Artists in Rome (1837)"]),
+})
+skip(['VAULT-11879','VAULT-4772','VAULT-5641','VAULT-9050','VAULT-9072','VAULT-9112','VAULT-9509','VAULT-9543','VAULT-10489','VAULT-10915','VAULT-10933','VAULT-4775','VAULT-4786'])
