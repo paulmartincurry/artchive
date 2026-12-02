@@ -1,0 +1,48 @@
+# Notes: the finish plan (1 Dec 2026)
+
+Paul: "make a plan to do as much as we can to get our notes as far along as they can be… I feel like we keep stopping." This file is the plan. Any session working on notes reads it first, works the queue in order, and adds a line to the log at the bottom.
+
+## Where it stands
+
+- 12,488 artworks; 7,549 carry a note; 4,939 are label only.
+- Every note follows rule 1 in CLAUDE.md: facts only, each one backed by an exact sentence from a fetched source, kept as evidence in `data/wave7-notes-<n>.json`, applied by `tools/notes/apply.py`.
+- Some works will stay label only. A work whose holder, Wikipedia and maker's article say nothing checkable about it gets the label alone. A realistic finish is about 8,700–9,000 of 12,488 with a note (70%); the rest is honest silence, not unfinished work.
+
+## Why we kept stopping, and the fix
+
+1. **The sandbox forgets.** The working folders (/home/claude/w8, w9, w10) vanished between sessions, so each session re-built its tools. Fix: they are now in the repo at `tools/notes/wave7/` (harvesters, `put.py`, `show.py`, `yl.py`, `hv.py`, `match.py`, the skip list `w8/done.json`, `lab2.json` with the maker-article hits). **Start of every session:** `cp -r tools/notes/wave7/w8 tools/notes/wave7/w9 tools/notes/wave7/w10 /home/claude/` (the scripts expect those paths), then rebuild caches with the harvesters as needed. **End of every session:** copy `done.json` and any new tool back into the repo and commit.
+2. **Each session ran out of room before the queue did.** Fix: fixed-size batches (about 25 notes), apply, then commit and push after every three or four batches, so a session that ends mid-way loses nothing. The log line says where to pick up.
+3. **Each new source was a new decision.** Fix: the queue below is the order, decided once. No check-in with Paul between stages; only the stop conditions below end a run.
+
+## The queue, in order
+
+Each stage: list candidates, write notes in batches, run `WAVE=7 python3 tools/notes/apply.py /home/claude/w10` (check), then `--apply`, then move the batch to `done/`. Skips go to `done.json` so nothing is read twice.
+
+| # | Stage | Works | Tool | Expected notes |
+|---|---|---|---|---|
+| 1 | **Polish and Slovak curator text** (Warsaw, Kraków, Web umenia). Translation is now allowed (Paul, 1 Dec): evidence keeps the Polish or Slovak sentence. | ~160 open texts | `show.py cyfrowe.mnw.art.pl` / `webumenia.sk` from the census in `w8/cen` | ~120 |
+| 2 | **Belvedere, the rest** (141 of 156 unread). Needs Paul's Chrome: a hidden-iframe loop on a sammlung.belvedere.at tab, kept in front (in a background tab it stalls). Filter in the page, dump only essay/provenance hits. | 141 | Chrome loop (see CLAUDE.md, wave 7 holders' pages) | ~60 |
+| 3 | **Karlsruhe** object pages (`kunsthalle-karlsruhe.de/kunstwerke/-//<id>/`), German text, translation allowed. Try from the sandbox first, then Chrome. | 140 | new harvester `skk.py` | 0–80 |
+| 4 | **Chicago and NGA beyond the description**: Chicago `provenance_text` and `exhibition_history` (api.artic.edu), NGA exhibition histories and old titles (Chrome). Only the facts that tell something: first shown, who owned it, a former title or attribution. | ~700 Chicago, ~740 NGA | `api.artic.edu` fields; Chrome for nga.gov | ~300 |
+| 5 | **MKG, Wellcome, LoC, Smithsonian records**: the holder's own description fields not yet read (MKG through Europeana in German). | ~300 | per-holder fetch | ~80 |
+| 6 | **The maker's year** (the fallback Paul approved): `yl.py` over `lab2.json` yHits, firm years only, best note first (object facts, then year plus label detail, then the bare year line). | 633 open hits | `w9/yl.py`, `put()` | ~450 |
+| 7 | **Wider maker-year pass**: works with a firm year that had no yHit because the maker's article was never fetched or the year sits in a range sentence. Fetch the missing makers' articles, re-run `match.py`. | unknown, maybe 1,000 | `w8/fetchmk.py`, `match.py` | ~300 |
+| 8 | **Close out**: every remaining label-only work gets a skip reason in `done.json` (no source / source has no fact / label disagrees). That list is the honest record of what stays label only. | rest | — | 0 |
+
+After each stage: `python3 tools/taste/taste.py --apply`, `python3 tools/build_pages.py`, the headless pass (`tools/round/t_full.py` against the local server on 8768, expect `errors []`), commit, push, a log line here, and the count in CLAUDE.md.
+
+## Rules that don't move
+
+- Facts from fetched text only; evidence must be an exact run of the source (`apply.py` refuses otherwise).
+- Read every note for words the evidence doesn't carry ("the collector", "his wife", "a companion piece") and cut them. Don't infer who a name is.
+- No praise words, no meaning, no mood; "died", not "passed away". Vary how notes are built.
+- Maker-year notes never say the event caused or appears in the work unless the source says so.
+- Never route around a holder's limits; pace requests.
+
+## Stop conditions
+
+Stop and tell Paul only if: a holder's text contradicts the label (log it, don't guess); a stage turns up a rights or provenance question under the standing calls; or the remaining material is all thin and the note would be filler.
+
+## Log
+
+- 1 Dec 2026: plan written; tools committed to `tools/notes/wave7/`. 7,549 of 12,488 with a note. Next: stage 1.
