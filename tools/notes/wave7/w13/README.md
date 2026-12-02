@@ -8,3 +8,4 @@ sections, then list by taste, skipping ids in w8/done.json. Batches g1, g2
 are done (VAULT-3397 .. VAULT-6153 in taste order); carry on from
 VAULT-6268. pc.py's P() matches evidence across whitespace changes.
 Progress: g1–g11 done (143–153); continue list.txt after VAULT-5462 (next: VAULT-5605).
+Progress: g12–g21 done (154–163). Remaining entries are in keep_tail.txt (sandbox) after VAULT-6079; thin woodcut/Garbisch entries were skipped in bulk (sk_tail.json).
