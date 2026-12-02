@@ -47,3 +47,4 @@ Stop and tell Paul only if: a holder's text contradicts the label (log it, don't
 
 - 1 Dec 2026: plan written; tools committed to `tools/notes/wave7/`. 7,549 of 12,488 with a note.
 - 1 Dec 2026, evening: stage 1 turned out empty (the Polish and Slovak texts were already used in wave 5). Did the leftover English holder texts instead (`w10/rest.py`: the census texts not yet noted or skipped, almost all Walters): 101 notes, batches 105–111. The Rijksmuseum census texts (wrong objects) and LoC boilerplate went to the skip list. 7,650 with a note. Next: stage 2 (Belvedere, Chrome), then stage 6.
+- 1 Dec 2026, night: stage 6 under way (maker's year, batches y6–y12, 112–118). Belvedere loop running in Chrome. 7808 with a note.
