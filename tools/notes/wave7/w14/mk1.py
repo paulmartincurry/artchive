@@ -1,0 +1,48 @@
+from pc import P,skip
+P('mk1',{
+'VAULT-10942':("The museum bought it from Tiffany at the Paris World's Fair of 1900.",["Erworben vom Künstler auf der Pariser Weltausstellung 1900 (Creditline)"]),
+'VAULT-10928':("Gallé's cased glass grew out of his study of East Asian glassmaking. He had trained as a botanist and took most of his decoration from plants; he also made a name for himself as a furniture designer.",
+ ["Das Studium der ostasiatischen Glaskunst inspirierte den französischen Künstler Emile Gallé zu der Herstellung von Überfanggläsern","Als Dekor wählte der studierte Botaniker überwiegend Motive aus der Pflanzenwelt","Gallé, der sich auch als Gestalter exquisiter Möbel einen Namen machte"]),
+'VAULT-10934':("Pietro Krohn of Copenhagen gave it to the museum.",["Geschenk von Pietro Krohn, Kopenhagen (Creditline)"]),
+'VAULT-10953':("Grasset made the design, and René Wiener, who ran his family's bookshop in Nancy and worked as a binder, carried it out in coloured morocco inlays. The museum bought the binding from Wiener at the Paris World's Fair of 1900.",
+ ["Vom vielseitigen Eugène Grasset stammt die Entwurfszeichnung für diesen einmaligen Bucheinband.","René Wiener führte im französischen Nancy die Buchhandlung seiner Familie weiter und erwarb sich als Buchbinder großes Ansehen. Mit seiner Umsetzung von Grassets Entwurf mit farbenfrohen Maroquin-Lederintarsien","Erworben auf der Weltausstellung in Paris 1900 von René Wiener (Creditline)"]),
+'VAULT-10927':("The museum bought it at the Paris World's Fair of 1900 from Siegfried Bing's gallery, L'Art Nouveau.",["Erworben von S. Bing, Galerie \"L'Art Nouveau\", auf der Weltausstellung 1900 in Paris (Creditline)"]),
+'VAULT-10921':("It was bought from S. Bing's Galerie L'Art Nouveau at the 1900 World's Fair in Paris.",["Erworben von S. Bing, Galerie \"L'Art Nouveau\", auf der Weltausstellung 1900 in Paris (Creditline)"]),
+'VAULT-10931':("It was bought for the museum in Paris in 1900, at the World's Fair, from Bing's gallery L'Art Nouveau.",["Erworben von S. Bing, Galerie \"L'Art Nouveau\", auf der Weltausstellung 1900 in Paris (Creditline)"]),
+'VAULT-10939':("The house in the background is the Landhaus Kameke near Berlin, built by Andreas Schlüter in 1712. Pesne was painter to the Prussian court, and Charles Vigne ran a tapestry workshop in a wing of the Royal Stables in Berlin. The border is made of garlands of flowers and fruit with birds.",
+ ["Im Hintergrund des im französischen Stil angelegten Parks steht das von dem Architekten Andreas Schlüter 1712 erbaute barocke Landhaus Kameke bei Berlin.","Antoine Pesne war Maler am preußischen Hof, Charles Vigne betrieb eine Manufaktur für Bildteppiche im Seitenflügel des Königlichen Marstalls in Berlin.","Blumen- und Fruchtgebinde mit Vögeln und Eckvasen bilden die Bordüre."]),
+'VAULT-10957':("It came to the museum with the Juhl collection.",["Sammlung Juhl (Creditline)"]),
+'VAULT-10965':("The museum bought it from Lalique at the Paris World's Fair of 1900.",["Erworben vom Künstler auf der Weltausstellung 1900 in Paris (Creditline)"]),
+'VAULT-10926':("The museum bought this vase from Massier at the World's Fair of 1900.",["Erworben vom Künstler auf der Weltausstellung 1900 (Creditline)"]),
+'VAULT-10919':("The base plate and interchangeable discs map the night sky for different latitudes, and the pierced disc shows the zodiac and the stars. Astrolabes stayed in use in the Islamic world into the 19th century.",
+ ["Die Grundplatte und auswechselbaren Scheiben bilden den Sternenhimmel je nach geografischer Breite des Standorts ab. Die kunstvoll durchbrochene Scheibe zeigt den Tierkreis und die Sterne.","Das Astrolabium hat in den islamischen Ländern bis in das 19. Jahrhundert große Bedeutung."]),
+'VAULT-10966':("In the Middle Ages the hanging from Lüne Abbey was shown only at Easter. A pelican, an eagle, a phoenix and a lion fill its corners.",
+ ["Nur zu diesem besonderen Anlass wird im Mittelalter der Wandteppich aus Kloster Lüne gezeigt.","Pelikan, Adler, Phönix und Löwe in den Ecken des Teppichs"]),
+'VAULT-10910':("Angelic figures spread a veil of stars across the night sky. The lower border carries a line in Hebrew: \"On the third day God created the stars of heaven.\"",
+ ["flächig entfalten engelsgleiche Wesen einen Sternenschleier über dem Nachthimmel. Auf der unteren Bordüre steht in hebräischer Schrift: »Am dritten Tag schuf Gott die Gestirne des Himmels.«"]),
+'VAULT-10918':("An astrolabe can tell the time and find direction from the stars, without a compass. Margarethe Gaiser of Hamburg gave this one to the museum.",
+ ["Ein Astrolabium kann Zeit und Himmelsrichtung ohne Kompass mit den Sternen bestimmen.","Geschenk von Margarethe Gaiser, Hamburg (Creditline)"]),
+'VAULT-10943':("The dish comes from the court service of Isabella d'Este, Marchioness of Mantua; the arms of the Gonzaga and Este families sit at its centre. The Gathering of Manna painted on it follows Raphael's fresco in the Vatican Loggia. Alfred Beit of London gave it to the museum.",
+ ["die in leuchtenden Farben erstrahlende Prunkschüssel aus dem berühmten Hofservice der Markgräfin von Mantua Isabella d’Este (1474-1539). Das Allianzwappen der Familien Gonzaga und Este im Zentrum","Die malerische Darstellung der Mannalese des Alten Testaments folgt Raffaels (1483-1520) berühmtem Fresko in den Loggien des Vatikan in Rom.","Geschenk von Alfred Beit, London (Creditline)"]),
+'VAULT-10980':("The helmet was worn by a daimyō, a feudal lord. In Shinto the deer is a sacred animal, and the deer was meant to protect the wearer.",
+ ["Dieser Helm wird von einem Lehnsfürst (daimyō) getragen. Der Hirsch gilt im Schintoismus als heiliges Tier und soll den Helmträger beschützen."]),
+'VAULT-10914':("Kähler made it for the Hamburg flower exhibition of 1897, probably as the model for a small series, and gave it to the museum that year.",
+ ["Entstanden zur Blumenausstellung in Hamburg 1897, wahrscheinlich als Modell einer Kleinserie.","Geschenkt 1897 vom Künstler (Creditline)"]),
+'VAULT-10925':("Around 1900 Georg Hulbe ran a leather workshop in Hamburg with some 200 employees, with commissions for the Hamburg City Hall and the Reichstag in Berlin. The screen combines relief cutting, inlay and punched work, and he won a gold medal for this craft at the Paris World's Fair of 1900.",
+ ["Um die Jahrhundertwende führte er eine große Werkstatt mit immerhin 200 Mitarbeitern, mit deren Unterstützung er eine Reihe offizieller Aufträge ausführte, darunter für das Hamburger Rathaus sowie den Berliner Reichstag.","Der Paravent, der ebenso kunstvolle wie traditionsreiche Ledertechniken wie den Reliefschnitt, die Intarsie oder die Punzierung vereint","Auf der Pariser Weltausstellung von 1900 wurde er für diese Kunst mit einer Goldmedaille ausgezeichnet."]),
+'VAULT-10946':("Kaiser Wilhelm II came to Hamburg in October 1888 to set the keystone of the Brooksbrücke and open the free port. A \"Kaiser Island\" was planned on the Binnenalster for a celebration, and Thielen drew the tent for it, but the island was never built.",
+ ["Im Oktober 1888 besuchte Kaiser Wilhelm II. die Hansestadt, um den Schlussstein der Brooksbrücke zu setzen und damit den Hamburger Freihafen einzuweihen. Auf der Binnenalster sollte zu diesem Anlass eine \"Kaiser-Insel“ entstehen, auf der eine weitere Festveranstaltung geplant war. Die Insel gelangte allerdings nie zur Ausführung."]),
+'VAULT-10974':("The inside of the box is a board for trictrac, a French form of backgammon; the outside is a chessboard. On it Ottomans fight Native Americans.",
+ ["Die Innenseite des Spielkastens wurde für Trictrac verwendet, eine französische Variante des Backgammon-Spiels. Die Außenseite diente dem Schachspiel.","Hier kämpfen Osmanen gegen Indianer"]),
+'VAULT-10962':("The bowl belonged to a breakfast service and was used for rinsing the cup. Johann Gregorius Höroldt, director of the Meissen factory from 1720, developed its bright colours and new decorations. It came to the museum from the collection of Eduard L. Behrens in Hamburg.",
+ ["Die Schüssel stammt aus einem Frühstücksservice und wird zum Ausspülen der Tasse genutzt.","Feine Porzellanmalerei war eine Spezialität Johann Gregorius Höroldts, der von 1720 an als Manufakturdirektor in Meißen leuchtende Farben und neue Dekore entwickelte.","Sammlung Eduard L. Behrens, Hamburg (Creditline)"]),
+'VAULT-10971':("Fiedler made this writing cabinet in 1775 as the test piece that earned him the rank of master craftsman. The marquetry uses different woods, some of them dyed, and the fall front carries a laurel-crowned profile of Frederick II of Prussia.",
+ ["Mit diesem Schreibschrank schuf Johann Gottlieb Fiedler 1775 nicht nur sein Meisterstück zur Erlangung der Meisterwürde","Die Oberfläche des dreigeteilten Aufsatzmöbels ist mit Marketerien furniert, deren Farbigkeit durch verschiedene, zum Teil gefärbte Holzarten erreicht wird. Die Mitte der Schreibtischklappe ziert ein Lorbeerkranz-Medaillon mit dem Profil-Bildnis Friedrichs II. von Preußen (1712-1786)"]),
+'VAULT-10947':("The lacquer paintings show scenes from ancient mythology and chinoiserie. Only three of Christian Zell's instruments survive.",
+ ["Die Lackmalereien mit Darstellungen aus der antiken Mythologie sowie den damals beliebten Chinoiserien","Nur drei der wertvollen Instrumente Christian Zells sind heute noch erhalten."]),
+})
+skip(['VAULT-10959','VAULT-10991','VAULT-10917','VAULT-10908','VAULT-10937','VAULT-10913','VAULT-10944','VAULT-10941','VAULT-10909','VAULT-10950','VAULT-10954','VAULT-10961'])
+import json
+L=json.load(open('lab.json'))
+noD=[v for v,u,*_ in L if 'mkg' in u and '[dcDescription]' not in open(f'src/{v}.m.txt').read()]
+skip(noD)

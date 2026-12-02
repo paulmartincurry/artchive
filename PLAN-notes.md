@@ -58,3 +58,4 @@ Order: (1) finish NGA notes (tools/notes/wave7/w13); (2) MKG, Wellcome, LoC, Smi
 - 1 Dec 2026 (night): NGA batches g3–g11 (wave7-notes-145..153); list.txt done through VAULT-5462. Art with a note: 8,454.
 - 2 Dec 2026 (night): NGA batches g12–g21 (wave7-notes-154..163); list.txt read through VAULT-5491 area of keep_tail.txt. Art with a note: 8618.
 - 2 Dec 2026 (night): NGA finished: g22–g26 (wave7-notes-164..168). Every label-only NGA work with a usable provenance, inscription or exhibition record now has a note; thin donor-only and repeated woodcut chains skipped. Art with a note: 8688. Next: MKG, Wellcome, LoC, Smithsonian.
+- 2 Dec 2026 (night): step 2 done: Wellcome 28, MKG 24 (from German curator text), LoC 12, Smithsonian 31 (Freer provenance and labels, Cooper Hewitt marks) — wave7-notes-169..172, tools in tools/notes/wave7/w14. LoC and most SAAM records hold only catalogue lines and stay label only. Art with a note: 8783.
