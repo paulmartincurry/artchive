@@ -1,0 +1,9 @@
+NGA notes (stage 4, second half). Build the sources from NGA's open data
+(git clone https://github.com/NationalGalleryOfArt/opendata ~/src/nga):
+objects.csv (provenancetext, inscription) plus objects_text_entries.csv
+(exhibition_history, lifetime_exhibition, documentary_labels_inscriptions;
+skip bibliography). The build script is the first block in the session
+notes: for each label-only NGA work write src/<VAULT-id>.m.txt with those
+sections, then list by taste, skipping ids in w8/done.json. Batches g1, g2
+are done (VAULT-3397 .. VAULT-6153 in taste order); carry on from
+VAULT-6268. pc.py's P() matches evidence across whitespace changes.
