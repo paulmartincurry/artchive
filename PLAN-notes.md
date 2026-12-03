@@ -62,3 +62,22 @@ Order: (1) finish NGA notes (tools/notes/wave7/w13); (2) MKG, Wellcome, LoC, Smi
 - 2 Dec 2026 (night): step 3 (attribution scan): NGA labels already match objects.csv attribution (0 differences); Minneapolis and SMK records show only 'formerly attributed' or Maker unknown cases, no change needed. Step 4 (wider maker's year): 12 range-sentence notes (wave7-notes-173) and 385 age notes from the maker article's birth and death dates, firm single-year works only, attributed/after/workshop makers excluded (174; tools/notes/wave7/w9x/ag.py). Art with a note: 9180.
 - 2 Dec 2026 (night): step 5 done: vectors.mjs, hubs.mjs, make_pairs.py rebuilt (7,718 works with pairs); holdout set 6 (tools/round/t_hold6.py) 26/27 known items in the top five; image sweep: 3 IIIF size fixes, Commons answered 429 for 921 files (throttle, not checked). The first search of a headless visit can come back wrong if it runs before the meaning model loads (seen once, fine on repeat): worth a look. Step 6: close-out written here and in CLAUDE.md; stage 8 (skip reasons for the ~3,300 left) not done.
 - 2 Dec 2026 (morning): Yale gallery pages (39 notes) and Met pages through Chrome (113 notes), batches 175–179; looser print matching found nothing usable. Art with a note: 9,331 of 12,487. Met and Yale leftovers added to done.json. Stage 8 (skip reasons for the rest) still open.
+
+## Where the label-only works stand (2 Dec 2026)
+
+3,156 artworks have no note. Every route in this plan has been run on them; what is left is what the holders do not publish. By holder, with why:
+
+- **Art Institute of Chicago (455):** `description` used up; what is left has no description, and provenance and exhibition history are only owner and dealer names.
+- **National Gallery of Art (313):** open data read (provenance, inscriptions, exhibitions, Wikidata ids); left are bare dealer chains. Object pages answer the sandbox 403.
+- **Cleveland (245), Getty (153), Minneapolis (70), Walters (64), Barnes (18), Städel (38):** the holder's own text used up; the rest of their records carry none.
+- **Rijksmuseum (192):** its text in our census was unreliable (another object's record under many prints), so only English provenance that plainly fits was used. Re-pull from the Linked Art API per object if it is ever worth another look.
+- **RISD (169), Wien Museum (34), Ateneum (23):** object pages mostly empty.
+- **Newfields (121), Yale Art Gallery (75), Yale Center for British Art (59):** pages read; the rest give only a credit line or a donor chain.
+- **Slovak galleries (119), Warsaw (77), Kraków (33), Romania (25):** curator text, where there is any, was translated and used; the rest have none.
+- **Pinakothek (97), SMK (71), Belvedere (64), MKG (50), Karlsruhe (30), Lenbachhaus (18), Stockholm (36):** "About the work" or equivalent used where present; the rest are label only at the holder too.
+- **Taipei (63), ColBase (Tokyo 44, Kyoto 12):** descriptions used where present; many records are a title only.
+- **Library of Congress (72), Smithsonian American Art (36), Freer (39), Cooper Hewitt (16), Wellcome (34):** catalogue lines and marks only.
+- **No holder (45):** buildings, film stills, book plates; only the maker's-year route applies, and those were done.
+- **Rule left on purpose:** works dated "c." or by century get no maker's-year or age note, because the year is not firm.
+
+**When to look again:** a holder starts publishing curator text (Chicago and NGA are the big ones); a new Wikipedia article appears on a work (re-run the inventory-number match in `tools/taste/inv_match.json` once a year); or Paul loosens the firm-year rule. Otherwise these stay label only, as rule 1 says.
