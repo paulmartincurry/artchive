@@ -4372,6 +4372,41 @@
       #savedFilterBtn { padding: 0 6px !important; }
     }
   </style>
+  <style id="toolsStyles">
+    /* tools for using what you find (2 Dec 2026) */
+    .pv-keys { position: fixed; left: 20px; bottom: 20px; z-index: 500; width: 240px; padding: 14px 16px 10px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,.45); animation: pvFoldIn 200ms ease; }
+    .pv-keys[hidden] { display: none; }
+    .pv-keys-r { display: flex; gap: 12px; align-items: baseline; padding: 4px 0; font-size: 0.8rem; color: var(--text-muted); }
+    .pv-keys kbd { min-width: 44px; font: 500 0.72rem Inter, sans-serif; color: var(--text); letter-spacing: .08em; }
+    .pv-recent { position: fixed; z-index: 300; padding: 10px 14px 8px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,.45); animation: pvFoldIn 160ms ease; }
+    .pv-recent[hidden] { display: none; }
+    .pv-recent-q { display: block; width: 100%; background: none; border: 0; padding: 5px 0; color: var(--text-muted); font: inherit; font-size: 0.86rem; text-align: left; cursor: pointer; letter-spacing: 0; text-transform: none; }
+    .pv-recent-q:hover { color: var(--text); }
+    .pv-tcard.pv-up { top: auto; bottom: calc(100% + 10px); left: 0; right: auto; width: 250px; }
+    .pv-tc-row { display: flex; gap: 14px; margin: 0 0 10px; }
+    .pv-tc-t { background: none; border: 0; padding: 0 0 2px; color: var(--text-muted); font: inherit; font-size: 0.8rem; cursor: pointer; border-bottom: 1px solid transparent; letter-spacing: 0; text-transform: none; }
+    .pv-tc-t.on { color: var(--text); border-bottom-color: var(--accent); }
+    .pv-tc-prev { display: block; width: 100%; height: auto; margin: 0 0 8px; border: 1px solid var(--border); }
+    .pv-tc-act::after { content: '' !important; }
+    .pv-fromimg { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 0; font-size: 0.78rem; color: var(--text-muted); }
+    .pv-fromimg button { background: none; border: 0; border-bottom: 1px solid var(--border); padding: 0 0 1px; color: var(--text); font: inherit; cursor: pointer; letter-spacing: 0; text-transform: none; }
+    .pv-hexin { flex: 1 1 100%; margin-top: 6px; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--text); font: inherit; font-size: 0.78rem; padding: 4px 0; outline: none; }
+    .pv-hexin:focus { border-bottom-color: var(--text-muted); }
+    .pv-palrow { display: flex; gap: 0; margin: 10px 0 0; height: 14px; }
+    .pv-palrow i { flex: 1; }
+    .pv-detail-btn { display: none; position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 25; background: var(--bg-elevated, #151515); border: 1px solid var(--border); padding: 6px 14px; color: var(--text); font: 400 0.8rem Inter, sans-serif; letter-spacing: 0; text-transform: none; cursor: pointer; }
+    #lightboxStage:has(.pv-zoomed) .pv-detail-btn { display: block; }
+    .pv-palall { display: block; margin: 10px 0 0; background: none; border: 0; padding: 0; color: var(--text-muted); font: inherit; font-size: 0.8rem; cursor: pointer; letter-spacing: 0; text-transform: none; }
+    .pv-palall:hover { color: var(--text); }
+    body.pv-dropping::after { content: 'Drop a picture to find works in its colours'; position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.72); color: #eee; font: 400 1.1rem Inter, sans-serif; letter-spacing: .02em; pointer-events: none; }
+    .pv-dl { width: 270px; }
+    .pv-dl .pv-dl-n { color: var(--text-muted); opacity: .7; font-size: 0.74rem; }
+    .pv-wall { position: fixed; z-index: 400; overflow: hidden; cursor: grab; touch-action: none; }
+    .pv-wall-f { position: absolute; left: 0; top: 0; border: 1px solid rgba(255,255,255,.85); border-radius: 22px; box-shadow: 0 0 0 9999px rgba(0,0,0,.62); cursor: grab; }
+    .pv-wall-bar { position: fixed; z-index: 401; transform: translateX(-50%); display: flex; gap: 16px; align-items: center; padding: 8px 14px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); font-size: 0.8rem; color: var(--text-muted); max-width: 92vw; white-space: nowrap; }
+    .pv-wall-bar button { background: none; border: 0; padding: 0; color: var(--text); font: inherit; cursor: pointer; letter-spacing: 0; text-transform: none; }
+    .pv-wall-bar button[data-a="save"] { border-bottom: 1px solid var(--accent); }
+  </style>
 </head>
 <body>
   <div id="pvBoot" aria-hidden="true"><span>THE ARTCHIVE</span></div>
@@ -5511,7 +5546,7 @@
 
     if (Array.isArray(state.minedClips) && state.minedClips.length > 0) {
       WORKS = [...state.minedClips, ...WORKS];
-      state.currentList = [...WORKS];
+      state.currentList = WORKS.filter(w => !w.isDetail);
     }
 
     const galleryGrid = document.getElementById('galleryGrid');
@@ -5730,6 +5765,7 @@
       // Works whose picture failed to load are dropped after the search, not before it: the search's cut-off is set by its
       // best match, so taking a strong work out first changed how many others came back (23 Nov 2026).
       let basePool = WORKS.filter(w => {
+        if (w.isDetail && !state.onlySaved) return false;   // saved details show only in Saved
         if (state.onlySaved) {
           if (state.activeStack !== 'ALL') {
             const stackIds = state.stacks[state.activeStack] || [];
@@ -11653,7 +11689,23 @@
   function scoreShade() {
     shadeScore = new Map(); shadeTop = 0;
     if (!shade || !CDATA) return;
-    let [qL, qa, qb] = hexToOk(shade.hex); const SIG = 0.075;
+    if (shade.hexes && shade.hexes.length > 1) {
+      // A palette (2 Dec 2026): works that hold all of these colours, not just one of them
+      const per = shade.hexes.map(h => { const m = scoreOne(h); let top = 0; m.forEach(v => { if (v > top) top = v; }); return [m, top || 1]; });
+      CDATA.ids.forEach(id => {
+        let lg = 0; per.forEach(([m, top]) => { lg += Math.log((m.get(id) || 0) / top + 0.03); });
+        const sc = Math.exp(lg / per.length); shadeScore.set(id, sc); if (sc > shadeTop) shadeTop = sc;
+      });
+    } else {
+      shadeScore = scoreOne(shade.hex); shadeScore.forEach(v => { if (v > shadeTop) shadeTop = v; });
+    }
+    // Keep everything within a quarter of the best match, and never fewer than the 60 closest.
+    const sorted = [...shadeScore.values()].sort((a, b) => b - a);
+    shadeCut = Math.max(0.00005, Math.min(shadeTop * 0.25, sorted[59] || 0));
+  }
+  function scoreOne(hex) {
+    const out = new Map();
+    let [qL, qa, qb] = hexToOk(hex); const SIG = 0.075;
     // Pull a very vivid pick back to the most vivid colour the collection actually holds at that hue,
     // so a neon violet finds the most violet works instead of almost nothing (22 Nov 2026).
     if (!CDATA.cmax) {
@@ -11674,11 +11726,9 @@
         const d2 = (c[0] / 100 - qL) ** 2 + (c[1] / 500 - qa) ** 2 + (c[2] / 500 - qb) ** 2;
         sc += (c[3] / 1000) * Math.exp(-d2 / (SIG * SIG));
       }
-      shadeScore.set(id, sc); if (sc > shadeTop) shadeTop = sc;
+      out.set(id, sc);
     });
-    // Keep everything within a quarter of the best match, and never fewer than the 60 closest.
-    const sorted = [...shadeScore.values()].sort((a, b) => b - a);
-    shadeCut = Math.max(0.00005, Math.min(shadeTop * 0.25, sorted[59] || 0));
+    return out;
   }
   function colourRank(w) {
     if (shade) return shadeScore ? (shadeScore.get(w.id) || 0) : 0;
@@ -11686,8 +11736,9 @@
     return Math.min(...names.map(n => strength(w, n)));
   }
   function colourOn() { return !!shade || sel.tone.size > 0; }
-  async function setShade(hex, label) {
+  async function setShade(hex, label, hexes) {
     shade = hex ? { hex: hex.toUpperCase(), label: label || hex.toUpperCase() } : null;
+    if (shade && hexes && hexes.length > 1) { shade.hexes = hexes.map(h => h.toUpperCase()); shade.dot = `linear-gradient(90deg, ${shade.hexes.map((h, i) => `${h} ${i / shade.hexes.length * 100}% ${(i + 1) / shade.hexes.length * 100}%`).join(', ')})`; }
     if (shade) { sel.tone.clear(); await loadColour(); }
     if (shade) pick = hexToHsl(shade.hex);
     scoreShade(); refresh(); if (openId) drawPop();
@@ -11759,6 +11810,63 @@
       }
     }, 240);   // follow the hand when it pauses, not every pixel of the drag
   }
+  // ---- colour from a picture or typed codes (2 Dec 2026) ----
+  async function paletteOf(src) {
+    const bm = await createImageBitmap(src);
+    const k = Math.min(1, 80 / Math.max(bm.width, bm.height)), W = Math.max(1, Math.round(bm.width * k)), H = Math.max(1, Math.round(bm.height * k));
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const cx = cv.getContext('2d'); cx.drawImage(bm, 0, 0, W, H);
+    const d = cx.getImageData(0, 0, W, H).data, px = [];
+    for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200) px.push([d[i], d[i + 1], d[i + 2]]);
+    if (!px.length) return [];
+    const K = 6, dist = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2;
+    const cs = [px[Math.floor(px.length / 2)].slice()];
+    while (cs.length < K) { let best = null, bd = -1; for (let i = 0; i < px.length; i += 3) { const m = Math.min(...cs.map(c => dist(px[i], c))); if (m > bd) { bd = m; best = px[i]; } } cs.push(best.slice()); }
+    let cnt = new Array(K).fill(0);
+    for (let it = 0; it < 12; it++) {
+      const sum = cs.map(() => [0, 0, 0]); cnt = new Array(K).fill(0);
+      px.forEach(p => { let j = 0, bd = 1e9; cs.forEach((c, i) => { const v = dist(p, c); if (v < bd) { bd = v; j = i; } }); cnt[j]++; sum[j][0] += p[0]; sum[j][1] += p[1]; sum[j][2] += p[2]; });
+      cs.forEach((c, i) => { if (cnt[i]) { c[0] = sum[i][0] / cnt[i]; c[1] = sum[i][1] / cnt[i]; c[2] = sum[i][2] / cnt[i]; } });
+    }
+    const hex = c => '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('').toUpperCase();
+    const out = [];
+    cs.map((c, i) => [c, cnt[i]]).sort((a, b) => b[1] - a[1]).forEach(([c, n]) => {
+      if (n / px.length < 0.05 || out.length >= 5) return;
+      const h = hex(c), o = hexToOk(h);
+      if (out.some(x => { const q = hexToOk(x); return Math.hypot(q[0] - o[0], q[1] - o[1], q[2] - o[2]) < 0.06; })) return;
+      out.push(h);
+    });
+    return out;
+  }
+  function hexesIn(s) {
+    return (String(s).match(/#?\b[0-9a-f]{6}\b|#[0-9a-f]{3}\b/gi) || []).map(h => { h = h.replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join(''); return '#' + h.toUpperCase(); }).slice(0, 5);
+  }
+  async function usePalette(hexes, label) {
+    if (!hexes.length) return;
+    if (show === 'writing') { show = 'both'; try { localStorage.setItem('pvShow', show); } catch (er) {} }
+    await setShade(hexes[0], hexes.length > 1 ? label : nearPigment(hexes[0]), hexes);
+  }
+  window.pvPalette = usePalette;
+  async function usePicture(file) {
+    if (!file || !/^image\//.test(file.type)) return;
+    try { const hx = await paletteOf(file); await usePalette(hx, 'Your picture'); } catch (e) { /* unreadable picture: leave the wall as it is */ }
+  }
+  function bindFromImg() {
+    const b = pop.querySelector('[data-pv-img]'), inp = pop.querySelector('.pv-hexin'); if (!b) return;
+    b.addEventListener('click', () => { const f = document.createElement('input'); f.type = 'file'; f.accept = 'image/*'; f.onchange = () => usePicture(f.files[0]); f.click(); });
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const hx = hexesIn(inp.value); if (hx.length) usePalette(hx, hx.length > 1 ? hx.length + ' colours' : null); } e.stopPropagation(); });
+  }
+  {
+    const lbx = document.getElementById('lightbox');
+    const hasImg = e => [...(e.dataTransfer && e.dataTransfer.items || [])].some(i => i.kind === 'file' && /^image\//.test(i.type));
+    document.addEventListener('dragover', e => { if (hasImg(e) && !(lbx && lbx.classList.contains('open'))) { e.preventDefault(); document.body.classList.add('pv-dropping'); } });
+    document.addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('pv-dropping'); });
+    document.addEventListener('drop', e => {
+      document.body.classList.remove('pv-dropping');
+      const f = [...(e.dataTransfer && e.dataTransfer.files || [])].find(x => /^image\//.test(x.type));
+      if (!f || (lbx && lbx.classList.contains('open'))) return;
+      e.preventDefault(); usePicture(f);
+    });
+  }
   function bindPicker() {
     const drag = (el, fn) => {
       const go = e => { const r = el.getBoundingClientRect(); fn(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), Math.max(0, Math.min(1, (e.clientY - r.top) / r.height))); };
@@ -11816,6 +11924,7 @@
 
   // ---- hooks read by filterWorks ----
   window.pvPass = function (w, skip) {
+    if (w.isDetail && !state.onlySaved) return false;   // a saved detail shows only in Saved (2 Dec 2026)
     const inRoom = state.spatialView === 'reading';   // the Reading Room is all writing: it ignores Art only, colour and medium
     if (show === 'art' && isLit(w) && !inRoom) return false;
     if (show === 'writing' && !isLit(w)) return false;
@@ -12011,7 +12120,7 @@
   // ---- tool row ----
   function facetLabel(f) {
     if (f.id === 'era') return span ? `${esc(spanLabel())}<span class="pv-x" aria-hidden="true">×</span>` : esc(f.label);
-    if (f.id === 'tone' && shade) return `<span class="pv-dot" style="background:${shade.hex}"></span>${esc(shade.label)}<span class="pv-x" aria-hidden="true">×</span>`;
+    if (f.id === 'tone' && shade) return `<span class="pv-dot" style="background:${shade.dot || shade.hex}"></span>${esc(shade.label)}<span class="pv-x" aria-hidden="true">×</span>`;
     const s = [...sel[f.id]];
     if (!s.length) return esc(f.label);
     const o = f.opts.filter(x => sel[f.id].has(x[0]));
@@ -12047,9 +12156,13 @@
         `<div class="pv-picker pv-picker-big"><div class="pv-padbox"><canvas class="pv-pad" width="344" height="200" aria-label="Hue and lightness"></canvas><i class="pv-pad-dot"></i></div>` +
           `<div class="pv-vivid"><canvas width="344" height="10" aria-label="Muted to vivid"></canvas><i class="pv-viv-dot"></i></div>` +
           `<div class="pv-vivid-lbl"><span>Muted</span><span>Vivid</span></div></div>` +
+        `<div class="pv-fromimg"><button type="button" data-pv-img="1">Match a picture</button><span>or drop one on the wall</span>` +
+          `<input type="text" class="pv-hexin" placeholder="or paste colours: #1D3557 #E63946" spellcheck="false" autocomplete="off"></div>` +
+          (shade && shade.hexes ? `<div class="pv-palrow">${shade.hexes.map(h => `<i style="background:${h}" title="${h}"></i>`).join('')}</div>` : '') +
         `<div class="pv-done"><span data-pv-count="1">${shade ? esc(shade.label) + ' · ' : ''}${state.currentList.length.toLocaleString()} works</span>` +
         (colourOn() ? `<button type="button" data-pv-clear="1">Clear colour</button>` : '') + `<button type="button" data-pv-close="1">Done</button></div>`;
       if (pickOpen) bindPicker();
+      bindFromImg();
     } else if (openId === 'era') {
       drawEra();
     } else if (openId === 'region') {
@@ -12226,7 +12339,7 @@
     if (arrange !== 'wall') parts.push(['arr', '', ARRANGE.find(a => a[0] === arrange)[1].toLowerCase()]);
     if (!parts.length) { read.innerHTML = ''; return; }
     const n = state.currentList.length;
-    read.innerHTML = parts.map(p => `<button type="button" class="pv-chip" data-k="${p[0]}" data-v="${esc(p[1])}" title="Remove">${p[0] === 'shade' ? `<span class="pv-dot" style="background:${shade.hex};display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px"></span>` : ''}${esc(p[2])}</button>`).join('<span class="pv-sep">·</span>') +
+    read.innerHTML = parts.map(p => `<button type="button" class="pv-chip" data-k="${p[0]}" data-v="${esc(p[1])}" title="Remove">${p[0] === 'shade' ? `<span class="pv-dot" style="background:${shade.dot || shade.hex};display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px"></span>` : ''}${esc(p[2])}</button>`).join('<span class="pv-sep">·</span>') +
       `<span class="pv-count">— ${n.toLocaleString()} ${n === 1 ? 'work' : 'works'}</span>` +
       (sharedBoard ? `<button type="button" class="pv-clear" data-k="keepboard">Keep this board</button>` : '') +
       `<button type="button" class="pv-clear" data-k="all">Clear</button>`;
@@ -12694,6 +12807,20 @@
       setShade(d.dataset.hex, 'Colour from ' + (w ? (w.title.length > 34 ? w.title.slice(0, 32) + '…' : w.title) : 'this work'));
       window.scrollTo({ top: 0 });
     }, true);
+    // the whole palette at once (2 Dec 2026): works that hold all these colours together
+    const palAll = document.createElement('button'); palAll.type = 'button'; palAll.className = 'pv-palall'; palAll.textContent = 'All these colours together';
+    lbPal.insertAdjacentElement('afterend', palAll);
+    palAll.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const w = state.currentList[state.activeWorkIndex];
+      const hx = [...lbPal.querySelectorAll('.swatch-dot')].map(d => d.dataset.hex).filter(Boolean).slice(0, 4);
+      if (hx.length < 2) return;
+      closeLightbox();
+      usePalette(hx, 'Palette of ' + (w ? (w.title.length > 30 ? w.title.slice(0, 28) + '…' : w.title) : 'this work'));
+      window.scrollTo({ top: 0 });
+    });
+    new MutationObserver(() => { palAll.style.display = lbPal.querySelectorAll('.swatch-dot').length > 1 ? '' : 'none'; })
+      .observe(lbPal, { childList: true });
     new MutationObserver(() => lbPal.querySelectorAll('.swatch-dot').forEach(d => {
       const hex = (d.dataset.hex || '').toUpperCase(), nm = nearPigment(d.dataset.hex || '', 0.15);
       d.removeAttribute('title'); d.dataset.tipFast = '1';
@@ -13119,6 +13246,7 @@
   }, true);
   window.addEventListener('resize', () => { if (s > 1) apply(); });
   window.pvZoom = { at: zoomAt, reset, get: () => ({ s, tx, ty }) };
+  window.pvBigSrc = bigSrc;   // the download sizes read it (2 Dec 2026)
   wrap.classList.toggle('pv-zoomable', isArt());
 })();
 
@@ -13134,6 +13262,363 @@
     const url = location.href.split('#')[0].split('?')[0].replace(/index\.html$/, '') + 'w/' + w.slug + '.html';
     navigator.share({ title: [w.title, w.artist].filter(Boolean).join(' — '), url }).catch(() => {});
   }, true);
+})();
+</script>
+<script id="toolsScript">
+// ---- Tools for using what you find (2 Dec 2026): keys, recent searches, quotes as images ----
+(function tools() {
+  const lb = document.getElementById('lightbox');
+  const isOpen = () => !!(lb && lb.classList.contains('open'));
+  const cur = () => (isOpen() ? state.currentList[state.activeWorkIndex] : null);
+  const typing = (el) => { const t = (el && el.tagName || '').toUpperCase(); return t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || (el && el.isContentEditable); };
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  window.pvTools = window.pvTools || {};
+
+  // ---- keyboard keys ----
+  const KEYS = [['/', 'Search'], ['J  K', 'Next and previous work'], ['S', 'Save'], ['D', 'Download'], ['Esc', 'Close'], ['?', 'These keys']];
+  let help = null;
+  function toggleHelp(force) {
+    if (!help) {
+      help = document.createElement('div'); help.className = 'pv-keys'; help.hidden = true;
+      help.innerHTML = '<div class="pv-sc-h">Keys</div>' + KEYS.map(([k, v]) => `<div class="pv-keys-r"><kbd>${k}</kbd><span>${v}</span></div>`).join('');
+      document.body.appendChild(help);
+      help.addEventListener('click', () => toggleHelp(false));
+    }
+    help.hidden = force === undefined ? !help.hidden : !force;
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey || typing(e.target)) return;
+    const k = e.key;
+    if (k === '?') { e.preventDefault(); toggleHelp(); return; }
+    if (k === 'Escape' && help && !help.hidden) { e.stopImmediatePropagation(); toggleHelp(false); return; }
+    if (k === '/' && isOpen()) { e.preventDefault(); const s = document.getElementById('searchInput'); if (s) s.focus(); return; }
+    if (!isOpen()) return;
+    const low = k.toLowerCase();
+    if (low === 'j') { e.preventDefault(); document.getElementById('nextArtBtn').click(); }
+    else if (low === 'k') { e.preventDefault(); document.getElementById('prevArtBtn').click(); }
+    else if (low === 's') { e.preventDefault(); document.getElementById('lbSaveBtn').click(); }
+    else if (low === 'd') { e.preventDefault(); if (window.pvTools.download) window.pvTools.download(); }
+  });
+
+  // ---- recent searches ----
+  const RK = 'pvRecentSearches';
+  const getRecent = () => { try { return JSON.parse(localStorage.getItem(RK) || '[]'); } catch (e) { return []; } };
+  const setRecent = (a) => { try { localStorage.setItem(RK, JSON.stringify(a.slice(0, 8))); } catch (e) {} };
+  function remember(q) {
+    q = (q || '').trim(); if (q.length < 2) return;
+    const a = getRecent().filter(x => x.toLowerCase() !== q.toLowerCase()); a.unshift(q); setRecent(a);
+  }
+  const inp = document.getElementById('searchInput');
+  if (inp) {
+    const box = document.createElement('div'); box.className = 'pv-recent'; box.hidden = true; document.body.appendChild(box);
+    function place() { const r = inp.getBoundingClientRect(); box.style.left = r.left + 'px'; box.style.top = (r.bottom + 8) + 'px'; box.style.minWidth = Math.max(220, r.width) + 'px'; }
+    function show() {
+      const a = getRecent(); if (inp.value.trim() || !a.length) { box.hidden = true; return; }
+      box.innerHTML = '<div class="pv-sc-sub">Recent</div>' + a.map(q => `<button type="button" class="pv-recent-q" data-q="${esc(q)}">${esc(q)}</button>`).join('') +
+        '<button type="button" class="pv-sc-x" data-clear="1">Clear</button>';
+      place(); box.hidden = false;
+    }
+    function run(q) {
+      inp.value = q; inp.dispatchEvent(new Event('input', { bubbles: true }));
+      if (window.pvSearchSettle) window.pvSearchSettle(q, true);
+      box.hidden = true; remember(q);
+    }
+    inp.addEventListener('focus', show);
+    inp.addEventListener('input', () => { if (inp.value) box.hidden = true; else show(); });
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') remember(inp.value); if (e.key === 'Escape') box.hidden = true; });
+    inp.addEventListener('blur', () => { setTimeout(() => { box.hidden = true; }, 180); remember(inp.value); });
+    box.addEventListener('mousedown', (e) => e.preventDefault());   // keep focus in the field
+    box.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-q]'); if (b) { run(b.dataset.q); return; }
+      if (e.target.closest('[data-clear]')) { setRecent([]); box.hidden = true; }
+    });
+    window.addEventListener('resize', () => { if (!box.hidden) place(); });
+    // opening a work from a search counts as using that search
+    if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { if (inp.value) remember(inp.value); return o.apply(this, arguments); }; }
+  }
+
+  // ---- quotes as images ----
+  const shareBtn = document.getElementById('lbShareBtn');
+  if (shareBtn) {
+    const qb = document.createElement('button'); qb.type = 'button'; qb.className = 'quiet-link'; qb.id = 'lbQuoteImgBtn'; qb.textContent = 'Quote as image';
+    qb.dataset.tip = 'A picture of this line with its credit, to copy or save';
+    const host = shareBtn.parentNode; host.appendChild(qb); host.style.position = 'relative';
+    const card = document.createElement('div'); card.className = 'pv-savecard pv-tcard pv-up'; card.hidden = true; host.appendChild(card);
+    let theme = 'dark';
+    function drawCard() {
+      card.innerHTML = '<div class="pv-sc-h">Quote as image</div>' +
+        `<div class="pv-tc-row"><button type="button" class="pv-tc-t${theme === 'dark' ? ' on' : ''}" data-t="dark">Black</button><button type="button" class="pv-tc-t${theme === 'cream' ? ' on' : ''}" data-t="cream">Cream</button></div>` +
+        `<canvas class="pv-tc-prev" width="270" height="338"></canvas>` +
+        (navigator.clipboard && window.ClipboardItem ? '<button type="button" class="pv-sc-b pv-tc-act" data-a="copy">Copy image</button>' : '') +
+        '<button type="button" class="pv-sc-b pv-tc-act" data-a="save">Save image</button>';
+      render(1080, 1350).then(c => { const p = card.querySelector('.pv-tc-prev'); if (p) p.getContext('2d').drawImage(c, 0, 0, p.width, p.height); });
+    }
+    function sync() { const w = cur(); qb.style.display = (w && w.itemType === 'literature' && w.hook) ? '' : 'none'; card.hidden = true; }
+    function yearOf(w) { const d = String(w.dateLabel || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').trim(); }
+    function wrapLines(ctx, text, maxW) {
+      const out = [];
+      String(text).split(/\n/).forEach(par => {
+        const words = par.split(/\s+/).filter(Boolean); let line = '';
+        if (!words.length) { out.push(''); return; }
+        words.forEach(wd => { const t2 = line ? line + ' ' + wd : wd; if (ctx.measureText(t2).width > maxW && line) { out.push(line); line = wd; } else line = t2; });
+        out.push(line);
+      });
+      return out;
+    }
+    async function render(W, H) {
+      const w = cur(); const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+      const dark = theme === 'dark', fg = dark ? '#eceae4' : '#161514', mute = dark ? 'rgba(236,234,228,.55)' : 'rgba(22,21,20,.55)';
+      x.fillStyle = dark ? '#0b0b0c' : '#f3eee4'; x.fillRect(0, 0, W, H);
+      if (!w) return c;
+      try { await Promise.all([document.fonts.load('italic 60px "Cormorant Garamond"'), document.fonts.load('400 24px Inter')]); } catch (e) {}
+      const pad = W * 0.11, maxW = W - pad * 2;
+      let size = W * 0.07, lines;
+      for (; size > W * 0.028; size *= 0.94) {
+        x.font = `italic ${size}px "Cormorant Garamond", Georgia, serif`;
+        lines = wrapLines(x, w.hook, maxW);
+        if (lines.length * size * 1.28 < H * 0.6) break;
+      }
+      const lh = size * 1.28, blockH = lines.length * lh, top = (H - blockH) / 2 - H * 0.05;
+      x.fillStyle = fg; x.textBaseline = 'top';
+      lines.forEach((l, i) => x.fillText(l, pad, top + i * lh));
+      // credit: title, writer and year; translator under it
+      const cs = W * 0.024; x.font = `400 ${cs}px Inter, -apple-system, sans-serif`; x.fillStyle = mute;
+      let y = top + blockH + size * 0.9;
+      const cred = [w.title, [w.artist, yearOf(w)].filter(Boolean).join(', ')].filter(Boolean).join(' — ');
+      wrapLines(x, cred, maxW).forEach(l => { x.fillText(l, pad, y); y += cs * 1.5; });
+      if (w.translator) wrapLines(x, 'Translated by ' + w.translator, maxW).forEach(l => { x.fillText(l, pad, y); y += cs * 1.5; });
+      x.font = `500 ${W * 0.018}px Inter, -apple-system, sans-serif`; x.fillStyle = mute;
+      x.fillText('THE ARTCHIVE', pad, H - pad * 0.7);
+      return c;
+    }
+    const clean = (s) => String(s || '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const fname = (w) => `${clean(w.artist) || 'Quote'} - ${clean(w.title)}`.slice(0, 90) + '.png';
+    qb.addEventListener('click', (e) => { e.stopPropagation(); if (card.hidden) { drawCard(); card.hidden = false; } else card.hidden = true; });
+    card.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const t = e.target.closest('[data-t]'); if (t) { theme = t.dataset.t; drawCard(); return; }
+      const a = e.target.closest('[data-a]'); if (!a) return;
+      const w = cur(); if (!w) return;
+      const c = await render(1080, 1350);
+      const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+      if (a.dataset.a === 'copy') {
+        try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); a.textContent = 'Copied'; }
+        catch (err) { a.textContent = 'Copy not allowed here'; }
+      } else {
+        const l = document.createElement('a'); l.href = URL.createObjectURL(blob); l.download = fname(w); document.body.appendChild(l); l.click(); l.remove();
+        setTimeout(() => URL.revokeObjectURL(l.href), 30000); a.textContent = 'Saved';
+      }
+      setTimeout(drawCard, 1400);
+    });
+    document.addEventListener('click', (e) => { if (e.isTrusted && !card.hidden && !card.contains(e.target) && e.target !== qb) card.hidden = true; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) { e.stopPropagation(); card.hidden = true; } }, true);
+    if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
+    window.pvTools.quoteImage = render;
+  }
+
+  // ---- download sizes and phone wallpaper (2 Dec 2026) ----
+  const hi = document.getElementById('lbHighResLink');
+  if (hi) {
+    const host = hi.parentNode; host.style.position = 'relative';
+    const card = document.createElement('div'); card.className = 'pv-savecard pv-tcard pv-up pv-dl'; card.hidden = true; host.appendChild(card);
+    const nameOf = (w) => [w.artist, w.title].filter(Boolean).join(' - ').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140) || 'artchive';
+    const big = (w, n) => { try { return window.pvBigSrc ? window.pvBigSrc(w, n) : null; } catch (e) { return null; } };
+    const iiifBase = (u) => { const m = String(u || '').match(/^(.*?\/iiif\/.*?)\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/[^/]+\/0\/(?:default|native)\.\w+$/); return m ? m[1] : null; };
+    function sizes(w) {
+      const out = [], seen = new Set(), add = (k, label, url, note) => { if (url && !seen.has(url)) { seen.add(url); out.push({ k, label, url, note }); } };
+      add('web', 'Web', w.imageUrl, 'screen size');
+      add('print', 'Print', big(w, 2), 'larger file');
+      add('orig', 'Original', w.highResUrl, "the museum's full file");
+      return out;
+    }
+    function credit(w) { return w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use.'; }
+    function draw() {
+      const w = cur(); if (!w) return;
+      const list = sizes(w);
+      card.innerHTML = '<div class="pv-sc-h">Download</div>' +
+        list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
+        '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Phone wallpaper</span><span class="pv-dl-n">choose the crop</span></button>' +
+        `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>`;
+      const img = document.getElementById('lbImage');
+      const web = card.querySelector('[data-n="web"]');
+      if (web && img && img.naturalWidth && img.currentSrc === w.imageUrl) web.textContent = img.naturalWidth + ' × ' + img.naturalHeight + ' px';
+      const base = iiifBase(w.highResUrl) || iiifBase(w.imageUrl);
+      if (base) fetch(base + '/info.json').then(r => r.ok ? r.json() : null).then(j => {
+        if (!j || cur() !== w) return; const o = card.querySelector('[data-n="orig"]') || card.querySelector('[data-n="print"]');
+        if (o && j.width) o.textContent = j.width + ' × ' + j.height + ' px';
+      }).catch(() => {});
+    }
+    async function save(url, name) {
+      try {
+        const r = await fetch(url, { mode: 'cors' }); if (!r.ok) throw 0;
+        if (+r.headers.get('content-length') > 150e6) throw 0;
+        const b = await r.blob(); if (!/^image\//.test(b.type)) throw 0;
+        const ext = (b.type.split('/')[1] || 'jpg').replace('jpeg', 'jpg').replace(/\+.*/, '');
+        const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name + '.' + ext;
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        return true;
+      } catch (e) { window.open(url, '_blank', 'noopener'); return false; }   // the holder's server refuses the browser: open the file instead
+    }
+    function open() { const w = cur(); if (!w || w.itemType === 'literature') return; draw(); card.hidden = false; }
+    hi.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; e.preventDefault(); e.stopPropagation(); if (card.hidden) open(); else card.hidden = true; });
+    card.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const b = e.target.closest('[data-k]'); if (!b) return; const w = cur(); if (!w) return;
+      if (b.dataset.k === 'wall') { card.hidden = true; wallpaper(w); return; }
+      const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
+      const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'));
+      n.textContent = ok ? 'Saved' : 'Opened'; setTimeout(() => { n.textContent = was; }, 1600);
+    });
+    document.addEventListener('click', (e) => { if (e.isTrusted && !card.hidden && !card.contains(e.target) && e.target !== hi) card.hidden = true; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) { e.stopPropagation(); card.hidden = true; } }, true);
+    if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); card.hidden = true; hi.textContent = 'Download'; endWall(); return r; }; }
+    hi.textContent = 'Download';
+    window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { const q = document.getElementById('lbQuoteImgBtn'); if (q && q.style.display !== 'none') q.click(); return; } if (card.hidden) open(); else card.hidden = true; };
+
+    // the wallpaper frame: a phone's shape over the picture, dragged to the crop wanted
+    const PHONE = 9 / 19.5;
+    let wall = null;
+    function picRect(img) {
+      const r = img.getBoundingClientRect(), nw = img.naturalWidth || r.width, nh = img.naturalHeight || r.height;
+      const k = Math.min(r.width / nw, r.height / nh), w = nw * k, h = nh * k;
+      return { left: r.left + (r.width - w) / 2, top: r.top + (r.height - h) / 2, width: w, height: h };
+    }
+    function endWall() { if (!wall) return; wall.ov.remove(); wall.bar.remove(); document.removeEventListener('keydown', wall.key, true); wall = null; }
+    function wallpaper(w) {
+      endWall();
+      if (window.pvZoom) window.pvZoom.reset();
+      const img = document.getElementById('lbImage'); if (!img || !img.naturalWidth) return;
+      img.scrollIntoView({ block: 'center' });
+      setTimeout(() => {
+        const P = picRect(img);
+        let fw, fh; if (P.width / P.height >= PHONE) { fh = P.height; fw = fh * PHONE; } else { fw = P.width; fh = fw / PHONE; }
+        const ov = document.createElement('div'); ov.className = 'pv-wall';
+        Object.assign(ov.style, { left: P.left + 'px', top: P.top + 'px', width: P.width + 'px', height: P.height + 'px' });
+        const fr = document.createElement('div'); fr.className = 'pv-wall-f'; fr.style.width = fw + 'px'; fr.style.height = fh + 'px';
+        ov.appendChild(fr); document.body.appendChild(ov);
+        let x = (P.width - fw) / 2, y = (P.height - fh) / 2;
+        const put = () => { x = Math.max(0, Math.min(P.width - fw, x)); y = Math.max(0, Math.min(P.height - fh, y)); fr.style.transform = `translate(${x}px, ${y}px)`; };
+        put();
+        let drag = null;
+        ov.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); ov.setPointerCapture(e.pointerId); drag = { px: e.clientX, py: e.clientY, x, y }; if (!fr.contains(e.target)) { x = e.clientX - P.left - fw / 2; y = e.clientY - P.top - fh / 2; put(); drag = { px: e.clientX, py: e.clientY, x, y }; } });
+        ov.addEventListener('pointermove', (e) => { if (!drag) return; x = drag.x + e.clientX - drag.px; y = drag.y + e.clientY - drag.py; put(); });
+        ov.addEventListener('pointerup', () => { drag = null; });
+        ov.addEventListener('click', (e) => e.stopPropagation());
+        const bar = document.createElement('div'); bar.className = 'pv-wall-bar';
+        bar.innerHTML = '<span>Drag the frame</span><button type="button" data-a="save">Save wallpaper</button><button type="button" data-a="cancel">Cancel</button>';
+        document.body.appendChild(bar);
+        const bt = Math.min(window.innerHeight - 52, P.top + P.height + 12);
+        Object.assign(bar.style, { top: bt + 'px', left: (P.left + P.width / 2) + 'px' });
+        const key = (e) => { if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); endWall(); } };
+        document.addEventListener('keydown', key, true);
+        const gone = () => endWall(); window.addEventListener('resize', gone, { once: true }); document.addEventListener('scroll', gone, { once: true, capture: true });
+        wall = { ov, bar, key, crop: () => [x / P.width, y / P.height, (x + fw) / P.width, (y + fh) / P.height] };
+        bar.addEventListener('click', async (e) => {
+          e.stopPropagation();
+          const a = e.target.closest('[data-a]'); if (!a) return;
+          if (a.dataset.a === 'cancel') { endWall(); return; }
+          a.textContent = 'Making…';
+          const ok = await cutWall(w, wall.crop());
+          a.textContent = ok ? 'Saved' : 'Save wallpaper';
+          if (ok) setTimeout(endWall, 900);
+          else bar.querySelector('span').textContent = "This museum's server won't let the page cut its file. Opened the full picture instead.";
+        });
+      }, 360);
+    }
+    function loadImg(u) {
+      return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 25000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = u; });
+    }
+    async function cutWall(w, c) {
+      const hr = w.highResUrl && !/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(w.highResUrl) && !/\.tiff?$/i.test(w.highResUrl) ? w.highResUrl : null;
+      const tries = [...new Set([big(w, 2), big(w, 1), hr, w.imageUrl].filter(Boolean))];
+      for (const u of tries) {
+        try {
+          const im = await loadImg(u);
+          const sx = c[0] * im.naturalWidth, sy = c[1] * im.naturalHeight, sw = (c[2] - c[0]) * im.naturalWidth, sh = (c[3] - c[1]) * im.naturalHeight;
+          const k = Math.min(1, 1290 / sw), cv = document.createElement('canvas');
+          cv.width = Math.round(sw * k); cv.height = Math.round(sh * k);
+          const ctx = cv.getContext('2d'); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, sx, sy, sw, sh, 0, 0, cv.width, cv.height);
+          const blob = await new Promise(r => cv.toBlob(r, 'image/jpeg', 0.92)); if (!blob) throw 0;
+          const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nameOf(w) + ' (wallpaper).jpg';
+          document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+          return true;
+        } catch (e) { /* tainted or refused: try the next size */ }
+      }
+      window.open(w.imageUrl, '_blank', 'noopener');
+      return false;
+    }
+    window.pvTools.wallpaper = () => { const w = cur(); if (w && w.itemType !== 'literature') wallpaper(w); };
+  }
+
+  // ---- save a detail (2 Dec 2026): zoom in, then keep what is on screen as its own saved tile ----
+  {
+    const stage = document.getElementById('lightboxStage'), wrapEl = document.getElementById('stageImageWrap'), imgEl = document.getElementById('lbImage');
+    // details live with the old mined clips; drop any no longer saved
+    try {
+      const keep = (state.minedClips || []).filter(c => !c.isDetail || state.savedIds.has(c.id));
+      if (keep.length !== (state.minedClips || []).length) { state.minedClips = keep; localStorage.setItem('archive_mined_clips_v1', JSON.stringify(keep)); }
+    } catch (e) {}
+    if (stage && wrapEl && imgEl) {
+      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'pv-detail-btn'; btn.textContent = 'Save this detail';
+      btn.dataset.tip = 'Keep what is on screen as its own tile in Saved';
+      stage.appendChild(btn);
+      const msg = (t) => { btn.textContent = t; setTimeout(() => { btn.textContent = 'Save this detail'; btn.disabled = false; }, 2200); };
+      function visibleCrop() {
+        const r = imgEl.getBoundingClientRect(), S = stage.getBoundingClientRect();
+        const nw = imgEl.naturalWidth || r.width, nh = imgEl.naturalHeight || r.height, k = Math.min(r.width / nw, r.height / nh);
+        const P = { l: r.left + (r.width - nw * k) / 2, t: r.top + (r.height - nh * k) / 2, w: nw * k, h: nh * k };
+        const x0 = Math.max(P.l, S.left), y0 = Math.max(P.t, S.top), x1 = Math.min(P.l + P.w, S.right), y1 = Math.min(P.t + P.h, S.bottom);
+        if (x1 - x0 < 8 || y1 - y0 < 8) return null;
+        const c = [(x0 - P.l) / P.w, (y0 - P.t) / P.h, (x1 - P.l) / P.w, (y1 - P.t) / P.h].map(v => Math.max(0, Math.min(1, v)));
+        return { c, ar: (x1 - x0) / (y1 - y0) };
+      }
+      const probe = (u) => new Promise((res) => { const i = new Image(); const t = setTimeout(() => res(false), 15000); i.onload = () => { clearTimeout(t); res(i.naturalWidth > 1); }; i.onerror = () => { clearTimeout(t); res(false); }; i.src = u; });
+      async function iiifDetail(u, c) {
+        const m = String(u || '').match(/^(.*\/)(full|pct:([\d.]+),([\d.]+),([\d.]+),([\d.]+))\/[^/]+\/0\/(default|native)\.(\w+)$/);
+        if (!m) return null;
+        let [x, y, w, h] = [c[0], c[1], c[2] - c[0], c[3] - c[1]].map(v => v * 100);
+        if (m[3] !== undefined) { const px = +m[3], py = +m[4], pw = +m[5], ph = +m[6]; x = px + x * pw / 100; y = py + y * ph / 100; w = w * pw / 100; h = h * ph / 100; }
+        const reg = 'pct:' + [x, y, w, h].map(v => +v.toFixed(3)).join(',');
+        const tail = '/0/' + m[7] + '.' + m[8], top = /\/iiif\/3\//.test(u) ? 'max' : 'full';
+        for (const sz of ['!1200,1200', top]) { const v = m[1] + reg + '/' + sz + tail; if (await probe(v)) return { imageUrl: v, highResUrl: m[1] + reg + '/' + top + tail }; }
+        return null;
+      }
+      async function canvasDetail(w, c) {
+        const tries = [...new Set([window.pvBigSrc && window.pvBigSrc(w, 1), w.imageUrl].filter(Boolean))];
+        for (const u of tries) {
+          try {
+            const im = await new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 20000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = u; });
+            const sx = c[0] * im.naturalWidth, sy = c[1] * im.naturalHeight, sw = (c[2] - c[0]) * im.naturalWidth, sh = (c[3] - c[1]) * im.naturalHeight;
+            const k = Math.min(1, 900 / Math.max(sw, sh)), cv = document.createElement('canvas');
+            cv.width = Math.max(1, Math.round(sw * k)); cv.height = Math.max(1, Math.round(sh * k));
+            const cx = cv.getContext('2d'); cx.imageSmoothingQuality = 'high'; cx.drawImage(im, sx, sy, sw, sh, 0, 0, cv.width, cv.height);
+            const d = cv.toDataURL('image/jpeg', 0.85); return { imageUrl: d, highResUrl: d };
+          } catch (e) { /* refused: next */ }
+        }
+        return null;
+      }
+      btn.addEventListener('click', async (e) => {
+        e.stopPropagation();
+        const w = cur(); if (!w || w.itemType === 'literature' || btn.disabled) return;
+        const v = visibleCrop(); if (!v) return;
+        btn.disabled = true; btn.textContent = 'Saving…';
+        const src = (await iiifDetail(w.imageUrl, v.c)) || (await canvasDetail(w, v.c));
+        if (!src) { msg("This museum's server won't let the page cut a detail"); return; }
+        const parent = w.detailOf ? WORKS.find(x => x.id === w.detailOf) || w : w;
+        const n = (state.minedClips || []).filter(c => c.detailOf === parent.id).length + 1;
+        const d = { ...parent, ...src, id: `${parent.id}-DETAIL-${Date.now().toString(36)}`, isDetail: true, detailOf: parent.id, detailCrop: undefined, isDetailClip: false,
+          title: 'Detail of ' + parent.title + (n > 1 ? ' (' + n + ')' : ''), ar: v.ar, crop: v.c };
+        delete d.detailCrop; delete d.parentWorkId;
+        state.minedClips = [d, ...(state.minedClips || [])];
+        try { localStorage.setItem('archive_mined_clips_v1', JSON.stringify(state.minedClips.slice(0, 40))); }
+        catch (er) { state.minedClips.shift(); msg('No room left in this browser for another detail'); return; }
+        WORKS = [d, ...WORKS];
+        state.savedIds.add(d.id);
+        if (typeof updateSavedCounter === 'function') updateSavedCounter();
+        msg('Saved to Saved');
+      });
+    }
+  }
 })();
 </script>
 </body>
