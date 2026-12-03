@@ -4387,7 +4387,7 @@
     .pv-tc-t { background: none; border: 0; padding: 0 0 2px; color: var(--text-muted); font: inherit; font-size: 0.8rem; cursor: pointer; border-bottom: 1px solid transparent; letter-spacing: 0; text-transform: none; }
     .pv-tc-t.on { color: var(--text); border-bottom-color: var(--accent); }
     .pv-tc-prev { display: block; width: 100%; height: auto; margin: 0 0 8px; border: 1px solid var(--border); }
-    .pv-tc-act::after { content: '' !important; }
+    .pv-tc-act::after { content: none !important; display: none !important; }
     .pv-fromimg { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 0; font-size: 0.78rem; color: var(--text-muted); }
     .pv-fromimg button { background: none; border: 0; border-bottom: 1px solid var(--border); padding: 0 0 1px; color: var(--text); font: inherit; cursor: pointer; letter-spacing: 0; text-transform: none; }
     .pv-hexin { flex: 1 1 100%; margin-top: 6px; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--text); font: inherit; font-size: 0.78rem; padding: 4px 0; outline: none; }
@@ -4398,6 +4398,10 @@
     .pv-picbtn { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); background: none; border: 0; padding: 4px; color: var(--text-muted); cursor: pointer; line-height: 0; opacity: .7; }
     .pv-picbtn:hover { color: var(--text); opacity: 1; }
     header .header-search-box .header-search-input { padding-right: 46px !important; }
+    @media (max-width: 720px) {   /* on a phone the tool cards are a sheet along the bottom, clear of the picture (2 Dec 2026) */
+      .pv-tcard.pv-up, .pv-dl { position: fixed; left: 10px; right: 10px; bottom: 10px; top: auto; width: auto; z-index: 3000; max-height: 86vh; overflow-y: auto; }
+      .pv-tc-prev { width: auto; max-width: 100%; max-height: 52vh; margin: 0 auto 8px; }
+    }
     .pv-picnote { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 450; padding: 8px 16px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); color: var(--text-muted); font: 400 0.82rem Inter, sans-serif; }
     .pv-detail-btn { display: none; position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 25; background: var(--bg-elevated, #151515); border: 1px solid var(--border); padding: 6px 14px; color: var(--text); font: 400 0.8rem Inter, sans-serif; letter-spacing: 0; text-transform: none; cursor: pointer; }
     #lightboxStage:has(.pv-zoomed) .pv-detail-btn { display: block; }
@@ -13347,6 +13351,8 @@
   const typing = (el) => { const t = (el && el.tagName || '').toUpperCase(); return t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || (el && el.isContentEditable); };
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   window.pvTools = window.pvTools || {};
+  // on a phone a tool card is a bottom sheet, so it lives on the page, above the stage's layer
+  const lift = (card, home) => { const to = window.matchMedia('(max-width: 720px)').matches ? document.body : home; if (card.parentNode !== to) to.appendChild(card); };
 
   // ---- keyboard keys ----
   const KEYS = [['/', 'Search'], ['J  K', 'Next and previous work'], ['S', 'Save'], ['D', 'Download'], ['Esc', 'Close'], ['?', 'These keys']];
@@ -13467,7 +13473,7 @@
     }
     const clean = (s) => String(s || '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
     const fname = (w) => `${clean(w.artist) || 'Quote'} - ${clean(w.title)}`.slice(0, 90) + '.png';
-    qb.addEventListener('click', (e) => { e.stopPropagation(); if (card.hidden) { drawCard(); card.hidden = false; } else card.hidden = true; });
+    qb.addEventListener('click', (e) => { e.stopPropagation(); if (card.hidden) { lift(card, host); drawCard(); card.hidden = false; } else card.hidden = true; });
     card.addEventListener('click', async (e) => {
       e.stopPropagation();
       const t = e.target.closest('[data-t]'); if (t) { theme = t.dataset.t; drawCard(); return; }
@@ -13533,7 +13539,7 @@
         return true;
       } catch (e) { window.open(url, '_blank', 'noopener'); return false; }   // the holder's server refuses the browser: open the file instead
     }
-    function open() { const w = cur(); if (!w || w.itemType === 'literature') return; draw(); card.hidden = false; }
+    function open() { const w = cur(); if (!w || w.itemType === 'literature') return; lift(card, host); draw(); card.hidden = false; }
     hi.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; e.preventDefault(); e.stopPropagation(); if (card.hidden) open(); else card.hidden = true; });
     card.addEventListener('click', async (e) => {
       e.stopPropagation();
