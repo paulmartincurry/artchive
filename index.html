@@ -1102,24 +1102,6 @@
       transition: filter 0.25s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    /* Broadside Mode (ECM / A24 Image + Atomic Verse Collision Specimen) */
-    .stage-image-wrap.lens-broadside {
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--bg-plate);
-      border: 1px solid var(--border-rule);
-      padding: 28px 34px 24px;
-      max-width: 520px;
-      max-height: calc(100vh - 105px);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-    }
-
-    .stage-image-wrap.lens-broadside img {
-      max-height: calc(100vh - 290px);
-      width: 100%;
-      object-fit: contain;
-    }
-
     .broadside-caption-sheet {
       display: none;
       width: 100%;
@@ -1127,10 +1109,6 @@
       margin-top: 18px;
       border-top: 1px solid var(--border-rule);
       text-align: left;
-    }
-
-    .stage-image-wrap.lens-broadside .broadside-caption-sheet {
-      display: block;
     }
 
     .broadside-verse-line {
@@ -1226,26 +1204,6 @@
     }
     .stage-reading-text::first-letter, .stage-reading-wrap.prose-layout .stage-reading-text::first-letter { float: none !important; font-size: inherit !important; line-height: inherit !important; margin: 0 !important; padding: 0 !important; font-weight: inherit !important; color: inherit !important; }
 
-    /* Lightbox optical & screenprint modes */
-    .stage-image-wrap.lens-plate img {
-      filter: grayscale(100%) contrast(145%) brightness(102%);
-    }
-
-    .stage-image-wrap.lens-woodcut img {
-      filter: url(#stencilFilter);
-    }
-
-    .stage-image-wrap.lens-wheatpaste {
-      background: #e8e1d3;
-      padding: 14px;
-      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.65);
-    }
-
-    .stage-image-wrap.lens-wheatpaste img {
-      filter: grayscale(100%) contrast(255%) brightness(106%) sepia(14%);
-      mix-blend-mode: multiply;
-    }
-
     .stage-image-wrap.knockout-bg {
       background-image:
         linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
@@ -1266,10 +1224,6 @@
       background-size: 4px 4px;
       mix-blend-mode: multiply;
       z-index: 3;
-    }
-
-    .stage-image-wrap.lens-wheatpaste .halftone-overlay {
-      display: block;
     }
 
     /* Barbara Kruger / Punk Paste-Up Street Stamp Banner */
@@ -1307,10 +1261,6 @@
       display: block;
     }
 
-    .stage-image-wrap.lens-duotone img {
-      filter: url(#duotoneFilter);
-    }
-
     /* Contextual Stencil & Wheatpaste Workshop Sub-Bar */
     .stencil-workshop-bar {
       display: none;
@@ -1343,19 +1293,6 @@
       cursor: pointer;
     }
 
-    .stage-image-wrap.lens-detail {
-      cursor: grab;
-      user-select: none;
-    }
-
-    .stage-image-wrap.lens-detail.dragging {
-      cursor: grabbing;
-    }
-
-    .stage-image-wrap.lens-detail.dragging img {
-      transition: none !important;
-    }
-
     /* Viewfinder Frame Overlay in Detail Loupe Mode */
     .loupe-viewfinder {
       display: none;
@@ -1377,10 +1314,6 @@
       inset: 0;
       border: 1px dashed rgba(255, 255, 255, 0.18);
       pointer-events: none;
-    }
-
-    .stage-image-wrap.lens-detail .loupe-viewfinder {
-      display: block;
     }
 
     .loupe-hint-badge {
@@ -2742,13 +2675,6 @@
       flex-wrap: wrap;
     }
 
-    .spatial-lens-pills {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      flex-wrap: wrap;
-    }
-
     #spatialLensPills button.pill {
       background: transparent !important;
       border: none;
@@ -2778,46 +2704,9 @@
     }
 
     @media (max-width: 768px) {
-      .spatial-lens-pills {
-        gap: 18px;
-      }
       .spatial-stage {
         padding: 4px 0 48px;
       }
-    }
-
-    .lens-header-bar {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
-      padding-bottom: 18px;
-      margin-bottom: 22px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .lens-title-block h2 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 500;
-      font-size: 1.75rem;
-      letter-spacing: 0.01em;
-      color: var(--text);
-      line-height: 1.15;
-    }
-
-    .lens-title-block p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-      max-width: 660px;
-    }
-
-    .lens-controls-cluster {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
     }
 
     /* Shared Minimal Specimen Card inside Spatial Views */
@@ -2948,55 +2837,10 @@
       color: var(--text);
     }
 
-    /* Two-column Instrument + Specimen Shelf Layout */
-    .lens-split-layout {
-      display: grid;
-      grid-template-columns: 430px 1fr;
-      gap: 28px;
-      align-items: start;
+    @media (max-width: 1040px) {
     }
 
     @media (max-width: 1040px) {
-      .lens-split-layout {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .lens-instrument-panel {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 20px;
-      position: sticky;
-      top: 76px;
-    }
-
-    @media (max-width: 1040px) {
-      .lens-instrument-panel {
-        position: static;
-      }
-    }
-
-    .lens-shelf-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 14px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .lens-shelf-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.28rem;
-      color: var(--text);
-    }
-
-    .lens-shelf-count {
-      font-size: 0.73rem;
-      color: var(--text-muted);
     }
 
     /* Global Map View */
@@ -3582,9 +3426,6 @@
     .spatial-card-meta { padding: 12px 0 6px; }
     .spatial-card-swatches { display: none; }
     .spatial-card-verse { border-bottom: none; }
-
-    /* Side panels sit below the header instead of sliding under it */
-    .lens-instrument-panel { top: 176px; }
   
     /* ==========================================================================
        v31: READING ROOM — THE SHELF + THE CHAPBOOK
@@ -4952,7 +4793,7 @@
 
 
 
-  <script src="data/site.js?v=007877e3f5"></script>
+  <script src="data/site.js?v=8e2f5a5e13"></script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -13197,7 +13038,8 @@
     if (m) return m[1] + (level > 1 ? '3840' : '1920') + 'px-' + m[3];
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/lossy-page1-\d+px-[^/]+$/.test(u)) return w.highResUrl || null;   // Commons TIFF renderings: the stored 1,920 px file
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(u)) return null;   // already the original
-    if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;   // Taipei refuses upscaling: its full file is the big one
+    if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;
+    if (/www\.artic\.edu\/iiif\//.test(u)) return w.highResUrl || null;   // Chicago refuses anything over its public size (1,686 px or less): its full-size address is the big one (2 Dec 2026)   // Taipei refuses upscaling: its full file is the big one
     if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;
     if (/risdmuseum\.cdn\.picturepark\.com\/d\//.test(u)) return w.highResUrl || null;   // RISD: the 3,000 px JPEG is the big one   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
     if (/expodelivery\.bsz-bw\.de\/iiif\//.test(u)) return w.highResUrl || null;   // Karlsruhe: IIIF caps the pixel area, so 'max' is the big one
