@@ -4394,11 +4394,16 @@
     .pv-hexin:focus { border-bottom-color: var(--text-muted); }
     .pv-palrow { display: flex; gap: 0; margin: 10px 0 0; height: 14px; }
     .pv-palrow i { flex: 1; }
+    header .header-search-box { position: relative; }
+    .pv-picbtn { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); background: none; border: 0; padding: 4px; color: var(--text-muted); cursor: pointer; line-height: 0; opacity: .7; }
+    .pv-picbtn:hover { color: var(--text); opacity: 1; }
+    header .header-search-box .header-search-input { padding-right: 46px !important; }
+    .pv-picnote { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 450; padding: 8px 16px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); color: var(--text-muted); font: 400 0.82rem Inter, sans-serif; }
     .pv-detail-btn { display: none; position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 25; background: var(--bg-elevated, #151515); border: 1px solid var(--border); padding: 6px 14px; color: var(--text); font: 400 0.8rem Inter, sans-serif; letter-spacing: 0; text-transform: none; cursor: pointer; }
     #lightboxStage:has(.pv-zoomed) .pv-detail-btn { display: block; }
     .pv-palall { display: block; margin: 10px 0 0; background: none; border: 0; padding: 0; color: var(--text-muted); font: inherit; font-size: 0.8rem; cursor: pointer; letter-spacing: 0; text-transform: none; }
     .pv-palall:hover { color: var(--text); }
-    body.pv-dropping::after { content: 'Drop a picture to find works in its colours'; position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.72); color: #eee; font: 400 1.1rem Inter, sans-serif; letter-spacing: .02em; pointer-events: none; }
+    body.pv-dropping::after { content: 'Drop a picture to find works that look like it'; position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.72); color: #eee; font: 400 1.1rem Inter, sans-serif; letter-spacing: .02em; pointer-events: none; }
     .pv-dl { width: 270px; }
     .pv-dl .pv-dl-n { color: var(--text-muted); opacity: .7; font-size: 0.74rem; }
     .pv-wall { position: fixed; z-index: 400; overflow: hidden; cursor: grab; touch-action: none; }
@@ -11610,6 +11615,7 @@
 
 <script id="pvScript">
   var sharedBoard = null;   // a board opened from a link (see readBoardHash)
+  var picQuery = null;      // a search with a picture: {pos: Map of id to rank} (2 Dec 2026)
 // Preview tools (option E, 20 Nov 2026). One collection, rearranged by what you ask for.
 // Everything stacks: Show (All / Art / Writing), Colour, Mood, Era, Region, Medium (several values each),
 // search, and Arrange (the daily wall, by date, by colour, by mood). The wall animates between states.
@@ -11864,7 +11870,7 @@
       document.body.classList.remove('pv-dropping');
       const f = [...(e.dataTransfer && e.dataTransfer.files || [])].find(x => /^image\//.test(x.type));
       if (!f || (lbx && lbx.classList.contains('open'))) return;
-      e.preventDefault(); usePicture(f);
+      e.preventDefault(); if (window.pvPicSearch) window.pvPicSearch(f);   // a dropped picture finds works that look like it
     });
   }
   function bindPicker() {
@@ -11939,6 +11945,7 @@
     }
     if (span && skip !== 'era') { const y = w.yearNum; if (typeof y !== 'number' || y < span[0] || y > span[1]) return false; }
     if (sharedBoard && !sharedBoard.pos.has(w.id)) return false;
+    if (picQuery && !picQuery.pos.has(w.id)) return false;
     if (shade && !inRoom && skip !== 'tone') {
       if (isLit(w) || !shadeScore) return false;
       const sc = shadeScore.get(w.id) || 0;
@@ -11946,7 +11953,7 @@
     }
     return true;
   };
-  window.pvActive = () => !!sharedBoard || show !== 'both' || arrange !== 'wall' || !!shade || !!span || FACETS.some(f => sel[f.id].size);
+  window.pvActive = () => !!sharedBoard || !!picQuery || show !== 'both' || arrange !== 'wall' || !!shade || !!span || FACETS.some(f => sel[f.id].size);
 
   function hsl(hex) {
     const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return null;
@@ -12001,6 +12008,7 @@
   }
   window.pvArrange = function (list, searchRanked) {
     if (sharedBoard && !searchRanked) return list.slice().sort((a, b) => sharedBoard.pos.get(a.id) - sharedBoard.pos.get(b.id));
+    if (picQuery && !searchRanked) return list.slice().sort((a, b) => picQuery.pos.get(a.id) - picQuery.pos.get(b.id));
     if (arrange === 'wall') {
       // Colour alone: strongest first, with variety. With a search, the search order leads and colour only filters.
       if (colourOn() && !(state.query || '').trim()) {
@@ -12156,7 +12164,7 @@
         `<div class="pv-picker pv-picker-big"><div class="pv-padbox"><canvas class="pv-pad" width="344" height="200" aria-label="Hue and lightness"></canvas><i class="pv-pad-dot"></i></div>` +
           `<div class="pv-vivid"><canvas width="344" height="10" aria-label="Muted to vivid"></canvas><i class="pv-viv-dot"></i></div>` +
           `<div class="pv-vivid-lbl"><span>Muted</span><span>Vivid</span></div></div>` +
-        `<div class="pv-fromimg"><button type="button" data-pv-img="1">Match a picture</button><span>or drop one on the wall</span>` +
+        `<div class="pv-fromimg"><button type="button" data-pv-img="1">Match a picture's colours</button>` +
           `<input type="text" class="pv-hexin" placeholder="or paste colours: #1D3557 #E63946" spellcheck="false" autocomplete="off"></div>` +
           (shade && shade.hexes ? `<div class="pv-palrow">${shade.hexes.map(h => `<i style="background:${h}" title="${h}"></i>`).join('')}</div>` : '') +
         `<div class="pv-done"><span data-pv-count="1">${shade ? esc(shade.label) + ' · ' : ''}${state.currentList.length.toLocaleString()} works</span>` +
@@ -12328,6 +12336,7 @@
   function drawRead() {
     const parts = [];
     if (sharedBoard) parts.push(['board', '', `Shared board: ${sharedBoard.name}`]);
+    if (picQuery) parts.push(['pic', '', 'Like your picture']);
     if (show !== 'both') parts.push(['show', '', show === 'art' ? 'Art only' : 'Writing only']);
     if (shade) parts.push(['shade', '', shade.label]);
     const tones = FACETS[0].opts.filter(o => sel.tone.has(o[0]));
@@ -12350,6 +12359,7 @@
     if (k === 'all') { sharedBoard = null; clearAll(); return; }
     if (k === 'keepboard') { keepSharedBoard(); return; }
     if (k === 'board') { sharedBoard = null; refresh({ fade: true }); return; }
+    if (k === 'pic') { picQuery = null; refresh({ fade: true }); return; }
     if (k === 'show') { show = 'both'; try { localStorage.setItem('pvShow', show); } catch (er) {} }
     else if (k === 'arr') arrange = 'wall';
     else if (k === 'q') { state.query = ''; const inp = document.querySelector('.header-search-input'); if (inp) inp.value = ''; if (window.pvSyncQ) window.pvSyncQ(''); }
@@ -12462,6 +12472,7 @@
   })();
   window.addEventListener('hashchange', () => { if (location.hash.startsWith('#b=') && readBoardHash()) refresh({ fade: true }); });
   function clearAll() {
+    picQuery = null;
     FACETS.forEach(f => sel[f.id].clear()); span = null; arrange = 'wall'; show = 'both'; shade = null; scoreShade();
     try { localStorage.setItem('pvShow', show); } catch (e) {}
     state.query = ''; const inp = document.querySelector('.header-search-input'); if (inp) inp.value = ''; if (window.pvSyncQ) window.pvSyncQ('');
@@ -12888,6 +12899,69 @@
       }).catch(() => {});
     })).catch(() => null));
   }
+  // ---- search with a picture (2 Dec 2026) ----
+  // The picture model (CLIP ViT-B/16, the small 84 MB build) loads the first time someone uses it; the browser keeps it.
+  // data/pic.bin holds every artwork's picture fingerprint (int8, 512 each, order of data/pic_ids.json), copied from
+  // tools/search/cache by build_pages.py. A cropped photo of a work lands in the top four with this build.
+  let picP = null, picM = null, PIC = null, picDataP = null;
+  function loadPicModel(onProg) {
+    return picP || (picP = import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1').then(async m => {
+      m.env.allowLocalModels = false;
+      const id = 'Xenova/clip-vit-base-patch16';
+      const proc = await m.AutoProcessor.from_pretrained(id);
+      const model = await m.CLIPVisionModelWithProjection.from_pretrained(id, { dtype: 'q8', progress_callback: p => { if (onProg && p && p.status === 'progress' && /onnx/.test(p.file || '')) onProg(p.progress || 0); } });
+      return (picM = { m, proc, model });
+    }).catch(() => { picP = null; return null; }));
+  }
+  function loadPicData() {
+    return picDataP || (picDataP = Promise.all([
+      fetch(BASE + 'data/pic_ids.json?' + ver).then(r => r.json()),
+      fetch(BASE + 'data/pic.bin?' + ver).then(r => r.arrayBuffer())
+    ]).then(([ids, buf]) => (PIC = { ids, v: new Int8Array(buf) })).catch(() => { picDataP = null; return null; }));
+  }
+  const picNote = (t) => {
+    let el = document.querySelector('.pv-picnote');
+    if (!t) { if (el) el.remove(); return; }
+    if (!el) { el = document.createElement('div'); el.className = 'pv-picnote'; document.body.appendChild(el); }
+    el.textContent = t;
+  };
+  (function picButton() {
+    const box = document.querySelector('header .header-search-box'), inp = document.querySelector('.header-search-input');
+    if (!box || !inp) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'pv-picbtn'; b.setAttribute('aria-label', 'Search with a picture');
+    b.dataset.tip = 'Search with a picture'; b.dataset.tip2 = 'Or drop one on the wall, or paste one here';
+    b.innerHTML = '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2.5" y="4" width="15" height="12"/><path d="M2.5 13l4-4 3.5 3.5 2.5-2.5 5 5"/><circle cx="13.5" cy="7.5" r="1.2"/></svg>';
+    box.appendChild(b);
+    b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const f = document.createElement('input'); f.type = 'file'; f.accept = 'image/*'; f.onchange = () => window.pvPicSearch(f.files[0]); f.click(); });
+    inp.addEventListener('paste', (e) => { const it = [...((e.clipboardData && e.clipboardData.items) || [])].find(i => i.kind === 'file' && /^image\//.test(i.type)); if (it) { e.preventDefault(); window.pvPicSearch(it.getAsFile()); } });
+  })();
+  window.pvPicSearch = async function (file) {
+    if (!file || !/^image\//.test(file.type || '')) return;
+    const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
+    const first = !picM;
+    if (first) picNote('Loading the picture search. About 85 MB, the first time only.');
+    try {
+      const [M, D] = await Promise.all([loadPicModel(p => picNote(`Loading the picture search · ${Math.round(p)}%`)), loadPicData()]);
+      if (!M || !D) { picNote("The picture search couldn't load. Try again in a moment."); setTimeout(() => picNote(''), 4000); return; }
+      picNote('Looking…');
+      const im = await M.m.RawImage.fromBlob(file);
+      const { image_embeds } = await M.model(await M.proc(im));
+      const q = image_embeds.data; let n = 0; for (let d = 0; d < 512; d++) n += q[d] * q[d]; n = Math.sqrt(n) || 1;
+      const sc = D.ids.map((id, i) => { let s = 0; const o = i * 512; for (let d = 0; d < 512; d++) s += D.v[o + d] * q[d]; return [id, s / n]; });
+      sc.sort((a, b) => b[1] - a[1]);
+      // the closest 60 always, then anything within reach of the best, up to 200
+      const top = sc[0][1], keep = sc.filter((x, i) => i < 60 || (i < 200 && x[1] > top * 0.8));
+      picQuery = { pos: new Map(keep.map((x, i) => [x[0], i])) };
+      sharedBoard = null;
+      if (show === 'writing') { show = 'both'; try { localStorage.setItem('pvShow', show); } catch (er) {} }
+      state.query = ''; const inp = document.querySelector('.header-search-input'); if (inp) inp.value = ''; if (window.pvSyncQ) window.pvSyncQ('');
+      const lbo = document.getElementById('lightbox'); if (lbo && lbo.classList.contains('open') && typeof closeLightbox === 'function') closeLightbox();
+      picNote('');
+      await refresh({ fade: true });
+      window.scrollTo({ top: 0 });
+    } catch (e) { picNote("That picture couldn't be read."); setTimeout(() => picNote(''), 3500); }
+    finally { if (box) box.classList.remove('pv-thinking'); }
+  };
   function loadModel() {
     return exP || (exP = import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1').then(async m => {
       m.env.allowLocalModels = false;

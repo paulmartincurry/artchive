@@ -64,6 +64,12 @@ def neighbour(o, same_maker=False):
     return f'<a href="{o["slug"]}.html" title="{alt}"><img loading="lazy" decoding="async" src="{esc(thumb(o))}" alt="{alt}" style="width:{round(112 * ar)}px"></a>'
 
 def main():
+    # picture search reads the picture fingerprints from data/ (2 Dec 2026); keep them in step with the cache
+    import shutil
+    cache = os.path.join(ROOT, 'tools', 'search', 'cache')
+    for src, dst in (('clip.bin', 'pic.bin'), ('clip_ids.json', 'pic_ids.json')):
+        if os.path.exists(os.path.join(cache, src)):
+            shutil.copyfile(os.path.join(cache, src), os.path.join(ROOT, 'data', dst))
     raw = open(DATA, encoding='utf-8').read()
     a, b = raw.index('['), raw.rindex(']') + 1
     works = json.loads(raw[a:b])
