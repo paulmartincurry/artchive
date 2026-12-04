@@ -261,6 +261,36 @@ footer a{{margin-left:10px}}
     site_js = ('window.SEED_WORKS=(function(c){var ks=Object.keys(c),n=c[ks[0]].length,o=new Array(n);'
                'for(var i=0;i<n;i++){var w={};for(var j=0;j<ks.length;j++){var v=c[ks[j]][i];if(v!==null)w[ks[j]]=v;}o[i]=w;}return o;})('
                + json.dumps(cols, ensure_ascii=False, separators=(',', ':')) + ');\n')
+    # Wall first (3 Dec 2026): the page boots on data/wall.js, the works the wall is most likely to show first
+    # (Paul's front-of-house pool, the art the shuffle weights highest, the best-known lines), and fetches
+    # data/rest.js right after; index.html merges it in behind what is on screen. A #w/, #b= or ?q= arrival loads
+    # both before the app starts, as before. data/site.js stays the whole library in one file for the tools.
+    ih0 = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    pm = re.search(r'const POOL = \{(.*?)\n\s*\};', ih0, re.S)
+    front = set(re.findall(r"'((?:VAULT|LIT)-\d+)'", pm.group(1))) if pm else set()
+    def wgt(r):
+        if r.get('itemType') == 'literature': return 0.5 + (r.get('fame') or 0) / 50
+        t = r.get('taste'); t = 40 if t is None else t
+        return 0.3 + (t / 25) ** 2
+    WALL_ART, WALL_LIT = 1200, 300
+    arts = sorted((r for r in slim if r.get('itemType') != 'literature' and r['id'] not in front), key=wgt, reverse=True)
+    lits = sorted((r for r in slim if r.get('itemType') == 'literature' and r['id'] not in front), key=wgt, reverse=True)
+    first = front | {r['id'] for r in arts[:WALL_ART]} | {r['id'] for r in lits[:WALL_LIT]}
+    def colsof(rows):
+        ks = []
+        for r in rows:
+            for k in r:
+                if k not in ks: ks.append(k)
+        return json.dumps({k: [r.get(k) for r in rows] for k in ks}, ensure_ascii=False, separators=(',', ':'))
+    DEC = ('window.__pvCols=function(c){var ks=Object.keys(c),n=c[ks[0]].length,o=new Array(n);'
+           'for(var i=0;i<n;i++){var w={};for(var j=0;j<ks.length;j++){var v=c[ks[j]][i];if(v!==null)w[ks[j]]=v;}o[i]=w;}return o;};\n')
+    wall_js = DEC + 'window.SEED_WORKS=window.__pvCols(' + colsof([r for r in slim if r['id'] in first]) + ');\n'
+    rest_js = ('(function(a){if(window.__pvAddRest)window.__pvAddRest(a);else window.__REST=a;})(window.__pvCols('
+               + colsof([r for r in slim if r['id'] not in first]) + '));\n')
+    for fn, body in (('wall.js', wall_js), ('rest.js', rest_js)):
+        fp = os.path.join(ROOT, 'data', fn)
+        if not os.path.exists(fp) or open(fp, encoding='utf-8').read() != body:
+            open(fp, 'w', encoding='utf-8').write(body)
     texts_json = json.dumps(texts, ensure_ascii=False, separators=(',', ':'))
     detail_json = json.dumps(detail, ensure_ascii=False, separators=(',', ':'))
     DET = os.path.join(ROOT, 'data', 'detail.json')
@@ -277,10 +307,10 @@ footer a{{margin-left:10px}}
     # data/placards.json is fetched with the same stamp, so a change to it changes the stamp too
     PLAC = os.path.join(ROOT, 'data', 'placards.json')
     plac = open(PLAC, encoding='utf-8').read() if os.path.exists(PLAC) else ''
-    ver = hashlib.sha1((site_js + texts_json + detail_json + plac).encode('utf-8')).hexdigest()[:10]
+    ver = hashlib.sha1((site_js + texts_json + detail_json + plac + wall_js + rest_js).encode('utf-8')).hexdigest()[:10]
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
-    ih2 = re.sub(r'<script src="data/(?:works|site)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/site.js?v={ver}"></script>', ih)
+    ih2 = re.sub(r'<script src="data/(?:works|site|wall)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/wall.js?v={ver}"></script>', ih)
     if ih2 != ih:
         open(ip, 'w', encoding='utf-8').write(ih2)
 

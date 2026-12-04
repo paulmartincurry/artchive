@@ -4793,7 +4793,17 @@
 
 
 
-  <script src="data/site.js?v=e7e873279c"></script>
+  <script src="data/wall.js?v=d1f26323f5"></script>
+  <script id="pvRestLoader">
+    // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
+    // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
+    // A #w/, #b= or ?q= arrival needs the whole library before the app starts, so it loads both now, as before.
+    (function () {
+      var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = 'data/rest.js?' + v;
+      if (/^#(w\/|b=)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
+      else window.__pvRestSrc = u;
+    })();
+  </script>
 <script id="writingForms">
   // Writing forms: the library's 400-odd form labels folded into nine a reader would ask for.
   // The first rule that matches wins; a rule can carry words that rule it out.
@@ -4842,8 +4852,11 @@
     const TARGET_TOTAL = 1080;
     const PAGE_BATCH_SIZE = 56;
     const SEED_WORKS = window.SEED_WORKS || [];
+    // Wall first (3 Dec 2026): a deep link loaded data/rest.js before this script, so it is merged now, as before.
+    if (window.__REST) { SEED_WORKS.push(...window.__REST); window.__REST = null; window.__pvRestReady = true; }
+    window.__pvRestP = window.__pvRestReady ? Promise.resolve() : new Promise(res => { window.__pvRestRes = res; });
     // data/site.js leaves out fields that repeat others; restore them here (see tools/build_pages.py).
-    for (const w of SEED_WORKS) {
+    function restoreFields(list) { for (const w of list) {
       if (w.itemType === 'literature') {
         if (w.quote == null && w.hook) w.quote = w.hook;
         if (w.quoteAuthor == null) w.quoteAuthor = `${w.artist} — ${w.title} (${w.dateLabel})`;
@@ -4851,7 +4864,8 @@
         if (w.excerpt == null) w.excerpt = w.hook || '';
         if (w.pocketNo == null && /^LIT-\d+$/.test(w.id)) w.pocketNo = `POCKET POETS · NO. ${parseInt(w.id.slice(4), 10)}`;
       }
-    }
+    } }
+    restoreFields(SEED_WORKS);
     const LIT_CANON = SEED_WORKS.filter(w => w.itemType === 'literature');
     // Front of house: the first screen of the Wall, drawn each day from a hand-picked pool,
     // weighted the way Paul ranks his taste (dramatic first, then quiet, then famous) with lines of writing between.
@@ -4883,31 +4897,54 @@
       const front = new Set(out.map(w => w.id));
       // Everything after the hand-picked front is shuffled too, weighted toward Paul's taste (taste for art, from
       // tools/taste/taste.py; fame for writing), no maker twice in any run of five, about one line of writing in five tiles.
+      // The same order is used for the rest of the library when it arrives after the wall (window.__pvOrder).
       const weight = w => w.itemType === 'literature' ? 0.5 + (w.fame || 0) / 50 : 0.3 + Math.pow((w.taste == null ? 40 : w.taste) / 25, 2);
-      const keyed = SEED_WORKS.filter(w => !front.has(w.id)).map(w => [Math.pow(rnd() || 1e-9, 1 / weight(w)), w]);
-      keyed.sort((a, b) => b[0] - a[0]);
-      const art = keyed.filter(k => k[1].itemType !== 'literature').map(k => k[1]);
-      const lit = keyed.filter(k => k[1].itemType === 'literature').map(k => k[1]);
-      const rest = [];
-      const take = (pile) => {
-        const recent = new Set(rest.slice(-5).map(w => w.artist));
-        let k = pile.findIndex(w => !recent.has(w.artist)); if (k < 0 || k > 40) k = 0;
-        rest.push(pile.splice(k, 1)[0]);
+      const order = (pool) => {
+        const keyed = pool.map(w => [Math.pow(rnd() || 1e-9, 1 / weight(w)), w]);
+        keyed.sort((a, b) => b[0] - a[0]);
+        const art = keyed.filter(k => k[1].itemType !== 'literature').map(k => k[1]);
+        const lit = keyed.filter(k => k[1].itemType === 'literature').map(k => k[1]);
+        const rest = [];
+        const take = (pile) => {
+          const recent = new Set(rest.slice(-5).map(w => w.artist));
+          let k = pile.findIndex(w => !recent.has(w.artist)); if (k < 0 || k > 40) k = 0;
+          rest.push(pile.splice(k, 1)[0]);
+        };
+        let n = 0;
+        while (art.length || lit.length) { if (lit.length && (n % 5 === 4 || !art.length)) take(lit); else take(art); n++; }
+        return rest;
       };
-      let n = 0;
-      while (art.length || lit.length) { if (lit.length && (n % 5 === 4 || !art.length)) take(lit); else take(art); n++; }
-      SEED_WORKS.splice(0, SEED_WORKS.length, ...out, ...rest);
+      window.__pvOrder = order;
+      SEED_WORKS.splice(0, SEED_WORKS.length, ...out, ...order(SEED_WORKS.filter(w => !front.has(w.id))));
     })();
 
     let WORKS = [...SEED_WORKS];
+
+    // The rest of the library (data/rest.js) arrives just after the wall is up: same field restore, same weighted
+    // shuffle, added behind everything already in the list so nothing on screen moves. Event artchive:rest.
+    window.__pvAddRest = function (arr) {
+      if (window.__pvRestReady || !Array.isArray(arr)) return;
+      const have = new Set(SEED_WORKS.map(w => w.id));
+      arr = arr.filter(w => w && !have.has(w.id));
+      restoreFields(arr);
+      const ordered = window.__pvOrder ? window.__pvOrder(arr) : arr;
+      SEED_WORKS.push(...ordered);
+      for (const w of ordered) if (w.itemType === 'literature') LIT_CANON.push(w);
+      if ((state.query || '').trim() && typeof rebuildActiveWorksPool === 'function') rebuildActiveWorksPool();
+      else WORKS.push(...ordered);
+      window.__pvThumbOf = null;
+      window.__pvRestReady = true;
+      document.dispatchEvent(new CustomEvent('artchive:rest', { detail: ordered }));
+      if (window.__pvRestRes) window.__pvRestRes();
+    };
 
     // Full texts load just after the wall appears (data/texts.json, written by tools/build_pages.py).
     // Until then the reader shows the pull quote and re-renders when they arrive.
     let TEXTS_READY = false, textsPromise = null;
     function ensureTexts() {
       if (textsPromise) return textsPromise;
-      const v = ((document.querySelector('script[src*="data/site.js"]') || {}).src || '').split('?')[1] || '';
-      textsPromise = fetch('data/texts.json?' + v).then(r => r.json()).then(j => {
+      const v = ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
+      textsPromise = window.__pvRestP.then(() => fetch('data/texts.json?' + v)).then(r => r.json()).then(j => {
         for (const w of SEED_WORKS) {
           const t = j[w.id];
           if (t) { w.fullText = t[0] || ''; if (t[1]) w.olderText = t[1]; w._searchIdx = null; }
@@ -4924,8 +4961,8 @@
     let DETAIL_READY = false, detailPromise = null;
     function ensureDetail() {
       if (detailPromise) return detailPromise;
-      const v = ((document.querySelector('script[src*="data/site.js"]') || {}).src || '').split('?')[1] || '';
-      detailPromise = fetch('data/detail.json?' + v).then(r => r.json()).then(j => {
+      const v = ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
+      detailPromise = window.__pvRestP.then(() => fetch('data/detail.json?' + v)).then(r => r.json()).then(j => {
         for (const w of SEED_WORKS) {
           const d = j[w.id]; if (!d) continue;
           if (d.searchTags && w.searchTags) d.searchTags = d.searchTags + ' ' + w.searchTags;   // see.json may have landed first
@@ -11534,7 +11571,7 @@
   }
   function loadColour() {
     const BASEc = location.pathname.replace(/[^/]*$/, '');
-    const verc = ((document.querySelector('script[src*="data/site.js"]') || {}).src || '').split('?')[1] || '';
+    const verc = ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
     return cdataP || (cdataP = fetch(BASEc + 'data/colour.json?' + verc).then(r => r.json()).then(j => (CDATA = j)).catch(() => null));
   }
   function scoreShade() {
@@ -11799,6 +11836,24 @@
     return true;
   };
   window.pvActive = () => !!sharedBoard || !!picQuery || show !== 'both' || arrange !== 'wall' || !!shade || !!span || FACETS.some(f => sel[f.id].size);
+  // The rest of the library arrived (data/rest.js, 3 Dec 2026). On the plain wall its works go behind what is
+  // already listed, so nothing on screen moves; with a search, a colour, Saved or a board set, the wall is redrawn once.
+  document.addEventListener('artchive:rest', (e) => {
+    const added = (e && e.detail) || [];
+    try { pSite = null; } catch (er) {}
+    const plain = !(state.query || '').trim() && !state.onlySaved && !sharedBoard && !picQuery && !shade && arrange === 'wall'
+      && (!state.spatialView || state.spatialView === 'wall');
+    if (plain) {
+      const add = added.filter(w => !w.isDetail && window.pvPass(w));
+      state.currentList.push(...add);
+      if (typeof appendNextBatch === 'function' && state.renderedCount < PAGE_BATCH_SIZE) appendNextBatch();
+      drawRead();
+      if (openId) drawPop();   // an open panel's counts now cover the whole library
+    } else {
+      if (shade) scoreShade();
+      refresh({ fade: true });
+    }
+  });
 
   function hsl(hex) {
     const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return null;
@@ -12442,7 +12497,7 @@
 
   // ---- data that loads after the wall is up: neighbours, meaning vectors, picture descriptions ----
   const BASE = location.pathname.replace(/[^/]*$/, '');
-  const V = (document.querySelector('script[src*="data/site.js"]') || {}).src || '';
+  const V = (document.querySelector('script[src*="data/wall.js"]') || {}).src || '';
   const ver = (V.split('?')[1] || '');
 
   // ---- placards: a blank wall label for work that is not here (Paul, 25 Nov 2026) ----
@@ -12571,7 +12626,7 @@
   }
   // Hidden picture descriptions: searchable, never shown.
   function loadSee() {
-    return fetch(BASE + 'data/see.json?' + ver).then(r => r.json()).then(j => {
+    return window.__pvRestP.then(() => fetch(BASE + 'data/see.json?' + ver)).then(r => r.json()).then(j => {
       const by = new Map(WORKS.map(w => [w.id, w]));
       for (const id in j) { const w = by.get(id); if (w) { w.searchTags = ((w.searchTags || '') + ' ' + j[id]).trim(); w._searchIdx = null; } }
       if ((state.query || '').trim()) filterWorks(true);
@@ -12856,6 +12911,12 @@
       if (box) box.classList.remove('pv-thinking');
       if (seq !== settleSeq) return;
       if (!ok) late = p;
+    }
+    if (!window.__pvRestReady) {   // wall first: a search waits for the whole library (3 Dec 2026)
+      const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
+      await window.__pvRestP;
+      if (box) box.classList.remove('pv-thinking');
+      if (seq !== settleSeq) return;
     }
     shownQ = k; syncQ(val); await refresh({ fade: true });
     if (late) late.then(() => { if (seq === settleSeq && normQ(state.query || '') === k) refresh({ fade: true }); });
@@ -13542,6 +13603,12 @@
     }
   }
 })();
+  // Wall first (3 Dec 2026): the rest of the library starts loading once the page above has run and the wall is drawn.
+  if (window.__pvRestSrc && !window.__pvRestReady) {
+    const rs = document.createElement('script'); rs.src = window.__pvRestSrc; rs.async = true;
+    rs.onerror = () => setTimeout(() => { const r2 = document.createElement('script'); r2.src = window.__pvRestSrc + '&r=1'; r2.async = true; document.body.appendChild(r2); }, 2000);
+    document.body.appendChild(rs);
+  }
 </script>
 </body>
 </html>
