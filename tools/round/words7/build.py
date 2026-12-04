@@ -1,0 +1,36 @@
+import json,re,sys,unicodedata
+sys.path.insert(0,'/home/claude/r96'); from lib import *; exec(open('/home/claude/r97w/spec7.py').read())
+def clean(x): return x.replace('_','').replace('--','—')
+def cut_verse(c):
+    t=load(c['id']); i=t.find(c['a']); assert i>=0,(c['title'],'start')
+    j=t.find(c['b'],i); assert j>=0,(c['title'],'end'); j+=len(c['b'])
+    seg=t[i:j]; lines=seg.split('\n')
+    ind=min((len(l)-len(l.lstrip()) for l in lines[1:] if l.strip()),default=0)
+    out=[lines[0].strip()]+[(l[ind:] if c.get('keepindent') else l.strip()) for l in lines[1:]]
+    txt='\n'.join(out); txt=re.sub(r'\n{3,}','\n\n',txt).rstrip()
+    if c.get('keepindent'):  # cummings: keep relative indent with no-break spaces
+        txt='\n'.join(re.sub(r'^( +)',lambda m:'  '*(len(m.group(1))//2)+(' ' if len(m.group(1))%2 else ''),l) for l in txt.split('\n'))
+    return clean(txt)
+def cut_prose(c):
+    P=paras(load(c['id'])); q=norm(c['a'])
+    i=[k for k,p in enumerate(P) if q in norm(p)]; assert i,(c['title'],'start'); i=i[0]
+    ps=[re.sub(r'\s+',' ',P[k]).strip() for k in range(i,i+c['n'])]
+    if c.get('startin'):
+        p=ps[0]; m=None
+        for st in range(len(p)):
+            if norm(p[st:]).startswith(q): m=st
+        ps[0]=p[m:] if m is not None else p
+        ps[0]=ps[0].lstrip('"“ ')
+    if c.get('stop'):
+        last=ps[-1]; k=last.find(c['stop']); assert k>=0,(c['title'],'stop'); ps[-1]=last[:k+len(c['stop'])]
+    return clean('\n\n'.join(ps))
+recs=[]; bad=0
+for c in C:
+    ft=cut_verse(c) if c['k']=='V' else cut_prose(c)
+    h=clean(c['hook'])
+    ok=norm(h) in norm(ft)
+    if not ok: bad+=1; print('HOOK NOT IN TEXT:',c['title'])
+    recs.append(dict(c=c,full=ft,hook=h))
+    print(('ok ' if ok else 'XX ')+c['title'][:60],'|',len(ft.split()),'words')
+json.dump([dict(r['c'],full=r['full'],hook=r['hook']) for r in recs],open('/home/claude/r97w/cut.json','w'),ensure_ascii=False,indent=1)
+print('bad',bad,'n',len(recs))
