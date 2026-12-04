@@ -1,3 +1,4 @@
+import re
 """Give every artwork a `medGroup`: the Medium filter's plain categories (22 Nov 2026), from medium text, title and the old macroMedium."""
 import json, re, sys
 P = 'data/works.js'
@@ -24,6 +25,14 @@ def group(w):
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
     if w.get('grow') == 'parismusees':   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
         return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour'}.get(mm, 'Painting')
+    if w.get('grow') == 'chicago2':   # Chicago round two (4 Dec 2026): from the holder's type, kept in macroMedium and the title
+        t = w.get('title', ''); md = w.get('medium', '')
+        if t.startswith('Portrait of') and mm == 'Scroll & Paper': return 'Painting'
+        if mm == 'Scroll & Paper': return 'Book & Manuscript'
+        if mm == 'Drawing': return 'Book & Manuscript' if 'Manuscript cutting' in md or "Qur'an" in t or 'Garden Scene' in t else 'Drawing & Watercolour'
+        if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
+        if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
+        return 'Craft & Object'
     if w.get('grow') == 'cleveland2':   # Cleveland round two (4 Dec 2026): macroMedium set from the holder's own type
         return {'Scroll & Paper': 'Book & Manuscript', 'Drawing': 'Drawing & Watercolour', 'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph'}.get(mm, 'Craft & Object')
     if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
