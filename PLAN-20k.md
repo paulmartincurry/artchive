@@ -32,3 +32,4 @@ Background jobs die when a reply ends or the sandbox restarts. Before ending a r
 
 ## Log
 - 4 Dec 2026: goal set (20,000; notes at least 74%; writing creeps up). Modern writing round, 39 pieces. Paris round one, 126 works, 54 notes. Site 15,071 (12,630 art, 2,441 writing); notes 74.3%.
+- 4 Dec 2026: Cleveland round two, 209 works (manuscripts, textiles, drawings, enamel, lacquer, glass), 147 notes. Site 15,280 (12,839 art, 2,441 writing); notes 74.2% (just under 74.3: recover it with the next round's notes). Paris listing resumed (pp_paint, carn_paint …).
