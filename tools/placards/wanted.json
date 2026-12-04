@@ -109,6 +109,12 @@
 "n": 119
 },
 {
+"name": "Solon",
+"born": -629,
+"died": -559,
+"n": 117
+},
+{
 "name": "Strabo",
 "born": -62,
 "died": 23,
@@ -571,12 +577,6 @@
 "n": 50
 },
 {
-"name": "Mikalojus Konstantinas Čiurlionis",
-"born": 1875,
-"died": 1911,
-"n": 49
-},
-{
 "name": "Niko Pirosmani",
 "born": 1862,
 "died": 1918,
@@ -766,12 +766,6 @@
 "name": "Alessandro Algardi",
 "born": 1598,
 "died": 1654,
-"n": 40
-},
-{
-"name": "Antoine-Jean Gros",
-"born": 1771,
-"died": 1835,
 "n": 40
 },
 {
@@ -1038,24 +1032,10 @@
 "n": 23
 },
 {
-"name": "Equestrian Portrait of Charles V",
-"maker": "Titian",
-"year": 1548,
-"holder": "Museo del Prado",
-"n": 23
-},
-{
 "name": "La Belle Jardinière",
 "maker": "Raphael",
 "year": 1507,
 "holder": "Department of Paintings of the Louvre",
-"n": 23
-},
-{
-"name": "Madonna della Seggiola",
-"maker": "Raphael",
-"year": 1513,
-"holder": "Galleria Palatina",
 "n": 23
 },
 {
@@ -1220,13 +1200,6 @@
 "n": 21
 },
 {
-"name": "Diana and Actaeon",
-"maker": "Titian",
-"year": 1557,
-"holder": "National Gallery",
-"n": 21
-},
-{
 "name": "Indian Widow",
 "maker": "Joseph Wright of Derby",
 "year": 1785,
@@ -1238,13 +1211,6 @@
 "maker": "Pierre-Auguste Renoir",
 "year": 1874,
 "holder": "Courtauld Institute of Art",
-"n": 21
-},
-{
-"name": "Madonna del Prato",
-"maker": "Raphael",
-"year": 1505,
-"holder": "Kunsthistorisches Museum",
 "n": 21
 },
 {
@@ -1283,20 +1249,6 @@
 "n": 21
 },
 {
-"name": "The Disrobing of Christ",
-"maker": "El Greco",
-"year": 1578,
-"holder": "Toledo Cathedral",
-"n": 21
-},
-{
-"name": "The Rape of the Daughters of Leucippus",
-"maker": "Jan Wildens",
-"year": 1618,
-"holder": "Bavarian State Painting Collections",
-"n": 21
-},
-{
 "name": "They Did Not Expect Him",
 "maker": "Ilya Repin",
 "year": 1888,
@@ -1315,13 +1267,6 @@
 "maker": "Sandro Botticelli",
 "year": 1483,
 "holder": "Uffizi Gallery",
-"n": 20
-},
-{
-"name": "Madonna of the Pinks",
-"maker": "Raphael",
-"year": 1506,
-"holder": "National Gallery",
 "n": 20
 },
 {
@@ -1724,13 +1669,6 @@
 "n": 18
 },
 {
-"name": "Rubens and Isabella Brant in the honeysuckle bower",
-"maker": "Peter Paul Rubens",
-"year": 1609,
-"holder": "Bavarian State Painting Collections",
-"n": 18
-},
-{
 "name": "Saint Luke Drawing the Virgin",
 "maker": "Rogier van der Weyden",
 "year": 1437,
@@ -2053,13 +1991,6 @@
 "n": 17
 },
 {
-"name": "Venus and Mars Surprised by Vulcan",
-"maker": "Jacopo Tintoretto",
-"year": 1555,
-"holder": "Bavarian State Painting Collections",
-"n": 17
-},
-{
 "name": "Victory Boogie Woogie",
 "maker": "Piet Mondrian",
 "year": 1942,
@@ -2183,13 +2114,6 @@
 "maker": "Édouard Manet",
 "year": 1877,
 "holder": "Foundation E.G. Bührle Collection",
-"n": 16
-},
-{
-"name": "Madonna of the Rose",
-"maker": "Raphael",
-"year": 1517,
-"holder": "Museo del Prado",
 "n": 16
 },
 {
@@ -2354,13 +2278,6 @@
 "n": 16
 },
 {
-"name": "The Wounded Man",
-"maker": "Gustave Courbet",
-"year": 1849,
-"holder": "Musée d'Orsay",
-"n": 16
-},
-{
 "name": "Tree Roots",
 "maker": "Vincent van Gogh",
 "year": 1890,
@@ -2414,13 +2331,6 @@
 "maker": "Rembrandt",
 "year": 1626,
 "holder": "Musée Cognacq-Jay",
-"n": 15
-},
-{
-"name": "Basket of Fruit",
-"maker": "Caravaggio",
-"year": 1600,
-"holder": "Pinacoteca Ambrosiana",
 "n": 15
 },
 {
@@ -2554,13 +2464,6 @@
 "maker": "Andrea Mantegna",
 "year": 1495,
 "holder": "Department of Paintings of the Louvre",
-"n": 15
-},
-{
-"name": "Madonna of Loreto",
-"maker": "Raphael",
-"year": 1509,
-"holder": "Borghese Collection",
 "n": 15
 },
 {
@@ -3145,13 +3048,6 @@
 "n": 14
 },
 {
-"name": "The Adoration of the Golden Calf",
-"maker": "Nicolas Poussin",
-"year": 1634,
-"holder": "National Gallery",
-"n": 14
-},
-{
 "name": "The Apotheosis of Homer",
 "maker": "Jean-Auguste-Dominique Ingres",
 "year": 1827,
@@ -3296,13 +3192,6 @@
 "maker": "Hugo van der Goes",
 "year": 1470,
 "holder": "Kunsthistorisches Museum",
-"n": 14
-},
-{
-"name": "View of Arles, Flowering Orchards",
-"maker": "Vincent van Gogh",
-"year": 1889,
-"holder": "Bavarian State Painting Collections",
 "n": 14
 },
 {

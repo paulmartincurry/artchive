@@ -22,6 +22,8 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
+    if w.get('grow') == 'parismusees':   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
+        return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour'}.get(mm, 'Painting')
     if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
         return {'Painting': 'Painting', 'Diagram, Cyanotype & Textile': 'Textile', 'Sculpture & Metalwork': 'Craft & Object'}.get(mm, 'Painting')
     if w.get('grow') in ('mkg', 'mnar'):   # MKG and Romanian records are German only and the medium is blank: the round set the group from the holder's own object type
