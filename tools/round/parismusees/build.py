@@ -1,13 +1,14 @@
 import json,re,sys,os,glob
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
-os.chdir('/home/claude/r95'); exec(open('ann.py').read()); exec(open('notes.py').read()); EV=[]
+os.chdir('/home/claude/r95'); exec(open('ann.py').read()); exec(open('notes.py').read()); exec(open('notes2.py').read()); N.update(N2); EV=json.load(open('/home/claude/artchive/data/parismusees-notes.json'))
 APPLY='--apply' in sys.argv
 AC=json.load(open('autocrop.json')); AC.update(CROP)
 PK=json.load(open('picks.json'))
 P='/home/claude/artchive/data/works.js'; s=open(P,encoding='utf8').read(); a0,b0=s.index('['),s.rindex(']')+1; d=json.loads(s[a0:b0])
 def key(t,a): return re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',t).lower())+'|'+re.sub(r'[^a-z0-9]','',a.lower())
 have={key(w['title'],w['artist']) for w in d}
+HAVE_SRC={w['sourceUrl']:w for w in d if w.get('grow')=='parismusees'}
 B='https://www.parismuseescollections.paris.fr'
 MUS={'Maison de Victor Hugo - Hauteville House':('Maison de Victor Hugo – Hauteville House, Paris','Maison de Victor Hugo'),
      'Musée Carnavalet, Histoire de Paris':('Musée Carnavalet – Histoire de Paris','Musée Carnavalet – Histoire de Paris'),
@@ -99,6 +100,15 @@ n0=max(int(w['id'][6:]) for w in d if w['id'].startswith('VAULT-')); desc=[]; os
 for i in PK:
     if i not in A or not os.path.exists(f'obj/{i}.json') or not os.path.exists(f'raw/{i}.jpg'): miss.append(i); continue
     o=json.load(open(f'obj/{i}.json')); subj,mood,ten,gloss,see,score=A[i]
+    if B+o['url'] in HAVE_SRC:
+        w=HAVE_SRC[B+o['url']]
+        if i in N and not (w.get('note') or '').strip():
+            nt,ev=N[i]; txt=' '.join(str(v) for v in o.values())
+            for e in ev: assert e in txt,(i,e)
+            w['note']=nt; w.pop('labelOnly',None); w['noteSource']=w['sourceUrl']; w['noteRev']=4
+            w['auditNote']+=" Note written in English from the holder's French (4 Dec 2026); the French sentences are kept as evidence in data/parismusees-notes.json."
+            EV.append({'id':w['id'],'node':i,'note':nt,'evidence':ev,'src':w['sourceUrl']}); print('NOTE',w['id'],w['title'][:40])
+        continue
     if not o['cc0']: print('NOT CC0',i); continue
     for mk in MUS:
         if o['field-musee'].startswith(mk): o['field-musee']=mk
@@ -108,7 +118,7 @@ for i in PK:
     dl,ys=date(o); assert ys,(i,'no date'); y0=(min(ys)+max(ys))//2; assert max(ys)<=1930,(i,dl)
     hold=re.sub(r'\s+',' ',o['title']).strip().strip('"').strip()
     if o.get('field-denominations','').startswith('Affiche'): t=ten
-    elif ten and ten.strip('"').lower()!=hold.lower(): t=f'{ten} ({hold})'
+    elif ten and ten.strip('"').lower()!=hold.lower(): t=f"{ten} ({re.sub(r'\s*\((.*?)\)', r', \1', hold)})"
     else: t=hold
     if key(t,artist) in have: t=f'{t}, {ys[0]}'
     assert key(t,artist) not in have,(i,t); have.add(key(t,artist))

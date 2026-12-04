@@ -134,3 +134,17 @@ A.update({
 '131102':(DB,H,'Infernale Sorcellerie, par Mlle Dicka','poster magician conjurer woman illusion devil skeleton','A woman magician in a red devil costume waves a wand over a glowing ball, a skeleton and imps around her. Feel: playful, spooky, bold, theatrical.',220),
 '210077':(DB,D,'Vianden through a Spider\'s Web (Vianden à travers une toile d\'araignée)','vianden spider web spiderweb window ruin ink victor hugo','A spider sits at the centre of a web strung across a broken window, the village faint beyond. Feel: eerie, delicate, desolate, strange.',240),
 })
+CROP['223178']=[0.04,0.035,0.96,0.935]
+A.update({
+'170861':(MG,Y,'Théâtre de l\'Opéra, Carnaval 1896, Samedi 1er Février: Grande Redoute Parée & Masquée','poster opera carnival masked ball cheret 1896 pierrot','A laughing blonde woman in white leans back against a man in black tails who holds up a fan, flames of orange behind. Feel: giddy, glamorous, hot, festive.',220),
+'210066':(SS,D,'La Durande','durande steamship toilers of the sea ship ink wash victor hugo','A dark steamship with a tall funnel sits in a murky green-brown wash of sea and sky. Feel: brooding, still, murky, lost.',220),
+'213050':(DB,D,'The Mouth of Shadow','bouche d ombre mouth of shadow dark ink cave victor hugo','A pale upright shape glows at the bottom of a black, blotted ground of ink. Feel: abyssal, eerie, dark, strange.',225),
+'210036':(MG,D,'The Burg in the Storm','burg castle storm night ink victor hugo','A towered castle glows faintly in black storm clouds above a dark slope. Feel: ominous, gothic, stormy, dark.',235),
+'210538':(MG,D,'A Tower in the Light of a Storm','tower storm light ink stencil victor hugo','A tall broken tower is lit in jagged white against a black, blotted ground. Feel: stark, electric, eerie, wild.',230),
+'210384':(DB,D,'The Serpent','serpent sea monster sea serpent ink victor hugo','A great coiled sea serpent rises dark from churning water, its loops filling the sheet. Feel: monstrous, murky, menacing, wild.',235),
+'210548':(SS,D,'"Torquemada"','torquemada sea waves breakwater storm ink victor hugo','Dark waves break in rows across a black sheet, the word TORQUEMADA faint in the sky above. Feel: violent, dark, relentless, grim.',225),
+'210266':(DB,S,'Siren and Satyr, Caryatids of a House in Frankfurt','siren satyr caryatids frankfurt carving ink victor hugo','Two carved figures, a siren and a satyr, twist on the corner of an old house in brown ink and wash. Feel: grotesque, ornate, lively, dark.',210),
+'210229':(MG,D,'The Burg in Moonlight','burg castle moonlight night spire ink victor hugo','A dark spire and castle stand under a violet night sky above black trees. Feel: nocturnal, gothic, hushed, eerie.',235),
+'210015':(SS,D,'"Encounter at Sea"','capsized ship wreck sea encounter ink victor hugo','A capsized ship lies keel up on a grey sea, two broken masts sticking out of the water. Feel: desolate, ominous, stark, cold.',235),
+'210550':(DB,D,'The Bowels of the Leviathan','leviathan ship hull monster ink victor hugo','The ribbed dark inside of a great hull curves like the gut of a beast, lit in brown wash. Feel: cavernous, monstrous, eerie, dark.',230),
+})
