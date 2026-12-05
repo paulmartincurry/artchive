@@ -1,0 +1,7 @@
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX aat: <http://vocab.getty.edu/aat/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?o (SAMPLE(?l) AS ?lab) (SAMPLE(?p) AS ?page) (SAMPLE(?r) AS ?img) WHERE {
+ ?o crm:P2_has_type aat:300265483 ; crm:P138i_has_representation ?r .
+ OPTIONAL { ?o rdfs:label ?l } OPTIONAL { ?o crm:P129i_is_subject_of ?p . FILTER(STRSTARTS(STR(?p),"https://www.getty.edu/art/collection/object/")) }
+} GROUP BY ?o
