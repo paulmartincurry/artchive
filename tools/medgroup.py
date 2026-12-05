@@ -38,7 +38,7 @@ def group(w):
         if 'Poster' in t: return 'Poster & Graphic'
         if 'Cape' in t or 'Hat' in t or 'Badge' in t or 'Table' in t or 'Lamp' in t or 'Scrimshaw' in t or 'Retablo' in t: return 'Craft & Object'
         return {'Photograph & Film':'Photograph','Print & Woodcut':'Print','Drawing':'Drawing & Watercolour','Painting':'Painting','Cyanotype & Textile':'Textile','Craft & Object':'Textile' if 'Sheba' in t else 'Craft & Object'}.get(mm,'Craft & Object')
-    if w.get('grow') == 'rijks2':   # Rijksmuseum objects round (5 Dec 2026): textiles, sculpture, the rest Craft & Object
+    if w.get('grow') in ('rijks2','rijks3'):   # Rijksmuseum objects round (5 Dec 2026): textiles, sculpture, the rest Craft & Object
         return {'Diagram, Cyanotype & Textile':'Textile','Sculpture & Metalwork':'Sculpture'}.get(mm,'Craft & Object')
     if w.get('grow') == 'nasm':   # NASM round (5 Dec 2026): aircraft, engines, models, a balloon basket and a bandbox
         return 'Craft & Object'
