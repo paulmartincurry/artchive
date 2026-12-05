@@ -33,6 +33,11 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'cleveland4':   # Cleveland round four (5 Dec 2026): objects, sculpture, textiles
+        t=w.get('title','')
+        if w.get('macroMedium')=='Diagram, Cyanotype & Textile': return 'Textile'
+        if re.search(r'Relief|Figure|Madonna|Saint|Vishnu|^Bhu|Griffin|Capital|Stela|Head|Frieze|Diptych|Triptych|Crucifixion|Pyx|Venus|Ugolino|Allegory|Chronos|Pax|Plaque: |Plaque with|Plaque from|Ivory Plaque|Trussing|Seated Couple|Liu Haichan|Horse|Buffalo', t): return 'Sculpture'
+        return 'Craft & Object'
     if w.get('grow') == 'mia2':   # Minneapolis round two (5 Dec 2026)
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if re.search(r'Garland Sutra|Brief Sketch of Artisans|Klinger, Beethoven|Book of Hours|Antiphonary|Ketubah|Family register', t): return 'Book & Manuscript'
