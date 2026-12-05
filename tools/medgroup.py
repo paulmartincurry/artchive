@@ -23,7 +23,7 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') == 'parismusees':   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
+    if w.get('grow') in ('parismusees','parismusees2'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
         return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour'}.get(mm, 'Painting')
     if w.get('grow') == 'chicago2':   # Chicago round two (4 Dec 2026): from the holder's type, kept in macroMedium and the title
         t = w.get('title', ''); md = w.get('medium', '')
