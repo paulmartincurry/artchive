@@ -33,6 +33,9 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'cleveland3':   # Cleveland round three (5 Dec 2026): paintings and prints, by the holder's own type; posters by title
+        if mm == 'Painting': return 'Painting'
+        return 'Poster & Graphic' if re.search(r'Le Rêve|The Dream|Hellé|Bruant|Escarmouche|Passagère|Heure du silence|Exposition 1900|Sheet Music', w.get('title', '')) else 'Print'
     if w.get('grow') == 'cleveland2':   # Cleveland round two (4 Dec 2026): macroMedium set from the holder's own type
         return {'Scroll & Paper': 'Book & Manuscript', 'Drawing': 'Drawing & Watercolour', 'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph'}.get(mm, 'Craft & Object')
     if w.get('grow') == 'colbase':   # holder records thin on medium: the round set macroMedium by ColBase's own type
