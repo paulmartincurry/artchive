@@ -33,6 +33,13 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'nmaa':   # NMAA round (5 Dec 2026): from the holder's object type, kept in macroMedium
+        t=w.get('title',''); md=(w.get('medium') or '').lower()
+        if t.startswith('Tapestry') or 'kesi' in md or 'velvet' in md or mm=='Diagram, Cyanotype & Textile': return 'Textile'
+        if mm=='Print & Woodcut': return 'Print'
+        if mm=='Sculpture & Metalwork': return 'Sculpture'
+        if mm=='Craft & Object': return 'Craft & Object'
+        return 'Book & Manuscript' if 'Vasanta Vilasa' in t else 'Painting'
     if w.get('grow') == 'saam':
         return 'Textile' if w.get('macroMedium')=='Diagram, Cyanotype & Textile' or 'Textile' in w.get('title','') else 'Painting'
     if w.get('grow') == 'cleveland4':   # Cleveland round four (5 Dec 2026): objects, sculpture, textiles
