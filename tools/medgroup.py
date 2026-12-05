@@ -86,6 +86,8 @@ def group(w):
         return 'Poster & Graphic' if re.search(r'Le Rêve|The Dream|Hellé|Bruant|Escarmouche|Passagère|Heure du silence|Exposition 1900|Sheet Music', w.get('title', '')) else 'Print'
     if w.get('grow') == 'cleveland2':   # Cleveland round two (4 Dec 2026): macroMedium set from the holder's own type
         return {'Scroll & Paper': 'Book & Manuscript', 'Drawing': 'Drawing & Watercolour', 'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph'}.get(mm, 'Craft & Object')
+    if w.get('grow') == 'photochrom':   # LoC photochrom round (5 Dec 2026)
+        return 'Photograph'
     if w.get('grow') == 'getty4':   # Getty drawings round (5 Dec 2026)
         return 'Drawing & Watercolour'
     if w.get('grow') == 'getty3':   # Getty paintings round (5 Dec 2026): all paintings
