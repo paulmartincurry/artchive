@@ -1,0 +1,42 @@
+import json,re,sys,collections
+APPLY='--apply' in sys.argv
+C=[c for c in json.load(open('/home/claude/r117w/cut13.json')) if True]
+P='/home/claude/artchive/data/works.js'; s=open(P,encoding='utf8').read(); a0,b0=s.index('['),s.rindex(']')+1; d=json.loads(s[a0:b0])
+L=[w for w in d if w['itemType']!='art']
+def key(t,a): return re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',t).lower())+'|'+re.sub(r'[^a-z0-9]','',a.lower())
+have={key(w['title'],w['artist']) for w in d}
+pal={}
+for w in L: pal.setdefault(w.get('emotionShort'),w.get('palette'))
+SUBJ={'Death':'Skulls & Death','War':'Rebellion & War','God':'Gods & Cosmos','Art':'Mirrors & Gardens','Love':'Mirrors & Gardens','Earth':'Mirrors & Gardens'}
+COL={'Dread':'Obsidian & Ink','Melancholy':'Indigo & Prussian','Fury':'Crimson & Rust','Sublime':'Ochre & Gold','Yearning':'Crimson & Rust','Resolve':'Parchment & Bone','Dark Humor':'Verdigris & Forest'}
+MR={'United States':'Americas','England':'Europe','Austria':'Europe','Germany':'Europe','Ireland':'Europe','Italy':'Europe','France':'Europe','Arabia':'Near East & South Asia','Caribbean':'Americas','Mexico':'Americas'}
+MR['France']='Europe'; MR['India']='Near East & South Asia'; MR['New Zealand']='Africa, Oceania & Indigenous Americas'; MR.update({'Turkey':'Near East & South Asia','Greece':'Europe','Spain':'Europe'})
+n0=max(int(w['id'][4:]) for w in d if w['id'].startswith('LIT-')); out=[]
+for c in C:
+    k=key(c['title'],c['artist']); assert k not in have,(c['title']); have.add(k)
+    n0+=1; lid=f'LIT-{n0}'
+    gf='Verse & Epigraph' if c['k']=='V' else ('Aphorism & Treatise' if c['med']=='Essay' else 'Fever Prose & Monologue')
+    gid=re.search(r'#(\d+)',c['src']).group(1); url=f'https://www.gutenberg.org/ebooks/{gid}'
+    an=(f"Modern writing round eight, 5 Dec 2026 (Paul: writing creeps up with the art toward 20,000, leaning on plain speech that reads modern). "
+        f"Text cut by line or paragraph from {c['src']}, not retyped; the pull quote checked letters-only against it. ")
+    if c.get('mag'):
+        lead='"This etext was produced from '+c['mag']+'."'
+        an+="The file's own note: "+lead+' and "Extensive research did not uncover any evidence that the U.S. copyright on this publication was renewed." Free in the United States on that documented non-renewal; take down at once if a rights holder asks. '
+
+    if c.get('wrap3'): an+="Long lines that the file wraps onto an indented second line are joined. "
+    if c.get('wrap'): an+="Long lines that the file wraps onto an indented second line are joined. "
+    if c['id']==72890: an+="The book's own note says these stories were written at various dates previous to 1914; the date line gives that and the collection's year. "
+    if c.get('keepindent'): an+="Indents kept from the Gutenberg text as no-break spaces. "
+    an+="Double hyphens set as dashes, italics underscores dropped."
+    r={'id':lid,'pocketNo':f'POCKET POETS · NO. {n0}','itemType':'literature','title':c['title'],'artist':c['artist'],'dateLabel':c['date'],'yearNum':c['y'],
+       'eraBucket':'1920–Now' if c['y']>1920 else '1800–1920','colorFamily':COL[c['mood']],'graphicForm':gf,'craftSpec':'',
+       'searchTags':('literature quote '+gf.lower()+' '+c['med'].lower()+' '+c['artist'].lower()),'region':c['reg'],'medium':c['med'],
+       'subjectShort':SUBJ[c['shelf']],'emotionShort':c['mood'],'macroRegion':MR[c['reg']],'macroMedium':'Literature & Verse',
+       'hook':c['hook'],'excerpt':c['hook'],'fullText':c['full'],'originalScript':'','scriptName':'','imageUrl':'','highResUrl':url,'sourceUrl':url,
+       'museum':'Pocket Poets Canon','note':'','quote':c['hook'],'quoteAuthor':f"{c['artist']} — {c['title']} ({c['date'].split(';')[0]})",
+       'palette':pal.get(c['mood']),'iconicScore':140,'isSeed':True,'shelf':c['shelf'],'audit':'verified','auditNote':an,'noteRev':4,'noteSource':'',
+       'grow':'words13','fame':65 if c['artist'] in ('Ernest Hemingway','F. Scott Fitzgerald','Aldous Huxley','Willa Cather') else 60,'labelOnly':True}
+    if c.get('translator'): r['translator']=c['translator']
+    out.append(r); print(lid,c['title'][:50],'|',c['artist'])
+if APPLY:
+    d+=out; open(P,'w',encoding='utf8').write(s[:a0]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+s[b0:]); print('APPLIED',len(out))
