@@ -33,6 +33,14 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'chndm':   # CHNDM round (5 Dec 2026): Cooper Hewitt designs, wallpapers, textiles, glass, oil sketches
+        t=w.get('title',''); md=(w.get('medium') or '').lower()
+        if mm=='Poster & Graphic': return 'Poster & Graphic'
+        if mm=='Print & Woodcut': return 'Print'
+        if mm=='Diagram, Cyanotype & Textile': return 'Textile' if (re.search(r'Textile|Gloves|Sampler|sampler|Embroidered|Paul et Virginie',t) or re.search(r'silk|linen|wool|cotton',md)) else 'Print'
+        if mm=='Painting' and 'oil' in md: return 'Painting'
+        if mm in ('Painting','Drawing'): return 'Drawing & Watercolour'
+        return 'Craft & Object'
     if w.get('grow') == 'nmaa':   # NMAA round (5 Dec 2026): from the holder's object type, kept in macroMedium
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if t.startswith('Tapestry') or 'kesi' in md or 'velvet' in md or mm=='Diagram, Cyanotype & Textile': return 'Textile'
