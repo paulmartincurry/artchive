@@ -23,8 +23,10 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') in ('parismusees','parismusees2','parismusees3'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
-        return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour', 'Craft': 'Craft & Object', 'Print': 'Print'}.get(mm, 'Painting')
+    if w.get('grow') == 'staedel2':   # Städel round two (5 Dec 2026): macroMedium set in build from the holder's object type
+        return mm or 'Painting'
+    if w.get('grow') in ('parismusees','parismusees2','parismusees3','parismusees4'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
+        return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour', 'Craft': 'Craft & Object', 'Print': 'Print', 'Sculpture': 'Sculpture'}.get(mm, 'Painting')
     if w.get('grow') == 'chicago2':   # Chicago round two (4 Dec 2026): from the holder's type, kept in macroMedium and the title
         t = w.get('title', ''); md = w.get('medium', '')
         if t.startswith('Portrait of') and mm == 'Scroll & Paper': return 'Painting'

@@ -1,0 +1,15 @@
+N4={
+'182821':("The base carries the reign mark of the Tongzhi emperor.",["sur la base marque Tongzhi."]),
+'1023208':("Ohara Koson signed this print Shōson. It is in the tall, narrow format called ō-tanzaku, and the bird is an aosagi, the Japanese grey heron.",["Signature - 祥邨 [Shōson]","Estampe de format ō-tanzaku vertical représentant un héron cendré (en japonais : aosagi 青鷺) survolant des roseaux."]),
+'182655':("The cylinder is a common Japanese tea-bowl shape called tsutsu-gata, bamboo form, and the sides imitate bamboo fibre. The museum's old inventory gave it to Ko-Kutani; it is now given to the Yoshidaya kiln in Kaga.",["connue sous le nom de \"forme de bambou\" (tsutsu-gata)","Ancienne attribution \"Ko-ta-ni\"","Manufacture Yoshidaya (Kaga)"]),
+'182647':("The museum places this Arita dish in the aode ko-Kutani style.",["Style \"aode ko-Kutani\"."]),
+'183569':("The owl is a vessel from a tomb, made to hold fermented drink for the dead.",["Vase en forme de hibou, élément du mobilier funéraire destiné à contenir des boissons fermentées."]),
+'184804':("The scroll carries a colophon by Pan Feisheng, who lived from 1858 to 1934.",["Colophon de Pan Feisheng (1858-1934)"]),
+'182703':("The Kenzan signature under the glaze is false: the bowl was made in the style of Ogata Kenzan, not by him. A break has been mended with gold lacquer.",["Signature (falsifiée)","Style d'Ogata Kenzan.","Réparation au laque doré (nashiji)."]),
+'183132':("The figure has a non-Chinese face, a short tunic and a pointed cap, and the museum suggests he may be a Sogdian, from the merchant peoples of Central Asia.",["Personnage masculin d'aspect non-Han.","Il s'agit peut-être d'un Sogdien."]),
+'184616':("The camel is 84 centimetres tall. A double saddlebag decorated with grimacing masks rests on a pack frame between its humps.",["Hauteur : 84.3 cm","Une double besace ornée de masques grimaçants repose sur un bât entre les deux bosses."]),
+'183083':("The rider's head was left unglazed.",["Tête non émaillée."]),
+'184075':("The head and hands are separate pieces. The museum keeps the body and the head in different storage places.",["Tête et mains mobiles.","Le corps se trouve en C - VIII - A, et la tête en C - VII - B."]),
+'184637':("The bodhisattva is shown in the form called Jiuku Guanyin.",["Avalokitevara sous son aspect Jiuku Guanyin 九庫觀音."]),
+'184864':("The lotus base is engraved with the reign mark of the Yongle emperor in the three languages of Chinese esoteric Buddhism.",["Le socle en lotus porte la marque de règne de l'empereur Yongle gravée dans les trois langues du buddhisme ésotérique chinois."]),
+}
