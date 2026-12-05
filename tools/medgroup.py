@@ -33,6 +33,12 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'mia2':   # Minneapolis round two (5 Dec 2026)
+        t=w.get('title',''); md=(w.get('medium') or '').lower()
+        if re.search(r'Garland Sutra|Brief Sketch of Artisans|Klinger, Beethoven|Book of Hours|Antiphonary|Ketubah|Family register', t): return 'Book & Manuscript'
+        if re.search(r'Aristide Bruant|Ubu', t): return 'Poster & Graphic'
+        if w.get('macroMedium')!='Diagram, Cyanotype & Textile' and re.search(r'woodblock|lithograph|monotype|etching', md): return 'Print'
+        if w.get('macroMedium')=='Diagram, Cyanotype & Textile': return 'Textile'
     if w.get('grow') == 'cleveland3':   # Cleveland round three (5 Dec 2026): paintings and prints, by the holder's own type; posters by title
         if mm == 'Painting': return 'Painting'
         return 'Poster & Graphic' if re.search(r'Le Rêve|The Dream|Hellé|Bruant|Escarmouche|Passagère|Heure du silence|Exposition 1900|Sheet Music', w.get('title', '')) else 'Print'
