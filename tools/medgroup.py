@@ -33,6 +33,11 @@ def group(w):
         if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
         if mm == 'Sculpture & Metalwork' and not re.search(r'Container|Cauldron|Pendant|Coffer|Monstrance|Triptych|Plaque', t): return 'Sculpture'
         return 'Craft & Object'
+    if w.get('grow') == 'nmah':   # NMAH round (5 Dec 2026): from the holder's object type, kept in macroMedium
+        t=w.get('title','')
+        if 'Poster' in t: return 'Poster & Graphic'
+        if 'Cape' in t or 'Hat' in t or 'Badge' in t or 'Table' in t or 'Lamp' in t or 'Scrimshaw' in t or 'Retablo' in t: return 'Craft & Object'
+        return {'Photograph & Film':'Photograph','Print & Woodcut':'Print','Drawing':'Drawing & Watercolour','Painting':'Painting','Cyanotype & Textile':'Textile','Craft & Object':'Textile' if 'Sheba' in t else 'Craft & Object'}.get(mm,'Craft & Object')
     if w.get('grow') == 'npg':   # NPG round (5 Dec 2026): portraits; posters by title
         t=w.get('title','')
         if re.search(r'Roll Call|Isadora Duncan|Champion Match|I Am Coming|Penfield|Josephine Baker',t) and mm=='Print & Woodcut': return 'Poster & Graphic'
