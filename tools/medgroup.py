@@ -86,6 +86,7 @@ def group(w):
         return 'Poster & Graphic' if re.search(r'Le Rêve|The Dream|Hellé|Bruant|Escarmouche|Passagère|Heure du silence|Exposition 1900|Sheet Music', w.get('title', '')) else 'Print'
     if w.get('grow') == 'cleveland2':   # Cleveland round two (4 Dec 2026): macroMedium set from the holder's own type
         return {'Scroll & Paper': 'Book & Manuscript', 'Drawing': 'Drawing & Watercolour', 'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph'}.get(mm, 'Craft & Object')
+    if w.get('grow') == 'rijks4': return 'Painting'   # Rijksmuseum paintings round two (5 Dec 2026)
     if w.get('grow') in ('colbase', 'colbase2'):   # holder records thin on medium: the round set macroMedium by ColBase's own type
         if 'Woodblock print' in (w.get('medium') or ''): return 'Print'
         return {'Painting': 'Painting', 'Diagram, Cyanotype & Textile': 'Textile', 'Sculpture & Metalwork': 'Craft & Object'}.get(mm, 'Painting')
