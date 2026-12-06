@@ -1,0 +1,22 @@
+def G(t,a,y,gid,pub=''): return f"{t}, {a}{' ('+pub+')' if pub else ''} ({y}), Project Gutenberg #{gid}"
+def S(**k): k.setdefault('k','P'); return k
+KU=G('Intellectual Things','Stanley J. Kunitz',1930,79603,'Doubleday, Doran, Garden City; copyright 1929, 1930')
+EW=G('Ex-Wife','Ursula Parrott',1929,79551,'Jonathan Cape and Harrison Smith, New York')
+BG=G('Bad Girl','Viña Delmar',1928,79694,'Harcourt, Brace, New York')
+DM=G('Drift and Mastery','Walter Lippmann',1914,79553,'Mitchell Kennerley, New York')
+MC=G('Medieval Cities: Their Origins and the Revival of Trade','Henri Pirenne, translated by Frank D. Halsey',1925,79759,'Princeton University Press')
+GM=G('Gallipoli Memories','Compton Mackenzie',1929,79882,'Cassell, London')
+LR=G('The Little Review, November 1917 (Vol. IV, No. 7)','ed. Margaret Anderson',1917,79714,'New York')
+C=[
+S(id=79603,k='V',decap=1,a='DISSOLVING in the chemic vat',b='This is his spirit’s trinity.',title='Change',artist='Stanley Kunitz',date='1930',y=1930,med='Poem',shelf='Earth',mood='Sublime',reg='United States',hook='Becoming, never being, till\nBecoming is a being still.',src=KU),
+S(id=79603,k='V',decap=1,a='I WAIT. I deepen in the room.',b='The Moon, the Moon, is at the door!',title='Twilight',artist='Stanley Kunitz',date='1930',y=1930,med='Poem',shelf='Earth',mood='Yearning',reg='United States',hook='The Moon, the Moon, is at the door!',src=KU),
+S(id=79603,k='V',decap=1,a='I DREAMED that I was old',b='Remembering how in my youth I cried.',title='I Dreamed That I Was Old',artist='Stanley Kunitz',date='1930',y=1930,med='Poem',shelf='Death',mood='Melancholy',reg='United States',hook='I wept with bitter longing, not\nRemembering how in my youth I cried.',src=KU),
+S(id=79603,k='V',decap=1,a='LISTEN: from sleep’s long pillow I arise',b='The generations marching to the sun.',title='Last Words',artist='Stanley Kunitz',date='1930',y=1930,med='Poem',shelf='Death',mood='Resolve',reg='United States',hook='Are the leaves red now? No matter. Trees are green.',src=KU),
+S(id=79551,a='My husband left me four years ago.',n=1,title='Ex-Wife — My husband left me',artist='Ursula Parrott',date='1929',y=1929,med='Novel',shelf='Love',mood='Dark Humor',reg='United States',hook='My husband left me four years ago. Why—I don’t precisely understand, and never did. Nor, I suspect, does he.',src=EW),
+S(id=79694,a='The famous and beloved excursion steamer',n=2,title='Bad Girl — All for a dollar twenty-five',artist='Viña Delmar',date='1928',y=1928,med='Novel',shelf='Love',mood='Yearning',reg='United States',hook='She gave them the magic of a river moon and romance, too, and all for a dollar twenty-five.',src=BG),
+S(id=79553,a='We are unsettled to the very roots of our being.',n=1,title='Drift and Mastery — Unsettled to the very roots',artist='Walter Lippmann',date='1914',y=1914,med='Essay',shelf='Art',mood='Resolve',reg='United States',hook='We have changed our environment more quickly than we know how to change ourselves.',src=DM),
+S(id=79759,a='The first thing which should be considered is the status',n=1,title='Medieval Cities — The air of the city makes free',artist='Henri Pirenne',date='1925',y=1925,med='Essay',shelf='Earth',mood='Resolve',reg='Belgium',translator='Frank D. Halsey',hook='Every serf who had lived for a year and a day within the city limits had it by definite right',src=MC),
+S(id=79882,a='It was strangely exhilarating to hear from Patrick Shaw-Stewart',n=1,fn=1,title='Gallipoli Memories — A longer emptiness',artist='Compton Mackenzie',date='1929',y=1929,med='Memoir',shelf='War',mood='Melancholy',reg='Scotland',hook='presage of a longer emptiness which would never again be filled in quite the same old way',src=GM),
+S(id=79714,k='V',a='The keenest of swords plunges into leaping water',b='For I am shrivelled by the lack of him.',title='A Woman Speaks',artist='Li Bai',date='8th century; English 1917',y=750,med='Poem',shelf='Love',mood='Melancholy',reg='China (Tang Dynasty)',translator='Sasaki and Maxwell Bodenheim',hook='The keenest of swords plunges into leaping water\nAnd cannot cut it.\nMy love for you is like that sword,\nBut winds around your heart.',src=LR),
+S(id=79714,a='On the whole, I do not even dislike him.',n=1,title='Imaginary Letters, VI — Anything that amuses me',artist='Ezra Pound',date='1917',y=1917,med='Letter',shelf='Art',mood='Dark Humor',reg='United States',hook='I am civilized man; I can put up with anything that amuses me.',src=LR),
+]

@@ -27,6 +27,13 @@ def group(w):
         return mm or 'Painting'
     if w.get('grow') in ('parismusees','parismusees2','parismusees3','parismusees4'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
         return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour', 'Craft': 'Craft & Object', 'Print': 'Print', 'Sculpture': 'Sculpture'}.get(mm, 'Painting')
+    if w.get('grow') == 'chicago3':   # Chicago round three (6 Dec 2026)
+        t = w.get('title', '')
+        if mm == 'Scroll & Paper': return 'Book & Manuscript'
+        if mm == 'Drawing': return 'Drawing & Watercolour'
+        if mm == 'Diagram, Cyanotype & Textile': return 'Textile'
+        if mm == 'Sculpture & Metalwork' and not re.search(r'Ewer|Basin', t): return 'Sculpture'
+        return 'Craft & Object'
     if w.get('grow') == 'chicago2':   # Chicago round two (4 Dec 2026): from the holder's type, kept in macroMedium and the title
         t = w.get('title', ''); md = w.get('medium', '')
         if t.startswith('Portrait of') and mm == 'Scroll & Paper': return 'Painting'
