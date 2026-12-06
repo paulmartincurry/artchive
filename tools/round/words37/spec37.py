@@ -1,0 +1,8 @@
+def G(t,a,y,gid,pub=''): return f"{t}, {a}{' ('+pub+')' if pub else ''} ({y}), Project Gutenberg #{gid}"
+def S(**k): k.setdefault('k','P'); return k
+C=[
+S(id=2034,a='The title of this work has not been chosen',n=1,title='Waverley (opening)',artist='Walter Scott',date='1814',y=1814,med='Novel',shelf='Art',mood='Dark Humor',reg='Scotland',hook='The title of this work has not been chosen without the grave and solid deliberation, which matters of importance demand from the prudent.',src=G("Waverley; or, 'Tis Sixty Years Since",'Walter Scott',1814,2034)),
+S(id=2160,a='The pills are good for nothing',n=1,title='The Expedition of Humphry Clinker — The Pills Are Good for Nothing',artist='Tobias Smollett',date='1771',y=1771,med='Novel',shelf='Death',mood='Dark Humor',reg='England',hook='The pills are good for nothing—I might as well swallow snowballs to cool my reins',src=G('The Expedition of Humphry Clinker','Tobias Smollett',1771,2160)),
+S(id=2145,a='The Jebel es Zubleh is a mountain',n=1,title='Ben-Hur (opening)',artist='Lew Wallace',date='1880',y=1880,med='Novel',shelf='Earth',mood='Sublime',reg='United States',hook='Standing on its red-and-white cliffs, and looking off under the path of the rising sun, one sees only the Desert of Arabia',src=G('Ben-Hur: A Tale of the Christ','Lew Wallace',1880,2145)),
+S(id=154,a='WHEN Bartley Hubbard went to interview Silas Lapham',n=3,decap=1,title='The Rise of Silas Lapham (opening)',artist='William Dean Howells',date='1885',y=1885,med='Novel',shelf='Art',mood='Dark Humor',reg='United States',hook='When Bartley Hubbard went to interview Silas Lapham for the "Solid Men of Boston" series',src=G('The Rise of Silas Lapham','William Dean Howells',1885,154)),
+]

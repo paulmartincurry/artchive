@@ -27,7 +27,7 @@ def group(w):
         return mm or 'Painting'
     if w.get('grow') in ('parismusees','parismusees2','parismusees3','parismusees4','parismusees5','parismusees6','parismusees7','parismusees8'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
         return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour', 'Craft': 'Craft & Object', 'Print': 'Print', 'Sculpture': 'Sculpture'}.get(mm, 'Painting')
-    if w.get('grow') in ('chicago5','chicago6','chicago7','chicago8'):   # Chicago round five (6 Dec 2026): prints, photographs and paintings
+    if w.get('grow') in ('chicago5','chicago6','chicago7','chicago8','chicago9'):   # Chicago round five (6 Dec 2026): prints, photographs and paintings
         t = w.get('title', '')
         if mm == 'Print': return 'Poster & Graphic' if re.search(r'May Belfort|Second Volume|Estampe originale', t) else 'Print'
         if mm == 'Photograph & Film': return 'Photograph'
