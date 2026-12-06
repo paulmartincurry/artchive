@@ -1953,5 +1953,334 @@
    "Il porte un chapeau à grands bords, en feutre noir, empanaché de plumes blanches."
   ],
   "src": "https://www.parismuseescollections.paris.fr/fr/musee-cognacq-jay/oeuvres/portrait-de-jeune-garcon-avec-un-chapeau-a-plumes"
+ },
+ {
+  "id": "VAULT-17197",
+  "node": "152471",
+  "note": "The Louvre's grand staircase shown here was built by Percier in 1805. It was destroyed in 1855, when the museum was rearranged. Victor Duval signed the picture at the lower right.",
+  "evidence": [
+   "construit par Percier en 1805",
+   "il fut détruit en 1855 lors des travaux de réaménagement du musée",
+   "\"V. DUVAL\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/le-grand-escalier-du-louvre-vers-1840"
+ },
+ {
+  "id": "VAULT-17198",
+  "node": "153554",
+  "note": "Carolus-Duran signed and dated the portrait in Paris in 1875. The sitter is in mourning dress.",
+  "evidence": [
+   "\"Carolus-Duran / Paris 1875\"",
+   "Costume de deuil."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-leonie-dufresne-baronne-le-vavasseur-puis-marquise-de"
+ },
+ {
+  "id": "VAULT-17199",
+  "node": "152058",
+  "note": "Two painters worked on this view: Étienne Bouhot painted the building and Louis-Léopold Boilly the figures.",
+  "evidence": [
+   "Bouhot a peint l'édifice et Boilly les personnages."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-interieure-du-pantheon"
+ },
+ {
+  "id": "VAULT-17200",
+  "node": "170110",
+  "note": "The deputies stand in front of the fireplace in the foyer of the palace's old theatre, where the National Assembly sat at Versailles. The duc d'Audiffret-Pasquier is at the centre.",
+  "evidence": [
+   "Le groupe se tient devant la cheminée du foyer de l'ancien théâtre.",
+   "Au centre, le duc d'Audiffret-Pasquier"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/le-fumoir-de-l-assemblee-nationale-au-chateau-de-versailles"
+ },
+ {
+  "id": "VAULT-17201",
+  "node": "839525",
+  "note": "Émile Wattier signed the picture on the base of the throne, which stands on a globe between French and Italian flags. The inventory made after the death of the collector Alfred de Liesville records it hanging in his bedroom.",
+  "evidence": [
+   "Signé sur la base du trône : \"EMILE WATTIER\"",
+   "Le trône est placé sur un globe terrestre.",
+   "D'après l'inventaire après décès d'Alfred de Liesville, le tableau figurait dans sa chambre."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/allegorie-de-l-annexion-de-la-savoie-par-la-france-1860"
+ },
+ {
+  "id": "VAULT-17202",
+  "node": "153128",
+  "note": "François-Edme Ricois signed and dated the view in 1829. It looks across Paris from Montparnasse to the dome of the Invalides and the hill of Chaillot.",
+  "evidence": [
+   "\"RICOIS 1829\"",
+   "Dôme des Invalides, colline de Chaillot."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-de-paris-prise-de-montparnasse"
+ },
+ {
+  "id": "VAULT-17203",
+  "node": "150731",
+  "note": "The painter is unknown: the signature cannot be read, and only the date, \"90\", is clear.",
+  "evidence": [
+   "Signature illisible et date, au recto, en bas à gauche : \"90\"."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/le-cercle-de-l-union-republicaine"
+ },
+ {
+  "id": "VAULT-17204",
+  "node": "839475",
+  "note": "Aimé Morot painted Julia Bartet of the Comédie-Française in her stage costume as Iphigenia. The inscription at the top reads \"BARTET 1881\". It is painted on wood and card.",
+  "evidence": [
+   "elle est en costume de scène (Iphigénie)",
+   "En haut : \"BARTET 1881\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/julia-bartet-1854-1941-societaire-de-la-comedie-francaise"
+ },
+ {
+  "id": "VAULT-17205",
+  "node": "170201",
+  "note": "The painter was a general, Louis-Marie Atthalin. Leopold I of the Belgians married Princess Louise on 9 August 1832, and a label on the back reads \"Mariage du Roi / des Belges peint / par le Général Atthalin\".",
+  "evidence": [
+   "eut lieu le 9 août 1832",
+   "\"Mariage du Roi / des Belges peint / par le Général Atthalin\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/banquet-a-l-occasion-du-mariage-de-leopold-1er-de-belgique-et-de-la"
+ },
+ {
+  "id": "VAULT-17206",
+  "node": "152577",
+  "note": "Maurice Lansyer signed it \"Lansyer / 88\". This stretch of the Rue Galande now lies under part of the Rue Lagrange. A label on the stretcher records it in the inventory of the Plan de Paris on 21 November 1888.",
+  "evidence": [
+   "\"Lansyer / 88\"",
+   "Cette partie de la rue Galande est à l'emplacement d'une partie de l'actuelle rue Lagrange.",
+   "\"Plan de Paris / INV nº 74 / 21 nov. 1888\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-rue-galande-en-1888"
+ },
+ {
+  "id": "VAULT-17207",
+  "node": "153154",
+  "note": "This is a study for Yvon's picture of Napoleon III handing Baron Haussmann the decree annexing the communes around Paris. The version it was made for was lost when the Hôtel de Ville burned in 1871. Ferdinand Barrot, a lawyer, had been made minister of the interior in 1849.",
+  "evidence": [
+   "Étude pour le tableau \"Napoléon III remettant au baron Hausmann le décret d'annexion des communes limitrophes\"",
+   "disparut dans l'incendie de l'Hôtel de Ville en 1871",
+   "fut nommé ministre de l'Intérieur, en 1849"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-ferdinand-barrot-1806-1883-homme-politique"
+ },
+ {
+  "id": "VAULT-17208",
+  "node": "811389",
+  "note": "The Marché de la Vallée was built in 1809, enlarged in 1813 and demolished in 1867. Poultry, eggs and butter were sold there.",
+  "evidence": [
+   "Construit en 1809, le marché de la Vallée fut agrandi en 1813 pour être détruit en 1867.",
+   "On vendait sur ce marché de la volaille, des oeufs et du beurre."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/le-marche-de-la-vallee-vers-1815-actuel-6eme-arrondissement"
+ },
+ {
+  "id": "VAULT-17209",
+  "node": "839257",
+  "note": "The chemist and politician François Vincent Raspail, who died in 1878, lies on his deathbed wearing a tricolour sash. The painter is unknown.",
+  "evidence": [
+   "portant une écharpe tricolore",
+   "François Vincent Raspail (1794-1878)"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francois-vincent-raspail-1794-1878-chimiste-et-homme-0"
+ },
+ {
+  "id": "VAULT-17210",
+  "node": "152524",
+  "note": "This is the Winslow amphitheatre, built in 1744 by the architect Barbier de Blignière for the doctors of Paris, at their own expense. Lansyer wrote the dates he painted it on the stretcher: the 10th, 14th, 15th and 18th of September 1886.",
+  "evidence": [
+   "L'amphithéâtre de Winslow, a été édifié par l'architecte Barbier de Blignière en 1744 pour les médecins, et à leurs frais",
+   "10, 14, 15, 18 7bre 1886"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-de-l-amphitheatre-de-l-ancienne-faculte-de-medecine-a-l-angle-de-la-rue"
+ },
+ {
+  "id": "VAULT-17211",
+  "node": "839357",
+  "note": "Marguerite Jamin signed and dated the view in 1902. It looks up the Boulevard du Palais from the Place Saint-Michel, with the Sainte-Chapelle to the left and the dome of the Tribunal de Commerce to the right.",
+  "evidence": [
+   "\"M. Jamin / 1902\"",
+   "Vue perspective du boulevard du Palais depuis la place Saint-Michel.",
+   "A droite, le dôme du tribunal du Commerce."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-du-boulevard-du-palais-et-du-quai-des-orfevres-4eme-arrondissement-en"
+ },
+ {
+  "id": "VAULT-17212",
+  "node": "152547",
+  "note": "Lansyer painted the Place Maubert in 1888, just before the Rue Lagrange was cut through it. The spire of Notre-Dame stands at the end of the street to the right.",
+  "evidence": [
+   "La place Maubert est représentée juste avant le percement de la rue Lagrange.",
+   "avec au fond la flèche de Notre-Dame"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-place-maubert-en-1888"
+ },
+ {
+  "id": "VAULT-17213",
+  "node": "150986",
+  "note": "The museum gives this panel to the Flemish school. The parable is set in Paris: the Seine, the Île de la Cité and the east end of Notre-Dame are in the background.",
+  "evidence": [
+   "Flandres, Ecole de",
+   "la Seine, l'île de la Cité et le chevet de Notre-Dame"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/l-enfant-prodigue-chez-les-courtisanes"
+ },
+ {
+  "id": "VAULT-17214",
+  "node": "811167",
+  "note": "Apollo rides Pegasus holding a laurel crown in one hand and a mask of Voltaire in the other, which he holds out to the muse. A man flees under the horse's hooves.",
+  "evidence": [
+   "Apollon tient une couronne de laurier dans sa main droite et de la gauche, un masque de Voltaire, qu'il brandit à la muse.",
+   "un homme fuit sous les sabots du Pégase"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/allegorie-a-la-gloire-de-voltaire"
+ },
+ {
+  "id": "VAULT-17215",
+  "node": "173140",
+  "note": "The Saint-Germain fair burned on the night of 16 to 17 March 1762. This may be the picture Demachy showed at the Salon of 1781; the sizes are close. The towers of Saint-Sulpice stand behind the ruins.",
+  "evidence": [
+   "L'œuvre est peut-être celle qui figura au Salon de 1781 (nº71) ; les dimensions (48,5 x 81) sont proches.",
+   "une des tours de l'église Saint-Sulpice"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-foire-saint-germain-apres-l-incendie-de-la-nuit-du-16-au-17-mars-1762"
+ },
+ {
+  "id": "VAULT-17216",
+  "node": "810693",
+  "note": "The view dates from about 1665, when the Collège des Quatre-Nations was still being built. The royal galley is on the Seine, and the Pont-Neuf and the Cité are in the distance.",
+  "evidence": [
+   "le collège des Quatres-Nations en construction et le quai Malaquais, vers 1665",
+   "sur la Seine la galère royale"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-grande-galerie-du-louvre-avec-la-porte-neuve-le-pont-neuf-la-cite-le-0"
+ },
+ {
+  "id": "VAULT-17217",
+  "node": "152684",
+  "note": "Edme Champion was a former jeweller whose charity made him popular under Louis-Philippe as \"the man in the little blue coat\". Here he hands out soup and bread in the market square of Saint-Martin.",
+  "evidence": [
+   "Edme Champion, était un ancien joailler que sa philanthropie avait rendu populaire au temps de Louis-Philippe sous le surnom de \"l'homme au petit manteau bleu\".",
+   "distribuant de la soupe et du pain sur la place du marché Saint-Martin"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/edme-champion-1764-1852-dit-l-homme-au-petit-manteau-bleu-distribuant-de-la"
+ },
+ {
+  "id": "VAULT-17218",
+  "node": "152797",
+  "note": "The gateway stood at 50 Rue de Rennes. It was taken down in 1957, and its dragon figure was reassembled at the Louvre; a copy was put on the facade of the building that replaced the old house in the 1990s. Victor Marec signed the canvas at the lower right.",
+  "evidence": [
+   "Le portail a été démonté en 1957 ; une partie (la figure du dragon) est remontée au Louvre.",
+   "Une copie du dragon a été mise en place, dans les années 1990, sur la façade de l'immeuble qui a remplacé le bâtiment du XVIIIeme siècle.",
+   "50, rue de Rennes"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/l-entree-de-la-cour-du-dragon"
+ },
+ {
+  "id": "VAULT-17219",
+  "node": "151711",
+  "note": "Jean-Jacques Champin signed and dated it \"Champin / mars / 1848\", the month of the planting. The view runs from the Place de Grève past the Pont d'Arcole to Notre-Dame and the Île Saint-Louis.",
+  "evidence": [
+   "\"Champin / mars / 1848\"",
+   "Place de Grève, pont d'Arcole, île de la Cité, Notre-Dame, île Saint-Louis."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plantation-d-un-arbre-de-la-liberte-devant-l-hotel-de-ville-le-24-mars-1848"
+ },
+ {
+  "id": "VAULT-17220",
+  "node": "151713",
+  "note": "Champin signed and dated it on the day itself: \"Champin 4 mai 1848\". It is painted on paper laid on canvas, from the terrace of the Tuileries looking over the Place de la Concorde to the Palais Bourbon.",
+  "evidence": [
+   "\"Champin 4 mai 1848\"",
+   "Peinture à l'huile , Papier , Toile (matériau)",
+   "Terrasse des Tuileries."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/proclamation-de-la-republique-sur-le-portique-de-la-chambre-des-deputes-le"
+ },
+ {
+  "id": "VAULT-17222",
+  "node": "839223",
+  "note": "Gabriel Ferrier painted several actors of the Comédie-Française between the 1880s and 1900, and twelve of the portraits are at the Musée Carnavalet. Pierre Laugier is shown as Argan in Molière's The Imaginary Invalid. The panel is inscribed \"PIERRE-LAUGIER-1894\".",
+  "evidence": [
+   "Ferrier a peint plusieurs acteurs de la Comédie-Française dans les années 1880-1900, dont douze sont conservés au musée Carnavalet.",
+   "Ici Pierre Laugier est représenté dans le rôle d'Argan du \"Malade imaginaire\" de Molière.",
+   "\"PIERRE-LAUGIER-1894\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-l-acteur-pierre-laugier-1864-1907-societaire-de-la-comedie"
+ },
+ {
+  "id": "VAULT-17224",
+  "node": "153166",
+  "note": "Bernard-Édouard Swebach signed it \"Swebach fit\". At the foot of the rotunda a showman stands on his platform.",
+  "evidence": [
+   "\"Swebach fit\"",
+   "Au pied de la rotonde, on aperçoit un bonimenteur sur son estrade."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-barriere-de-la-villette-ou-barriere-saint-martin"
+ },
+ {
+  "id": "VAULT-17225",
+  "node": "152413",
+  "note": "The painter signed and dated the view \"La grande Force / 9 janvier 1821 / Dumoulin.\" The Hôtel de la Force had been turned into a prison in 1780, with the Grande-Force for men and the Petite-Force for women. The prison was demolished in 1845.",
+  "evidence": [
+   "\"La grande Force / 9 janvier 1821 / Dumoulin.\"",
+   "avait été, en 1780, transformé et agrandi pour devenir une prison, divisée en \"Grande-Force\", pour les hommes, et \"Petite-Force\", pour les femmes.",
+   "La prison fut démolie en 1845."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-cour-de-la-prison-de-la-grande-force-vue-d-une-cellule"
+ },
+ {
+  "id": "VAULT-17226",
+  "node": "152945",
+  "note": "Émile Guillier signed it at the lower right. He died in 1883, at thirty-three.",
+  "evidence": [
+   "\"GUILLIER\"",
+   "(28–10–1849 - 16–04–1883)"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/bateau-lavoir-sur-la-seine-aux-environs-de-paris"
+ },
+ {
+  "id": "VAULT-17227",
+  "node": "151785",
+  "note": "The long building on the right is the Hôtel-Dieu, the hospital that took up the south side of the square and was demolished in 1878. A procession is arriving at the west front of Notre-Dame.",
+  "evidence": [
+   "Le long bâtiment, visible sur la droite de l'image, est l'Hôtel-Dieu",
+   "qui fut détruit en 1878",
+   "façade occidentale de Notre-Dame animée par l'arrivée d'une procession"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-du-parvis-de-notre-dame-vers-1835"
+ },
+ {
+  "id": "VAULT-17228",
+  "node": "152449",
+  "note": "Charles de Luna signed and dated it \"Ch. de Luna / 1845\". The museum suggests the avenue may be the Champs-Élysées.",
+  "evidence": [
+   "\"Ch. de Luna / 1845\"",
+   "(Champs-Élysées ?)"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/le-fiacre-2"
+ },
+ {
+  "id": "VAULT-17229",
+  "node": "839301",
+  "note": "Ferrier painted Coquelin cadet as Don Bazile in Beaumarchais's The Barber of Seville. The actor became a sociétaire of the Comédie-Française in 1879, the year inscribed at the top of the panel; Ferrier signed and dated it 1883.",
+  "evidence": [
+   "dans le rôle de Don Bazile du \"Barbier de Séville\" de Beaumarchais",
+   "où il fut reçu sociétaire en 1879",
+   "\"COQVELIN CADET 1879 PAR G. FERRIER\"",
+   "\"Gabriel Ferrier 1883\""
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-du-comedien-ernest-coquelin-dit-coquelin-cadet-1848-1909"
+ },
+ {
+  "id": "VAULT-17230",
+  "node": "151645",
+  "note": "The barricade in the foreground stands at the end of the Rue Saint-Martin, during the July Revolution of 1830. The painter is unknown.",
+  "evidence": [
+   "Au premier plan, la barricade dressée à l'extrémité de la rue Saint-Martin."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/scene-de-combat-a-la-porte-saint-martin-le-28-juillet-1830"
  }
 ]

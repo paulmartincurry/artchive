@@ -25,7 +25,7 @@ def group(w):
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
     if w.get('grow') == 'staedel2':   # Städel round two (5 Dec 2026): macroMedium set in build from the holder's object type
         return mm or 'Painting'
-    if w.get('grow') in ('parismusees','parismusees2','parismusees3','parismusees4','parismusees5'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
+    if w.get('grow') in ('parismusees','parismusees2','parismusees3','parismusees4','parismusees5','parismusees6','parismusees7'):   # Paris Musées round (4 Dec 2026): the round set macroMedium from the holder's dénomination
         return {'Poster': 'Poster & Graphic', 'Drawing': 'Drawing & Watercolour', 'Craft': 'Craft & Object', 'Print': 'Print', 'Sculpture': 'Sculpture'}.get(mm, 'Painting')
     if w.get('grow') == 'chicago4':   # Chicago round four (6 Dec 2026)
         t = w.get('title', '')
