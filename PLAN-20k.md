@@ -86,3 +86,4 @@ Background jobs die when a reply ends or the sandbox restarts. Before ending a r
 - 6 Dec 2026: Paris Musées round eight, 8 works (VAULT-17258 to 17266, less a Dorigny repeat cut to removed.json), 7 notes. Art 16,734, writing 2,744.
 - 6 Dec 2026: Yale University Art Gallery round two, 143 works (VAULT-17267 to 17409), 133 notes. Art 16,877, writing 2,744, 76.9% art with a note. NPM IIIF still down. Writing round eighteen due near 17,250 art.
 - 6 Dec 2026: writing round eighteen, 12 pieces (LIT-2939 to 2950); Rijksmuseum objects round three, 58 works (VAULT-17410 to 17467), 58 notes. Art 16,935, writing 2,756, 77.0% art with a note. Yale's non-painting on-view objects are storage shots: not a source. Gutenberg's catalogue ends at #79956.
+- 6 Dec 2026: CHNDM round two, 83 works (VAULT-17468 to 17552, less two hair samplers), 81 notes. Art 17,018, writing 2,756, 77.1% art with a note. NPM IIIF still down. Writing round nineteen due near 17,500 art.

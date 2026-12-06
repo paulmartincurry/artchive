@@ -69,7 +69,7 @@ def group(w):
         t=w.get('title','')
         if re.search(r'Roll Call|Isadora Duncan|Champion Match|I Am Coming|Penfield|Josephine Baker',t) and mm=='Print & Woodcut': return 'Poster & Graphic'
         return {'Photograph & Film':'Photograph','Print & Woodcut':'Print','Drawing':'Drawing & Watercolour','Painting':'Painting'}.get(mm,'Painting')
-    if w.get('grow') == 'chndm':   # CHNDM round (5 Dec 2026): Cooper Hewitt designs, wallpapers, textiles, glass, oil sketches
+    if w.get('grow') in ('chndm','chndm2'):   # CHNDM round (5 Dec 2026): Cooper Hewitt designs, wallpapers, textiles, glass, oil sketches
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if mm=='Poster & Graphic': return 'Poster & Graphic'
         if mm=='Print & Woodcut': return 'Print'
