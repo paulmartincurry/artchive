@@ -1,0 +1,78 @@
+MG='Mirrors & Gardens'; GD='Gods & Cosmos'; DB='Demons & Beasts'; SS='Sea & Storms'; RW='Rebellion & War'; SD='Skulls & Death'; BD='Blades & Duels'
+S='Sublime'; Y='Yearning'; R='Resolve'; M='Melancholy'; D='Dread'; H='Dark Humor'; F='Fury'
+A={}
+A.update({
+5172:(MG,S,'A folding red hardwood board, opened flat, its two halves scored with fine silver lines for Chinese chess. Feel: spare, warm, ordered, portable.','chess board xiangqi huanghuali folding game qing',150),
+32563:(MG,S,'A round red lacquer box, its domed lid carved deep with peonies, chrysanthemums and two parakeets among leaves. Feel: dense, rich, warm, old.','carved red lacquer box tihong song dynasty parakeets flowers',170),
+139987:(SD,D,'A Victorian collage of engravings, flowers, birds, crosses and saints, spattered and streaked with red ink like dripping blood. Feel: feverish, strange, devout, unsettling.','blood collage garland victorian collage decoupage red ink saints',180),
+122510:(MG,S,'A bright red lacquer hot-water ewer with ribbed body, curling spout and a high looped handle, on short feet. Feel: bold, sculptural, warm, crafted.','negoro lacquer ewer red japan muromachi',165),
+83670:(MG,R,'A dark wool quilt of log cabin blocks arranged in concentric diamonds, each block centred on a red square. Feel: graphic, thrifty, warm, hypnotic.','log cabin barn raising quilt wool american',165),
+8721:(BD,F,'Four kabuki actors meet in a dramatic scene, one in black under a blaze of golden spikes and black smoke, swords drawn. Feel: theatrical, tense, bold, crowded.','kiyonaga kabuki actors nakayama kojuro print 1785',160),
+2253:(SS,S,'A gold lacquer writing box lid with rolling golden waves rising toward a silver-grey full moon in a dark speckled sky. Feel: nocturnal, rhythmic, luxurious, calm.','suzuribako writing box lacquer moon waves maki-e',170),
+118448:(MG,Y,'A square black lacquer tray painted with pale pampas grass plumes in gold and pink. Feel: quiet, autumnal, spare, elegant.','shunsho lacquer tray pampas grass maki-e',150),
+128401:(MG,Y,'A colour woodcut of a stream and bridge under dark trees at dusk, cows walking home along a pale track. Feel: still, golden, evening, simple.','elizabeth austen brown autumn colour woodcut evening cows',155),
+64056:(SS,S,'Two tall rock pillars rise from a deep blue bay, a small boat of sightseers below them. Feel: dramatic, vertical, fresh, playful.','hiroshige double sword stone bonoura satsuma print',165),
+6333:(MG,Y,'A watercolour of a Dakota camp of tipis among trees on a riverbank, people at work and canoes on the water. Feel: quiet, open, everyday, warm.','seth eastman dacotah encampment tipis watercolour',160),
+46765:(GD,M,'A hand-coloured metalcut of Christ on the cross between Mary and John on a ground of dotted flowers, gold and blue robes. Feel: devout, stark, folk, old.','metalcut crucifixion fifteenth century german print',160),
+})
+A.update({
+5187:(GD,S,'A gilt-bronze Guanyin seated on a rocky base with a small boy in her lap, crowned and robed. Feel: tender, golden, calm, devout.','songzi guanyin child-giving gilt bronze ming',165),
+108301:(MG,S,'A square red hardwood ice chest bound in brass, on its own stand, its lid pierced with four coin-shaped vents. Feel: solid, cool, refined, practical.','ice chest hongmu hardwood pewter qing furniture',155),
+31346:(BD,R,'A large actor portrait of a sumo wrestler in a blue checked robe, a big crest above and a wooden poem board beside him. Feel: bold, frank, graphic, theatrical.','kunisada gengyo sumo wrestler actor bando hikosaburo print',160),
+22553:(MG,H,'A courtesan with towering hairpins plays a hand game with two men, one bearded and grimacing. Feel: playful, close, witty, elegant.','utamaro agemaki sukeroku ikyu kazu-ken parody print',165),
+12097:(GD,S,'A small wooden snuff tablet topped by a carved seated man in a tall patterned hat, its tray below. Feel: compact, ancient, intent, warm.','tiwanaku snuff tablet wood bolivia',165),
+19385:(SD,M,'A watercolour of a crumbling ruined tower overgrown with plants on a dark hillside, two tiny figures at its foot. Feel: brooding, romantic, earthy, still.','chinnery landscape ruins watercolour',150),
+6336:(SS,D,'A watercolour of wide falls and rapids under a pale sky, a figure on the rocks reaching toward a canoe in the white water. Feel: open, cold, dramatic, sad.','seth eastman falls of st anthony minneapolis watercolour',165),
+1996:(DB,S,'Two bulls in loose wet ink washes, one black and massive, one pale, heads lowered. Feel: heavy, quick, earthy, calm.','maruyama oju two bulls ink painting',160),
+9168:(MG,S,'A long wooden bridge crosses a blue river crowded with a procession, a castle and blue mountains beyond. Feel: bright, busy, open, fresh.','hiroshige okazaki yahagi bridge tokaido print',165),
+106594:(MG,R,'A curved beaded cape on a blue ground, edged with fringes of green and red triangles. Feel: graphic, proud, crafted, light.','meskwaki feathered beaded cape pelerine',160),
+3947:(MG,R,'Peasants bend in rows lifting beets from a green field, a cart and trees on the horizon. Feel: toiling, bright, earthy, open.','pissarro beet harvest gouache peasants field',170),
+})
+A.update({
+68544:(BD,R,'A large sumo wrestler in a black apron sits at the straw edge of the ring, arms folded on his knee, his name in a yellow cartouche. Feel: massive, calm, bold, graphic.','kunisada sumo wrestler kurokumo ring entering print',155),
+10043:(MG,S,'A cut fragment of red copperplate-printed cotton showing classical temples, an arch and robed figures among garlands on a yellow and pink ground. Feel: busy, warm, antique, decorative.','toile copperplate printed valance mallet classical monuments',150),
+12059:(MG,S,'A pair of green celadon drum stools, their sides pierced in looping bands like woven cane. Feel: cool, smooth, playful, sturdy.','celadon garden stool pair ming cane',160),
+33588:(MG,S,'A pair of imperial dishes with blue sprays of lotus and water plants on a pale yellow ground. Feel: crisp, bright, refined, imperial.','yellow ground dish yongzheng blue lotus imperial porcelain',165),
+796:(DB,F,'A square scalloped dish in deep green, blue and aubergine enamels with a green lion in a swirl of blue clouds. Feel: vivid, wild, playful, rich.','kutani revival dish chinese lion enamel arita',165),
+120192:(MG,Y,'A glossy red lacquer food box whose lid is cut with fan-shaped openings showing leaves painted on the box beneath. Feel: sleek, clever, warm, modern.','kamisaka sekka food container red lacquer maki-e',160),
+62098:(MG,Y,'Women in dark hooded haori walk past a plum garden of twisted bare trees, a boy at the left. Feel: cold, quiet, elegant, wintry.','hiroshige ii plum garden kameido haori geisha print',155),
+54023:(SD,D,'A hand-coloured woodcut of soldiers roughly stripping the robe from the crowned, wounded Christ. Feel: brutal, raw, folk, devout.','man of sorrows soldier woodcut netherlands passion',155),
+63452:(GD,S,'A Noh hunting robe woven all over in a grey and blue lattice of octagons and squares. Feel: grave, ordered, quiet, lofty.','noh kariginu okina robe shokko pattern',160),
+61180:(MG,S,'Through a temple gate under a giant red and black lantern, a snowy avenue leads to a red gate and pagoda. Feel: hushed, cold, bold, iconic.','hiroshige kinryuzan asakusa sensoji snow lantern print',170),
+33390:(MG,Y,'A chalk portrait of a plump teenage boy with long curling hair and a starched collar, on faded blue paper. Feel: direct, soft, alive, quiet.','ottavio leoni portrait boy chalk drawing 1621',155),
+})
+A.update({
+62892:(MG,H,'A dancer in a red demon wig and flapping sleeves whirls a staff over a seated, bald onlooker. Feel: comic, brisk, lively, theatrical.','hokusai shunro staff-waving dance mibu kyogen print',160),
+42479:(MG,Y,'A huge yellow sunflower fills the sheet, a brown grasshopper perched on one of its petals. Feel: bright, close, summery, bold.','zeshin grasshopper sunflower surimono print',165),
+16515:(GD,S,'A rectangular silk tapestry robe in deep blue, worked in gold with five-clawed dragons among clouds and lotus panels. Feel: rich, imperial, dense, devout.','kashaya buddhist priest robe kesi dragons kangxi',165),
+50530:(MG,H,'An etching of loose sketches of cats: a black one curled, a small white one stretching, one in a chair. Feel: quick, playful, sparse, warm.','manet the cats etching japanese',165),
+21560:(MG,M,'A watercolour of an old stone bridge across a still river, houses and a chapel tower behind under grey cloud. Feel: quiet, cool, soft, old.','girtin morpeth bridge watercolour river wansbeck',155),
+127796:(BD,R,'Two kabuki actors as firemen, tattooed arms showing, against a red lattice with grey brigade standards. Feel: bold, cocky, graphic, bright.','yoshitoshi firemen kabuki actors tattoos print',160),
+5782:(MG,S,'A carved wooden headrest held up by two women facing each other and embracing, beads at their waists. Feel: warm, intimate, sculptural, steady.','luba headrest wood female figures congo',165),
+125781:(MG,R,'A red wool bag densely beaded with flowers and a central motif, its lower edge cut into tabs ending in tassels. Feel: vivid, crafted, proud, bright.','cree firebag octopus bag beadwork',165),
+132015:(MG,Y,'A colour woodcut of a white cottage with one lit window on a dark green hill under a blue night sky, sheep in the field. Feel: still, homely, nocturnal, calm.','hall thorpe home colour woodcut night cottage',160),
+46770:(GD,F,'A hand-coloured woodcut of an angel with a sword striking down a crowd while Moses, in the sky, looks on. Feel: violent, vivid, folk, biblical.','koberger bible 1483 woodcut golden calf exodus',160),
+12482:(MG,S,'A thick red raku tea bowl with black flashes and a roughly scratched fisherman in a boat. Feel: earthy, rough, warm, playful.','raku red tea bowl fisherman edo',155),
+})
+A.update({
+14154:(MG,S,'A green tapestry fragment of huge curling leaves with pale birds flying and perched among them. Feel: dense, lush, quiet, woven.','verdure tapestry large leaf birds flanders',160),
+22630:(GD,S,'A long queue of people crosses a causeway over a blue pond to a temple hall, framed by a great torii gate and a pine. Feel: busy, deep, bright, festive.','utamaro benzaiten shinobazu pond perspective print',160),
+122403:(MG,F,'A large plate with purple pumpkins, green leaves and dark tendrils on a dotted yellow ground. Feel: bold, vivid, loose, strong.','ko-kutani aode plate pumpkins arita',170),
+74550:(DB,H,'An open picture book: a huge lion-dance figure with a feathered mane rears over courtesans watching from a room. Feel: festive, wild, comic, crowded.','utamaro yoshiwara picture book niwaka lion dance ikku',160),
+120463:(SD,D,'A pen and wash drawing of Lucretia, her robe slipping from her shoulder, raising a dagger to her breast. Feel: tragic, quick, intense, still.','guercino lucretia drawing pen ink',165),
+8803:(MG,Y,'A pale Noh robe woven all over with grape vines, autumn grasses and a bamboo lattice in soft colours. Feel: delicate, rich, seasonal, quiet.','noh karaori robe grape vines autumn grasses',165),
+115240:(MG,M,'An etching of people seated on a river boat at dusk, the half-built Eiffel Tower faint across the Seine. Feel: hazy, modern, quiet, evening.','lepere on the seine evening etching eiffel tower 1888',155),
+62390:(MG,Y,'A young woman with a bobbed radio-roll hairstyle in a red shawl and green haori, autumn leaves falling. Feel: modern, fresh, bright, poised.','shuho autumn modern girl moga woodblock print 1927',165),
+758:(MG,H,'A broken ceramic head with a wide toothy grin and a patterned flat headdress. Feel: joyful, strange, ancient, open.','veracruz smiling head nopiloa ceramic',165),
+32732:(GD,S,'An open printed book with a woodcut world map, figures down the margins and dense black-letter text. Feel: old, dense, curious, grand.','nuremberg chronicle 1493 schedel world map woodcut book',170),
+9895:(MG,S,'A carved wooden forearm and clenched hand holding a round metal mirror inset in the palm. Feel: strange, intimate, ancient, worn.','chimu hand mirror wood peru',165),
+9422:(MG,S,'A large round lidded box of glowing red-brown huanghuali wood, plain and smooth. Feel: calm, warm, simple, solid.','huanghuali round box ming hardwood',150),
+97214:(MG,R,'A beaded bandolier bag with a wide checked strap and a panel of repeating X shapes in blue, green and yellow, tassels below. Feel: graphic, proud, intricate, bright.','ojibwe anishinaabe bandolier bag beadwork thunderbird',165),
+127744:(BD,F,'Two actors in a palace room, one in a pale patterned robe drawing his sword on the other, a red screen behind. Feel: tense, colourful, dramatic, close.','yoshitoshi chushingura third act actors print',155),
+68416:(MG,Y,'A courtesan in a striped robe sits pensively, an inset roundel of the monk-poet Kisen above. Feel: quiet, wistful, elegant, poetic.','eizan monk kisen courtesan poem print',150),
+55981:(MG,M,'A colour lithograph of a woman in white walking from a pine wood, a verse by Charles Cros set beside her. Feel: wistful, decorative, soft, lyrical.','auriol trembling woods lithograph charles cros art nouveau',160),
+31323:(MG,S,'An Imari bowl in deep blue, red and gold with lobed panels of flowers around a basket of flowers. Feel: rich, ornate, vivid, crafted.','imari bowl arita porcelain red blue gold',155),
+107132:(SS,S,'A colour lithograph of fishing boats at anchor on a choppy green sea, seen from above. Feel: fresh, rhythmic, cool, calm.','henri riviere treboul boats beau pays de bretagne lithograph',165),
+8719:(MG,Y,'A courtesan with long hairpins and a floral robe holds a slim pipe, half turned. Feel: poised, soft, elegant, quiet.','utamaro courtesan hitomoto daimonjiya pipe print',160),
+})
+YM={5172:1700,32563:1250,122510:1550,2253:1750,118448:1790,12097:800,19385:1810,63452:1850,16515:1700,758:700,8803:1810,14154:1550,9422:1600,31323:1690,122403:1660,12059:1650,33588:1730,796:1830,9895:1100,5187:1550,108301:1800,10043:1820,97214:1865,5782:1880,125781:1830,106594:1850,12482:1750}
