@@ -2282,5 +2282,71 @@
    "Au premier plan, la barricade dressée à l'extrémité de la rue Saint-Martin."
   ],
   "src": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/scene-de-combat-a-la-porte-saint-martin-le-28-juillet-1830"
+ },
+ {
+  "id": "VAULT-17259",
+  "node": "223195",
+  "note": "The painting was sold in London in 1751 from the collection of Dr Bragge, and in Amsterdam in 1774 from Frans van de Velde's collection for 133 guilders. A couple ride out to hunt with a falcon in the setting sun.",
+  "evidence": [
+   "qui le vendit à Londres le 21 mars 1751",
+   "dans la collection de Frans van de Velde, et fut vendu le 7 septembre 1774 pour 133 florins",
+   "un couple de cavaliers part à la chasse au faucon"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/l-allee-aux-frenes"
+ },
+ {
+  "id": "VAULT-17260",
+  "node": "222954",
+  "note": "This is one of the few works given to Isaac Soreau with certainty; about twenty still lifes have been attributed to him. A glass holds a single anemone.",
+  "evidence": [
+   "Voici l'une des rares oeuvres sûres données à Isaak Soreau",
+   "la vingtaine de natures mortes qu'on est parvenu à attribuer à Soreau",
+   "un verre versant contenant une anémone"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/nature-morte-de-fruits-et-de-fleurs"
+ },
+ {
+  "id": "VAULT-17262",
+  "node": "223187",
+  "note": "The view was long taken for a Dutch town. Gerrit Berckheyde travelled in north-west Germany with his brother in the 1650s and brought back drawings for views of several German cities, chiefly Cologne.",
+  "evidence": [
+   "Ce tableau a longtemps été regardé comme une vue de Hollande.",
+   "Or, Gerrit Berckheyde a fait avec son frère un voyage dans le nord-ouest de l'Allemagne dans les années 1650.",
+   "Ils en ont rapporté des dessins et ont exécuté des vues de plusieurs villes allemandes, principalement de Cologne."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/fontaine-publique-et-eglise-saint-gereon-a-cologne"
+ },
+ {
+  "id": "VAULT-17264",
+  "node": "226876",
+  "note": "The two doctor saints hold the tools of their trade, a spatula and a box of medicines, and wear their traditional dress.",
+  "evidence": [
+   "Les deux saints médecins sont représentés de face avec les attributs de leur profession, une spatule et un coffret de médecine, et dans leur costume traditionnel."
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/saint-come-et-saint-damien"
+ },
+ {
+  "id": "VAULT-17265",
+  "node": "226902",
+  "note": "Eight scenes round the saint show his martyrdom, from the idol falling at his prayer to his being burned with candles and thrown on a fire. The style and the word Duke used for the prefect point to the Cyclades.",
+  "evidence": [
+   "8/ (le saint empalé est jeté dans un feu)",
+   "1/ (par la prière l'idole tombe)",
+   "5/ (le saint est brûlé avec des cierges)",
+   "invitent à donner comme origine à cette icône une des îles formant les Cyclades"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/saint-charalampe-et-scenes-de-sa-vie"
+ },
+ {
+  "id": "VAULT-17266",
+  "node": "226881",
+  "note": "The icon is signed and dated 1647 ANGHELETOS. The painter is not known from other works; the museum thinks he worked mainly in fresco, probably in northern Greece.",
+  "evidence": [
+   "\"1647 ANGHELETOS\"",
+   "Le peintre, Angheletos, qui ne nous est pas connu par ailleurs",
+   "il est fort probable qu'il ait été surtout un fresquiste",
+   "certainement dans la Grèce du Nord"
+  ],
+  "src": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/saint-panteleon-et-saint-hermolaos"
  }
 ]

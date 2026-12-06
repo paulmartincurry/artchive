@@ -82,3 +82,5 @@ Background jobs die when a reply ends or the sandbox restarts. Before ending a r
 - 6 Dec 2026: Paris Musées round five, 31 works (VAULT-17166 to 17196), 26 notes; writing round seventeen, 6 pieces (LIT-2933 to 2938). Art 16,665, writing 2,744, 76.7% art with a note. Paris site answering again: round six next from the crawl's unlooked tiles.
 - 6 Dec 2026: Paris Musées round six, 21 works (VAULT-17197 to 17217), 21 notes. Art 16,686, writing 2,744. NPM IIIF still down. fetch_obj restarted; round seven from the other 26 picks.
 - 6 Dec 2026: Paris Musées round seven, 13 works (VAULT-17218 to 17230), 11 notes. Art 16,699, writing 2,744. Writing round eighteen due near 17,250 art.
+- 6 Dec 2026: Rijksmuseum paintings round three, 27 works (VAULT-17231 to 17257), 26 notes. Art 16,726, writing 2,744, 76.8% art with a note. NPM IIIF still down; Paris stalled again (fetch_obj restarted, the queued Petit Palais picks not yet in). rijks4's painting pool is now thin (brown portraits).
+- 6 Dec 2026: Paris Musées round eight, 8 works (VAULT-17258 to 17266, less a Dorigny repeat cut to removed.json), 7 notes. Art 16,734, writing 2,744.
