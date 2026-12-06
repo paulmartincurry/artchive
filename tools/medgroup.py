@@ -182,6 +182,13 @@ def group(w):
     if w.get('grow') == 'mia3':   # Minneapolis round three (5 Dec 2026): set from the holder's classification
         if 'Hachikazuki' in w.get('title',''): return 'Book & Manuscript'
         return {'Diagram, Cyanotype & Textile':'Textile','Sculpture & Metalwork':'Sculpture'}.get(mm,'Painting')
+    if w.get('grow') == 'yuag2':   # Yale University Art Gallery round two (6 Dec 2026): paintings, manuscript pages, a scroll, a mosaic, a window
+        mm=w.get('macroMedium'); t=w.get('title','')
+        if has(t,r'Mosaic'): return 'Sculpture'
+        if has(t,r'Good Knight'): return 'Craft & Object'
+        if has(t,r'Processional Cross'): return 'Craft & Object'
+        if mm=='Scroll & Paper': return 'Book & Manuscript' if has(t,r'Compendium|Dictionary|Ragamala') else 'Painting'
+        return 'Painting'
     if w.get('grow') in ('rijks4','rijks5'): return 'Painting'   # Rijksmuseum paintings round two (5 Dec 2026)
     if w.get('grow') in ('colbase', 'colbase2'):   # holder records thin on medium: the round set macroMedium by ColBase's own type
         if 'Woodblock print' in (w.get('medium') or ''): return 'Print'
