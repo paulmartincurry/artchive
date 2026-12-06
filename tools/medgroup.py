@@ -92,6 +92,15 @@ def group(w):
         return 'Drawing & Watercolour'
     if w.get('grow') == 'getty3':   # Getty paintings round (5 Dec 2026): all paintings
         return 'Painting'
+    if w.get('grow') == 'mia7':   # Minneapolis round seven (6 Dec 2026): set from the holder's classification and medium
+        t=w.get('title',''); md=(w.get('medium') or '').lower()
+        if mm=='Diagram, Cyanotype & Textile': return 'Textile'
+        if mm=='Sculpture & Metalwork': return 'Sculpture' if re.search(r'Lost Pleiad|Crucifix|Figure|Deity|Chen Wu|Leda|Shiva|Buddha|Jizō|Bodhidharma|Lohan|Panther|Beethoven|Horse, from|Pig, from|roof tiles|Mask', t) else 'Craft & Object'
+        if re.search(r'Genesis|Lidantiu|Heroes|Chronicles|Qara Buraq|Antiphon', t): return 'Book & Manuscript'
+        if 'Le Rire' in t: return 'Poster & Graphic'
+        if 'gelatin silver' in md: return 'Photograph'
+        if re.search(r'woodblock|woodcut|lithograph|etching|drypoint|engraving|aquatint|photolithograph|surimono|hanging scroll, ink with original', md): return 'Print'
+        return 'Drawing & Watercolour'
     if w.get('grow') == 'mia6':   # Minneapolis round six (6 Dec 2026): set from the holder's classification and medium
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if mm=='Diagram, Cyanotype & Textile': return 'Textile'
