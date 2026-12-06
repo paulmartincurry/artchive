@@ -70,6 +70,9 @@ def group(w):
         return 'Book & Manuscript' if 'Vasanta Vilasa' in t else 'Painting'
     if w.get('grow') == 'saam':
         return 'Textile' if w.get('macroMedium')=='Diagram, Cyanotype & Textile' or 'Textile' in w.get('title','') else 'Painting'
+    if w.get('grow') == 'cleveland9':
+        if w.get('macroMedium')=='Print & Woodcut': return 'Print'
+        return 'Painting'
     if w.get('grow') == 'cleveland8':   # Cleveland round eight (6 Dec 2026): paintings and prints
         if w.get('macroMedium')=='Print & Woodcut': return 'Print'
         return 'Painting'
