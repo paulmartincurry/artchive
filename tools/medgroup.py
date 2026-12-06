@@ -84,7 +84,7 @@ def group(w):
         if mm=='Painting' and 'oil' in md: return 'Painting'
         if mm in ('Painting','Drawing'): return 'Drawing & Watercolour'
         return 'Craft & Object'
-    if w.get('grow') == 'nmaa':   # NMAA round (5 Dec 2026): from the holder's object type, kept in macroMedium
+    if w.get('grow') in ('nmaa','nmaa2'):   # NMAA round (5 Dec 2026): from the holder's object type, kept in macroMedium
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if t.startswith('Tapestry') or 'kesi' in md or 'velvet' in md or mm=='Diagram, Cyanotype & Textile': return 'Textile'
         if mm=='Print & Woodcut': return 'Print'
