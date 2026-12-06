@@ -70,6 +70,10 @@ def group(w):
         return 'Book & Manuscript' if 'Vasanta Vilasa' in t else 'Painting'
     if w.get('grow') == 'saam':
         return 'Textile' if w.get('macroMedium')=='Diagram, Cyanotype & Textile' or 'Textile' in w.get('title','') else 'Painting'
+    if w.get('grow') == 'cleveland7':   # Cleveland round seven (6 Dec 2026): sculpture, ceramics, metalwork
+        t=w.get('title','')
+        if re.search(r'Effigy|Figure|Guardian|Heqat|Artisans|Rhine Maidens|Pietà|Demosthenes|Guanyin|Tunjos|Head|Bust|Kannon|Dead Christ|Mask|Saint|Angels|Virgin|Capital|Canopy|Relief|Railing|Pillar|Daniel|David|Philoctetes|Mars, Minerva|Dancer|Lovers|Agni|Bodhisattva|Buddha|Lokeshvara|Gyōja|Young Woman|Overdoor|Bust of Christ|Incense-burner Cover|Georg Knauer|Manjuvara|Nome Gods', t): return 'Sculpture'
+        return 'Craft & Object'
     if w.get('grow') == 'cleveland6':   # Cleveland round six (6 Dec 2026): objects and sculpture
         t=w.get('title','')
         if w.get('macroMedium')=='Diagram, Cyanotype & Textile': return 'Textile'
