@@ -1,0 +1,23 @@
+def G(t,a,y,gid,pub=''): return f"{t}, {a}{' ('+pub+')' if pub else ''} ({y}), Project Gutenberg #{gid}"
+def S(**k): k.setdefault('k','P'); return k
+RV=G('A Room with a View','E. M. Forster',1908,2641)
+FU=G('Fantasia of the Unconscious','D. H. Lawrence',1922,20654,'Thomas Seltzer, New York')
+CS=G('Country Sentiment','Robert Graves',1920,1418)
+UL=G('Ulysses','James Joyce',1922,4300)
+WW=G('The War of the Worlds','H. G. Wells',1898,36)
+TM=G('The Time Machine','H. G. Wells',1895,35)
+F=dict(artist='E. M. Forster',date='1908',y=1908,med='Novel',reg='Italy',src=RV,id=2641,startin=1)
+C=[
+S(**F,a='We know that we come from the winds',a2='We know that we come from the winds',n=3,title='A Room with a View — The Everlasting Why',shelf='God',mood='Yearning',hook='Make him realize that by the side of the everlasting Why there is a Yes—a transitory Yes if you like, but a Yes.',stop='but a Yes.”'),
+S(**dict(F,reg='England',n=1),a='If Miss Honeychurch ever takes to live as she plays',a2='If Miss Honeychurch',title='A Room with a View — Live as She Plays',shelf='Art',mood='Sublime',hook='If Miss Honeychurch ever takes to live as she plays, it will be very exciting both for us and for her.',stop='for us and for her.”'),
+S(**dict(F,reg='England',n=1),a='There is a certain amount of kindness, just as there is a certain amount of light',a2='There is a certain amount of kindness',title='A Room with a View — Choose a Place',shelf='Earth',mood='Resolve',hook='Choose a place where you won’t do harm—yes, choose a place where you won’t do very much harm, and stand in it for all you are worth, facing the sunshine.',stop='facing the sunshine.”'),
+S(**dict(F,reg='England',n=1),a='Take an old man’s word; there’s nothing worse than a muddle',a2='Take an old man',title='A Room with a View — Beware of Muddle',shelf='Love',mood='Resolve',hook='Take an old man’s word; there’s nothing worse than a muddle in all the world.',stop='you are in one now.”'),
+S(**dict(F,reg='England',n=1),a='It isn’t possible to love and to part',a2='He is already part of you',title='A Room with a View — Love Is Eternal',shelf='Love',mood='Yearning',hook='You can transmute love, ignore it, muddle it, but you can never pull it out of you.',stop='love is eternal.”'),
+S(id=20654,a='The present book is a continuation from',n=1,title='Fantasia of the Unconscious — Foreword',artist='D. H. Lawrence',date='1922',y=1922,med='Essay',shelf='Art',mood='Dark Humor',reg='England',hook='The generality of readers had better just leave it alone.',src=FU),
+S(id=20654,a='I think there are too many trees',n=1,title='Fantasia of the Unconscious — Too Many Trees',artist='D. H. Lawrence',date='1922',y=1922,med='Essay',shelf='Earth',mood='Dread',reg='Germany',hook='I think there are too many trees. They seem to crowd round and stare at me, and I feel as if they nudged one another when I’m not looking.',src=FU),
+S(id=1418,a='Small gnats that fly',b='That lovers love to see--',k='V',title='One Hard Look',artist='Robert Graves',date='1920',y=1920,med='Poem',shelf='Love',mood='Melancholy',reg='England',hook='And one hard look\nCan close the book\nThat lovers love to see—',src=CS),
+S(id=1418,a='This is a wild land, country of my choice',b='in far plains below.',k='V',title='Rocky Acres',artist='Robert Graves',date='1920',y=1920,med='Poem',shelf='Earth',mood='Sublime',reg='Wales',hook='This is a wild land, country of my choice,\nWith harsh craggy mountain, moor ample and bare.',src=CS),
+S(id=4300,a='Stately, plump Buck Mulligan came from the stairhead',n=5,title='Ulysses (opening)',artist='James Joyce',date='1922',y=1922,med='Novel',shelf='God',mood='Dark Humor',reg='Ireland',hook='Stately, plump Buck Mulligan came from the stairhead, bearing a bowl of lather on which a mirror and a razor lay crossed.',src=UL),
+S(id=36,a='No one would have believed in the last years of the nineteenth century',n=1,title='The War of the Worlds (opening)',artist='H. G. Wells',date='1898',y=1898,med='Novel',shelf='God',mood='Dread',reg='England',hook='Yet across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us.',src=WW),
+S(id=35,a='One cannot choose but wonder. Will he ever return?',n=1,title='The Time Machine — Two Strange White Flowers',artist='H. G. Wells',date='1895',y=1895,med='Novel',shelf='Love',mood='Melancholy',reg='England',hook='even when mind and strength had gone, gratitude and a mutual tenderness still lived on in the heart of man.',src=TM),
+]
