@@ -70,6 +70,12 @@ def group(w):
         return 'Book & Manuscript' if 'Vasanta Vilasa' in t else 'Painting'
     if w.get('grow') == 'saam':
         return 'Textile' if w.get('macroMedium')=='Diagram, Cyanotype & Textile' or 'Textile' in w.get('title','') else 'Painting'
+    if w.get('grow') == 'cleveland5':   # Cleveland round five (6 Dec 2026): objects, sculpture, textiles
+        t=w.get('title','')
+        if w.get('macroMedium')=='Diagram, Cyanotype & Textile': return 'Textile'
+        if re.search(r'Thangka', t): return 'Painting'
+        if re.search(r'Relief|Figure|Virgin|Saint Martin|Head|Capital|Crossbar|Haniwa|Faun|Adam and Eve|Mentuemhat|Woodpecker|Woman Taken|Adoration|Pax|Seated Figures', t): return 'Sculpture'
+        return 'Craft & Object'
     if w.get('grow') == 'cleveland4':   # Cleveland round four (5 Dec 2026): objects, sculpture, textiles
         t=w.get('title','')
         if w.get('macroMedium')=='Diagram, Cyanotype & Textile': return 'Textile'
