@@ -4795,7 +4795,7 @@
 
 
 
-  <script src="data/wall.js?v=9d95dc7dcc"></script>
+  <script src="data/wall.js?v=2977a7ad41"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -12976,7 +12976,7 @@
         if (!idx._hi) { idx._hi = new Set(idx.highWords); idx._lo = new Set((idx.mid + ' ' + idx.low).split(' ')); }
         let kw = 0;
         if (toks.length) {
-          if (toks.length > 1 && (' ' + idx.high + ' ').includes(' ' + phrase + ' ')) kw = 0.3;
+          if (toks.length > 1 && ((' ' + idx.high + ' ').includes(' ' + phrase + ' ') || (' ' + idx.high + ' ').includes(' ' + rawN + ' '))) kw = 0.3;
           // a line someone half remembers, word for word, in the quote or the text
           else if (rawLong && (' ' + idx.low + ' ').includes(' ' + rawN + ' ')) kw = 0.25;
           else if (toks.every(t => has(idx._hi, t))) kw = 0.2;
@@ -12987,6 +12987,8 @@
             else if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) kw = 0.06;
           }
         }
+        // the whole search is a movement, school or ware by name ("school of paris", "kesi"): as strong as a phrase in the title (7 Dec 2026)
+        if (kw < 0.3 && mvSet.has(rawN) && w.movements && w.movements.split(', ').some(x => normalizeSearchStr(x) === rawN)) kw = 0.3;
         if (kw < 0.2 && wideMv.size && w.movements && w.movements.split(', ').some(x => wideMv.has(normalizeSearchStr(x)))) kw = 0.2;
         if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
         if (sem > top) top = sem;

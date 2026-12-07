@@ -20,6 +20,10 @@ import json, re, sys, collections
 APPLY = '--apply' in sys.argv
 P = 'data/works.js'; s = open(P, encoding='utf8').read(); a0, b0 = s.index('['), s.rindex(']') + 1; d = json.loads(s[a0:b0])
 M = json.load(open('tools/taste/match.json')); W = json.load(open('tools/movements/p135.json'))
+# makers taste.py left unmatched, found by tools/movements/match_makers.py (7 Dec 2026), keyed by maker string
+try: EXTRA = json.load(open('tools/movements/mq_extra.json'))
+except (OSError, ValueError): EXTRA = {}
+sys.path.insert(0, 'tools/movements'); import world
 
 RENAME = {'Pre-Raphaelite Brotherhood': 'Pre-Raphaelites', 'French Realism': 'Realism', 'realism': 'Realism', 'Baroque painting': 'Baroque',
   'Italian Baroque painting': 'Italian Baroque', 'Flemish Baroque painting': 'Flemish Baroque', 'Spanish Baroque painting': 'Spanish Baroque',
@@ -78,7 +82,7 @@ HAND = [
  ('Utagawa school', r'\bUtagawa |Hiroshige|Kuniyoshi|Kunisada|Toyokuni|Kuniyasu|Kunichika|Yoshitoshi|Yoshiiku|Sadahide', None),
  ('Wu School', r'Shen Zhou|Wen Zhengming|Tang Yin|Qiu Ying|Lu Zhi|Chen Chun|Wen Jia|Wen Boren|Qian Gu', None),
  ('Pictorialism', r'Gertrude Käsebier|Edward Steichen|Alvin Langdon Coburn|Clarence H\. White|F\. Holland Day|Robert Demachy|Heinrich Kühn|Frank Eugene', (1885, 1920)),
- ('Arts and Crafts movement', r'William Morris|Walter Crane|C\. F\. A\. Voysey|Arthur Gaskin|Joseph Southall|Charles Robert Ashbee|Archibald Knox|Elbert Hubbard|Gustav Stickley|Ernest Gimson', (1860, 1920)),
+ ('Arts and Crafts movement', r'William Morris(?! Hunt)|Walter Crane|C\. F\. A\. Voysey|Arthur Gaskin|Joseph Southall|Charles Robert Ashbee|Archibald Knox|Elbert Hubbard|Gustav Stickley|Ernest Gimson', (1860, 1920)),
  ('Birmingham School', r'Joseph Southall|Arthur Gaskin|Kate Bunce|Henry Payne|Sidney Meteyard|Charles March Gere|Maxwell Armfield', (1890, 1935)),
  ('Hudson River School', r'Thomas Cole|Frederic Edwin Church|Albert Bierstadt|Asher Brown Durand|Thomas Moran|Jasper Francis Cropsey|Sanford Robinson Gifford|John Frederick Kensett|Worthington Whittredge|Thomas Doughty|Jervis McEntee|David Johnson|William Hart|James McDougal Hart|Robert S\. Duncanson|Robert Seldon Duncanson|Alvan Fisher|Martin Johnson Heade|Fitz Henry Lane', (1825, 1890)),
  ('Ashcan School', r'Robert Henri|John Sloan|George Luks|George Bellows|Everett Shinn|William Glackens', (1898, 1920)),
@@ -90,7 +94,7 @@ HAND = [
  ('Fauvism', r'Henri Matisse|André Derain|Maurice de Vlaminck|Raoul Dufy|Albert Marquet|Kees van Dongen|Georges Braque|Henri Manguin|Charles Camoin|Othon Friesz|Jean Puy|Louis Valtat', (1904, 1909)),
  ('Golden Age of Illustration', r'Arthur Rackham|Edmund Dulac|Kay Nielsen|Howard Pyle|N\. C\. Wyeth|Jessie Willcox Smith|Maxfield Parrish|Virginia Frances Sterrett|Harry Clarke|Warwick Goble|Ivan Bilibin|Elenore Abbott', (1880, 1930)),
  ('Danish Golden Age', r'Christen Købke|Christoffer Wilhelm Eckersberg|C\. W\. Eckersberg|Wilhelm Bendz|Constantin Hansen|Martinus Rørbye|Jørgen Roed|Johan Thomas Lundbye|P\. C\. Skovgaard|Wilhelm Marstrand|Dankvart Dreyer|Johan Christian Dahl', (1800, 1860)),
- ('Biedermeier', r'Ferdinand Georg Waldmüller|Friedrich von Amerling|Carl Spitzweg|Peter Fendi|Johann Peter Krafft|Rudolf von Alt|Josef Danhauser|Friedrich Gauermann|Jakob Alt', (1815, 1860)),
+ ('Biedermeier', r'Ferdinand Georg Waldmüller|Peter Krafft|Friedrich von Amerling|Carl Spitzweg|Peter Fendi|Johann Peter Krafft|Rudolf von Alt|Josef Danhauser|Friedrich Gauermann|Jakob Alt', (1815, 1860)),
 ]
 CULT = [
  ('Mughal painting', r'\bMughal\b'),
@@ -100,7 +104,7 @@ CULT = [
  ('Kalighat painting', r'\bKalighat'),
  ('Ukiyo-e', None),
 ]
-UKIYO = r'Hokusai|Hiroshige|Utamaro|Kuniyoshi|Kunisada|Harunobu|Kiyonaga|Sharaku|Toyokuni|Eisen|Yoshitoshi|Shunshō|Shunsho|Koryūsai|Kiyonobu|Kiyomasu|Okumura Masanobu|Toyonobu|Moronobu|Kaigetsudō|Eishi|Chōki|Shigenaga|Kiyomitsu|Shunchō|Toyoharu|Hokkei|Gakutei|Kuniyasu|Kunichika|Shunei|Shunkō|Eizan|Sukenobu|Toyohiro|Hokuba|Shigemasa|Kiyohiro|Masunobu|Kiyotada|Kiyoshige|Kunimasa|Toshinobu|Hokuju|Hokumei|Shuntei|Gekkō|Chikanobu|Kiyochika|Toshikata|Yoshikazu|Yoshitora|Sadahide|Yoshiiku|Kuniteru|Kunimaro'
+UKIYO = r'Hokusai|Hiroshige|Utamaro|Kuniyoshi|Kunisada|Harunobu|Kiyonaga|Sharaku|Toyokuni|Eisen|Yoshitoshi|Shunshō|Shunsho|Koryūsai|Kiyonobu|Kiyomasu|Okumura Masanobu|Toyonobu|Moronobu|Kaigetsudō|Eishi\b|Chōki|Shigenaga|Kiyomitsu|Shunchō|Toyoharu|Hokkei|Gakutei|Kuniyasu|Kunichika|Shunei|Shunkō|Eizan|Sukenobu|Toyohiro|Hokuba|Shigemasa|Kiyohiro|(?<!Kanō )(?<!Kano )Masunobu|Kiyotada|Kiyoshige|Kunimasa|Toshinobu|Hokuju|Hokumei|Shuntei|Gekkō|Chikanobu|Kiyochika|Toshikata|Yoshikazu|Yoshitora|Sadahide|Yoshiiku|Kuniteru|Kunimaro'
 
 def year(w):
     y = w.get('yearNum')
@@ -135,8 +139,9 @@ bymaker = {}
 for w in d:
     if w['itemType'] != 'art': continue
     m = M.get(w['id']) or {}
-    if m.get('mq') and not NOQ.search(w['artist']):
-        bymaker.setdefault(w['artist'], set()).update(mtags(m['mq']))
+    mq = m.get('mq') or EXTRA.get(w['artist'])
+    if mq and not NOQ.search(w['artist']):
+        bymaker.setdefault(w['artist'], set()).update(mtags(mq))
 tags = {}; why = collections.Counter()
 for w in d:
     if w['itemType'] != 'art': continue
@@ -158,6 +163,14 @@ for w in d:
         if pat and re.search(pat, blob) and re.search(r'India|South Asia|Pakistan', (w.get('region') or '') + ' ' + (w.get('macroRegion') or '') + ' ' + (w.get('place') or '')) and tag not in t:
             if tag == 'Deccan painting' and re.search(r'\bHyderabad', blob) and not re.search(r'Deccan|Golconda', blob): continue
             t.append(tag); why['culture'] += 1
+    # world schools, cultures, wares and named groups (world.py, 7 Dec 2026)
+    if not NOQ.search(art):
+        for tag, pat, win in world.GROUPS_BY_MAKER:
+            if re.search(pat, art) and tag not in t and world.group_ok(win, w, y):
+                t.append(tag); why['group'] += 1
+    for tag in world.culture_tags(w):
+        if tag not in t: t.append(tag); why['world'] += 1
+    if 'Etching revival' in t and w.get('medGroup') != 'Print': t.remove('Etching revival')
     for x in period(w, y):
         if x == 'Islamic art' and any(z in t for z in ('Rajput painting', 'Pahari painting')): continue
         if x not in t: t.append(x); why['period'] += 1

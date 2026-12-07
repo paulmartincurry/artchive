@@ -57,6 +57,51 @@ ADD = {
  'decorative': 'Art Nouveau, Arts and Crafts movement, Rococo, ornament, pattern', 'ornate': 'Rococo, Baroque, Art Nouveau, ornate, gilded',
 }
 n = 0
+# World schools, cultures, wares and groups (7 Dec 2026, world.py)
+ADD.update({
+ 'persian': 'Persian painting, Safavid art, Timurid art, Qajar art, Islamic art, Persian, Iran', 'persian miniature': 'Persian painting, Safavid art, Timurid art, Tabriz school, Herat school, Shiraz school, Isfahan school',
+ 'persian painting': 'Persian painting', 'safavid': 'Safavid art', 'timurid': 'Timurid art', 'qajar': 'Qajar art', 'ottoman': 'Ottoman art, Iznik ware, Saz, Islamic art, Ottoman',
+ 'iznik': 'Iznik ware', 'mamluk': 'Mamluk art', 'shahnameh': 'Persian painting', 'shahnama': 'Persian painting',
+ 'indian miniature': 'Mughal painting, Rajput painting, Pahari painting, Deccan painting, Mewar school, Kangra school', 'indian painting': 'Mughal painting, Rajput painting, Pahari painting, Deccan painting, Company painting, Kalighat painting',
+ 'rajput': 'Rajput painting, Mewar school, Bundi school, Kota school, Kishangarh school, Bikaner school, Amber and Jaipur school, Marwar school, Malwa school',
+ 'rajasthani': 'Rajput painting, Mewar school, Bundi school, Kota school, Kishangarh school, Bikaner school, Amber and Jaipur school, Marwar school',
+ 'pahari': 'Pahari painting, Kangra school, Basohli school, Guler school, Chamba school, Mandi school', 'kangra': 'Kangra school', 'mewar': 'Mewar school', 'company school': 'Company painting',
+ 'tibetan': 'Tibetan Buddhist art', 'thangka': 'Tibetan Buddhist art, Newar art', 'tanka': 'Tibetan Buddhist art', 'nepali': 'Newar art', 'gandhara': 'Gandhara art', 'khmer': 'Khmer art', 'angkor': 'Khmer art',
+ 'african art': 'Benin court art, Yoruba art, Akan art, Kongo art, Luba art, Kuba art, Chokwe art, Dogon art, Bamana art, Senufo art, Fang art, Ife art, Nok culture, Ethiopian art',
+ 'benin bronze': 'Benin court art', 'benin bronzes': 'Benin court art', 'ethiopian': 'Ethiopian art, Gondarine', 'coptic': 'Coptic art',
+ 'pre columbian': 'Pre-Columbian art, Maya art, Aztec art, Olmec art, Moche culture, Nazca culture, Inca art', 'precolumbian': 'Pre-Columbian art, Maya art, Aztec art, Olmec art, Moche culture, Nazca culture, Inca art',
+ 'mayan': 'Maya art, Jaina figurines, Pre-Columbian art, Maya', 'maya': 'Maya art', 'aztec': 'Aztec art', 'inca': 'Inca art', 'incan': 'Inca art', 'olmec': 'Olmec art', 'moche': 'Moche culture', 'nazca': 'Nazca culture', 'nasca': 'Nazca culture',
+ 'colonial': 'Spanish colonial art, Cusco School', 'cusco school': 'Cusco School', 'cuzco school': 'Cusco School',
+ 'native american': 'Plains art, Eastern Woodlands art, Northwest Coast art, Diné weaving, Pueblo pottery, Ledger art, Ancestral Puebloan, Mississippian culture',
+ 'native american art': 'Plains art, Eastern Woodlands art, Northwest Coast art, Diné weaving, Pueblo pottery, Ledger art', 'indigenous': 'Plains art, Eastern Woodlands art, Northwest Coast art, Diné weaving, Pueblo pottery, Māori art, Aboriginal Australian art',
+ 'navajo': 'Diné weaving', 'navajo rug': 'Diné weaving', 'pueblo': 'Pueblo pottery, Ancestral Puebloan', 'beadwork': 'Plains art, Eastern Woodlands art', 'totem': 'Northwest Coast art',
+ 'western art': 'Art of the American West', 'wild west': 'Art of the American West', 'cowboy art': 'Art of the American West', 'old west': 'Art of the American West',
+ 'maori': 'Māori art', 'easter island': 'Rapa Nui art', 'polynesian': 'Māori art, Rapa Nui art, Hawaiian art, Marquesan art', 'oceanic': 'Māori art, Rapa Nui art, Hawaiian art, Sepik art, Malagan',
+ 'greek vase': 'Black-figure pottery, Red-figure pottery, White-ground technique, Geometric art, Corinthian vase painting, Apulian vase painting, Ancient Greek art, vase',
+ 'greek pottery': 'Black-figure pottery, Red-figure pottery, White-ground technique, Geometric art, Ancient Greek art', 'black figure': 'Black-figure pottery', 'red figure': 'Red-figure pottery',
+ 'etruscan': 'Etruscan art', 'hellenistic': 'Hellenistic art', 'fayum': 'Fayum mummy portraits', 'mummy portrait': 'Fayum mummy portraits', 'pompeii': 'Roman wall painting', 'fresco': 'Roman wall painting',
+ 'byzantine': 'Byzantine art, Post-Byzantine art, Cretan school', 'icon': 'Byzantine art, Post-Byzantine art, Cretan school, Russian icon painting, Novgorod school', 'icons': 'Byzantine art, Post-Byzantine art, Cretan school, Russian icon painting',
+ 'chinese porcelain': 'Jingdezhen porcelain, Blue-and-white porcelain, Famille rose, Famille verte, Kraak ware, Dehua porcelain', 'ming vase': 'Jingdezhen porcelain, Blue-and-white porcelain',
+ 'blue and white': 'Blue-and-white porcelain, Delftware', 'celadon': 'Longquan celadon, Goryeo celadon, Yue ware', 'sancai': 'Tang sancai', 'tang horse': 'Tang sancai, Mingqi (tomb figures)', 'terracotta army': 'Mingqi (tomb figures)',
+ 'chinese bronze': 'Chinese ritual bronzes', 'ritual bronze': 'Chinese ritual bronzes', 'chinese painting': 'Literati painting, Wu School, Zhe School, Orthodox School (Four Wangs), Individualists, Yangzhou Eccentrics, Shanghai School, Qing court painting, Ma-Xia School',
+ 'literati': 'Literati painting, Nanga (literati painting)', 'scholar painting': 'Literati painting', 'shanghai school': 'Shanghai School',
+ 'japanese pottery': 'Imari ware, Kakiemon, Nabeshima ware, Kutani ware, Raku ware, Oribe ware, Seto ware, Shino ware, Kyō ware', 'imari': 'Imari ware', 'raku': 'Raku ware',
+ 'lacquer': 'Maki-e, Carved lacquer, Negoro ware', 'japanese lacquer': 'Maki-e, Negoro ware', 'noh': 'Noh costume', 'kimono': 'Noh costume, Bingata', 'zen': 'Zenga', 'zen painting': 'Zenga',
+ 'nanga': 'Nanga (literati painting)', 'bunjinga': 'Nanga (literati painting)', 'korean': 'Joseon genre painting, True-view landscape, Goryeo celadon, Buncheong ware, Chaekgeori, Minhwa',
+ 'kesi': 'Kesi', 'silk tapestry': 'Kesi', 'ikat': 'Ikat', 'batik': 'Batik', 'cloisonne': 'Cloisonné', 'maiolica': 'Maiolica', 'majolica': 'Maiolica', 'delft': 'Delftware', 'delftware': 'Delftware',
+ 'meissen': 'Meissen porcelain', 'sevres': 'Sèvres porcelain', 'porcelain': 'Meissen porcelain, Sèvres porcelain, Jingdezhen porcelain, Imari ware, Blue-and-white porcelain',
+ 'tapestry': 'Gobelins tapestry, Beauvais tapestry, Brussels tapestry, Millefleur tapestry, Kesi', 'tapestries': 'Gobelins tapestry, Beauvais tapestry, Brussels tapestry, Millefleur tapestry',
+ 'folk art': 'American folk art, Pennsylvania German folk art, Naïve art, folk, quilt, sampler, carved, painted', 'quilts': 'American folk art, Amish quilt', 'amish': 'Amish quilt',
+ 'art pottery': 'American art pottery', 'rookwood': 'American art pottery', 'trompe l oeil': "Trompe-l'œil", 'trompe loeil': "Trompe-l'œil", 'fool the eye': "Trompe-l'œil",
+ 'wpa': 'WPA Federal Art Project, Index of American Design', 'new deal': 'WPA Federal Art Project, FSA photography, Index of American Design', 'fsa': 'FSA photography', 'depression era': 'FSA photography, WPA Federal Art Project',
+ 'harlem renaissance': 'Harlem Renaissance', 'school of paris': 'School of Paris', 'ecole de paris': 'School of Paris', 'glasgow school': 'Glasgow Boys, Glasgow Style', 'mackintosh': 'Glasgow Style',
+ 'scandinavian': 'Skagen Painters, Golden Age of Finnish Art, The Opponents (Konstnärsförbundet), Funen Painters, Danish Golden Age, Varberg School', 'nordic': 'Skagen Painters, Golden Age of Finnish Art, The Opponents (Konstnärsförbundet), Funen Painters, Danish Golden Age',
+ 'finnish': 'Golden Age of Finnish Art', 'russian': 'Peredvizhniki (The Wanderers), Mir iskusstva, Russian avant-garde, Suprematism, Russian icon painting', 'hungarian': 'Nagybánya artists colony, The Eight (Hungary)',
+ 'german expressionist film': 'German Expressionist cinema', 'expressionist film': 'German Expressionist cinema', 'silent film': 'German Expressionist cinema',
+ 'dutch masters': 'Dutch Golden Age painting, Leiden fijnschilders, Utrecht Caravaggisti, Haarlem Mannerists, Delft school', 'old masters': 'Dutch Golden Age painting, Flemish Baroque, Baroque, High Renaissance, Venetian school',
+ 'photochrom': 'Photochrom', 'pictorialist': 'Pictorialism, Photo-Secession', 'documentary photography': 'FSA photography, Straight photography, Social realism',
+})
+
 for k, v in ADD.items():
     old = L.get(k, '')
     parts = [x.strip() for x in v.split(',')] + [x.strip() for x in old.split(',') if x.strip()]
