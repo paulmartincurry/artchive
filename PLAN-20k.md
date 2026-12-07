@@ -113,3 +113,4 @@ Writing is about 280 short of ~3,200 (one in six). Paul's picks, in order, each 
 Lines held: nothing a community keeps secret or sacred (Indigenous material only from published, unrestricted sources or writers telling their own); no written dialect; published translations only. An art round after every two or three writing rounds keeps notes above 77%. Estimate given to Paul: about 11 working days, writing done around 18–20 Dec.
 
 - 6 Dec 2026, night: movement and school tags plus loose-word widening live (search test 0.279 to 0.824).
+- 7 Dec 2026, about 02:00 UTC: writing round thirty-four, artists in their own words (14). 20,662 works: art 17,731, writing 2,931; art with a note 77.2%. Paul asked for a polished stopping point by morning: two more rounds (myths, Städel graphics four), then a freeze and polish pass.
