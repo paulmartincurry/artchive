@@ -11890,6 +11890,7 @@
       const t2 = (words.length > 1 || !isW(w)) ? t : ' ' + normalizeSearchStr([w.artist, w.aliases].filter(Boolean).join(' ')) + ' ';
       if (words.every(x => t2.includes(' ' + x + ' '))) return true;
       if (isW(w) && normalizeSearchStr(String(w.title || '').replace(/\([^)]*\)/g, '')).trim() === q) return true;   // the exact title: Ozymandias
+      if (isW(w) && normalizeSearchStr(String(w.title || '').split(/ — |: /)[0].replace(/\([^)]*\)/g, '')).trim() === q) return true;   // the work a card is from: Hávamál, Kalevala
       return words.length >= 3 && isW(w) && (' ' + normalizeSearchStr(w.hook || '') + ' ').includes(' ' + words.join(' ') + ' ');   // a remembered line
     };
     let lead = 0; while (lead < list.length && lead < 40 && named(list[lead])) lead++;
