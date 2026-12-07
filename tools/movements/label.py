@@ -77,8 +77,8 @@ GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauha
   'Torii school', 'Hishikawa school', 'Kamigata-e (Osaka prints)', 'Yokohama-e', 'Sōsaku-hanga', 'Unkoku school', 'Hasegawa school', 'Nanpin school',
   'Joseon genre painting', 'True-view landscape', 'Chaekgeori', 'Minhwa',
   # India, Persia
-  'Mewar school', 'Bundi school', 'Kota school', 'Kishangarh school', 'Bikaner school', 'Amber and Jaipur school', 'Marwar school', 'Malwa school',
-  'Sirohi school', 'Deogarh school', 'Nathdwara school', 'Kangra school', 'Basohli school', 'Guler school', 'Chamba school', 'Mandi school',
+  'Nathdwara school', 'Mewar school', 'Bundi school', 'Kota school', 'Kishangarh school', 'Bikaner school', 'Amber and Jaipur school', 'Marwar school', 'Malwa school',
+  'Sirohi school', 'Deogarh school', 'Kangra school', 'Basohli school', 'Guler school', 'Chamba school', 'Mandi school',
   'Nurpur school', 'Garhwal school', 'Kulu school', 'Bilaspur school', 'Mankot school', 'Jammu school', 'Golconda school', 'Bijapur school',
   'Amaravati school', 'Tabriz school', 'Herat school', 'Shiraz school', 'Isfahan school', 'Qazvin school', 'Bukhara school', 'Saz',
   # Africa, the Americas, Oceania
@@ -90,7 +90,7 @@ GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauha
   'Chinese ritual bronzes', 'Mingqi (tomb figures)', 'Tang sancai', 'Yue ware', 'Longquan celadon', 'Ding ware', 'Jun ware', 'Cizhou ware', 'Jian ware', 'Dehua porcelain', 'Yixing ware',
   'Famille rose', 'Famille verte', 'Kraak ware', 'Jingdezhen porcelain', 'Blue-and-white porcelain', 'Kesi', 'Suzhou prints', 'Carved lacquer',
   'Goryeo celadon', 'Buncheong ware', 'Kakiemon', 'Nabeshima ware', 'Kutani ware', 'Imari ware', 'Satsuma ware', 'Seto ware', 'Oribe ware',
-  'Raku ware', 'Shino ware', 'Kyō ware', 'Negoro ware', 'Maki-e', 'Nanban art', 'Noh costume', 'Bingata', 'Ōtsu-e', 'Surimono', 'Netsuke',
+  'Raku ware', 'Shino ware', 'Kyō ware', 'Negoro ware', 'Nanban art', 'Maki-e', 'Noh costume', 'Bingata', 'Ōtsu-e', 'Surimono', 'Netsuke',
   'Iznik ware', 'Kashan lustreware', "Mina'i ware", 'Hispano-Moresque ware', 'Ikat', 'Batik', 'Tapis', 'Diné weaving', 'Pueblo pottery',
   'Delftware', 'Maiolica', 'French faience', 'Meissen porcelain', 'Sèvres porcelain', 'Chelsea porcelain', 'Wedgwood', 'Staffordshire pottery',
   'Palissy ware', 'Rhenish stoneware', 'Venetian glass', 'Gobelins tapestry', 'Beauvais tapestry', 'Brussels tapestry', 'Millefleur tapestry',
