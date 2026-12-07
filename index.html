@@ -4793,7 +4793,7 @@
 
 
 
-  <script src="data/wall.js?v=89bd205885"></script>
+  <script src="data/wall.js?v=9bd265fea2"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -9779,7 +9779,7 @@
 
     function getWorkSearchIndex(w) {
       if (w._searchIdx) return w._searchIdx;
-      const high = normalizeSearchStr(`${w.title || ''} ${w.artist || ''} ${w.emotionShort || ''} ${w.subjectShort || ''} ${w.aliases || ''}`);
+      const high = normalizeSearchStr(`${w.title || ''} ${w.artist || ''} ${w.emotionShort || ''} ${w.subjectShort || ''} ${w.aliases || ''} ${w.movements || ''}`);   // movements: hidden movement and school tags (6 Dec 2026)
       const mid = normalizeSearchStr(`${w.region || ''} ${w.macroRegion || ''} ${w.medium || ''} ${w.macroMedium || ''} ${w.colorFamily || ''} ${w.graphicForm || ''} ${w.dateLabel || ''}`);
       const low = normalizeSearchStr(`${w.craftSpec || ''} ${w.note || ''} ${w.hook || ''} ${w.excerpt || ''} ${w.fullText || ''} ${w.olderText || ''} ${w.translator || ''} ${w.olderTranslator || ''} ${w.searchTags || ''} ${w.museum || ''} ${w.themes || ''}`);
       const vocab = Array.from(new Set(`${high} ${mid}`.split(' ').filter(t => t.length >= 4)));
@@ -12953,6 +12953,11 @@
       const rawN = normalizeSearchStr(raw || ''), rawLong = rawN.split(' ').length >= 3;
       const wideToks = [...new Set(normalizeSearchStr(widen(normQ(raw || ''))).split(' ').filter(t => t.length > 3 && !SEARCH_STOP_WORDS.has(t) && !toks.includes(t)))];
       const has = (set, t) => set.has(t) || set.has(t + 's') || set.has(t + 'es') || (t.endsWith('s') && set.has(t.slice(0, -1)));
+      // A loose word or a misspelling that the word list maps to a movement or school ("surreal", "mediviel") counts
+      // like the name itself for works carrying that tag (movements, 6 Dec 2026).
+      let mvSet = window.__pvMvSet;
+      if (!mvSet) { mvSet = new Set(); for (const w of (typeof WORKS !== 'undefined' && WORKS.length ? WORKS : pool)) if (w.movements) w.movements.split(', ').forEach(x => mvSet.add(normalizeSearchStr(x))); if (window.__pvRestReady) window.__pvMvSet = mvSet; }
+      const wideMv = new Set(String(widen(normQ(raw || ''))).split(',').map(x => normalizeSearchStr(x)).filter(x => x && mvSet.has(x)));
       const floor = window.pvSemFloor || 0.56, band = window.pvSemBand || 0.12;
       const scored = [];
       let top = 0;
@@ -12975,6 +12980,7 @@
             else if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) kw = 0.06;
           }
         }
+        if (kw < 0.2 && wideMv.size && w.movements && w.movements.split(', ').some(x => wideMv.has(normalizeSearchStr(x)))) kw = 0.2;
         if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
         if (sem > top) top = sem;
         scored.push([w, sem, kw]);

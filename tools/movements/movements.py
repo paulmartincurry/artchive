@@ -111,6 +111,25 @@ def inwin(tag, y, win=None):
     if not win or y is None: return True if not win else False
     return win[0] <= y <= win[1]
 
+
+# Periods and civilisations people search by (Paul, 6 Dec 2026: "medieval", "gothic", "roman"), from region, place, date and the record
+def period(w, y):
+    reg = (w.get('region') or ''); pl = w.get('place') or ''; blob = reg + ' ' + (w.get('title') or '') + ' ' + (w.get('auditNote') or '')[:600]
+    out = []
+    if y is None: return out
+    if re.search(r'Roman|Pompeii|Herculaneum', reg) and -800 < y < 500: out.append('Ancient Roman art')
+    if re.search(r'Greece|Greek|Attic|Attica|Corinth|Boeotia|Cyclad', reg) and y < 100: out.append('Ancient Greek art')
+    if re.search(r'Etruria|Etruscan', reg) and y < 100: out.append('Etruscan art')
+    if re.match(r'Egypt', reg) and y < 395 and 'Coptic' not in reg: out.append('Ancient Egyptian art')
+    if re.search(r'Coptic', reg): out.append('Coptic art')
+    if re.search(r'Byzant', blob) and 300 < y < 1500: out.append('Byzantine art')
+    if pl == 'Europe' and 500 <= y < 1450 and not ('Italy' in reg and y >= 1400): out.append('Medieval art')
+    if pl == 'Europe' and 1000 <= y < 1160 and 'Byzant' not in blob: out.append('Romanesque art')
+    if pl == 'Europe' and 1160 <= y < 1450 and not ('Italy' in reg and y >= 1400) and 'Byzant' not in blob: out.append('Gothic art')
+    if re.search(r'Islamic|Persia|Iran\b|Ottoman|Safavid|Timurid|Mamluk|Seljuk|Abbasid|Fatimid|Nasrid|Qajar|Iznik|Qur.an|Ilkhanid|Mughal', blob) and pl in ('Middle East & North Africa', 'Central Asia', 'South Asia', 'Europe', 'Africa') and 650 < y < 1931 and not re.search(r'Sasanian|Achaemenid|Parthian', blob): out.append('Islamic art')
+    if pl == 'Latin America & Caribbean' and y < 1530: out.append('Pre-Columbian art')
+    return out
+
 # 1. maker-level tags from Wikidata, by maker string; plus work-level
 bymaker = {}
 for w in d:
@@ -139,6 +158,9 @@ for w in d:
         if pat and re.search(pat, blob) and re.search(r'India|South Asia|Pakistan', (w.get('region') or '') + ' ' + (w.get('macroRegion') or '') + ' ' + (w.get('place') or '')) and tag not in t:
             if tag == 'Deccan painting' and re.search(r'\bHyderabad', blob) and not re.search(r'Deccan|Golconda', blob): continue
             t.append(tag); why['culture'] += 1
+    for x in period(w, y):
+        if x == 'Islamic art' and any(z in t for z in ('Rajput painting', 'Pahari painting')): continue
+        if x not in t: t.append(x); why['period'] += 1
     if t: tags[w['id']] = t
 c = collections.Counter(x for v in tags.values() for x in v)
 print('artworks tagged', len(tags), 'of', sum(1 for w in d if w['itemType'] == 'art'), dict(why))

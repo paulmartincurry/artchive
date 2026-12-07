@@ -1,0 +1,18 @@
+# written before tuning (6 Dec 2026): query -> accepted movement tags (regex over the computed tags); None = read by eye
+Q=[('die brücke','Brücke'),('brucke','Brücke'),('blue rider','Blaue Reiter'),('der blaue reiter','Blaue Reiter'),('bauhaus','Bauhaus'),('nabis','Nabis'),
+('hudson river school','Hudson River'),('barbizon','Barbizon'),('pont aven','Pont-Aven'),('pre-raphaelite','Pre-Raphaelite'),('ashcan school','Ashcan'),
+('hague school','Hague School'),('vienna secession','Vienna Secession'),('nazarenes','Nazarene'),('rinpa','Rinpa'),('kano school','Kanō'),('ukiyo-e','Ukiyo-e'),
+('shin hanga','Shin-hanga'),('mughal','Mughal'),('rajput','Rajput'),('pahari','Pahari'),('kalighat','Kalighat'),('dutch golden age','Dutch Golden Age'),
+('early netherlandish','Early Netherlandish'),('sienese school','Sienese'),('venetian school','Venetian'),('mannerism','Mannerism'),('rococo','Rococo'),
+('neoclassical','Neoclassic'),('romanticism','Romanticism'),('symbolism','Symbolism'),('symbolist','Symbolism'),('fauvism','Fauvism'),('fauvist','Fauvism'),('cubism','Cubism'),('cubist','Cubism'),
+('futurism','Futurism'),('suprematism','Suprematism'),('de stijl','De Stijl'),('new objectivity','New Objectivity'),('neue sachlichkeit','New Objectivity'),
+('art nouveau','Art Nouveau|Jugendstil|Vienna Secession'),('jugendstil','Art Nouveau|Jugendstil'),('arts and crafts','Arts and Crafts'),('pictorialism','Pictorialism'),
+('impressionism','Impressionism'),('impressionist','Impressionism'),('post impressionism','Post-Impressionism'),('pointillism','Pointillism|Neo-Impressionism'),('caravaggisti','Caravaggis'),
+('peredvizhniki','Peredvizhniki'),('the wanderers russian','Peredvizhniki'),('wu school','Wu School'),('international gothic','International Gothic'),('skagen painters','Skagen'),('biedermeier','Biedermeier'),
+('golden age of illustration','Golden Age of Illustration'),('wiener werkstatte','Wiener Werkstätte'),('academic art','Academic'),('orientalism','Orientalis'),('naive art','Naïve'),
+('expressionism','Expressionism|Brücke|Blaue'),('expressionist','Expressionism|Brücke|Blaue'),('baroque','Baroque|Caravaggis'),('renaissance','Renaissance|Netherlandish|Venetian|Sienese|Florentine'),
+('surreal','Surreal'),('surealism','Surreal'),('impresionism','Impressionism'),('expresionism','Expressionism|Brücke|Blaue'),('art nuevo','Art Nouveau|Jugendstil|Vienna Secession'),
+('renisance','Renaissance|Netherlandish|Venetian|Sienese|Florentine'),('barock','Baroque'),('mediviel','Medieval|Gothic|Romanesque|Byzantine'),('medieval','Medieval|Gothic|Romanesque|Byzantine'),
+('gothic','Gothic'),('gothik','Gothic'),('roman','Roman'),('ancient roman','Roman'),('ancient greek','Greek'),('egyptian','Egyptian'),('byzantine','Byzantine'),('romanesque','Romanesque'),
+('pre-columbian','Pre-Columbian'),('islamic art','Islamic'),('japanese prints','Ukiyo-e|Shin-hanga'),('dada','Dada'),
+('absurdist',None),('minimal',None),('minimalist',None),('abstract',None),('psychedelic',None),('folk art',None),('dreamy',None),('geometric',None),('art deco',None),('avant garde',None),('modernist',None),('primitive',None)]
