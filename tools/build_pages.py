@@ -224,7 +224,7 @@ footer a{{margin-left:10px}}
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
     DOWN_HOSTS = ('iiifod.npm.gov.tw', 'sammlung.belvedere.at')
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
-            'seeText', 'colorFamilyOld', 'paletteOld', 'wikiWork'}  # seeText ships separately in data/see.json, loaded after the wall
+            'seeText', 'colorFamilyOld', 'paletteOld', 'wikiWork', 'holderImageUrl', 'holderHighResUrl', 'holderThumbUrl'}  # seeText ships separately in data/see.json, loaded after the wall
     DETAIL = ('note', 'searchTags', 'slug', 'sourceUrl', 'dimensions', 'highResUrl', 'colourStrength', 'rights', 'photoCredit',
               'translator', 'originalScript', 'scriptName', 'auditNote', 'olderSourceUrl', 'olderTranslator', 'hookOld', 'movement')
     detail = {}
