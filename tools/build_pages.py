@@ -222,6 +222,7 @@ footer a{{margin-left:10px}}
 
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
+    DOWN_HOSTS = ('iiifod.npm.gov.tw', 'sammlung.belvedere.at')
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
             'seeText', 'colorFamilyOld', 'paletteOld', 'wikiWork'}  # seeText ships separately in data/see.json, loaded after the wall
     DETAIL = ('note', 'searchTags', 'slug', 'sourceUrl', 'dimensions', 'highResUrl', 'colourStrength', 'rights', 'photoCredit',
@@ -231,6 +232,12 @@ footer a{{margin-left:10px}}
     texts = {}   # full texts ship in data/texts.json, loaded just after the wall appears (speed pass, 21 Nov 2026)
     for w in works:
         r = {k: v for k, v in w.items() if k not in DROP}
+        # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if
+        # the picture had failed, so the wall does not wait on them. Take a host off the list when it answers.
+        # iiifod.npm.gov.tw (National Palace Museum, Taipei): every image timed out from Paul's Chrome, 7 Dec 2026.
+        # sammlung.belvedere.at: its files open on their own but refuse to load inside another site (Paul's Chrome, 7 Dec 2026).
+        if any(h in (r.get('imageUrl') or '') for h in DOWN_HOSTS):
+            r['_broken'] = True
         if r.get('itemType') == 'literature' and (r.get('fullText') or r.get('olderText')):
             texts[r['id']] = [r.pop('fullText', '') or ''] + ([r.pop('olderText')] if r.get('olderText') else [])
         if r.get('auditNote') and r.get('audit') not in ('attribution', 'unconfirmed'):

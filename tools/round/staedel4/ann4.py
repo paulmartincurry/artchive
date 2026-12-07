@@ -1,0 +1,33 @@
+MG='Mirrors & Gardens'; GD='Gods & Cosmos'; DB='Demons & Beasts'; SS='Sea & Storms'; RW='Rebellion & War'; SD='Skulls & Death'; BD='Blades & Duels'
+S='Sublime'; Y='Yearning'; Rs='Resolve'; M='Melancholy'; D='Dread'; H='Dark Humor'; F='Fury'
+A={
+'sg3350z':(MG,F,'tarantella dance naples','A crowd of dancers whirls under a church tower, arms flung up, drawn in dark brown with white highlights. Feel: wild, swirling, loud, hot.',180),
+'sg410z':(MG,M,'winter evening sky pastel','A pale winter landscape under a lilac evening sky, bare trees and a dark pond in soft pastel. Feel: cold, hushed, hazy, still.',185),
+'67044d':(MG,H,'paris boulevard lithograph colour','A Paris boulevard in flat colour: a tall pale house, dark green trees and a crowd of small figures on the pavement. Feel: busy, flat, bright, urban.',180),
+'65656d':(SS,S,'sailboats grünau lithograph colour','Sailboats seen through tall leaning trees by a lake, drawn in loose blue, green and black. Feel: breezy, nervous, bright, open.',180),
+'287z':(MG,M,'rome porta del popolo evening','A sandy cliff and a road outside the walls of Rome at evening, a villa and trees beyond, in soft watercolour. Feel: warm, quiet, dusty, calm.',175),
+'1498z':(MG,S,'plantain moth caterpillar metamorphosis','A plantain plant with broad green leaves and tall flower spikes, a moth, caterpillar and pupa beside it. Feel: precise, fresh, delicate, curious.',180),
+'66433d':(MG,S,'brücke annual portfolio cover heckel','A blue cover with BRÜCKE 1911 and E. Heckel cut in black, a nude figure curled in an arch below. Feel: bold, graphic, raw, cool.',175),
+'16742z':(MG,S,'landscape watercolour pechstein','A landscape of yellow hills, green trees and a winding path, drawn in black brush over bright wash. Feel: sunny, rhythmic, lively, warm.',175),
+'2822z':(MG,H,'trekschuit country house canal','A canal boat drawn by a horse passes a country house with a domed pavilion, people in the boat and on the bank. Feel: sunny, orderly, leisurely, Dutch.',170),
+'13348z':(MG,Y,'park statue two ladies','Two ladies in silk gowns talk by a white statue of Hercules in a park, trees and a balustrade around them. Feel: elegant, pale, polite, green.',170),
+'1459z':(SS,S,'capri sea strait watercolour','A calm blue sea under a pale sky, Capri a faint cliff on the horizon, dark rocks in the foreground. Feel: still, cool, wide, bright.',175),
+'16163z':(MG,M,'campagna ponte salario rome','A bridge over a river in the Roman Campagna, a shepherd and goats on rocks in front, mountains beyond. Feel: wide, clear, calm, sunlit.',175),
+'2865z':(MG,S,'flowers bouquet bird nest still life','A heavy bouquet of peonies, crown imperials, roses and tulips on a ledge with a bird’s nest of eggs. Feel: lush, rich, crowded, glowing.',180),
+'3073z':(MG,S,'flowers basket tulip butterfly snail','Roses, tulips and a crown of flowers spill from a basket on a stone ledge, a butterfly on a tulip and a snail below. Feel: fresh, lavish, delicate, bright.',178),
+'3172z':(SD,H,'farmer slaughtering pig','A farmer in a red cap leans over a pig laid on a trough, scraping it, in watercolour. Feel: blunt, earthy, homely, frank.',170),
+'1376z':(RW,M,'fortress gate travellers baggage','Before a fortress gate in the heat, soldiers search a traveller’s baggage while mules and people wait. Feel: dusty, tense, hot, crowded.',170),
+'1474z':(SS,S,'mont blanc saint gervais alps','Snow peaks of Mont Blanc above a green valley, a village and road below in clear watercolour. Feel: high, clean, cold, grand.',180),
+'1080z':(MG,M,'park tall trees oval','Tall slender trees in an oval park view, a stone ramp and small figures under them. Feel: hushed, lofty, cool, shaded.',172),
+'896a':(GD,S,'sermon on the mount christ','Christ stands on a rock raising his hand while his disciples sit and listen in a painted arch. Feel: solemn, warm, still, gentle.',172),
+'5276z':(GD,S,'hieroglyphs egyptian decorative band','A band of Egyptian hieroglyphs copied in colour: a seated figure with a blue headdress, an eye and red signs. Feel: crisp, flat, bright, ancient.',172),
+'13012z':(SD,M,'ruined temple minerva medica rome','The broken dome of a ruined Roman temple against a blue sky, weeds and rubble around it. Feel: grand, crumbling, bright, still.',176),
+'1562z':(MG,Y,'cavalier family horse ruin','A grey horse is led before a ruined gate tower where a cavalier, his wife and son sit, a lake beyond in evening light. Feel: warm, romantic, quiet, golden.',172),
+'sg289':(RW,S,'holy roman empire emperor allegory','An emperor sits enthroned before a red banner while bishops, knights and figures gather in a crowded allegory. Feel: grand, crowded, solemn, rich.',170),
+'1775z':(MG,M,'forest cattle trough hunter','A dark forest pool with tall trees, cattle drinking and a hunter at the left. Feel: deep, cool, shadowed, quiet.',172),
+'9333z':(MG,Y,'woodland slope braunfels','Light green trees lean over a slope and a path in bright watercolour. Feel: fresh, airy, springlike, calm.',168),
+'sg257':(MG,Y,'seeheim village view','A village of red roofs below green hills and a church spire in sunny colour. Feel: cheerful, warm, homely, bright.',170),
+'7235z':(MG,Y,'geisha kimono','A Japanese woman in a blue and red kimono stands turning with a fan, drawn in watercolour. Feel: graceful, bright, quiet, poised.',172),
+'13427z':(MG,M,'virgin mary tree cairo sycamore','An ancient spreading sycamore by a low wall near Cairo, under a pale sky. Feel: old, dry, bright, still.',170),
+}
+TT={'65656d':('Sailboats near Grünau','Segelboote bei Grünau'),'1376z':("Baggage Searched at a Fortress Gate",None),'1562z':('A Cavalier Sits with His Wife and Son before His House',None),'sg289':('The Holy Roman Empire of the German Nation','Das Heilige Römische Reich Deutscher Nation')}
