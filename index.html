@@ -1461,6 +1461,8 @@
       margin-bottom: 22px;
     }
 
+    .lb-movement { display: block; margin-top: 3px; }
+
     .lb-note {
       font-size: 0.82rem;
       line-height: 1.62;
@@ -4793,7 +4795,7 @@
 
 
 
-  <script src="data/wall.js?v=726d6d07f6"></script>
+  <script src="data/wall.js?v=14d29325e2"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -7046,7 +7048,11 @@
       lbTitle.textContent = w.title;
       lbArtist.textContent = w.dateLabel ? `${w.artist} · ${w.dateLabel}` : w.artist;
       const lbMediumLine = document.getElementById('lbMediumLine');
-      if (lbMediumLine) { const ml = w.itemType === 'literature' ? '' : [w.medium, w.dimensions].filter(Boolean).join(' · '); lbMediumLine.textContent = ml; lbMediumLine.style.display = ml ? '' : 'none'; }
+      if (lbMediumLine) { const ml = w.itemType === 'literature' ? '' : [w.medium, w.dimensions].filter(Boolean).join(' · '); lbMediumLine.textContent = ml;
+        // The movement or school, on its own line under the medium, only when the work has one (Paul, 7 Dec 2026): no heading and no placeholder, so a label without it has no gap.
+        const mv = w.itemType === 'literature' ? '' : (w.movement || '');
+        if (mv) { const s = document.createElement('span'); s.className = 'lb-movement'; s.textContent = mv; lbMediumLine.appendChild(s); }
+        lbMediumLine.style.display = (ml || mv) ? '' : 'none'; }
       const rightsLine = w.itemType === 'literature' ? ''
         : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
         : w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
