@@ -49,7 +49,7 @@ STYLE = ['Cubo-Futurism', 'Suprematism', 'Constructivism', 'Rayonism', 'Futurism
   'Plains art', 'Eastern Woodlands art', 'Northwest Coast art', 'Mississippian culture', 'Ancestral Puebloan', 'Hopewell culture', 'American folk art',
   'Māori art', 'Rapa Nui art', 'Hawaiian art', 'Marquesan art', 'Sepik art', 'Aboriginal Australian art',
   'Paleolithic art', 'Cycladic art', 'Minoan art', 'Mycenaean art', 'Amarna art', 'Archaic Greek art', 'Hellenistic art', 'Etruscan art',
-  'Byzantine art', 'Post-Byzantine art', 'Insular art', 'Carolingian art', 'Ottonian art', 'Mosan art', 'Romanesque art', 'Gothic art',
+  'Russian icon painting', 'Byzantine art', 'Post-Byzantine art', 'Insular art', 'Carolingian art', 'Ottonian art', 'Mosan art', 'Romanesque art', 'Gothic art',
   'Armenian manuscript illumination', 'Russian icon painting']
 FALLBACK = ['Ancient Egyptian art', 'Ancient Greek art', 'Ancient Roman art', 'Islamic art', 'Pre-Columbian art', 'Medieval art']
 GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauhaus', 'De Stijl', 'Vienna Secession', 'Wiener Werkstätte',
@@ -70,8 +70,8 @@ GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauha
   'School of Avignon', 'Sienese school', 'Venetian school', 'Florentine School', 'Veronese school', 'School of Ferrara', 'Mantuan School',
   'Umbrian school', 'Bolognese school', 'Ghent-Bruges school', 'Cretan school', 'Novgorod school', 'Stroganov school',
   # China, Japan, Korea
-  'Qing court painting', 'Orthodox School (Four Wangs)', 'Yushan School', 'Individualists', 'Yangzhou Eccentrics', 'Shanghai School', 'Lingnan School',
-  'Anhui School', 'Nanjing School', 'Songjiang School', 'Four Masters of the Yuan', 'Ma-Xia School', 'Wu School', 'Zhe School',
+  'Qing court painting', 'Orthodox School (Four Wangs)', 'Yushan School', 'Anhui School', 'Individualists', 'Yangzhou Eccentrics', 'Shanghai School', 'Lingnan School',
+  'Nanjing School', 'Songjiang School', 'Four Masters of the Yuan', 'Ma-Xia School', 'Wu School', 'Zhe School',
   'Rinpa', 'Kōetsu-ryū', 'Kyō-Kanō School', 'Kanō school', 'Tosa school', 'Maruyama-Shijō school', 'Maruyama school', 'Shijō school', 'Hara school of painters',
   'Nanga (literati painting)', 'Zenga', 'Edo eccentrics', 'Soga school', 'Kei school', 'Kaigetsudō school', 'Utagawa school', 'Katsukawa school',
   'Torii school', 'Hishikawa school', 'Kamigata-e (Osaka prints)', 'Yokohama-e', 'Sōsaku-hanga', 'Unkoku school', 'Hasegawa school', 'Nanpin school',
@@ -84,12 +84,12 @@ GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauha
   # Africa, the Americas, Oceania
   'Gondarine', 'Cusco School', 'Quito School', 'New Mexican santos', 'Ledger art', 'Jaina figurines', 'Veraguas gold', 'Malagan',
   # ancient and medieval kinds
-  'Black-figure pottery', 'Red-figure pottery', 'White-ground technique', 'Geometric art', 'Corinthian vase painting', 'Apulian vase painting',
+  'Apulian vase painting', 'Corinthian vase painting', 'Black-figure pottery', 'Red-figure pottery', 'White-ground technique', 'Geometric art', 'Apulian vase painting',
   'Fayum mummy portraits', 'Roman wall painting', 'Limoges enamel', 'Opus Anglicanum', 'Nottingham alabaster',
   # wares, textiles and techniques people search by name
   'Chinese ritual bronzes', 'Mingqi (tomb figures)', 'Tang sancai', 'Yue ware', 'Longquan celadon', 'Ding ware', 'Jun ware', 'Cizhou ware', 'Jian ware', 'Dehua porcelain', 'Yixing ware',
-  'Famille rose', 'Famille verte', 'Kraak ware', 'Jingdezhen porcelain', 'Blue-and-white porcelain', 'Kesi', 'Suzhou prints', 'Carved lacquer',
-  'Goryeo celadon', 'Buncheong ware', 'Kakiemon', 'Nabeshima ware', 'Kutani ware', 'Imari ware', 'Satsuma ware', 'Seto ware', 'Oribe ware',
+  'Famille rose', 'Famille verte', 'Kraak ware', 'Jingdezhen porcelain', 'Nabeshima ware', 'Blue-and-white porcelain', 'Kesi', 'Suzhou prints', 'Carved lacquer',
+  'Goryeo celadon', 'Buncheong ware', 'Kakiemon', 'Kutani ware', 'Imari ware', 'Satsuma ware', 'Seto ware', 'Oribe ware',
   'Raku ware', 'Shino ware', 'Kyō ware', 'Negoro ware', 'Nanban art', 'Maki-e', 'Noh costume', 'Bingata', 'Ōtsu-e', 'Surimono', 'Netsuke',
   'Iznik ware', 'Kashan lustreware', "Mina'i ware", 'Hispano-Moresque ware', 'Ikat', 'Batik', 'Tapis', 'Diné weaving', 'Pueblo pottery',
   'Delftware', 'Maiolica', 'French faience', 'Meissen porcelain', 'Sèvres porcelain', 'Chelsea porcelain', 'Wedgwood', 'Staffordshire pottery',
