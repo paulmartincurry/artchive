@@ -120,6 +120,7 @@ Lines held: nothing a community keeps secret or sacred (Indigenous material only
 - 7 Dec 2026, afternoon: movement pass two. Makers matched to Wikidata (1,192 more), world schools, cultures, wares and named groups (`tools/movements/world.py`), label rule rewritten; 10,576 artworks carry a movement line (was 6,751). Exact movement names count as phrases in search.
 - 7 Dec 2026, evening: thin-labels round. 271 artworks (VAULT-18299 to 18569, `grow: 'thin'`, the four drop numbers unused) from Cleveland, Chicago and the Met, chosen by eye on sheets per label; 63 notes from the holders' text. 20,969 works: art 18,030, writing 2,939; art with a note 76.4%; 10,869 artworks carry a movement line. Thin labels 151 to 72.
 - 7 Dec 2026, night: thin labels round two. 11 labels re-ordered; 37 artworks (VAULT-18570 to 18606) from Minneapolis and the Smithsonian, 21 notes. 21,006 works: art 18,067, writing 2,939; art with a note 76.4%. Thin labels 72 to 57.
+- 7 Dec 2026, late: thin labels round three. Pointillism and Jugendstil made rules, Fairy painting a named group; 40 artworks (VAULT-18607 to 18646) from Commons, Cleveland, Minneapolis, Chicago and the Walters, 18 notes. 21,046 works: art 18,107, writing 2,939; art with a note 76.3%. Thin labels 57 to 47.
 
 ## Thin labels: the shopping list (Paul, 7 Dec 2026)
 

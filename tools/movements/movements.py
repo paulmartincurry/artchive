@@ -171,6 +171,9 @@ for w in d:
     for tag in world.culture_tags(w):
         if tag not in t: t.append(tag); why['world'] += 1
     if 'Etching revival' in t and w.get('medGroup') != 'Print': t.remove('Etching revival')
+    if world.point_ok(w):
+        if 'Pointillism' not in t: t.append('Pointillism')
+    elif 'Pointillism' in t: t.remove('Pointillism')
     for x in period(w, y):
         if x == 'Islamic art' and any(z in t for z in ('Rajput painting', 'Pahari painting')): continue
         if x not in t: t.append(x); why['period'] += 1

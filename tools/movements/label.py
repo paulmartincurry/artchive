@@ -57,7 +57,7 @@ GROUP = ['Die Brücke (The Bridge)', 'Der Blaue Reiter (The Blue Rider)', 'Bauha
   'Stieglitz circle', 'Harlem Renaissance', 'FSA photography', 'WPA Federal Art Project', 'Index of American Design', 'Official war artists (AEF)',
   'Bloomsbury Group', 'Camden Town', 'Scottish Colourists', 'Glasgow Boys', 'Glasgow Style', 'Newlyn School', 'Etaples art colony', 'Les XX',
   'Pont-Aven School', 'Nabis', 'Pre-Raphaelites', 'Arts and Crafts movement', 'Birmingham School', 'Prairie School', 'Golden Age of Illustration',
-  'Brandywine School', 'Ashcan School', 'Ten American Painters', 'Boston School', 'Old Lyme Art Colony', 'Taos Society of Artists', 'Hoosier Group',
+  'Pointillism', 'Brandywine School', 'Ashcan School', 'Ten American Painters', 'Boston School', 'Old Lyme Art Colony', 'Taos Society of Artists', 'Hoosier Group',
   'Group of Seven', 'Heidelberg School', 'Hudson River School', 'American Renaissance', 'Art of the American West', 'Group f/64',
   'German Expressionist cinema', "Trompe-l'œil", 'Barbizon school', 'Hague School', 'Tervuren School',
   'Dutch Luminism', 'Bergen School', 'Macchiaioli', 'Skagen Painters', 'Funen Painters', 'Varberg School', 'The Opponents (Konstnärsförbundet)',
@@ -105,7 +105,7 @@ NEARTEST = {'Mughal painting': r'\bMughal\b|Akbar|Jahangir|Shah Jahan|Aurangzeb|
   'Kalighat painting': r'\bKalighat',
   # named only when the record says so, not guessed from a date; Wikidata's maker-wide genre tags only when the title fits
   'Gothic art': r'\bGothic\b', 'Romanesque art': r'Romanesque',
-  'Fairy painting': r'(?i)fair(y|ies)|Titania|Oberon|\bPuck\b|Midsummer|\belf\b|elves|pixie',
+  'Fairy painting': r'(?i)fair(y|ies)|Titania|Oberon|\bPuck\b|Midsummer|\belf\b|elves|pixie|Yellow Sands|\bAriel\b',
   'Orientalism': r'(?i)harem|odalisque|\bTurk|\bArab|\bMoor|Cairo|Egypt|Algiers|Alg[eé]ri|Tangier|Morocc|Orient|Constantinople|Istanbul|bazaar|souk|Bedouin|sultan|pasha|mosque|minaret|Damascus|Jerusalem|Holy Land|Nubia|Sphinx|Pyramid|Persia|India|Syria|Tunis|Biskra|Kasbah|Nile|caravan|Bethlehem|Nazareth|Baalbek|Petra|Abu Simbel|Luxor|Karnak|Thebes|Ottoman|Albanian|Bashi|Janissar|Mamluk|Circassian|dervish|Sahara|desert|camel|Hindu|Benares|Delhi|Lahore|Agra|Taj|Japan|Chin(a|ese)|seraglio|almeh|Algiers|hookah|narghile|Smyrna|Greek',
   'Japonisme': r'(?i)japan|japon|kimono|geisha|\bfan\b|parasol|screen|ukiyo|Hokusai|Hiroshige'}
 # Wikidata's names, put into the site's
@@ -141,7 +141,8 @@ BYHAND = {'Édouard Manet': 'Realism', 'Henri Fantin-Latour': 'Realism', 'Freder
   'Thomas Sully': '', 'Carl Rottmann': '', 'Sir Henry Raeburn': '', 'Jan van Eyck': 'Early Netherlandish',
   'Henri Matisse': [('Fauvism', 1904, 1909)], 'Pablo Picasso': [('Cubism', 1907, 1921)],
   # makers Wikidata leaves blank or fits badly (7 Dec 2026, second pass); a list sets the style by the work's year
-  'Paul Cézanne': [('Impressionism', 1872, 1883), ('Post-Impressionism', 1884, 1906)], 'Georges Seurat': 'Neo-Impressionism',
+  'Paul Cézanne': [('Impressionism', 1872, 1883), ('Post-Impressionism', 1884, 1906)], 'Georges Seurat': [('Neo-Impressionism', 1884, 1891)],
+  'Camille Pissarro': [('Impressionism', 1860, 1885), ('Neo-Impressionism', 1886, 1890), ('Impressionism', 1891, 1903)],
   'Käthe Kollwitz': [('Realism', 1890, 1904), ('Expressionism', 1905, 1945)], 'Jean Siméon Chardin': 'Rococo', 'Antoine Watteau': 'Rococo',
   'Nicolas Lancret': 'Rococo', 'Jean-Baptiste Oudry': 'Rococo', 'Giovanni Domenico Tiepolo': 'Rococo', 'Nicolas Poussin': 'Baroque',
   'Claude Lorrain': 'Baroque', 'Jacques Callot': 'Baroque', 'Adam Elsheimer': 'Baroque', 'Giuseppe Maria Crespi': 'Baroque',
@@ -180,6 +181,8 @@ def line(w):
     if any(t in RAJPUT for t in ok) and 'Rajput painting' not in ok: ok.append('Rajput painting')
     if any(t in PAHARI for t in ok) and 'Pahari painting' not in ok: ok.append('Pahari painting')
     if any(t in ('Golconda school', 'Bijapur school') for t in ok) and 'Deccan painting' not in ok: ok.append('Deccan painting')
+    # Jugendstil is the German and Austrian name for Art Nouveau: use it for work made there (7 Dec 2026)
+    if 'Jugendstil' in ok and 'Art Nouveau' in ok and re.search(r'German|Austria|Vienna|Munich|Berlin|Darmstadt|Dresden|Weimar|Hamburg|Prague|Bohemia|Hungar|Budapest', (w.get('region') or '') + ' ' + world.rcblob(w)): ok.remove('Art Nouveau')
     hand = BYHAND.get(w.get('artist'))
     hit = None
     if isinstance(hand, list):

@@ -265,6 +265,8 @@ GROUPS_BY_MAKER = [
     ('Munich Secession', r'Franz von Stuck|Fritz von Uhde|Wilhelm Trübner|Hugo von Habermann|Bruno Piglhein|Leo Putz', (1892, 1914)),
     ('Dachau artists colony', r'Adolf Hölzel|Adolf H[oö]lzel|Ludwig Dill|Arthur Langhammer', (1888, 1910)),
     ('Darmstadt Artists Colony', r'Olbrich|Peter Behrens|Hans Christiansen|Ludwig Habich|Patriz Huber', (1899, 1914)),
+    ('Fairy painting', r'Joseph Noel Paton|Richard Dadd|John Anster Fitzgerald|Edward Robert Hughes|Edwin Landseer|Ida Rentoul Outhwaite|John Simmons|Richard Doyle|Arthur Rackham|Daniel Maclise|Francis Danby|Eleanor Fortescue-Brickdale|Warwick Goble|Edmund Dulac|Kay Nielsen|Charles Altamont Doyle|Amelia Jane Murray|Thomas Heatherley|John George Naish|Robert Huskisson', (1780, 1930)),
+    ('Jugendstil', r'Otto Eckmann|Peter Behrens|Hans Christiansen|Bernhard Pankok|Richard Riemerschmid|Hermann Obrist|Fidus|Ludwig von Hofmann|Heinrich Vogeler|Thomas Theodor Heine|Bruno Paul|Joseph Maria Olbrich|Ephraim Moses Lilien|Melchior Lechter|Josef Sattler|Hans Unger|Otto Ubbelohde|Walter Leistikow|Emil Rudolf Weiss|Fritz Erler|Angelo Jank|Julius Diez|Bernhard Wenig|Paul Bürck', (1894, 1914)),
     ('Hagenbund', r'Oskar Laske|Ludwig Ferdinand Graf|Carl O\. Czeschka|Joseph Urban|Heinrich Lefler|Wilhelm Thöny|Anton Hanak', (1900, 1930)),
     ('Mir iskusstva', r'Léon Bakst|Leon Bakst|Alexandre Benois|Konstantin Somov|Ivan Bilibin|Mstislav Dobuzhinsky|Eugene Lanceray|Yevgeny Lanceray|Alexander Golovin|Anna Ostroumova|Nicholas Roerich|Boris Kustodiev|Zinaida Serebriakova|Valentin Serov', (1898, 1927)),
     ('Jack of Diamonds', r'Aristarkh Lentulov|Ilya Mashkov|Pyotr Konchalovsky|Robert Falk|Aleksandr Kuprin|Vasily Rozhdestvensky', (1910, 1917)),
@@ -336,3 +338,24 @@ def culture_tags(w):
         if tag == 'Spanish colonial art' and re.search(r'(?i)codex', w.get('title') or ''): continue
         out.append(tag)
     return out
+
+# Pointillism (Paul, 7 Dec 2026: fill it, don't flood it): the dot technique, so only paintings by the painters who
+# used it, inside the years they used it. movements.py drops the tag everywhere else (Wikidata gives it to Bernard,
+# Klee, Segantini and others maker-wide) and adds it where these match.
+POINT = [(r'Georges Seurat', 1885, 1891), (r'Paul Signac', 1886, 1935), (r'Henri[- ]Edmond Cross', 1891, 1910),
+  (r'Maximilien Luce', 1887, 1905), (r'Georges Lemmen', 1888, 1895), (r'Charles Angrand', 1887, 1900),
+  (r'Hippolyte Petitjean', 1890, 1929), (r'Th[ée]o van Rysselberghe', 1888, 1904), (r'Jan Toorop', 1889, 1905),
+  (r'Camille Pissarro', 1886, 1890), (r'Lucien Pissarro', 1886, 1894), (r'Alfred W(illiam|\.)? Finch|Willy Finch', 1888, 1893),
+  (r'Lucie Cousturier', 1890, 1925), (r'Jan Vijlbrief', 1890, 1910), (r'Achille Laug[ée]', 1888, 1910),
+  (r'Dubois-Pillet', 1886, 1890), (r'Louis Hayet', 1886, 1891), (r'Henry van de Velde', 1888, 1893), (r'L[ée]o Gausson', 1886, 1900),
+  (r'Henri Delavall[ée]e', 1886, 1888), (r'Jo Koster', 1890, 1925), (r'Ferdinand du Puigaudeau', 1890, 1900),
+  (r'Henri Martin', 1890, 1930), (r'Henri Le Sidaner', 1890, 1930)]
+
+def point_ok(w):
+    import re as _re
+    if w.get('medGroup') != 'Painting': return False
+    try: y = float(w.get('yearNum'))
+    except (TypeError, ValueError): return False
+    a = w.get('artist') or ''
+    if _re.match(r'(After|Copy after|Follower of|Imitator of|Manner of|Style of)\b', a): return False
+    return any(_re.search(p, a) and lo <= y <= hi for p, lo, hi in POINT)
