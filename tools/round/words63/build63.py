@@ -1,0 +1,71 @@
+import json,re,sys
+sys.path.insert(0,'/home/claude/r96'); from lib import *
+APPLY='--apply' in sys.argv
+def M(artist,reg,mreg,fame,form,med,tr=None):
+    d=dict(artist=artist,reg=reg,mreg=mreg,fame=fame,form=form,med=med)
+    if tr: d['translator']=tr
+    return d
+CH=M('Nicolas Chamfort','France (Paris)','Europe',50,'Prose','Maxim','William G. Hutchison')
+TH=M('Theophrastus','Greece (Athens)','Europe',50,'Prose','Character sketch','Charles E. Bennett and William A. Hammond')
+CO=M('Samuel Taylor Coleridge','England (Highgate)','Europe',55,'Prose','Table talk')
+NT=M('Friedrich Nietzsche','Germany / Italy (Turin)','Europe',55,'Prose','Aphorism','Anthony M. Ludovici')
+SJ=M('Samuel Johnson','England (London)','Europe',55,'Prose','Essay')
+XE=M('Xenophon','Greece (Athens)','Europe',50,'Prose','Memoir','Edward Bysshe')
+HZ=M('William Hazlitt','England (London)','Europe',50,'Prose','Essay')
+CI=M('Marcus Tullius Cicero','Rome','Europe',55,'Prose','Dialogue','E. S. Shuckburgh')
+TJ=M('Henry David Thoreau','United States (Concord)','Americas',55,'Prose','Journal')
+MA=M('Marcus Aurelius','Rome','Europe',55,'Prose','Meditation','George Long')
+PA=M('Blaise Pascal','France','Europe',55,'Prose','Aphorism','W. F. Trotter')
+CL=M('Charles Lamb','England (London)','Europe',50,'Prose','Letter')
+WA=M('Horace Walpole','England (London)','Europe',45,'Prose','Letter')
+G=lambda gid,src,**k: dict(id=gid,gid=gid,src=src,**k)
+exec(open('/home/claude/artchive/tools/round/words63/parts.py').read())
+C=E1+E2+E3
+P='/home/claude/artchive/data/works.js'; s=open(P,encoding='utf8').read(); a0,b0=s.index('['),s.rindex(']')+1; d=json.loads(s[a0:b0])
+L=[w for w in d if w['itemType']!='art']
+def key(t,a): return re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',t).lower())+'|'+re.sub(r'[^a-z0-9]','',a.lower())
+have={key(w['title'],w['artist']) for w in d}
+pal={}
+for w in L: pal.setdefault(w.get('emotionShort'),w.get('palette'))
+SUBJ={'Death':'Skulls & Death','War':'Rebellion & War','God':'Gods & Cosmos','Art':'Mirrors & Gardens','Love':'Mirrors & Gardens','Earth':'Mirrors & Gardens'}
+COL={'Dread':'Obsidian & Ink','Melancholy':'Indigo & Prussian','Fury':'Crimson & Rust','Sublime':'Ochre & Gold','Yearning':'Crimson & Rust','Resolve':'Parchment & Bone','Dark Humor':'Verdigris & Forest'}
+def nl(x): return re.sub(r'[^a-z]','',x.lower())
+SITE=' '.join(nl(w.get('hook','')+' '+w.get('fullText','')+' '+w.get('olderText','')) for w in L)
+from collections import Counter
+print(Counter(c['artist'] for c in C).most_common(), len(C))
+n0=max(int(w['id'][4:]) for w in d if w['id'].startswith('LIT-')); out=[]; bad=0
+for c in C:
+    P2=paras(load(c['id'])); q=norm(c['a']); hit=[p for p in P2 if norm(p).startswith(q)] or [p for p in P2 if q in norm(p)]
+    assert hit,c['title']; hi=P2.index(hit[0])
+    if c.get('np'): full='\n\n'.join(re.sub(r'\s+',' ',x).strip() for x in P2[hi:hi+c['np']] if not x.strip().startswith('['))
+    else: full=re.sub(r'\s+',' ',hit[0]).strip()
+    full=re.sub(r'^_[A-Z][a-z]+\.? \d+\._\s*','',full)
+    full=re.sub(r'^\(\d+\.\) ','',full);full=re.sub(r'^[IVXL]+\. ','',full);full=re.sub(r'\[[A-Z]{1,2}\]','',full);full=re.sub(r'^\d+\.(--)? ?','',full).replace('_','');full=re.sub(r'\[\d+\]','',full);full=re.sub(r'\s*--\[[^\]]*\]--\s*',' ',full)
+    full=full.strip()
+    if c.get('strq'): full=full.lstrip('“').strip()
+    if c.get('cut'): full=full[full.index(c['cut']):]
+    if c.get('end'): full=full[:full.index(c['end'])+len(c['end'])]
+    full=re.sub(r'”$','',full) if c.get('strq') else full
+    if c.get('decap'): full=re.sub(r"^([’']?)([A-Z])([A-Z]+)\b",lambda m:m.group(1)+m.group(2)+m.group(3).lower(),full)
+    full=full.replace('Madame DE ROCHEFORT','Madame de Rochefort').replace('--','—').replace(' +',' ')
+    full=re.sub(r' +',' ',full).strip()
+    c['hook']=c['hook'] or full
+    if norm(c['hook']) not in norm(full): print('HOOK NOT IN',c['title']); bad+=1
+    if nl(c['hook'])[:50] in SITE or nl(full)[:60] in SITE: print('REPEAT',c['title']); bad+=1; continue
+    k=key(c['title'],c['artist']); assert k not in have,c['title']; have.add(k)
+    n0+=1; lid=f'LIT-{n0}'; url=f"https://www.gutenberg.org/ebooks/{c['gid']}"
+    an=(f"Writing round fifty-eight, 8 Dec 2026 (run toward 5,000 writing: Chamfort, Theophrastus, Coleridge, Nietzsche, Johnson, Xenophon, Hazlitt, Cicero, Thoreau, Marcus Aurelius, Pascal, Lamb, Walpole). Text cut from {c['src']}, not retyped; the pull quote checked letters-only against it. "+c['ex']+c.get('ex2','')+(' Paragraph trimmed to the passage around the pull quote.' if c.get('cut') and 'trimmed' not in c['ex'] else ''))
+    y=c['y']
+    r={'id':lid,'pocketNo':f'POCKET POETS · NO. {n0}','itemType':'literature','title':c['title'],'artist':c['artist'],'dateLabel':c['date'],'yearNum':y,
+       'eraBucket':'1920–Now' if y>1920 else ('1800–1920' if y>=1800 else '1650–1800' if y>=1650 else '1400–1650' if y>=1400 else 'Ancient & Medieval'),'colorFamily':COL[c['mood']],'graphicForm':c['form'],'craftSpec':'',
+       'searchTags':('literature quote '+c['med'].lower()+' '+c['artist'].lower()),'region':c['reg'],'medium':c['med'],
+       'subjectShort':SUBJ[c['shelf']],'emotionShort':c['mood'],'macroRegion':c['mreg'],'macroMedium':'Literature & Verse',
+       'hook':c['hook'],'excerpt':c['hook'],'fullText':full,'originalScript':'','scriptName':'','imageUrl':'','highResUrl':url,'sourceUrl':url,
+       'museum':'Pocket Poets Canon','note':'','quote':c['hook'],'quoteAuthor':f"{c['artist']} — {c['title']} ({c['date'].split(';')[0]})",
+       'palette':pal.get(c['mood']),'iconicScore':140,'isSeed':True,'shelf':c['shelf'],'audit':'verified','auditNote':an,'noteRev':4,'noteSource':'',
+       'grow':'words63','fame':c['fame'],'labelOnly':True}
+    if c.get('translator'): r['translator']=c['translator']
+    out.append(r); print(lid,c['title'],'|',full[:110])
+print('bad',bad,'new',len(out))
+if APPLY and not bad:
+    d+=out; open(P,'w',encoding='utf8').write(s[:a0]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+s[b0:]); print('APPLIED')
