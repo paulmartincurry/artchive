@@ -4795,7 +4795,7 @@
 
 
 
-  <script src="data/wall.js?v=1d56fa944d"></script>
+  <script src="data/wall.js?v=30af81b4dc"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -4811,6 +4811,7 @@
   // The first rule that matches wins; a rule can carry words that rule it out.
   const POEMISH = /poem|poetry|verse|lyric|masnavi|epic|ode\b|sonnet|couplets(?!.*kuṛaḷ)/i;
   const FORM_RULES = [
+    ['Headline', /^headline/i],
     ['Slogan & chant', /^slogan/i],
     ['Play', /^play$|verse drama|lyrical drama|tragedy|tragic|soliloquy|stage|chorus|dramatic verse|monologue/i, /fever|prose|dramatic monologue|free-verse|epitaph/i],
     ['Speech', /oratory|speech|address|lecture|sermon|oration|council reply|last words|interview|reported remark|^conversation$|spoken words/i],
@@ -11526,7 +11527,7 @@
     { id: 'region', label: 'Region', field: 'place', opts: PLACES.map(r => [r, r]) },
     { id: 'medium', label: 'Medium', field: 'medGroup', only: 'art', opts: MEDGROUPS.map(m => [m, m]) },
     { id: 'theme', label: 'Theme', field: 'shelf', only: 'writing', opts: ['Love', 'God', 'Earth', 'Death', 'War', 'Art'].map(m => [m, m]) },
-    { id: 'form', label: 'Form', get: formOf, only: 'writing', opts: ['Poem', 'Prose', 'Letter', 'Speech', 'Slogan & chant', 'Play', 'Scripture & prayer', 'Aphorism & philosophy', 'Diary & notebook', 'Manifesto'].map(m => [m, m]) },
+    { id: 'form', label: 'Form', get: formOf, only: 'writing', opts: ['Poem', 'Prose', 'Letter', 'Speech', 'Slogan & chant', 'Headline', 'Play', 'Scripture & prayer', 'Aphorism & philosophy', 'Diary & notebook', 'Manifesto'].map(m => [m, m]) },
     { id: 'length', label: 'Length', get: lengthOf, only: 'writing', opts: [['line', 'A line'], ['few', 'A few lines'], ['passage', 'A passage']] }
   ];
   const ROW_ART = ['tone', 'era', 'region', 'medium'], ROW_WRITING = ['theme', 'form', 'length', 'era', 'region'];
