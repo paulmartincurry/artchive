@@ -25,7 +25,7 @@ def group(w):
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
     if w.get('grow') == 'thin':   # thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
         return w.get('mgHint') or 'Craft & Object'
-    if w.get('grow') in ('staedel3','staedel4'):   # Städel round three (6 Dec 2026): prints and drawings
+    if w.get('grow') in ('staedel3','staedel4','staedel5'):   # Städel round three (6 Dec 2026): prints and drawings
         if re.search(r'The Survivors|Vienna Is Dying', t) and w.get('grow')=='staedel3': return 'Poster & Graphic'
         if re.search(r'^Initial|crowning with thorns|Entombment of Christ, c\. 1312|Bearing of the cross', t): return 'Book & Manuscript'
         if mm == 'Print' or re.search(r'woodcut|lithograph|etching|engraving|drypoint', med, re.I): return 'Print'
