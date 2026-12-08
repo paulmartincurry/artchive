@@ -139,7 +139,7 @@ BYHAND = {'Édouard Manet': 'Realism', 'Henri Fantin-Latour': 'Realism', 'Freder
   'George Henry Hall': '', 'Richard Parkes Bonington': 'Romanticism', 'Paulus Potter': 'Dutch Golden Age', 'Arthur Wesley Dow': 'Arts and Crafts movement',
   'Henri Rivière': '', 'John Constable': 'Romanticism', 'Giovanni Bellini': 'Venetian school', 'George Romney': '', 'Gilbert Stuart': '',
   'Thomas Sully': '', 'Carl Rottmann': '', 'Sir Henry Raeburn': '', 'Jan van Eyck': 'Early Netherlandish',
-  'Henri Matisse': [('Fauvism', 1904, 1909)], 'Pablo Picasso': [('Cubism', 1907, 1921)],
+  'Henri Matisse': [('Fauvism', 1904, 1909)], 'Robert Delaunay': [('Neo-Impressionism', 1905, 1908), ('Cubism', 1909, 1911), ('Orphism', 1912, 1930)], 'Albert Besnard': '', 'Pablo Picasso': [('Cubism', 1907, 1921)],
   # makers Wikidata leaves blank or fits badly (7 Dec 2026, second pass); a list sets the style by the work's year
   'Paul Cézanne': [('Impressionism', 1872, 1883), ('Post-Impressionism', 1884, 1906)], 'Georges Seurat': [('Neo-Impressionism', 1884, 1891)],
   'Camille Pissarro': [('Impressionism', 1860, 1885), ('Neo-Impressionism', 1886, 1890), ('Impressionism', 1891, 1903)],
