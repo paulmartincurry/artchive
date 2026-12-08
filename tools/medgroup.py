@@ -104,10 +104,10 @@ def group(w):
         if mm=='Sculpture & Metalwork': return 'Sculpture'
         if mm=='Craft & Object': return 'Craft & Object'
         return 'Book & Manuscript' if 'Vasanta Vilasa' in t else 'Painting'
-    if w.get('grow') in ('saam2','saam3'):
+    if w.get('grow') in ('saam2','saam3','saam4'):
         mm=w.get('macroMedium')
         if mm=='Sculpture':
-            return 'Craft & Object' if re.search(r'maiolica|glass window|model|weathervane|sheet iron|etched wood',w.get('medium','')+w.get('title',''),re.I) else 'Sculpture'
+            return 'Craft & Object' if re.search(r'maiolica|glass|stoneware|sand in|model|weathervane|sheet iron|etched wood',w.get('medium','')+w.get('title',''),re.I) else 'Sculpture'
         if mm=='Photograph & Film': return 'Photograph'
         return 'Painting'
     if w.get('grow') == 'saam':
