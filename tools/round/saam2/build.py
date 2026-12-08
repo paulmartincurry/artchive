@@ -33,7 +33,7 @@ for k in F:
     else: nm=NAMEFIX.get(nm,nm); artist=SITE.get(fold(nm),nm)
     if lab.lower().startswith('attributed'): artist='Attributed to '+artist
     died=re.findall(r'died[^|]*?(\d{4})',raw.split(' | ')[0])
-    if key(t,artist) in have: t=f"{t}, {p['acc'].split()[-1]}"
+    if key(t,artist) in have: t=f"{t}, {p['k']}"
     assert key(t,artist) not in have,(k,t); have.add(key(t,artist))
     dl=' | '.join(x['content'] for x in ft.get('date',[])).split(' | ')[0]; dl=dl.replace('ca. ','c. ').replace('-','–'); dl=dl[0].upper()+dl[1:] if not dl.startswith('c. ') else dl
     ym=YM.get(k) or year(dl); assert ym and ym<=1930,(k,dl)
