@@ -17,6 +17,7 @@ From 18,107 art and 2,952 writing: about 1,900 more art and 2,050 more writing. 
 2. Its notes (holder text first, Wikipedia on the exact work second, the maker's year last), then push.
 3. After about every 600 artworks, a writing round of 40–80 pieces (plain speech that reads modern; leads below), then push.
 4. Update CLAUDE.md (a short section per round) and this log.
+5. **Round size from 8 Dec 2026 (Paul):** each round pairs about 80 writing pieces, drawn from six or more sources at once with no writer over about eight a round, with an art round of 50 to 75. Bigger rounds, same bar: if good lines run thin, stop short rather than pad.
 
 Pipeline after a merge: colour.py and colour2.py (cwd /home/claude/vis), embed.mjs (cwd vis; first clear vis/img of the last round and drop the new id range from vis/emb.json), merge_search, merge_colour, places, medgroup, dedupe (tools/round/dedupe.py 0.92), apply_aliases, vectors, hubs, make_pairs, taste --apply, placards --apply, build_pages, t_full. Writing rounds skip colour, embed and dedupe.
 
