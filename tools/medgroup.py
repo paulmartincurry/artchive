@@ -89,7 +89,7 @@ def group(w):
         if mm=='Craft & Object': return 'Craft & Object'
         if mm=='Painting' and re.search(r'oil|tempera|panel|canvas',md): return 'Painting'
         return 'Drawing & Watercolour'
-    if w.get('grow') in ('chndm','chndm2'):   # CHNDM round (5 Dec 2026): Cooper Hewitt designs, wallpapers, textiles, glass, oil sketches
+    if w.get('grow') in ('chndm','chndm2','chndm3','chndm4'):   # CHNDM round (5 Dec 2026): Cooper Hewitt designs, wallpapers, textiles, glass, oil sketches
         t=w.get('title',''); md=(w.get('medium') or '').lower()
         if mm=='Poster & Graphic': return 'Poster & Graphic'
         if mm=='Print & Woodcut': return 'Print'
