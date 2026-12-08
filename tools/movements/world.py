@@ -217,7 +217,7 @@ GROUPS_BY_MAKER = [
     # Japan
     ('Nanga (literati painting)', r'Ike no Taiga|Ike Taiga|Yosa Buson|\bBuson\b|Uragami Gyokud|Tani Bunch|Watanabe Kazan|Tanomura Chikuden|Gion Nankai|Sakaki Hyakusen|Yanagisawa Kien|Okada Beisanjin|Okada Hank|Nakabayashi Chikut|Tomioka Tessai|Kuwayama Gyokush|Noro Kaiseki|Kushiro Unsen|Aoki Mokubei|Uragami Shunkin|Yamamoto Baiitsu', None),
     ('Zenga', r'Hakuin|Sengai|T[oō]rei|\bJiun\b|Deigan|Fūgai|Fugai|Gocho|Nantenb[oō]', None),
-    ('Kaigetsudō school', r'Kaigetsud[oō]', None), ('Kei school', r'\bUnkei\b|\bKaikei\b|\bK[oō]kei\b|\bTankei\b|\bJ[oō]kei\b', None),
+    ('Kaigetsudō school', r'Kaigetsud[oō]', None), ('Kei school', r'\bUnkei\b|\bKaikei\b|\bK[oō]kei\b|\bTankei\b|\bJ[oō]kei\b', (1100, 1450)),
     ('Soga school', r'Soga (Ch|Nich|Sh[oō]sh|Dasoku)', None), ('Edo eccentrics', r'It[oō] Jakuch|Soga Sh[oō]haku|Nagasawa Rosetsu', None),
     ('Kamigata-e (Osaka prints)', r'Shunk[oō]sai Hokush|Ashiyuki|Hirosada|Yoshitaki|Shigeharu|Hokuei|Shunbaisai|Gigad[oō]|Ry[uū]sai Shigeharu|Sadamasu|Kunimasu|Hokush[uū]', None),
     ('Sōsaku-hanga', r'Yamamoto Kanae|Onchi K[oō]shir|Hiratsuka Un|Tanaka Ky[oō]kichi|Fujimori Shizuo|Kawakami Sumio|Maekawa Senpan|Hiratsuka', (1904, 1960)),
