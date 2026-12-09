@@ -4,3 +4,6 @@ tools/search/node_modules
 __pycache__/
 tools/search/models/
 data/works.js
+tools/pairs/node_modules
+tools/pairs/cache/*.bin
+tools/pairs/cache/*.npz

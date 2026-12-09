@@ -1,0 +1,49 @@
+{
+ "feelings": {
+  "dread": ["dread", "creeping fear", "something terrible is coming"],
+  "grief": ["grief", "mourning a loss", "heartbroken sorrow"],
+  "longing": ["longing", "yearning for what is far away", "aching for someone absent"],
+  "tenderness": ["tenderness", "gentle affection", "a soft caring touch"],
+  "awe": ["awe", "overwhelming grandeur", "the sublime vastness of nature"],
+  "rage": ["rage", "violent anger", "fury and wrath"],
+  "wit": ["wit", "dry irony", "a sly joke"],
+  "serenity": ["serenity", "peaceful stillness", "quiet calm"],
+  "joy": ["joy", "delight and happiness", "exuberant celebration"],
+  "defiance": ["defiance", "standing up against power", "rebellious courage"],
+  "loneliness": ["loneliness", "isolation", "being utterly alone"],
+  "play": ["playfulness", "childlike fun", "whimsy"],
+  "menace": ["menace", "a threat of violence", "something sinister"],
+  "devotion": ["devotion", "prayer and faith", "reverence for the divine"],
+  "desire": ["desire", "sensual longing", "erotic passion"],
+  "melancholy": ["melancholy", "wistful sadness", "a fading memory"],
+  "uncanny": ["the uncanny", "eerie strangeness", "a dreamlike unreality"],
+  "triumph": ["triumph", "victory and glory", "heroic pride"],
+  "despair": ["despair", "hopelessness", "nothing left to live for"],
+  "hope": ["hope", "a new beginning", "faith in tomorrow"],
+  "satire": ["satire", "mocking the powerful", "scorn and ridicule"],
+  "intimacy": ["intimacy", "a private moment between two people", "closeness"],
+  "frenzy": ["frenzy", "madness", "chaotic wild energy"],
+  "solemnity": ["solemnity", "grave dignity", "a ceremonial seriousness"]
+ },
+ "dials": {
+  "valence": [["joyful", "warm and happy", "bright and pleasant"], ["bleak", "painful", "miserable and sorrowful"]],
+  "arousal": [["violent", "frantic and turbulent", "explosive energy"], ["calm", "still and quiet", "drowsy and slow"]],
+  "dominance": [["mighty", "commanding and powerful", "monumental strength"], ["fragile", "helpless", "small and vulnerable"]]
+ },
+ "motifs": {
+  "sea": ["the sea", "waves and water"], "sky": ["the sky", "clouds"], "night": ["night", "the moon and stars"],
+  "fire": ["fire", "flames"], "storm": ["a storm", "lightning and wind"], "death": ["death", "a skull", "a corpse"],
+  "war": ["war", "a battle", "soldiers"], "body": ["a nude body", "flesh"], "face": ["a face", "a portrait"],
+  "mother": ["a mother and child", "motherhood"], "lovers": ["lovers", "a kiss"], "crowd": ["a crowd", "many people"],
+  "solitary": ["a lone figure", "one person alone"], "animal": ["an animal", "a beast"], "bird": ["a bird", "birds in flight"],
+  "horse": ["a horse", "horses"], "flower": ["flowers", "a blossom"], "forest": ["trees", "a forest"],
+  "mountain": ["mountains", "a peak"], "city": ["a city", "a street"], "home": ["a room", "a home interior"],
+  "journey": ["a road", "a journey", "travelling"], "ship": ["a ship", "a boat"], "god": ["God", "a saint", "a holy figure"],
+  "angel": ["an angel", "wings"], "monster": ["a demon", "a monster"], "music": ["music", "dancing"],
+  "feast": ["food", "a feast", "wine"], "labour": ["work", "labour", "peasants in the fields"], "king": ["a king", "a throne", "power"],
+  "child": ["a child", "childhood"], "age": ["old age", "an old person"], "ruin": ["ruins", "decay"],
+  "garden": ["a garden", "spring"], "sun": ["sunlight", "the sun"], "dark": ["darkness", "shadow"],
+  "blood": ["blood", "a wound"], "book": ["a book", "a letter", "writing"], "dream": ["a dream", "sleep"],
+  "time": ["time passing", "a clock", "the seasons"], "winter": ["winter", "snow and ice"], "money": ["money", "gold", "wealth"]
+ }
+}
