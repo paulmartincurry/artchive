@@ -205,12 +205,6 @@
 "n": 98
 },
 {
-"name": "John Dryden",
-"born": 1631,
-"died": 1700,
-"n": 98
-},
-{
 "name": "Terence",
 "born": -184,
 "died": -158,
@@ -862,13 +856,6 @@
 "maker": "Lysippos",
 "year": -330,
 "holder": null,
-"n": 23
-},
-{
-"name": "Beauty Revealed",
-"maker": "Sarah Goodridge",
-"year": 1828,
-"holder": "Metropolitan Museum of Art",
 "n": 23
 },
 {

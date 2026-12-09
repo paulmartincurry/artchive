@@ -171,7 +171,7 @@ def group(w):
         return 'Photograph'
     if w.get('grow') == 'getty4':   # Getty drawings round (5 Dec 2026)
         return 'Drawing & Watercolour'
-    if w.get('grow') == 'met_ep':   # Met European Paintings rounds (9 Dec 2026): paintings; pastels as drawings
+    if w.get('grow') in ('met_ep','met_aw'):   # Met European Paintings rounds (9 Dec 2026): paintings; pastels as drawings
         return 'Drawing & Watercolour' if w.get('macroMedium')=='Scroll & Paper' else 'Painting'
     if w.get('grow') == 'getty3':   # Getty paintings round (5 Dec 2026): all paintings
         return 'Painting'
