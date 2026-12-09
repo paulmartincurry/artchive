@@ -24,6 +24,10 @@ SITE = 'https://www.paulmartincurry.com/artchive/'
 # GitHub Pages still serves the files (paulmartincurry.com/artchive is a Vercel rewrite of it); a visitor who lands on github.io is sent on.
 MOVE = '<script>if(location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>'
 DATA = os.path.join(ROOT, 'data', 'works.js')
+# data/works.js is not in git (too big for one file): it is joined from data/works/*.jsonl after a clone
+# and split back into them at the end of every build, so the parts are what gets committed.
+import subprocess, sys
+if not os.path.exists(DATA): subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'works_join.py')], check=True)
 
 def slugify(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
@@ -330,3 +334,4 @@ footer a{{margin-left:10px}}
 
 if __name__ == '__main__':
     main()
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'works_split.py')], check=True)

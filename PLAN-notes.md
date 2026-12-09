@@ -85,4 +85,4 @@ Order: (1) finish NGA notes (tools/notes/wave7/w13); (2) MKG, Wellcome, LoC, Smi
 
 ## Wave 9: the Met, through Chrome (9 Dec 2026)
 
-Paul asked for notes on the label-only Met works. All 716 object pages were read in his Chrome (labels and provenance; method and kit in CLAUDE.md, "Polish pass after the goals", and `tools/notes/wave9/`). 245 notes applied in taste order (`data/wave9-notes-1..4.json`). To do: the other 472 or so, from /home/claude/mn/src (`python3 view.py 268 716` in /home/claude/mn; batches of 30 to 55). 53 pages have no label; those get a provenance note only where the chain tells something, else they stay label only.
+Paul asked for notes on the label-only Met works. All 716 object pages were read in his Chrome (labels and provenance; method and kit in CLAUDE.md, "Polish pass after the goals", and `tools/notes/wave9/`). 280 notes applied in taste order (`data/wave9-notes-1..4.json`). To do: the other 472 or so, from /home/claude/mn/src (`python3 view.py 304 716` in /home/claude/mn; batches of 30 to 55). 53 pages have no label; those get a provenance note only where the chain tells something, else they stay label only.

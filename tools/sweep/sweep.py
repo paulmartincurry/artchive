@@ -6,6 +6,7 @@ import json, os, sys, subprocess, collections, concurrent.futures as cf
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 out = sys.argv[1] if len(sys.argv) > 1 else '/tmp/sweep'
 os.makedirs(out, exist_ok=True)
+if not os.path.exists(os.path.join(ROOT, 'data/works.js')): subprocess.run([sys.executable, os.path.join(ROOT, 'tools/works_join.py')], check=True)
 raw = open(os.path.join(ROOT, 'data/works.js')).read()
 W = json.loads(raw[raw.index('['):raw.rindex(']') + 1])
 resf = os.path.join(out, 'res.json')
