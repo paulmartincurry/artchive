@@ -22,5 +22,10 @@ def scores(i, lane, years=None, places=None):
         return J, np.where(ok, s, -9)
     if lane == 'moment':
         dy = np.abs(years[J] - years[i]); same = (places[J] == places[i])
-        return J, np.where(dy <= 15, feel + 0.3 * same + 0.2 * (1 - dy / 15), -9)
-    if lane == 'chance': return J, np.where(feel > 0.1, np.random.rand(len(J)), -9)
+        # tuned on Paul's sheet1: same-year pairs with no shared feeling were the misses, so a feeling floor (top 20%)
+        floor = np.quantile(feel, .8)
+        return J, np.where((dy <= 15) & (feel >= floor), feel + 0.15 * same + 0.1 * (1 - dy / 15), -9)
+    if lane == 'chance':
+        # tuned: chance must still clear the top 15% on feeling; random within that
+        floor = np.quantile(feel, .85)
+        return J, np.where(feel >= floor, np.random.rand(len(J)), -9)

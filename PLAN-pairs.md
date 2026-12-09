@@ -46,3 +46,10 @@ A test sheet of about 40 pairs (eight per lane) for Paul to score hit, meh or mi
 
 ## Log
 - 9 Dec 2026: plan written; huggingface.co allowed in the environment so the models can load.
+
+## Tuned and built (9 Dec 2026)
+
+- Paul scored the 46-pair sheet (`tools/pairs/ratings.json`). Averages: Clash 0.88, Mood 0.75, Echo 0.69, Same moment 0.62, Chance 0.56; the old site pairs, as a control, 0.33. Most misses had no shared feeling, so Same moment now needs feeling at or above the 80th percentile and Chance draws only above the 85th.
+- Paul: most people will want Echo, then Clash and Mood, and plain, concrete lines read easiest. Echo is the default lane; every lane but Chance adds `0.4*(plain-1)` (archaic and abstract words lower a line) and `0.25*q` for well-known works.
+- Shipped as precomputed lists, not the fingerprint: `tools/pairs/build_diptych.py` writes `data/diptych.json` (ten candidates per lane per work, from the other kind, never the same maker; 2.6 MB gzipped, fetched only when a diptych opens; about 5 minutes to build). The version stamp covers it. Rebuild after any round, after `lanes.py`'s inputs change.
+- The scoring page (pairs-test.html) is gone.

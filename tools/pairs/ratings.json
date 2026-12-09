@@ -1,0 +1,328 @@
+{
+ "sheet": "sheet1",
+ "date": "2026-12-09",
+ "ratings": [
+  {
+   "k": 0,
+   "lane": "chance",
+   "art": "VAULT-9551",
+   "lit": "LIT-2500",
+   "r": "h"
+  },
+  {
+   "k": 1,
+   "lane": "clash",
+   "art": "VAULT-487",
+   "lit": "LIT-3154",
+   "r": "h"
+  },
+  {
+   "k": 2,
+   "lane": "mood",
+   "art": "VAULT-869",
+   "lit": "LIT-3028",
+   "r": "h"
+  },
+  {
+   "k": 3,
+   "lane": "echo",
+   "art": "VAULT-2127",
+   "lit": "LIT-3125",
+   "r": "h"
+  },
+  {
+   "k": 4,
+   "lane": "chance",
+   "art": "VAULT-2096",
+   "lit": "LIT-2694",
+   "r": "h"
+  },
+  {
+   "k": 5,
+   "lane": "chance",
+   "art": "VAULT-904",
+   "lit": "LIT-3877",
+   "r": "h"
+  },
+  {
+   "k": 6,
+   "lane": "moment",
+   "art": "VAULT-2178",
+   "lit": "LIT-5033",
+   "r": "h"
+  },
+  {
+   "k": 7,
+   "lane": "echo",
+   "art": "VAULT-2125",
+   "lit": "LIT-2823",
+   "r": "h"
+  },
+  {
+   "k": 8,
+   "lane": "clash",
+   "art": "VAULT-5479",
+   "lit": "LIT-2926",
+   "r": "h"
+  },
+  {
+   "k": 9,
+   "lane": "control",
+   "art": "VAULT-5641",
+   "lit": "LIT-4892",
+   "r": "x"
+  },
+  {
+   "k": 10,
+   "lane": "clash",
+   "art": "VAULT-1621",
+   "lit": "LIT-3040",
+   "r": "h"
+  },
+  {
+   "k": 11,
+   "lane": "echo",
+   "art": "VAULT-2068",
+   "lit": "LIT-4735",
+   "r": "x"
+  },
+  {
+   "k": 12,
+   "lane": "chance",
+   "art": "VAULT-199",
+   "lit": "LIT-5039",
+   "r": "h"
+  },
+  {
+   "k": 13,
+   "lane": "mood",
+   "art": "VAULT-577",
+   "lit": "LIT-5014",
+   "r": "h"
+  },
+  {
+   "k": 14,
+   "lane": "echo",
+   "art": "VAULT-555",
+   "lit": "LIT-3961",
+   "r": "m"
+  },
+  {
+   "k": 15,
+   "lane": "chance",
+   "art": "VAULT-002",
+   "lit": "LIT-4049",
+   "r": "x"
+  },
+  {
+   "k": 16,
+   "lane": "echo",
+   "art": "VAULT-1399",
+   "lit": "LIT-4943",
+   "r": "m"
+  },
+  {
+   "k": 17,
+   "lane": "mood",
+   "art": "VAULT-106",
+   "lit": "LIT-4546",
+   "r": "x"
+  },
+  {
+   "k": 18,
+   "lane": "moment",
+   "art": "VAULT-572",
+   "lit": "LIT-4033",
+   "r": "x"
+  },
+  {
+   "k": 19,
+   "lane": "moment",
+   "art": "VAULT-384",
+   "lit": "LIT-2903",
+   "r": "h"
+  },
+  {
+   "k": 20,
+   "lane": "control",
+   "art": "VAULT-2085",
+   "lit": "LIT-689",
+   "r": "h"
+  },
+  {
+   "k": 21,
+   "lane": "clash",
+   "art": "VAULT-953",
+   "lit": "LIT-2621",
+   "r": "h"
+  },
+  {
+   "k": 22,
+   "lane": "moment",
+   "art": "VAULT-2832",
+   "lit": "LIT-1643",
+   "r": "x"
+  },
+  {
+   "k": 23,
+   "lane": "control",
+   "art": "VAULT-2921",
+   "lit": "LIT-2219",
+   "r": "x"
+  },
+  {
+   "k": 24,
+   "lane": "mood",
+   "art": "VAULT-2858",
+   "lit": "LIT-3246",
+   "r": "h"
+  },
+  {
+   "k": 25,
+   "lane": "moment",
+   "art": "VAULT-3059",
+   "lit": "LIT-4958",
+   "r": "h"
+  },
+  {
+   "k": 26,
+   "lane": "echo",
+   "art": "VAULT-392",
+   "lit": "LIT-767",
+   "r": "h"
+  },
+  {
+   "k": 27,
+   "lane": "echo",
+   "art": "VAULT-9407",
+   "lit": "LIT-2991",
+   "r": "m"
+  },
+  {
+   "k": 28,
+   "lane": "clash",
+   "art": "VAULT-9800",
+   "lit": "LIT-4968",
+   "r": "h"
+  },
+  {
+   "k": 29,
+   "lane": "moment",
+   "art": "VAULT-2838",
+   "lit": "LIT-1636",
+   "r": "x"
+  },
+  {
+   "k": 30,
+   "lane": "control",
+   "art": "VAULT-4343",
+   "lit": "LIT-4381",
+   "r": "x"
+  },
+  {
+   "k": 31,
+   "lane": "clash",
+   "art": "VAULT-1616",
+   "lit": "LIT-2738",
+   "r": "x"
+  },
+  {
+   "k": 32,
+   "lane": "chance",
+   "art": "VAULT-627",
+   "lit": "LIT-1679",
+   "r": "x"
+  },
+  {
+   "k": 33,
+   "lane": "clash",
+   "art": "VAULT-2122",
+   "lit": "LIT-047",
+   "r": "h"
+  },
+  {
+   "k": 34,
+   "lane": "chance",
+   "art": "VAULT-1629",
+   "lit": "LIT-2707",
+   "r": "m"
+  },
+  {
+   "k": 35,
+   "lane": "control",
+   "art": "VAULT-4857",
+   "lit": "LIT-2892",
+   "r": "x"
+  },
+  {
+   "k": 36,
+   "lane": "control",
+   "art": "VAULT-17393",
+   "lit": "LIT-2185",
+   "r": "h"
+  },
+  {
+   "k": 37,
+   "lane": "mood",
+   "art": "VAULT-2146",
+   "lit": "LIT-2534",
+   "r": "h"
+  },
+  {
+   "k": 38,
+   "lane": "echo",
+   "art": "VAULT-10107",
+   "lit": "LIT-2188",
+   "r": "h"
+  },
+  {
+   "k": 39,
+   "lane": "mood",
+   "art": "VAULT-9252",
+   "lit": "LIT-3265",
+   "r": "m"
+  },
+  {
+   "k": 40,
+   "lane": "mood",
+   "art": "VAULT-1989",
+   "lit": "LIT-2620",
+   "r": "h"
+  },
+  {
+   "k": 41,
+   "lane": "chance",
+   "art": "VAULT-3356",
+   "lit": "LIT-1104",
+   "r": "x"
+  },
+  {
+   "k": 42,
+   "lane": "mood",
+   "art": "VAULT-3076",
+   "lit": "LIT-2616",
+   "r": "m"
+  },
+  {
+   "k": 43,
+   "lane": "moment",
+   "art": "VAULT-2126",
+   "lit": "LIT-4395",
+   "r": "h"
+  },
+  {
+   "k": 44,
+   "lane": "moment",
+   "art": "VAULT-877",
+   "lit": "LIT-068",
+   "r": "h"
+  },
+  {
+   "k": 45,
+   "lane": "clash",
+   "art": "VAULT-3871",
+   "lit": "LIT-3072",
+   "r": "h"
+  }
+ ]
+}
