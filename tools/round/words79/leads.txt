@@ -1,0 +1,33 @@
+# OBEV (#66619) first lines checked absent on 9 Dec 2026 and not yet taken (run pk.py on a picks.txt of these to recheck)
+Keats: O soft embalmer of the still midnight
+Hood: She stood breast-high amid the corn | We watch’d her breathing | It was not in the Winter
+Macaulay: To my true king
+Beddoes: How many times do I love thee
+Emerson: If the red slayer
+E. B. Browning: I tell you, hopeless grief | What was he doing, the great god Pan
+Tennyson: Come down, O maid
+Ferguson: Put your head, darling
+Browning: Round the cape of a sudden | All’s over, then: does truth sound bitter | O to be in England | Nobly, nobly Cape Saint Vincent | You’ll love me yet
+Emily Brontë: Still let my tyrants know
+Whitman: At the last, tenderly
+Arnold: Hark! ah, the Nightingale | Is it so small a thing
+Meredith: On a starr’d night Prince Lucifer | Mark where the pressing wind
+C. Rossetti: Passing away, saith the World
+James Thomson: Give a man a horse he can ride | As we rush, as we rush in the Train
+Morris: Pray but one prayer for me | Love is enough: though the World | I know a little garden-close
+Swinburne: Swallow, my sister
+Bret Harte: O joy of creation
+Blunt: He who has once been happy | To-day, all day, I rode upon the down | Seven weeks of sea
+O'Shaughnessy: I made another garden | O'Reilly: The red rose whispers of passion
+Stevenson: I will make you brooches | In the highlands, in the country places
+Rolleston: In a quiet water’d land | Beeching: With lifted feet, hands still | Yeats: All the words that I utter | Blackmore: In the hour of death, after this life
+Sylvester: Were I as base as is the lowly plain | Boyd: Fra bank to bank | Surrey: Martial, the things that do attain | Skelton: Merry Margaret
+Anon: Crabbèd Age and Youth | Hey nonny no | Yet if His Majesty | Love not me for comely grace | Since first I saw your face | As ye came from the holy land
+Stevenson (W.): I cannot eat but little meat | Sidney: The Nightingale, as soon as April | Lodge: Like to the clear in highest sphere | Southwell: The loppèd tree | Drayton: I pray thee, leave, love me no more
+Campion: Follow your saint | Now winter nights enlarge | The man of life upright
+Drummond: Phœbus, arise | Wither: I loved a lass, a fair one | Browne: Steer, hither steer | Habington: When I survey the bright | Waller: The seas are quiet
+Watts: Hush! my dear | Mangan: Roll forth, my song | Callanan: O many a day have I made good ale | Fox: On the deck of Patrick Lynch | Todhunter: There’s a glade in Aghadoe | Hinkson: All in the April morning
+Chatterton: O sing unto my roundelay | Crabbe: My Damon was the first to wake | Peacock: I play’d with you | Patmore: Why, having won her
+More Shakespeare: Come unto these yellow sands | Over hill, over dale | You spotted snakes | When daisies pied | Orpheus with his lute | sonnets To me, fair friend / When in the chronicle / Being your slave / How like a Winter
+More: Donne Daybreak; Jonson On Salathiel Pavy; Fletcher Away, delights; Herrick To Music, Here a pretty baby lies; Milton At a Solemn Musick, To Mr. Lawrence, Cyriack; Landor Years, On Catullus, Ianthe, Autumn; Shelley The Question, Remorse; Blake To Spring; Burns Bonnie Lesley, O were my Love yon lilac fair; Wordsworth Great men have been among us, O friend! I know not; Coleridge Time, Real and Imaginary, Glycine’s Song; Scott Brignall Banks
+Skipped for a possible slip in the file: Wordsworth's Mutability ('crime.' before 'Nor avarice'), Blake's Night ('nest.' before 'And I must seek'). Skipped: Tell me where is Fancy bred (speaker label), Prior's To a Child of Quality (caution), Blake's Little Black Boy, Kipling's Recessional, Henley's England.
