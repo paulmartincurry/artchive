@@ -12,7 +12,7 @@ async def ctx_new(b,vp,touch=False):
     return c
 async def main():
     async with async_playwright() as p:
-        b=await p.chromium.launch(); errs=[]
+        b=await p.chromium.launch(executable_path="/opt/pw-browsers/chromium"); errs=[]
         c=await ctx_new(b,{'width':1400,'height':900}); pg=await c.new_page(); pg.on("pageerror", lambda e: errs.append('desk '+str(e)[:200]))
         await pg.goto("http://localhost:8768/index.html",wait_until="domcontentloaded"); await pg.wait_for_timeout(8000)
         all0=await pg.evaluate(N); print('wall', all0)

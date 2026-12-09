@@ -4795,7 +4795,7 @@
 
 
 
-  <script src="data/wall.js?v=f0890951a4"></script>
+  <script src="data/wall.js?v=5ed076246b"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -12578,7 +12578,7 @@
     const off = !p || wrongWall || state.onlySaved || sharedBoard || (state.spatialView && state.spatialView !== 'wall') || g.style.display === 'none';
     if (!off) {
       const el = document.createElement('article'); el.className = 'art-piece pv-placard';
-      el.setAttribute('aria-label', 'Not on the wall');
+      el.setAttribute('aria-label', 'Not in the Artchive');
       // One click to where it can be seen. The label says what the link is: the holder's own page, the Wikipedia article
       // (see it, for a picture; read about it, for a film or a poem), or a Wikipedia search when no page is on file.
       const where = p.k === 'hold' ? 'See it at ' + (p.h || 'its holder').replace(/,.*$/, '') : p.k === 'wiki' ? 'See it on Wikipedia'
@@ -12588,12 +12588,12 @@
       // The reason line is left off (`s`) where it could be wrong: a maker born before 1910 may have early work that is free.
       if (p.x) {
         const here = WORKS.some(w => w.artist === p.a);
-        el.innerHTML = `<div class="pp-eyebrow">Not on the wall</div><h3>${esc(p.a)}</h3>` +
-          (p.s ? '' : `<p class="pp-why">${here ? 'Other work' : 'Work'} by ${esc(p.a)} is not free to use.</p>`) + link;
+        el.innerHTML = `<div class="pp-eyebrow">Not in the Artchive</div><h3>${esc(p.a)}</h3>` +
+          (p.s ? '' : `<p class="pp-why">${here ? 'Only their free work is here. The rest isn’t free to use yet.' : 'Everything here is free to use. Their work isn’t yet.'}</p>`) + link;
       } else {
-        el.innerHTML = `<div class="pp-eyebrow">Not on the wall</div><h3>${esc(p.t)}</h3>` +
+        el.innerHTML = `<div class="pp-eyebrow">Not in the Artchive</div><h3>${esc(p.t)}</h3>` +
           `<p class="pp-meta">${esc([p.a, p.d].filter(Boolean).join(', '))}</p>` + (p.h ? `<p class="pp-meta">${esc(p.h)}</p>` : '') +
-          (p.s ? '' : `<p class="pp-why">It is not free to use.</p>`) + link;
+          (p.s ? '' : `<p class="pp-why">Everything here is free to use. This one isn’t yet.</p>`) + link;
       }
       g.insertBefore(el, g.firstChild);
     }
