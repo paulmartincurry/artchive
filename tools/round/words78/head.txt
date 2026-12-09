@@ -1,0 +1,16 @@
+X=" The whole poem, line breaks kept (indents not kept)."
+def W(n): return f"per Wikipedia's article on {n}"
+P_=lambda a,r,m,f,med='Poem': M(a,r,m,f,'Poem',med)
+def po(gid,book,ex,meta,y,a,pe,t,mood,shelf,**k): return G(gid,f'{book}, Project Gutenberg #{gid}',a=a,pe=pe,poem=1,title=t,shelf=shelf,mood=mood,hook=k.pop('hook',None),date=k.pop('date',str(y)),y=k.pop('y',y),ex=ex+k.pop('ex2','')+X,**k,**meta)
+def mk(gid,book,ex,meta,y,**kk): return lambda *a,**k: po(gid,book,ex,meta,y,*a,**{**kk,**k})
+Me,Su,Ye,Re,Dr,DH,Fu='Melancholy','Sublime','Yearning','Resolve','Dread','Dark Humor','Fury'
+EU,AMR,IND='Europe','Americas','Africa, Oceania & Indigenous Americas'
+RH=P_('Robert Herrick','England (Devon)',EU,58); RL=P_('Richard Lovelace','England',EU,55); EL=P_('Edward Lear','England',EU,66,'Nonsense verse'); AL=P_('Amy Levy','England (London)',EU,45)
+def pr(gid,book,ex,meta,date,y,pre=''):
+    def f(a,t,mood,shelf,**k):
+        return G(gid,f'{book}, Project Gutenberg #{gid}',a=a,title=(pre+t) if pre else t,shelf=shelf,mood=mood,hook=k.pop('hook',None),date=k.pop('date',date),y=k.pop('y',y),ex=ex+k.pop('ex2',''),**{**meta,**k})
+    return f
+NE='Near East & South Asia'; EA='East & Inner Asia'
+E1=[]
+# ---- prose
+HE=M('Herodotus','Greece (Halicarnassus)',EU,60,'Prose','History','G. C. Macaulay')
