@@ -631,12 +631,6 @@
 "n": 41
 },
 {
-"name": "Cosimo Rosselli",
-"born": 1439,
-"died": 1507,
-"n": 41
-},
-{
 "name": "Józef Ignacy Kraszewski",
 "born": 1812,
 "died": 1887,
@@ -1729,13 +1723,6 @@
 "maker": "Rembrandt",
 "year": 1635,
 "holder": "Staatliche Kunstsammlungen Dresden",
-"n": 17
-},
-{
-"name": "Salisbury Cathedral from the Bishop's Grounds",
-"maker": "John Constable",
-"year": 1823,
-"holder": "Victoria and Albert Museum",
 "n": 17
 },
 {
@@ -4234,18 +4221,6 @@
 "name": "Terje Vigen",
 "maker": "Henrik Ibsen",
 "year": 1862,
-"n": 10
-},
-{
-"name": "The Last Rose of Summer",
-"maker": "Thomas Moore",
-"year": 1805,
-"n": 10
-},
-{
-"name": "The Owl and the Pussy-cat",
-"maker": "Edward Lear",
-"year": 1871,
 "n": 10
 },
 {
