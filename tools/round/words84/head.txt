@@ -1,0 +1,33 @@
+X=" The whole poem, line breaks kept (indents not kept)."
+def W(n): return f"per Wikipedia's article on {n}"
+P_=lambda a,r,m,f,med='Poem': M(a,r,m,f,'Poem',med)
+def po(gid,book,ex,meta,y,a,pe,t,mood,shelf,**k): return G(gid,f'{book}, Project Gutenberg #{gid}',a=a,pe=pe,poem=1,title=t,shelf=shelf,mood=mood,hook=k.pop('hook',None),date=k.pop('date',str(y)),y=k.pop('y',y),ex=ex+k.pop('ex2','')+X,**k,**meta)
+def mk(gid,book,ex,meta,y,**kk): return lambda *a,**k: po(gid,book,ex,meta,y,*a,**{**kk,**k})
+Me,Su,Ye,Re,Dr,DH,Fu='Melancholy','Sublime','Yearning','Resolve','Dread','Dark Humor','Fury'
+EU,AMR,IND='Europe','Americas','Africa, Oceania & Indigenous Americas'
+RH=P_('Robert Herrick','England (Devon)',EU,58); RL=P_('Richard Lovelace','England',EU,55); EL=P_('Edward Lear','England',EU,66,'Nonsense verse'); AL=P_('Amy Levy','England (London)',EU,45)
+def pr(gid,book,ex,meta,date,y,pre=''):
+    def f(a,t,mood,shelf,**k):
+        return G(gid,f'{book}, Project Gutenberg #{gid}',a=a,title=(pre+t) if pre else t,shelf=shelf,mood=mood,hook=k.pop('hook',None),date=k.pop('date',date),y=k.pop('y',y),ex=ex+k.pop('ex2',''),**{**meta,**k})
+    return f
+NE='Near East & South Asia'; EA='East & Inner Asia'
+E1=[]
+# ---- round 77: prose
+AF='Africa, Oceania & Indigenous Americas'
+def Pm(name,reg,mac,fame,med,tr=None): return M(name,reg,mac,fame,'Prose',med,tr)
+def ln(gid,vol,src,med,date,y): return pr(gid,'The Papers and Writings of Abraham Lincoln',f"The Papers and Writings of Abraham Lincoln, volume {vol} (the edition Project Gutenberg's catalogue credits to Arthur Brooks Lapsley), Project Gutenberg #{gid}: {src}",Pm('Abraham Lincoln','United States',AMR,70,med),date,y)
+tw=pr(2600,'War and Peace',f"War and Peace (1869, {W('the book')}) in the translation of Louise and Aylmer Maude, whom the file names (Oxford University Press, 1922–1923, per the same article), Project Gutenberg #2600.",Pm('Leo Tolstoy','Russia',EU,70,'Novel','Louise and Aylmer Maude'),'1869; English 1922–1923',1869,'War and Peace — ')
+ta=pr(1399,'Anna Karenina',f"Anna Karenina (1878, {W('the book')}) in Constance Garnett's translation, as the file credits it (London: Heinemann, 1901, per the same article), Project Gutenberg #1399.",Pm('Leo Tolstoy','Russia',EU,70,'Novel','Constance Garnett'),'1878; English 1901',1878,'Anna Karenina — ')
+dbk=pr(28054,'The Brothers Karamazov',f"The Brothers Karamazov (1880, {W('the book')}) in Constance Garnett's translation (1912, per the same article), Project Gutenberg #28054.",Pm('Fyodor Dostoevsky','Russia',EU,70,'Novel','Constance Garnett'),'1880; English 1912',1880,'The Brothers Karamazov — ')
+dcp=pr(2554,'Crime and Punishment',f"Crime and Punishment (1866, {W('the book')}) in Constance Garnett's translation, as the file credits it (1914, per the same article), Project Gutenberg #2554.",Pm('Fyodor Dostoevsky','Russia (St Petersburg)',EU,70,'Novel','Constance Garnett'),'1866; English 1914',1866,'Crime and Punishment — ')
+def dw(gid,vol): return pr(gid,'The Life and Letters of Charles Darwin',f"The Life and Letters of Charles Darwin, edited by his son Francis Darwin (the file prints 1887), volume {vol}, Project Gutenberg #{gid}.",Pm('Charles Darwin','England (Down, Kent)',EU,68,'Letter'),'1887',1887)
+d1=dw(2087,'I'); d2=dw(2088,'II')
+cv=pr(4666,'Letters from an American Farmer',"Letters from an American Farmer (the file's introduction gives 1782 for the first printing), Letter III, 'What Is an American', Project Gutenberg #4666.",Pm('J. Hector St. John de Crèvecoeur','United States (New York) / France',AMR,52,'Essay'),'1782',1782,'Letters from an American Farmer — ')
+ck=pr(6408,'Letters of Anton Chekhov to His Family and Friends',"Letters of Anton Chekhov to His Family and Friends, translated by Constance Garnett, as the file credits it, Project Gutenberg #6408.",Pm('Anton Chekhov','Russia',EU,68,'Letter','Constance Garnett'),'1888',1888)
+kc=pr(4280,'The Critique of Pure Reason',f"The Critique of Pure Reason (first edition 1781, second 1787, as the file's prefaces are dated) in J. M. D. Meiklejohn's translation, as the file credits it (1855, {W('the book')}), Project Gutenberg #4280.",Pm('Immanuel Kant','Prussia (Königsberg)',EU,66,'Philosophy','J. M. D. Meiklejohn'),'1781–1787; English 1855',1781,'The Critique of Pure Reason — ')
+eq=pr(15399,'The Interesting Narrative of the Life of Olaudah Equiano',"The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African, Written by Himself (the file prints 1789), chapter II, Project Gutenberg #15399.",Pm('Olaudah Equiano','Nigeria (Igbo) / England',AF,62,'Memoir'),'1789',1789,'The Interesting Narrative — ')
+mp=pr(17851,'The History of Mary Prince',"The History of Mary Prince, a West Indian Slave, Related by Herself (the file prints London, 1831); she says in the text that a friend, Miss S——, wrote it down for her. Project Gutenberg #17851.",Pm('Mary Prince','Bermuda / England (London)',AMR,56,'Slave narrative'),'1831',1831,'The History of Mary Prince — ')
+def tj(gid,vol): return pr(gid,'Memoir, Correspondence, and Miscellanies, from the Papers of Thomas Jefferson',f"Memoir, Correspondence, and Miscellanies, from the Papers of Thomas Jefferson, edited by Thomas Jefferson Randolph (the file says it follows the 1829 set), volume {vol}, Project Gutenberg #{gid}.",Pm('Thomas Jefferson','United States (Virginia)',AMR,66,'Letter'),'1787',1787)
+j2=tj(16782,'II'); j4=tj(16784,'IV')
+mz=pr(5307,'The Letters of Wolfgang Amadeus Mozart',"The Letters of Wolfgang Amadeus Mozart (1769–1791), translated from the collection of Ludwig Nohl by Lady Wallace, as the file credits it (the file prints 1866), letter 73, to his father, Mannheim, Nov. 8, 1777, Project Gutenberg #5307.",Pm('Wolfgang Amadeus Mozart','Austria (Salzburg) / Germany (Mannheim)',EU,62,'Letter','Lady Wallace'),'1777; English 1866',1777)
+gw=pr(2527,'The Sorrows of Young Werther',f"The Sorrows of Young Werther (1774, {W('The Sorrows of Young Werther')}) in R. D. Boylan's translation, as the file credits it, the first letter (May 4), Project Gutenberg #2527.",Pm('Johann Wolfgang von Goethe','Germany',EU,66,'Novel','R. D. Boylan'),'1774',1774,'The Sorrows of Young Werther — ')
