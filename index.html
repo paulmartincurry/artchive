@@ -6872,7 +6872,7 @@
     function renderMinedDetailsForWork(work) {
       if (!minedDetailsSection || !minedDetailsStrip) return;
       const parentId = work.parentWorkId || work.id;
-      const matching = (state.minedClips || []).filter(c => c.parentWorkId === parentId || c.id === work.id);
+      const matching = (state.minedClips || []).filter(c => c.detailCrop && (c.parentWorkId === parentId || c.id === work.id));   // new saved details (isDetail) carry no detailCrop: skip them, or opening one throws (9 Dec 2026)
       if (matching.length === 0) {
         minedDetailsSection.classList.remove('visible');
         return;
