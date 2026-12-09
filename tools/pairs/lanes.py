@@ -14,7 +14,13 @@ def other(i): return np.arange(NART, len(IDS)) if i < NART else np.arange(NART)
 def scores(i, lane, years=None, places=None):
     J = other(i); feel = FD[J] @ FD[i]; mot = Mn[J] @ Mn[i]; mean = B[J] @ B[i]
     zz = lambda x: (x - x.mean()) / (x.std() + 1e-9)
-    if lane == 'echo': return J, W['echo'][0] * zz(mot) + W['echo'][1] * zz(mean)
+    if lane == 'echo':
+        s = W['echo'][0] * zz(mot) + W['echo'][1] * zz(mean)
+        # Paul, 9 Dec 2026: Same moment folded into Echo. A small lift for works made within 15 years of each other,
+        # enough to break a near tie, never enough to beat a much better echo.
+        if years is not None:
+            dy = np.abs(years[J] - years[i]); s = s + np.where(np.isfinite(dy) & (dy <= 15), 0.35 * (1 - dy / 30), 0)
+        return J, s
     if lane == 'mood': return J, W['mood'][0] * feel - W['mood'][1] * np.maximum(0, mot)
     if lane == 'clash':
         vv = D[J, VAL] * D[i, VAL]; ok = (vv < 0) & (np.abs(D[J, VAL]) > .5) & (abs(D[i, VAL]) > .5)

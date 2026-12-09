@@ -4277,6 +4277,9 @@
     .pv-dip-bar button:hover { color: var(--text); }
     .pv-dip-bar .on { color: var(--accent); }
     .pv-dip-sep { width: 1px; height: 14px; background: var(--border); }
+    .pv-dip-bar .pv-dip-spin { border: 1px solid var(--text); color: var(--text); padding: 10px 26px; font-size: 0.78rem; }
+    .pv-dip-bar .pv-dip-spin:hover { background: var(--text); color: var(--bg, #0b0b0c); }
+    .pv-dip-bar .pv-dip-spin:disabled { opacity: .35; cursor: default; background: none; color: var(--text); }
     .pv-dip-note { text-align: center; font-size: 0.72rem; color: var(--text-muted); min-height: 1.1em; padding: 0 20px 4px; }
     @media (max-width: 720px) {
       .pv-dip { overflow: auto; }
@@ -4824,7 +4827,7 @@
 
 
 
-  <script src="data/wall.js?v=1925368097"></script>
+  <script src="data/wall.js?v=6fba60c5f7"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -13662,9 +13665,11 @@
 (function diptych() {
   const lb = document.getElementById('lightbox');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const LANE_NAMES = { echo: 'Echo', clash: 'Clash', mood: 'Mood', moment: 'Same moment', chance: 'Chance', saved: 'From Saved' };
+  // Paul, 9 Dec 2026: four lanes (Same moment folded into Echo; From Saved, Save pair and Copy link gone). It is for finding
+  // inspiration and saving the image. Each side locks on its own; Spin changes every side that is not locked.
+  const LANE_NAMES = { echo: 'Echo', clash: 'Clash', mood: 'Mood', chance: 'Chance' };
   const LANE_TIPS = { echo: 'The same thing, seen and said', clash: 'Opposite feelings on a shared subject', mood: 'The same feeling, a different subject',
-    moment: 'Made around the same time', chance: 'A surprise that still fits', saved: 'Pair it with something you saved' };
+    chance: 'A surprise that still fits' };
   let D = null, ix = null, nc = null, P = null;
   const v = () => ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
   function load() {
@@ -13679,8 +13684,8 @@
   const isLit = (w) => w && w.itemType === 'literature';
   const yearOf = (w) => { const d = String(w.dateLabel || w.date || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').trim(); };
 
-  // state: art and lit are the two works; seed is the locked side ('art' or 'lit'); lane and position in its list
-  const S = { art: null, lit: null, seed: 'art', lane: 'echo', pos: 0, list: [] };
+  // state: art and lit are the two works; lock says which sides stay put; seed is the side the other is matched to
+  const S = { art: null, lit: null, seed: 'art', lock: { art: true, lit: false }, lane: 'echo', pos: 0, list: [] };
   const el = document.createElement('div'); el.className = 'pv-dip'; el.hidden = true;
   el.innerHTML = '<button type="button" class="pv-dip-x" aria-label="Close">×</button>' +
     '<div class="pv-dip-stage"><div class="pv-dip-side pv-dip-art"><button type="button" class="pv-dip-lock" data-lock="art"></button><img alt=""></div>' +
@@ -13690,13 +13695,8 @@
   document.body.appendChild(el);
   const img = el.querySelector('img'), q = el.querySelector('.pv-dip-q'), bar = el.querySelector('.pv-dip-bar'), note = el.querySelector('.pv-dip-note');
 
-  function savedOther() {
-    const want = S.seed === 'art' ? 'lit' : 'art';
-    return [...(state.savedIds || [])].map(work).filter(w => w && (isLit(w) ? 'lit' : 'art') === want && !w.isDetail).map(w => w.id);
-  }
   function candidates() {
     const seedW = S[S.seed]; if (!seedW) return [];
-    if (S.lane === 'saved') return savedOther();
     const i = ix && ix.get(seedW.id); if (i == null) return [];
     const li = D.lanes.indexOf(S.lane);
     let a = (D.p[i][li] || []).map(k => D.ids[k]).filter(id => { const w = work(id); return w && !w._broken; });
@@ -13704,12 +13704,10 @@
     return a;
   }
   function drawBar() {
-    const lanes = (D ? D.lanes : []).concat(['saved']);
+    const lanes = (D ? D.lanes : []).filter(l => LANE_NAMES[l]);
     bar.innerHTML = lanes.map(l => `<button type="button" data-lane="${l}" data-tip="${esc(LANE_TIPS[l])}" class="${S.lane === l ? 'on' : ''}">${LANE_NAMES[l]}</button>`).join('') +
-      '<span class="pv-dip-sep"></span><button type="button" data-a="spin" data-tip="Another one (space bar)">Spin</button>' +
-      '<button type="button" data-a="save" data-tip="Saves both works to a board called Pairs">Save pair</button>' +
-      '<button type="button" data-a="image" data-tip="A picture of the pair with both credits">Save image</button>' +
-      '<button type="button" data-a="link" data-tip="Copies a link that opens this pair">Copy link</button>';
+      '<span class="pv-dip-sep"></span><button type="button" class="pv-dip-spin" data-a="spin" data-tip="Changes every side that is not locked (space bar)">Spin</button>' +
+      '<button type="button" data-a="image" data-tip="A picture of the pair with both credits">Save image</button>';
   }
   function artCredit(w) {
     return `<b>${esc(w.title)}</b><br>${esc([w.artist, yearOf(w)].filter(Boolean).join(', '))}` +
@@ -13720,12 +13718,13 @@
   }
   function draw() {
     const a = S.art, l = S.lit;
-    el.querySelectorAll('[data-lock]').forEach(b => { const on = b.dataset.lock === S.seed; b.classList.toggle('on', on); b.textContent = on ? 'Locked' : 'Lock'; });
+    el.querySelectorAll('[data-lock]').forEach(b => { const on = !!S.lock[b.dataset.lock]; b.classList.toggle('on', on); b.textContent = on ? 'Locked' : 'Lock'; });
+    const sp = bar.querySelector('.pv-dip-spin'); if (sp) sp.disabled = S.lock.art && S.lock.lit;
     if (a) { if (img.dataset.id !== a.id) { img.style.opacity = 0; img.onload = () => { img.style.opacity = 1; }; img.src = a.imageUrl; img.alt = [a.title, a.artist].filter(Boolean).join(', '); img.dataset.id = a.id; } }
     q.textContent = l ? l.hook || '' : '';
     el.querySelector('[data-c="art"]').innerHTML = a ? artCredit(a) : '';
     el.querySelector('[data-c="lit"]').innerHTML = l ? litCredit(l) : '';
-    note.textContent = !S.list.length ? (S.lane === 'saved' ? 'Nothing of the other kind is saved yet.' : 'Nothing in this lane for this work yet.')
+    note.textContent = (S.lock.art && S.lock.lit) ? 'Both sides are locked. Unlock one to spin.' : !S.list.length ? 'Nothing in this lane for this work yet.'
       : (l && nc && nc.has(l.id)) ? 'This line is free for non-commercial use only.' : '';
     bar.querySelectorAll('[data-lane]').forEach(b => b.classList.toggle('on', b.dataset.lane === S.lane));
     try { history.replaceState(null, '', location.pathname + location.search + '#d=' + (a ? a.id : '') + '~' + (l ? l.id : '')); } catch (e) {}
@@ -13736,9 +13735,25 @@
     if (S.list.length) setOther(S.list[0]);
     draw();
   }
+  // a fresh starting work when both sides spin: a known picture, or a known line, half the time each
+  function freshSeed() {
+    const want = Math.random() < 0.5 ? 'art' : 'lit';
+    let pool = D.ids.filter(id => { const w = work(id); return w && !w._broken && !w.isDetail && (isLit(w) ? 'lit' : 'art') === want && (want === 'art' ? (w.taste || 0) >= 45 : (w.fame || 0) >= 45); });
+    if (pool.length < 50) pool = D.ids.filter(id => { const w = work(id); return w && !w._broken && (isLit(w) ? 'lit' : 'art') === want; });
+    for (let t = 0; t < 20; t++) { const w = work(pool[Math.floor(Math.random() * pool.length)]); S.seed = want; S[want] = w; if (candidates().length) return; }
+  }
   function spin() {
-    if (!S.list.length) return;
-    S.pos = (S.pos + 1) % S.list.length; setOther(S.list[S.pos]);
+    if (S.lock.art && S.lock.lit) return;
+    if (!S.lock.art && !S.lock.lit) {
+      // both sides free: a new work on one side, then one of its best few in this lane on the other
+      freshSeed(); S.list = candidates(); S.pos = Math.floor(Math.random() * Math.min(3, S.list.length || 1));
+      if (S.list.length) setOther(S.list[S.pos]);
+    } else {
+      const keep = S.lock.art ? 'art' : 'lit';
+      if (S.seed !== keep) { S.seed = keep; S.list = candidates(); S.pos = -1; }
+      if (!S.list.length) return;
+      S.pos = (S.pos + 1) % S.list.length; setOther(S.list[S.pos]);
+    }
     q.style.opacity = 0; setTimeout(() => { draw(); q.style.opacity = 1; }, 120);
   }
   let backHash = '';
@@ -13746,6 +13761,7 @@
     await load(); if (!D) return;
     backHash = backHash || (location.hash.startsWith('#d=') ? '' : location.hash);
     S.seed = isLit(w) ? 'lit' : 'art'; S[S.seed] = w; S[S.seed === 'art' ? 'lit' : 'art'] = null;
+    S.lock = { art: S.seed === 'art', lit: S.seed === 'lit' };
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; drawBar();
     if (other) { setOther(other.id); S.lane = 'echo'; S.list = candidates(); S.pos = Math.max(0, S.list.indexOf(other.id)); draw(); }
     else pickLane('echo');
@@ -13754,15 +13770,6 @@
     el.hidden = true; document.documentElement.style.overflow = '';
     try { history.replaceState(null, '', location.pathname + location.search + backHash); } catch (e) {}
     backHash = '';
-  }
-  function savePair(b) {
-    if (!S.art || !S.lit) return;
-    const name = 'Pairs'; if (!state.stacks[name]) state.stacks[name] = [];
-    [S.art.id, S.lit.id].forEach(id => { state.savedIds.add(id); });
-    const st = state.stacks[name].filter(id => id !== S.art.id && id !== S.lit.id); st.push(S.art.id, S.lit.id); state.stacks[name] = st;
-    try { persistStacks(); } catch (e) {}
-    try { updateSavedCounter(); } catch (e) {}
-    b.textContent = 'Saved'; setTimeout(() => { b.textContent = 'Save pair'; }, 1500);
   }
   function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
   function wrap(x, text, maxW) {
@@ -13802,17 +13809,16 @@
     } catch (e) { b.textContent = "This museum's server won't allow it"; }
     setTimeout(() => { b.textContent = 'Save image'; }, 2200);
   }
-  function copyLink(b) {
-    const u = 'https://www.paulmartincurry.com/artchive/#d=' + (S.art ? S.art.id : '') + '~' + (S.lit ? S.lit.id : '');
-    (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = 'Link copied'; }, () => { b.textContent = u; });
-    setTimeout(() => { b.textContent = 'Copy link'; }, 1800);
-  }
   el.addEventListener('click', (e) => {
     if (e.target.closest('.pv-dip-x')) { close(); return; }
-    const lk = e.target.closest('[data-lock]'); if (lk) { if (S.seed !== lk.dataset.lock && S[lk.dataset.lock]) { S.seed = lk.dataset.lock; pickLane(S.lane === 'saved' ? 'echo' : S.lane); } return; }
+    const lk = e.target.closest('[data-lock]'); if (lk) {
+      const side = lk.dataset.lock; S.lock[side] = !S.lock[side];
+      // the side that stays is what the other is matched to
+      if (S.lock[side] && !S.lock[side === 'art' ? 'lit' : 'art'] && S.seed !== side) { S.seed = side; S.list = candidates(); S.pos = Math.max(0, S.list.indexOf((S[side === 'art' ? 'lit' : 'art'] || {}).id)); }
+      draw(); return; }
     const ln = e.target.closest('[data-lane]'); if (ln) { pickLane(ln.dataset.lane); return; }
     const ac = e.target.closest('[data-a]'); if (!ac) return;
-    if (ac.dataset.a === 'spin') spin(); else if (ac.dataset.a === 'save') savePair(ac); else if (ac.dataset.a === 'image') saveImage(ac); else if (ac.dataset.a === 'link') copyLink(ac);
+    if (ac.dataset.a === 'spin') spin(); else if (ac.dataset.a === 'image') saveImage(ac);
   });
   document.addEventListener('keydown', (e) => {
     if (el.hidden) return;
@@ -13837,7 +13843,7 @@
     window.__pvRestP.then(() => { const a = work(m[1]), l = work(m[2]); if (a && l) { backHash = ''; open(a, l); } });
   }
   fromHash(); window.addEventListener('hashchange', fromHash);
-  window.pvDiptych = { open, close, state: S, render };
+  window.pvDiptych = { open, close, state: S, render, spin };
 })();
 </script>
 </body>

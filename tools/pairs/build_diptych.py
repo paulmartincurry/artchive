@@ -26,7 +26,7 @@ for j in range(L.NART, N):
     b = sum(t in ABS for t in w) / len(w)
     conc = float(np.clip(L.M[j].max(), 0, 3)) / 3          # strongest motif: how much the line names a thing
     plain[j] = np.clip(1 - 6 * a - 3 * b + 0.3 * conc, 0.2, 1.3)
-LANES = ['echo', 'clash', 'mood', 'moment', 'chance']   # order shown; Echo first (Paul)
+LANES = ['echo', 'clash', 'mood', 'chance']   # order shown; Echo first (Paul); Same moment folded into Echo 9 Dec 2026
 K = 10; out = np.full((N, len(LANES), K), 65535, np.uint16)
 for i in range(N):
     if not ok[i]: continue
