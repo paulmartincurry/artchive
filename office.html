@@ -123,7 +123,7 @@ html.locked #gate{display:flex}
     <div class="msg" id="xMsg"></div>
     <p class="note">The draft lands in Buttondown unsent. Look at it there, send yourself a test, then send. Buttondown adds the unsubscribe line at the foot. Pictures load from each museum's server, so check the test email before sending.</p>
   </div>
-  <div><div class="cap" style="margin-bottom:10px">Preview</div><iframe id="preview" title="Email preview"></iframe></div>
+  <div><div class="cap" style="margin-bottom:10px">Preview</div><iframe id="preview" title="Email preview" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe></div>
 </div>
 </div>
 
@@ -263,7 +263,8 @@ ${state.outro.trim() ? `<tr><td style="padding:26px 0 0;border-top:1px solid #2a
   }
   const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:#0b0b0c;">${emailHtml()}</body></html>`;
   let tr = 0;
-  function render() { clearTimeout(tr); tr = setTimeout(() => { $('preview').srcdoc = fullDoc(); }, 120); }
+  // the preview opens links in a new tab, so a click never loads the whole site inside the frame
+  function render() { clearTimeout(tr); tr = setTimeout(() => { $('preview').srcdoc = fullDoc().replace('<head>', '<head><base target="_blank">'); }, 120); }
 
   $('xCopy').onclick = () => { const h = emailHtml();
     const ok = () => $('xMsg').textContent = 'Copied. In Buttondown, paste it into a new email.';
