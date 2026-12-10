@@ -4,7 +4,7 @@ A hidden page for running the Artchive: visitor numbers, the email list, and a n
 
 **How to open it:** on the site, click **THE ARTCHIVE** (the name at top left) five times quickly. Or go straight to `paulmartincurry.com/artchive/office.html`.
 
-**What "secret" means here.** The door is hidden, not locked. Anyone who knows the address can open the page, so it holds nothing private: no passwords, no keys, no subscriber list. The real locks are the logins on each service below. Your Buttondown key is kept only in your own browser, never on the site.
+**What "secret" means here.** The door is hidden and the page asks for a password (your own; only a scrambled check of it is in the code, never the password). Once it opens in a browser it stays open there. The site's files are public on GitHub, so treat the password as a curtain, not a vault: the page still holds nothing private, no keys and no subscriber list. The real locks are the logins on each service below. Your Buttondown key is kept only in your own browser, never on the site.
 
 Two accounts, about ten minutes in all. Both are free.
 

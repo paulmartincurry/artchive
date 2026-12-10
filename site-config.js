@@ -4,7 +4,7 @@
 //   buttondown:  your Buttondown username (for https://buttondown.com/artchive, write 'artchive').
 // Leave a value empty and that part stays off: no counting, no signup form.
 window.ARTCHIVE = {
-  goatcounter: '',
+  goatcounter: 'artchive',
   buttondown: ''
 };
 

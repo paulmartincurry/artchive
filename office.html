@@ -61,8 +61,29 @@ iframe { width:100%; height:880px; border:1px solid var(--border); background:#0
 .msg { font-size:.82rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
 .note { font-size:.82rem; line-height:1.6; color:var(--text-faint); max-width:720px; }
 .swatch { width:30px; height:30px; padding:0; border:1px solid var(--border); background:none; }
+html.locked .wrap{display:none}
+#gate{display:none;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:14px}
+html.locked #gate{display:flex}
+#gate input{background:transparent;border:0;border-bottom:1px solid var(--border);color:inherit;font:inherit;padding:6px 2px;width:240px;outline:none;text-align:center}
+#gate .msg{text-align:center}
 </style>
+<script>try{if(localStorage.getItem('officeOpen')!=='j5ziLb0S')document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
 </head><body>
+<form id="gate" autocomplete="off"><div class="cap">THE ARTCHIVE · BACK OFFICE</div><input id="gatePw" type="password" aria-label="Password" autofocus><div class="msg" id="gateMsg"></div></form>
+<script>
+(function(){
+  const SALT='XnuL6IdLPZ4Yt3I/4MQOeA==', IT=210000, HASH='j5ziLb0SqZQo4KybO9gYM+UQdxSh46rqGU69en67lMg=';
+  const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+  document.getElementById('gate').addEventListener('submit',async e=>{
+    e.preventDefault(); const m=document.getElementById('gateMsg'); m.textContent='…';
+    const pw=document.getElementById('gatePw').value;
+    const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
+    const bits=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b(SALT),iterations:IT},k,256));
+    if(btoa(String.fromCharCode(...bits))===HASH){try{localStorage.setItem('officeOpen','j5ziLb0S')}catch(_){} document.documentElement.classList.remove('locked');}
+    else{m.textContent='Not that.';document.getElementById('gatePw').select();}
+  });
+})();
+</script>
 <div class="wrap">
 <header>
   <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
