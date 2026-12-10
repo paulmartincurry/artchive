@@ -69,6 +69,10 @@ Every icon is a line drawing on the same grid so they read as one set:
 
 Adding one: draw it on the same grid and stroke, give it a label and a tip, and add it to this table. If it needs a second colour or a fill to be understood, it's the wrong icon.
 
+## Shared exports (10 Dec 2026)
+
+The diptych's Save & share card is the brand leaving the site, so it carries it quietly: picture, quote in Cormorant italic, writer in Inter tracked caps, one hairline, credits small, THE ARTCHIVE wordmark at the foot. Three looks only: Dark (the site's black), Paper (#f1ece3, warm off-white with ink text) and Full bleed (picture fills the card, a dark fade under the words). No accent colour on exports; oxblood stays an on-state on the site. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
+
 ## What's left to tidy (small)
 
 - The Saved bookmark is drawn with CSS borders, not an SVG; it matches well enough to leave alone.
