@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Back office · The Artchive</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="site-config.js"></script>
+<!--
+  The back office (10 Dec 2026). Opened by five quick clicks on the wordmark. It is a hidden page, not a locked one:
+  anyone who finds the address can see it, so it holds nothing private. The Buttondown key and the drafts live only in
+  the browser that typed them (localStorage), and every service it links to has its own login.
+-->
+<style>
+:root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#75716a;
+  --border:rgba(255,255,255,.09); --border-rule:rgba(255,255,255,.17); --border-active:rgba(255,255,255,.48); --accent:#b33a2c; --track:.16em; }
+* { box-sizing:border-box; }
+html,body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,-apple-system,Helvetica,Arial,sans-serif; font-weight:300; }
+a { color:inherit; }
+::selection { background:var(--accent); color:#f3ece6; }
+.wrap { max-width:1180px; margin:0 auto; padding:28px 28px 80px; }
+header { display:flex; align-items:baseline; justify-content:space-between; gap:20px; padding-bottom:22px; border-bottom:1px solid var(--border); }
+.wm { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.18rem; letter-spacing:.2em; text-decoration:none; }
+.wm small { font-family:Inter,sans-serif; font-size:.66rem; letter-spacing:var(--track); color:var(--text-muted); margin-left:14px; }
+.cap { font-size:.7rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
+a.cap { text-decoration:none; } a.cap:hover { color:var(--text); }
+h2 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:1.7rem; margin:44px 0 18px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
+.card { border:1px solid var(--border); background:var(--bg-elevated); padding:20px 20px 18px; min-height:150px; display:flex; flex-direction:column; }
+.card h3 { margin:0 0 8px; font-weight:400; font-size:.72rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
+.card .big { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.5rem; margin:2px 0 8px; }
+.card p { margin:0 0 12px; font-size:.86rem; line-height:1.55; color:var(--text-muted); }
+.card .links { margin-top:auto; display:flex; flex-wrap:wrap; gap:14px; }
+button, .btn { background:none; border:1px solid var(--border); color:var(--text); font:inherit; font-size:.68rem; letter-spacing:var(--track); text-transform:uppercase; padding:8px 13px; cursor:pointer; border-radius:0; text-decoration:none; display:inline-block; }
+button:hover, .btn:hover { border-color:var(--text-muted); }
+button.on { border-color:var(--accent); color:var(--text); }
+button:disabled { opacity:.4; cursor:default; }
+input, textarea { background:none; border:0; border-bottom:1px solid var(--border-rule); color:var(--text); font:inherit; font-size:.95rem; padding:7px 0; width:100%; outline:none; border-radius:0; }
+input:focus, textarea:focus { border-bottom-color:var(--border-active); }
+textarea { resize:vertical; min-height:70px; line-height:1.55; }
+label.f { display:block; margin:14px 0 4px; }
+.builder { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:30px; align-items:start; }
+@media (max-width:900px) { .builder { grid-template-columns:1fr; } }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:12px 0; }
+.results { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:10px; margin-top:12px; max-height:430px; overflow:auto; }
+.res { border:1px solid var(--border); cursor:pointer; background:#151413; font-size:.72rem; line-height:1.35; color:var(--text-muted); }
+.res:hover { border-color:var(--text-muted); }
+.res img { width:100%; aspect-ratio:4/5; object-fit:cover; display:block; background:#151413; }
+.res .q { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; color:var(--text); font-size:.95rem; padding:10px 9px 0; aspect-ratio:4/5; overflow:hidden; }
+.res .t { padding:6px 8px 8px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.items { margin-top:10px; }
+.item { display:flex; gap:12px; align-items:center; border-top:1px solid var(--border); padding:10px 0; font-size:.84rem; }
+.item img { width:46px; height:46px; object-fit:cover; flex:0 0 auto; }
+.item .qq { width:46px; height:46px; flex:0 0 auto; display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:1.6rem; color:var(--text-muted); border:1px solid var(--border); }
+.item .tx { flex:1; min-width:0; } .item .tx div { color:var(--text-muted); font-size:.76rem; margin-top:2px; }
+.item button { padding:5px 8px; }
+.item label { font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); display:flex; gap:5px; align-items:center; white-space:nowrap; }
+.item input[type=checkbox] { width:auto; }
+iframe { width:100%; height:880px; border:1px solid var(--border); background:#0b0b0c; }
+.msg { font-size:.82rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
+.note { font-size:.82rem; line-height:1.6; color:var(--text-faint); max-width:720px; }
+.swatch { width:30px; height:30px; padding:0; border:1px solid var(--border); background:none; }
+</style>
+</head><body>
+<div class="wrap">
+<header>
+  <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
+  <a class="cap" href="index.html">Back to the wall</a>
+</header>
+
+<h2>Launchpad</h2>
+<div class="grid">
+  <div class="card" id="cVisitors"><h3>Visitors</h3><div class="big" id="vBig">Not set up</div><p id="vText">GoatCounter counts visits without cookies. Each service asks for its own login.</p><div class="links" id="vLinks"></div></div>
+  <div class="card" id="cLetters"><h3>Letters</h3><div class="big" id="lBig">Not set up</div><p id="lText">Buttondown holds the list, the signups and the sending.</p><div class="links" id="lLinks"></div></div>
+  <div class="card"><h3>The site</h3><div class="big" id="sBig">…</div><p>The repository, Google's view of the pages, and where the site is hosted.</p>
+    <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
+  <div class="card"><h3>This browser</h3><p>Leave your own visits out of the count, and keep the Buttondown key here so drafts can go straight to it.</p>
+    <div class="row"><button id="noCount">Count my visits: on</button></div>
+    <label class="f cap" for="bdKey">Buttondown API key</label><input id="bdKey" type="password" autocomplete="off" placeholder="">
+    <div class="row"><button id="bdSave">Keep here</button><button id="bdForget">Forget</button></div><div class="msg" id="kMsg"></div></div>
+</div>
+
+<h2>Newsletter</h2>
+<div class="builder">
+  <div>
+    <label class="f cap" for="nSubject">Subject</label><input id="nSubject">
+    <label class="f cap" for="nIntro">Opening (your words; blank lines make paragraphs)</label><textarea id="nIntro"></textarea>
+    <label class="f cap" for="nFind">Add from the archive</label>
+    <input id="nFind" placeholder="A title, a maker, a word, or a work's link">
+    <div class="row">
+      <button id="aPic">A picture, at random</button><button id="aLine">A line, at random</button>
+      <input id="aHex" type="color" class="swatch" value="#b33a2c" aria-label="Pick a colour"><button id="aCol">Works in this colour</button>
+    </div>
+    <div class="msg" id="fMsg">Loading the archive…</div>
+    <div class="results" id="results"></div>
+    <div class="items" id="items"></div>
+    <label class="f cap" for="nOutro">Closing (optional)</label><textarea id="nOutro" style="min-height:44px"></textarea>
+    <div class="row" style="margin-top:22px">
+      <button id="xDraft">Send to Buttondown as a draft</button><button id="xCopy">Copy the email</button><button id="xDl">Download .html</button><button id="xClear">Start over</button>
+    </div>
+    <div class="msg" id="xMsg"></div>
+    <p class="note">The draft lands in Buttondown unsent. Look at it there, send yourself a test, then send. Buttondown adds the unsubscribe line at the foot. Pictures load from each museum's server, so check the test email before sending.</p>
+  </div>
+  <div><div class="cap" style="margin-bottom:10px">Preview</div><iframe id="preview" title="Email preview"></iframe></div>
+</div>
+</div>
+
+<script>
+(function () {
+  const C = window.ARTCHIVE || {}, SITE = 'https://www.paulmartincurry.com/artchive/';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+                  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+  const link = (href, text) => `<a class="cap" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+
+  // ---- launchpad ----
+  if (C.goatcounter) {
+    $('vBig').textContent = C.goatcounter + '.goatcounter.com';
+    $('vText').textContent = 'Visits, the pages people land on, where they came from. Sign in with your GoatCounter account.';
+    $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'Open the dashboard');
+  } else $('vLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#1-visitors-goatcounter', 'How to set it up');
+  const key = () => store.get('officeBdKey', '');
+  function letters() {
+    if (!C.buttondown) { $('lLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#2-letters-buttondown', 'How to set it up'); return; }
+    $('lBig').textContent = 'buttondown.com/' + C.buttondown;
+    $('lText').textContent = 'The signup form on the welcome card sends people here. Your list, your drafts, your sends.';
+    $('lLinks').innerHTML = link('https://buttondown.com/subscribers', 'Subscribers') + link('https://buttondown.com/emails', 'Emails') + link('https://buttondown.com/' + C.buttondown, 'Public page');
+    if (!key()) return;
+    fetch('https://api.buttondown.com/v1/subscribers?page_size=1', { headers: { Authorization: 'Token ' + key() } })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(j => { if (typeof j.count === 'number') $('lBig').textContent = j.count.toLocaleString() + (j.count === 1 ? ' subscriber' : ' subscribers'); })
+      .catch(() => {});
+  }
+  letters();
+  const noCount = () => { try { return localStorage.getItem('artchiveNoCount') === '1'; } catch (e) { return false; } };
+  const drawNC = () => { $('noCount').textContent = noCount() ? 'Count my visits: off' : 'Count my visits: on'; $('noCount').classList.toggle('on', noCount()); };
+  $('noCount').onclick = () => { try { noCount() ? localStorage.removeItem('artchiveNoCount') : localStorage.setItem('artchiveNoCount', '1'); } catch (e) {} drawNC(); };
+  drawNC();
+  if (key()) $('bdKey').value = key();
+  $('bdSave').onclick = () => { const v = $('bdKey').value.trim(); if (!v) return; store.set('officeBdKey', v);
+    $('kMsg').textContent = 'Checking…';
+    fetch('https://api.buttondown.com/v1/subscribers?page_size=1', { headers: { Authorization: 'Token ' + v } })
+      .then(r => { $('kMsg').textContent = r.ok ? 'Kept in this browser. It works.' : 'Kept, but Buttondown said no (' + r.status + '). Check the key.'; if (r.ok) letters(); })
+      .catch(() => { $('kMsg').textContent = 'Kept, but Buttondown did not answer.'; }); };
+  $('bdForget').onclick = () => { try { localStorage.removeItem('officeBdKey'); } catch (e) {} $('bdKey').value = ''; $('kMsg').textContent = 'Forgotten.'; };
+
+  // ---- the archive ----
+  let W = [], byId = {}, D = null;
+  const v = Math.floor(Date.now() / 600000);
+  const s = document.createElement('script'); s.src = 'data/site.js?o' + v;
+  s.onload = () => { W = (window.SEED_WORKS || []).filter(w => !w._broken); W.forEach(w => byId[w.id] = w);
+    const art = W.filter(w => !/^LIT-/.test(w.id)).length;
+    $('sBig').textContent = art.toLocaleString() + ' art · ' + (W.length - art).toLocaleString() + ' words';
+    $('fMsg').textContent = ''; draw(); };
+  s.onerror = () => { $('fMsg').textContent = 'The archive did not load. Reload the page.'; };
+  document.head.appendChild(s);
+  fetch('data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); }).catch(() => {});
+  const det = w => (D && D[w.id]) || {};
+  const isLit = w => /^LIT-/.test(w.id);
+  const img = w => { const u = w.imageUrl || ''; return /^https?:/.test(u) ? u : SITE + u.replace(/^\.?\//, ''); };
+  const page = w => det(w).slug ? SITE + 'w/' + det(w).slug + '.html' : SITE + '#w/' + w.id;
+  const norm = t => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  function show(list, why) {
+    $('results').innerHTML = list.slice(0, 40).map(w => `<div class="res" data-id="${w.id}" title="Add">${isLit(w)
+      ? `<div class="q">${esc(String(w.hook || '').slice(0, 140))}</div>` : `<img loading="lazy" src="${esc(img(w))}" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div></div>`).join('');
+    $('fMsg').textContent = list.length ? (why || '') + 'Click one to add it.' : 'Nothing found.';
+  }
+  $('results').onclick = e => { const r = e.target.closest('.res'); if (r) add(r.dataset.id); };
+  let tq = 0;
+  $('nFind').oninput = () => { clearTimeout(tq); tq = setTimeout(find, 250); };
+  function find() {
+    const q = $('nFind').value.trim(); if (!q) { $('results').innerHTML = ''; $('fMsg').textContent = ''; return; }
+    const m = /((?:VAULT|LIT)-\d+)/i.exec(q) || null;
+    if (m && byId[m[1].toUpperCase()]) { add(m[1].toUpperCase()); $('nFind').value = ''; return; }
+    const sl = /w\/([a-z0-9-]+)\.html/.exec(q);
+    if (sl && D) { const id = Object.keys(D).find(k => D[k].slug === sl[1]); if (id && byId[id]) { add(id); $('nFind').value = ''; return; } }
+    const words = norm(q).split(/\s+/).filter(Boolean);
+    const hits = W.filter(w => { const h = norm([w.title, w.artist, w.hook, w.aliases, w.movements, w.subjectShort, w.emotionShort, w.medium].join(' ')); return words.every(x => h.includes(x)); });
+    hits.sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
+    show(hits, hits.length + ' found. ');
+  }
+  const pick = arr => { let t = 0; const ws = arr.map(w => (t += Math.pow(0.3 + (w.taste || w.fame || 0) / 25, 2))); const r = Math.random() * t; return arr[ws.findIndex(x => x >= r)]; };
+  $('aPic').onclick = () => { const a = W.filter(w => !isLit(w) && (w.taste || 0) >= 45 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(a).id); };
+  $('aLine').onclick = () => { const a = W.filter(w => isLit(w) && (w.fame || 0) >= 40 && String(w.hook || '').length < 260 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(a).id); };
+  const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  $('aCol').onclick = () => { const c = rgb($('aHex').value);
+    const dist = w => { const p = (w.palette || [])[0]; if (!p) return 1e9; const x = rgb(p); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
+    show(W.filter(w => !isLit(w)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 40).map(x => x[1]), 'Closest to ' + $('aHex').value + '. '); };
+
+  // ---- the draft (kept in this browser) ----
+  const state = store.get('officeDraft', { subject: '', intro: '', outro: '', items: [] });
+  ['subject', 'intro', 'outro'].forEach(k => { const el = $('n' + k[0].toUpperCase() + k.slice(1)); el.value = state[k] || ''; el.oninput = () => { state[k] = el.value; save(); }; });
+  function save() { store.set('officeDraft', state); render(); }
+  function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
+  function draw() {
+    $('items').innerHTML = state.items.map((it, i) => { const w = byId[it.id]; if (!w) return '';
+      return `<div class="item" data-i="${i}">${isLit(w) ? '<span class="qq">“</span>' : `<img src="${esc(img(w))}" alt="">`}
+        <div class="tx">${esc(w.title)}<div>${esc(w.artist)}${w.dateLabel ? ' · ' + esc(w.dateLabel) : ''}</div></div>
+        ${!isLit(w) && det(w).note ? `<label><input type="checkbox" data-a="note"${it.note ? ' checked' : ''}>Note</label>` : ''}
+        <button data-a="up" aria-label="Move up">↑</button><button data-a="down" aria-label="Move down">↓</button><button data-a="x" aria-label="Remove">×</button></div>`; }).join('');
+    render();
+  }
+  $('items').onclick = e => { const b = e.target.closest('[data-a]'); if (!b) return; const i = +b.closest('.item').dataset.i, a = b.dataset.a, L = state.items;
+    if (a === 'note') L[i].note = b.checked; else if (a === 'x') L.splice(i, 1);
+    else { const j = a === 'up' ? i - 1 : i + 1; if (j >= 0 && j < L.length) [L[i], L[j]] = [L[j], L[i]]; }
+    draw(); save(); };
+  $('xClear').onclick = () => { if (!confirmClear()) return; state.subject = state.intro = state.outro = ''; state.items = []; ['nSubject', 'nIntro', 'nOutro'].forEach(i => $(i).value = ''); draw(); save(); };
+  let armed = 0; function confirmClear() { if (Date.now() - armed < 3000) return true; armed = Date.now(); $('xMsg').textContent = 'Click Start over again to clear the draft.'; return false; }
+
+  // ---- the email: tables and inline styles, so mail apps keep the look ----
+  const SERIF = "'Cormorant Garamond',Georgia,'Times New Roman',serif", SANS = "Helvetica,Arial,sans-serif";
+  const paras = t => String(t || '').trim().split(/\n\s*\n/).filter(Boolean).map(p => `<p style="margin:0 0 16px;font-family:${SANS};font-size:15px;line-height:1.65;color:#d8d5ce;">${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
+  function block(it) {
+    const w = byId[it.id]; if (!w) return '';
+    const cap = `font-family:${SANS};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9e9a92;`;
+    if (isLit(w)) {
+      const tr = det(w).translator ? ` · tr. ${esc(det(w).translator)}` : '';
+      return `<tr><td style="padding:34px 0 34px;border-top:1px solid #2a2927;">
+        <a href="${esc(page(w))}" style="text-decoration:none;color:#eceae4;"><div style="font-family:${SERIF};font-style:italic;font-size:26px;line-height:1.35;color:#eceae4;">${esc(w.hook).replace(/\n/g, '<br>')}</div></a>
+        <div style="${cap}margin-top:16px;">${esc(w.artist)}</div>
+        <div style="font-family:${SANS};font-size:13px;color:#75716a;margin-top:4px;">${esc(w.title)}${w.dateLabel ? ', ' + esc(w.dateLabel) : ''}${tr}</div></td></tr>`;
+    }
+    const d = det(w), note = it.note && d.note ? `<div style="font-family:${SANS};font-size:14px;line-height:1.6;color:#b9b5ad;margin-top:12px;">${esc(d.note)}</div>` : '';
+    return `<tr><td style="padding:34px 0 34px;border-top:1px solid #2a2927;">
+      <a href="${esc(page(w))}"><img src="${esc(img(w))}" width="560" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:560px;height:auto;border:0;"></a>
+      <div style="font-family:${SERIF};font-size:22px;line-height:1.25;color:#eceae4;margin-top:18px;"><a href="${esc(page(w))}" style="color:#eceae4;text-decoration:none;">${esc(w.title)}</a></div>
+      <div style="${cap}margin-top:8px;">${esc(w.artist)}${w.dateLabel ? ' · ' + esc(w.dateLabel) : ''}</div>
+      <div style="font-family:${SANS};font-size:13px;color:#75716a;margin-top:4px;">${esc([w.medium, w.museum].filter(Boolean).join(' · '))}</div>${note}</td></tr>`;
+  }
+  function emailHtml() {
+    return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0b0b0c;"><tr><td align="center" style="padding:36px 16px 40px;">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;">
+<tr><td style="padding:0 0 30px;text-align:center;"><a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:#eceae4;text-decoration:none;">THE ARTCHIVE</a></td></tr>
+${state.intro.trim() ? `<tr><td style="padding:0 0 18px;">${paras(state.intro)}</td></tr>` : ''}
+${state.items.map(block).join('\n')}
+${state.outro.trim() ? `<tr><td style="padding:26px 0 0;border-top:1px solid #2a2927;">${paras(state.outro)}</td></tr>` : ''}
+<tr><td style="padding:30px 0 0;border-top:1px solid #2a2927;font-family:${SANS};font-size:12px;line-height:1.6;color:#75716a;text-align:center;">An archive of art, works, and words.<br><a href="${SITE}" style="color:#9e9a92;">paulmartincurry.com/artchive</a></td></tr>
+</table></td></tr></table>`;
+  }
+  const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:#0b0b0c;">${emailHtml()}</body></html>`;
+  let tr = 0;
+  function render() { clearTimeout(tr); tr = setTimeout(() => { $('preview').srcdoc = fullDoc(); }, 120); }
+
+  $('xCopy').onclick = () => { const h = emailHtml();
+    const ok = () => $('xMsg').textContent = 'Copied. In Buttondown, paste it into a new email.';
+    try { navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([h], { type: 'text/plain' }) })]).then(ok, () => navigator.clipboard.writeText(h).then(ok)); }
+    catch (e) { navigator.clipboard.writeText(h).then(ok); } };
+  $('xDl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fullDoc()], { type: 'text/html' }));
+    a.download = (state.subject || 'artchive-letter').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '.html'; a.click(); };
+  $('xDraft').onclick = () => {
+    if (!key()) { $('xMsg').textContent = 'Put your Buttondown API key in This browser first (the steps are in BACK-OFFICE.md).'; return; }
+    if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return; }
+    $('xMsg').textContent = 'Sending the draft…';
+    fetch('https://api.buttondown.com/v1/emails', { method: 'POST', headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), status: 'draft' }) })
+      .then(r => r.json().then(j => [r.ok, j], () => [r.ok, {}]))
+      .then(([ok, j]) => { $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
+      .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy the email instead.'; });
+  };
+  render();
+})();
+</script>
+</body></html>
