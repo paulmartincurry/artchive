@@ -258,8 +258,16 @@ footer a{{margin-left:10px}}
         # the wall is up (split load, 30 Nov 2026). The wall keeps the first two palette colours.
         d = {k: r.pop(k) for k in DETAIL if k in r}
         # writing under a non-commercial licence: the open work says so where a poster could be sold (10 Dec 2026)
-        if re.search(r'non-?commercial|BY-NC', str(w.get('license') or ''), re.I):
+        if re.search(r'non-?commercial|BY-NC|not to be made part of commerce|Project Gutenberg under its licence', str(w.get('license') or ''), re.I):
             d['nc'] = 1
+        # Rights key for writing (rights pass, 10 Dec 2026): what a reader may do with the words, said plainly.
+        if w.get('itemType') == 'literature':
+            lic = str(w.get('license') or '')
+            if re.search(r'public domain in the United States', lic, re.I): d['wr'] = 'us'
+            elif w.get('audit') == 'quoted': d['wr'] = 'q'
+            elif d.get('nc'): d['wr'] = 'nc'
+            elif re.search(r'NoDerivatives|BY-ND', lic): d['wr'] = 'nd'
+            elif re.search(r'CC BY|Creative Commons Attribution', lic): d['wr'] = 'by'
         pal = r.get('palette')
         if isinstance(pal, list) and len(pal) > 2:
             d['palette'] = pal; r['palette'] = pal[:2]
