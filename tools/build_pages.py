@@ -257,6 +257,9 @@ footer a{{margin-left:10px}}
         # Fields only the open work, search or the colour names read go to data/detail.json, fetched right after
         # the wall is up (split load, 30 Nov 2026). The wall keeps the first two palette colours.
         d = {k: r.pop(k) for k in DETAIL if k in r}
+        # writing under a non-commercial licence: the open work says so where a poster could be sold (10 Dec 2026)
+        if re.search(r'non-?commercial|BY-NC', str(w.get('license') or ''), re.I):
+            d['nc'] = 1
         pal = r.get('palette')
         if isinstance(pal, list) and len(pal) > 2:
             d['palette'] = pal; r['palette'] = pal[:2]
