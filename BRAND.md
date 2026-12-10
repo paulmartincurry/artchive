@@ -66,6 +66,7 @@ Every icon is a line drawing on the same grid so they read as one set:
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
 | Pair | open work, footer | two frames side by side, a picture and lines of text |
+| Design tools | open work, footer, after Pair | three slider lines with knobs |
 
 Adding one: draw it on the same grid and stroke, give it a label and a tip, and add it to this table. If it needs a second colour or a fill to be understood, it's the wrong icon.
 
@@ -77,3 +78,5 @@ The diptych's Save & share card is the brand leaving the site, so it carries it 
 
 - The Saved bookmark is drawn with CSS borders, not an SVG; it matches well enough to leave alone.
 - `w/` pages set their titles in the system serif, not Cormorant (seen 27 Nov 2026).
+
+The design tools' exports follow the same rule (10 Dec 2026). The swatch card is the five colours as tall bands with hex and nearest pigment in Inter, the work's title in Cormorant, THE ARTCHIVE at the foot, Paper or Dark. The type poster has two layouts only: Flush (big upright Cormorant, ranged left) and Centred (Cormorant italic on the middle), Paper or Dark, credits in tracked caps under a hairline, the wordmark at the foot, no accent.

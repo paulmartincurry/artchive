@@ -4340,6 +4340,30 @@
       .pv-dip-cred > div { padding: 0 18px 8px; }
       .pv-dip-lock { top: 10px; left: 12px; }
     }
+    /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
+    #lbStudioBtn.pv-pair-ic { order: 9; margin: -4px -7px -4px -14px; }
+    #lbStudioBtn.pv-pair-ic svg { width: 19px; height: 19px; }
+    .pv-studio .pv-dx { animation: none; }
+    .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
+    .pv-st-tabs button { background: none; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; color: var(--text-muted); font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 10px 0; cursor: pointer; }
+    .pv-st-tabs button:hover { color: var(--text); }
+    .pv-st-tabs button.on { color: var(--text); border-bottom-color: var(--accent); }
+    .pv-st-title { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.15rem; line-height: 1.25; color: var(--text); }
+    .pv-st-title span { display: block; font: 0.74rem/1.4 Inter, sans-serif; color: var(--text-muted); margin-top: 3px; }
+    .pv-st-sw { display: flex; flex-direction: column; gap: 2px; }
+    .pv-st-sw button { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: center; background: none; border: 0; padding: 4px 0; color: var(--text); font: 0.8rem/1.2 Inter, sans-serif; text-align: left; cursor: pointer; }
+    .pv-st-sw i { width: 26px; height: 26px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+    .pv-st-sw b { font-weight: 500; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+    .pv-st-sw em { font-style: normal; font-size: 0.7rem; color: var(--text-muted); }
+    .pv-st-sw button:hover b { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--text-muted); }
+    .pv-st-g3 { grid-template-columns: 1fr 1fr 1fr !important; }
+    .pv-st-sl { display: grid; grid-template-columns: 78px 1fr 38px; gap: 8px; align-items: center; font-size: 0.72rem; color: var(--text-muted); }
+    .pv-st-sl input { width: 100%; accent-color: var(--text-muted); }
+    .pv-st-sl output { text-align: right; font-variant-numeric: tabular-nums; }
+    .pv-st-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .pv-st-row .pv-dx-quiet { background: none; border: 0; color: var(--text-muted); font: 500 0.66rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 6px 0; text-align: left; cursor: pointer; }
+    .pv-st-row .pv-dx-quiet:hover { color: var(--text); }
+    .pv-studio .pv-dx-side { max-height: 100%; overflow: auto; padding-right: 2px; }
   </style>
 </head>
 <body>
@@ -4877,7 +4901,7 @@
 
 
 
-  <script src="data/wall.js?v=10b20c7102"></script>
+  <script src="data/wall.js?v=72451435dd"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -11823,6 +11847,7 @@
     await setShade(hexes[0], hexes.length > 1 ? label : nearPigment(hexes[0]), hexes);
   }
   window.pvPalette = usePalette;
+  window.pvNearPigment = nearPigment; window.pvPaletteOf = paletteOf;   // for the design tools (10 Dec 2026)
   async function usePicture(file) {
     if (!file || !/^image\//.test(file.type)) return;
     try { const hx = await paletteOf(file); await usePalette(hx, 'Your picture'); } catch (e) { /* unreadable picture: leave the wall as it is */ }
@@ -14148,6 +14173,367 @@
     } catch (e) {}
     return o.apply(this, arguments);
   };
+})();
+</script>
+<script id="studioScript">
+// Design tools (Paul, 10 Dec 2026): one quiet home, opened from the sliders icon beside Pair in the open work.
+// Art: Palette (five colours as hex, a swatch card, .ase and .css) and Filters (black and white, duotone, screen print,
+// halftone, with saturation and contrast). Writing: Poster (the pull quote set big, A3 or 18 x 24, two strict layouts,
+// a print-ready PDF at trim size). Everything is drawn in the browser; nothing is stored.
+(function studio() {
+  const lb = document.getElementById('lightbox'), shareBtn = document.getElementById('lbShareBtn');
+  if (!lb || !shareBtn) return;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const isLit = (w) => w && w.itemType === 'literature';
+  const yearOf = (w) => { const d = String(w.dateLabel || w.date || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').replace(/^By\b/, 'by').trim(); };
+  // file names stay plain ASCII: some browsers drop a name with accents or dashes and save it as "download"
+  const clean = (s) => String(s || '').replace(/\u00d7/g, 'x').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const fname = (w, tag, ext) => (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 90) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;
+  const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  const LOOK = { dark: { bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.56)', rule: 'rgba(236,234,228,.28)' },
+                 paper: { bg: '#f1ece3', fg: '#161514', mute: 'rgba(22,21,20,.56)', rule: 'rgba(22,21,20,.3)' } };
+  const PAPER = [241, 236, 227], INK = [22, 21, 20];
+  const S = (() => { try { return Object.assign({ tab: 'palette', look: 'paper', filter: 'bw', sat: 100, con: 100, size: 'a3', lay: 'flush', plook: 'paper' }, JSON.parse(localStorage.getItem('pvStudio') || '{}')); } catch (e) { return { tab: 'palette', look: 'paper', filter: 'bw', sat: 100, con: 100, size: 'a3', lay: 'flush', plook: 'paper' }; } })();
+  const keep = () => { try { const { tab, look, filter, size, lay, plook } = S; localStorage.setItem('pvStudio', JSON.stringify({ tab, look, filter, size, lay, plook })); } catch (e) {} };
+  let W = null, pal = [], pic = null, picErr = false, tok = 0;
+
+  // ---- shared bits ----
+  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
+  function getPic(w) {
+    let big = null; try { big = window.pvBigSrc ? window.pvBigSrc(w, 1) : null; } catch (e) {}
+    if (big && !/(\/1920px-|\/2400,\/|\/jpg\/2000\/)/.test(big)) big = null;
+    const timed = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error('slow')), ms))]);
+    return big ? timed(loadImg(big), 7000).catch(() => loadImg(w.imageUrl)) : loadImg(w.imageUrl);
+  }
+  function readable(img) { try { const c = document.createElement('canvas'); c.width = c.height = 2; const x = c.getContext('2d'); x.drawImage(img, 0, 0, 2, 2); x.getImageData(0, 0, 1, 1); return true; } catch (e) { return false; } }
+  function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
+  const toBlob = (c, type, q) => new Promise(r => c.toBlob(r, type, q));
+  function flash(b, t) { const o = b.dataset.o || b.textContent; b.dataset.o = o; b.textContent = t; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = o; }, 1400); }
+  async function copyText(t, b) { try { await navigator.clipboard.writeText(t); if (b) flash(b, 'Copied'); } catch (e) { if (b) flash(b, 'Copy blocked'); } }
+  async function copyCanvas(c, b) {
+    try { const blob = await toBlob(c, 'image/png'); await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); flash(b, 'Copied'); }
+    catch (e) { flash(b, 'Copy not allowed here'); }
+  }
+  function wrap(x, text, maxW) {
+    const out = []; String(text).split(/\n/).forEach(par => { const ws = par.split(/\s+/).filter(Boolean); let line = ''; if (!ws.length) { out.push(''); return; }
+      ws.forEach(wd => { const t = line ? line + ' ' + wd : wd; if (x.measureText(t).width > maxW && line) { out.push(line); line = wd; } else line = t; }); out.push(line); });
+    return out;
+  }
+  function tracked(x, t, X0, y, tr, align) {
+    const w = [...t].reduce((s, ch) => s + x.measureText(ch).width + tr, -tr); let cx = align === 'right' ? X0 - w : align === 'center' ? X0 - w / 2 : X0;
+    [...t].forEach(ch => { x.fillText(ch, cx, y); cx += x.measureText(ch).width + tr; }); return w;
+  }
+  function ellipsize(x, t, maxW) { if (x.measureText(t).width <= maxW) return t; while (t.length > 4 && x.measureText(t + '…').width > maxW) t = t.slice(0, -1); return t.trim() + '…'; }
+  const rgb = (h) => { const n = parseInt(String(h).replace('#', ''), 16); return [n >> 16, n >> 8 & 255, n & 255]; };
+  const hexOf = (c) => '#' + c.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('').toUpperCase();
+  const lum = (c) => (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255;
+  const chroma = (c) => Math.max(...c) - Math.min(...c);
+  const near = (h) => { try { const n = window.pvNearPigment ? window.pvNearPigment(h, 0.06) : h; return n === h ? '' : n; } catch (e) { return ''; } };
+  async function fonts() { try { await Promise.all([document.fonts.load('italic 400 60px "Cormorant Garamond"'), document.fonts.load('500 60px "Cormorant Garamond"'), document.fonts.load('italic 500 40px "Cormorant Garamond"'), document.fonts.load('400 24px Inter'), document.fonts.load('500 24px Inter')]); } catch (e) {} }
+  const credit = (w) => w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use.';
+
+  // ---- the panel ----
+  const el = document.createElement('div'); el.className = 'pv-dip pv-studio'; el.hidden = true;
+  el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Design tools');
+  el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas></canvas><div class="pv-dx-msg"></div></div>
+    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"></div><div class="pv-st-body"></div></div></div></div>
+    <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
+  document.body.appendChild(el);
+  const pvc = el.querySelector('canvas'), msg = el.querySelector('.pv-dx-msg'), body = el.querySelector('.pv-st-body'), tabs = el.querySelector('.pv-st-tabs'), dx = el.querySelector('.pv-dx');
+  const setAr = (a) => el.querySelector('.pv-dx-pv').style.setProperty('--ar', a);
+  const busy = (on) => dx.classList.toggle('pv-busy', !!on);
+
+  // the work's five colours: the measured palette from data/detail.json, else read from the picture
+  async function getPalette(w) {
+    const norm = (a) => (a || []).map(h => String(h).toUpperCase()).filter(h => /^#[0-9A-F]{6}$/.test(h));
+    if (!w.slug) await new Promise(r => { const t = setTimeout(r, 6000); window.addEventListener('artchive:detail', () => { clearTimeout(t); r(); }, { once: true }); });
+    let p = norm(w.palette);
+    if (p.length < 3 && window.pvPaletteOf) { try { const i = await getPic(w); if (readable(i)) p = norm(await window.pvPaletteOf(i)); } catch (e) {} }
+    return p.slice(0, 5);
+  }
+
+  function open(w) {
+    W = w; pal = []; pic = null; picErr = false; const t = ++tok;
+    el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
+    const lit = isLit(w);
+    tabs.innerHTML = lit ? '<button type="button" class="on" data-tab="poster">Poster</button>'
+      : '<button type="button" data-tab="palette">Palette</button><button type="button" data-tab="filters">Filters</button>';
+    if (lit) S.tab = 'poster'; else if (S.tab === 'poster') S.tab = 'palette';
+    el.hidden = false; document.documentElement.style.overflow = 'hidden';
+    if (!lit) {
+      getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); if (S.tab === 'filters') drawTab(); }, () => { if (t !== tok) return; picErr = true; if (S.tab === 'filters') drawTab(); });
+      getPalette(w).then(p => { if (t !== tok) return; pal = p; drawTab(); });
+    }
+    drawTab();
+  }
+  function close() { el.hidden = true; tok++; document.documentElement.style.overflow = ''; W = null; }
+
+  function drawTab() {
+    if (!W) return;
+    tabs.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === S.tab));
+    msg.textContent = '';
+    if (S.tab === 'palette') palettePanel(); else if (S.tab === 'filters') filterPanel(); else posterPanel();
+  }
+
+  // ================= Palette =================
+  function palettePanel() {
+    const sw = pal.length ? pal.map(h => `<button type="button" data-hex="${h}" data-tip="Copy ${h}"><i style="background:${h}"></i><b>${h}</b><em>${esc(near(h).replace(/^Near /, ''))}</em></button>`).join('') : '<div class="pv-dx-note">Reading the colours…</div>';
+    body.innerHTML = `<div class="pv-dx-h">Colours</div><div class="pv-st-sw">${sw}</div>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="hexall">Copy all hex</button><button type="button" class="pv-dx-quiet" data-a="find">Find works in these colours</button></div>
+      <div class="pv-dx-h">Card</div><div class="pv-dx-g">${['paper', 'dark'].map(k => `<button type="button" data-look="${k}" class="${S.look === k ? 'on' : ''}">${k === 'paper' ? 'Paper' : 'Dark'}</button>`).join('')}</div>
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="card">Download swatch card</button>
+      <button type="button" data-a="ase">Download .ase</button><button type="button" data-a="css">Download .css</button></div>
+      <div class="pv-dx-note">The .ase file opens as a swatch group in Illustrator, Photoshop and InDesign.</div>`;
+    body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !pal.length; });
+    renderCard(true).then(c => { if (c) paintPreview(c); });
+  }
+  function paintPreview(c) { pvc.width = c.width; pvc.height = c.height; pvc.getContext('2d').drawImage(c, 0, 0); setAr(c.width / c.height); }
+  // a 4:5 card: the picture above, the five colours as bands, hex and pigment under each, then the label
+  async function renderCard(preview) {
+    const w = W, t = tok, K = LOOK[S.look], CW = 1600, CH = 2000; await fonts();
+    let img = null; try { img = pic || await getPic(w); if (!readable(img)) img = null; } catch (e) { img = null; }
+    if (t !== tok || W !== w) return null;
+    const c = document.createElement('canvas'); c.width = CW; c.height = CH; const x = c.getContext('2d');
+    x.fillStyle = K.bg; x.fillRect(0, 0, CW, CH);
+    const m = 110, bandTop = img ? 1080 : 300, bandH = img ? 400 : 900;
+    if (img) { const bw = CW - 2 * m, bh = bandTop - m - 60, s = Math.min(bw / img.naturalWidth, bh / img.naturalHeight), dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+      x.drawImage(img, (CW - dw) / 2, m + (bh - dh) / 2, dw, dh); }
+    else { x.fillStyle = K.fg; x.font = 'italic 400 76px "Cormorant Garamond", Georgia, serif'; wrap(x, w.title, CW - 2 * m).slice(0, 2).forEach((ln, i) => x.fillText(ln, m, m + 70 + i * 86)); }
+    const cols = pal.length ? pal : ['#777777'], gw = (CW - 2 * m) / cols.length;
+    cols.forEach((h, i) => {
+      x.fillStyle = h; x.fillRect(m + i * gw, bandTop, gw + 0.5, bandH);
+      x.fillStyle = K.fg; x.font = '500 30px Inter, sans-serif'; x.fillText(h, m + i * gw + 4, bandTop + bandH + 56);
+      x.fillStyle = K.mute; x.font = '400 22px Inter, sans-serif'; x.fillText(ellipsize(x, near(h).replace(/^Near /, '').toLowerCase(), gw - 16), m + i * gw + 4, bandTop + bandH + 92);
+    });
+    const y0 = CH - m - 96; x.fillStyle = K.rule; x.fillRect(m, y0 - 40, CW - 2 * m, 1.5);
+    x.fillStyle = K.fg; x.font = 'italic 400 44px "Cormorant Garamond", Georgia, serif'; x.fillText(ellipsize(x, w.title, CW - 2 * m - 340), m, y0 + 10);
+    x.fillStyle = K.mute; x.font = '400 24px Inter, sans-serif'; x.fillText(ellipsize(x, [w.artist, yearOf(w), w.museum].filter(Boolean).join(' · '), CW - 2 * m - 340), m, y0 + 56);
+    x.font = '500 22px Inter, sans-serif'; tracked(x, 'THE ARTCHIVE', CW - m, y0 + 56, 22 * 0.22, 'right');
+    return c;
+  }
+  // Adobe Swatch Exchange: one group named for the work, the colours named by hex and pigment
+  function ase(name, hexes) {
+    const parts = []; const u16 = (v) => { const b = new DataView(new ArrayBuffer(2)); b.setUint16(0, v); parts.push(b.buffer); };
+    const u32 = (v) => { const b = new DataView(new ArrayBuffer(4)); b.setUint32(0, v); parts.push(b.buffer); };
+    const f32 = (v) => { const b = new DataView(new ArrayBuffer(4)); b.setFloat32(0, v); parts.push(b.buffer); };
+    const str = (s) => { s = String(s).slice(0, 120); u16(s.length + 1); for (const ch of s) u16(ch.charCodeAt(0) & 0xffff); u16(0); };
+    const nameLen = (s) => 2 + (Math.min(String(s).length, 120) + 1) * 2;
+    parts.push(new TextEncoder().encode('ASEF').buffer); u16(1); u16(0); u32(hexes.length + 2);
+    u16(0xC001); u32(nameLen(name)); str(name);
+    hexes.forEach(h => { const nm = h + (near(h) ? ' ' + near(h).replace(/^Near /, '') : ''), c = rgb(h);
+      u16(0x0001); u32(nameLen(nm) + 4 + 12 + 2); str(nm); parts.push(new TextEncoder().encode('RGB ').buffer); c.forEach(v => f32(v / 255)); u16(2); });
+    u16(0xC002); u32(0);
+    return new Blob(parts, { type: 'application/octet-stream' });
+  }
+  function css(w, hexes) {
+    const slug = (String(w.title).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24).replace(/-$/, '')) || 'palette';
+    return `/* ${String(w.title).replace(/\*\//g, '')}${w.artist ? ' — ' + w.artist : ''}${yearOf(w) ? ', ' + yearOf(w) : ''}\n   Colours measured from the picture · The Artchive */\n:root {\n` +
+      hexes.map((h, i) => `  --${slug}-${i + 1}: ${h};${near(h) ? ' /* ' + near(h).toLowerCase() + ' */' : ''}`).join('\n') + '\n}\n';
+  }
+
+  // ================= Filters =================
+  const FILTERS = [['orig', 'Original'], ['bw', 'Black & white'], ['duo', 'Duotone'], ['screen', 'Screen print'], ['half', 'Halftone']];
+  function filterPanel() {
+    body.innerHTML = `<div class="pv-dx-h">Filter</div><div class="pv-dx-g">${FILTERS.map(([k, n]) => `<button type="button" data-f="${k}" class="${S.filter === k ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <div class="pv-dx-h">Adjust</div>
+      <label class="pv-st-sl">Saturation<input type="range" min="0" max="200" step="1" value="${S.sat}" data-s="sat"><output>${S.sat}%</output></label>
+      <label class="pv-st-sl">Contrast<input type="range" min="50" max="150" step="1" value="${S.con}" data-s="con"><output>${S.con}%</output></label>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="reset">Reset</button></div>
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="fimg">Download image</button><button type="button" data-a="fcopy">Copy image</button></div>
+      <div class="pv-dx-note">${esc(credit(W))} Screen print and duotone use the picture's own colours.</div>`;
+    const ok = pic && !picErr;
+    body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !ok; });
+    if (picErr) { msg.textContent = "This museum's server won't let the picture be redrawn here. The picture itself is still free to download from its page."; pvc.width = 10; pvc.height = 10; return; }
+    if (!pic) { msg.textContent = 'Loading the picture…'; return; }
+    schedule();
+  }
+  let fT = 0, src = null, srcFor = null;
+  function schedule() { cancelAnimationFrame(fT); fT = requestAnimationFrame(() => { if (S.tab !== 'filters' || !pic || picErr) return; const c = renderFilter(touch ? 900 : 1200); if (c) paintPreview(c); }); }
+  function base(maxSide) {
+    const s = Math.min(1, maxSide / Math.max(pic.naturalWidth, pic.naturalHeight)), w = Math.max(1, Math.round(pic.naturalWidth * s)), h = Math.max(1, Math.round(pic.naturalHeight * s));
+    const key = W.id + ':' + w; if (srcFor === key && maxSide <= 1200) return src;
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d', { willReadFrequently: true });
+    x.drawImage(pic, 0, 0, w, h); const d = x.getImageData(0, 0, w, h);
+    if (maxSide <= 1200) { src = d; srcFor = key; } return d;
+  }
+  // inks for duotone and screen print, from the palette: darkest, most saturated, lightest
+  function inks() {
+    const p = (pal.length ? pal : ['#2B2B2B', '#8A5A3C', '#D9CBB3']).map(rgb);
+    const byL = p.slice().sort((a, b) => lum(a) - lum(b)), vivid = p.slice().sort((a, b) => chroma(b) - chroma(a))[0];
+    return { p, dark: byL[0], vivid, light: byL[byL.length - 1] };
+  }
+  function renderFilter(maxSide) {
+    const d0 = base(maxSide), w = d0.width, h = d0.height, a = new Uint8ClampedArray(d0.data);
+    const sat = S.sat / 100, con = S.con / 100;
+    for (let i = 0; i < a.length; i += 4) {   // saturation and contrast first, by hand (ctx.filter is missing in Safari)
+      let r = a[i], g = a[i + 1], b = a[i + 2]; const L = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+      r = L + (r - L) * sat; g = L + (g - L) * sat; b = L + (b - L) * sat;
+      a[i] = (r - 128) * con + 128; a[i + 1] = (g - 128) * con + 128; a[i + 2] = (b - 128) * con + 128;
+    }
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+    const out = new ImageData(a, w, h), f = S.filter, I = inks();
+    if (f === 'bw') { for (let i = 0; i < a.length; i += 4) { const L = 0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2]; a[i] = a[i + 1] = a[i + 2] = L; } x.putImageData(out, 0, 0); }
+    else if (f === 'duo') {
+      const s0 = I.vivid.map(v => v * 0.28), s1 = I.vivid, s2 = PAPER;
+      for (let i = 0; i < a.length; i += 4) { const t = (0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2]) / 255;
+        const [A, B, k] = t < 0.55 ? [s0, s1, t / 0.55] : [s1, s2, (t - 0.55) / 0.45];
+        a[i] = A[0] + (B[0] - A[0]) * k; a[i + 1] = A[1] + (B[1] - A[1]) * k; a[i + 2] = A[2] + (B[2] - A[2]) * k; }
+      x.putImageData(out, 0, 0);
+    } else if (f === 'screen') {
+      // flat inks on paper: soften, map each pixel to the nearest ink, print the darkest a hair off register, add grain
+      const tmp = document.createElement('canvas'), hw = Math.max(1, Math.round(w / 3)), hh = Math.max(1, Math.round(h / 3)); tmp.width = hw; tmp.height = hh;
+      const c2 = document.createElement('canvas'); c2.width = w; c2.height = h; c2.getContext('2d').putImageData(out, 0, 0);
+      const tx = tmp.getContext('2d'); tx.imageSmoothingQuality = 'high'; tx.drawImage(c2, 0, 0, hw, hh);
+      const sx = c2.getContext('2d', { willReadFrequently: true }); sx.clearRect(0, 0, w, h); sx.imageSmoothingQuality = 'high'; sx.drawImage(tmp, 0, 0, w, h);
+      const s = sx.getImageData(0, 0, w, h).data;
+      const set = [PAPER].concat(I.p.filter(c => lum(c) < 0.88)).slice(0, 5), dk = set.reduce((m, c, k) => lum(c) < lum(set[m]) ? k : m, 0);
+      const idx = new Uint8Array(w * h), alt = new Uint8Array(w * h);
+      for (let p = 0, i = 0; p < idx.length; p++, i += 4) { let b1 = 0, b2 = 0, d1 = 1e9, d2 = 1e9;
+        set.forEach((c, k) => { const d = (s[i] - c[0]) ** 2 * 0.3 + (s[i + 1] - c[1]) ** 2 * 0.59 + (s[i + 2] - c[2]) ** 2 * 0.11; if (d < d1) { d2 = d1; b2 = b1; d1 = d; b1 = k; } else if (d < d2) { d2 = d; b2 = k; } });
+        idx[p] = b1; alt[p] = b1 === dk ? b2 : b1; }
+      const off = Math.max(1, Math.round(Math.max(w, h) * 0.0025));
+      let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      for (let y = 0; y < h; y++) for (let xx = 0; xx < w; xx++) { const p = y * w + xx, i = p * 4, q = Math.max(0, y - off) * w + Math.max(0, xx - off);
+        const k = idx[q] === dk ? dk : alt[p], col = set[k], n = (rnd() - 0.5) * 14;
+        a[i] = col[0] + n; a[i + 1] = col[1] + n; a[i + 2] = col[2] + n; a[i + 3] = 255; }
+      x.putImageData(out, 0, 0);
+    } else if (f === 'half') {
+      // round dots of the darkest ink on paper, on a 45-degree screen; dot area follows darkness
+      x.fillStyle = 'rgb(' + PAPER.join(',') + ')'; x.fillRect(0, 0, w, h);
+      const ink = lum(I.dark) < 0.3 ? I.dark : INK, cell = Math.max(4, Math.max(w, h) / 130), ang = Math.PI / 4, ca = Math.cos(ang), sa = Math.sin(ang), R = Math.hypot(w, h);
+      x.fillStyle = 'rgb(' + ink.join(',') + ')'; x.beginPath();
+      for (let v = -R; v < R; v += cell) for (let u = -R; u < R; u += cell) {
+        const px = w / 2 + u * ca - v * sa, py = h / 2 + u * sa + v * ca; if (px < -cell || py < -cell || px > w + cell || py > h + cell) continue;
+        const qx = Math.min(w - 1, Math.max(0, px | 0)), qy = Math.min(h - 1, Math.max(0, py | 0)), i = (qy * w + qx) * 4;
+        const dkn = 1 - (0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2]) / 255; const r = cell * 0.72 * Math.sqrt(Math.max(0, Math.min(1, dkn)));
+        if (r > 0.35) { x.moveTo(px + r, py); x.arc(px, py, r, 0, Math.PI * 2); }
+      }
+      x.fill();
+    } else x.putImageData(out, 0, 0);
+    return c;
+  }
+
+  // ================= Poster =================
+  const SIZES = { a3: { n: 'A3', sub: '297 × 420 mm', wIn: 297 / 25.4, hIn: 420 / 25.4 }, p1824: { n: '18 × 24', sub: 'inches', wIn: 18, hIn: 24 } };
+  const LAYS = { flush: ['Flush', 'Big, left, upright'], centre: ['Centred', 'Italic, on the middle'] };
+  function ncNote(w) {
+    if (w.nc) return 'This line is free for non-commercial use only. Print it for your own wall; don’t sell it.';
+    if (w.audit === 'quoted') return 'This line is quoted from a book still in copyright. Print it for your own wall; don’t sell it.';
+    return '';
+  }
+  function posterPanel() {
+    const grp = (k, obj, cur) => Object.keys(obj).map(id => { const o = obj[id], n = Array.isArray(o) ? o[0] : o.n, sub = Array.isArray(o) ? o[1] : o.sub;
+      return `<button type="button" data-${k}="${id}" class="${cur === id ? 'on' : ''}">${n}<span>${esc(sub)}</span></button>`; }).join('');
+    const nc = ncNote(W);
+    body.innerHTML = `<div class="pv-dx-h">Size</div><div class="pv-dx-g">${grp('size', SIZES, S.size)}</div>
+      <div class="pv-dx-h">Layout</div><div class="pv-dx-g">${grp('lay', LAYS, S.lay)}</div>
+      <div class="pv-dx-h">Look</div><div class="pv-dx-g">${grp('plook', { paper: ['Paper', 'Black on cream'], dark: ['Dark', 'Light on black'] }, S.plook)}</div>
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="pdf">Download print PDF</button><button type="button" data-a="pjpg">Download JPEG</button></div>
+      <div class="pv-dx-note">${esc(dpiNote())}${nc ? '<br><br>' + esc(nc) : ''}</div>`;
+    const F = SIZES[S.size], pw = touch ? 900 : 1200; setAr(F.wIn / F.hIn);
+    fonts().then(() => { if (S.tab !== 'poster' || !W) return; const c = document.createElement('canvas'); c.width = pw; c.height = Math.round(pw * F.hIn / F.wIn); drawPoster(c.getContext('2d'), c.width, c.height); paintPreview(c); });
+  }
+  function dpiOf() { const F = SIZES[S.size], max = touch ? 16e6 : 40e6; return Math.min(300, Math.floor(Math.sqrt(max / (F.wIn * F.hIn)))); }
+  function dpiNote() { const F = SIZES[S.size], d = dpiOf(); return `Trim size ${F.n === 'A3' ? '297 × 420 mm' : '18 × 24 in'}, no bleed, ${d} dpi (${Math.round(F.wIn * d)} × ${Math.round(F.hIn * d)} px).`; }
+  function drawPoster(x, PW, PH) {
+    const w = W, K = LOOK[S.plook], text = String(w.hook || w.quote || '').trim(), m = PW * 0.085, centre = S.lay === 'centre';
+    x.fillStyle = K.bg; x.fillRect(0, 0, PW, PH); x.textBaseline = 'alphabetic';
+    const face = centre ? (px) => `italic 400 ${px}px "Cormorant Garamond", Georgia, serif` : (px) => `500 ${px}px "Cormorant Garamond", Georgia, serif`;
+    const lead = centre ? 1.22 : 1.06, boxW = centre ? PW * 0.74 : PW - 2 * m, boxH = centre ? PH * 0.52 : PH * 0.66;
+    let fit = null;
+    for (let px = PW * (centre ? 0.1 : 0.15); px >= PW * 0.028; px *= 0.96) { x.font = face(px); const lines = wrap(x, text, boxW); if (lines.length * px * lead <= boxH && Math.max(...lines.map(t => x.measureText(t).width)) <= boxW) { fit = { px, lines }; break; } }
+    if (!fit) { const px = PW * 0.028; x.font = face(px); fit = { px, lines: wrap(x, text, boxW) }; }
+    x.font = face(fit.px); x.fillStyle = K.fg;
+    const by = (w.artist || '').toUpperCase(), tl = [w.title, yearOf(w)].filter(Boolean).join(', '), tr = w.translator ? 'Translated by ' + w.translator : '';
+    const fA = PW * 0.017, fT = PW * 0.024, fS = PW * 0.0125;
+    if (!centre) {
+      fit.lines.forEach((ln, i) => x.fillText(ln, m - fit.px * 0.03, m + fit.px * 0.82 + i * fit.px * lead));
+      const yb = PH - m; let y = yb;
+      x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`;
+      tracked(x, 'THE ARTCHIVE', PW - m, yb, fS * 0.24, 'right');
+      if (tr) { x.fillText(ellipsize(x, tr, PW * 0.6), m, y); y -= fS * 2.1; }
+      x.fillStyle = K.fg; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.62), m, y); y -= fT * 1.35;
+      x.font = `500 ${fA}px Inter, sans-serif`; tracked(x, by, m, y, fA * 0.18); y -= fA * 2.2;
+      x.fillStyle = K.rule; x.fillRect(m, y, PW - 2 * m, Math.max(1, PW * 0.0009));
+    } else {
+      const qh = fit.lines.length * fit.px * lead, top = PH * 0.45 - qh / 2;
+      x.textAlign = 'center'; fit.lines.forEach((ln, i) => x.fillText(ln, PW / 2, top + fit.px * 0.82 + i * fit.px * lead));
+      let y = top + qh + fit.px * 0.55; x.fillStyle = K.rule; x.fillRect(PW / 2 - PW * 0.03, y, PW * 0.06, Math.max(1, PW * 0.0009)); y += fA * 3;
+      x.fillStyle = K.fg; x.font = `500 ${fA}px Inter, sans-serif`; x.textAlign = 'left'; tracked(x, by, PW / 2, y, fA * 0.18, 'center'); y += fT * 1.45;
+      x.textAlign = 'center'; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.7), PW / 2, y);
+      if (tr) { y += fS * 2.2; x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`; x.fillText(ellipsize(x, tr, PW * 0.7), PW / 2, y); }
+      x.textAlign = 'left'; x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`; tracked(x, 'THE ARTCHIVE', PW / 2, PH - m, fS * 0.24, 'center');
+    }
+    x.textAlign = 'left';
+  }
+  async function posterCanvas() {
+    await fonts(); const F = SIZES[S.size], d = dpiOf(), c = document.createElement('canvas');
+    c.width = Math.round(F.wIn * d); c.height = Math.round(F.hIn * d); drawPoster(c.getContext('2d'), c.width, c.height); return c;
+  }
+  // a one-page PDF at trim size holding the JPEG (DCT) at full resolution
+  async function pdfOf(jpeg, pw, ph, iw, ih, title) {
+    const enc = new TextEncoder(), chunks = [], offs = []; let len = 0;
+    const put = (b) => { const u = typeof b === 'string' ? enc.encode(b) : b; chunks.push(u); len += u.length; };
+    const obj = (n, s) => { offs[n] = len; put(`${n} 0 obj\n${s}\nendobj\n`); };
+    const asc = (s) => String(s).normalize('NFKD').replace(/[^\x20-\x7e]/g, '').replace(/[()\\]/g, '');
+    put('%PDF-1.4\n'); put(new Uint8Array([37, 226, 227, 207, 211, 10]));
+    obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+    obj(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pw.toFixed(2)} ${ph.toFixed(2)}] /TrimBox [0 0 ${pw.toFixed(2)} ${ph.toFixed(2)}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`);
+    offs[4] = len; put(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${iw} /Height ${ih} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`); put(jpeg); put('\nendstream\nendobj\n');
+    const cs = `q ${pw.toFixed(2)} 0 0 ${ph.toFixed(2)} 0 0 cm /Im0 Do Q`; obj(5, `<< /Length ${cs.length} >>\nstream\n${cs}\nendstream`);
+    obj(6, `<< /Title (${asc(title)}) /Producer (The Artchive) >>`);
+    const xref = len; put(`xref\n0 7\n0000000000 65535 f \n` + offs.slice(1).map(o => String(o).padStart(10, '0') + ' 00000 n \n').join(''));
+    put(`trailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+    return new Blob(chunks, { type: 'application/pdf' });
+  }
+
+  // ---- events ----
+  el.addEventListener('click', async (e) => {
+    if (e.target.closest('.pv-dip-x')) { close(); return; }
+    const tb = e.target.closest('[data-tab]'); if (tb) { S.tab = tb.dataset.tab; keep(); drawTab(); return; }
+    const hx = e.target.closest('[data-hex]'); if (hx) { copyText(hx.dataset.hex, hx.querySelector('b')); return; }
+    const lk = e.target.closest('[data-look]'); if (lk) { S.look = lk.dataset.look; keep(); palettePanel(); return; }
+    const fb = e.target.closest('[data-f]'); if (fb) { S.filter = fb.dataset.f; keep(); body.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b === fb)); schedule(); return; }
+    for (const k of ['size', 'lay', 'plook']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); posterPanel(); return; } }
+    const ac = e.target.closest('[data-a]'); if (!ac || ac.disabled || !W) return;
+    const w = W, a = ac.dataset.a;
+    try {
+      if (a === 'hexall') copyText(pal.join(' '), ac);
+      else if (a === 'find') { const p = pal.slice(), t = w.title; close(); if (typeof closeLightbox === 'function') closeLightbox(); if (window.pvPalette && p.length) window.pvPalette(p, 'From ' + t); }
+      else if (a === 'card') { busy(1); const c = await renderCard(); busy(0); if (c) download(await toBlob(c, 'image/png'), fname(w, 'palette', 'png')); }
+      else if (a === 'ase') download(ase([w.title, w.artist].filter(Boolean).join(' — ').slice(0, 100), pal), fname(w, 'palette', 'ase'));
+      else if (a === 'css') download(new Blob([css(w, pal)], { type: 'text/css' }), fname(w, 'palette', 'css'));
+      else if (a === 'reset') { S.sat = 100; S.con = 100; S.filter = 'orig'; keep(); filterPanel(); }
+      else if (a === 'fimg' || a === 'fcopy') { busy(1); await new Promise(r => setTimeout(r, 30)); const c = renderFilter(touch ? 1800 : 2400); busy(0);
+        const tag = (FILTERS.find(f => f[0] === S.filter) || [0, ''])[1].toLowerCase();
+        if (a === 'fimg') download(await toBlob(c, 'image/jpeg', 0.92), fname(w, tag, 'jpg')); else copyCanvas(c, ac); }
+      else if (a === 'pdf' || a === 'pjpg') { busy(1); flash(ac, 'Setting the type…'); await new Promise(r => setTimeout(r, 30));
+        const c = await posterCanvas(), blob = await toBlob(c, 'image/jpeg', 0.94), F = SIZES[S.size], tag = F.n.replace(/\s/g, '') + ' poster';
+        if (a === 'pjpg') download(blob, fname(w, tag, 'jpg'));
+        else download(await pdfOf(new Uint8Array(await blob.arrayBuffer()), F.wIn * 72, F.hIn * 72, c.width, c.height, w.title + (w.artist ? ' - ' + w.artist : '')), fname(w, tag, 'pdf'));
+        busy(0); flash(ac, 'Saved'); }
+    } catch (er) { busy(0); msg.textContent = 'That didn’t work in this browser.'; }
+  });
+  el.addEventListener('input', (e) => { const r = e.target.closest('[data-s]'); if (!r) return; S[r.dataset.s] = +r.value; r.nextElementSibling.textContent = r.value + '%'; schedule(); });
+  document.addEventListener('keydown', (e) => {
+    if (el.hidden) return;
+    if (e.target.closest && e.target.closest('input')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); } return; }
+    if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); }
+    else if (['ArrowLeft', 'ArrowRight', ' ', 'j', 'k', 's', 'd', '/', '?'].includes(e.key)) e.stopImmediatePropagation();
+  }, true);
+
+  // ---- the entry point: a sliders icon beside Pair in the open work ----
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'quiet-link pv-pair-ic'; b.id = 'lbStudioBtn';
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg>';
+  const pair = document.getElementById('lbPairBtn'); (pair || shareBtn).parentNode.insertBefore(b, pair ? pair.nextSibling : shareBtn);
+  const cur = () => (lb.classList.contains('open') ? state.currentList[state.activeWorkIndex] : null);
+  function sync() { const w = cur(); if (!w || w.isDetail) { b.style.display = 'none'; return; } b.style.display = '';
+    b.setAttribute('aria-label', 'Design tools'); b.dataset.tip = 'Design tools'; b.dataset.tip2 = isLit(w) ? 'Set this line as a poster' : 'Palette and filters'; }
+  b.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) open(w); });
+  if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
+  if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
+  window.pvStudio = { open, close, state: S, renderCard, renderFilter, posterCanvas, pdfOf, ase, css, get palette() { return pal; } };
 })();
 </script>
 </body>
