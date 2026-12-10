@@ -126,6 +126,8 @@ html.locked #gate{display:flex}
     <p class="note">The draft lands in Buttondown unsent. Look at it there, send yourself a test, then send. Buttondown adds the unsubscribe line at the foot. Pictures load from each museum's server, so check the test email before sending.</p>
   </div>
   <div><div class="row" style="margin:0 0 10px;justify-content:space-between"><div class="cap">Preview · click any words to change them</div><div class="row" style="margin:0;gap:6px"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
+    <div class="row" style="margin:0 0 6px;gap:6px"><span class="cap" style="margin-right:4px">Layout</span><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
+    <div class="msg" id="layMsg" style="margin:0 0 12px"></div>
     <div class="inbox"><span class="cap">Subject</span><span id="pSubject" contenteditable="true" data-ph="Click to write a subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
@@ -232,7 +234,7 @@ html.locked #gate{display:flex}
     if (a === 'note') L[i].note = b.checked; else if (a === 'x') L.splice(i, 1);
     else { const j = a === 'up' ? i - 1 : i + 1; if (j >= 0 && j < L.length) [L[i], L[j]] = [L[j], L[i]]; }
     draw(); save(); };
-  $('xClear').onclick = () => { if (!confirmClear()) return; state.subject = state.intro = state.outro = ''; state.items = []; ['nSubject', 'nIntro', 'nOutro'].forEach(i => $(i).value = ''); draw(); save(); };
+  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent(); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; ['nSubject', 'nIntro', 'nOutro'].forEach(i => $(i).value = ''); draw(); save(); };
   let armed = 0; function confirmClear() { if (Date.now() - armed < 3000) return true; armed = Date.now(); $('xMsg').textContent = 'Click Start over again to clear the draft.'; return false; }
 
   // ---- the email: tables and inline styles, so mail apps keep the look ----
@@ -242,6 +244,17 @@ html.locked #gate{display:flex}
   const LOOKS = { dark: { bg: '#0b0b0c', ink: '#eceae4', body: '#d8d5ce', soft: '#b9b5ad', cap: '#9e9a92', faint: '#75716a', rule: '#2a2927' },
                   paper: { bg: '#f3efe7', ink: '#1b1a18', body: '#2e2c28', soft: '#4a4741', cap: '#6f6a61', faint: '#8a857b', rule: '#d8d1c4' } };
   if (!state.look) state.look = 'dark';
+  // Four layouts in one family (same wordmark, type, colours and foot), taken in turn so each letter
+  // looks related to the last without being the same. Start over moves to the next one and the next number.
+  const LAYS = { letter: ['Letter', 'Your words, then the works one under another.'], plate: ['Plate', 'One picture leads, the rest follow in pairs.'],
+                 index: ['Index', 'A numbered list of finds, small pictures beside the words.'], single: ['Single', 'One work looked at closely, a few more after it.'] };
+  const ORDER = Object.keys(LAYS), nextLay = l => ORDER[(ORDER.indexOf(l) + 1) % ORDER.length];
+  const last = store.get('officeLast', null);
+  if (!state.layout) state.layout = last ? nextLay(last.layout) : 'letter';
+  if (!state.issue) state.issue = last ? last.issue + 1 : 1;
+  function markSent() { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout }); }
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `${LAYS[state.layout][0]} No. ${state.issue} · ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
   let EDIT = false;
   const L = () => LOOKS[state.look] || LOOKS.dark;
   const txt = t => esc(t).replace(/\n/g, '<br>');
@@ -250,39 +263,77 @@ html.locked #gate{display:flex}
     const st = `margin:0 0 16px;font-family:${SANS};font-size:15px;line-height:1.65;color:${c.body};`;
     if (EDIT) return `<div${ed(key, ph)} style="font-family:${SANS};font-size:15px;line-height:1.65;color:${c.body};">${ps.map(p => `<p style="${st}">${txt(p)}</p>`).join('')}</div>`;
     return ps.map(p => `<p style="${st}">${txt(p)}</p>`).join(''); };
-  const tools = (i, w, it) => !EDIT ? '' : `<div class="tb">${i > 0 ? `<button data-t="up" data-i="${i}" title="Move up">↑</button>` : ''}${i < state.items.length - 1 ? `<button data-t="down" data-i="${i}" title="Move down">↓</button>` : ''}${!isLit(w) ? `<button data-t="size" data-i="${i}">${it.small ? 'Make big' : 'Make small'}</button>` : ''}${!isLit(w) && (det(w).note || it.n) ? `<button data-t="note" data-i="${i}">${it.note ? 'Hide note' : 'Show note'}</button>` : ''}<button data-t="reset" data-i="${i}" title="Put back the archive's wording">Reset words</button><button data-t="x" data-i="${i}" title="Take it out">×</button></div>`;
+  const tools = (i, w, it) => !EDIT ? '' : `<div class="tb">${i > 0 ? `<button data-t="up" data-i="${i}" title="Move up">↑</button>` : ''}${i < state.items.length - 1 ? `<button data-t="down" data-i="${i}" title="Move down">↓</button>` : ''}${!isLit(w) && state.layout === 'letter' ? `<button data-t="size" data-i="${i}">${it.small ? 'Make big' : 'Make small'}</button>` : ''}${!isLit(w) && (det(w).note || it.n) ? `<button data-t="note" data-i="${i}">${it.note ? 'Hide note' : 'Show note'}</button>` : ''}<button data-t="reset" data-i="${i}" title="Put back the archive's wording">Reset words</button><button data-t="x" data-i="${i}" title="Take it out">×</button></div>`;
   const val = (it, k, d) => it[k] != null ? it[k] : d;
-  function inner(it, i, small) {
+  function inner(it, i, small, hero) {
     const w = byId[it.id], c = L(), d = det(w);
     const cap = `font-family:${SANS};font-size:${small ? 10 : 11}px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (isLit(w)) {
       const tr = d.translator ? ` · tr. ${d.translator}` : '';
-      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:26px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
+      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
         <div${ed('m:' + i)} style="${cap}margin-top:16px;">${txt(val(it, 'm', w.artist))}</div>
         <div${ed('c:' + i)} style="font-family:${SANS};font-size:13px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + tr))}</div>`;
     }
     const note = it.note && (it.n != null || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:${small ? 13 : 14}px;line-height:1.6;color:${c.soft};margin-top:12px;">${txt(val(it, 'n', d.note))}</div>` : '';
     return `<a href="${esc(page(w))}"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
-      <div style="font-family:${SERIF};font-size:${small ? 18 : 22}px;line-height:1.25;color:${c.ink};margin-top:${small ? 12 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)}>${txt(val(it, 't', w.title))}</span></a></div>
+      <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)}>${txt(val(it, 't', w.title))}</span></a></div>
       <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
       <div${ed('c:' + i)} style="font-family:${SANS};font-size:${small ? 12 : 13}px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', [w.medium, w.museum].filter(Boolean).join(' · ')))}</div>${note}`;
   }
-  function blocks() {
+  const row = (body, c, i, w, it, pad) => `<tr><td class="blk" valign="top" style="position:relative;padding:${pad || '34px 0'};border-top:1px solid ${c.rule};">${tools(i, w, it)}${body}</td></tr>`;
+  const pair = (c, A, B) => `<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+          <td class="blk" width="50%" valign="top" style="position:relative;padding-right:10px;">${A}</td>
+          <td class="blk" width="50%" valign="top" style="position:relative;padding-left:10px;">${B}</td></tr></table></td></tr>`;
+  // Letter and Plate: a column of works; small pictures pair up. Plate makes the first picture lead and pairs the rest.
+  function stack(plate) {
     const c = L(), out = [], its = state.items;
-    const td = (body, i, w, it) => `<td class="blk" valign="top" style="position:relative;padding:34px 0;border-top:1px solid ${c.rule};">${tools(i, w, it)}${body}</td>`;
+    const hero = plate ? its.findIndex(it => byId[it.id] && !isLit(byId[it.id])) : -1;
+    const sm = (it, k) => { const w = byId[it.id]; return w && !isLit(w) && k !== hero && (plate || it.small); };
     for (let i = 0; i < its.length; i++) {
       const it = its[i], w = byId[it.id]; if (!w) continue;
-      const sm = it.small && !isLit(w);
-      const j = i + 1, it2 = its[j], w2 = it2 && byId[it2.id];
-      if (sm && w2 && it2.small && !isLit(w2)) {   // two small pictures share a row
-        out.push(`<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-          <td class="blk" width="50%" valign="top" style="position:relative;padding-right:10px;">${tools(i, w, it)}${inner(it, i, true)}</td>
-          <td class="blk" width="50%" valign="top" style="position:relative;padding-left:10px;">${tools(j, w2, it2)}${inner(it2, j, true)}</td></tr></table></td></tr>`);
-        i++; continue;
-      }
-      out.push(`<tr>${td(inner(it, i, sm), i, w, it)}</tr>`);
+      if (i === hero) { out.push(row(inner(it, i, false, true), c, i, w, it, '0 0 34px').replace('border-top:1px solid ' + c.rule + ';', '')); continue; }
+      if (sm(it, i)) { const j = i + 1, it2 = its[j], w2 = it2 && byId[it2.id];
+        if (w2 && sm(it2, j)) { out.push(pair(c, tools(i, w, it) + inner(it, i, true), tools(j, w2, it2) + inner(it2, j, true))); i++; continue; }
+        if (plate) { out.push(pair(c, tools(i, w, it) + inner(it, i, true), '')); continue; } }
+      out.push(row(inner(it, i, sm(it, i)), c, i, w, it));
     }
     return out.join('\n');
+  }
+  // Index and the tail of Single: numbered rows, a small picture beside the words.
+  function idxRow(it, i, n) {
+    const w = byId[it.id], c = L(), d = det(w), num = String(n).padStart(2, '0');
+    const cap = `font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
+    const left = `<td width="40" valign="top" style="font-family:${SERIF};font-size:16px;color:${c.faint};padding-top:2px;">${num}</td>`;
+    let body;
+    if (isLit(w)) body = `<td valign="top"><a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:21px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
+        <div${ed('m:' + i)} style="${cap}margin-top:12px;">${txt(val(it, 'm', w.artist))}</div>
+        <div${ed('c:' + i)} style="font-family:${SANS};font-size:12px;color:${c.faint};margin-top:3px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + (d.translator ? ' · tr. ' + d.translator : '')))}</div></td>`;
+    else body = `<td width="170" valign="top" style="padding-right:18px;"><a href="${esc(page(w))}"><img src="${esc(img(w))}" width="170" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:170px;height:auto;border:0;"></a></td>
+        <td valign="top"><div style="font-family:${SERIF};font-size:19px;line-height:1.25;color:${c.ink};"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)}>${txt(val(it, 't', w.title))}</span></a></div>
+        <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
+        <div${ed('c:' + i)} style="font-family:${SANS};font-size:12px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', [w.medium, w.museum].filter(Boolean).join(' · ')))}</div>${it.note && (it.n != null || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:13px;line-height:1.55;color:${c.soft};margin-top:10px;">${txt(val(it, 'n', d.note))}</div>` : ''}</td>`;
+    return row(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>${left}${body}</tr></table>`, c, i, w, it, '24px 0');
+  }
+  function blocks() {
+    const c = L(), its = state.items, ok = its.map((it, i) => [it, i]).filter(([it]) => byId[it.id]);
+    if (state.layout === 'plate') return stack(true);
+    if (state.layout === 'index') return ok.map(([it, i], n) => idxRow(it, i, n + 1)).join('\n');
+    if (state.layout === 'single') {
+      if (!ok.length) return '';
+      const [it, i] = ok[0], w = byId[it.id];
+      const head = row(inner(it, i, false, true), c, i, w, it, '0 0 34px').replace('border-top:1px solid ' + c.rule + ';', '');
+      const more = ok.slice(1);
+      return head + (more.length ? `\n<tr><td style="padding:30px 0 6px;border-top:1px solid ${c.rule};font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};">Also in the archive</td></tr>\n`
+        + more.map(([it2, i2], n) => idxRow(it2, i2, n + 1).replace('border-top:1px solid ' + c.rule + ';', '')).join('\n') : '');
+    }
+    return stack(false);
+  }
+  function masthead() {
+    const c = L(), lay = state.layout, left = lay === 'plate' || lay === 'index';
+    const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
+    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;">THE ARTCHIVE</a>`;
+    if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
+    return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
   function emailHtml() {
     const c = L();
@@ -290,7 +341,7 @@ html.locked #gate{display:flex}
     const close = state.outro.trim() || EDIT ? `<tr><td style="padding:26px 0 0;border-top:1px solid ${c.rule};">${paras(state.outro, 'outro', 'A closing line, if you want one…')}</td></tr>` : '';
     return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${c.bg};"><tr><td align="center" style="padding:36px 16px 40px;">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;">
-<tr><td style="padding:0 0 30px;text-align:center;"><a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;">THE ARTCHIVE</a></td></tr>
+${masthead()}
 ${open}
 ${blocks()}
 ${close}
@@ -326,7 +377,8 @@ ${close}
     doc.addEventListener('input', e => { const el = e.target.closest('[data-e]'); if (!el) return;
       const t = el.innerText.replace(/ /g, ' ').replace(/\n{3,}/g, '\n\n').replace(/\s+$/, '');
       const [k, n] = el.dataset.e.split(':');
-      if (k === 'intro' || k === 'outro') { state[k] = t; $(k === 'intro' ? 'nIntro' : 'nOutro').value = t; }
+      if (k === 'iss') state.iss = el.textContent.replace(/\s+/g, ' ').trim();
+      else if (k === 'intro' || k === 'outro') { state[k] = t; $(k === 'intro' ? 'nIntro' : 'nOutro').value = t; }
       else if (state.items[+n]) state.items[+n][k] = t;
       store.set('officeDraft', state); });
   });
@@ -335,6 +387,12 @@ ${close}
   document.querySelectorAll('[data-look]').forEach(b => b.onclick = () => { state.look = b.dataset.look; drawLook(); save(); });
   function drawLook() { document.querySelectorAll('[data-look]').forEach(b => b.classList.toggle('on', b.dataset.look === state.look)); }
   drawLook();
+  document.querySelectorAll('[data-lay]').forEach(b => b.onclick = () => { state.layout = b.dataset.lay;
+    if (state.layout === 'single' || state.layout === 'plate') { const f = state.items.find(it => byId[it.id] && !isLit(byId[it.id])); if (f && det(byId[f.id]).note && f.note === false && !f.noteSet) f.note = true; }
+    drawLay(); draw(); save(); });
+  function drawLay() { document.querySelectorAll('[data-lay]').forEach(b => b.classList.toggle('on', b.dataset.lay === state.layout));
+    $('layMsg').textContent = LAYS[state.layout][1] + ' Next letter: ' + LAYS[nextLay(state.layout)][0] + '.'; }
+  drawLay();
 
   $('xCopy').onclick = () => { const h = emailHtml();
     const ok = () => $('xMsg').textContent = 'Copied. In Buttondown, paste it into a new email.';
@@ -349,7 +407,7 @@ ${close}
     fetch('https://api.buttondown.com/v1/emails', { method: 'POST', headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' },
       body: JSON.stringify({ subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), status: 'draft' }) })
       .then(r => r.json().then(j => [r.ok, j], () => [r.ok, {}]))
-      .then(([ok, j]) => { $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
+      .then(([ok, j]) => { if (ok) markSent(); $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
       .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy the email instead.'; });
   };
   render();
