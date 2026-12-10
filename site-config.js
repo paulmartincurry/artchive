@@ -5,7 +5,7 @@
 // Leave a value empty and that part stays off: no counting, no signup form.
 window.ARTCHIVE = {
   goatcounter: 'artchive',
-  buttondown: ''
+  buttondown: 'artchive'
 };
 
 (function () {
