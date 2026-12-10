@@ -4912,7 +4912,7 @@
 
 
 
-  <script src="data/wall.js?v=72451435dd"></script>
+  <script src="data/wall.js?v=124bd3c91c"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -7171,7 +7171,7 @@
         const mv = w.itemType === 'literature' ? '' : (w.movement || '');
         if (mv) { const s = document.createElement('span'); s.className = 'lb-movement'; s.textContent = mv; lbMediumLine.appendChild(s); }
         lbMediumLine.style.display = (ml || mv) ? '' : 'none'; }
-      const rightsLine = w.itemType === 'literature' ? ''
+      const rightsLine = w.itemType === 'literature' ? ({ q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' }[w.wr] || 'Public domain')
         : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
         : w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
       lbOrigin.textContent = [w.region, w.museum, w.audit === 'unconfirmed' ? 'details not yet verified' : '', rightsLine].filter(Boolean).join(' · ');
