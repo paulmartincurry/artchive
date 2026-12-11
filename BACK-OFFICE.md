@@ -28,7 +28,7 @@ Afterwards, the Visitors card in the back office links straight to your dashboar
 
 To see the numbers inside the back office (visits, top works, top searches):
 
-6. In GoatCounter, open **Settings**, then **API**, and make a new token with **Read statistics** ticked.
+6. In GoatCounter, click your email at the top right (not the Settings link), open the **API** tab, and make a new token with **Read statistics** ticked. The direct address is artchive.goatcounter.com/user/api.
 7. Open the back office, go to **Settings**, paste it under **GoatCounter token**, and press **Keep here**.
 
 Same rule as the Buttondown key: it stays in that one browser, never in the repo.
