@@ -9929,9 +9929,13 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       'þ': 'th', 'Þ': 'th'
     };
 
+    // Emoji searches (persona rounds, 11 Dec 2026): a picture-word typed as an emoji searches as the word.
+    const EMOJI_WORDS = {"🌊": "wave", "🐱": "cat", "🐈": "cat", "💀": "skull", "🌹": "rose", "🌸": "blossom", "🌙": "moon", "☀": "sun", "🔥": "fire", "❤": "heart", "🐉": "dragon", "🐎": "horse", "🦋": "butterfly", "🌳": "tree", "⛰": "mountain", "🐦": "bird", "🐟": "fish", "🌻": "sunflower", "⭐": "star", "👻": "ghost", "🐍": "snake", "🦉": "owl", "🐺": "wolf", "🌧": "rain", "❄": "snow", "🍎": "apple", "🐶": "dog", "🐕": "dog", "🌈": "rainbow", "💐": "flowers", "🗻": "fuji", "🎭": "mask", "🌌": "stars", "🕯": "candle", "⚓": "anchor", "🚢": "ship", "🐘": "elephant", "🐅": "tiger", "🦁": "lion", "🐻": "bear"};
+    const deEmoji = s => /[\u2600-\u27bf\u2b00-\u2bff\u{1f300}-\u{1faff}]/u.test(s) ? s.replace(/\ufe0f/g, '').replace(/[\u2600-\u27bf\u2b00-\u2bff\u{1f300}-\u{1faff}]/gu, ch => EMOJI_WORDS[ch] ? ' ' + EMOJI_WORDS[ch] + ' ' : ' ') : s;
+    window.pvDeEmoji = deEmoji;
     function normalizeSearchStr(str) {
       if (!str) return '';
-      let s = String(str);
+      let s = deEmoji(String(str));
       s = s.replace(/[øØæÆœŒßłŁđĐðÐþÞ]/g, ch => FOLD_GLYPH_MAP[ch] || ch);
       s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
       return s.replace(/['’`“”—–\-/.,:;!?()[\]{}+&]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -13191,7 +13195,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       return ex;
     }).catch(() => null));
   }
-  const normQ = q => q.trim().toLowerCase().replace(/\s+/g, ' ');
+  const normQ = q => (window.pvDeEmoji ? window.pvDeEmoji(q) : q).trim().toLowerCase().replace(/\s+/g, ' ');
   // Widening (22 Nov 2026): data/lexicon.json maps words people type (slang, regional, abstract) to the words
   // the collection uses. The search embeds the query with its widening and counts the wider words as weak matches.
   let LEX = null, lexP = null;
