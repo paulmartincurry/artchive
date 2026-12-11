@@ -366,7 +366,7 @@ footer a{{margin-left:10px}}
     if ih2 != ih:
         open(ip, 'w', encoding='utf-8').write(ih2)
 
-    urls = [SITE] + [f'{SITE}w/{w["slug"]}.html' for w in works]
+    urls = [SITE, f'{SITE}rights.html'] + [f'{SITE}w/{w["slug"]}.html' for w in works]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')

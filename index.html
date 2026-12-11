@@ -3915,6 +3915,9 @@
     .pv-letters button { background: none; border: 1px solid var(--border); color: var(--text); font: inherit; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; padding: 8px 14px; cursor: pointer; border-radius: 0; }
     .pv-letters button:hover { border-color: var(--text-muted); }
     .pv-letters.done div { display: none; }
+    .pv-faq { display: inline-block; margin-top: 22px; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid transparent; opacity: 0; transition: opacity 700ms ease 1100ms, color 200ms, border-color 200ms; }
+    .pv-welcome.show .pv-faq { opacity: 1; }
+    .pv-faq:hover, .pv-faq:focus-visible { color: var(--text); border-bottom-color: var(--border-active); }
     .pv-letters-msg { margin: 8px 0 0 !important; font-size: 0.8rem !important; color: var(--text-muted) !important; min-height: 1em; }
     @media (prefers-reduced-motion: reduce) { .pv-welcome, .pv-welcome * { transition-duration: 1ms !important; transition-delay: 0ms !important; } }
     /* slow tips and board delete (23 Nov 2026) */
@@ -5001,7 +5004,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=956d9bcdfb"></script>
+  <script src="data/wall.js?v=ee0b8f4511"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -12800,6 +12803,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           .catch(() => { msg.textContent = 'That didn’t go through. Try again in a moment.'; });
       });
     }
+    // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card.
+    const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Using what you find';
+    card.querySelector('.pv-welcome-in').appendChild(faq);
+    faq.addEventListener('click', e => { e.stopPropagation(); try { localStorage.setItem('pvWelcomeSeen', '1'); } catch (x) {} });
     let lastFocus = null;
     const close = () => {
       if (card.hidden) return;
@@ -12815,7 +12822,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     };
     card.addEventListener('click', close);
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
-    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
+    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#(w|b|c)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);

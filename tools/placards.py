@@ -354,6 +354,35 @@ DENY_WIDE = {'sherlock holmes', 'robin hood', 'the last of the mohicans', 'last 
              'the war of the worlds', 'war of the worlds', 'the time machine', 'time machine', 'the invisible man', 'dr jekyll and mr hyde',
              'the picture of dorian gray', 'the phantom of the opera', 'phantom of the opera', 'the secret garden', 'secret garden', 'heart of darkness'}
 # Records to leave out altogether: not makers in any sense a visitor means, a wrong record, or a double of an archive placard.
+# Famous texts still in copyright that people search for by name (Paul, 11 Dec 2026). Each fact is from the
+# English Wikipedia article named in wk. soft=1 drops the "not free" line where the status or author is unclear.
+# Aliases trigger alone, so keep them specific: never a bare theme word (harlem, daddy, howl, warning).
+HAND_TEXTS = [
+    # name, maker, date, wiki title, aliases, soft
+    ('Serenity Prayer', 'Reinhold Niebuhr', 'early 1930s', 'Serenity Prayer', ['serenity prayer', 'god grant me the serenity', 'grant me the serenity'], 1),
+    ('Footprints', '', 'authorship disputed', 'Footprints (poem)', ['footprints in the sand', 'footprints poem', 'one set of footprints'], 1),
+    ('I Have a Dream', 'Martin Luther King Jr.', '1963', 'I Have a Dream', ['i have a dream', 'i have a dream speech', 'mlk i have a dream'], 0),
+    ('Letter from Birmingham Jail', 'Martin Luther King Jr.', '1963', 'Letter from Birmingham Jail', ['letter from birmingham jail', 'letter from a birmingham jail', 'birmingham jail'], 0),
+    ("I've Been to the Mountaintop", 'Martin Luther King Jr.', '1968', "I've Been to the Mountaintop", ['ive been to the mountaintop', 'i have been to the mountaintop', 'been to the mountaintop'], 0),
+    ('Still I Rise', 'Maya Angelou', '1978', 'And Still I Rise', ['still i rise', 'and still i rise'], 0),
+    ('Phenomenal Woman', 'Maya Angelou', '1978', 'And Still I Rise', ['phenomenal woman'], 0),
+    ('Howl', 'Allen Ginsberg', '1956', 'Howl (poem)', ['howl ginsberg', 'howl poem', 'best minds of my generation'], 0),
+    ('The Hill We Climb', 'Amanda Gorman', '2021', 'The Hill We Climb', ['the hill we climb', 'hill we climb'], 0),
+    ('This Be The Verse', 'Philip Larkin', '1971', 'This Be The Verse', ['this be the verse', 'they fuck you up your mum and dad'], 0),
+    ('We Real Cool', 'Gwendolyn Brooks', '1960', 'We Real Cool', ['we real cool'], 0),
+    ('Harlem', 'Langston Hughes', '1951', 'Harlem (poem)', ['a dream deferred', 'what happens to a dream deferred', 'harlem langston hughes', 'dream deferred'], 0),
+    ('Funeral Blues', 'W. H. Auden', '1938', 'Funeral Blues', ['funeral blues', 'stop all the clocks'], 0),
+    ('Musée des Beaux Arts', 'W. H. Auden', '1938', 'Musée des Beaux Arts (poem)', ['musee des beaux arts', 'musee des beaux arts auden'], 0),
+    ('Not Waving but Drowning', 'Stevie Smith', '1957', 'Not Waving but Drowning', ['not waving but drowning'], 0),
+    ('Daddy', 'Sylvia Plath', '1965', 'Daddy (poem)', ['daddy plath', 'daddy sylvia plath', 'daddy poem'], 0),
+    ('Lady Lazarus', 'Sylvia Plath', '1965', 'Lady Lazarus', ['lady lazarus'], 0),
+    ('Love After Love', 'Derek Walcott', '1986', 'Love After Love (poem)', ['love after love', 'love after love walcott'], 0),
+    ('We shall fight on the beaches', 'Winston Churchill', '1940', 'We shall fight on the beaches', ['we shall fight on the beaches', 'fight them on the beaches', 'we shall never surrender'], 0),
+    ('Blood, toil, tears and sweat', 'Winston Churchill', '1940', 'Blood, toil, tears and sweat', ['blood toil tears and sweat', 'blood sweat and tears churchill', 'blood toil tears sweat'], 0),
+    ('Never was so much owed by so many to so few', 'Winston Churchill', '1940', 'Never was so much owed by so many to so few', ['never was so much owed', 'so much owed by so many to so few'], 0),
+    ('The Ballot or the Bullet', 'Malcolm X', '1964', 'The Ballot or the Bullet', ['the ballot or the bullet', 'ballot or the bullet'], 0),
+]
+
 SKIP_WIDE = {'Eva Braun', 'Alexandra Feodorovna', 'Abdülmecid II', 'Marie of Romania', 'Sophie, Duchess of Hohenberg', 'Victoria of Baden',
              'Joseph Merrick', 'John Wayne Gacy', 'Traudl Junge', 'Cynthia Lennon', 'Lili Elbe', 'Theo Van Gogh', 'Theo van Gogh', 'Rudolf Steiner',
              'Erich von Däniken', 'Zelda Fitzgerald', 'Rudolf Laban', 'Cícero Moraes', 'Adolfo Pérez Esquivel', 'Steve McQueen', 'Józef Gosławski',
@@ -704,6 +733,25 @@ def main():
         alone = add_work(p, 'poem', forms, set())
         review['poem'].append(f'{p["name"]} / {p["maker"]}, {p["year"]}: {" | ".join(alone) or "(with the maker or the word poem)"}')
         count('poem', 'placard')
+
+    hand_skip = []
+    for name, maker, date, wk, akas, soft in HAND_TEXTS:
+        forms = title_forms(name)
+        if on_site_work(forms | {norm(a) for a in akas}, [maker] if maker else []):
+            hand_skip.append(name); continue
+        idx = len(items)
+        it = {'t': name, 'a': maker, 'd': date, 'wk': wk, 'k': 'read', 'w': 1, 'p': 1}
+        if soft:
+            it['s'] = 1
+        if maker:
+            it['m'] = link_maker(maker)
+        items.append(it)
+        index_title(forms, idx)
+        for a in akas:
+            k = norm(a)
+            if k not in site_titles:
+                put(k, idx)
+    print('hand texts:', len(HAND_TEXTS) - len(hand_skip), 'added; on the site already:', hand_skip)
 
     # ---- report
     by = {}
