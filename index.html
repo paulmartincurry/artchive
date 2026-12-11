@@ -13793,7 +13793,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     function creditLine(w) {
       const head = [w.title, w.artist && !/^maker unknown$/i.test(w.artist) ? w.artist : '', w.dateLabel].filter(Boolean).join(', ');
       const link = w.slug ? 'https://www.paulmartincurry.com/artchive/w/' + w.slug + '.html' : '';
-      return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Via The Artchive' + (link ? ' ' + link : '')].filter(Boolean).join(' ');
+      return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Via The Artchive' + (link ? ' ' + link : '') + (w.sourceUrl && /^https?:/.test(w.sourceUrl) ? '. Source record: ' + w.sourceUrl : '')].filter(Boolean).join(' ');   // 11 Dec 2026: the holder's record, for creators who need proof
     }
     window.pvCreditLine = creditLine;
     function draw() {
