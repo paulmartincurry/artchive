@@ -3935,7 +3935,7 @@
     .pv-savecard { position: absolute; top: calc(100% + 10px); right: 0; z-index: 60; width: 220px; padding: 14px 16px 12px; background: var(--bg-elevated, #151515);
       border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,.45); animation: pvFoldIn 200ms ease; text-align: left; }
     .pv-savecard[hidden] { display: none; }
-    .pv-sc-h { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .pv-sc-h { position: relative; padding-right: 24px; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
     .pv-sc-sub { font-size: 0.68rem; color: var(--text-muted); margin: 0 0 6px; }
     .pv-sc-b { display: flex; width: 100%; justify-content: space-between; background: none; border: 0; padding: 6px 0; color: var(--text-muted); font: inherit; font-size: 0.86rem; cursor: pointer; text-align: left; letter-spacing: 0; text-transform: none; }
     .pv-sc-b::after { content: '+'; opacity: .6; }
@@ -4181,6 +4181,9 @@
     /* Search (Paul, 23 Nov 2026): a short plain bar with room around it; it widens while someone types. */
     /* on a phone the Back to wall label sits over the picture: give it a dark chip so it stays readable (27 Nov 2026) */
     @media (max-width: 720px) { #stageBackBtn { background: rgba(8, 8, 8, 0.72) !important; padding: 6px 10px !important; top: 10px !important; left: 10px !important; } }
+    /* one way out of an open work (11 Dec 2026): Back to Wall stays; the second Close goes. On a phone it stays pinned while the panel scrolls. */
+    #lbCloseBtn { display: none !important; }
+    @media (max-width: 720px) { #stageBackBtn { position: fixed !important; } }
     /* no focus box on the search field at any width: on a phone the accent outline read as an error state (27 Nov 2026) */
     header .header-search-input:focus, header .header-search-input:focus-visible { outline: none !important; box-shadow: none !important; }
     @media (min-width: 1181px) {
@@ -4332,7 +4335,9 @@
     .pv-dx-note { font-size: 0.72rem; color: var(--text-muted); line-height: 1.45; min-height: 1em; }
     .pv-dx-back { background: none; border: 0; color: var(--text-muted); font: 500 0.66rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 8px 0; text-align: left; cursor: pointer; }
     .pv-dx-back:hover { color: var(--text); }
-    .pv-dip.pv-dx-on .pv-dip-x { z-index: 6; }
+    .pv-dip.pv-dx-on .pv-dip-x, .pv-studio .pv-dip-x { z-index: 6; }
+    .pv-card-x { position: absolute; top: -8px; right: -8px; background: none; border: 0; color: var(--text-muted); font: 1.1rem/1 Inter, sans-serif; padding: 6px 8px; cursor: pointer; }
+    .pv-card-x:hover { color: var(--text); }
     @media (prefers-reduced-motion: reduce) {
       .pv-dip-art img.pv-in, .pv-dip-q.pv-anim .pv-dq-w { animation: none; }
       .pv-dip-art img.pv-out, .pv-dip-q.pv-out, .pv-dip-cred > div.pv-out { transition: none; }
@@ -12247,6 +12252,10 @@
     const pw = (openId === 'era' || openId === 'region') ? Math.min(600, rr0().width) : 380;
     const r = btn.getBoundingClientRect(), rr = rr0();
     pop.style.left = Math.max(0, Math.min(r.left - rr.left, rr.width - pw)) + 'px';
+    // Under 1180px the row scrolls sideways and would clip the panel, so it sits fixed under the row (11 Dec 2026).
+    if (innerWidth <= 1180) { pop.style.position = 'fixed'; pop.style.setProperty('left', '12px', 'important'); pop.style.right = '12px'; pop.style.width = 'auto'; pop.style.maxWidth = 'none';
+      const top = Math.round(rr.bottom + 6); pop.style.top = top + 'px'; pop.style.maxHeight = (innerHeight - top - 12) + 'px'; pop.style.overflowY = 'auto'; }
+    else { ['position','right','width','maxWidth','top','maxHeight','overflowY'].forEach(k => pop.style[k] = ''); }
     if (pop.hidden) { pop.hidden = false; if (!reduce) { pop.classList.remove('pv-pop-in'); void pop.offsetWidth; pop.classList.add('pv-pop-in'); } }
   }
   const rr0 = () => row.getBoundingClientRect();
@@ -12476,7 +12485,7 @@
     function draw() {
       const w = cur(); if (!w) return;
       const names = Object.keys(state.stacks || {});
-      card.innerHTML = `<div class="pv-sc-h">Saved</div>` +
+      card.innerHTML = `<div class="pv-sc-h">Saved<button type="button" class="pv-card-x" aria-label="Close">×</button></div>` +
         (names.length ? `<div class="pv-sc-sub">Add to a board</div>` : '') +
         names.map(n => `<button type="button" class="pv-sc-b${(state.stacks[n] || []).includes(w.id) ? ' on' : ''}" data-b="${esc(n)}">${esc(n)}</button>`).join('') +
         `<form class="pv-sc-new"><input type="text" maxlength="28" placeholder="New board" aria-label="New board name"></form>` +
@@ -12882,7 +12891,7 @@
   })();
   function placeCredit(w) {
     const dr = document.getElementById('specsDrawer'), org = document.getElementById('lbOrigin'), med = document.getElementById('lbMediumLine');
-    const cf = document.querySelector('.pv-fold[data-fold="colours"]'); if (cf) cf.hidden = !!(w && w.itemType === 'literature');
+    const cf = document.querySelector('.pv-fold[data-fold="colours"]'); if (cf) cf.hidden = true;   // 11 Dec 2026: the Colours icon in the Share row is the one home for the palette
     if (!dr || !org || !med) return;
     if (w && (w.fairUse || w.rightsTier === 'look')) { if (org.parentNode !== med.parentNode) med.after(org); }
     else if (org.parentNode !== dr) dr.prepend(org);
@@ -13448,13 +13457,16 @@
   // on a phone a tool card is a bottom sheet, so it lives on the page, above the stage's layer
   const lift = (card, home) => { const to = window.matchMedia('(max-width: 720px)').matches ? document.body : home; if (card.parentNode !== to) to.appendChild(card); };
 
+  // a × on every small card (11 Dec 2026, Paul: always a way out)
+  document.addEventListener('click', (e) => { const x = e.target.closest && e.target.closest('.pv-card-x'); if (!x) return; e.preventDefault(); e.stopPropagation(); const c = x.closest('.pv-savecard, .pv-keys'); if (c) c.hidden = true; }, true);
+
   // ---- keyboard keys ----
   const KEYS = [['/', 'Search'], ['J  K', 'Next and previous work'], ['S', 'Save'], ['D', 'Download'], ['Esc', 'Close'], ['?', 'These keys']];
   let help = null;
   function toggleHelp(force) {
     if (!help) {
       help = document.createElement('div'); help.className = 'pv-keys'; help.hidden = true;
-      help.innerHTML = '<div class="pv-sc-h">Keys</div>' + KEYS.map(([k, v]) => `<div class="pv-keys-r"><kbd>${k}</kbd><span>${v}</span></div>`).join('');
+      help.innerHTML = '<div class="pv-sc-h">Keys<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' + KEYS.map(([k, v]) => `<div class="pv-keys-r"><kbd>${k}</kbd><span>${v}</span></div>`).join('');
       document.body.appendChild(help);
       help.addEventListener('click', () => toggleHelp(false));
     }
@@ -13520,7 +13532,7 @@
     const card = document.createElement('div'); card.className = 'pv-savecard pv-tcard pv-up'; card.hidden = true; host.appendChild(card);
     let theme = 'dark';
     function drawCard() {
-      card.innerHTML = '<div class="pv-sc-h">Quote as image</div>' +
+      card.innerHTML = '<div class="pv-sc-h">Quote as image<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         `<div class="pv-tc-row"><button type="button" class="pv-tc-t${theme === 'dark' ? ' on' : ''}" data-t="dark">Black</button><button type="button" class="pv-tc-t${theme === 'cream' ? ' on' : ''}" data-t="cream">Cream</button></div>` +
         `<canvas class="pv-tc-prev" width="270" height="338"></canvas>` +
         (navigator.clipboard && window.ClipboardItem ? '<button type="button" class="pv-sc-b pv-tc-act" data-a="copy">Copy image</button>' : '') +
@@ -13609,7 +13621,7 @@
     function draw() {
       const w = cur(); if (!w) return;
       const list = sizes(w);
-      card.innerHTML = '<div class="pv-sc-h">Download</div>' +
+      card.innerHTML = '<div class="pv-sc-h">Download<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Phone wallpaper</span><span class="pv-dl-n">choose the crop</span></button>' +
         `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>`;
@@ -14262,7 +14274,7 @@
   const PAPER = [241, 236, 227], INK = [22, 21, 20];
   const SDEF = { look: 'paper', size: 'a3', lay: 'flush', plook: 'paper', fx: '', fp: {}, paper: 'cream', osz: 'screen', grp: '', gfx: {}, folds: {} };
   const S = (() => { let o = {}; try { o = JSON.parse(localStorage.getItem('pvStudio') || '{}') || {}; } catch (e) {}
-    const s = Object.assign({}, SDEF, o); if (!s.fx) s.fx = { screen: 'scr', bw: 'bw', duo: 'duo', half: 'half' }[o.filter] || 'riso';
+    const s = Object.assign({}, SDEF, o); if (!s.fx) s.fx = { screen: 'scr', bw: 'bw', duo: 'duo', half: 'half' }[o.filter] || 'bw'; if (!o.fx && !o.grp) s.grp = 'tone';   // first open (11 Dec 2026): the most-used look, Black & white
     if (!s.fp || typeof s.fp !== 'object') s.fp = {}; if (!s.gfx || typeof s.gfx !== 'object') s.gfx = {}; if (!s.folds || typeof s.folds !== 'object') s.folds = {}; return s; })();
   const keep = () => { try { const { look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds } = S; localStorage.setItem('pvStudio', JSON.stringify({ look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds })); } catch (e) {} };
   let W = null, M = 'colours', pal = [], pic = null, picErr = false, tok = 0;
@@ -14352,7 +14364,7 @@
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="hexall">Copy all hex</button><button type="button" class="pv-dx-quiet" data-a="find">Find works in these colours</button></div>
       <div class="pv-dx-h">Card</div><div class="pv-dx-g">${['paper', 'dark'].map(k => `<button type="button" data-look="${k}" class="${S.look === k ? 'on' : ''}">${k === 'paper' ? 'Paper' : 'Dark'}</button>`).join('')}</div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="card">Download swatch card</button>
-      <button type="button" data-a="ase">Download .ase</button><button type="button" data-a="css">Download .css</button></div>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="ase">.ase swatches</button><button type="button" class="pv-dx-quiet" data-a="css">.css file</button></div></div>
       <div class="pv-dx-note">The .ase file opens as a swatch group in Illustrator, Photoshop and InDesign.</div>`;
     body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !pal.length; });
     renderCard(true).then(c => { if (c) paintPreview(c); });
@@ -14687,8 +14699,10 @@
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-rot="-90">Rotate left</button><button type="button" class="pv-dx-quiet" data-rot="90">Rotate right</button><button type="button" class="pv-dx-quiet ${FR.flip ? 'on' : ''}" data-flip>Flip</button></div>
       ${FR.ratio !== 'orig' ? '<div class="pv-dx-note">Drag the picture to move the crop.</div>' : ''}`;
     const ok = pic && !picErr;
-    const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download PNG</button><button type="button" data-a="sjpg">Download JPEG</button><button type="button" data-a="scopy">Copy image</button>` +
-      (fx.plates ? '<button type="button" data-a="szip">Download plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" data-a="ssvg">Download SVG</button>' : '') + (fx.text ? '<button type="button" data-a="stxt">Copy as text</button>' : '');
+    // one main button, the rest quiet (11 Dec 2026, Paul: as few buttons as possible)
+    const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">` +
+      '<button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button>' +
+      (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">Copy as text</button>' : '') + '</div>';
     body.innerHTML = `${segH('data-grp', GRPS, grp)}
       <div class="pv-dx-g pv-st-g3">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}">${esc(f.n)}<span>${esc(f.sub)}</span></button>`).join('')}</div>
       ${setH || inkH || papH ? `<div class="pv-dx-h">${esc(fx.n)}</div>${setH}${inkH}${papH}` : ''}
@@ -14744,7 +14758,7 @@
     body.innerHTML = `<div class="pv-dx-h">Size</div><div class="pv-dx-g">${grp('size', SIZES, S.size)}</div>
       <div class="pv-dx-h">Layout</div><div class="pv-dx-g">${grp('lay', LAYS, S.lay)}</div>
       <div class="pv-dx-h">Look</div><div class="pv-dx-g">${grp('plook', { paper: ['Paper', 'Black on cream'], dark: ['Dark', 'Light on black'] }, S.plook)}</div>
-      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="pdf">Download print PDF</button><button type="button" data-a="pjpg">Download JPEG</button></div>
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="pdf">Download print PDF</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="pjpg">JPEG</button></div></div>
       <div class="pv-dx-note">${esc(dpiNote())}${nc ? '<br><br>' + esc(nc) : ''}</div>`;
     const F = SIZES[S.size], pw = touch ? 900 : 1200; setAr(F.wIn / F.hIn);
     fonts().then(() => { if (M !== 'poster' || !W) return; const c = document.createElement('canvas'); c.width = pw; c.height = Math.round(pw * F.hIn / F.wIn); drawPoster(c.getContext('2d'), c.width, c.height); paintPreview(c); });
