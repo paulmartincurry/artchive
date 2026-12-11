@@ -8,9 +8,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <script src="site-config.js"></script>
 <!--
-  The back office (10 Dec 2026). Opened by five quick clicks on the wordmark. It is a hidden page, not a locked one:
-  anyone who finds the address can see it, so it holds nothing private. The Buttondown key and the drafts live only in
-  the browser that typed them (localStorage), and every service it links to has its own login.
+  The back office (10 Dec 2026). Opened by five quick clicks on the wordmark, behind a password curtain (only a hash is
+  here; the repo is public, so the page holds nothing private). Keys, drafts and the issue log live only in the browser
+  that typed them (localStorage), and every service it links to has its own login. Sections: Today, Letters, Posts,
+  Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check.
 -->
 <style>
 :root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#75716a;
@@ -25,7 +26,7 @@ header { display:flex; align-items:baseline; justify-content:space-between; gap:
 .wm small { font-family:Inter,sans-serif; font-size:.66rem; letter-spacing:var(--track); color:var(--text-muted); margin-left:14px; }
 .cap { font-size:.7rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
 a.cap { text-decoration:none; } a.cap:hover { color:var(--text); }
-h2 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:1.7rem; margin:44px 0 18px; }
+h2 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:1.7rem; margin:48px 0 14px; }
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
 .card { border:1px solid var(--border); background:var(--bg-elevated); padding:20px 20px 18px; min-height:150px; display:flex; flex-direction:column; }
 .card h3 { margin:0 0 8px; font-weight:400; font-size:.72rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
@@ -40,7 +41,7 @@ input, textarea { background:none; border:0; border-bottom:1px solid var(--borde
 input:focus, textarea:focus { border-bottom-color:var(--border-active); }
 textarea { resize:vertical; min-height:70px; line-height:1.55; }
 label.f { display:block; margin:14px 0 4px; }
-.builder { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:30px; align-items:start; }
+.builder { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:30px; align-items:start; }
 @media (max-width:900px) { .builder { grid-template-columns:1fr; } }
 .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:12px 0; }
 .results { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:10px; margin-top:12px; max-height:430px; overflow:auto; }
@@ -63,6 +64,28 @@ iframe { width:100%; height:880px; border:1px solid var(--border); border-top:0;
 .msg { font-size:.82rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
 .note { font-size:.82rem; line-height:1.6; color:var(--text-faint); max-width:720px; }
 .swatch { width:30px; height:30px; padding:0; border:1px solid var(--border); background:none; }
+nav { display:flex; gap:22px; margin-left:auto; }
+nav a { font-size:.7rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); text-decoration:none; padding-bottom:3px; border-bottom:1px solid transparent; }
+nav a:hover { color:var(--text); } nav a.on { color:var(--text); border-bottom-color:var(--accent); }
+.hclock { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.05rem; color:var(--text-muted); min-width:4.5em; text-align:right; font-variant-numeric:tabular-nums; }
+@media (max-width:760px) { header { flex-wrap:wrap; } nav { order:3; width:100%; margin:6px 0 0; overflow-x:auto; } .hclock { margin-left:auto; } }
+.sec { padding-top:34px; } .sec[hidden], .pk[hidden] { display:none; }
+.clock { margin:6px 0 30px; } .clock .t { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:clamp(3.4rem,9vw,6.4rem); line-height:1; font-variant-numeric:tabular-nums; }
+.clock .t small { font-size:.36em; color:var(--text-faint); margin-left:.25em; } .clock .cap { margin-top:12px; } .clock .note { margin-top:6px; }
+.card.wide { grid-column:span 2; } @media (max-width:620px) { .card.wide { grid-column:auto; } }
+#vSpark svg { display:block; width:100%; height:44px; margin:0 0 12px; }
+.tops { display:grid; grid-template-columns:1fr 1fr; gap:18px; font-size:.8rem; color:var(--text-muted); margin-bottom:12px; } .tops:empty { display:none; }
+.tops ol { margin:6px 0 0; padding-left:18px; } .tops li { margin:3px 0; line-height:1.4; } .tops li span { color:var(--text-faint); }
+.res { position:relative; } .res.used { opacity:.55; } .res .u, .item .u { font-size:.6rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--accent); }
+.res .u { position:absolute; top:5px; left:5px; background:rgba(11,11,12,.85); padding:2px 5px; }
+.tiles .res.sel { border-color:var(--accent); outline:1px solid var(--accent); }
+.stage { width:100%; max-height:76vh; object-fit:contain; display:block; border:1px solid var(--border); background:#151413; }
+.stage.pick { cursor:crosshair; }
+.tabs { margin:0 0 20px; }
+.tbl { width:100%; border-collapse:collapse; font-size:.84rem; margin-top:16px; } .tbl td, .tbl th { text-align:left; padding:9px 10px 9px 0; border-top:1px solid var(--border); vertical-align:top; }
+.tbl th { font-weight:400; font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
+.tbl .ok { color:#8fae86; } .tbl .bad { color:#d0705f; } .tbl .wait { color:var(--text-faint); } .tbl td.n { color:var(--text-muted); font-variant-numeric:tabular-nums; }
+.past { font-size:.84rem; }
 html.locked .wrap{display:none}
 #gate{display:none;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:14px}
 html.locked #gate{display:flex}
@@ -89,26 +112,25 @@ html.locked #gate{display:flex}
 <div class="wrap">
 <header>
   <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
+  <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#settings">Settings</a></nav>
+  <span class="hclock" id="hClock"></span>
   <a class="cap" href="index.html">Back to the wall</a>
 </header>
 
-<h2>Launchpad</h2>
-<div class="grid">
-  <div class="card" id="cVisitors"><h3>Visitors</h3><div class="big" id="vBig">Not set up</div><p id="vText">GoatCounter counts visits without cookies. Each service asks for its own login.</p><div class="links" id="vLinks"></div></div>
-  <div class="card" id="cLetters"><h3>Letters</h3><div class="big" id="lBig">Not set up</div><p id="lText">Buttondown holds the list, the signups and the sending.</p><div class="links" id="lLinks"></div></div>
-  <div class="card"><h3>The site</h3><div class="big" id="sBig">…</div><p>The repository, Google's view of the pages, and where the site is hosted.</p>
-    <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
-  <div class="card"><h3>This browser</h3><p>Leave your own visits out of the count, and keep the Buttondown key here so drafts can go straight to it.</p>
-    <div class="row"><button id="noCount">Count my visits: on</button></div>
-    <label class="f cap" for="bdKey">Buttondown API key</label><input id="bdKey" type="password" autocomplete="off" placeholder="">
-    <div class="row"><button id="bdSave">Keep here</button><button id="bdForget">Forget</button></div><div class="msg" id="kMsg"></div></div>
-</div>
+<section class="sec" id="s-today">
+  <div class="clock"><div class="t" id="clkT"></div><div class="cap" id="clkD"></div><div class="note" id="clkN"></div></div>
+  <div class="grid">
+    <div class="card wide" id="cVisitors"><h3>Visitors · last 7 days</h3><div class="big" id="vBig">Not set up</div><div id="vSpark"></div><p id="vText">GoatCounter counts visits without cookies.</p><div class="tops" id="vTop"></div><div class="links" id="vLinks"></div></div>
+    <div class="card" id="cLetters"><h3>Letters</h3><div class="big" id="lBig">Not set up</div><p id="lText">Buttondown holds the list, the signups and the sending.</p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
+    <div class="card"><h3>The site</h3><div class="big" id="sBig">…</div><p id="sText">The repository, Google's view of the pages, and where the site is hosted.</p>
+      <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
+    <div class="card"><h3>Health</h3><div class="big" id="hBig">Not checked yet</div><p id="hText">Whether every image host, the pages and the services answer.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
+  </div>
+</section>
 
-<h2>Newsletter</h2>
+<section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <label class="f cap" for="nSubject">Subject</label><input id="nSubject">
-    <label class="f cap" for="nIntro">Opening (your words; blank lines make paragraphs)</label><textarea id="nIntro"></textarea>
     <label class="f cap" for="nFind">Add from the archive</label>
     <input id="nFind" placeholder="A title, a maker, a word, or a work's link">
     <div class="row">
@@ -118,12 +140,11 @@ html.locked #gate{display:flex}
     <div class="msg" id="fMsg">Loading the archive…</div>
     <div class="results" id="results"></div>
     <div class="items" id="items"></div>
-    <label class="f cap" for="nOutro">Closing (optional)</label><textarea id="nOutro" style="min-height:44px"></textarea>
     <div class="row" style="margin-top:22px">
       <button id="xDraft">Send to Buttondown as a draft</button><button id="xCopy">Copy the email</button><button id="xDl">Download .html</button><button id="xClear">Start over</button>
     </div>
     <div class="msg" id="xMsg"></div>
-    <p class="note">The draft lands in Buttondown unsent. Look at it there, send yourself a test, then send. Buttondown adds the unsubscribe line at the foot. Pictures load from each museum's server, so check the test email before sending.</p>
+    <p class="note">Write the subject, the opening and the closing straight into the preview. The draft lands in Buttondown unsent: look at it there, send yourself a test, then send. A work marked Used has gone out before.</p>
   </div>
   <div><div class="row" style="margin:0 0 10px;justify-content:space-between"><div class="cap">Preview · click any words to change them</div><div class="row" style="margin:0;gap:6px"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
     <div class="row" style="margin:0 0 6px;gap:6px"><span class="cap" style="margin-right:4px">Layout</span><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
@@ -131,6 +152,61 @@ html.locked #gate{display:flex}
     <div class="inbox"><span class="cap">Subject</span><span id="pSubject" contenteditable="true" data-ph="Click to write a subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
+<h2>Past letters</h2>
+<div id="past" class="msg">Nothing sent from here yet.</div>
+</section>
+
+<section class="sec" id="s-posts" hidden>
+<div class="row tabs"><button data-pk="colour">Colour of the Week</button><button data-pk="look">Look closer</button></div>
+<div class="pk" id="pk-colour">
+  <div class="builder">
+    <div>
+      <div class="row"><input id="cwHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="cwHexT" style="width:110px" aria-label="Hex code"><input id="cwName" style="flex:1;min-width:160px" placeholder="Its name (Madder red, Prussian blue)"></div>
+      <label class="f cap" for="cwCap">Caption on the card</label><input id="cwCap" placeholder="A line, if you want one">
+      <div class="row"><button id="cwFind">Find works in this colour</button><button id="cwAuto">Pick nine again</button></div>
+      <div class="msg" id="cwMsg">Pick a colour. The archive is searched across every colour in each picture.</div>
+      <div class="results tiles" id="cwTiles"></div>
+    </div>
+    <div>
+      <div class="row" style="margin:0 0 8px;gap:6px"><span class="cap">Format</span><button data-cf="story">Story 9:16</button><button data-cf="post">Post 4:5</button><button data-cf="pin">Pin 2:3</button></div>
+      <div class="row" style="margin:0 0 12px;gap:6px"><span class="cap">Look</span><button data-cl="dark">Dark</button><button data-cl="paper">Paper</button></div>
+      <canvas id="cwCanvas" class="stage"></canvas>
+      <div class="row"><button id="cwDl">Download collage</button><button id="cwZip">Download carousel (.zip)</button><button id="cwLink">Copy the colour link</button></div>
+      <div class="msg" id="cwOut"></div>
+    </div>
+  </div>
+</div>
+<div class="pk" id="pk-look" hidden>
+  <div class="builder">
+    <div>
+      <label class="f cap" for="lcFind">Find a detailed work</label><input id="lcFind" placeholder="Bosch, Bruegel, Taima Mandala, a title">
+      <div class="results" id="lcRes"></div>
+      <div class="row"><span class="cap">Crop shape</span><button data-lr="0.8">4:5</button><button data-lr="0.5625">9:16</button><button data-lr="1">1:1</button></div>
+      <div class="msg" id="lcMsg">Pick a work, then drag boxes on it. Each box becomes a slide.</div>
+      <div class="items" id="lcBoxes"></div>
+      <div class="row"><button id="lcZip">Download the slides (.zip)</button><button id="lcClear">Clear the boxes</button></div>
+      <div class="msg" id="lcOut"></div>
+    </div>
+    <div><canvas id="lcStage" class="stage pick"></canvas></div>
+  </div>
+</div>
+</section>
+
+<section class="sec" id="s-health" hidden>
+  <div class="row"><button id="hRun">Check now</button><span class="msg" id="hMsg" style="margin:0"></span></div>
+  <table class="tbl" id="hTable"></table>
+  <p class="note">This page checks from your browser, so it sees what a visitor sees. The weekly sweep runs every Sunday at 11:37 pm Chicago time, checks every file, and sends you a short report.</p>
+</section>
+
+<section class="sec" id="s-settings" hidden>
+<div class="grid">
+  <div class="card"><h3>Your own visits</h3><p>Leave this browser's visits out of the count.</p><div class="row"><button id="noCount">Count my visits: on</button></div></div>
+  <div class="card"><h3>Buttondown</h3><p>The API key lets drafts go straight to Buttondown and shows the list here. It stays in this browser.</p>
+    <input id="bdKey" type="password" autocomplete="off" aria-label="Buttondown API key"><div class="row"><button id="bdSave">Keep here</button><button id="bdForget">Forget</button></div><div class="msg" id="kMsg"></div></div>
+  <div class="card"><h3>GoatCounter</h3><p>A token with "read statistics" shows visits, top works and searches on Today. GoatCounter: Settings, then API. It stays in this browser.</p>
+    <input id="gcKey" type="password" autocomplete="off" aria-label="GoatCounter API token"><div class="row"><button id="gcSave">Keep here</button><button id="gcForget">Forget</button></div><div class="msg" id="gMsg"></div></div>
+</div>
+</section>
 </div>
 
 <script>
@@ -142,17 +218,25 @@ html.locked #gate{display:flex}
                   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
   const link = (href, text) => `<a class="cap" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
+  // ---- sections ----
+  const SECS = ['today', 'letters', 'posts', 'health', 'settings'];
+  function go() { let h = (location.hash || '').slice(1); if (!SECS.includes(h)) h = 'today';
+    SECS.forEach(x => { $('s-' + x).hidden = x !== h; });
+    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
+    document.dispatchEvent(new CustomEvent('off:section', { detail: h })); if (h === 'letters') setTimeout(() => render && render(), 0); }
+  addEventListener('hashchange', go);
+
   // ---- launchpad ----
   if (C.goatcounter) {
     $('vBig').textContent = C.goatcounter + '.goatcounter.com';
-    $('vText').textContent = 'Visits, the pages people land on, where they came from. Sign in with your GoatCounter account.';
+    $('vText').textContent = 'Add a GoatCounter token in Settings to see the numbers here.';
     $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'Open the dashboard');
   } else $('vLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#1-visitors-goatcounter', 'How to set it up');
   const key = () => store.get('officeBdKey', '');
   function letters() {
     if (!C.buttondown) { $('lLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#2-letters-buttondown', 'How to set it up'); return; }
     $('lBig').textContent = 'buttondown.com/' + C.buttondown;
-    $('lText').textContent = 'The signup form on the welcome card sends people here. Your list, your drafts, your sends.';
+    $('lText').textContent = 'Signups from the welcome card land in your Buttondown list.';
     $('lLinks').innerHTML = link('https://buttondown.com/subscribers', 'Subscribers') + link('https://buttondown.com/emails', 'Emails') + link('https://buttondown.com/' + C.buttondown, 'Public page');
     if (!key()) return;
     fetch('https://api.buttondown.com/v1/subscribers?page_size=1', { headers: { Authorization: 'Token ' + key() } })
@@ -178,23 +262,28 @@ html.locked #gate{display:flex}
   const v = Math.floor(Date.now() / 600000);
   const s = document.createElement('script'); s.src = 'data/site.js?o' + v;
   s.onload = () => { W = (window.SEED_WORKS || []).filter(w => !w._broken); W.forEach(w => byId[w.id] = w);
-    const art = W.filter(w => !/^LIT-/.test(w.id)).length;
-    $('sBig').textContent = art.toLocaleString() + ' art · ' + (W.length - art).toLocaleString() + ' words';
-    $('fMsg').textContent = ''; draw(); };
+    const A = window.SEED_WORKS || [], art = A.filter(w => !/^LIT-/.test(w.id)).length;
+    $('sBig').textContent = art.toLocaleString() + ' art · ' + (A.length - art).toLocaleString() + ' words';
+    $('fMsg').textContent = ''; draw(); document.dispatchEvent(new Event('off:works')); };
   s.onerror = () => { $('fMsg').textContent = 'The archive did not load. Reload the page.'; };
   document.head.appendChild(s);
-  fetch('data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); }).catch(() => {});
+  fetch('data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); document.dispatchEvent(new Event('off:detail')); }).catch(() => {});
   const det = w => (D && D[w.id]) || {};
   const isLit = w => /^LIT-/.test(w.id);
   const img = w => { const u = w.imageUrl || ''; return /^https?:/.test(u) ? u : SITE + u.replace(/^\.?\//, ''); };
   const page = w => det(w).slug ? SITE + 'w/' + det(w).slug + '.html' : SITE + '#w/' + w.id;
   const norm = t => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-  function show(list, why) {
-    $('results').innerHTML = list.slice(0, 40).map(w => `<div class="res" data-id="${w.id}" title="Add">${isLit(w)
-      ? `<div class="q">${esc(String(w.hook || '').slice(0, 140))}</div>` : `<img loading="lazy" src="${esc(img(w))}" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div></div>`).join('');
+  // Works already sent in a letter: window.OFF_USED[id] = 'No. 3' (set by office-kit.js from the log and Buttondown).
+  const used = id => (window.OFF_USED || {})[id];
+  const usedTag = id => used(id) ? `<div class="u">Used · ${esc(used(id))}</div>` : '';
+  let lastList = null, lastWhy = '';
+  function show(list, why) { lastList = list; lastWhy = why;
+    $('results').innerHTML = list.slice(0, 40).map(w => `<div class="res${used(w.id) ? ' used' : ''}" data-id="${w.id}" title="Add">${isLit(w)
+      ? `<div class="q">${esc(String(w.hook || '').slice(0, 140))}</div>` : `<img loading="lazy" src="${esc(img(w))}" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div>${usedTag(w.id)}</div>`).join('');
     $('fMsg').textContent = list.length ? (why || '') + 'Click one to add it.' : 'Nothing found.';
   }
+  const fresh = a => { const f = a.filter(w => !used(w.id)); return f.length ? f : a; };
   $('results').onclick = e => { const r = e.target.closest('.res'); if (r) add(r.dataset.id); };
   let tq = 0;
   $('nFind').oninput = () => { clearTimeout(tq); tq = setTimeout(find, 250); };
@@ -210,8 +299,8 @@ html.locked #gate{display:flex}
     show(hits, hits.length + ' found. ');
   }
   const pick = arr => { let t = 0; const ws = arr.map(w => (t += Math.pow(0.3 + (w.taste || w.fame || 0) / 25, 2))); const r = Math.random() * t; return arr[ws.findIndex(x => x >= r)]; };
-  $('aPic').onclick = () => { const a = W.filter(w => !isLit(w) && (w.taste || 0) >= 45 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(a).id); };
-  $('aLine').onclick = () => { const a = W.filter(w => isLit(w) && (w.fame || 0) >= 40 && String(w.hook || '').length < 260 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(a).id); };
+  $('aPic').onclick = () => { const a = W.filter(w => !isLit(w) && (w.taste || 0) >= 45 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(fresh(a)).id); };
+  $('aLine').onclick = () => { const a = W.filter(w => isLit(w) && (w.fame || 0) >= 40 && String(w.hook || '').length < 260 && !state.items.some(i => i.id === w.id)); if (a.length) add(pick(fresh(a)).id); };
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   $('aCol').onclick = () => { const c = rgb($('aHex').value);
     const dist = w => { const p = (w.palette || [])[0]; if (!p) return 1e9; const x = rgb(p); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
@@ -219,13 +308,13 @@ html.locked #gate{display:flex}
 
   // ---- the draft (kept in this browser) ----
   const state = store.get('officeDraft', { subject: '', intro: '', outro: '', items: [] });
-  ['subject', 'intro', 'outro'].forEach(k => { const el = $('n' + k[0].toUpperCase() + k.slice(1)); el.value = state[k] || ''; el.oninput = () => { state[k] = el.value; save(); }; });
+  ['subject', 'intro', 'outro'].forEach(k => { if (state[k] == null) state[k] = ''; });
   function save() { store.set('officeDraft', state); render(); }
   function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
   function draw() {
     $('items').innerHTML = state.items.map((it, i) => { const w = byId[it.id]; if (!w) return '';
       return `<div class="item" data-i="${i}">${isLit(w) ? '<span class="qq">“</span>' : `<img src="${esc(img(w))}" alt="">`}
-        <div class="tx">${esc(w.title)}<div>${esc(w.artist)}${w.dateLabel ? ' · ' + esc(w.dateLabel) : ''}</div></div>
+        <div class="tx">${esc(w.title)}<div>${esc(w.artist)}${w.dateLabel ? ' · ' + esc(w.dateLabel) : ''}</div>${usedTag(w.id)}</div>
         ${!isLit(w) && det(w).note ? `<label><input type="checkbox" data-a="note"${it.note ? ' checked' : ''}>Note</label>` : ''}
         <button data-a="up" aria-label="Move up">↑</button><button data-a="down" aria-label="Move down">↓</button><button data-a="x" aria-label="Remove">×</button></div>`; }).join('');
     render();
@@ -234,7 +323,7 @@ html.locked #gate{display:flex}
     if (a === 'note') L[i].note = b.checked; else if (a === 'x') L.splice(i, 1);
     else { const j = a === 'up' ? i - 1 : i + 1; if (j >= 0 && j < L.length) [L[i], L[j]] = [L[j], L[i]]; }
     draw(); save(); };
-  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent(); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; ['nSubject', 'nIntro', 'nOutro'].forEach(i => $(i).value = ''); draw(); save(); };
+  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent('cleared'); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; draw(); save(); };
   let armed = 0; function confirmClear() { if (Date.now() - armed < 3000) return true; armed = Date.now(); $('xMsg').textContent = 'Click Start over again to clear the draft.'; return false; }
 
   // ---- the email: tables and inline styles, so mail apps keep the look ----
@@ -252,7 +341,11 @@ html.locked #gate{display:flex}
   const last = store.get('officeLast', null);
   if (!state.layout) state.layout = last ? nextLay(last.layout) : 'letter';
   if (!state.issue) state.issue = last ? last.issue + 1 : 1;
-  function markSent() { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout }); }
+  // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
+  function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
+    const log = store.get('officeLog', []).filter(e => !(e.issue === state.issue && e.via === via));
+    log.push({ issue: state.issue, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
+    store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `${LAYS[state.layout][0]} No. ${state.issue} · ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
   let EDIT = false;
@@ -378,11 +471,11 @@ ${close}
       const t = el.innerText.replace(/ /g, ' ').replace(/\n{3,}/g, '\n\n').replace(/\s+$/, '');
       const [k, n] = el.dataset.e.split(':');
       if (k === 'iss') state.iss = el.textContent.replace(/\s+/g, ' ').trim();
-      else if (k === 'intro' || k === 'outro') { state[k] = t; $(k === 'intro' ? 'nIntro' : 'nOutro').value = t; }
+      else if (k === 'intro' || k === 'outro') { state[k] = t; }
       else if (state.items[+n]) state.items[+n][k] = t;
       store.set('officeDraft', state); });
   });
-  $('pSubject').oninput = () => { state.subject = $('pSubject').innerText.trim(); $('nSubject').value = state.subject; store.set('officeDraft', state); };
+  $('pSubject').oninput = () => { state.subject = $('pSubject').innerText.trim(); store.set('officeDraft', state); };
   $('pSubject').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); } };
   document.querySelectorAll('[data-look]').forEach(b => b.onclick = () => { state.look = b.dataset.look; drawLook(); save(); });
   function drawLook() { document.querySelectorAll('[data-look]').forEach(b => b.classList.toggle('on', b.dataset.look === state.look)); }
@@ -401,16 +494,23 @@ ${close}
   $('xDl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fullDoc()], { type: 'text/html' }));
     a.download = (state.subject || 'artchive-letter').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '.html'; a.click(); };
   $('xDraft').onclick = () => {
-    if (!key()) { $('xMsg').textContent = 'Put your Buttondown API key in This browser first (the steps are in BACK-OFFICE.md).'; return; }
+    if (!key()) { $('xMsg').textContent = 'Put your Buttondown API key in Settings first.'; return; }
     if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return; }
     $('xMsg').textContent = 'Sending the draft…';
     fetch('https://api.buttondown.com/v1/emails', { method: 'POST', headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' },
       body: JSON.stringify({ subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), status: 'draft' }) })
       .then(r => r.json().then(j => [r.ok, j], () => [r.ok, {}]))
-      .then(([ok, j]) => { if (ok) markSent(); $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
+      .then(([ok, j]) => { if (ok) markSent('draft'); $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
       .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy the email instead.'; });
   };
   render();
+
+  // ---- for office-kit.js ----
+  window.OFF = { esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add,
+    get W() { return W; }, get byId() { return byId; }, get D() { return D; },
+    reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
+  go();
 })();
 </script>
+<script src="office-kit.js"></script>
 </body></html>

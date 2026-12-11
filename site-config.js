@@ -16,9 +16,22 @@ window.ARTCHIVE = {
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.setAttribute('data-goatcounter', 'https://' + c.goatcounter + '.goatcounter.com/count');
   document.head.appendChild(s);
-  // On the wall, an opened work only changes the address after #, which GoatCounter does not see. Count those opens too.
-  window.addEventListener('hashchange', function () {
+  // On the wall an opened work or a search only changes the address after # or ?q=, which GoatCounter does not see.
+  // Count each opened work once, and each search (2+ letters) once it settles, as an event named search/<words>.
+  var seenW = {}, seenQ = {}, qt = 0;
+  function gc(o) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(o); }
+  function look() {
     var m = /^#w\/([A-Z]+-\d+)/.exec(location.hash);
-    if (m && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: '/artchive/#w/' + m[1], title: document.title });
+    if (m && !seenW[m[1]]) { seenW[m[1]] = 1; gc({ path: '/artchive/#w/' + m[1], title: document.title }); }
+    clearTimeout(qt);
+    qt = setTimeout(function () {
+      var q = ''; try { q = (new URLSearchParams(location.search).get('q') || '').trim().toLowerCase(); } catch (e) {}
+      if (q.length >= 2 && !seenQ[q]) { seenQ[q] = 1; gc({ path: 'search/' + q.slice(0, 80), title: q.slice(0, 80), event: true }); }
+    }, 2500);
+  }
+  ['pushState', 'replaceState'].forEach(function (k) {
+    var f = history[k]; history[k] = function () { var r = f.apply(this, arguments); try { look(); } catch (e) {} return r; };
   });
+  window.addEventListener('hashchange', look); window.addEventListener('popstate', look);
+  window.addEventListener('load', function () { setTimeout(look, 1500); });
 })();
