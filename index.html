@@ -4274,10 +4274,10 @@
     .pv-wall-bar button[data-a="save"] { border-bottom: 1px solid var(--accent); }
     /* the diptych: a picture and a line side by side (9 Dec 2026; pairs from data/diptych.json, tools/pairs/) */
     .footer-row:has(#lbPairBtn) { justify-content: flex-start; gap: 22px; }
-#lbPairBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 28px; margin: -4px -7px -4px auto; padding: 0; color: var(--text-muted); }
+#lbPairBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 36px; margin: -8px -8px -8px auto; padding: 0; color: var(--text-muted); }
     .header-search-icon svg { width: 16px; height: 16px; display: block; }
 #lbPairBtn.pv-pair-ic:hover { color: var(--text); }
-    #lbPairBtn.pv-pair-ic svg { width: 19px; height: 19px; }
+    #lbPairBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-dip { position: fixed; inset: 0; z-index: 900; background: var(--bg, #0b0b0c); display: flex; flex-direction: column; animation: pvFoldIn 240ms ease; }
     .pv-dip[hidden] { display: none; }
     .pv-dip-x { position: absolute; top: 14px; right: 18px; background: none; border: 0; color: var(--text-muted); font-size: 1.5rem; cursor: pointer; z-index: 2; }
@@ -4357,8 +4357,8 @@
       .pv-dip-lock { top: 10px; left: 12px; }
     }
     /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
-    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic { order: 9; margin: -4px -7px -4px -14px; }
-    #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg { width: 19px; height: 19px; }
+    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 36px; padding: 0; margin: -8px -8px -8px 14px; } /* bigger, spaced (Paul, 11 Dec 2026) */
+    #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-studio .pv-dx { animation: none; }
     .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
     .pv-st-tabs button { background: none; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; color: var(--text-muted); font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 10px 0; cursor: pointer; }
