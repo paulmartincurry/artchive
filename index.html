@@ -5003,7 +5003,7 @@
     // A #w/, #b= or ?q= arrival needs the whole library before the app starts, so it loads both now, as before.
     (function () {
       var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = 'data/rest.js?' + v;
-      if (/^#(w\/|b=)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
+      if (/^#(w\/|b=|c=)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
       else window.__pvRestSrc = u;
     })();
   </script>
@@ -11945,6 +11945,12 @@
     await setShade(hexes[0], hexes.length > 1 ? label : nearPigment(hexes[0]), hexes);
   }
   window.pvPalette = usePalette;
+    // A #c=<hex> link (Colour of the Week posts) opens the wall on that colour.
+    (function () {
+      const m = /^#c=([0-9a-f]{6})/i.exec(location.hash); if (!m) return;
+      const hex = '#' + m[1].toLowerCase();
+      Promise.resolve(window.__pvRestP).then(() => setTimeout(() => { try { usePalette([hex], hex); } catch (e) {} }, 300));
+    })();
   window.pvNearPigment = nearPigment; window.pvPaletteOf = paletteOf;   // for the design tools (10 Dec 2026)
   async function usePicture(file) {
     if (!file || !/^image\//.test(file.type)) return;
@@ -12737,7 +12743,7 @@
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
     document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
-    const deep = /^#(w|b)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
+    const deep = /^#(w|b|c)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);
   })();
 
