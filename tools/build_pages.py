@@ -168,6 +168,7 @@ def main():
         page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {MOVE}
+<script>var b=location.search.match(/[?&]b=([^&#]+)/);if(b)location.replace('../index.html#b='+b[1])</script>
 <link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml"><link rel="icon" href="{SITE}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{SITE}apple-touch-icon.png">
 <title>{esc(title)} — {esc(maker)} · The Artchive</title>
 <meta name="description" content="{esc(desc)}">
@@ -176,7 +177,9 @@ def main():
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}w/{w["slug"]}.html">
-{f'<meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">' if img else '<meta name="twitter:card" content="summary">'}
+<meta property="og:site_name" content="The Artchive">
+{f'<meta property="og:image" content="{esc(img)}"><meta property="og:image:alt" content="{esc(title)}, {esc(maker)}">' if img else f'<meta property="og:image" content="{SITE}images/og-artchive.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Artchive">'}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)} — {esc(maker)}"><meta name="twitter:description" content="{esc(desc)}">
 <style>
 body{{margin:0;background:#0b0b0c;color:#eae8e3;font-family:Georgia,'Times New Roman',serif;line-height:1.55}}
 header,main,footer{{max-width:760px;margin:0 auto;padding-left:22px;padding-right:22px}}

@@ -27,6 +27,15 @@
   <script src="site-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- the image hosts most of the wall comes from, warmed before the first tiles ask (11 Dec 2026) -->
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="preconnect" href="https://openaccess-cdn.clevelandart.org">
+  <link rel="preconnect" href="https://www.artic.edu">
+  <link rel="dns-prefetch" href="https://api.nga.gov">
+  <link rel="dns-prefetch" href="https://ids.si.edu">
+  <link rel="dns-prefetch" href="https://images.metmuseum.org">
+  <link rel="dns-prefetch" href="https://1.api.artsmia.org">
+  <link rel="dns-prefetch" href="https://media.getty.edu">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <script defer src="https://cdn.jsdelivr.net/npm/d3@7.4.1/dist/d3.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -4266,6 +4275,8 @@
     .pv-palall:hover { color: var(--text); }
     body.pv-dropping::after { content: 'Drop a picture to find works that look like it'; position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.72); color: #eee; font: 400 1.1rem Inter, sans-serif; letter-spacing: .02em; pointer-events: none; }
     .pv-dl { width: 270px; }
+    .pv-keytoast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 4000; padding: 7px 14px; background: var(--bg, #0b0b0b); color: var(--text, #eee); border: 1px solid var(--hairline, rgba(255,255,255,.18)); font-size: .78rem; letter-spacing: .02em; opacity: 0; pointer-events: none; transition: opacity .2s; }
+    .pv-keytoast.on { opacity: 1; }
     .pv-dl .pv-dl-n { color: var(--text-muted); opacity: .7; font-size: 0.74rem; }
     .pv-wall { position: fixed; z-index: 400; overflow: hidden; cursor: grab; touch-action: none; }
     .pv-wall-f { position: absolute; left: 0; top: 0; border: 1px solid rgba(255,255,255,.85); border-radius: 22px; box-shadow: 0 0 0 9999px rgba(0,0,0,.62); cursor: grab; }
@@ -12468,7 +12479,13 @@
   const unpackId = t => t[0] === 'v' ? 'VAULT-' + t.slice(1) : t[0] === 'l' ? 'LIT-' + t.slice(1) : '';
   window.pvBoardLink = function (name, ids) {
     const packed = ids.map(packId).filter(Boolean).join('.');
-    return location.origin + location.pathname + '#b=' + encodeURIComponent(name || 'Saved') + '~' + packed;
+    const tail = encodeURIComponent(name || 'Saved') + '~' + packed;
+    // Pasted into Slack or iMessage, the link previews as the board's first picture: it points at that work's own page,
+    // which sends a visitor straight on to the board (pro pass, 11 Dec 2026).
+    const lead = ids.map(id => (typeof WORKS !== 'undefined' ? WORKS : SEED_WORKS).find(w => w.id === id)).find(w => w && w.slug && w.itemType !== 'literature' && !w.isDetail)
+      || ids.map(id => (typeof WORKS !== 'undefined' ? WORKS : SEED_WORKS).find(w => w.id === id)).find(w => w && w.slug && !w.isDetail);
+    const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+    return lead ? base + 'w/' + lead.slug + '.html?b=' + tail : location.origin + location.pathname + '#b=' + tail;
   };
   function readBoardHash() {
     const m = location.hash.match(/^#b=([^~]*)~([a-z0-9.]*)$/i); if (!m) return false;
@@ -13172,6 +13189,17 @@
       let mvSet = window.__pvMvSet;
       if (!mvSet) { mvSet = new Set(); for (const w of (typeof WORKS !== 'undefined' && WORKS.length ? WORKS : pool)) if (w.movements) w.movements.split(', ').forEach(x => mvSet.add(normalizeSearchStr(x))); if (window.__pvRestReady) window.__pvMvSet = mvSet; }
       const wideMv = new Set(String(widen(normQ(raw || ''))).split(',').map(x => normalizeSearchStr(x)).filter(x => x && mvSet.has(x)));
+      // Colour words read the picture, not the title (pro pass, 11 Dec 2026): "blue" ranks pictures by how much
+      // measured blue they carry; "blue horse" lifts the blue horses. Two colours mean both together (the weaker counts).
+      const CW = { red: 'Red', scarlet: 'Red', crimson: 'Red', orange: 'Orange', gold: 'Gold', golden: 'Gold', yellow: 'Gold',
+        green: 'Green', blue: 'Blue', blues: 'Blue', brown: 'Brown', black: 'Black', grey: 'Grey', gray: 'Grey', cream: 'Cream', white: 'Cream', beige: 'Cream' };
+      const cTok = toks.filter(t => CW[t]), cNames = [...new Set(cTok.map(t => CW[t]))];
+      const onlyColour = cNames.length && cTok.length === toks.length;
+      const cBonus = w => {
+        if (!cNames.length || w.itemType === 'literature' || !Array.isArray(w.colourStrength)) return 0;
+        const s = Math.min(...cNames.map(n => strength(w, n)));
+        return s < 8 ? (onlyColour ? -0.3 : -0.06) : (onlyColour ? 0.45 : 0.2) * Math.min(1, s / 45);
+      };
       const floor = window.pvSemFloor || 0.56, band = window.pvSemBand || 0.12;
       const scored = [];
       let top = 0;
@@ -13198,6 +13226,8 @@
         if (kw < 0.3 && mvSet.has(rawN) && w.movements && w.movements.split(', ').some(x => normalizeSearchStr(x) === rawN)) kw = 0.3;
         if (kw < 0.2 && wideMv.size && w.movements && w.movements.split(', ').some(x => wideMv.has(normalizeSearchStr(x)))) kw = 0.2;
         if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
+        if (onlyColour && w.itemType !== 'literature') kw = Math.min(kw, 0.06);   // a title that says "Blue" is not a blue picture
+        const cb = cBonus(w); if (cb) { sem += cb; kw = Math.max(0, kw); }
         if (sem > top) top = sem;
         scored.push([w, sem, kw]);
       }
@@ -13483,7 +13513,12 @@
   document.addEventListener('click', (e) => { const x = e.target.closest && e.target.closest('.pv-card-x'); if (!x) return; e.preventDefault(); e.stopPropagation(); const c = x.closest('.pv-savecard, .pv-keys'); if (c) c.hidden = true; }, true);
 
   // ---- keyboard keys ----
-  const KEYS = [['/', 'Search'], ['J  K', 'Next and previous work'], ['S', 'Save'], ['D', 'Download'], ['Esc', 'Close'], ['?', 'These keys']];
+  let toastEl = null;
+  function flash(t) {   // a quiet line at the foot of the screen, for keys that act without a button
+    if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'pv-keytoast'; toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl); }
+    toastEl.textContent = t; toastEl.classList.add('on'); clearTimeout(toastEl._t); toastEl._t = setTimeout(() => toastEl.classList.remove('on'), 1600);
+  }
+  const KEYS = [['/', 'Search'], ['J  K', 'Next and previous work'], ['S', 'Save'], ['D', 'Download'], ['C', 'Copy credit line'], ['L', 'Copy link'], ['Esc', 'Close'], ['?', 'These keys']];
   let help = null;
   function toggleHelp(force) {
     if (!help) {
@@ -13506,6 +13541,8 @@
     else if (low === 'k') { e.preventDefault(); document.getElementById('prevArtBtn').click(); }
     else if (low === 's') { e.preventDefault(); document.getElementById('lbSaveBtn').click(); }
     else if (low === 'd') { e.preventDefault(); if (window.pvTools.download) window.pvTools.download(); }
+    else if (low === 'c' && window.pvTools.copyCredit) { const r = window.pvTools.copyCredit(); if (r) { e.preventDefault(); r.then(ok => flash(ok ? 'Credit copied' : 'Couldn\u2019t copy the credit')); } }
+    else if (low === 'l') { e.preventDefault(); const b = document.getElementById('lbShareBtn'); if (b) b.click(); }
   });
 
   // ---- recent searches ----
@@ -13634,18 +13671,26 @@
     const iiifBase = (u) => { const m = String(u || '').match(/^(.*?\/iiif\/.*?)\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/[^/]+\/0\/(?:default|native)\.\w+$/); return m ? m[1] : null; };
     function sizes(w) {
       const out = [], seen = new Set(), add = (k, label, url, note) => { if (url && !seen.has(url)) { seen.add(url); out.push({ k, label, url, note }); } };
-      add('web', 'Web', w.imageUrl, 'screen size');
+      add('orig', 'Full size', w.highResUrl, "the holder's largest file");   // 11 Dec 2026, Paul: full-res first, one click
       add('print', 'Print', big(w, 2), 'larger file');
-      add('orig', 'Original', w.highResUrl, "the museum's full file");
+      add('web', 'Web', w.imageUrl, 'screen size');
       return out;
     }
     function credit(w) { return w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use.'; }
+    // a credit line ready to paste (11 Dec 2026)
+    function creditLine(w) {
+      const head = [w.title, w.artist && !/^maker unknown$/i.test(w.artist) ? w.artist : '', w.dateLabel].filter(Boolean).join(', ');
+      const link = w.slug ? 'https://www.paulmartincurry.com/artchive/w/' + w.slug + '.html' : '';
+      return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Via The Artchive' + (link ? ' ' + link : '')].filter(Boolean).join(' ');
+    }
+    window.pvCreditLine = creditLine;
     function draw() {
       const w = cur(); if (!w) return;
       const list = sizes(w);
       card.innerHTML = '<div class="pv-sc-h">Download<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Phone wallpaper</span><span class="pv-dl-n">choose the crop</span></button>' +
+        '<button type="button" class="pv-sc-b pv-tc-act" data-k="credit"><span>Copy credit</span><span class="pv-dl-n">C</span></button>' +
         `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>`;
       const img = document.getElementById('lbImage');
       const web = card.querySelector('[data-n="web"]');
@@ -13656,6 +13701,12 @@
         if (o && j.width) o.textContent = j.width + ' × ' + j.height + ' px';
       }).catch(() => {});
     }
+    function copyCredit(w) {
+      const t = creditLine(w);
+      if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(t).then(() => true, () => false);
+      return Promise.resolve(false);
+    }
+    window.pvTools.copyCredit = () => { const w = cur(); if (!w || w.itemType === 'literature') return null; return copyCredit(w); };
     async function save(url, name) {
       try {
         const r = await fetch(url, { mode: 'cors' }); if (!r.ok) throw 0;
@@ -13673,6 +13724,7 @@
       e.stopPropagation();
       const b = e.target.closest('[data-k]'); if (!b) return; const w = cur(); if (!w) return;
       if (b.dataset.k === 'wall') { card.hidden = true; wallpaper(w); return; }
+      if (b.dataset.k === 'credit') { const n = b.querySelector('.pv-dl-n'); copyCredit(w).then(ok => { n.textContent = ok ? 'Copied' : 'Couldn\u2019t copy'; setTimeout(() => { n.textContent = 'C'; }, 1600); }); return; }
       const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
       const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'));
       n.textContent = ok ? 'Saved' : 'Opened'; setTimeout(() => { n.textContent = was; }, 1600);
