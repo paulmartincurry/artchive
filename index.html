@@ -5001,7 +5001,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=3b4ce23975"></script>
+  <script src="data/wall.js?v=26ba0a38d0"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -15657,6 +15657,128 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 .pv-ord button{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);background:rgba(11,11,12,.72);color:#eae8e3;font:400 16px/1 Inter,sans-serif;cursor:pointer;padding:0}
 .pv-ord button:disabled{opacity:.3;cursor:default}
 .pv-ord button:not(:disabled):hover{border-color:#eae8e3}
+</style>
+<script id="boardToolsScript">
+// Present a board, and pull one palette from a whole board (persona test, 11 Dec 2026: the teacher wanted to project a
+// board, the art director a palette for the pitch, not one picture's). Both sit in the Saved view's row of actions.
+(function () {
+  if (typeof state === 'undefined' || typeof getSavedWorksList !== 'function') return;
+  const list = () => getSavedWorksList().filter(w => !w.isDetail || w.imageUrl);
+  const boardName = () => (state.activeStack && state.activeStack !== 'ALL') ? state.activeStack : 'Saved';
+  const E = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
+
+  // ---- Present ----
+  const pv = document.createElement('div'); pv.className = 'pv-present'; pv.hidden = true; pv.setAttribute('role', 'dialog'); pv.setAttribute('aria-label', 'Present');
+  pv.innerHTML = '<div class="pv-pr-stage"></div><div class="pv-pr-cap"></div><div class="pv-pr-n"></div><button type="button" class="pv-pr-x" aria-label="Close">×</button>';
+  document.body.appendChild(pv);
+  const stage = pv.querySelector('.pv-pr-stage'), cap = pv.querySelector('.pv-pr-cap'), num = pv.querySelector('.pv-pr-n');
+  let items = [], at = 0, idle = null;
+  const src = w => { try { return (window.pvBigSrc && window.pvBigSrc(w, 1)) || w.imageUrl; } catch (e) { return w.imageUrl; } };
+  function show(i) {
+    if (!items.length) return;
+    at = (i + items.length) % items.length; const w = items[at];
+    if (w.itemType === 'literature') {
+      stage.innerHTML = `<blockquote>${E(String(w.hook || '').trim())}</blockquote>`;
+      cap.innerHTML = `<b>${E(w.title)}</b><span>${E([w.artist, w.dateLabel, w.translator ? 'tr. ' + w.translator : ''].filter(Boolean).join(' · '))}</span><em>${E(WR[w.wr] || 'Public domain')}</em>`;
+    } else {
+      const im = new Image(); im.alt = [w.title, w.artist].filter(Boolean).join(', '); im.decoding = 'async';
+      im.onerror = () => { if (im.src !== w.imageUrl) im.src = w.imageUrl; };
+      im.src = src(w); stage.innerHTML = ''; stage.appendChild(im);
+      const credit = w.rightsTier === 'free' ? (w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use') : '';
+      cap.innerHTML = `<b>${E(w.title)}</b><span>${E([w.artist, w.dateLabel, w.medium, w.museum].filter(Boolean).join(' · '))}</span><em>${E(credit)}</em>`;
+    }
+    num.textContent = `${at + 1} / ${items.length}`;
+    const nx = items[(at + 1) % items.length]; if (nx && nx.itemType !== 'literature') { const p = new Image(); p.src = src(nx); }
+    wake();
+  }
+  function wake() { pv.classList.remove('pv-pr-idle'); clearTimeout(idle); idle = setTimeout(() => pv.classList.add('pv-pr-idle'), 2500); }
+  function open() {
+    items = list(); if (!items.length) return;
+    pv.hidden = false; document.documentElement.style.overflow = 'hidden'; show(0);
+    try { if (pv.requestFullscreen) pv.requestFullscreen().catch(() => {}); } catch (e) {}
+  }
+  function close() {
+    pv.hidden = true; document.documentElement.style.overflow = ''; clearTimeout(idle);
+    try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
+  }
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && !pv.hidden && pv._fs) close(); pv._fs = !!document.fullscreenElement; });
+  pv.addEventListener('mousemove', wake);
+  pv.addEventListener('click', (e) => {
+    if (e.target.closest('.pv-pr-x')) { close(); return; }
+    show(at + (e.clientX < innerWidth / 3 ? -1 : 1));
+  });
+  let tx = null; pv.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  pv.addEventListener('touchend', e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 40) { e.preventDefault(); show(at + (dx < 0 ? 1 : -1)); } });
+  document.addEventListener('keydown', (e) => {
+    if (pv.hidden) return;
+    if (['ArrowRight', 'ArrowDown', ' ', 'PageDown', 'j'].includes(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); show(at + 1); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'k'].includes(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); show(at - 1); }
+    else if (e.key === 'Home') { e.preventDefault(); e.stopImmediatePropagation(); show(0); }
+    else if (e.key === 'End') { e.preventDefault(); e.stopImmediatePropagation(); show(items.length - 1); }
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); }
+    else e.stopImmediatePropagation();
+  }, true);
+
+  // ---- Board palette: the colours of every picture on the board, weighted by how much of each picture they cover,
+  // pulled into five in OKLab (farthest-point start, so a strong accent that runs through the board keeps its place). ----
+  const toLin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+  const toSrgb = c => { c = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055; return Math.max(0, Math.min(255, Math.round(c * 255))); };
+  function lab(h) { const n = parseInt(h.slice(1), 16), r = toLin(n >> 16 & 255), g = toLin(n >> 8 & 255), b = toLin(n & 255);
+    const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b), m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b), s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s, 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; }
+  function hex(L) { const l = Math.pow(L[0] + 0.3963377774 * L[1] + 0.2158037573 * L[2], 3), m = Math.pow(L[0] - 0.1055613458 * L[1] - 0.0638541728 * L[2], 3), s = Math.pow(L[0] - 0.0894841775 * L[1] - 1.2914855480 * L[2], 3);
+    const r = 4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, g = -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, b = -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s;
+    return '#' + [r, g, b].map(v => toSrgb(v).toString(16).padStart(2, '0')).join('').toUpperCase(); }
+  function boardPalette(ws) {
+    const pts = [];
+    ws.forEach(w => { if (w.itemType === 'literature') return; (w.palette || []).slice(0, 5).forEach((h, i) => { if (/^#[0-9a-f]{6}$/i.test(h)) pts.push({ p: lab(h), w: [5, 4, 3, 2, 1][i] }); }); });
+    if (!pts.length) return [];
+    const d2 = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2;
+    const k = Math.min(5, pts.length); const C = [pts.slice().sort((a, b) => b.w - a.w)[0].p.slice()];
+    while (C.length < k) { let best = null, bd = -1; pts.forEach(q => { const d = Math.min(...C.map(c => d2(c, q.p))) * q.w; if (d > bd) { bd = d; best = q; } }); C.push(best.p.slice()); }
+    let wsum = [];
+    for (let it = 0; it < 14; it++) {
+      const acc = C.map(() => [0, 0, 0, 0]);
+      pts.forEach(q => { let bi = 0, bd = 1e9; C.forEach((c, i) => { const d = d2(c, q.p); if (d < bd) { bd = d; bi = i; } }); const a = acc[bi]; a[0] += q.p[0] * q.w; a[1] += q.p[1] * q.w; a[2] += q.p[2] * q.w; a[3] += q.w; });
+      acc.forEach((a, i) => { if (a[3]) C[i] = [a[0] / a[3], a[1] / a[3], a[2] / a[3]]; }); wsum = acc.map(a => a[3]);
+    }
+    return C.map((c, i) => [c, wsum[i]]).sort((a, b) => b[1] - a[1]).map(x => hex(x[0])).filter((h, i, a) => a.indexOf(h) === i);
+  }
+  async function openPalette() {
+    if (!window.pvStudio) return;
+    const ws = list().filter(w => w.itemType !== 'literature'); if (!ws.length) return;
+    if (ws.some(w => !w.slug)) await new Promise(r => { const t = setTimeout(r, 6000); window.addEventListener('artchive:detail', () => { clearTimeout(t); r(); }, { once: true }); });
+    const pal = boardPalette(ws); if (!pal.length) return;
+    // a stand-in work: the board's name as the title, its colours as the palette, no picture (the card sets the title instead)
+    window.pvStudio.open({ id: 'board', slug: 'board', itemType: 'art', title: boardName(), artist: `Board of ${ws.length}`, palette: pal, imageUrl: '' }, 'colours');
+  }
+  window.pvPresent = { open, close, show }; window.pvBoardPalette = boardPalette;
+
+  const tear = document.getElementById('exportTearSheetBtn');
+  if (tear) {
+    const anchor = document.getElementById('collageBtn') || tear;
+    const mk = (id, label, tip, fn) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'text-action'; b.id = id; b.textContent = label; b.dataset.tip = tip;
+      b.addEventListener('click', (e) => { e.stopPropagation(); fn(); }); return b; };
+    const pb = mk('presentBtn', 'Present', 'Shows the board full screen, one work at a time, with its caption and credit. Arrow keys or a click move on; Esc leaves.', open);
+    const cb = mk('boardPaletteBtn', 'Palette', 'Pulls five colours from every picture on the board, as a swatch card, .ase or .css.', openPalette);
+    anchor.parentNode.insertBefore(cb, anchor.nextSibling); anchor.parentNode.insertBefore(pb, anchor.nextSibling);
+  }
+})();
+</script>
+<style id="boardToolsStyles">
+.pv-present{position:fixed;inset:0;z-index:10050;background:#000;color:#eae8e3;cursor:default;user-select:none}
+.pv-present[hidden]{display:none}
+.pv-present.pv-pr-idle{cursor:none}
+.pv-pr-stage{position:absolute;inset:4vh 4vw 15vh;display:flex;align-items:center;justify-content:center}
+.pv-pr-stage img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.pv-pr-stage blockquote{margin:0;max-width:30ch;font:italic 400 clamp(26px,4vw,56px)/1.3 'Cormorant Garamond',Georgia,serif;white-space:pre-line;text-align:left}
+.pv-pr-cap{position:absolute;left:4vw;right:16vw;bottom:4vh;display:flex;flex-direction:column;gap:3px;font:400 14px/1.4 Inter,sans-serif;color:#a29e95}
+.pv-pr-cap b{font:500 clamp(20px,2vw,28px)/1.2 'Cormorant Garamond',Georgia,serif;color:#eae8e3}
+.pv-pr-cap em{font-style:normal;font-size:12px;opacity:.8}
+.pv-pr-n{position:absolute;right:4vw;bottom:4vh;font:500 11px Inter,sans-serif;letter-spacing:.14em;color:#7d796f}
+.pv-pr-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#a29e95;font:300 30px/1 Inter,sans-serif;cursor:pointer;transition:opacity .3s}
+.pv-pr-idle .pv-pr-x,.pv-pr-idle .pv-pr-n{opacity:0}
 </style>
 </body>
 </html>
