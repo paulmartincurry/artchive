@@ -67,6 +67,24 @@ def neighbour(o, same_maker=False):
         ar = 1
     return f'<a href="{o["slug"]}.html" title="{alt}"><img loading="lazy" decoding="async" src="{esc(thumb(o))}" alt="{alt}" style="width:{round(112 * ar)}px"></a>'
 
+TEXT_SOURCES = [
+    ('gutenberg.', 'Project Gutenberg'), ('archive.org', 'Internet Archive'), ('poetryintranslation.com', 'Poetry in Translation'),
+    ('wikisource.org', 'Wikisource'), ('wikipedia.org', 'Wikipedia'), ('presidency.ucsb.edu', 'The American Presidency Project'),
+    ('loc.gov', 'Library of Congress'), ('clearquran.com', 'The Clear Quran'), ('dhammatalks.org', 'dhammatalks.org'),
+    ('law.cornell.edu', 'Legal Information Institute, Cornell'), ('poetryfoundation.org', 'Poetry Foundation'),
+    ('standardebooks.org', 'Standard Ebooks'), ('gospels.net', 'gospels.net'), ('poetrydb.org', 'PoetryDB'),
+    ('nasa.gov', 'NASA'), ('sefaria.org', 'Sefaria'), ('archives.gov', 'National Archives'), ('govinfo.gov', 'GovInfo'),
+    ('accesstoinsight.org', 'Access to Insight')]
+
+
+def text_source(url):
+    host = re.sub(r'^www\.', '', (re.match(r'https?://([^/]+)', url or '') or [None, ''])[1])
+    for k, name in TEXT_SOURCES:
+        if k in host:
+            return name
+    return host
+
+
 def main():
     # picture search reads the picture fingerprints from data/ (2 Dec 2026); keep them in step with the cache
     import shutil
@@ -90,6 +108,12 @@ def main():
             cand = f'{base}-{n}'; n += 1
         w['slug'] = cand
         used.add(cand)
+
+    # Writing has no holder. Every piece used to carry the placeholder "Pocket Poets Canon", which read as a fake
+    # provenance (persona test, 11 Dec 2026). The slot now names where the text was taken from, by its source address.
+    for w in works:
+        if w.get('itemType') == 'literature' and w.get('museum') in (None, '', 'Pocket Poets Canon'):
+            w['museum'] = text_source(w.get('sourceUrl'))
 
     open(DATA, 'w', encoding='utf-8').write(raw[:a] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + raw[b:])
 

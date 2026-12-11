@@ -4447,7 +4447,12 @@
     .pv-st-fold[open] > :not(summary) { margin-bottom: 8px; }
     .pv-st-row .pv-dx-quiet.on { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
     .pv-dx-pv.pv-st-grab canvas { cursor: grab; touch-action: none; }
-  </style>
+  .pv-pile-menu{position:fixed;z-index:9000;width:260px;background:var(--bg,#0b0b0c);border:1px solid rgba(255,255,255,.16);padding:4px;display:flex;flex-direction:column}
+.pv-pile-menu button{background:none;border:0;color:inherit;text-align:left;padding:9px 10px;font:500 12px Inter,sans-serif;cursor:pointer}
+.pv-pile-menu button span{display:block;font-weight:400;font-size:11px;opacity:.6;margin-top:2px}
+.pv-pile-menu button:hover{background:rgba(255,255,255,.06)}
+body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-pile-menu button:hover{background:rgba(0,0,0,.05)}
+</style>
 </head>
 <body>
   <div id="pvBoot" aria-hidden="true"><span>THE ARTCHIVE</span></div>
@@ -4770,8 +4775,8 @@
     <div class="saved-kit-actions">
       <button class="text-action" id="copyCssKitBtn" style="display:none;">Copy CSS Palette + Hooks</button>
       <button class="text-action" id="exportJsonPackBtn" style="display:none;">Export JSON Pack</button>
-      <button class="text-action" id="exportTearSheetBtn" data-tip="Opens one printable page of the works in view, each with its label, credit and a link to the file.">Tear sheet</button>
-      <button class="pill active" id="downloadPileBtn" type="button" data-tip="Downloads a .zip of the free-to-use files in view, full size, with a credits file. Look-and-learn works are listed, not included.">Download pile</button>
+      <button class="text-action" id="exportTearSheetBtn" data-tip="Opens the board as one printable page, in board order, with each label, credit and note. Print it or save it as a PDF.">Tear sheet</button>
+      <button class="pill active" id="downloadPileBtn" type="button" data-tip="Downloads a .zip of the board: the pictures at full size or deck size, a credits file, and the writing as lines.txt.">Download pile</button>
     </div>
     <div class="stack-bar-row">
       <div class="stack-pills-wrap" id="stackPillsRow"></div>
@@ -4984,7 +4989,7 @@
 
 
 
-  <script src="data/wall.js?v=c05def5922"></script>
+  <script src="data/wall.js?v=3b4ce23975"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -7386,13 +7391,13 @@
     }
 
     // Saved Stash Export: Copy CSS Variables + Hooks OR Download Self-Contained Tear Sheet (.html)
+    // In board order (persona test, 11 Dec 2026): a board's own order, or the order things were saved for All Saved.
     function getSavedWorksList() {
-      if (state.activeStack !== 'ALL') {
-        const ids = state.stacks[state.activeStack] || [];
-        return WORKS.filter(w => ids.includes(w.id));
-      }
-      return WORKS.filter(w => state.savedIds.has(w.id));
+      const byId = new Map(WORKS.map(w => [w.id, w]));
+      const ids = state.activeStack !== 'ALL' ? (state.stacks[state.activeStack] || []) : Array.from(state.savedIds);
+      return ids.map(id => byId.get(id)).filter(Boolean);
     }
+    window.pvSavedList = getSavedWorksList;
 
     // Download pile: the free-to-use files in the current board (or all saved), zipped with a credits file.
     // Files are fetched in the browser; a holder that refuses cross-origin fetches is listed in the credits instead.
@@ -7442,14 +7447,42 @@
       if (w.sourceUrl) bits.push(w.sourceUrl);
       return bits.join('\n');
     }
-    document.getElementById('downloadPileBtn').addEventListener('click', async (e) => {
-      const btn = e.currentTarget;
-      if (btn.dataset.busy) return;
-      const art = getSavedWorksList().filter(w => w.itemType !== 'literature');
-      const free = art.filter(w => w.rightsTier === 'free');
-      const look = art.filter(w => w.rightsTier !== 'free');
+    // Download pile (11 Dec 2026, persona test): a choice of Full size or Deck size (JPEGs at 2,400 px on the long side,
+    // so a pitch board doesn't come to 176 MB), and the writing comes along as lines.txt instead of being dropped.
+    const pileBtn = document.getElementById('downloadPileBtn');
+    let pileMenu = null;
+    function closePileMenu() { if (pileMenu) { pileMenu.remove(); pileMenu = null; } }
+    pileBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (pileBtn.dataset.busy) return;
+      if (pileMenu) { closePileMenu(); return; }
+      pileMenu = document.createElement('div'); pileMenu.className = 'pv-pile-menu';
+      pileMenu.innerHTML = '<button type="button" data-m="full">Full size<span>The largest file each holder gives</span></button><button type="button" data-m="deck">Deck size<span>JPEGs, 2,400 px on the long side</span></button>';
+      const r = pileBtn.getBoundingClientRect();
+      pileMenu.style.left = Math.max(8, Math.min(r.left, innerWidth - 268)) + 'px'; pileMenu.style.top = (r.bottom + 6) + 'px';
+      document.body.appendChild(pileMenu);
+      pileMenu.addEventListener('click', (ev) => { const b = ev.target.closest('button[data-m]'); if (!b) return; ev.stopPropagation(); const m = b.dataset.m; closePileMenu(); runPile(m); });
+      setTimeout(() => document.addEventListener('click', closePileMenu, { once: true }), 0);
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && pileMenu) { e.stopImmediatePropagation(); closePileMenu(); } }, true);
+    window.addEventListener('scroll', closePileMenu, { passive: true });
+    async function toDeck(data, type) {
+      try {
+        const bmp = await createImageBitmap(new Blob([data], { type: type || 'image/jpeg' }));
+        const k = Math.min(1, 2400 / Math.max(bmp.width, bmp.height));
+        const c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+        const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0, c.width, c.height);
+        const blob = await new Promise(res => c.toBlob(res, 'image/jpeg', 0.9));
+        return blob ? new Uint8Array(await blob.arrayBuffer()) : null;
+      } catch (err) { return null; }
+    }
+    async function runPile(mode) {
+      const btn = pileBtn;
+      const list = getSavedWorksList();
+      const free = list.filter(w => w.itemType !== 'literature' && w.rightsTier === 'free');
+      const lines = list.filter(w => w.itemType === 'literature');
       const orig = btn.textContent;
-      if (!free.length) { btn.textContent = 'Nothing free to take here'; setTimeout(() => { btn.textContent = orig; }, 1800); return; }
+      if (!free.length && !lines.length) { btn.textContent = 'Nothing here to take'; setTimeout(() => { btn.textContent = orig; }, 1800); return; }
       btn.dataset.busy = '1';
       const files = []; const credits = []; const missed = [];
       for (let i = 0; i < free.length; i++) {
@@ -7468,10 +7501,11 @@
             } catch (err) { r = null; }
           }
           if (!r || !r.ok) throw new Error('unreachable');
-          const data = new Uint8Array(await r.arrayBuffer());
+          let data = new Uint8Array(await r.arrayBuffer());
           if (data.length > 80e6) throw new Error('too large');
           const type = r.headers.get('content-type') || '';
-          const ext = /png/.test(type) ? 'png' : /webp/.test(type) ? 'webp' : /gif/.test(type) ? 'gif' : /tiff/.test(type) ? 'tif' : 'jpg';
+          let ext = /png/.test(type) ? 'png' : /webp/.test(type) ? 'webp' : /gif/.test(type) ? 'gif' : /tiff/.test(type) ? 'tif' : 'jpg';
+          if (mode === 'deck' && ext !== 'tif') { const d = await toDeck(data, type); if (d) { data = d; ext = 'jpg'; } }
           const fname = `${String(files.length + 1).padStart(2, '0')} ${safeName(w.artist)} - ${safeName(w.title)}.${ext}`;
           files.push({ name: fname, data });
           credits.push(`${fname}\n${creditLine(w)}`);
@@ -7479,21 +7513,29 @@
           missed.push(`${creditLine(w)}\nFile: ${url}`);
         }
       }
+      const nImg = files.length;
       let txt = `The Artchive — download pile\n${new Date().toISOString().slice(0, 10)}\n\n` + credits.join('\n\n');
       if (missed.length) txt += `\n\n\nThese holders would not hand the file to the browser. Open each link to save it:\n\n` + missed.join('\n\n');
-      if (look.length) txt += `\n\n\nLook and learn (in copyright, not included):\n` + look.map(w => `${w.title} — ${w.artist}`).join('\n');
-      files.push({ name: 'credits.txt', data: new TextEncoder().encode(txt + '\n') });
+      if (lines.length) txt += `\n\n\nThe writing on this board is in lines.txt.`;
+      if (nImg || missed.length) files.push({ name: 'credits.txt', data: new TextEncoder().encode(txt + '\n') });
+      if (lines.length) {
+        const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
+        const lt = lines.map(w => [String(w.hook || '').trim(), '', '— ' + [w.artist, w.title, w.dateLabel].filter(Boolean).join(', ') + (w.translator ? ` (tr. ${w.translator})` : ''),
+          WR[w.wr] || 'Public domain', w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : ''].filter((x, k) => k === 1 || x).join('\n')).join('\n\n* * *\n\n');
+        files.push({ name: 'lines.txt', data: new TextEncoder().encode(lt + '\n') });
+      }
       const blob = makeZip(files);
       const board = state.activeStack !== 'ALL' ? state.activeStack : 'saved';
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `artchive-${safeName(board).toLowerCase().replace(/\s+/g, '-')}.zip`;
+      a.download = `artchive-${safeName(board).toLowerCase().replace(/\s+/g, '-')}${mode === 'deck' ? '-deck' : ''}.zip`;
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 60000);
-      btn.textContent = missed.length ? `Done · ${files.length - 1} files, ${missed.length} as links` : `Done · ${files.length - 1} files`;
+      const parts = [nImg ? `${nImg} ${nImg === 1 ? 'file' : 'files'}` : '', missed.length ? `${missed.length} as links` : '', lines.length ? `${lines.length} ${lines.length === 1 ? 'line' : 'lines'}` : ''].filter(Boolean);
+      btn.textContent = 'Done · ' + parts.join(', ');
       delete btn.dataset.busy;
       setTimeout(() => { btn.textContent = orig; }, 4000);
-    });
+    }
 
     document.getElementById('copyCssKitBtn').addEventListener('click', (e) => {
       const saved = getSavedWorksList();
@@ -7519,39 +7561,67 @@
       setTimeout(() => { btn.textContent = orig; }, 1600);
     });
 
+    // Tear sheet (rebuilt 11 Dec 2026 after the persona test): one printable page of the board, in board order, with the
+    // board's name. It opens in a new tab (Paper by default, Dark one click away) and prints or saves as PDF from there.
+    // Writing keeps its line breaks and shows the quote once, with the writer, translator and what a reader may do with it.
     document.getElementById('exportTearSheetBtn').addEventListener('click', () => {
-      const saved = getSavedWorksList();
+      const saved = getSavedWorksList().filter(w => !w._broken || w.itemType === 'literature');
       if (saved.length === 0) return;
-      const cardsHtml = saved.map(w => {
-        const swatches = (w.palette || []).map(hex => `<span style="display:inline-block;width:16px;height:16px;border-radius:50%;background:${hex};border:1px solid rgba(255,255,255,0.2);margin-right:6px;" title="${hex}"></span>`).join('');
-        const visualBlock = w.itemType === 'literature'
-          ? `<div style="padding:32px;background:#141312;border:1px solid rgba(255,255,255,0.12);font-family:Georgia,serif;font-style:italic;font-size:1.35rem;line-height:1.45;">“${w.hook || w.excerpt}”</div>`
-          : `<img src="${w.imageUrl}" alt="${w.title}" style="width:100%;height:auto;display:block;background:#141416;" />`;
-        const rightsBit = w.itemType === 'literature' ? '' : (w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : 'In copyright. Look and learn.');
-        const linkBit = w.itemType !== 'literature' && w.rightsTier === 'free' && w.highResUrl
-          ? `<a href="${w.highResUrl}" target="_blank" style="color:#8a8780;font-size:0.75rem;text-decoration:none;">Full-size file ↗</a>`
-          : (w.sourceUrl ? `<a href="${w.sourceUrl}" target="_blank" style="color:#8a8780;font-size:0.75rem;text-decoration:none;">Source ↗</a>` : '');
-        return `
-          <div style="break-inside:avoid;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,0.1);">
-            ${visualBlock}
-            <h2 style="font-family:Georgia,serif;font-weight:500;font-size:1.25rem;margin:14px 0 4px;">${w.title}</h2>
-            <div style="font-size:0.8rem;color:#9a968e;margin-bottom:10px;">${[w.artist, w.dateLabel, w.medium, w.dimensions, w.museum].filter(Boolean).join(' · ')}</div>
-            <div style="font-size:0.72rem;color:#8a8780;margin-bottom:10px;">${rightsBit}</div>
-            <div style="margin-bottom:10px;">${swatches}</div>
-            <div style="font-family:Georgia,serif;font-style:italic;font-size:0.95rem;color:#c8c3b8;margin-bottom:10px;">${w.quote ? `“${w.quote}” — ${w.quoteAuthor}` : ''}</div>
-            ${linkBit}
-          </div>
-        `;
+      const E = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const board = state.activeStack !== 'ALL' ? state.activeStack : 'Saved';
+      const firstSize = d => String(d || '').replace(/^(framed|unframed|overall|image|sheet|plate)\s*:\s*/i, '').split(/;\s*(?:framed|unframed|overall|sheet|image|plate|mount)\s*:/i)[0].trim();
+      const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
+      const page = w => {
+        const slug = w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : '';
+        return slug ? `<a href="${E(slug)}">${E(slug.replace(/^https:\/\/www\./, ''))}</a>` : '';
+      };
+      const cards = saved.map((w, i) => {
+        const n = `<div class="n">${String(i + 1).padStart(2, '0')}</div>`;
+        if (w.itemType === 'literature') {
+          const credit = [w.artist, w.dateLabel, w.translator ? 'tr. ' + w.translator : ''].filter(Boolean).join(' · ');
+          return `<div class="card lit">${n}<blockquote>${E(String(w.hook || '').trim())}</blockquote>
+            <h2>${E(w.title)}</h2><div class="lab">${E(credit)}</div>
+            <div class="r">${E(WR[w.wr] || 'Public domain')}${w.museum ? ' · Text from ' + E(w.museum) : ''}</div>
+            ${w.note ? `<p class="note">${E(w.note)}</p>` : ''}<div class="lk">${page(w)}</div></div>`;
+        }
+        const lab = [w.artist, w.dateLabel, w.medium, firstSize(w.dimensions), w.museum].filter(Boolean).join(' · ');
+        const rights = w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
+        const file = w.highResUrl ? ` · <a href="${E(w.highResUrl)}">Full-size file</a>` : '';
+        return `<div class="card">${n}<img src="${E(w.imageUrl)}" alt="${E(w.title + (w.artist ? ', ' + w.artist : ''))}">
+          <h2>${E(w.title)}</h2><div class="lab">${E(lab)}</div>${w.movement ? `<div class="lab mv">${E(w.movement)}</div>` : ''}
+          <div class="r">${E(rights)}</div>${w.note ? `<p class="note">${E(w.note)}</p>` : ''}<div class="lk">${page(w)}${file}</div></div>`;
       }).join('');
-
-      const sheetDoc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>The Artchive — Tear Sheet</title></head><body style="background:#0b0b0c;color:#eae8e3;font-family:-apple-system,sans-serif;padding:48px;max-width:1400px;margin:0 auto;"><h1 style="font-family:Georgia,serif;font-weight:400;letter-spacing:0.06em;margin-bottom:32px;border-bottom:1px solid rgba(255,255,255,0.12);padding-bottom:16px;">THE ARTCHIVE — SAVED TEAR SHEET (${saved.length} WORKS)</h1><div style="column-count:3;column-gap:32px;">${cardsHtml}</div></body></html>`;
-      const blob = new Blob([sheetDoc], { type: 'text/html' });
+      const date = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
+      const doc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${E(board)} · The Artchive</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--ink:#1b1a18;--mute:#6f6a60;--line:#d9d3c6}
+body.dark{--bg:#0b0b0c;--ink:#eae8e3;--mute:#9a968e;--line:#2a2927}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 13px/1.5 Inter,system-ui,sans-serif;padding:40px 48px}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:28px;gap:24px}
+h1{font:500 34px/1.1 'Cormorant Garamond',Georgia,serif;margin:0}.meta{color:var(--mute);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+.tools{display:flex;gap:8px}.tools button{font:500 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:none;color:var(--ink);border:1px solid var(--line);padding:7px 12px;cursor:pointer}
+.tools button.on{border-color:#7a2a24;color:#7a2a24}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 40px}
+.card{break-inside:avoid;page-break-inside:avoid}.card img{width:100%;height:auto;max-height:440px;object-fit:contain;object-position:left top;display:block;margin-bottom:12px}
+.n{color:var(--mute);font-size:10px;letter-spacing:.14em;margin-bottom:6px}
+h2{font:500 20px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 0 4px}.lab{color:var(--mute);font-size:12px}.mv{font-style:italic}
+.r{color:var(--mute);font-size:11px;margin-top:6px}.note{font-size:12.5px;margin:10px 0 0;max-width:60ch}
+.lk{font-size:11px;margin-top:8px}.lk a{color:var(--mute)}
+blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamond',Georgia,serif;white-space:pre-line}
+@media (max-width:720px){body{padding:24px}.grid{grid-template-columns:1fr}}
+@media print{@page{margin:14mm}body{padding:0;background:#fff;color:#111}body.dark{background:#0b0b0c}.tools{display:none}.lk a{color:inherit;text-decoration:none}}
+</style></head><body>
+<header><div><h1>${E(board)}</h1><div class="meta">The Artchive · ${saved.length} ${saved.length === 1 ? 'work' : 'works'} · ${E(date)}</div></div>
+<div class="tools"><button type="button" class="on" data-l="paper">Paper</button><button type="button" data-l="dark">Dark</button><button type="button" data-p>Print or save as PDF</button></div></header>
+<div class="grid">${cards}</div>
+<script>document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark',b.dataset.l==='dark');document.querySelectorAll('[data-l]').forEach(x=>x.classList.toggle('on',x===b));});document.querySelector('[data-p]').onclick=()=>print();<\/script>
+</body></html>`;
+      const blob = new Blob([doc], { type: 'text/html' });
       const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'the-artchive-tear-sheet.html';
-      a.click();
-      URL.revokeObjectURL(url);
+      const tab = window.open(url, '_blank');
+      if (!tab) { const a = document.createElement('a'); a.href = url; a.download = `${board.replace(/[^\w\- ]+/g, '').trim() || 'board'} - tear sheet.html`; document.body.appendChild(a); a.click(); a.remove(); }
+      setTimeout(() => URL.revokeObjectURL(url), 120000);
     });
 
     // Wire events
@@ -8119,7 +8189,7 @@
       });
       if (chosen) {
         if (!state.stacks[chosen]) state.stacks[chosen] = [];
-        state.stacks[chosen].unshift(w.id);
+        state.stacks[chosen].push(w.id);
         state.savedIds.add(w.id);
         lbSaveBtn.textContent = 'Saved ✓';
         lbSaveBtn.classList.add('active');
@@ -9852,7 +9922,7 @@
       return s.replace(/['’`“”—–\-/.,:;!?()[\]{}+&]+/g, ' ').replace(/\s+/g, ' ').trim();
     }
 
-    const SEARCH_STOP_WORDS = new Set(['a', 'an', 'and', 'the', 'of', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'about']);
+    const SEARCH_STOP_WORDS = new Set(['a', 'an', 'and', 'the', 'of', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'about', 'over', 'from', 'into', 'onto', 'upon']);
 
     // Maps natural creative vocabulary directly onto underlying Mood, Subject, Color, Medium & Format tags
     const CREATIVE_SYNONYM_MAP = {
@@ -12543,7 +12613,7 @@
       const b = e.target.closest('[data-b]');
       if (b) {
         const n = b.dataset.b, list = state.stacks[n] || (state.stacks[n] = []);
-        const i = list.indexOf(w.id); if (i >= 0) list.splice(i, 1); else list.unshift(w.id);
+        const i = list.indexOf(w.id); if (i >= 0) list.splice(i, 1); else list.push(w.id);
         after(); draw(); return;
       }
       if (e.target.closest('[data-unsave]')) {
@@ -12556,7 +12626,7 @@
       e.preventDefault();
       const w = cur(); const inp = card.querySelector('input'); const n = (inp.value || '').trim(); if (!w || !n) return;
       if (!state.stacks[n]) state.stacks[n] = [];
-      if (!state.stacks[n].includes(w.id)) state.stacks[n].unshift(w.id);
+      if (!state.stacks[n].includes(w.id)) state.stacks[n].push(w.id);
       after(); draw();
     });
     document.addEventListener('click', (e) => { if (!card.hidden && !card.contains(e.target) && e.target !== btn) close(); });
@@ -13193,13 +13263,26 @@
       // measured blue they carry; "blue horse" lifts the blue horses. Two colours mean both together (the weaker counts).
       const CW = { red: 'Red', scarlet: 'Red', crimson: 'Red', orange: 'Orange', gold: 'Gold', golden: 'Gold', yellow: 'Gold',
         green: 'Green', blue: 'Blue', blues: 'Blue', brown: 'Brown', black: 'Black', grey: 'Grey', gray: 'Grey', cream: 'Cream', white: 'Cream', beige: 'Cream' };
-      const cTok = toks.filter(t => CW[t]), cNames = [...new Set(cTok.map(t => CW[t]))];
+      // More colour words (persona test, 11 Dec 2026): a mixed colour means both together, as two colour words do.
+      Object.assign(CW, { teal: ['Green', 'Blue'], turquoise: ['Green', 'Blue'], aqua: ['Green', 'Blue'], cyan: ['Green', 'Blue'], aquamarine: ['Green', 'Blue'],
+        cobalt: 'Blue', ultramarine: 'Blue', azure: 'Blue', indigo: 'Blue', emerald: 'Green', olive: 'Green', viridian: 'Green', ochre: 'Gold', amber: 'Gold',
+        mustard: 'Gold', rust: 'Orange', vermilion: 'Red', sienna: 'Brown', umber: 'Brown', ivory: 'Cream', silver: 'Grey', charcoal: 'Black' });
+      const cTok = toks.filter(t => CW[t]), cNames = [...new Set(cTok.flatMap(t => [].concat(CW[t])))];
       const onlyColour = cNames.length && cTok.length === toks.length;
       const cBonus = w => {
         if (!cNames.length || w.itemType === 'literature' || !Array.isArray(w.colourStrength)) return 0;
         const s = Math.min(...cNames.map(n => strength(w, n)));
         return s < 8 ? (onlyColour ? -0.3 : -0.06) : (onlyColour ? 0.45 : 0.2) * Math.min(1, s / 45);
       };
+      // A decade ("1920s", "twenties", "jazz age") reads the date, not the words (persona test, 11 Dec 2026).
+      const DEC_WORDS = { twenties: 1920, thirties: 1930, forties: 1940, fifties: 1950, sixties: 1960, seventies: 1970, eighties: 1980, nineties: 1990 };
+      const rawLow = String(raw || '').toLowerCase();
+      let decSpan = null, decToks = [];
+      const dm = rawLow.match(/\b(1[0-9]|20)([0-9])0s\b/);
+      if (dm) { const y0 = Number(dm[1] + dm[2] + '0'); decSpan = [y0, y0 + 9]; decToks = toks.filter(t => /^(1[0-9]|20)[0-9]0s?$/.test(t)); }
+      else if (/\b(jazz age|roaring twenties)\b/.test(rawLow)) { decSpan = [1918, 1932]; decToks = toks.filter(t => ['jazz', 'age', 'roaring', 'twenties'].includes(t)); }
+      else { const t = toks.find(t => DEC_WORDS[t]); if (t) { decSpan = [DEC_WORDS[t], DEC_WORDS[t] + 9]; decToks = [t]; } }
+      const onlyDecade = !!decSpan && decToks.length >= toks.length;
       const floor = window.pvSemFloor || 0.56, band = window.pvSemBand || 0.12;
       const scored = [];
       let top = 0;
@@ -13222,12 +13305,16 @@
             else if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) kw = 0.06;
           }
         }
+        // the search is the whole title, word for word: it leads over titles that only contain it ("the starry night", 11 Dec 2026)
+        if (kw >= 0.3 && toks.length > 1) { const tn = normalizeSearchStr(w.title || '').replace(/^(the|a|an) /, ''); if (tn === rawN.replace(/^(the|a|an) /, '')) kw = 0.36; }
         // the whole search is a movement, school or ware by name ("school of paris", "kesi"): as strong as a phrase in the title (7 Dec 2026)
-        if (kw < 0.3 && mvSet.has(rawN) && w.movements && w.movements.split(', ').some(x => normalizeSearchStr(x) === rawN)) kw = 0.3;
+        // and a named branch of it counts too ("romanticism" finds the German Romantics), with the best-known works first (persona test, 11 Dec 2026)
+        if (kw < 0.3 && mvSet.has(rawN) && w.movements && w.movements.split(', ').some(x => { const n = normalizeSearchStr(x); return n === rawN || n.endsWith(' ' + rawN); })) { kw = 0.3; sem += 0.12 * ((w.taste ?? w.fame ?? 0) / 100); }
         if (kw < 0.2 && wideMv.size && w.movements && w.movements.split(', ').some(x => wideMv.has(normalizeSearchStr(x)))) kw = 0.2;
         if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
         if (onlyColour && w.itemType !== 'literature') kw = Math.min(kw, 0.06);   // a title that says "Blue" is not a blue picture
         const cb = cBonus(w); if (cb) { sem += cb; kw = Math.max(0, kw); }
+        if (decSpan) { const y = w.yearNum; const inD = typeof y === 'number' && y >= decSpan[0] && y <= decSpan[1]; sem += inD ? (onlyDecade ? 0.4 : 0.15) : (onlyDecade ? -0.3 : -0.05); }
         if (sem > top) top = sem;
         scored.push([w, sem, kw]);
       }
@@ -15312,5 +15399,64 @@
   window.pvCollage = { open: copen, close: cclose, layout, state: C, get items() { return items; } };
 })();
 </script>
+<script id="boardOrderScript">
+// Boards keep their own order (persona test, 11 Dec 2026). The Saved view shows a board in its order (new works go to the
+// end), each tile has a small earlier / later pair to move it, and opening Saved clears the last search so a board shows whole.
+(function () {
+  if (typeof state === 'undefined') return;
+  const ordered = () => state.activeStack !== 'ALL' ? (state.stacks[state.activeStack] || []) : Array.from(state.savedIds);
+  if (window.pvArrange) {
+    const arr0 = window.pvArrange;
+    window.pvArrange = function (list, searchRanked) {
+      const out = arr0(list, searchRanked);
+      if (!state.onlySaved || (state.query || '').trim()) return out;
+      const pos = new Map(ordered().map((id, i) => [id, i]));
+      return out.slice().sort((a, b) => (pos.has(a.id) ? pos.get(a.id) : 1e9) - (pos.has(b.id) ? pos.get(b.id) : 1e9));
+    };
+  }
+  const canMove = () => state.onlySaved && state.activeStack && state.activeStack !== 'ALL' && !(state.query || '').trim();
+  function addMovers() {
+    document.querySelectorAll('#galleryGrid .pv-ord').forEach(el => el.remove());
+    if (!canMove()) return;
+    const ids = state.stacks[state.activeStack] || [];
+    if (ids.length < 2) return;
+    document.querySelectorAll('#galleryGrid .art-piece[data-wid]').forEach(el => {
+      const id = el.dataset.wid, i = ids.indexOf(id); if (i < 0) return;
+      const d = document.createElement('div'); d.className = 'pv-ord';
+      d.innerHTML = `<button type="button" data-d="-1" aria-label="Move earlier"${i === 0 ? ' disabled' : ''}>‹</button><button type="button" data-d="1" aria-label="Move later"${i === ids.length - 1 ? ' disabled' : ''}>›</button>`;
+      el.appendChild(d);
+    });
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.pv-ord button'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const tile = b.closest('.art-piece'); const id = tile && tile.dataset.wid; if (!id || !canMove()) return;
+    const ids = state.stacks[state.activeStack]; const i = ids.indexOf(id), j = i + Number(b.dataset.d);
+    if (i < 0 || j < 0 || j >= ids.length) return;
+    ids.splice(i, 1); ids.splice(j, 0, id);
+    if (typeof persistStacks === 'function') persistStacks();
+    if (typeof filterWorks === 'function') filterWorks(true);
+  }, true);
+  if (typeof renderGalleryInitial === 'function') {
+    const r0 = renderGalleryInitial;
+    renderGalleryInitial = function () { const r = r0.apply(this, arguments); try { addMovers(); } catch (e) {} return r; };
+  }
+  const sb = document.getElementById('savedFilterBtn');
+  if (sb) sb.addEventListener('click', () => {
+    if (state.onlySaved || !(state.query || '').trim()) return;   // about to open Saved with a search still set
+    state.query = '';
+    document.querySelectorAll('.header-search-input, #searchInput').forEach(inp => { inp.value = ''; });
+    if (window.pvSyncQ) window.pvSyncQ('');
+  }, true);
+})();
+</script>
+<style id="boardOrderStyles">
+.art-piece .pv-ord{position:absolute;left:8px;bottom:8px;display:flex;gap:4px;opacity:0;transition:opacity .2s;z-index:5}
+.art-piece:hover .pv-ord,.art-piece:focus-within .pv-ord{opacity:1}
+@media (hover:none){.art-piece .pv-ord{opacity:1}}
+.pv-ord button{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);background:rgba(11,11,12,.72);color:#eae8e3;font:400 16px/1 Inter,sans-serif;cursor:pointer;padding:0}
+.pv-ord button:disabled{opacity:.3;cursor:default}
+.pv-ord button:not(:disabled):hover{border-color:#eae8e3}
+</style>
 </body>
 </html>

@@ -178,6 +178,33 @@ for w in d:
         if x == 'Islamic art' and any(z in t for z in ('Rajput painting', 'Pahari painting')): continue
         if x not in t: t.append(x); why['period'] += 1
     if t: tags[w['id']] = t
+# Writing gets movement tags too, by writer (persona test, 11 Dec 2026: a teacher's "harlem renaissance" search found
+# the paintings and none of the poems). Hidden, for search only; only writers firmly placed in the group.
+WRITERS = {
+    'Harlem Renaissance': ['Langston Hughes', 'Claude McKay', 'Countee Cullen', 'Zora Neale Hurston', 'Jean Toomer', 'James Weldon Johnson',
+        'Gwendolyn Bennett', 'Georgia Douglas Johnson', 'Anne Spencer', 'Arna Bontemps', 'Helene Johnson', 'Jessie Redmon Fauset',
+        'Waring Cuney', 'Alain Locke', 'Nella Larsen', 'Wallace Thurman', 'Rudolph Fisher', 'Alice Dunbar-Nelson'],
+    'Romanticism': ['William Wordsworth', 'John Keats', 'Percy Bysshe Shelley', 'Lord Byron', 'Samuel Taylor Coleridge', 'William Blake',
+        'John Clare', 'Mary Shelley', 'Friedrich Hölderlin', 'Novalis', 'Heinrich Heine', 'Giacomo Leopardi', 'Alexander Pushkin',
+        'Mikhail Lermontov', 'Victor Hugo', 'Alfred de Musset', 'Robert Burns', 'Thomas De Quincey', 'Charles Lamb', 'William Hazlitt', 'Walter Scott',
+        'Dorothy Wordsworth', 'Thomas Lovell Beddoes', 'Leigh Hunt', 'Felicia Hemans'],
+    'Transcendentalism': ['Ralph Waldo Emerson', 'Henry David Thoreau', 'Margaret Fuller'],
+    'Imagism': ['Ezra Pound', 'H.D.', 'Amy Lowell', 'Richard Aldington', 'F. S. Flint', 'John Gould Fletcher'],
+    'Modernism': ['T. S. Eliot', 'Ezra Pound', 'Virginia Woolf', 'James Joyce', 'William Carlos Williams', 'Marianne Moore', 'Wallace Stevens',
+        'Gertrude Stein', 'E. E. Cummings', 'Hart Crane', 'Mina Loy', 'D. H. Lawrence', 'Katherine Mansfield', 'H.D.', 'Ford Madox Ford'],
+    'War poets': ['Wilfred Owen', 'Siegfried Sassoon', 'Isaac Rosenberg', 'Edward Thomas', 'Ivor Gurney', 'Charles Sorley', 'Rupert Brooke',
+        'John McCrae', 'Alan Seeger', 'Robert Graves'],
+    'Pre-Raphaelites': ['Dante Gabriel Rossetti', 'Christina Rossetti', 'William Morris', 'Algernon Charles Swinburne'],
+    'Symbolism': ['Charles Baudelaire', 'Arthur Rimbaud', 'Paul Verlaine', 'Stéphane Mallarmé', 'Maurice Maeterlinck'],
+    'Lost Generation': ['Ernest Hemingway', 'F. Scott Fitzgerald', 'John Dos Passos', 'Gertrude Stein'],
+    'Beat Generation': ['Allen Ginsberg', 'Jack Kerouac', 'William S. Burroughs', 'Gregory Corso', 'Lawrence Ferlinghetti'],
+    'Metaphysical poets': ['John Donne', 'George Herbert', 'Andrew Marvell', 'Henry Vaughan', 'Richard Crashaw', 'Thomas Traherne'],
+}
+_wt = collections.defaultdict(list)
+for tag, names in WRITERS.items():
+    for nm in names: _wt[nm].append(tag)
+for w in d:
+    if w.get('itemType') == 'literature' and w.get('artist') in _wt: tags[w['id']] = list(_wt[w['artist']])
 c = collections.Counter(x for v in tags.values() for x in v)
 print('artworks tagged', len(tags), 'of', sum(1 for w in d if w['itemType'] == 'art'), dict(why))
 for k, v in c.most_common(): print(f'{v:5d} {k}')
