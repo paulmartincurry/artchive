@@ -4371,8 +4371,20 @@
     .pv-de-wrap { position: relative; width: min(100%, calc(80vh * var(--ar, 1))); aspect-ratio: var(--ar, 1); max-height: 80vh; touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; }
     .pv-de-wrap img { display: block; width: 100%; height: 100%; pointer-events: none; box-shadow: 0 0 0 1px var(--border); }
     .pv-de-ov { position: absolute; inset: 0; }
-    .pv-de-box { position: absolute; outline: 1px solid rgba(255,255,255,.92); box-shadow: 0 0 0 1px rgba(0,0,0,.5), inset 0 0 0 1px rgba(0,0,0,.35), 0 0 0 9999px rgba(0,0,0,.18); cursor: move; }
-    .pv-de-box + .pv-de-box { box-shadow: 0 0 0 1px rgba(0,0,0,.5), inset 0 0 0 1px rgba(0,0,0,.35); }
+    .pv-de-box { position: absolute; outline: 1px solid rgba(255,255,255,.92); box-shadow: 0 0 0 1px rgba(0,0,0,.5), inset 0 0 0 1px rgba(0,0,0,.35); cursor: move; }
+    .pv-de-box.sh { outline: 0; box-shadow: none; pointer-events: none; }
+    .pv-de-box.sh .pv-de-x { pointer-events: auto; }
+    .pv-de-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+    .pv-de-svg .u { fill: none; stroke: rgba(0,0,0,.55); stroke-width: 3; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .pv-de-svg .t { fill: rgba(255,255,255,.06); stroke: #fff; stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .pv-de-svg .t.on { stroke: var(--accent); }
+    .pv-de-svg polyline.t { fill: none; }
+    .pv-de-dots { position: absolute; inset: 0; pointer-events: none; }
+    .pv-de-dot { position: absolute; width: 8px; height: 8px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.6); transform: translate(-50%, -50%); }
+    .pv-de-dot.on { box-shadow: 0 0 0 2px var(--accent); }
+    .pv-de-g4 { grid-template-columns: repeat(4, 1fr); }
+    .pv-de-g4 button { padding: 9px 4px; text-align: center; align-items: center; }
+    .pv-details[data-mode=wand] .pv-de-wrap { cursor: cell; }
     .pv-de-box.on { outline-color: var(--accent); }
     .pv-de-n { position: absolute; top: 4px; left: 6px; font: 500 0.62rem/1 Inter, sans-serif; color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.8); pointer-events: none; }
     .pv-de-x { position: absolute; top: 0; right: 0; width: 22px; height: 22px; border: 0; padding: 0; background: rgba(0,0,0,.55); color: #fff; font: 0.9rem/1 Inter, sans-serif; cursor: pointer; opacity: 0; }
@@ -4996,7 +5008,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
     // A #w/, #b= or ?q= arrival needs the whole library before the app starts, so it loads both now, as before.
     (function () {
       var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = 'data/rest.js?' + v;
-      if (/^#(w\/|b=)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
+      if (/^#(w\/|b=|c=)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
       else window.__pvRestSrc = u;
     })();
   </script>
@@ -5495,6 +5507,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       { api: 'aic', q: 'vallotton OR daumier OR posada OR meryon OR gargoyle OR katagami OR stencil OR kuniyoshi', subj: 'Rebellion & War', emo: 'Dark Humor', limit: 90 }
     ];
 
+    window.pvShapeClip = s => 'polygon(' + s.map(p => (p[0] * 100).toFixed(2) + '% ' + (p[1] * 100).toFixed(2) + '%').join(', ') + ')';
     let state = {
       entryMode: 'ALL',
       sortMode: 'PANTHEON',
@@ -6023,6 +6036,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         img.alt = [w.title, w.artist].filter(Boolean).join(', ');
         img.loading = 'lazy';
         if (!w.isDetailClip && w.ar > 0) img.style.aspectRatio = String(w.ar);
+        if (w.shape && w.shape.length > 2) { img.style.clipPath = window.pvShapeClip(w.shape); frame.style.backgroundColor = 'transparent'; }
         if (w.isDetailClip && w.detailCrop) {
           img.style.width = '100%';
           img.style.height = '100%';
@@ -7211,6 +7225,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
           }
         };
         lbImage.src = w.imageUrl; lbImage.alt = [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ');
+        lbImage.style.clipPath = (w.shape && w.shape.length > 2) ? window.pvShapeClip(w.shape) : '';
 
         broadsideVerseLine.textContent = w.quote ? `“${w.quote}”` : '';
         if (streetStampBanner) streetStampBanner.textContent = extractStreetSlogan(w.quote);
@@ -12000,6 +12015,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     await setShade(hexes[0], hexes.length > 1 ? label : nearPigment(hexes[0]), hexes);
   }
   window.pvPalette = usePalette;
+    // A #c=<hex> link (Colour of the Week posts) opens the wall on that colour.
+    (function () {
+      const m = /^#c=([0-9a-f]{6})/i.exec(location.hash); if (!m) return;
+      const hex = '#' + m[1].toLowerCase();
+      Promise.resolve(window.__pvRestP).then(() => setTimeout(() => { try { usePalette([hex], hex); } catch (e) {} }, 300));
+    })();
   window.pvNearPigment = nearPigment; window.pvPaletteOf = paletteOf;   // for the design tools (10 Dec 2026)
   async function usePicture(file) {
     if (!file || !/^image\//.test(file.type)) return;
@@ -12792,7 +12813,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
     document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
-    const deep = /^#(w|b)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
+    const deep = /^#(w|b|c)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);
   })();
 
@@ -13945,7 +13966,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       }
       let seq = 0;
       // pvDetailSave (11 Dec 2026): one place that cuts and stores a detail; the Details panel calls it for each box.
-      window.pvDetailSave = async (w, c, ar, board) => {
+      window.pvDetailSave = async (w, c, ar, board, shape) => {
         if (!w || w.itemType === 'literature') return 'none';
         const src = (await iiifDetail(w.imageUrl, c)) || (await canvasDetail(w, c));
         if (!src) return 'refused';
@@ -13954,6 +13975,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         const d = { ...parent, ...src, id: `${parent.id}-DETAIL-${Date.now().toString(36)}${(seq++).toString(36)}`, isDetail: true, detailOf: parent.id, isDetailClip: false,
           title: 'Detail of ' + parent.title + (n > 1 ? ' (' + n + ')' : ''), ar, crop: c };
         delete d.detailCrop; delete d.parentWorkId; delete d.slug;
+        if (shape && shape.length > 2) d.shape = shape; else delete d.shape;
         state.minedClips = [d, ...(state.minedClips || [])];
         try { localStorage.setItem('archive_mined_clips_v1', JSON.stringify(state.minedClips)); }
         catch (er) { state.minedClips.shift(); return 'full'; }
@@ -15122,8 +15144,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.addEventListener('keydown', (e) => {
       if (el.hidden) return;
       if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); } return; }
-      if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); return; }
       if (extra && extra(e)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+      if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); close(); return; }
       if (['ArrowLeft', 'ArrowRight', ' ', 'j', 'k', 's', 'd', '/', '?', 'Delete', 'Backspace'].includes(e.key)) e.stopImmediatePropagation();
     }, true);
   }
@@ -15136,22 +15158,53 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
 
   // ================= Details =================
+  // Select modes (11 Dec 2026, Paul): Box, Lasso, Points (click dots, close them) and Wand (pick by colour). A free shape saves as a true cutout.
   const SHAPES = [['free', 'Free', 0], ['1', '1:1', 1], ['45', '4:5', 4 / 5], ['32', '3:2', 3 / 2], ['916', '9:16', 9 / 16]];
+  const MODES = [['box', 'Box'], ['lasso', 'Lasso'], ['points', 'Points'], ['wand', 'Wand']];
   const MAXB = 12;
   const el = document.createElement('div'); el.className = 'pv-dip pv-studio pv-details'; el.hidden = true;
   el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Details');
-  el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><div class="pv-de-wrap"><img alt=""><div class="pv-de-ov"></div></div><div class="pv-dx-msg"></div></div>
+  el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><div class="pv-de-wrap"><img alt=""><svg class="pv-de-svg" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"></svg><div class="pv-de-ov"></div><div class="pv-de-dots"></div></div><div class="pv-dx-msg"></div></div>
     <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Details</span></div><div class="pv-st-body"></div></div></div></div>
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(el);
-  const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
-  const D = { shape: 'free', board: '' }; try { const o = JSON.parse(localStorage.getItem('pvDetails') || '{}'); if (o.shape) D.shape = o.shape; if (typeof o.board === 'string') D.board = o.board; } catch (e) {}
-  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify(D)); } catch (e) {} };
-  let W = null, boxes = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false;
+  const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), svg = wrap.querySelector('.pv-de-svg'), dotsEl = wrap.querySelector('.pv-de-dots'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
+  const D = { shape: 'free', board: '', mode: 'box', tol: 32 };
+  try { const o = JSON.parse(localStorage.getItem('pvDetails') || '{}'); if (o.shape) D.shape = o.shape; if (typeof o.board === 'string') D.board = o.board;
+    if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; } catch (e) {}
+  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, tol: D.tol })); } catch (e) {} };
+  // boxes[i] is the bounding box; polys[i] is null for a plain box, else the outline as picture fractions; seeds[i] is the wand's click
+  let W = null, boxes = [], polys = [], seeds = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false, pend = [], hover = null, wandC = null;
   const ratio = () => (SHAPES.find(s => s[0] === D.shape) || SHAPES[0])[2];
+  const reset = () => { boxes = []; polys = []; seeds = []; sel = -1; pend = []; hover = null; };
+  const drop = (i) => { boxes.splice(i, 1); polys.splice(i, 1); seeds.splice(i, 1); sel = Math.min(sel, boxes.length - 1); };
+  const bboxOf = (p) => { let x0 = 1, y0 = 1, x1 = 0, y1 = 0; for (const q of p) { if (q[0] < x0) x0 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[0] > x1) x1 = q[0]; if (q[1] > y1) y1 = q[1]; } return [x0, y0, x1, y1]; };
+  function inPoly(p, poly) { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const a = poly[i], b = poly[j];
+    if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
+  function addShape(poly, seed, at) {
+    const bb = bboxOf(poly);
+    if (bb[2] - bb[0] < 0.015 || bb[3] - bb[1] < 0.015) { note = 'Too small to keep. Draw a little larger.'; return false; }
+    if (at >= 0 && boxes[at]) { boxes[at] = bb; polys[at] = poly; seeds[at] = seed || null; sel = at; return true; }
+    if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; return false; }
+    boxes.push(bb); polys.push(poly); seeds.push(seed || null); sel = boxes.length - 1; note = ''; return true;
+  }
+  // the outline relative to its own box, which is what a saved detail keeps
+  function rel(i) { const p = polys[i]; if (!p) return null; const c = boxes[i], wf = c[2] - c[0], hf = c[3] - c[1];
+    return p.map(q => [Math.round(clamp((q[0] - c[0]) / wf, 0, 1) * 1e4) / 1e4, Math.round(clamp((q[1] - c[1]) / hf, 0, 1) * 1e4) / 1e4]); }
+  // Douglas-Peucker, in a space where x is stretched by sx so the tolerance is in screen pixels
+  function simplify(pts, eps, sx, sy) {
+    if (pts.length < 4) return pts.slice();
+    const keep = new Uint8Array(pts.length); keep[0] = keep[pts.length - 1] = 1; const st = [[0, pts.length - 1]];
+    while (st.length) { const [a, b] = st.pop(); const ax = pts[a][0] * sx, ay = pts[a][1] * sy, bx = pts[b][0] * sx, by = pts[b][1] * sy, dx = bx - ax, dy = by - ay, L = Math.hypot(dx, dy) || 1;
+      let md = -1, mi = -1; for (let i = a + 1; i < b; i++) { const d = Math.abs(dy * (pts[i][0] * sx - ax) - dx * (pts[i][1] * sy - ay)) / L; if (d > md) { md = d; mi = i; } }
+      if (md > eps) { keep[mi] = 1; st.push([a, mi], [mi, b]); } }
+    return pts.filter((p, i) => keep[i]);
+  }
 
   function open(w, crops) {
-    W = w; boxes = (crops || []).filter(Boolean).map(c => c.slice()); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
+    W = w; reset(); (crops || []).filter(Boolean).forEach(c => { boxes.push(c.slice()); polys.push(null); seeds.push(null); }); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
+    if (crops && crops.length && D.mode !== 'box') { D.mode = 'box'; keepD(); }
+    if (!wandC || wandC.id !== w.id) wandC = null;
     ar = Number(w.ar) > 0 ? Number(w.ar) : 1; wrap.style.setProperty('--ar', ar);
     img.onload = () => { if (img.naturalWidth && img.naturalHeight) { ar = img.naturalWidth / img.naturalHeight; wrap.style.setProperty('--ar', ar); } };
     img.src = w.imageUrl; img.alt = w.title || '';
@@ -15160,7 +15213,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     draw(); side();
   }
-  function close() { el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; }
+  function close() { el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; }
   el.querySelector('.pv-dip-x').addEventListener('click', close);
 
   // a box is [x0, y0, x1, y1] as fractions of the picture; a shape is width over height in the picture's own pixels
@@ -15179,62 +15232,193 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   const pxAr = (c) => ((c[2] - c[0]) * ar) / (c[3] - c[1]);
   function pt(e) { const r = wrap.getBoundingClientRect(); return [clamp((e.clientX - r.left) / r.width, 0, 1), clamp((e.clientY - r.top) / r.height, 0, 1)]; }
+  const scr = () => { const r = wrap.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
+  const near = (a, b, px) => { const [sw, sh] = scr(); return Math.hypot((a[0] - b[0]) * sw, (a[1] - b[1]) * sh) <= px; };
+  function closePend() {
+    if (pend.length >= 3) { addShape(pend.slice(), null, -1); }
+    else if (pend.length) note = 'Three points at least to make a shape.';
+    pend = []; hover = null; draw(); side();
+  }
   wrap.addEventListener('pointerdown', (e) => {
     if (e.button > 0 || !W) return;
-    const t = e.target, bx = t.closest('.pv-de-box'), i = bx ? +bx.dataset.i : -1, p = pt(e);
-    if (t.closest('.pv-de-x')) { boxes.splice(i, 1); sel = Math.min(sel, boxes.length - 1); note = ''; draw(); side(); e.preventDefault(); return; }
-    e.preventDefault(); try { wrap.setPointerCapture(e.pointerId); } catch (er) {}
-    if (t.closest('.pv-de-h')) { sel = i; drag = { k: 'size', i }; }
-    else if (bx) { sel = i; drag = { k: 'move', i, p, c: boxes[i].slice() }; }
-    else { if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then box more.'; side(); return; } drag = { k: 'new', p, i: -1 }; }
-    draw();
+    const t = e.target, bx = t.closest('.pv-de-box'), p = pt(e);
+    if (t.closest('.pv-de-x')) { drop(+bx.dataset.i); note = ''; draw(); side(); e.preventDefault(); return; }
+    e.preventDefault();
+    // a shape being dotted: keep dotting, close on the first dot
+    if (D.mode === 'points' && pend.length) {
+      if (pend.length >= 3 && near(p, pend[0], touch ? 20 : 12)) { closePend(); return; }
+      if (!near(p, pend[pend.length - 1], 4)) pend.push(p); drawLive(); return;
+    }
+    // picking an existing free shape moves it
+    for (let i = boxes.length - 1; i >= 0; i--) if (polys[i] && inPoly(p, polys[i])) {
+      try { wrap.setPointerCapture(e.pointerId); } catch (er) {}
+      sel = i; drag = { k: 'pmove', i, p, poly: polys[i].map(q => q.slice()), bb: boxes[i].slice() }; draw(); return; }
+    try { wrap.setPointerCapture(e.pointerId); } catch (er) {}
+    const i = bx ? +bx.dataset.i : -1;
+    if (t.closest('.pv-de-h') && !polys[i]) { sel = i; drag = { k: 'size', i }; draw(); return; }
+    if (bx && !polys[i]) { sel = i; drag = { k: 'move', i, p, c: boxes[i].slice() }; draw(); return; }
+    if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; side(); return; }
+    if (D.mode === 'lasso') { drag = { k: 'lasso', pts: [p] }; drawLive(); }
+    else if (D.mode === 'points') { pend = [p]; drawLive(); }
+    else if (D.mode === 'wand') { runWand(p, -1); }
+    else { drag = { k: 'new', p, i: -1 }; draw(); }
   });
   wrap.addEventListener('pointermove', (e) => {
-    if (!drag) return; const p = pt(e);
+    if (!drag) { if (D.mode === 'points' && pend.length) { hover = pt(e); drawLive(); } return; }
+    const p = pt(e);
+    if (drag.k === 'lasso') { const L = drag.pts[drag.pts.length - 1]; if (!near(p, L, 3)) { drag.pts.push(p); drawLive(); } return; }
+    if (drag.k === 'pmove') { const b = drag.bb, dx = clamp(p[0] - drag.p[0], -b[0], 1 - b[2]), dy = clamp(p[1] - drag.p[1], -b[1], 1 - b[3]);
+      polys[drag.i] = drag.poly.map(q => [q[0] + dx, q[1] + dy]); boxes[drag.i] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]; seeds[drag.i] = null; drag.moved = true; draw(); return; }
     if (drag.k === 'move') { const c = drag.c, wf = c[2] - c[0], hf = c[3] - c[1], x0 = clamp(c[0] + p[0] - drag.p[0], 0, 1 - wf), y0 = clamp(c[1] + p[1] - drag.p[1], 0, 1 - hf); boxes[drag.i] = [x0, y0, x0 + wf, y0 + hf]; }
     else if (drag.k === 'size') { const c = boxes[drag.i]; boxes[drag.i] = fit(c[0], c[1], Math.max(p[0], c[0] + 0.01), Math.max(p[1], c[1] + 0.01)); }
-    else { const c = fit(drag.p[0], drag.p[1], p[0], p[1]); if (drag.i < 0) { if (c[2] - c[0] < 0.012 && c[3] - c[1] < 0.012) return; boxes.push(c); drag.i = sel = boxes.length - 1; } else boxes[drag.i] = c; }
+    else { const c = fit(drag.p[0], drag.p[1], p[0], p[1]); if (drag.i < 0) { if (c[2] - c[0] < 0.012 && c[3] - c[1] < 0.012) return; boxes.push(c); polys.push(null); seeds.push(null); drag.i = sel = boxes.length - 1; } else boxes[drag.i] = c; }
     draw();
   });
-  const end = () => { if (!drag) return; const i = drag.i; drag = null; if (i >= 0 && boxes[i] && (boxes[i][2] - boxes[i][0] < 0.015 || boxes[i][3] - boxes[i][1] < 0.015)) { boxes.splice(i, 1); sel = boxes.length - 1; } note = ''; draw(); side(); };
+  const end = () => {
+    if (!drag) return; const d = drag; drag = null;
+    if (d.k === 'lasso') { const [sw, sh] = scr(); const s = simplify(d.pts, 1.5, sw, sh); if (s.length >= 3) addShape(s, null, -1); else note = d.pts.length > 2 ? 'Too small to keep. Draw a little larger.' : ''; draw(); side(); return; }
+    if (d.k === 'pmove') { draw(); side(); return; }
+    const i = d.i; if (i >= 0 && boxes[i] && !polys[i] && (boxes[i][2] - boxes[i][0] < 0.015 || boxes[i][3] - boxes[i][1] < 0.015)) { drop(i); sel = boxes.length - 1; }
+    note = ''; draw(); side();
+  };
   wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', end);
+  wrap.addEventListener('dblclick', (e) => { if (D.mode === 'points' && pend.length) { e.preventDefault(); closePend(); } });
 
+  // ---- the wand: pick everything near the clicked colour, keep the part touching the click, trace its outline ----
+  async function wandCanvas(w) {
+    if (wandC && wandC.id === w.id) return wandC;
+    let im = null; try { im = await loadImg(w.imageUrl, 15000); if (!readable(im)) im = null; } catch (e) { im = null; }
+    if (!im) im = await source(w);
+    if (!im) { wandC = { id: w.id, bad: true }; return wandC; }
+    const s = Math.min(1, 360 / Math.max(im.naturalWidth, im.naturalHeight)), cw = Math.max(8, Math.round(im.naturalWidth * s)), ch = Math.max(8, Math.round(im.naturalHeight * s));
+    const c = document.createElement('canvas'); c.width = cw; c.height = ch; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, cw, ch);
+    let data; try { data = x.getImageData(0, 0, cw, ch).data; } catch (e) { wandC = { id: w.id, bad: true }; return wandC; }
+    wandC = { id: w.id, w: cw, h: ch, data }; return wandC;
+  }
+  function flood(m, w, h, sx, sy) {
+    const out = new Uint8Array(w * h); if (!m[sy * w + sx]) return { out, n: 0 };
+    const st = [sy * w + sx]; out[st[0]] = 1; let n = 0;
+    while (st.length) { const k = st.pop(); n++; const x = k % w, y = (k - x) / w;
+      if (x > 0 && m[k - 1] && !out[k - 1]) { out[k - 1] = 1; st.push(k - 1); }
+      if (x < w - 1 && m[k + 1] && !out[k + 1]) { out[k + 1] = 1; st.push(k + 1); }
+      if (y > 0 && m[k - w] && !out[k - w]) { out[k - w] = 1; st.push(k - w); }
+      if (y < h - 1 && m[k + w] && !out[k + w]) { out[k + w] = 1; st.push(k + w); } }
+    return { out, n };
+  }
+  function morph(m, w, h, grow) {
+    const o = new Uint8Array(w * h);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = grow ? 0 : 1;
+      for (let dy = -1; dy <= 1 && (grow ? !v : v); dy++) for (let dx = -1; dx <= 1; dx++) { const X = x + dx, Y = y + dy;
+        const s = X < 0 || Y < 0 || X >= w || Y >= h ? 0 : m[Y * w + X]; if (grow && s) { v = 1; break; } if (!grow && !s) { v = 0; break; } }
+      o[y * w + x] = v; }
+    return o;
+  }
+  // Moore-neighbour tracing of the outer edge of a single component
+  function trace(m, w, h) {
+    let s = -1; for (let k = 0; k < w * h; k++) if (m[k]) { s = k; break; } if (s < 0) return [];
+    const on = (x, y) => x >= 0 && y >= 0 && x < w && y < h && m[y * w + x];
+    const dirs = [[-1, 0], [-1, -1], [0, -1], [1, -1], [1, 0], [1, 1], [0, 1], [-1, 1]];
+    const sx = s % w, sy = (s - sx) / w; let cx = sx, cy = sy, back = 0, first = -1; const pts = [[cx, cy]];
+    for (let it = 0; it < w * h * 4; it++) {
+      let found = -1; for (let j = 1; j <= 8; j++) { const d = (back + j) % 8, nx = cx + dirs[d][0], ny = cy + dirs[d][1]; if (on(nx, ny)) { found = d; break; } }
+      if (found < 0) break;
+      if (cx === sx && cy === sy) { if (first < 0) first = found; else if (found === first && pts.length > 2) break; }
+      cx += dirs[found][0]; cy += dirs[found][1]; back = (found + 4) % 8;
+      if (cx === sx && cy === sy && first >= 0 && pts.length > 2) { /* back at the start: the next move decides */ }
+      else pts.push([cx, cy]);
+    }
+    return pts.map(p => [(p[0] + 0.5) / w, (p[1] + 0.5) / h]);
+  }
+  async function runWand(p, at, quiet) {
+    const w = W; if (!w) return;
+    if (!quiet) { note = 'Picking…'; side(); }
+    const C = await wandCanvas(w); if (W !== w) return;
+    if (C.bad) { note = 'This holder doesn’t let the browser read its pixels, so the wand can’t work here. Lasso and Points still do.'; draw(); side(); return; }
+    const { w: cw, h: ch, data } = C, sx = clamp(Math.floor(p[0] * cw), 0, cw - 1), sy = clamp(Math.floor(p[1] * ch), 0, ch - 1);
+    let r = 0, g = 0, b = 0, n = 0; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const X = clamp(sx + dx, 0, cw - 1), Y = clamp(sy + dy, 0, ch - 1), k = (Y * cw + X) * 4; r += data[k]; g += data[k + 1]; b += data[k + 2]; n++; }
+    r /= n; g /= n; b /= n; const th = (D.tol * 2) * (D.tol * 2), m = new Uint8Array(cw * ch);
+    for (let k = 0, j = 0; k < m.length; k++, j += 4) { const dr = data[j] - r, dg = data[j + 1] - g, db = data[j + 2] - b; m[k] = dr * dr + dg * dg + db * db <= th ? 1 : 0; }
+    let reg = flood(m, cw, ch, sx, sy).out; reg = morph(morph(reg, cw, ch, true), cw, ch, false);
+    const f = flood(reg, cw, ch, sx, sy);
+    const msgOut = (t) => { note = t; if (quiet) { const nb = body.querySelector('.pv-dx-note'); if (nb) nb.innerHTML = t; } };
+    if (f.n < 30) { msgOut('Nothing to pick there. Try a higher tolerance.'); if (!quiet) { draw(); side(); } return; }
+    let pts = trace(f.out, cw, ch), eps = 0.7; let s = simplify(pts, eps, cw, ch);
+    while (s.length > 220 && eps < 40) { eps *= 1.5; s = simplify(pts, eps, cw, ch); }
+    if (s.length < 3) { msgOut('Nothing to pick there. Try a higher tolerance.'); if (!quiet) { draw(); side(); } return; }
+    const ok = addShape(s, p, at);
+    if (quiet) { msgOut(ok ? '' : note); draw(); } else { if (ok) note = ''; draw(); side(); }
+  }
+
+  const ptsAttr = (p) => p.map(q => q[0].toFixed(4) + ',' + q[1].toFixed(4)).join(' ');
+  function liveSvg() {
+    let s = '';
+    if (drag && drag.k === 'lasso' && drag.pts.length > 1) s += `<polyline points="${ptsAttr(drag.pts)}" class="u"/><polyline points="${ptsAttr(drag.pts)}" class="t"/>`;
+    if (pend.length) { const pp = hover ? pend.concat([hover]) : pend; if (pp.length > 1) s += `<polyline points="${ptsAttr(pp)}" class="u"/><polyline points="${ptsAttr(pp)}" class="t"/>`; }
+    return s;
+  }
+  function drawLive() {
+    const g = svg.querySelector('.pv-de-live'); if (g) g.innerHTML = liveSvg();
+    const can = pend.length >= 3;
+    dotsEl.innerHTML = pend.map((q, i) => `<span class="pv-de-dot${i === 0 && can ? ' on' : ''}" style="left:${q[0] * 100}%;top:${q[1] * 100}%"></span>`).join('');
+    if (pend.length || (drag && drag.k === 'lasso')) msg.textContent = '';
+  }
+  const HINT = {
+    box: touch ? 'Drag on the picture to box a detail.' : 'Drag on the picture to box a detail. Drag a box to move it, its corner to resize.',
+    lasso: touch ? 'Draw round a detail with your finger. Lift it to close the shape.' : 'Draw round a detail with the mouse held down. Let go to close it.',
+    points: touch ? 'Tap to drop points round a detail. Tap the first point to close it.' : 'Click to drop points round a detail. Click the first point, double-click or press Enter to close.',
+    wand: touch ? 'Tap a part of the picture to select everything near that colour.' : 'Click a part of the picture to select everything near that colour.'
+  };
   function draw() {
-    ov.innerHTML = boxes.map((c, i) => `<div class="pv-de-box${i === sel ? ' on' : ''}" data-i="${i}" style="left:${c[0] * 100}%;top:${c[1] * 100}%;width:${(c[2] - c[0]) * 100}%;height:${(c[3] - c[1]) * 100}%">`
-      + `<span class="pv-de-n">${i + 1}</span><button type="button" class="pv-de-x" aria-label="Remove box ${i + 1}">×</button><span class="pv-de-h" aria-hidden="true"></span></div>`).join('');
+    ov.innerHTML = boxes.map((c, i) => `<div class="pv-de-box${polys[i] ? ' sh' : ''}${i === sel ? ' on' : ''}" data-i="${i}" style="left:${c[0] * 100}%;top:${c[1] * 100}%;width:${(c[2] - c[0]) * 100}%;height:${(c[3] - c[1]) * 100}%">`
+      + `<span class="pv-de-n">${i + 1}</span><button type="button" class="pv-de-x" aria-label="Remove ${i + 1}">×</button>${polys[i] ? '' : '<span class="pv-de-h" aria-hidden="true"></span>'}</div>`).join('');
+    const holes = boxes.map((c, i) => polys[i] ? `<polygon points="${ptsAttr(polys[i])}" fill="#000"/>` : `<rect x="${c[0]}" y="${c[1]}" width="${c[2] - c[0]}" height="${c[3] - c[1]}" fill="#000"/>`).join('');
+    const outl = boxes.map((c, i) => polys[i] ? `<polygon points="${ptsAttr(polys[i])}" class="u"/><polygon points="${ptsAttr(polys[i])}" class="t${i === sel ? ' on' : ''}"/>` : '').join('');
+    svg.innerHTML = `<defs><mask id="pvDeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1" height="1"><rect x="0" y="0" width="1" height="1" fill="#fff"/>${holes}</mask></defs>`
+      + (boxes.length ? '<rect x="0" y="0" width="1" height="1" fill="rgba(0,0,0,.18)" mask="url(#pvDeMask)"/>' : '') + outl + `<g class="pv-de-live">${liveSvg()}</g>`;
+    el.dataset.mode = D.mode;
     wrap.classList.toggle('pv-de-empty', !boxes.length);
-    msg.textContent = boxes.length ? '' : (touch ? 'Drag on the picture to box a detail.' : 'Drag on the picture to box a detail. Drag a box to move it, its corner to resize.');
+    msg.textContent = boxes.length || pend.length ? '' : HINT[D.mode] || HINT.box;
+    drawLive();
     const strip = body.querySelector('.pv-de-strip'); if (strip) strip.innerHTML = thumbs();
   }
   function thumbs() {
     if (!W) return '';
     return boxes.map((c, i) => { const wf = c[2] - c[0], hf = c[3] - c[1], a = clamp(pxAr(c), 0.35, 3);
-      const bx = wf < 0.999 ? c[0] / (1 - wf) * 100 : 0, by = hf < 0.999 ? c[1] / (1 - hf) * 100 : 0;
-      return `<div title="${i + 1}" style="width:${Math.round(52 * a)}px;background-image:url(&quot;${esc(W.imageUrl)}&quot;);background-size:${100 / wf}% ${100 / hf}%;background-position:${bx}% ${by}%"></div>`; }).join('');
+      const bx = wf < 0.999 ? c[0] / (1 - wf) * 100 : 0, by = hf < 0.999 ? c[1] / (1 - hf) * 100 : 0, r = rel(i);
+      const cp = r && window.pvShapeClip ? ';clip-path:' + window.pvShapeClip(r) + ';box-shadow:none' : '';
+      return `<div title="${i + 1}" style="width:${Math.round(52 * a)}px;background-image:url(&quot;${esc(W.imageUrl)}&quot;);background-size:${100 / wf}% ${100 / hf}%;background-position:${bx}% ${by}%${cp}"></div>`; }).join('');
   }
   function side() {
     if (!W) return;
-    const n = boxes.length, bn = boardNames(), isNew = D.board === '__new';
-    body.innerHTML = `<div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
-      <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div>
+    const n = boxes.length, bn = boardNames(), isNew = D.board === '__new', box = D.mode === 'box';
+    body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g4">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
+      ${box ? `<div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
+      <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div>` : ''}
+      ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
       <div class="pv-dx-h">Save to</div>
       <select class="pv-de-board" aria-label="Board"><option value="">Saved, no board</option>${bn.map(b => `<option value="${esc(b)}"${D.board === b ? ' selected' : ''}>${esc(b)}</option>`).join('')}<option value="__new"${isNew ? ' selected' : ''}>New board…</option></select>
       ${isNew ? '<input class="pv-de-new" type="text" maxlength="40" placeholder="Name it: hands, skies, eyes" aria-label="New board name">' : ''}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="save"${n && !busy ? '' : ' disabled'}>${busy ? 'Saving…' : n > 1 ? 'Save ' + n + ' details' : 'Save detail'}</button>
       <button type="button" class="pv-dx-quiet" data-a="dl"${n ? '' : ' disabled'}>${n > 1 ? 'Download all (.zip)' : 'Download'}</button>
-      ${n ? '<button type="button" class="pv-dx-quiet" data-a="clear">Clear boxes</button>' : ''}</div>
+      ${n ? '<button type="button" class="pv-dx-quiet" data-a="clear">Clear all</button>' : ''}</div>
       <div class="pv-dx-note">${note}</div>`;
     const ni = body.querySelector('.pv-de-new'); if (ni) { ni.value = D.newName || ''; ni.addEventListener('input', () => { D.newName = ni.value; }); if (isNew && !D.newName) setTimeout(() => ni.focus(), 0); }
   }
+  let tolT = 0;
+  body.addEventListener('input', (e) => {
+    if (!e.target.matches('.pv-de-tol')) return; D.tol = +e.target.value; const o = e.target.parentNode.querySelector('output'); if (o) o.textContent = D.tol; keepD();
+    clearTimeout(tolT); tolT = setTimeout(() => { if (sel >= 0 && seeds[sel]) runWand(seeds[sel], sel, true); }, 60);
+  });
   body.addEventListener('change', (e) => { if (e.target.matches('.pv-de-board')) { D.board = e.target.value; keepD(); note = ''; side(); } });
   body.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b || !W) return;
-    if (b.dataset.shape) { D.shape = b.dataset.shape; keepD(); boxes = boxes.map(reshape); draw(); side(); return; }
-    if (b.dataset.split) { const k = +b.dataset.split; boxes = []; for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) boxes.push([x / k, y / k, (x + 1) / k, (y + 1) / k]); sel = -1; note = ''; draw(); side(); return; }
+    if (b.dataset.mode) { D.mode = b.dataset.mode; keepD(); pend = []; hover = null; note = ''; draw(); side(); return; }
+    if (b.dataset.shape) { D.shape = b.dataset.shape; keepD(); boxes = boxes.map((c, i) => polys[i] ? c : reshape(c)); draw(); side(); return; }
+    if (b.dataset.split) { const k = +b.dataset.split; reset(); for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) { boxes.push([x / k, y / k, (x + 1) / k, (y + 1) / k]); polys.push(null); seeds.push(null); } note = ''; draw(); side(); return; }
     if (b.dataset.open !== undefined) { const name = b.dataset.open; close(); if (typeof closeLightbox === 'function') closeLightbox(); openBoard(name); return; }
     const a = b.dataset.a;
-    if (a === 'clear') { boxes = []; sel = -1; note = ''; draw(); side(); }
+    if (a === 'clear') { reset(); note = ''; draw(); side(); }
     else if (a === 'save') save();
     else if (a === 'dl') dl(b);
   });
@@ -15243,13 +15427,13 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     let board = D.board === '__new' ? String(D.newName || '').trim() : D.board;
     if (D.board === '__new' && !board) { note = 'Name the board first.'; side(); return; }
     busy = true; side();
-    let ok = 0, refused = 0, full = false; const w = W;
-    for (const c of boxes) { if (full) break; const r = await window.pvDetailSave(w, c, pxAr(c), board || null);
+    let ok = 0, refused = 0, full = false; const w = W, list = boxes.map((c, i) => [c, rel(i)]);
+    for (const [c, s] of list) { if (full) break; const r = await window.pvDetailSave(w, c, pxAr(c), board || null, s);
       if (r === 'full') full = true; else if (r === 'refused' || r === 'none') refused++; else if (r) ok++; }
     if (W !== w) return;
     busy = false;
     if (board && D.board === '__new') { D.board = board; D.newName = ''; keepD(); }
-    if (ok) { boxes = []; sel = -1; }
+    if (ok) reset();
     note = (ok ? `Saved ${ok} ${ok > 1 ? 'details' : 'detail'}${board ? ' to “' + esc(board) + '”' : ''}. <button type="button" class="pv-de-open" data-open="${esc(board || 'ALL')}">Open ${board ? 'board' : 'Saved'}</button>` : '')
       + (refused ? (ok ? ' ' : '') + 'This holder doesn’t let the browser cut its files, so ' + (ok ? 'some' : 'none') + ' could be saved.' : '')
       + (full ? ' This browser’s storage is full: remove a few saved details first.' : '');
@@ -15263,20 +15447,29 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     try { const i = await loadImg(w.imageUrl, 15000); return readable(i) ? i : null; } catch (e) { return null; }
   }
   async function dl(b) {
-    if (!boxes.length) return; const w = W, list = boxes.slice(); flash(b, 'Cutting…');
+    if (!boxes.length) return; const w = W, list = boxes.map((c, i) => [c, rel(i)]); flash(b, 'Cutting…');
     const pic = await source(w); if (W !== w) return;
     if (!pic) { note = 'This holder doesn’t let the browser cut its files. Saving still works where it can.'; side(); return; }
     const nw = pic.naturalWidth, nh = pic.naturalHeight, base = (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 80);
     const files = [];
-    for (let i = 0; i < list.length; i++) { const c = list[i], sw = (c[2] - c[0]) * nw, sh = (c[3] - c[1]) * nh, s = Math.min(1, 2400 / Math.max(sw, sh));
-      const cv = document.createElement('canvas'); cv.width = Math.max(1, Math.round(sw * s)); cv.height = Math.max(1, Math.round(sh * s));
-      cv.getContext('2d').drawImage(pic, c[0] * nw, c[1] * nh, sw, sh, 0, 0, cv.width, cv.height);
-      files.push({ name: base + ' (detail ' + (i + 1) + ').jpg', blob: await toBlob(cv, 'image/jpeg', 0.92) }); }
+    for (let i = 0; i < list.length; i++) { const [c, s] = list[i], sw = (c[2] - c[0]) * nw, sh = (c[3] - c[1]) * nh, k = Math.min(1, 2400 / Math.max(sw, sh));
+      const cv = document.createElement('canvas'); cv.width = Math.max(1, Math.round(sw * k)); cv.height = Math.max(1, Math.round(sh * k)); const x = cv.getContext('2d');
+      if (s) { x.beginPath(); s.forEach((q, j) => { const X = q[0] * cv.width, Y = q[1] * cv.height; if (j) x.lineTo(X, Y); else x.moveTo(X, Y); }); x.closePath(); x.clip(); }
+      x.drawImage(pic, c[0] * nw, c[1] * nh, sw, sh, 0, 0, cv.width, cv.height);
+      const png = !!s; files.push({ name: base + ' (detail ' + (i + 1) + ').' + (png ? 'png' : 'jpg'), blob: await toBlob(cv, png ? 'image/png' : 'image/jpeg', 0.92) }); }
     if (files.length === 1) download(files[0].blob, files[0].name);
     else { const zf = []; for (const f of files) zf.push({ name: f.name, data: new Uint8Array(await f.blob.arrayBuffer()) }); download(makeZip(zf), base + ' (details).zip'); }
     flash(b, 'Downloaded');
   }
-  keyTrap(el, close, (e) => { if ((e.key === 'Delete' || e.key === 'Backspace') && sel >= 0 && boxes[sel]) { boxes.splice(sel, 1); sel = boxes.length - 1; draw(); side(); return true; } return false; });
+  keyTrap(el, close, (e) => {
+    if (D.mode === 'points' && pend.length) {
+      if (e.key === 'Escape') { pend = []; hover = null; draw(); return true; }
+      if (e.key === 'Enter') { closePend(); return true; }
+      if (e.key === 'Backspace' || e.key === 'Delete') { pend.pop(); if (!pend.length) hover = null; draw(); return true; }
+    }
+    if ((e.key === 'Delete' || e.key === 'Backspace') && sel >= 0 && boxes[sel]) { drop(sel); sel = boxes.length - 1; draw(); side(); return true; }
+    return false;
+  });
 
   // the icon, after Studio in the open work
   const SVGA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
@@ -15352,10 +15545,17 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         r.forEach(i => { const wd = ars[i] * h; cells.push({ i, x: Math.round(x), y: Math.round(y), w: Math.round(wd), h: Math.round(h) }); x += wd + g; }); y += h + cap + g; }); }
     return { cells, m, foot };
   }
-  function cover(x, im, dx, dy, dw, dh) {
+  function cover(x, im, dx, dy, dw, dh, shape) {
     const nw = im.naturalWidth, nh = im.naturalHeight, sr = nw / nh, dr = dw / dh; let sx = 0, sy = 0, sw = nw, sh = nh;
     if (sr > dr) { sw = nh * dr; sx = (nw - sw) / 2; } else { sh = nw / dr; sy = (nh - sh) / 2; }
+    if (shape && shape.length > 2) { x.save(); x.beginPath(); shape.forEach((p, i) => { const X = dx + (p[0] * nw - sx) / sw * dw, Y = dy + (p[1] * nh - sy) / sh * dh; i ? x.lineTo(X, Y) : x.moveTo(X, Y); }); x.closePath(); x.clip(); }
     x.drawImage(im, sx, sy, sw, sh, dx, dy, dw, dh);
+    if (shape && shape.length > 2) x.restore();
+  }
+  function fitShaped(x, im, c, shape) {
+    if (!(shape && shape.length > 2)) { x.drawImage(im, c.x, c.y, c.w, c.h); return; }
+    x.save(); x.beginPath(); shape.forEach((p, i) => { const X = c.x + p[0] * c.w, Y = c.y + p[1] * c.h; i ? x.lineTo(X, Y) : x.moveTo(X, Y); }); x.closePath(); x.clip();
+    x.drawImage(im, c.x, c.y, c.w, c.h); x.restore();
   }
   function render() {
     const f = FMT.find(a => a[0] === C.fmt) || FMT[0], Wd = f[2], Ht = f[3], L = LOOK[C.look] || LOOK.dark;
@@ -15364,7 +15564,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const lay = layout(Wd, Ht);
     if (!lay) { cmsg.textContent = items.length ? '' : (skipped.refused ? 'None of these holders let the browser draw their files. Download pile still works.' : 'Nothing here to lay out yet. Save some pictures or details first.'); return; }
     const ref = C.style === 'reference';
-    lay.cells.forEach((c, n) => { const it = items[c.i]; if (ref) x.drawImage(it.im, c.x, c.y, c.w, c.h); else cover(x, it.im, c.x, c.y, c.w, c.h);
+    lay.cells.forEach((c, n) => { const it = items[c.i]; if (ref) fitShaped(x, it.im, c, it.w.shape); else cover(x, it.im, c.x, c.y, c.w, c.h, it.w.shape);
       if (ref) { x.fillStyle = L.mute; x.font = '400 22px Inter, sans-serif'; x.textBaseline = 'top';
         const num = String(n + 1).padStart(2, '0'), lab = c.w > 140 ? num + '  ' + [it.w.title, it.w.artist].filter(Boolean).join(' — ') : num;
         x.fillText(ellipsize(x, lab, c.w), c.x, c.y + c.h + 10); } });

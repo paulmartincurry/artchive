@@ -1,6 +1,12 @@
 # The back office
 
-A hidden page for running the Artchive: visitor numbers, the email list, and a newsletter builder that pulls straight from the archive.
+A hidden page for running the Artchive. Five sections across the top, with the time beside them:
+
+- **Today:** a clock (and when the weekly image check runs next), visitors this week with the most opened works and most searched words, the letters list, the site's last change and size, and the health summary.
+- **Letters:** the newsletter builder, and the letters you've already made. Works you've already sent carry a small **Used · No. 3** mark so you don't repeat yourself.
+- **Posts:** the kit for the two series. *Colour of the Week* picks a colour, pulls the closest works one per maker, and makes a collage (Story, Post or Square, dark or paper) plus a zip of the pictures and a `#c=` link that opens the wall on that colour. *Look closer* takes one work, lets you draw boxes on it, and turns each box into a slide for a carousel.
+- **Health:** one button that checks every image host the site uses, the pages and the services, and says what is down.
+- **Settings:** your keys (kept only in this browser) and Count my visits.
 
 **How to open it:** on the site, click **THE ARTCHIVE** (the name at top left) five times quickly. Or go straight to `paulmartincurry.com/artchive/office.html`.
 
@@ -18,7 +24,14 @@ Counts visits and which works people open. No cookies, no banner needed.
 4. Confirm the email they send you.
 5. **Send Claude the code you picked** (just the word, like `artchive`). That's all it needs; it switches the counting on.
 
-Afterwards, the Visitors card in the back office links straight to your dashboard. To keep your own visits out of the count, press **Count my visits: on** in the back office on each browser you use.
+Afterwards, the Visitors card in the back office links straight to your dashboard. To keep your own visits out of the count, press **Count my visits: on** in **Settings**, on each browser you use.
+
+To see the numbers inside the back office (visits, top works, top searches):
+
+6. In GoatCounter, open **Settings**, then **API**, and make a new token with **Read statistics** ticked.
+7. Open the back office, go to **Settings**, paste it under **GoatCounter token**, and press **Keep here**.
+
+Same rule as the Buttondown key: it stays in that one browser, never in the repo.
 
 ## 2. Letters (Buttondown)
 
@@ -32,7 +45,7 @@ Holds the list, takes signups from the site, and sends the emails. It handles th
 Then, so drafts can go straight from the builder to Buttondown:
 
 5. In Buttondown, open **Settings**, then **API** (sometimes under "Programming"), and copy the **API key**.
-6. Open the back office, paste the key under **This browser → Buttondown API key**, and press **Keep here**.
+6. Open the back office, go to **Settings**, paste the key under **Buttondown API key**, and press **Keep here**.
 
 **Don't send the API key to anyone, Claude included, and never put it in the repo.** It stays in that one browser. On a new computer, paste it again.
 
@@ -40,7 +53,7 @@ Buttondown's free plan has a cap on subscribers (about 100 when this was written
 
 ## Making a newsletter
 
-1. Open the back office and scroll to **Newsletter**.
+1. Open the back office and click **Letters**.
 2. Write a subject and a few opening lines in your own words.
 3. Add works: search by title, maker or word, or paste a work's link; or press **A picture, at random** / **A line, at random**; or pick a colour and press **Works in this colour** (good for Colour of the Week).
 4. Tick **Note** on a picture to include its museum note. Reorder with the arrows.
