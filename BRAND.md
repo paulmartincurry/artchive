@@ -66,7 +66,11 @@ Every icon is a line drawing on the same grid so they read as one set:
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
 | Pair | open work, footer | two frames side by side, a picture and lines of text |
-| Design tools | open work, footer, after Pair | three slider lines with knobs |
+| Colours | open work, footer, after Pair (art only) | four small squares in a grid |
+| Studio | open work, footer, after Colours (Poster on writing) | three slider lines with knobs |
+| Details | open work, footer, after Studio (art only) | a square inside four corner marks |
+
+**Studio inks and papers.** Riso drum swatches in the Studio are close to common risograph drums, not official values: the panel tells people to check their printer's swatches. Papers: Cream, White, Newsprint, Kraft. These are tool colours for what people make, not UI colours; the UI accent rule is unchanged.
 
 Adding one: draw it on the same grid and stroke, give it a label and a tip, and add it to this table. If it needs a second colour or a fill to be understood, it's the wrong icon.
 
