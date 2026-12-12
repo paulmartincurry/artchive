@@ -56,10 +56,10 @@
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(el);
   const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), svg = wrap.querySelector('.pv-de-svg'), dotsEl = wrap.querySelector('.pv-de-dots'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
-  const D = { shape: 'free', board: '', mode: 'box', tol: 32 };
+  const D = { shape: 'free', board: '', mode: 'box', tol: 32, smooth: false };
   try { const o = JSON.parse(localStorage.getItem('pvDetails') || '{}'); if (o.shape) D.shape = o.shape; if (typeof o.board === 'string') D.board = o.board;
-    if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; } catch (e) {}
-  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, tol: D.tol })); } catch (e) {} };
+    if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; D.smooth = !!o.smooth; } catch (e) {}
+  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, tol: D.tol, smooth: D.smooth })); } catch (e) {} };
   // boxes[i] is the bounding box; polys[i] is null for a plain box, else the outline as picture fractions; seeds[i] is the wand's click
   let W = null, boxes = [], polys = [], seeds = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false, pend = [], hover = null, wandC = null;
   const ratio = () => (SHAPES.find(s => s[0] === D.shape) || SHAPES[0])[2];
@@ -68,8 +68,27 @@
   const bboxOf = (p) => { let x0 = 1, y0 = 1, x1 = 0, y1 = 0; for (const q of p) { if (q[0] < x0) x0 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[0] > x1) x1 = q[0]; if (q[1] > y1) y1 = q[1]; } return [x0, y0, x1, y1]; };
   function inPoly(p, poly) { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const a = poly[i], b = poly[j];
     if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
-  function addShape(poly, seed, at) {
-    const bb = bboxOf(poly);
+  // Smooth edges (12 Dec 2026, Paul: an option that smooths shaky lassoing and harsh corners). The drawn outline is kept on .raw,
+  // so the toggle can be turned off again and nothing is lost. Works in screen pixels: resample every 3 px, then two passes of a
+  // ring average about 15 px wide, which irons out hand wobble and rounds sharp corners without moving the shape.
+  function smoothPoly(p) {
+    if (!p || p.length < 3) return p;
+    const [sw, sh] = scr(), q = p.map(v => [v[0] * sw, v[1] * sh]), out = [], step = 3;
+    let per = 0; for (let i = 0; i < q.length; i++) { const a = q[i], b = q[(i + 1) % q.length]; per += Math.hypot(b[0] - a[0], b[1] - a[1]); }
+    if (per < step * 12) return p;
+    let carry = 0;
+    for (let i = 0; i < q.length; i++) { const a = q[i], b = q[(i + 1) % q.length], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (!L) continue;
+      let t = carry; while (t < L) { out.push([a[0] + (b[0] - a[0]) * t / L, a[1] + (b[1] - a[1]) * t / L]); t += step; } carry = t - L; }
+    const n = out.length, r = Math.max(1, Math.min(5, Math.floor(n / 8))); let cur = out;
+    for (let pass = 0; pass < 2; pass++) { const nx = new Array(n);
+      for (let i = 0; i < n; i++) { let x = 0, y = 0; for (let k = -r; k <= r; k++) { const v = cur[(i + k + n) % n]; x += v[0]; y += v[1]; } nx[i] = [x / (2 * r + 1), y / (2 * r + 1)]; }
+      cur = nx; }
+    const f = cur.map(v => [clamp(v[0] / sw, 0, 1), clamp(v[1] / sh, 0, 1)]), s = simplify(f, 0.35, sw, sh);
+    return s.length >= 3 ? s : p;
+  }
+  const shaped = (raw) => { const p = D.smooth ? smoothPoly(raw) : raw.map(v => v.slice()); p.raw = raw; return p; };
+  function addShape(raw, seed, at) {
+    const poly = shaped(raw), bb = bboxOf(poly);
     if (bb[2] - bb[0] < 0.015 || bb[3] - bb[1] < 0.015) { note = 'Too small to keep. Draw a little larger.'; return false; }
     if (at >= 0 && boxes[at]) { boxes[at] = bb; polys[at] = poly; seeds[at] = seed || null; sel = at; return true; }
     if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; return false; }
@@ -139,7 +158,7 @@
     // picking an existing free shape moves it
     for (let i = boxes.length - 1; i >= 0; i--) if (polys[i] && inPoly(p, polys[i])) {
       try { wrap.setPointerCapture(e.pointerId); } catch (er) {}
-      sel = i; drag = { k: 'pmove', i, p, poly: polys[i].map(q => q.slice()), bb: boxes[i].slice() }; draw(); return; }
+      sel = i; drag = { k: 'pmove', i, p, poly: polys[i].map(q => q.slice()), raw: (polys[i].raw || polys[i]).map(q => q.slice()), bb: boxes[i].slice() }; draw(); return; }
     try { wrap.setPointerCapture(e.pointerId); } catch (er) {}
     const i = bx ? +bx.dataset.i : -1;
     if (t.closest('.pv-de-h') && !polys[i]) { sel = i; drag = { k: 'size', i }; draw(); return; }
@@ -155,7 +174,7 @@
     const p = pt(e);
     if (drag.k === 'lasso') { const L = drag.pts[drag.pts.length - 1]; if (!near(p, L, 3)) { drag.pts.push(p); drawLive(); } return; }
     if (drag.k === 'pmove') { const b = drag.bb, dx = clamp(p[0] - drag.p[0], -b[0], 1 - b[2]), dy = clamp(p[1] - drag.p[1], -b[1], 1 - b[3]);
-      polys[drag.i] = drag.poly.map(q => [q[0] + dx, q[1] + dy]); boxes[drag.i] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]; seeds[drag.i] = null; drag.moved = true; draw(); return; }
+      polys[drag.i] = drag.poly.map(q => [q[0] + dx, q[1] + dy]); polys[drag.i].raw = drag.raw.map(q => [q[0] + dx, q[1] + dy]); boxes[drag.i] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]; seeds[drag.i] = null; drag.moved = true; draw(); return; }
     if (drag.k === 'move') { const c = drag.c, wf = c[2] - c[0], hf = c[3] - c[1], x0 = clamp(c[0] + p[0] - drag.p[0], 0, 1 - wf), y0 = clamp(c[1] + p[1] - drag.p[1], 0, 1 - hf); boxes[drag.i] = [x0, y0, x0 + wf, y0 + hf]; }
     else if (drag.k === 'size') { const c = boxes[drag.i]; boxes[drag.i] = fit(c[0], c[1], Math.max(p[0], c[0] + 0.01), Math.max(p[1], c[1] + 0.01)); }
     else { const c = fit(drag.p[0], drag.p[1], p[0], p[1]); if (drag.i < 0) { if (c[2] - c[0] < 0.012 && c[3] - c[1] < 0.012) return; boxes.push(c); polys.push(null); seeds.push(null); drag.i = sel = boxes.length - 1; } else boxes[drag.i] = c; }
@@ -284,6 +303,7 @@
     body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g4">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
       ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape and split${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
       <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div></details>` : ''}
+      ${box ? '' : `<label class="pv-de-sm" data-tip="Rounds off a shaky line and sharp corners. Turn it off to get your line back."><input type="checkbox" class="pv-de-smooth"${D.smooth ? ' checked' : ''}> Smooth edges</label>`}
       ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
       <div class="pv-dx-h">Save to</div>
@@ -300,7 +320,10 @@
     if (!e.target.matches('.pv-de-tol')) return; D.tol = +e.target.value; const o = e.target.parentNode.querySelector('output'); if (o) o.textContent = D.tol; keepD();
     clearTimeout(tolT); tolT = setTimeout(() => { if (sel >= 0 && seeds[sel]) runWand(seeds[sel], sel, true); }, 60);
   });
-  body.addEventListener('change', (e) => { if (e.target.matches('.pv-de-board')) { D.board = e.target.value; keepD(); note = ''; side(); } });
+  body.addEventListener('change', (e) => {
+    if (e.target.matches('.pv-de-smooth')) { D.smooth = e.target.checked; keepD();
+      polys.forEach((p, i) => { if (!p) return; const raw = p.raw || p, q = shaped(raw); polys[i] = q; boxes[i] = bboxOf(q); }); draw(); side(); return; }
+    if (e.target.matches('.pv-de-board')) { D.board = e.target.value; keepD(); note = ''; side(); } });
   body.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b || !W) return;
     if (b.dataset.mode) { D.mode = b.dataset.mode; keepD(); pend = []; hover = null; note = ''; draw(); side(); return; }
