@@ -359,7 +359,9 @@ footer a{{margin-left:10px}}
     plac = open(PLAC, encoding='utf-8').read() if os.path.exists(PLAC) else ''
     DIP = os.path.join(ROOT, 'data', 'diptych.json')   # the diptych's pair lists (tools/pairs/build_diptych.py) share the stamp
     dip = hashlib.sha1(open(DIP, 'rb').read()).hexdigest() if os.path.exists(DIP) else ''
-    ver = hashlib.sha1((site_js + texts_json + detail_json + plac + wall_js + rest_js + dip).encode('utf-8')).hexdigest()[:10]
+    CUTJ = os.path.join(ROOT, 'data', 'cuts.json')   # the Cutting table's cutouts (tools/cutouts/build_cuts.py) share the stamp
+    cutj = hashlib.sha1(open(CUTJ, 'rb').read()).hexdigest() if os.path.exists(CUTJ) else ''
+    ver = hashlib.sha1((site_js + texts_json + detail_json + plac + wall_js + rest_js + dip + cutj).encode('utf-8')).hexdigest()[:10]
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
     ih2 = re.sub(r'<script src="data/(?:works|site|wall)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/wall.js?v={ver}"></script>', ih)
