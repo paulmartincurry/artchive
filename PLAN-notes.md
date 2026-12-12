@@ -93,4 +93,4 @@ Paul: wherever there is a subject, the note should address it, and notes should 
 
 Log:
 - 12 Dec 2026: batches 1–16, 316 notes (subject-notes-1..16): the front-of-house pool, then film frames. Commons thumbnails throttle; works with no picture on the sheet are held, not guessed (VAULT-1555 Death tarot still held). Pick up with `listq.py` then `show.py 0 20`.
-- Open flag: VAULT-158 is titled "Scivias: Hildegard Receiving a Vision" but its picture is the egg-shaped universe (Book I, vision 3), not the frontispiece. The note now describes the picture; the title wants checking against the Commons file.
+- VAULT-158: title was "Scivias: Hildegard Receiving a Vision" but the picture is the cosmic egg. Retitled "Scivias I.3: The Cosmos as an Egg" from the Commons file record (12 Dec 2026); slug kept so links still work.
