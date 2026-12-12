@@ -368,9 +368,9 @@
   const C = { style: 'collage', look: 'dark', fmt: 'sq' }; try { Object.assign(C, JSON.parse(localStorage.getItem('pvCollage') || '{}')); } catch (e) {}
   const keepC = () => { try { localStorage.setItem('pvCollage', JSON.stringify({ style: C.style, look: C.look, fmt: C.fmt })); } catch (e) {} };
   const cel = document.createElement('div'); cel.className = 'pv-dip pv-studio pv-collage'; cel.hidden = true;
-  cel.setAttribute('role', 'dialog'); cel.setAttribute('aria-label', 'Collage');
+  cel.setAttribute('role', 'dialog'); cel.setAttribute('aria-label', 'Tear sheet');
   cel.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas></canvas><div class="pv-dx-msg"></div></div>
-    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Collage</span></div><div class="pv-st-body"></div></div></div></div>
+    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Tear sheet</span></div><div class="pv-st-body"></div></div></div></div>
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(cel);
   const cv = cel.querySelector('canvas'), cbody = cel.querySelector('.pv-st-body'), cmsg = cel.querySelector('.pv-dx-msg');
@@ -456,16 +456,18 @@
   }
   function cside() {
     const g = (key, opts) => `<div class="pv-dx-g">${opts.map(o => `<button type="button" data-k="${key}" data-v="${o[0]}" class="${C[key] === o[0] ? 'on' : ''}">${o[1]}${o[2] ? '<span>' + o[2] + '</span>' : ''}</button>`).join('')}</div>`;
-    cbody.innerHTML = `<div class="pv-dx-h">Style</div>${g('style', [['collage', 'Collage', 'Edge to edge'], ['reference', 'Reference', 'Numbered, with labels']])}
+    cbody.innerHTML = `<div class="pv-dx-h">Style</div>${g('style', [['collage', 'Edge to edge', 'Pictures only'], ['reference', 'Reference', 'Numbered, with labels']])}
       <div class="pv-dx-h">Background</div>${g('look', [['dark', 'Dark'], ['paper', 'Paper']])}
       <div class="pv-dx-h">Format</div>${g('fmt', FMT.map(f => [f[0], f[1]]))}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="png"${items.length ? '' : ' disabled'}>Download</button>
-      <button type="button" class="pv-dx-quiet" data-a="jpg"${items.length ? '' : ' disabled'}>JPEG</button></div><div class="pv-dx-note"></div>`;
+      <button type="button" class="pv-dx-quiet" data-a="jpg"${items.length ? '' : ' disabled'}>JPEG</button>
+      <button type="button" class="pv-dx-quiet" data-a="page">Printable page with notes</button></div><div class="pv-dx-note"></div>`;
     if (items.length) render();
   }
   cbody.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.k) { C[b.dataset.k] = b.dataset.v; keepC(); cside(); return; }
+    if (b.dataset.a === 'page') { const t = document.getElementById('exportTearSheetBtn'); if (t) t.click(); return; }
     if (!items.length) return; render();
     const jpg = b.dataset.a === 'jpg', blob = await toBlob(cv, jpg ? 'image/jpeg' : 'image/png', 0.92);
     download(blob, clean(boardLabel || 'Saved') + ' (' + C.style + ').' + (jpg ? 'jpg' : 'png')); flash(b, 'Downloaded');
