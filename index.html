@@ -4520,7 +4520,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 .pv-cut-res:empty,.pv-cut-kit:empty{display:none}
 .pv-cut-res button,.pv-cut-kit button{position:relative;aspect-ratio:1;padding:0;border:1px solid transparent;background:#1a1a1a center/cover no-repeat;cursor:pointer}
 .pv-cut-res button:hover,.pv-cut-kit button:hover{border-color:rgba(236,234,228,.5)}
-.pv-cut-res button.cx::after{content:'';position:absolute;right:3px;top:3px;width:5px;height:5px;border-radius:50%;background:rgba(236,234,228,.85)}
+.pv-cut-kit button.on{box-shadow:inset 0 -2px 0 rgba(236,234,228,.85)}
+.pv-cut-res button.cx::after,.pv-cut-kit button.cx::after{content:'';position:absolute;right:3px;top:3px;width:5px;height:5px;border-radius:50%;background:rgba(236,234,228,.85)}
 .pv-cut-kit button.lk{border-color:var(--accent,#8a2a22)}
 .pv-cut-kit button.sel{outline:1px solid #eceae4;outline-offset:1px}
 .pv-cut-kit button.lk::after{content:'';position:absolute;left:3px;bottom:3px;width:6px;height:6px;background:var(--accent,#8a2a22)}
@@ -4531,6 +4532,12 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 .pv-cut-tg{display:flex;gap:14px;margin-top:8px;font:400 12px Inter,sans-serif}
 .pv-cut-tg label{display:flex;gap:6px;align-items:center;cursor:pointer;opacity:.85}
 .pv-cut-tg input{accent-color:var(--accent,#8a2a22)}
+.pv-cut-more{margin-top:18px;border-top:1px solid rgba(236,234,228,.14);padding-top:2px}
+.pv-cut-more summary{cursor:pointer;list-style:none;font:500 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.75;padding:12px 0 4px}
+.pv-cut-more summary::-webkit-details-marker{display:none}
+.pv-cut-more summary::after{content:' +';opacity:.6}.pv-cut-more[open] summary::after{content:' \2013'}
+.pv-cut-more summary:hover{opacity:1}
+.pv-cut-dn{margin-top:6px}
 @media (max-width:720px){.pv-cut .pv-dx-side{width:100%;max-height:none;overflow:visible}}
 </style>
 </head>
@@ -12938,7 +12945,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     acts.insertBefore(cap, acts.firstChild); acts.insertBefore(shuf, acts.firstChild);
     if (sb) sb.childNodes.forEach(n => { if (n.nodeType === 3) n.nodeValue = n.nodeValue.replace('Saved ', ''); });
     if (sb) { sb.removeAttribute('title'); sb.dataset.tip = 'Your saved works and boards'; sb.setAttribute('aria-label', 'Saved works'); }
-    acts.appendChild(icon('pvCutDoor', 'Cutting table: cut pieces out of the archive', SV('<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/>'), () => window.pvLoad('cut').then(() => window.pvCut.open())));
     acts.appendChild(icon('pvAbout', 'About', SV('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.4" fill="currentColor"/>'), () => window.pvWelcome(true)));
   })();
 
@@ -14226,10 +14232,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="13bbea2cad">
-// The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Collage, the
-// Cutting table) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
-// there from the start: the icons in the open work's Share row, their tips, the Collage button in Saved, the #d= and
+<script id="pvDoors" data-jsv="cf5541d6ba">
+// The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
+// board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
+// there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
 // #cut addresses, and window.pvLoad(name), which fetches js/<name>.js once (the version stamp is data-jsv, written by
 // tools/build_pages.py). A room file keeps its own window.pv* entry point; call it after pvLoad resolves.
 (function doors() {
@@ -14291,13 +14297,17 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     };
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
   }
-  // Collage, beside Tear sheet in the Saved view
+  // Collage (the board canvas, js/cut.js) and Contact sheet (the automatic layout, js/details.js), beside Tear sheet in the Saved view
   const tear = document.getElementById('exportTearSheetBtn');
-  if (tear) { const cb = document.createElement('button'); cb.className = 'text-action'; cb.id = 'collageBtn'; cb.type = 'button'; cb.textContent = 'Collage';
-    cb.dataset.tip = 'Lays the pictures in view out as one image: a collage edge to edge, or a numbered reference sheet.';
-    tear.parentNode.insertBefore(cb, tear.nextSibling);
+  if (tear) { const bc = document.createElement('button'); bc.className = 'text-action'; bc.id = 'boardCanvasBtn'; bc.type = 'button'; bc.textContent = 'Collage';
+    bc.dataset.tip = 'Opens this board as a canvas: lay its works and cut details out by hand, add ready-cut pieces, save it as one picture.';
+    tear.parentNode.insertBefore(bc, tear.nextSibling);
+    bc.addEventListener('click', (e) => { e.stopPropagation(); window.pvLoad('cut').then(() => window.pvCut.open((typeof state !== 'undefined' && state.activeStack) || 'ALL')).catch(() => {}); });
+    const cb = document.createElement('button'); cb.className = 'text-action'; cb.id = 'collageBtn'; cb.type = 'button'; cb.textContent = 'Contact sheet';
+    cb.dataset.tip = 'Lays the pictures in view out as one image automatically: edge to edge, or a numbered reference sheet.';
+    bc.parentNode.insertBefore(cb, bc.nextSibling);
     cb.addEventListener('click', (e) => { e.stopPropagation(); window.pvLoad('details').then(() => window.pvCollage.open()).catch(() => {}); }); }
-  // addresses: #d=<art>~<line> opens a pair, #cut the Cutting table; each room reads the hash itself when it loads
+  // addresses: #d=<art>~<line> opens a pair, #cut the last board's canvas; each room reads the hash itself when it loads
   function route() {
     const h = location.hash;
     if (/^#d=/.test(h) && !window.pvDiptych) window.pvLoad('diptych').catch(() => {});
