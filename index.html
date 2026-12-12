@@ -4288,7 +4288,9 @@
     .pv-wall-bar button[data-a="save"] { border-bottom: 1px solid var(--accent); }
     .pv-wall-f.pv-wall-r { border-radius: 22px; }
     .pv-wall-f:not(.pv-wall-r) { border-radius: 0; }
-    .pv-wall-h { position: absolute; right: -7px; bottom: -7px; width: 14px; height: 14px; border: 1px solid rgba(255,255,255,.9); background: rgba(0,0,0,.5); cursor: nwse-resize; touch-action: none; }
+    .pv-dl-use{display:block;margin:6px 0 0;color:inherit;opacity:.7;text-decoration:none;border-bottom:0}
+  .pv-dl-use:hover{opacity:1;text-decoration:underline}
+  .pv-wall-h { position: absolute; right: -7px; bottom: -7px; width: 14px; height: 14px; border: 1px solid rgba(255,255,255,.9); background: rgba(0,0,0,.5); cursor: nwse-resize; touch-action: none; }
     .pv-wall-shapes { display: inline-flex; gap: 12px; }
     .pv-wall-shapes button { color: var(--text-muted) !important; }
     .pv-wall-shapes button.on { color: var(--text) !important; border-bottom: 1px solid var(--accent); }
@@ -13817,7 +13819,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Frame it</span><span class="pv-dl-n">16:9, 9:16, 4:5, 1:1, phone</span></button>' +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="credit"><span>Copy credit</span><span class="pv-dl-n">C</span></button>' +
-        `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>`;
+        `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>` +
+        '<a class="pv-sc-sub pv-dl-use" href="rights.html#video" target="_blank" rel="noopener">Using these in a video or post</a>';   // 12 Dec 2026
       const img = document.getElementById('lbImage');
       const web = card.querySelector('[data-n="web"]');
       if (web && img && img.naturalWidth && img.currentSrc === w.imageUrl) web.textContent = img.naturalWidth + ' × ' + img.naturalHeight + ' px';
