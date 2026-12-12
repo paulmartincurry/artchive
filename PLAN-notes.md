@@ -86,3 +86,10 @@ Order: (1) finish NGA notes (tools/notes/wave7/w13); (2) MKG, Wellcome, LoC, Smi
 ## Wave 9: the Met, through Chrome (9 Dec 2026)
 
 Paul asked for notes on the label-only Met works. All 716 object pages were read in his Chrome (labels and provenance; method and kit in CLAUDE.md, "Polish pass after the goals", and `tools/notes/wave9/`). 280 notes applied in taste order (`data/wave9-notes-1..4.json`). To do: the other 472 or so, from /home/claude/mn/src (`python3 view.py 304 716` in /home/claude/mn; batches of 30 to 55). 53 pages have no label; those get a provenance note only where the chain tells something, else they stay label only.
+
+## Subject pass (from 12 Dec 2026)
+
+Paul: wherever there is a subject, the note should address it, and notes should not run on (rules in CLAUDE.md, rule 1). Kit in `tools/notes/subject/`: `listq.py` lists candidates (no title word in the note, a film frame, over 60 words, or a sentence over 30) into /tmp/subj/queue.json, front-of-house pool first, then film frames, then by iconicScore; `show.py START COUNT` prints a batch and a numbered contact sheet to look at; `apply.py BATCH.json [--apply]` checks length (70 words, 5 sentences, 32 words a sentence, no dashes or praise words), writes works.js, keeps old and new notes with how the subject was found (`image`, `title`, `source` with the snippet, or `trim`) in `data/subject-notes-<k>.json`, and adds the ids to `done.json` (an entry `{"skip": true}` marks a note read and left). Candidates at the start: 8,049 of 15,775 notes (about 6,500 for subject, 2,550 for length); a sample read suggests about six in ten of the subject flags are real misses.
+
+Log:
+- 12 Dec 2026: batches 1–3, 50 front-of-house notes (subject-notes-1..3). Pick up with `listq.py` then `show.py 0 20`.
