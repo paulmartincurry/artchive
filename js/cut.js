@@ -1,0 +1,391 @@
+// Loaded on demand by window.pvLoad (pvDoors in index.html). Its icon, tips and routing live in pvDoors.
+/* Cutting table (12 Dec 2026): cut-outs from the archive, dealt, laid out and exported. Cut room = the export drawer. */
+(function () {
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const clean = (s) => String(s || '').replace(/×/g, 'x').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[–—]/g, '-').replace(/[‘’]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const V = (document.querySelector('script[src*="data/wall.js"]') || {}).src || ''; const ver = (V.split('?')[1] || '');
+  function loadImg(src, ms) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; let t = ms ? setTimeout(() => { i.src = ''; rej(new Error('slow')); }, ms) : 0;
+    i.onload = () => { clearTimeout(t); res(i); }; i.onerror = (e) => { clearTimeout(t); rej(e); }; i.src = src; }); }
+  function readable(img) { try { const c = document.createElement('canvas'); c.width = c.height = 2; const x = c.getContext('2d'); x.drawImage(img, 0, 0, 2, 2); x.getImageData(0, 0, 1, 1); return true; } catch (e) { return false; } }
+  function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
+  const toBlob = (c, type, q) => new Promise(r => c.toBlob(r, type, q));
+  function flash(b, t) { const o = b.dataset.o || b.textContent; b.dataset.o = o; b.textContent = t; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = o; }, 1400); }
+  function ellipsize(x, t, maxW) { if (x.measureText(t).width <= maxW) return t; while (t.length > 2 && x.measureText(t + '…').width > maxW) t = t.slice(0, -1); return t.trim() + '…'; }
+  function tracked(x, t, X0, y, tr, align) {
+    const w = [...t].reduce((s, ch) => s + x.measureText(ch).width + tr, -tr); let cx = align === 'right' ? X0 - w : align === 'center' ? X0 - w / 2 : X0;
+    [...t].forEach(ch => { x.fillText(ch, cx, y); cx += x.measureText(ch).width + tr; }); return w; }
+  async function fonts() { try { await Promise.all([document.fonts.load('400 22px Inter'), document.fonts.load('500 20px Inter')]); } catch (e) {} }
+  const rnd = (a, b) => a + Math.random() * (b - a);
+
+  const FMT = { '45': ['4:5', 2400, 3000], 'sq': ['Square', 3000, 3000], '916': ['9:16', 1688, 3000], 'wide': ['16:10', 3000, 1875] };
+  const GROUNDS = { paper: ['Paper', '#f1ece3'], white: ['White', '#ffffff'], dark: ['Dark', '#0b0b0c'], hero: ['From the work', null] };
+  const LAYOUTS = { hero: ['Hero', 'one big, the rest around'], specimen: ['Specimen', 'a labelled grid'], strip: ['Strip', 'in a line'], scatter: ['Scatter', 'loose and tilted'] };
+  const COUNTS = [3, 5, 7, 9];
+  const THEME_WORDS = { 'Figures': 'figure|man|woman|nude', 'Faces': 'portrait|face|head', 'Statues': 'statue|sculpture|bust', 'Horses': 'horse', 'Cats': 'cat|kitten', 'Dogs': 'dog|hound|puppy',
+    'Birds': 'bird|owl|crow|eagle|heron|crane|parrot|swan', 'Sea creatures': 'fish|whale|octopus|shell|crab|carp', 'Insects': 'insect|butterfly|butterflies|beetle|moth|dragonfly|dragonflies|bee', 'Beasts': 'lion|tiger|bear|elephant|leopard|wolf|deer|bull',
+    'Monsters': 'monster|demon|dragon|devil', 'Flowers': 'flower|rose|lily|iris|peony|tulip', 'Fruit': 'fruit|apple|pear|grape|peach|melon', 'Vessels': 'vase|vessel|jar|bowl|ewer', 'Masks': 'mask',
+    'Skulls': 'skull|skeleton', 'Gold': 'gold|golden|gilt', 'Angels & gods': 'angel|god|goddess|saint', 'Ships': 'ship|boat|sail', 'Armour': 'armou?r|helmet|knight', 'Dancers': 'dance|dancer|dancing', 'Music': 'music|guitar|violin|lute|flute|piano' };
+
+  let K = { themes: {}, saved: 0, fmt: '45', ground: 'paper', layout: 'hero', count: 7, pal: false, shadow: true, pieces: [] };
+  try { Object.assign(K, JSON.parse(localStorage.getItem('pvCut') || '{}')); } catch (e) {}
+  if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero';
+  if (!Array.isArray(K.pieces)) K.pieces = [];
+  const save = () => { try { localStorage.setItem('pvCut', JSON.stringify(Object.assign({}, K, { pieces: K.pieces.map(p => ({ id: p.id, x: +p.x.toFixed(4), y: +p.y.toFixed(4), s: +p.s.toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, lock: p.lock ? 1 : 0 })) }))); } catch (e) {} };
+
+  let CUTS = null, THEMES = [], cutsP = null;
+  function loadCuts() {
+    if (cutsP) return cutsP;
+    cutsP = fetch('data/cuts.json' + (ver ? '?' + ver : '')).then(r => r.json()).then(j => { CUTS = j.w || {}; THEMES = j.themes || []; }).catch(() => { CUTS = {}; THEMES = []; });
+    return cutsP;
+  }
+  let BY = null;
+  function byId() { const L = (typeof SEED_WORKS !== 'undefined' && SEED_WORKS) || []; if (!BY || BY._n !== L.length) { BY = new Map(); L.forEach(w => BY.set(w.id, w)); BY._n = L.length; } return BY; }
+  const isArt = (w) => w && /^VAULT-/.test(w.id) && !w._broken && !w.isDetail && w.imageUrl;
+
+  /* sprites: each piece cut once on its own canvas */
+  const SPR = new Map(), BAD = new Set();
+  function sprite(id) {
+    if (SPR.has(id)) return SPR.get(id);
+    const pr = (async () => {
+      const w = byId().get(id); if (!isArt(w)) return null;
+      const src = w.imageUrl; let img = null;
+      for (const s of [src, src + (src.includes('?') ? '&' : '?') + 'pvcut=1']) {
+        try { const i = await loadImg(s, 15000); if (readable(i)) { img = i; break; } } catch (e) {}
+      }
+      if (!img) { BAD.add(id); return null; }
+      const cut = CUTS && CUTS[id]; const b = cut ? cut.b : [0, 0, 1000, 1000];
+      const iw = img.naturalWidth, ih = img.naturalHeight;
+      const sx = b[0] / 1000 * iw, sy = b[1] / 1000 * ih, sw = Math.max(1, (b[2] - b[0]) / 1000 * iw), sh = Math.max(1, (b[3] - b[1]) / 1000 * ih);
+      const k = Math.min(1, 1600 / Math.max(sw, sh)); const cw = Math.max(1, Math.round(sw * k)), ch = Math.max(1, Math.round(sh * k));
+      const c = document.createElement('canvas'); c.width = cw; c.height = ch; const x = c.getContext('2d');
+      const polys = cut && cut.p && cut.p.length ? cut.p.map(p => { const o = []; for (let i = 0; i + 1 < p.length; i += 2) o.push([(p[i] / 1000 * iw - sx) / sw, (p[i + 1] / 1000 * ih - sy) / sh]); return o; }) : null;
+      if (polys) { x.beginPath(); polys.forEach(p => { p.forEach(([u, v], i) => i ? x.lineTo(u * cw, v * ch) : x.moveTo(u * cw, v * ch)); x.closePath(); }); x.clip('evenodd'); }
+      x.drawImage(img, sx, sy, sw, sh, 0, 0, cw, ch);
+      const hk = 128 / Math.max(cw, ch), hw = Math.max(1, Math.round(cw * hk)), hh = Math.max(1, Math.round(ch * hk));
+      const hc = document.createElement('canvas'); hc.width = hw; hc.height = hh; const hx = hc.getContext('2d'); hx.drawImage(c, 0, 0, hw, hh);
+      let hit = null; try { hit = { w: hw, h: hh, d: hx.getImageData(0, 0, hw, hh).data }; } catch (e) {}
+      return { c, ar: cw / ch, hit, polys, w, cut: !!cut, col: (cut && cut.c) || (w.palette && w.palette[0]) || '#777777' };
+    })();
+    SPR.set(id, pr); return pr;
+  }
+
+  /* the pool */
+  function savedArt() { try { return (state.savedIds ? [...state.savedIds] : []).filter(id => isArt(byId().get(id))); } catch (e) { return []; } }
+  function pool() {
+    const inc = Object.keys(K.themes).filter(k => K.themes[k] === 1).map(Number), out = Object.keys(K.themes).filter(k => K.themes[k] === -1).map(Number);
+    let ids;
+    if (K.saved) ids = savedArt().filter(id => { const t = (CUTS[id] && CUTS[id].t) || []; return !t.some(i => out.includes(i)) && (!inc.length || t.some(i => inc.includes(i))); });
+    else ids = Object.keys(CUTS || {}).filter(id => { const t = CUTS[id].t || []; return isArt(byId().get(id)) && !t.some(i => out.includes(i)) && (!inc.length || t.some(i => inc.includes(i))); });
+    ids = ids.filter(id => !BAD.has(id));
+    if (K.pal && K.pieces.length) {
+      const m = [0, 0, 0]; let n = 0;
+      K.pieces.forEach(p => { const c = hexRgb(colOf(p.id)); if (c) { m[0] += c[0]; m[1] += c[1]; m[2] += c[2]; n++; } });
+      if (n) { m.forEach((v, i) => m[i] = v / n); ids = ids.map(id => { const c = hexRgb(colOf(id)) || [128, 128, 128]; return [id, (c[0] - m[0]) ** 2 + (c[1] - m[1]) ** 2 + (c[2] - m[2]) ** 2]; }).sort((a, b) => a[1] - b[1]).slice(0, 40).map(a => a[0]); }
+    }
+    return ids;
+  }
+  const colOf = (id) => (CUTS[id] && CUTS[id].c) || ((byId().get(id) || {}).palette || [])[0] || '#777777';
+  function hexRgb(h) { const m = /^#?([0-9a-f]{6})$/i.exec(String(h || '')); if (!m) return null; const n = parseInt(m[1], 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+
+  /* layouts give each slot a centre (x, y as fractions), a size s (long side as a share of the short side) and a turn */
+  function slots(n, kind, W, H) {
+    const out = [], short = Math.min(W, H);
+    if (kind === 'specimen') {
+      const cols = Math.max(1, Math.round(Math.sqrt(n * W / H))), rows = Math.ceil(n / cols), mx = .07, my = .07;
+      const cw = (1 - 2 * mx) / cols, rh = (1 - 2 * my) / rows;
+      for (let i = 0; i < n; i++) { const c = i % cols, r = Math.floor(i / cols); out.push({ x: mx + cw * (c + .5), y: my + rh * (r + .44), s: .74 * Math.min(cw * W, rh * H * .82) / short, r: 0 }); }
+    } else if (kind === 'strip') {
+      const across = W >= H; for (let i = 0; i < n; i++) { const t = (i + .5) / n; out.push({ x: across ? .04 + .92 * t : .5, y: across ? .5 : .04 + .92 * t, s: Math.min(.92 * (across ? W : H) / n * 1.15, .8 * (across ? H : W)) / short, r: rnd(-3, 3) }); }
+    } else if (kind === 'scatter') {
+      for (let i = 0; i < n; i++) out.push({ x: rnd(.2, .8), y: rnd(.18, .82), s: rnd(.26, .46), r: rnd(-25, 25) });
+    } else {
+      out.push({ x: .5, y: .5, s: n > 1 ? .7 : .86, r: 0 });
+      const m = n - 1; const rx = W >= H ? .36 : .33, ry = W >= H ? .33 : .36; const a0 = rnd(0, Math.PI * 2);
+      for (let i = 0; i < m; i++) { const a = a0 + i / m * Math.PI * 2; out.push({ x: .5 + rx * Math.cos(a), y: .5 + ry * Math.sin(a), s: rnd(.22, .32), r: rnd(-8, 8) }); }
+    }
+    return out;
+  }
+  function relayAll() { const [, W, H] = FMT[K.fmt]; const S = slots(K.pieces.length, K.layout, W, H); K.pieces.forEach((p, i) => Object.assign(p, S[i])); }
+
+  let busy = 0;
+  async function deal(full) {
+    if (busy) return; busy = 1; root.querySelector('.pv-dx').classList.add('pv-busy');
+    try {
+      await loadCuts();
+      const n = K.count, [, W, H] = FMT[K.fmt];
+      const keep = K.pieces.filter(p => p.lock).concat(K.pieces.filter(p => !p.lock)).slice(0, n), used = new Set(keep.filter(p => p.lock).map(p => p.id));
+      const ids = pool().filter(id => !used.has(id)); for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+      const S = slots(n, K.layout, W, H); const next = [];
+      let cur = 0;
+      for (let i = 0; i < n; i++) {
+        const old = keep[i];
+        if (old && old.lock) { next.push(old); continue; }
+        let got = null;
+        for (let t = 0; t < 5 && cur < ids.length && !got; t++) { const id = ids[cur++]; if (await sprite(id)) got = id; }
+        if (got) next.push(Object.assign({ id: got, f: Math.random() < .2 }, S[i]));
+      }
+      if (next.length < n && !K.saved) {   /* the cut pool is small for some themes: fill with whole pictures that carry the theme's words */
+        const inc = Object.keys(K.themes).filter(k => K.themes[k] === 1).map(k => THEME_WORDS[THEMES[k]]).filter(Boolean);
+        if (inc.length) {
+          const rx = new RegExp('\\b(?:' + inc.join('|') + ')(?:s|es)?\\b', 'i'), have = new Set(next.map(p => p.id).concat(ids));
+          const cand = []; for (const w of byId().values()) { if (isArt(w) && !have.has(w.id) && !BAD.has(w.id) && rx.test((w.title || '') + ' ' + (w.searchTags || ''))) cand.push(w); }
+          cand.sort((a, b) => (b.taste || 0) - (a.taste || 0)); const top = cand.slice(0, 160);
+          for (let t = 0; t < 12 && next.length < n && top.length; t++) { const w = top.splice(Math.floor(Math.random() * top.length), 1)[0]; if (await sprite(w.id)) next.push(Object.assign({ id: w.id, f: 0 }, S[next.length])); }
+        }
+      }
+      K.pieces = next; sel = -1; save();
+      msg(next.length ? '' : (K.saved ? 'Nothing saved fits. Save some works, or clear the themes.' : 'Nothing fits those themes. Clear a crossed-out one.'));
+    } finally { busy = 0; root.querySelector('.pv-dx').classList.remove('pv-busy'); }
+    draw(); side();
+  }
+
+  /* drawing */
+  async function render(x, W, H, opt) {
+    const short = Math.min(W, H);
+    let g = GROUNDS[K.ground][1];
+    if (!g) { const p0 = K.pieces[0]; g = p0 ? shade(colOf(p0.id)) : '#f1ece3'; }
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    const dark = lum(g) < .45, fg = dark ? '#eceae4' : '#161514';
+    for (let i = 0; i < K.pieces.length; i++) {
+      const p = K.pieces[i]; const sp = await sprite(p.id); if (!sp) continue;
+      const L = p.s * short, dw = sp.ar >= 1 ? L : L * sp.ar, dh = sp.ar >= 1 ? L / sp.ar : L;
+      x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); if (p.f) x.scale(-1, 1);
+      if (K.shadow) { x.shadowColor = dark ? 'rgba(0,0,0,.55)' : 'rgba(0,0,0,.26)'; x.shadowBlur = short * .012; x.shadowOffsetY = short * .006; }
+      x.drawImage(sp.c, -dw / 2, -dh / 2, dw, dh); x.restore();
+      if (K.layout === 'specimen') {
+        x.save(); x.fillStyle = fg; x.globalAlpha = .7; x.font = '400 ' + Math.round(short * .016) + 'px Inter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'top';
+        const t = (i + 1) + '. ' + (sp.w.title || ''); x.fillText(ellipsize(x, t, short * .3), p.x * W, p.y * H + Math.max(dh, dw * .2) / 2 + short * .018); x.restore();
+      }
+      if (opt && opt.sel === i) {
+        x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); x.setLineDash([6 * (opt.dpr || 1), 5 * (opt.dpr || 1)]); x.lineWidth = 1.2 * (opt.dpr || 1); x.strokeStyle = dark ? 'rgba(236,234,228,.8)' : 'rgba(22,21,20,.7)';
+        x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8); x.restore();
+      }
+    }
+    if (opt && opt.mark) { x.save(); x.fillStyle = fg; x.globalAlpha = .5; x.font = '500 ' + Math.round(short * .011) + 'px Inter, sans-serif'; x.textBaseline = 'alphabetic'; tracked(x, 'THE ARTCHIVE', W - short * .03, H - short * .028, short * .003, 'right'); x.restore(); }
+  }
+  function lum(h) { const c = hexRgb(h) || [0, 0, 0]; return (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255; }
+  function shade(h) { const c = hexRgb(h) || [120, 120, 120]; const l = lum(h); const k = l > .6 ? .82 : l < .18 ? 1.6 : 1; const m = c.map(v => clamp(Math.round(v * k * .9 + 128 * .1), 0, 255)); return '#' + m.map(v => v.toString(16).padStart(2, '0')).join(''); }
+
+  let root, cv, cbody, cmsg, sel = -1, drawing = 0, again = 0;
+  const msg = (t) => { cmsg.textContent = t || ''; cmsg.hidden = !t; };
+  async function draw() {
+    if (!root || root.hidden) return; if (drawing) { again = 1; return; } drawing = 1;
+    try {
+      const [, FW, FH] = FMT[K.fmt]; cv.style.setProperty('--ar', FW / FH);
+      const r = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+      const W = Math.max(50, Math.round(r.width * dpr)), H = Math.max(50, Math.round(W * FH / FW));
+      if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+      await render(cv.getContext('2d'), W, H, { sel, dpr });
+    } finally { drawing = 0; }
+    if (again) { again = 0; draw(); }
+  }
+
+  /* hit test: top piece first, by its alpha */
+  async function hitAt(px, py) {
+    const W = cv.width, H = cv.height, short = Math.min(W, H);
+    for (let i = K.pieces.length - 1; i >= 0; i--) {
+      const p = K.pieces[i]; const sp = await sprite(p.id); if (!sp) continue;
+      const L = p.s * short, dw = sp.ar >= 1 ? L : L * sp.ar, dh = sp.ar >= 1 ? L / sp.ar : L;
+      let dx = px - p.x * W, dy = py - p.y * H; const a = -(p.r || 0) * Math.PI / 180; const rx = dx * Math.cos(a) - dy * Math.sin(a), ry = dx * Math.sin(a) + dy * Math.cos(a);
+      let u = rx / dw + .5, v = ry / dh + .5; if (p.f) u = 1 - u; if (u < 0 || u > 1 || v < 0 || v > 1) continue;
+      if (!sp.hit) return i; const hx = Math.min(sp.hit.w - 1, Math.floor(u * sp.hit.w)), hy = Math.min(sp.hit.h - 1, Math.floor(v * sp.hit.h));
+      if (sp.hit.d[(hy * sp.hit.w + hx) * 4 + 3] > 40) return i;
+    }
+    return -1;
+  }
+
+  /* side panel */
+  function side() {
+    if (!root || root.hidden) return;
+    const counts = THEMES.map(() => 0); Object.values(CUTS || {}).forEach(c => (c.t || []).forEach(i => counts[i] = (counts[i] || 0) + 1));
+    const ch = cbody.querySelector('.pv-cut-chips');
+    ch.innerHTML = `<button type="button" class="pv-cut-chip${K.saved ? ' on' : ''}" data-sv="1">From Saved<i>${savedArt().length}</i></button>` +
+      THEMES.map((t, i) => `<button type="button" class="pv-cut-chip${K.themes[i] === 1 ? ' on' : K.themes[i] === -1 ? ' no' : ''}" data-t="${i}"${counts[i] ? '' : ' disabled'}>${esc(t)}<i>${counts[i] || 0}</i></button>`).join('');
+    const kit = cbody.querySelector('.pv-cut-kit');
+    kit.innerHTML = K.pieces.map((p, i) => { const w = byId().get(p.id) || {}; return `<button type="button" data-k="${i}" class="${p.lock ? 'lk' : ''}${i === sel ? ' sel' : ''}" style="background-image:url('${esc(w.smallImageUrl || w.thumbUrl || w.imageUrl || '')}')" data-tip="${esc((w.title || '') + (p.lock ? ' · locked' : ''))}" aria-label="${esc(w.title || 'piece')}"></button>`; }).join('');
+    const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
+    cbody.querySelector('.pv-cut-opts').innerHTML =
+      `<div class="pv-dx-h">Layout</div><div class="pv-dx-g">${g('layout', LAYOUTS)}</div>` +
+      `<div class="pv-dx-h">Pieces</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${COUNTS.map(n => `<button type="button" class="${K.count === n ? 'on' : ''}" data-o="count" data-v="${n}">${n}</button>`).join('')}</div>` +
+      `<div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
+      `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
+      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Keep the colours</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>`;
+    const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
+    if (p) {
+      const w = byId().get(p.id) || {};
+      pc.hidden = false;
+      pc.innerHTML = `<b>${esc(w.title || '')}</b><span>${esc([w.artist, w.date || w.year].filter(Boolean).join(', '))}</span><div class="pv-dx-g">` +
+        [['big', 'Bigger'], ['small', 'Smaller'], ['turn', 'Turn'], ['flip', 'Flip'], ['front', 'Front'], ['back', 'Back'], ['lock', p.lock ? 'Unlock' : 'Lock'], ['swap', 'Swap'], ['del', 'Remove']].map(([a, t]) => `<button type="button" data-a="${a}">${t}</button>`).join('') + '</div>';
+    } else pc.hidden = true;
+  }
+
+  /* search to add */
+  let qT = 0;
+  function search(q) {
+    const res = cbody.querySelector('.pv-cut-res'); q = String(q || '').toLowerCase().trim();
+    if (q.length < 2) { res.innerHTML = ''; return; }
+    const toks = q.split(/\s+/).filter(Boolean); const out = [];
+    for (const w of byId().values()) {
+      if (!isArt(w) || BAD.has(w.id)) continue;
+      const hay = ((w.title || '') + ' ' + (w.artist || '') + ' ' + (w.movements || '') + ' ' + (w.searchTags || '') + ' ' + (w.emotionShort || '')).toLowerCase();
+      if (toks.every(t => hay.includes(t))) out.push(w);
+    }
+    out.sort((a, b) => (!!CUTS[b.id] - !!CUTS[a.id]) || ((b.taste || 0) - (a.taste || 0)));
+    res.innerHTML = out.slice(0, 12).map(w => `<button type="button" data-add="${esc(w.id)}" class="${CUTS[w.id] ? 'cx' : ''}" style="background-image:url('${esc(w.smallImageUrl || w.thumbUrl || w.imageUrl)}')" data-tip="${esc(w.title + (CUTS[w.id] ? ' · cut out' : ' · whole picture'))}" aria-label="${esc(w.title)}"></button>`).join('') || '';
+    if (!out.length) res.innerHTML = '';
+    msgQ(out.length ? '' : 'Nothing found.');
+  }
+  const msgQ = (t) => { const n = cbody.querySelector('.pv-cut-qn'); n.textContent = t; n.hidden = !t; };
+  async function add(id) {
+    const b = cbody.querySelector(`[data-add="${CSS.escape(id)}"]`);
+    if (!(await sprite(id))) { if (b) b.remove(); msgQ('That picture’s host won’t let the browser cut it.'); return; }
+    K.pieces.push({ id, x: .5, y: .5, s: .42, r: 0, f: 0 }); sel = K.pieces.length - 1; save(); draw(); side();
+  }
+
+  /* the Cut room */
+  async function credits() { return K.pieces.map((p, i) => { const w = byId().get(p.id); if (!w) return ''; const l = window.pvCreditLine ? window.pvCreditLine(w) : [w.title, w.artist, w.date, w.museum].filter(Boolean).join(', '); return (i + 1) + '. ' + l; }).filter(Boolean).join('\n'); }
+  function fname(ext) { const t = K.pieces[0] && byId().get(K.pieces[0].id); return 'Artchive cutting table' + (t ? ' - ' + clean(t.title).slice(0, 40) : '') + '.' + ext; }
+  async function exportCanvas() { await fonts(); const [, W, H] = FMT[K.fmt]; const c = document.createElement('canvas'); c.width = W; c.height = H; await render(c.getContext('2d'), W, H, { mark: 1 }); return c; }
+  async function room(a, b) {
+    if (!K.pieces.length) { flash(b, 'Deal first'); return; }
+    try {
+      if (a === 'png' || a === 'jpg') { const c = await exportCanvas(); download(await toBlob(c, a === 'png' ? 'image/png' : 'image/jpeg', .92), fname(a)); flash(b, 'Saved'); }
+      else if (a === 'copy') { await navigator.clipboard.writeText(await credits()); flash(b, 'Copied'); }
+      else if (a === 'zip') {
+        flash(b, 'Packing…'); const files = []; const enc = new TextEncoder();
+        for (let i = 0; i < K.pieces.length; i++) { const p = K.pieces[i], sp = await sprite(p.id); if (!sp) continue; const bl = await toBlob(sp.c, 'image/png');
+          files.push({ name: String(i + 1).padStart(2, '0') + ' ' + clean((sp.w.artist ? sp.w.artist + ' - ' : '') + sp.w.title).slice(0, 80) + '.png', data: new Uint8Array(await bl.arrayBuffer()) }); }
+        files.push({ name: 'credits.txt', data: enc.encode('Pieces cut on The Artchive cutting table. Every picture is free to use.\n\n' + await credits() + '\n') });
+        download(makeZip(files), fname('zip').replace('.zip', ' - pieces.zip')); flash(b, 'Saved');
+      }
+      else if (a === 'pdf') { flash(b, 'Laying out…'); const c = await cutSheet(); const bl = await toBlob(c, 'image/jpeg', .9); await window.pvLoad('studio'); download(await window.pvStudio.pdfOf(new Uint8Array(await bl.arrayBuffer()), 595.28, 841.89, c.width, c.height, 'Cut sheet - The Artchive'), fname('pdf').replace('.pdf', ' - cut sheet.pdf')); flash(b, 'Saved'); }
+    } catch (e) { flash(b, 'Couldn’t'); console.warn(e); }
+  }
+  /* A4 sheet: every piece large, a dashed line to cut along, numbered, credits at the foot */
+  async function cutSheet() {
+    await fonts(); const W = 2480, H = 3508, M = 150, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+    x.fillStyle = '#fff'; x.fillRect(0, 0, W, H);
+    const n = K.pieces.length, cols = n <= 2 ? 1 : n <= 6 ? 2 : 3, rows = Math.ceil(n / cols), foot = 140 + n * 46;
+    const cw = (W - 2 * M) / cols, rh = (H - 2 * M - foot) / rows;
+    for (let i = 0; i < n; i++) {
+      const sp = await sprite(K.pieces[i].id); if (!sp) continue; const cx = M + cw * (i % cols) + cw / 2, cy = M + rh * Math.floor(i / cols) + rh / 2;
+      const k = Math.min((cw - 70) / sp.c.width, (rh - 90) / sp.c.height), dw = sp.c.width * k, dh = sp.c.height * k, x0 = cx - dw / 2, y0 = cy - dh / 2;
+      x.drawImage(sp.c, x0, y0, dw, dh);
+      x.save(); x.setLineDash([16, 12]); x.lineWidth = 3; x.strokeStyle = 'rgba(0,0,0,.55)';
+      if (sp.polys) { x.beginPath(); sp.polys.forEach(p => { p.forEach(([u, v], j) => j ? x.lineTo(x0 + u * dw, y0 + v * dh) : x.moveTo(x0 + u * dw, y0 + v * dh)); x.closePath(); }); x.stroke(); }
+      else x.strokeRect(x0, y0, dw, dh);
+      x.restore(); x.fillStyle = '#161514'; x.font = '500 34px Inter, sans-serif'; x.fillText(String(i + 1), x0 - 10, y0 - 14);
+    }
+    let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'THE ARTCHIVE  ·  CUT SHEET', M, y, 4, 'left'); y += 60;
+    x.font = '400 27px Inter, sans-serif'; const lines = (await credits()).split('\n'); lines.forEach(l => { x.fillText(ellipsize(x, l, W - 2 * M), M, y); y += 46; });
+    return c;
+  }
+
+  function build() {
+    root = document.createElement('div'); root.className = 'pv-dip pv-studio pv-cut'; root.hidden = true;
+    root.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas aria-label="Cutting table"></canvas><div class="pv-dx-msg" hidden></div></div>
+      <div class="pv-dx-side"><div class="pv-st-title">Cutting table</div><div class="pv-st-tabs"><span class="pv-st-mode">Pieces cut from the archive</span></div><div class="pv-st-body">
+        <button type="button" class="pv-cut-spin" data-deal="1">Deal</button>
+        <div class="pv-dx-note">Space deals again. Drag a piece to move it; scroll or pinch to size it; [ and ] turn it. Lock what you want to keep.</div>
+        <div class="pv-cut-piece" hidden></div>
+        <div class="pv-cut-kit"></div>
+        <div class="pv-dx-h">Themes</div><div class="pv-dx-note">Tap to pick, tap again to cross out.</div><div class="pv-cut-chips"></div>
+        <div class="pv-dx-h">Add from the archive</div><input class="pv-cut-q" type="search" placeholder="Search" aria-label="Search the archive to add a piece" autocomplete="off"><div class="pv-cut-res"></div><div class="pv-dx-note pv-cut-qn" hidden></div>
+        <div class="pv-cut-opts"></div>
+        <div class="pv-dx-h">Cut room</div>
+        <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-r="png">Download PNG</button>
+          <button type="button" class="pv-dx-quiet" data-r="jpg">JPEG</button><button type="button" class="pv-dx-quiet" data-r="zip">Pieces .zip</button><button type="button" class="pv-dx-quiet" data-r="pdf">Cut sheet PDF</button><button type="button" class="pv-dx-quiet" data-r="copy">Copy credits</button></div>
+        <div class="pv-dx-note">Pieces come with transparent backgrounds and a credits file. Every picture is free to use.</div>
+      </div></div></div></div><button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
+    document.body.appendChild(root);
+    cv = root.querySelector('canvas'); cbody = root.querySelector('.pv-st-body'); cmsg = root.querySelector('.pv-dx-msg');
+    root.querySelector('.pv-dip-x').addEventListener('click', close);
+    cbody.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.deal) return deal(true);
+      if (b.dataset.sv) { K.saved = K.saved ? 0 : 1; save(); side(); return deal(true); }
+      if (b.dataset.t != null) { const i = b.dataset.t, v = K.themes[i]; if (v === 1) K.themes[i] = -1; else if (v === -1) delete K.themes[i]; else K.themes[i] = 1; save(); side(); return deal(true); }
+      if (b.dataset.k != null) { const i = +b.dataset.k; if (sel === i) { K.pieces[i].lock = !K.pieces[i].lock; save(); } sel = i; draw(); side(); return; }
+      if (b.dataset.add) return add(b.dataset.add);
+      if (b.dataset.r) return room(b.dataset.r, b);
+      if (b.dataset.o) { const k = b.dataset.o, v = b.dataset.v; K[k] = k === 'count' ? +v : v; save();
+        if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else if (k === 'count') deal(false); else { draw(); side(); } return; }
+      if (b.dataset.a) return act(b.dataset.a);
+    });
+    cbody.addEventListener('change', (e) => { const c = e.target.dataset && e.target.dataset.c; if (c) { K[c] = e.target.checked; save(); draw(); } });
+    const q = cbody.querySelector('.pv-cut-q'); q.addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(() => search(q.value), 220); });
+
+    /* pointers: drag, wheel, pinch */
+    const pts = new Map(); let drag = null;
+    const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+    cv.addEventListener('pointerdown', async (e) => {
+      cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, at(e));
+      if (pts.size === 2 && drag && drag.i >= 0) { const [a, b2] = [...pts.values()]; drag.pinch = { d: Math.hypot(a[0] - b2[0], a[1] - b2[1]), a: Math.atan2(b2[1] - a[1], b2[0] - a[0]), s: K.pieces[drag.i].s, r: K.pieces[drag.i].r || 0 }; return; }
+      const [px, py] = at(e); const i = await hitAt(px, py); sel = i;
+      if (i >= 0) { const p = K.pieces[i]; drag = { i, ox: px / cv.width - p.x, oy: py / cv.height - p.y }; cv.classList.add('pv-cut-drag'); } else drag = null;
+      draw(); side();
+    });
+    cv.addEventListener('pointermove', (e) => {
+      if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, at(e)); if (!drag || drag.i < 0) return; const p = K.pieces[drag.i]; if (!p) return;
+      if (drag.pinch && pts.size >= 2) { const [a, b2] = [...pts.values()]; const d = Math.hypot(a[0] - b2[0], a[1] - b2[1]), an = Math.atan2(b2[1] - a[1], b2[0] - a[0]);
+        p.s = clamp(drag.pinch.s * d / drag.pinch.d, .05, 2); p.r = drag.pinch.r + (an - drag.pinch.a) * 180 / Math.PI; }
+      else if (!drag.pinch) { const [px, py] = at(e); p.x = clamp(px / cv.width - drag.ox, -.2, 1.2); p.y = clamp(py / cv.height - drag.oy, -.2, 1.2); }
+      draw();
+    });
+    const up = (e) => { pts.delete(e.pointerId); if (!pts.size) { if (drag) save(); drag = null; cv.classList.remove('pv-cut-drag'); } else if (drag) drag.pinch = null; };
+    cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+    cv.addEventListener('wheel', (e) => { const p = K.pieces[sel]; if (!p) return; e.preventDefault(); p.s = clamp(p.s * Math.exp(-e.deltaY * .0015), .05, 2); draw(); clearTimeout(cv._w); cv._w = setTimeout(save, 300); }, { passive: false });
+    window.addEventListener('resize', () => draw());
+
+    document.addEventListener('keydown', (e) => {
+      if (root.hidden) return;
+      if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); e.target.blur(); } return; }
+      const p = K.pieces[sel]; let h = true;
+      if (e.key === 'Escape') { if (sel >= 0) { sel = -1; draw(); side(); } else close(); }
+      else if (e.key === ' ') deal(true);
+      else if (p && (e.key === '[' || e.key === ']')) { p.r = (p.r || 0) + (e.key === '[' ? -5 : 5); }
+      else if (p && (e.key === '+' || e.key === '=')) p.s = clamp(p.s * 1.08, .05, 2);
+      else if (p && (e.key === '-' || e.key === '_')) p.s = clamp(p.s / 1.08, .05, 2);
+      else if (p && e.key.startsWith('Arrow')) { const d = e.shiftKey ? .04 : .01; if (e.key === 'ArrowLeft') p.x -= d; if (e.key === 'ArrowRight') p.x += d; if (e.key === 'ArrowUp') p.y -= d; if (e.key === 'ArrowDown') p.y += d; }
+      else if (p && (e.key === 'Delete' || e.key === 'Backspace')) { act('del'); }
+      else if (p && e.key === 'f') p.f = !p.f;
+      else if (p && e.key === 'l') { p.lock = !p.lock; side(); }
+      else h = ['j', 'k', 's', 'd', '/', '?', 'c', 'Delete', 'Backspace', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key) ? 'swallow' : false;
+      if (h) { e.preventDefault(); e.stopImmediatePropagation(); if (h === true) { save(); draw(); } }
+    }, true);
+  }
+  async function act(a) {
+    const p = K.pieces[sel]; if (!p) return;
+    if (a === 'big') p.s = clamp(p.s * 1.15, .05, 2); else if (a === 'small') p.s = clamp(p.s / 1.15, .05, 2);
+    else if (a === 'turn') p.r = (p.r || 0) + 15; else if (a === 'flip') p.f = !p.f; else if (a === 'lock') p.lock = !p.lock;
+    else if (a === 'front') { K.pieces.splice(sel, 1); K.pieces.push(p); sel = K.pieces.length - 1; }
+    else if (a === 'back') { K.pieces.splice(sel, 1); K.pieces.unshift(p); sel = 0; }
+    else if (a === 'del') { K.pieces.splice(sel, 1); sel = -1; }
+    else if (a === 'swap') {
+      await loadCuts(); const used = new Set(K.pieces.map(q => q.id)); const ids = pool().filter(id => !used.has(id));
+      for (let t = 0; t < 6 && ids.length; t++) { const id = ids.splice(Math.floor(Math.random() * ids.length), 1)[0]; if (await sprite(id)) { p.id = id; break; } }
+    }
+    save(); draw(); side();
+  }
+
+  async function open() {
+    if (!root) build();
+    root.hidden = false; document.documentElement.style.overflow = 'hidden';
+    try { if (location.hash !== '#cut') history.replaceState(history.state, '', location.pathname + location.search + '#cut'); } catch (e) {}
+    msg('Laying out the table…'); draw();
+    await Promise.resolve(window.__pvRestP); await loadCuts();
+    try { if (typeof ensureDetail === 'function') ensureDetail(); } catch (e) {}
+    msg(''); side();
+    const ok = []; for (const p of K.pieces) { if (byId().get(p.id) && await sprite(p.id)) ok.push(p); }
+    K.pieces = ok;
+    if (!K.pieces.length) await deal(true); else { draw(); side(); }
+  }
+  function close() {
+    if (!root || root.hidden) return; root.hidden = true; document.documentElement.style.overflow = ''; sel = -1;
+    try { if (location.hash === '#cut') history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
+  }
+  window.pvCut = { open, close, deal, state: () => K, sprite };
+  if (location.hash === '#cut') { const go = () => setTimeout(open, 200); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); }
+  window.addEventListener('hashchange', () => { if (location.hash === '#cut') open(); });
+})();

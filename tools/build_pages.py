@@ -365,6 +365,10 @@ footer a{{margin-left:10px}}
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
     ih2 = re.sub(r'<script src="data/(?:works|site|wall)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/wall.js?v={ver}"></script>', ih)
+    # The tool rooms load on demand from js/*.js (window.pvLoad in pvDoors); their own stamp, so a code change there reaches returning visitors.
+    import glob
+    jsv = hashlib.sha1(b''.join(open(f, 'rb').read() for f in sorted(glob.glob(os.path.join(ROOT, 'js', '*.js'))))).hexdigest()[:10]
+    ih2 = re.sub(r'(<script id="pvDoors" data-jsv=")[^"]*(")', lambda m: m.group(1) + jsv + m.group(2), ih2)
     if ih2 != ih:
         open(ip, 'w', encoding='utf-8').write(ih2)
 
