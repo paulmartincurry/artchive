@@ -14465,7 +14465,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     { id: 'outline', n: 'Outline', s: 'Colouring-page lines', d: { k: 5, abstract: 50, weight: 1, simplify: 2, clean: 25, smooth: 2, fill: 0 },
       p: [['k', 'Regions', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
   ];
+  LOOKS.unshift({ id: 'drawn', n: 'Drawn', s: 'Lines by a trained drawing model', d: { weight: 0, clean: 10, smooth: 2 },
+      p: [['weight', 'Line weight', 0, 3, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] });
   const LK = {}; LOOKS.forEach(l => { LK[l.id] = l; });
+  // Precomputed drawings (Chan, Durand and Isola's informative-drawings model, run offline): data/drawn.json lists the works that have one
+  let drawnP = null; const drawnList = () => drawnP || (drawnP = fetch('data/drawn.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})));
   const PAPERS = { cream: '#f1ece3', white: '#ffffff', none: null };
   let S = { ink: '#161514', paper: 'cream', fine: false, s: {} };
   try { const o = JSON.parse(localStorage.getItem('pvVector') || 'null'); if (o && typeof o === 'object') S = Object.assign(S, o); } catch (e) {}
@@ -14605,14 +14609,44 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function thin(p, tol) { const n = p.length / 2; if (n < 4) return p; let far = 0, fd = -1; for (let i = 1; i < n; i++) { const d = (p[2 * i] - p[0]) ** 2 + (p[2 * i + 1] - p[1]) ** 2; if (d > fd) { fd = d; far = i; } }
     const k = new Uint8Array(n); k[0] = k[far] = 1; rdp(p, 0, far, tol, k); rdp(p, far, n, tol, k); const o = []; for (let i = 0; i < n; i++) if (k[i]) o.push(p[2 * i], p[2 * i + 1]); return o.length >= 6 ? o : p; }
   const f1 = (v) => (Math.round(v * 10) / 10).toString();
-  function pathOf(ls, smooth) { let d = '', c = 0; for (const raw of ls) { let p = smooth ? soften(raw, smooth) : corners(raw); p = thin(p, smooth ? 0.3 + 0.12 * smooth : 0.01); const n = p.length / 2; if (n < 3) continue; c++;
+  // Sharp corners (as Potrace does): find where the outline turns hard, keep those points fixed, smooth and
+  // thin only the runs between them, and draw straight into and out of each corner instead of rounding it.
+  function findCorners(p, k, cmax) { const n = p.length / 2, cs = new Float32Array(n).fill(1), out = [];
+    if (n < 2 * k + 3) return out;
+    for (let i = 0; i < n; i++) { const a = (i - k + n) % n, b = (i + k) % n, ux = p[2 * i] - p[2 * a], uy = p[2 * i + 1] - p[2 * a + 1], vx = p[2 * b] - p[2 * i], vy = p[2 * b + 1] - p[2 * i + 1];
+      const l = Math.hypot(ux, uy) * Math.hypot(vx, vy); cs[i] = l ? (ux * vx + uy * vy) / l : 1; }
+    for (let i = 0; i < n; i++) { if (cs[i] > cmax) continue; let best = true; for (let j = -k; j <= k; j++) { const q = (i + j + n) % n; if (cs[q] < cs[i] || (cs[q] === cs[i] && j < 0)) { best = false; break; } } if (best) out.push(i); }
+    return out; }
+  function pathOf(ls, smooth) { let d = '', c = 0; const sharp = S.corners !== 'round';
+    for (const raw0 of ls) { let raw = raw0, cn = [];
+      if (sharp && smooth) { const n0 = raw.length / 2; cn = findCorners(raw, 3, 0.25);
+        if (cn.length) { const r0 = cn[0], rot = []; for (let i = 0; i < n0; i++) { const q = (i + r0) % n0; rot.push(raw[2 * q], raw[2 * q + 1]); } raw = rot; cn = cn.map(x => (x - r0 + n0) % n0).sort((x, y) => x - y); } }
+      let p = null, isC = null;
+      if (cn.length) { const n0 = raw.length / 2, keep = new Uint8Array(n0), sm = raw.slice(), r = smooth;
+        for (let ci = 0; ci < cn.length; ci++) { const s0 = cn[ci], e0 = ci + 1 < cn.length ? cn[ci + 1] : n0;
+          for (let i = s0 + 1; i < e0; i++) { const rr = Math.min(r, i - s0, e0 - i); let sx = 0, sy = 0; for (let j = -rr; j <= rr; j++) { const q = (i + j) % n0; sx += raw[2 * q]; sy += raw[2 * q + 1]; } sm[2 * i] = sx / (2 * rr + 1); sm[2 * i + 1] = sy / (2 * rr + 1); }
+          keep[s0] = 1; rdp(sm, s0, e0, 0.3 + 0.12 * smooth, keep); }
+        p = []; isC = []; const cset = new Set(cn); for (let i = 0; i < n0; i++) if (keep[i]) { p.push(sm[2 * i], sm[2 * i + 1]); isC.push(cset.has(i)); }
+        // a sharp trace that has lost the shape (too few points, or the area drifts) falls back to the round one for this loop
+        const ar = (a) => { let s = 0; const m = a.length / 2; for (let i = 0; i < m; i++) { const j = (i + 1) % m; s += a[2 * i] * a[2 * j + 1] - a[2 * j] * a[2 * i + 1]; } return s / 2; };
+        const a0 = ar(raw), a1 = p.length >= 8 ? ar(p) : 0; if (p.length < 8 || Math.sign(a0) !== Math.sign(a1) || Math.abs(a1 - a0) > 0.2 * Math.abs(a0) + 4) { p = null; isC = null; } }
+      if (!p) { p = smooth ? soften(raw, smooth) : corners(raw); p = thin(p, smooth ? 0.3 + 0.12 * smooth : 0.01); isC = null; }
+      const n = p.length / 2; if (n < 3) continue; c++;
       if (!smooth) { d += 'M' + f1(p[0]) + ' ' + f1(p[1]); for (let i = 1; i < n; i++) d += 'L' + f1(p[2 * i]) + ' ' + f1(p[2 * i + 1]); d += 'Z'; continue; }
       const mx = (i, j) => f1((p[2 * i] + p[2 * j]) / 2), my = (i, j) => f1((p[2 * i + 1] + p[2 * j + 1]) / 2);
-      d += 'M' + mx(n - 1, 0) + ' ' + my(n - 1, 0); for (let i = 0; i < n; i++) { const j = (i + 1) % n; d += 'Q' + f1(p[2 * i]) + ' ' + f1(p[2 * i + 1]) + ' ' + mx(i, j) + ' ' + my(i, j); } d += 'Z'; }
+      d += 'M' + mx(n - 1, 0) + ' ' + my(n - 1, 0);
+      for (let i = 0; i < n; i++) { const j = (i + 1) % n;
+        if (isC && isC[i]) d += 'L' + f1(p[2 * i]) + ' ' + f1(p[2 * i + 1]) + 'L' + mx(i, j) + ' ' + my(i, j);
+        else d += 'Q' + f1(p[2 * i]) + ' ' + f1(p[2 * i + 1]) + ' ' + mx(i, j) + ' ' + my(i, j); }
+      d += 'Z'; }
     return { d, c }; }
 
   // ---- the looks themselves: geometry only, colours are put on when painting ----
   function geometry(D, look, q) { const { w, h, n } = D, sc = D.sc;
+    if (look === 'drawn') { const m = new Uint8Array(n); for (let i = 0; i < n; i++) if (D.lum[i] < 128) m[i] = 1;
+      for (let p = 0; p < q.weight; p++) { const o = m.slice(); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (o[i]) continue;
+          if ((x > 0 && o[i - 1]) || (x < w - 1 && o[i + 1]) || (y > 0 && o[i - w]) || (y < h - 1 && o[i + w])) m[i] = 1; } }
+      tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
     if (look === 'line') { const L = abstr(D, 'l', D.lum, q.abstract), s = (0.6 + 0.5 * q.weight) * sc, t = 8 - q.detail * 0.075, S = Math.round(3 * Math.max(0.7, sc)), sh = q.shadows * 1.1;
       // hierarchy, as artists and tattooers do it: the big contours bold and always kept, the fine lines only where long enough to read
       const fine = dogLines(D, L, q.abstract, s, t, S), m = fine.m;
@@ -14649,17 +14683,20 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   document.body.appendChild(el);
   const dx = el.querySelector('.pv-dx'), cv = el.querySelector('.pv-dx-pv canvas'), msg = el.querySelector('.pv-dx-msg'), body = el.querySelector('.pv-st-body'), ttl = el.querySelector('.pv-st-title');
   el.querySelector('.pv-dip-x').addEventListener('click', close);
-  let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0;
+  let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0, DD = null, hasDrawn = false;
   const work = () => { const L = S.fine ? (touch ? 1100 : 1600) : (touch ? 720 : 1000); const k = L; if (!D || Dk !== k) { D = prep(pic, L); Dk = k; Gk = ''; } return D; };
-  function open(w) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w);
+  function open(w) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false;
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
-    getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); after(); }).catch(() => { if (t !== tok) return; picErr = true; after(); }); }
-  function after() { if (picErr) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
-    msg.textContent = ''; cv.style.visibility = ''; const nw = pic.naturalWidth || pic.width, nh = pic.naturalHeight || pic.height; el.querySelector('.pv-dx-pv').style.setProperty('--ar', (nw / nh).toFixed(4));
+    const dP = drawnList().then(L => L && L[w.id] ? loadImg('images/drawn/' + w.id + '.png').then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
+    const pP = getPic(w).then(i => { pic = i; picErr = !readable(i); }).catch(() => { picErr = true; });
+    Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || LOOK === 'line')) LOOK = 'drawn'; after(); }); }
+  function after() { if (picErr && !hasDrawn) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
+    msg.textContent = ''; cv.style.visibility = ''; const nw = picErr ? DD.w : (pic.naturalWidth || pic.width), nh = picErr ? DD.h : (pic.naturalHeight || pic.height); el.querySelector('.pv-dx-pv').style.setProperty('--ar', (nw / nh).toFixed(4));
+    if (picErr) { pal = []; panel(); run(); return; }
     try { const K = kmeans(work(), 6); pal = K.cols.map(hex2).filter(h => h !== '#ffffff'); } catch (e) { pal = []; } panel(); run(); }
   function close() { el.hidden = true; tok++; document.documentElement.style.overflow = ''; W = null; pic = null; D = null; G = null; }
-  function panel() { const L = LK[LOOK], q = prm(LOOK), dis = (!pic || picErr) ? ' disabled' : '';
+  function panel() { const L = LK[LOOK], q = prm(LOOK), dis = (LOOK === 'drawn' ? !DD : (!pic || picErr)) ? ' disabled' : '';
     const sl = L.p.map(([k, lab, mn, mx, st]) => `<label class="pv-st-sl">${lab}<input type="range" min="${mn}" max="${mx}" step="${st}" value="${q[k]}" data-k="${k}"><output>${q[k]}</output></label>`).join('');
     const sws = ['#161514'].concat(pal.filter(h => h !== '#161514')).slice(0, 7);
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
@@ -14668,18 +14705,19 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>`
       : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;
-    body.innerHTML = `<div class="pv-dx-h">Look</div><div class="pv-dx-g">${LOOKS.map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}">${l.n}<span>${l.s}</span></button>`).join('')}</div>
+    body.innerHTML = `<div class="pv-dx-h">Look</div><div class="pv-dx-g">${LOOKS.filter(l => (l.id === 'drawn' ? hasDrawn : !picErr) || l.id === LOOK).map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}">${l.n}<span>${l.s}</span></button>`).join('')}</div>
       ${sl}${extra}${inkRow}${paper}
+      <div class="pv-st-lab">Corners</div><div class="pv-st-seg"><button type="button" data-corn="sharp" class="${S.corners !== 'round' ? 'on' : ''}">Sharp</button><button type="button" data-corn="round" class="${S.corners === 'round' ? 'on' : ''}">Round</button></div>
       <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="reset">Reset</button></div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button></div>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
   function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Artchive.'].filter(Boolean).join(' '); }
   function noteText() { const s = G ? esc(G.count.toLocaleString() + ' shapes · about ' + Math.max(1, Math.round(svgOf().length / 1024)).toLocaleString() + ' KB') + '<br>' : '';
-    return s + 'A look you pick, not a copy of the picture. Prints and engravings trace closest.<br>' + esc(credit()); }
+    return s + (G && G.look === 'drawn' ? 'Lines drawn ahead of time by a trained line-drawing model (Chan, Durand and Isola, 2022), then traced here.<br>' : 'A look you pick, not a copy of the picture. Prints and engravings trace closest.<br>') + esc(credit()); }
   function schedule(ms) { clearTimeout(timer); dx.classList.add('pv-busy'); timer = setTimeout(run, ms == null ? 180 : ms); }
-  function run() { if (!pic || picErr || el.hidden) { dx.classList.remove('pv-busy'); return; } dx.classList.add('pv-busy');
-    setTimeout(() => { try { const Dd = work(), q = prm(LOOK), key = LOOK + JSON.stringify(q) + Dk;
+  function run() { const ok = LOOK === 'drawn' ? !!DD : (pic && !picErr); if (!ok || el.hidden) { dx.classList.remove('pv-busy'); return; } dx.classList.add('pv-busy');
+    setTimeout(() => { try { const Dd = LOOK === 'drawn' ? DD : work(), q = prm(LOOK), key = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || '');
         if (key !== Gk) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = key; }
         paint(); const nt = el.querySelector('.pv-vec-note'); if (nt) nt.innerHTML = noteText(); } catch (e) { msg.textContent = 'That didn’t work in this browser.'; }
       dx.classList.remove('pv-busy'); }, 20); }
@@ -14707,12 +14745,13 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (b.dataset.ink) { S.ink = b.dataset.ink; keep(); panel(); paintSoon(); return; }
     if (b.dataset.paper) { S.paper = b.dataset.paper; keep(); panel(); paintSoon(); return; }
     if (b.dataset.tones != null) { prm('shapes').tones = +b.dataset.tones; keep(); panel(); paintSoon(); return; }
+    if (b.dataset.corn) { S.corners = b.dataset.corn; keep(); Gk = ''; panel(); schedule(0); return; }
     if (b.dataset.bold != null) { prm('line').bold = +b.dataset.bold; keep(); panel(); schedule(0); return; }
     if (b.hasAttribute('data-fill')) { const q = prm('outline'); q.fill = q.fill ? 0 : 1; keep(); panel(); schedule(0); return; }
     if (b.dataset.fine != null) { S.fine = b.dataset.fine === '1'; keep(); panel(); schedule(0); return; }
     const a = b.dataset.a; if (!a) return;
     if (a === 'reset') { S.s[LOOK] = Object.assign({}, LK[LOOK].d); keep(); panel(); schedule(0); return; }
-    if (!G || picErr) return;
+    if (!G || (picErr && G.look !== 'drawn')) return;
     if (a === 'svg') { download(new Blob([svgOf()], { type: 'image/svg+xml' }), fname(W, tag(), 'svg')); flash(b, 'Saved'); }
     else if (a === 'png') { flash(b, 'Saving…'); download(await pngBlob(), fname(W, tag(), 'png')); flash(b, 'Saved'); }
     else if (a === 'copy') await copyText(svgOf(), b); });
@@ -14741,7 +14780,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   vb.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) open(w); });
   if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  window.pvVector = { open, close, svg: svgOf, get state() { return { look: LOOK, S, G, D: D && { w: D.w, h: D.h } }; }, LOOKS };
+  window.pvVector = { _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, D: D && { w: D.w, h: D.h } }; }, LOOKS };
 })();
 </script>
 </body>
