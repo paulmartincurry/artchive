@@ -36,10 +36,13 @@
   // Precomputed drawings (Chan, Durand and Isola's informative-drawings model, run offline): data/drawn.json lists the works that have one
   let drawnP = null; const drawnList = () => drawnP || (drawnP = fetch('data/drawn.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})));
   const PAPERS = { cream: '#f1ece3', white: '#ffffff', none: null };
-  let S = { ink: '#161514', paper: 'cream', fine: false, s: {} };
-  try { const o = JSON.parse(localStorage.getItem('pvVector') || 'null'); if (o && typeof o === 'object') S = Object.assign(S, o); } catch (e) {}
-  const keep = () => { try { localStorage.setItem('pvVector', JSON.stringify(S)); } catch (e) {} };
-  const prm = (id) => { const o = S.s[id] = Object.assign({}, LK[id].d, S.s[id] || {}); return o; };
+  // Kept between visits: only true preferences (paper, corners, Standard or Fine, an ink colour picked by hand).
+  // The sliders are not kept: every picture gets its own settings, worked out from the picture (auto below).
+  let S = { ink: '#161514', paper: 'cream', fine: false, inkMine: false };
+  try { const o = JSON.parse(localStorage.getItem('pvVector') || 'null'); if (o && typeof o === 'object') { S = Object.assign(S, o); delete S.s; } } catch (e) {}
+  const keep = () => { try { const o = Object.assign({}, S); delete o.s; localStorage.setItem('pvVector', JSON.stringify(o)); } catch (e) {} };
+  let P = {}, A = {}, fit = {};
+  const prm = (id) => P[id] || (P[id] = Object.assign({}, A[id] || LK[id].d));
   function lookFor(w) { const m = String(w.medium || '') + ' ' + String(w.title || ''); if (/^(Print|Drawing)/.test(String(w.medGroup || '')) || /engrav|etch|woodcut|lithograph|mezzotint|drypoint|\bink\b|drawing|woodblock/i.test(m)) return 'ink'; return 'line'; }
 
   // ---- image work ----
@@ -206,6 +209,44 @@
       d += 'Z'; }
     return { d, c }; }
 
+  // ---- settings fitted to each picture ----
+  // Measured once per picture: contrast, how busy the surface is (fine texture against the picture's contrast),
+  // how much colour it has and how many distinct colours, then each look's sliders are set from those.
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, Math.round(v)));
+  function measure(D) { const { w, h, n, lum } = D; let s = 0, s2 = 0, ch = 0;
+    for (let i = 0; i < n; i++) { const v = lum[i]; s += v; s2 += v * v; const mx = Math.max(D.r[i], D.g[i], D.b[i]), mn = Math.min(D.r[i], D.g[i], D.b[i]); ch += mx - mn; }
+    const mu = s / n, sd = Math.sqrt(Math.max(0, s2 / n - mu * mu)), sm = blurC(D, 'l', lum, 1.2 * Math.max(0.7, D.sc));
+    let hf = 0, ed = 0; for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; hf += Math.abs(lum[i] - sm[i]);
+      const gx = sm[i + 1] - sm[i - 1], gy = sm[i + w] - sm[i - w]; if (gx * gx + gy * gy > 144) ed++; }
+    hf /= n; ed /= n;
+    // distinct colours: how many 4-step-per-channel bins hold at least 1% of the picture
+    const bins = new Uint32Array(64), step = Math.max(1, Math.floor(n / 40000)); let cnt = 0;
+    for (let i = 0; i < n; i += step) { bins[((D.r[i] >> 6) << 4) | ((D.g[i] >> 6) << 2) | (D.b[i] >> 6)]++; cnt++; }
+    let nb = 0; for (let i = 0; i < 64; i++) if (bins[i] > cnt * 0.01) nb++;
+    return { mu, sd, tex: hf / Math.max(10, sd), hf, ed, chroma: ch / n, nb }; }
+  function autoTune(look) { const d = Object.assign({}, LK[look].d);
+    if (look === 'drawn') { if (DD) { let k = 0; for (let i = 0; i < DD.n; i++) if (DD.lum[i] < 128) k++; const c = k / DD.n; d.weight = c < 0.025 ? 1 : 0; d.clean = c > 0.12 ? 20 : 10; } return d; }
+    if (!D) return d; const M = D.M || (D.M = measure(D)), busy = Math.max(0, Math.min(1, (M.tex - 0.08) / 0.22));
+    if (look === 'line') { d.abstract = clamp(25 + busy * 50, 15, 80); d.detail = clamp(62 - busy * 30 + (M.sd < 40 ? 12 : 0), 20, 85); d.clean = clamp(20 + busy * 25, 10, 60); d.bold = 1; d.shadows = 0; d.weight = 2; }
+    else if (look === 'ink') { d.abstract = clamp(10 + busy * 35, 5, 55); d.clean = clamp(10 + busy * 25, 5, 50);
+      // pick the level so the ink covers a sensible share of the sheet: Otsu's split, nudged when it floods or starves the page
+      const g = blur(abstr(D, 'l', D.lum, d.abstract), D.w, D.h, 0.6 * D.sc), t0 = otsu(g), hist = new Float64Array(256); for (let i = 0; i < g.length; i++) hist[Math.max(0, Math.min(255, g[i] | 0))]++;
+      const below = (t) => { let k = 0; for (let i = 0; i < Math.max(0, Math.min(256, t)); i++) k += hist[i]; return k / g.length; };
+      let lv = 0; const f0 = below(t0);
+      if (f0 > 0.38) { while (lv > -40 && below(t0 + lv) > 0.38) lv -= 2; } else if (f0 < 0.06) { while (lv < 40 && below(t0 + lv) < 0.06) lv += 2; }
+      d.level = lv; }
+    else { const k = M.chroma < 14 ? 3 : M.nb <= 4 ? 4 : M.nb <= 8 ? 5 : M.nb <= 14 ? 6 : 7;
+      d.k = look === 'outline' ? Math.min(6, k) : k; d.abstract = clamp(35 + busy * 40, 25, 80); d.simplify = busy > 0.4 ? 3 : 2; d.clean = clamp(20 + busy * 25, 15, 50); }
+    return d; }
+  // after the first trace of a look, check how much ink it laid down; if it starved or flooded the page, move once and trace again
+  function refit(look, G) { if (fit[look]) return false; fit[look] = 1; const q = P[look], c = G.cov; if (c == null || !q) return false;
+    if (look === 'line') { if (c < 0.04 && q.detail < 90) { q.detail = Math.min(92, q.detail + 25); q.abstract = Math.max(5, q.abstract - 15); }
+      else if (c > 0.16) { q.detail = Math.max(8, q.detail - 25); q.abstract = Math.min(90, q.abstract + 20); q.clean = Math.min(70, q.clean + 15); }
+      else return false; }
+    else if (look === 'outline') { if (c > 0.22 && q.k > 2) { q.k--; q.simplify = Math.min(4, q.simplify + 1); } else return false; }
+    else return false;
+    A[look] = Object.assign({}, q); return true; }
+
   // ---- the looks themselves: geometry only, colours are put on when painting ----
   function geometry(D, look, q) { const { w, h, n } = D, sc = D.sc;
     if (look === 'drawn') { const m = new Uint8Array(n); for (let i = 0; i < n; i++) if (D.lum[i] < 128) m[i] = 1;
@@ -219,7 +260,7 @@
       parts(m, w, h, 1, (l, k) => { if (k < keepLen) for (let j = 0; j < k; j++) m[l[j]] = 0; });
       if (q.bold) { const co = dogLines(D, L, q.abstract, s * 2.4, t * 1.15, Math.round(S * 1.6)).m; for (let i = 0; i < n; i++) if (co[i]) m[i] = 1; }
       if (sh) for (let i = 0; i < n; i++) if (fine.g1[i] < sh) m[i] = 1;
-      tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
+      tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c, cov: cover(m) }; }
     if (look === 'ink') { const g = blur(abstr(D, 'l', D.lum, q.abstract), w, h, 0.6 * sc), thr = otsu(g) + q.level, m = new Uint8Array(n);
       for (let i = 0; i < n; i++) if (g[i] < thr) m[i] = 1;
       tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
@@ -231,7 +272,8 @@
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x;
       if ((x < w - 1 && lab[i] !== lab[i + 1]) || (y < h - 1 && lab[i] !== lab[i + w])) for (let a = 0; a < t; a++) for (let b = 0; b < t; b++) { const yy = y + a - (t >> 1), xx = x + b - (t >> 1); if (yy >= 0 && yy < h && xx >= 0 && xx < w) m[yy * w + xx] = 1; } }
     if (q.fill) for (let i = 0; i < n; i++) if (lab[i] === q.k - 1) m[i] = 1;
-    tidy(m, w, h, minArea(D, q.clean), false); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
+    tidy(m, w, h, minArea(D, q.clean), false); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c, cov: cover(m) }; }
+  const cover = (m) => { let k = 0; for (let i = 0; i < m.length; i++) k += m[i]; return k / m.length; };
   const hex2 = (c) => '#' + c.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
   const rgbOf = (h) => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   function colourOf(G, c) { if (c === 'ink') return S.ink;
@@ -250,7 +292,7 @@
   el.querySelector('.pv-dip-x').addEventListener('click', close);
   let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0, DD = null, hasDrawn = false;
   const work = () => { const L = S.fine ? (touch ? 1100 : 1600) : (touch ? 720 : 1000); const k = L; if (!D || Dk !== k) { D = prep(pic, L); Dk = k; Gk = ''; } return D; };
-  function open(w) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false;
+  function open(w) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
     const dP = drawnList().then(L => L && L[w.id] ? loadImg('images/drawn/' + w.id + '.png').then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
@@ -258,8 +300,9 @@
     Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || LOOK === 'line')) LOOK = 'drawn'; after(); }); }
   function after() { if (picErr && !hasDrawn) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
     msg.textContent = ''; cv.style.visibility = ''; const nw = picErr ? DD.w : (pic.naturalWidth || pic.width), nh = picErr ? DD.h : (pic.naturalHeight || pic.height); el.querySelector('.pv-dx-pv').style.setProperty('--ar', (nw / nh).toFixed(4));
-    if (picErr) { pal = []; panel(); run(); return; }
+    tuneAll(); if (picErr) { pal = []; panel(); run(); return; }
     try { const K = kmeans(work(), 6); pal = K.cols.map(hex2).filter(h => h !== '#ffffff'); } catch (e) { pal = []; } panel(); run(); }
+  function tuneAll() { P = {}; fit = {}; if (!picErr) try { work(); } catch (e) {} LOOKS.forEach(l => { try { A[l.id] = autoTune(l.id); } catch (e) { A[l.id] = Object.assign({}, l.d); } }); }
   function close() { el.hidden = true; tok++; document.documentElement.style.overflow = ''; W = null; pic = null; D = null; G = null; }
   function panel() { const L = LK[LOOK], q = prm(LOOK), dis = (LOOK === 'drawn' ? !DD : (!pic || picErr)) ? ' disabled' : '';
     const sl = L.p.map(([k, lab, mn, mx, st]) => `<label class="pv-st-sl">${lab}<input type="range" min="${mn}" max="${mx}" step="${st}" value="${q[k]}" data-k="${k}"><output>${q[k]}</output></label>`).join('');
@@ -274,7 +317,7 @@
       ${sl}${extra}${inkRow}${paper}
       <div class="pv-st-lab">Corners</div><div class="pv-st-seg"><button type="button" data-corn="sharp" class="${S.corners !== 'round' ? 'on' : ''}">Sharp</button><button type="button" data-corn="round" class="${S.corners === 'round' ? 'on' : ''}">Round</button></div>
       <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
-      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="reset">Reset</button></div>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button></div>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
   function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Artchive.'].filter(Boolean).join(' '); }
@@ -283,7 +326,8 @@
   function schedule(ms) { clearTimeout(timer); dx.classList.add('pv-busy'); timer = setTimeout(run, ms == null ? 180 : ms); }
   function run() { const ok = LOOK === 'drawn' ? !!DD : (pic && !picErr); if (!ok || el.hidden) { dx.classList.remove('pv-busy'); return; } dx.classList.add('pv-busy');
     setTimeout(() => { try { const Dd = LOOK === 'drawn' ? DD : work(), q = prm(LOOK), key = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || '');
-        if (key !== Gk) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = key; }
+        if (key !== Gk) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = key;
+          if (refit(LOOK, G)) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || ''); panel(); } }
         paint(); const nt = el.querySelector('.pv-vec-note'); if (nt) nt.innerHTML = noteText(); } catch (e) { msg.textContent = 'That didn’t work in this browser.'; }
       dx.classList.remove('pv-busy'); }, 20); }
   function draw(ctx, sc) { const look = G.look, pap = paperOf(G, look); ctx.save(); ctx.scale(sc, sc);
@@ -307,23 +351,23 @@
   // ---- input ----
   el.addEventListener('click', async (e) => { const b = e.target.closest('button'); if (!b || !el.contains(b)) return;
     if (b.dataset.look) { LOOK = b.dataset.look; panel(); schedule(0); return; }
-    if (b.dataset.ink) { S.ink = b.dataset.ink; keep(); panel(); paintSoon(); return; }
+    if (b.dataset.ink) { S.ink = b.dataset.ink; S.inkMine = false; keep(); panel(); paintSoon(); return; }
     if (b.dataset.paper) { S.paper = b.dataset.paper; keep(); panel(); paintSoon(); return; }
-    if (b.dataset.tones != null) { prm('shapes').tones = +b.dataset.tones; keep(); panel(); paintSoon(); return; }
+    if (b.dataset.tones != null) { prm('shapes').tones = +b.dataset.tones; panel(); paintSoon(); return; }
     if (b.dataset.corn) { S.corners = b.dataset.corn; keep(); Gk = ''; panel(); schedule(0); return; }
-    if (b.dataset.bold != null) { prm('line').bold = +b.dataset.bold; keep(); panel(); schedule(0); return; }
-    if (b.hasAttribute('data-fill')) { const q = prm('outline'); q.fill = q.fill ? 0 : 1; keep(); panel(); schedule(0); return; }
+    if (b.dataset.bold != null) { fit.line = 1; prm('line').bold = +b.dataset.bold; panel(); schedule(0); return; }
+    if (b.hasAttribute('data-fill')) { fit.outline = 1; const q = prm('outline'); q.fill = q.fill ? 0 : 1; panel(); schedule(0); return; }
     if (b.dataset.fine != null) { S.fine = b.dataset.fine === '1'; keep(); panel(); schedule(0); return; }
     const a = b.dataset.a; if (!a) return;
-    if (a === 'reset') { S.s[LOOK] = Object.assign({}, LK[LOOK].d); keep(); panel(); schedule(0); return; }
+    if (a === 'reset') { P[LOOK] = Object.assign({}, A[LOOK] || LK[LOOK].d); fit[LOOK] = 1; panel(); schedule(0); return; }
     if (!G || (picErr && G.look !== 'drawn')) return;
     if (a === 'svg') { download(new Blob([svgOf()], { type: 'image/svg+xml' }), fname(W, tag(), 'svg')); flash(b, 'Saved'); }
     else if (a === 'png') { flash(b, 'Saving…'); download(await pngBlob(), fname(W, tag(), 'png')); flash(b, 'Saved'); }
     else if (a === 'copy') await copyText(svgOf(), b); });
   function paintSoon() { if (!G) return; paint(); const nt = el.querySelector('.pv-vec-note'); if (nt) nt.innerHTML = noteText(); }
   el.addEventListener('input', (e) => { const t = e.target;
-    if (t.dataset.k) { prm(LOOK)[t.dataset.k] = +t.value; t.nextElementSibling.textContent = t.value; keep(); schedule(); return; }
-    if (t.hasAttribute('data-inkc')) { S.ink = t.value; keep(); paintSoon(); } });
+    if (t.dataset.k) { fit[LOOK] = 1; prm(LOOK)[t.dataset.k] = +t.value; t.nextElementSibling.textContent = t.value; schedule(); return; }
+    if (t.hasAttribute('data-inkc')) { S.ink = t.value; S.inkMine = true; keep(); paintSoon(); } });
   el.addEventListener('change', (e) => { if (e.target.hasAttribute('data-inkc')) panel(); });
   el.addEventListener('pointerdown', (e) => { if (!pic || picErr || !G || !e.target.closest('[data-cmp]')) return; e.preventDefault(); cmp = true; paint(); });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => el.addEventListener(ev, (e) => { if (!cmp) return; if (ev !== 'pointerleave' || (e.target.closest && e.target.closest('[data-cmp]'))) { cmp = false; paint(); } }, true));
@@ -336,5 +380,5 @@
 
   // the icon is in pvDoors (index.html); this file loads on the first click
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  window.pvVector = { _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, D: D && { w: D.w, h: D.h } }; }, LOOKS };
+  window.pvVector = { _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, P, A, M: D && D.M, D: D && { w: D.w, h: D.h } }; }, LOOKS };
 })();
