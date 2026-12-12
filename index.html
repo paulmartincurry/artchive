@@ -4283,6 +4283,13 @@
     .pv-wall-bar { position: fixed; z-index: 401; transform: translateX(-50%); display: flex; gap: 16px; align-items: center; padding: 8px 14px; background: var(--bg-elevated, #151515); border: 1px solid var(--border); font-size: 0.8rem; color: var(--text-muted); max-width: 92vw; white-space: nowrap; }
     .pv-wall-bar button { background: none; border: 0; padding: 0; color: var(--text); font: inherit; cursor: pointer; letter-spacing: 0; text-transform: none; }
     .pv-wall-bar button[data-a="save"] { border-bottom: 1px solid var(--accent); }
+    .pv-wall-f.pv-wall-r { border-radius: 22px; }
+    .pv-wall-f:not(.pv-wall-r) { border-radius: 0; }
+    .pv-wall-h { position: absolute; right: -7px; bottom: -7px; width: 14px; height: 14px; border: 1px solid rgba(255,255,255,.9); background: rgba(0,0,0,.5); cursor: nwse-resize; touch-action: none; }
+    .pv-wall-shapes { display: inline-flex; gap: 12px; }
+    .pv-wall-shapes button { color: var(--text-muted) !important; }
+    .pv-wall-shapes button.on { color: var(--text) !important; border-bottom: 1px solid var(--accent); }
+    @media (max-width: 720px) { .pv-wall-bar { flex-wrap: wrap; white-space: normal; justify-content: center; gap: 10px 14px; } }
     /* the diptych: a picture and a line side by side (9 Dec 2026; pairs from data/diptych.json, tools/pairs/) */
     .footer-row:has(#lbPairBtn) { justify-content: flex-start; gap: 22px; }
 #lbPairBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: -8px 0 -8px auto; padding: 0; color: var(--text-muted); }
@@ -13801,7 +13808,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const list = sizes(w);
       card.innerHTML = '<div class="pv-sc-h">Download<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
-        '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Phone wallpaper</span><span class="pv-dl-n">choose the crop</span></button>' +
+        '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Frame it</span><span class="pv-dl-n">16:9, 9:16, 4:5, 1:1, phone</span></button>' +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="credit"><span>Copy credit</span><span class="pv-dl-n">C</span></button>' +
         `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>`;
       const img = document.getElementById('lbImage');
@@ -13847,73 +13854,108 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     hi.textContent = 'Download';
     window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { const q = document.getElementById('lbQuoteImgBtn'); if (q && q.style.display !== 'none') q.click(); return; } if (card.hidden) open(); else card.hidden = true; };
 
-    // the wallpaper frame: a phone's shape over the picture, dragged to the crop wanted
-    const PHONE = 9 / 19.5;
+    // Frame it (12 Dec 2026, for creators): a frame at a video or social shape over the picture,
+    // dragged and sized to the crop wanted, cut from the largest file the holder lets the page read.
+    // Grew out of the phone wallpaper frame (2 Dec 2026), which is still one of the shapes.
+    const SHAPES = [
+      { k: '16x9', label: '16:9', r: 16 / 9, max: 3840, tip: 'Video' },
+      { k: '9x16', label: '9:16', r: 9 / 16, max: 2160, tip: 'Reels, Shorts, TikTok' },
+      { k: '4x5', label: '4:5', r: 4 / 5, max: 2400, tip: 'Feed post' },
+      { k: '1x1', label: '1:1', r: 1, max: 2400, tip: 'Square' },
+      { k: 'phone', label: 'Phone', r: 9 / 19.5, max: 1290, tip: 'Wallpaper', round: true }
+    ];
+    const shapeOf = (k) => SHAPES.find(x => x.k === k) || SHAPES[0];
+    let lastShape = (() => { try { return localStorage.getItem('pvFrameShape') || '16x9'; } catch (e) { return '16x9'; } })();
     let wall = null;
     function picRect(img) {
       const r = img.getBoundingClientRect(), nw = img.naturalWidth || r.width, nh = img.naturalHeight || r.height;
       const k = Math.min(r.width / nw, r.height / nh), w = nw * k, h = nh * k;
       return { left: r.left + (r.width - w) / 2, top: r.top + (r.height - h) / 2, width: w, height: h };
     }
-    function endWall() { if (!wall) return; wall.ov.remove(); wall.bar.remove(); document.removeEventListener('keydown', wall.key, true); wall = null; }
-    function wallpaper(w) {
+    function endWall() { if (!wall) return; wall.ov.remove(); wall.bar.remove(); document.removeEventListener('keydown', wall.key, true); window.removeEventListener('resize', wall.gone); document.removeEventListener('scroll', wall.gone, true); wall = null; }
+    function wallpaper(w, k) {
       endWall();
       if (window.pvZoom) window.pvZoom.reset();
       const img = document.getElementById('lbImage'); if (!img || !img.naturalWidth) return;
       img.scrollIntoView({ block: 'center' });
+      let sh = shapeOf(k || lastShape);
       setTimeout(() => {
         const P = picRect(img);
-        let fw, fh; if (P.width / P.height >= PHONE) { fh = P.height; fw = fh * PHONE; } else { fw = P.width; fh = fw / PHONE; }
         const ov = document.createElement('div'); ov.className = 'pv-wall';
         Object.assign(ov.style, { left: P.left + 'px', top: P.top + 'px', width: P.width + 'px', height: P.height + 'px' });
-        const fr = document.createElement('div'); fr.className = 'pv-wall-f'; fr.style.width = fw + 'px'; fr.style.height = fh + 'px';
+        const fr = document.createElement('div'); fr.className = 'pv-wall-f';
+        const hd = document.createElement('div'); hd.className = 'pv-wall-h'; hd.title = 'Drag to resize'; fr.appendChild(hd);
         ov.appendChild(fr); document.body.appendChild(ov);
-        let x = (P.width - fw) / 2, y = (P.height - fh) / 2;
+        let fw, fh, x, y, s = 1;   // s: the frame's size as a share of the largest frame that fits
+        const fit = () => { let mw, mh; if (P.width / P.height >= sh.r) { mh = P.height; mw = mh * sh.r; } else { mw = P.width; mh = mw / sh.r; } return [mw, mh]; };
+        const size = () => { const [mw, mh] = fit(); s = Math.max(0.15, Math.min(1, s)); const cx = x == null ? P.width / 2 : x + fw / 2, cy = y == null ? P.height / 2 : y + fh / 2; fw = mw * s; fh = mh * s; x = cx - fw / 2; y = cy - fh / 2; fr.style.width = fw + 'px'; fr.style.height = fh + 'px'; fr.classList.toggle('pv-wall-r', !!sh.round); };
         const put = () => { x = Math.max(0, Math.min(P.width - fw, x)); y = Math.max(0, Math.min(P.height - fh, y)); fr.style.transform = `translate(${x}px, ${y}px)`; };
-        put();
+        x = null; y = null; size(); put();
         let drag = null;
-        ov.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); ov.setPointerCapture(e.pointerId); drag = { px: e.clientX, py: e.clientY, x, y }; if (!fr.contains(e.target)) { x = e.clientX - P.left - fw / 2; y = e.clientY - P.top - fh / 2; put(); drag = { px: e.clientX, py: e.clientY, x, y }; } });
-        ov.addEventListener('pointermove', (e) => { if (!drag) return; x = drag.x + e.clientX - drag.px; y = drag.y + e.clientY - drag.py; put(); });
+        ov.addEventListener('pointerdown', (e) => {
+          e.preventDefault(); e.stopPropagation(); ov.setPointerCapture(e.pointerId);
+          if (e.target === hd) { drag = { rs: true, px: e.clientX, py: e.clientY, s, x, y }; return; }
+          if (!fr.contains(e.target)) { x = e.clientX - P.left - fw / 2; y = e.clientY - P.top - fh / 2; put(); }
+          drag = { px: e.clientX, py: e.clientY, x, y };
+        });
+        ov.addEventListener('pointermove', (e) => {
+          if (!drag) return;
+          if (drag.rs) {   // resize from the bottom-right corner, top-left held still
+            const [mw, mh] = fit(), nw = drag.s * mw + Math.max(e.clientX - drag.px, (e.clientY - drag.py) * sh.r);
+            s = Math.max(0.15, Math.min(nw / mw, (P.width - drag.x) / mw, (P.height - drag.y) / mh, 1));
+            fw = mw * s; fh = mh * s; x = drag.x; y = drag.y; fr.style.width = fw + 'px'; fr.style.height = fh + 'px'; put(); return;
+          }
+          x = drag.x + e.clientX - drag.px; y = drag.y + e.clientY - drag.py; put();
+        });
         ov.addEventListener('pointerup', () => { drag = null; });
+        ov.addEventListener('wheel', (e) => { e.preventDefault(); s *= e.deltaY > 0 ? 0.95 : 1.05; size(); put(); }, { passive: false });
         ov.addEventListener('click', (e) => e.stopPropagation());
         const bar = document.createElement('div'); bar.className = 'pv-wall-bar';
-        bar.innerHTML = '<span>Drag the frame</span><button type="button" data-a="save">Save wallpaper</button><button type="button" data-a="cancel">Cancel</button>';
+        bar.innerHTML = '<span class="pv-wall-shapes">' + SHAPES.map(x => `<button type="button" data-s="${x.k}" data-tip="${x.tip}" data-tip-fast="1">${x.label}</button>`).join('') + '</span>' +
+          '<span class="pv-wall-msg">Drag to place, corner to size</span><button type="button" data-a="save">Save</button><button type="button" data-a="cancel">Cancel</button>';
         document.body.appendChild(bar);
+        const mark = () => bar.querySelectorAll('[data-s]').forEach(b => b.classList.toggle('on', b.dataset.s === sh.k));
+        mark();
         const bt = Math.min(window.innerHeight - 52, P.top + P.height + 12);
         Object.assign(bar.style, { top: bt + 'px', left: (P.left + P.width / 2) + 'px' });
         const key = (e) => { if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); endWall(); } };
         document.addEventListener('keydown', key, true);
-        const gone = () => endWall(); window.addEventListener('resize', gone, { once: true }); document.addEventListener('scroll', gone, { once: true, capture: true });
-        wall = { ov, bar, key, crop: () => [x / P.width, y / P.height, (x + fw) / P.width, (y + fh) / P.height] };
+        const gone = () => endWall(); window.addEventListener('resize', gone); document.addEventListener('scroll', gone, true);
+        wall = { ov, bar, key, gone, shape: () => sh.k, crop: () => [x / P.width, y / P.height, (x + fw) / P.width, (y + fh) / P.height] };
         bar.addEventListener('click', async (e) => {
           e.stopPropagation();
+          const sb = e.target.closest('[data-s]');
+          if (sb) { sh = shapeOf(sb.dataset.s); lastShape = sh.k; try { localStorage.setItem('pvFrameShape', sh.k); } catch (er) {} s = 1; size(); put(); mark(); return; }
           const a = e.target.closest('[data-a]'); if (!a) return;
           if (a.dataset.a === 'cancel') { endWall(); return; }
+          const msg = bar.querySelector('.pv-wall-msg');
           a.textContent = 'Making…';
-          const ok = await cutWall(w, wall.crop());
-          a.textContent = ok ? 'Saved' : 'Save wallpaper';
-          if (ok) setTimeout(endWall, 900);
-          else bar.querySelector('span').textContent = "This museum's server won't let the page cut its file. Opened the full picture instead.";
+          const got = await cutWall(w, wall.crop(), sh);
+          a.textContent = 'Save';
+          if (got) { msg.textContent = 'Saved, ' + got; }
+          else msg.textContent = "This museum's server won't let the page cut its file. Opened the full picture instead.";
         });
       }, 360);
     }
     function loadImg(u) {
       return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 25000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = u; });
     }
-    async function cutWall(w, c) {
+    async function cutWall(w, c, sh) {
+      sh = sh || shapeOf('phone');
       const hr = w.highResUrl && !/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(w.highResUrl) && !/\.tiff?$/i.test(w.highResUrl) ? w.highResUrl : null;
-      const tries = [...new Set([big(w, 2), big(w, 1), hr, w.imageUrl].filter(Boolean))];
+      const phone = window.innerWidth < 720;   // phones run out of memory on 10,000 px files: start a step down
+      const tries = [...new Set((phone ? [big(w, 2), hr] : [hr, big(w, 2)]).concat([big(w, 1), w.imageUrl]).filter(Boolean))];   // largest first
       for (const u of tries) {
         try {
           const im = await loadImg(u);
-          const sx = c[0] * im.naturalWidth, sy = c[1] * im.naturalHeight, sw = (c[2] - c[0]) * im.naturalWidth, sh = (c[3] - c[1]) * im.naturalHeight;
-          const k = Math.min(1, 1290 / sw), cv = document.createElement('canvas');
-          cv.width = Math.round(sw * k); cv.height = Math.round(sh * k);
-          const ctx = cv.getContext('2d'); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, sx, sy, sw, sh, 0, 0, cv.width, cv.height);
+          const sx = c[0] * im.naturalWidth, sy = c[1] * im.naturalHeight, sw = (c[2] - c[0]) * im.naturalWidth, shh = (c[3] - c[1]) * im.naturalHeight;
+          const k = Math.min(1, sh.max / Math.max(sw, shh)), cv = document.createElement('canvas');
+          cv.width = Math.round(sw * k); cv.height = Math.round(cv.width / sh.r);
+          const ctx = cv.getContext('2d'); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, sx, sy, sw, shh, 0, 0, cv.width, cv.height);
           const blob = await new Promise(r => cv.toBlob(r, 'image/jpeg', 0.92)); if (!blob) throw 0;
-          const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nameOf(w) + ' (wallpaper).jpg';
+          const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nameOf(w) + ' (' + (sh.k === 'phone' ? 'wallpaper' : sh.label.replace(':', 'x')) + ').jpg';
           document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-          return true;
+          return cv.width + ' × ' + cv.height + ' px';
         } catch (e) { /* tainted or refused: try the next size */ }
       }
       window.open(w.imageUrl, '_blank', 'noopener');
