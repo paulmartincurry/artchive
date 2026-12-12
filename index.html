@@ -9,12 +9,12 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#0b0b0c">
-  <meta name="description" content="An archive of art, works, and words.">
+  <meta name="description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <link rel="canonical" href="https://www.paulmartincurry.com/artchive/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Artchive">
   <meta property="og:title" content="The Artchive">
-  <meta property="og:description" content="An archive of art, works, and words.">
+  <meta property="og:description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <meta property="og:url" content="https://www.paulmartincurry.com/artchive/">
   <meta property="og:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <meta property="og:image:alt" content="The Artchive, over Goya, Munch, Van Gogh, Fuseli, Friedrich and Böcklin">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Artchive">
-  <meta name="twitter:description" content="An archive of art, works, and words.">
+  <meta name="twitter:description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <script src="site-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3883,6 +3883,12 @@
     .pv-welcome h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.15; margin: 0 0 18px; color: var(--text); letter-spacing: 0; text-transform: none; }
     .pv-welcome p { margin: 0; color: var(--text); font-size: 0.98rem; line-height: 1.7; }
     .pv-welcome p span { display: block; white-space: nowrap; }
+    .pv-welcome p span.pv-wrap { white-space: normal; max-width: 30em; text-wrap: balance; }
+    .pv-welcome p span.pv-wrap:first-child { margin-bottom: 8px; }
+    .pv-welcome .pv-suggest .pv-mail { display: table; margin-top: 2px; }
+    .pv-welcome p span.pv-suggest { margin-top: 12px; font-size: 0.86rem; color: var(--text-muted); }
+    .pv-welcome .pv-mail { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border-active); white-space: nowrap; }
+    .pv-welcome .pv-mail:hover, .pv-welcome .pv-mail:focus-visible { color: var(--accent); }
     .pv-welcome h2, .pv-welcome p span, .pv-welcome-go { opacity: 0; transform: translateY(6px); transition: opacity 700ms ease, transform 800ms cubic-bezier(.22,.61,.36,1); }
     .pv-welcome.show h2 { transition-delay: 300ms; }
     .pv-welcome.show p span:nth-child(1) { transition-delay: 460ms; }
@@ -12876,14 +12882,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     acts.appendChild(icon('pvAbout', 'About', SV('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.4" fill="currentColor"/>'), () => window.pvWelcome(true)));
   })();
 
-  // Welcome card (Paul, 23 Nov 2026; his words; unsigned and four lines since 25 Nov 2026). Shows once, on a first visit to the wall itself (not when
+  // Welcome card (Paul, 23 Nov 2026; his words; rewritten by him 12 Dec 2026). Shows once, on a first visit to the wall itself (not when
   // someone arrives by a link to one work or a board, so they see what was sent to them first); the "i" icon brings it back.
   (function welcome() {
     const card = document.createElement('div'); card.className = 'pv-welcome'; card.hidden = true;
     card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', 'Welcome to the Artchive');
     card.innerHTML = `<div class="pv-welcome-in">
       <h2>Welcome to the Artchive.</h2>
-      <p><span>An archive of art, works, and words.</span><span>Images curated to be public domain and free to use.</span><span>Use it for inspiration or material.</span><span>Search, save, download, or share.</span></p>
+      <p><span class="pv-wrap">An archive of public domain art, works, and words actively sourced from international museums and institutions.</span><span>Use as inspiration and/or material.</span><span>Use as high-quality prints and/or wallpapers.</span><span>Use as art.</span><span class="pv-wrap pv-suggest">Suggest public domain additions or new features <a class="pv-mail" href="mailto:curator.theartchive@gmail.com">curator.theartchive@gmail.com</a></span></p>
     </div>`;
     document.body.appendChild(card);
     // Letters (10 Dec 2026): an email signup under the welcome lines, only once a Buttondown username is set in site-config.js.
@@ -12905,6 +12911,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           .catch(() => { msg.textContent = 'That didn’t go through. Try again in a moment.'; });
       });
     }
+    card.querySelector('.pv-mail').addEventListener('click', e => e.stopPropagation());
     // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card.
     const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Using what you find';
     card.querySelector('.pv-welcome-in').appendChild(faq);
@@ -12924,7 +12931,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     };
     card.addEventListener('click', close);
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
-    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
+    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq, .pv-mail'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#((w|b|c)[\/=]|cut$)/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);
