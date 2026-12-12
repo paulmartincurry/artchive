@@ -3915,6 +3915,9 @@
     .pv-letters button { background: none; border: 1px solid var(--border); color: var(--text); font: inherit; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; padding: 8px 14px; cursor: pointer; border-radius: 0; }
     .pv-letters button:hover { border-color: var(--text-muted); }
     .pv-letters.done div { display: none; }
+    .pv-faq { display: inline-block; margin-top: 22px; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid transparent; opacity: 0; transition: opacity 700ms ease 1100ms, color 200ms, border-color 200ms; }
+    .pv-welcome.show .pv-faq { opacity: 1; }
+    .pv-faq:hover, .pv-faq:focus-visible { color: var(--text); border-bottom-color: var(--border-active); }
     .pv-letters-msg { margin: 8px 0 0 !important; font-size: 0.8rem !important; color: var(--text-muted) !important; min-height: 1em; }
     @media (prefers-reduced-motion: reduce) { .pv-welcome, .pv-welcome * { transition-duration: 1ms !important; transition-delay: 0ms !important; } }
     /* slow tips and board delete (23 Nov 2026) */
@@ -4409,8 +4412,8 @@
     .pv-de-open { background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
     @media (max-width: 720px) { .pv-de-wrap { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; } }
     /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
-    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: -8px 0 -8px -12px; } /* a tight group of four, 10 px apart, flush right (Paul, 11 Dec 2026) */
-    #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg, #lbDetailBtn.pv-pair-ic svg { width: 24px; height: 24px; }
+    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic, #lbPrintBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: -8px 0 -8px -12px; } /* a tight group of four, 10 px apart, flush right (Paul, 11 Dec 2026) */
+    #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg, #lbDetailBtn.pv-pair-ic svg, #lbPrintBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-studio .pv-dx { animation: none; }
     .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
     .pv-st-tabs button { background: none; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; color: var(--text-muted); font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 10px 0; cursor: pointer; }
@@ -5008,7 +5011,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=956d9bcdfb"></script>
+  <script src="data/wall.js?v=ee0b8f4511"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -12807,6 +12810,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           .catch(() => { msg.textContent = 'That didn’t go through. Try again in a moment.'; });
       });
     }
+    // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card.
+    const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Using what you find';
+    card.querySelector('.pv-welcome-in').appendChild(faq);
+    faq.addEventListener('click', e => { e.stopPropagation(); try { localStorage.setItem('pvWelcomeSeen', '1'); } catch (x) {} });
     let lastFocus = null;
     const close = () => {
       if (card.hidden) return;
@@ -12822,7 +12829,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     };
     card.addEventListener('click', close);
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
-    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
+    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#(w|b|c)[\/=]/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);
@@ -14515,11 +14522,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const LOOK = { dark: { bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.56)', rule: 'rgba(236,234,228,.28)' },
                  paper: { bg: '#f1ece3', fg: '#161514', mute: 'rgba(22,21,20,.56)', rule: 'rgba(22,21,20,.3)' } };
   const PAPER = [241, 236, 227], INK = [22, 21, 20];
-  const SDEF = { look: 'paper', size: 'a3', lay: 'flush', plook: 'paper', fx: '', fp: {}, paper: 'cream', osz: 'screen', grp: '', gfx: {}, folds: {} };
+  const SDEF = { look: 'paper', size: 'a3', lay: 'flush', plook: 'paper', fx: '', fp: {}, paper: 'cream', osz: 'screen', grp: '', gfx: {}, folds: {}, psz: '8x10', mat: 'thin', matc: 'white', cap: 'on' };
   const S = (() => { let o = {}; try { o = JSON.parse(localStorage.getItem('pvStudio') || '{}') || {}; } catch (e) {}
     const s = Object.assign({}, SDEF, o); if (!s.fx) s.fx = { screen: 'scr', bw: 'bw', duo: 'duo', half: 'half' }[o.filter] || 'bw'; if (!o.fx && !o.grp) s.grp = 'tone';   // first open (11 Dec 2026): the most-used look, Black & white
     if (!s.fp || typeof s.fp !== 'object') s.fp = {}; if (!s.gfx || typeof s.gfx !== 'object') s.gfx = {}; if (!s.folds || typeof s.folds !== 'object') s.folds = {}; return s; })();
-  const keep = () => { try { const { look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds } = S; localStorage.setItem('pvStudio', JSON.stringify({ look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds })); } catch (e) {} };
+  const keep = () => { try { const { look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds, psz, mat, matc, cap } = S; localStorage.setItem('pvStudio', JSON.stringify({ look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds, psz, mat, matc, cap })); } catch (e) {} };
   let W = null, M = 'colours', pal = [], pic = null, picErr = false, tok = 0;
 
   // ---- shared bits ----
@@ -14579,15 +14586,15 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 
   function open(w, mode) {
     W = w; pal = []; pic = null; picErr = false; const t = ++tok;
-    const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : 'colours');
+    const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
     el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
-    const name = { colours: 'Colours', studio: 'Studio', poster: 'Poster' }[M];
+    const name = { colours: 'Colours', studio: 'Studio', poster: 'Poster', print: 'Print' }[M];
     tabs.innerHTML = `<span class="pv-st-mode">${name}</span>`; el.setAttribute('aria-label', name);
     el.classList.toggle('pv-st-isstudio', M === 'studio');
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     if (!lit) {
-      getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); if (M === 'studio') drawTab(); }, () => { if (t !== tok) return; picErr = true; if (M === 'studio') drawTab(); });
+      getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); if (M === 'studio' || M === 'print') drawTab(); if (M === 'print') biggerPic(w, t); }, () => { if (t !== tok) return; picErr = true; if (M === 'studio' || M === 'print') drawTab(); if (M === 'print') biggerPic(w, t); });
       getPalette(w).then(p => { if (t !== tok) return; pal = p; drawTab(); });
     }
     drawTab();
@@ -14597,7 +14604,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function drawTab() {
     if (!W) return;
     msg.textContent = '';
-    if (M === 'colours') palettePanel(); else if (M === 'studio') studioPanel(); else posterPanel();
+    if (M === 'colours') palettePanel(); else if (M === 'studio') studioPanel(); else if (M === 'print') printPanel(); else posterPanel();
   }
 
   // ================= Palette =================
@@ -14755,6 +14762,46 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (c.length > n) { const pickN = []; for (let i = 0; i < n; i++) pickN.push(c[Math.round(i * (c.length - 1) / (n - 1))]); c = pickN; }
     return c.sort((a, b) => lum(b) - lum(a)); };
 
+  // cross-stitch and knitting charts: average each cell, reduce to a few colours, draw grid, symbols and a key
+  const SYMS = ['●', '▲', '■', '◆', '✕', '○', '△', '□', '◇', '+', '★', '♥'];
+  function kmeansCols(px, k) { // deterministic: farthest-point start, then a few rounds
+    const c = []; let first = 0, bl = 2; px.forEach((q, i) => { const l = lum(q); if (l < bl) { bl = l; first = i; } }); c.push(px[first].slice());
+    const dist = (a, b) => (a[0] - b[0]) ** 2 * 0.3 + (a[1] - b[1]) ** 2 * 0.59 + (a[2] - b[2]) ** 2 * 0.11;
+    while (c.length < k) { let bi = 0, bd = -1; px.forEach((q, i) => { let m = 1e12; c.forEach(cc => { const d = dist(q, cc); if (d < m) m = d; }); if (m > bd) { bd = m; bi = i; } }); if (bd <= 1) break; c.push(px[bi].slice()); }
+    for (let it = 0; it < 8; it++) { const s = c.map(() => [0, 0, 0, 0]), nr = nearestOf(c); px.forEach(q => { const j = nr(q[0], q[1], q[2]); s[j][0] += q[0]; s[j][1] += q[1]; s[j][2] += q[2]; s[j][3]++; });
+      s.forEach((v, j) => { if (v[3]) c[j] = [v[0] / v[3], v[1] / v[3], v[2] / v[3]]; }); }
+    return c.map(v => v.map(Math.round)); }
+  function chartRun(C, e, P, kind) {
+    const cols = P.st, cw = C.w / cols, rows = Math.max(1, Math.round(C.h / (cw * (kind === 'k' ? 0.78 : 1)))), ch = C.h / rows, cells = [];
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { let R = 0, G = 0, B = 0, n = 0;
+      for (let y = Math.floor(r * ch); y < Math.min(C.h, Math.floor((r + 1) * ch)); y++) for (let x = Math.floor(c * cw); x < Math.min(C.w, Math.floor((c + 1) * cw)); x++) { const p = y * C.w + x; R += C.R[p]; G += C.G[p]; B += C.B[p]; n++; }
+      n = n || 1; cells.push([R / n * 255, G / n * 255, B / n * 255]); }
+    let pal = P.src === 'pal' && e.p.length >= 2 ? e.p.slice(0, P.nc).map(v => v.slice()) : kmeansCols(cells, P.nc);
+    const nr = nearestOf(pal), idx = cells.map(q => nr(q[0], q[1], q[2])), cnt = pal.map(() => 0); idx.forEach(i => cnt[i]++);
+    const order = pal.map((_, i) => i).filter(i => cnt[i]).sort((a, b) => cnt[b] - cnt[a]), sym = {}; order.forEach((i, k) => { sym[i] = SYMS[k % SYMS.length]; });
+    const o = O(C.w, C.h);
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const col = pal[idx[r * cols + c]], y0 = Math.floor(r * ch), y1 = Math.min(C.h, Math.floor((r + 1) * ch)), x0 = Math.floor(c * cw), x1 = Math.min(C.w, Math.floor((c + 1) * cw));
+      for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = (y * C.w + x) * 4; o[i] = col[0]; o[i + 1] = col[1]; o[i + 2] = col[2]; } }
+    const name = kind === 'k' ? 'Knitting chart' : 'Cross-stitch chart', unit = kind === 'k' ? 'stitches' : 'stitches';
+    const text = [name + ' — ' + cols + ' × ' + rows + ' ' + unit + ', ' + order.length + ' colours', ...order.map(i => sym[i] + '  ' + hexOf(pal[i]) + '  ' + cnt[i] + ' ' + unit)].join('\n');
+    const keyRows = Math.ceil(order.length / 3), foot = Math.round(Math.max(90, C.w * 0.05) + keyRows * Math.max(34, C.w * 0.03));
+    return { out: o, text, foot,
+      draw(x) { const showSym = P.sym === 'on' && cw >= 9;
+        if (showSym) { x.font = `600 ${Math.min(cw, ch) * 0.62}px system-ui, sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle';
+          for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const i = idx[r * cols + c], col = pal[i]; x.fillStyle = lum(col) > 0.55 ? 'rgba(20,20,20,.8)' : 'rgba(255,255,255,.88)'; x.fillText(sym[i], (c + 0.5) * cw, (r + 0.53) * ch); } }
+        if (kind === 'k' && cw >= 7) { x.strokeStyle = 'rgba(0,0,0,.16)'; x.lineWidth = Math.max(1, cw * 0.06); x.beginPath();
+          for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const X = c * cw, Y = r * ch; x.moveTo(X + cw * 0.2, Y + ch * 0.25); x.lineTo(X + cw * 0.5, Y + ch * 0.8); x.lineTo(X + cw * 0.8, Y + ch * 0.25); } if (!showSym) x.stroke(); }
+        if (cw >= 4) { x.strokeStyle = 'rgba(0,0,0,.22)'; x.lineWidth = 1; x.beginPath(); for (let c = 0; c <= cols; c++) { const X = Math.round(c * cw) + 0.5; x.moveTo(X, 0); x.lineTo(X, C.h); } for (let r = 0; r <= rows; r++) { const Y = Math.round(r * ch) + 0.5; x.moveTo(0, Y); x.lineTo(C.w, Y); } x.stroke();
+          x.strokeStyle = 'rgba(0,0,0,.6)'; x.lineWidth = Math.max(1.5, cw * 0.09); x.beginPath(); for (let c = 0; c <= cols; c += 10) { const X = Math.round(c * cw); x.moveTo(X, 0); x.lineTo(X, C.h); } for (let r = 0; r <= rows; r += 10) { const Y = Math.round(r * ch); x.moveTo(0, Y); x.lineTo(C.w, Y); } x.stroke(); } },
+      drawFoot(x, y0, W2) { const pad = Math.round(W2 * 0.04), rh = Math.max(34, W2 * 0.03), fs = Math.max(13, Math.round(rh * 0.42));
+        x.fillStyle = '#f1ece3'; x.fillRect(0, y0, W2, foot); x.fillStyle = '#1b1a18'; x.textBaseline = 'middle'; x.textAlign = 'left';
+        x.font = `500 ${fs}px Inter, system-ui, sans-serif`; x.fillText(name + ' · ' + cols + ' × ' + rows + ' · ' + order.length + ' colours', pad, y0 + Math.max(45, W2 * 0.025));
+        const colW = (W2 - pad * 2) / 3, top = y0 + Math.max(90, W2 * 0.05) - rh * 0.1;
+        order.forEach((i, k) => { const cx = pad + (k % 3) * colW, cy = top + Math.floor(k / 3) * rh, sz = rh * 0.7, col = pal[i];
+          x.fillStyle = hexOf(col); x.fillRect(cx, cy - sz / 2, sz, sz); x.strokeStyle = 'rgba(0,0,0,.3)'; x.lineWidth = 1; x.strokeRect(cx + 0.5, cy - sz / 2 + 0.5, sz - 1, sz - 1);
+          x.fillStyle = lum(col) > 0.55 ? '#1b1a18' : '#fff'; x.textAlign = 'center'; x.font = `600 ${Math.round(sz * 0.6)}px system-ui, sans-serif`; x.fillText(sym[i], cx + sz / 2, cy + 1);
+          x.fillStyle = '#1b1a18'; x.textAlign = 'left'; x.font = `400 ${fs}px Inter, system-ui, sans-serif`; x.fillText(hexOf(col) + '  ·  ' + cnt[i], cx + sz + fs * 0.7, cy); }); } };
+  }
   const FX = [
     { id: 'orig', g: 'tone', n: 'Original', sub: 'As it is', run: (C) => ({ out: fromRGB(C) }) },
     { id: 'bw', g: 'tone', n: 'Black & white', sub: 'With a tint',
@@ -14900,9 +14947,41 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         const o = O(C.w, C.h); fillO(o, e.paper); const ink = hexOf(e.ink('a')), own = P.col === 'own';
         return { out: o, text: text.join('\n'), draw(x) { x.font = `500 ${Math.min(ch * 0.95, cw / 0.6)}px ui-monospace, "SF Mono", Menlo, Consolas, monospace`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = ink;
           cells.forEach(([chh, c], i) => { if (chh === ' ') return; if (own) x.fillStyle = 'rgb(' + c.map(Math.round).join(',') + ')'; x.fillText(chh, ((i % cols) + 0.5) * cw, (Math.floor(i / cols) + 0.5) * ch); }); } }; } },
+    // Maker looks: things people make by hand from a picture
+    { id: 'lino', g: 'make', n: 'Linocut', sub: 'Carved and rolled', paper: true, blackOk: true,
+      inks: [{ k: 'a', n: 'Ink', d: lightInk }], p: [sl('lvl', 'Darks', 10, 90, 45), sl('cut', 'Cuts', 20, 140, 60), sl('ang', 'Gouge angle', 0, 180, 20, '°'), sl('rough', 'Rough edges', 0, 100, 45)],
+      run(C, e, P) { const sm = Math.max(1, C.side / 600), Lb = blur(C.L, C.w, C.h, sm * 2), cell = C.side / P.cut, a = P.ang * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), wob = P.rough / 100, s = 1 - P.lvl / 100, band = 0.42, T = new Float32Array(C.L.length);
+        for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const p = y * C.w + x; let t = e.onBlack ? Lb[p] : 1 - Lb[p];
+          t += wob * 0.14 * (vnoise(x / (5 * sm), y / (5 * sm)) - 0.5);
+          if (t >= s) { T[p] = (wob && vnoise(x / (1.6 * sm) + 91, y / (1.6 * sm)) > 0.9 - wob * 0.05) ? 0.15 : 1; continue; }
+          const k = (t - (s - band)) / band; if (k <= 0) continue;
+          const u = (x * ca + y * sa) / cell, v = (-x * sa + y * ca) / cell + wob * 0.5 * (vnoise(u * 0.35, Math.floor((-x * sa + y * ca) / cell) * 3.1) - 0.5), fv = v - Math.floor(v) - 0.5;
+          const taper = 0.75 + 0.25 * vnoise(u * 0.8, v * 2);
+          T[p] = clamp01((0.5 * k * taper - Math.abs(fv)) * cell + 0.5); }
+        const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
+    { id: 'tattoo', g: 'make', n: 'Tattoo stencil', sub: 'Linework for transfer', paper: true, blackOk: true,
+      inks: [{ k: 'a', n: 'Ink', d: (e) => e.onBlack ? LIGHT : [66, 44, 124] }], p: [sl('det', 'Detail', 1, 10, 5), sl('wt', 'Line weight', 1, 10, 4), seg('sh', 'Shading', [['none', 'None'], ['dots', 'Dots'], ['hatch', 'Hatch']], 'none'), sl('dk', 'Shade level', 10, 90, 40)],
+      note: 'Purple is the colour of thermal transfer paper. Pick black or any ink for a plain line drawing.',
+      run(C, e, P) { const sm = Math.max(1, C.side / 600), r1 = Math.max(0.6, sm * (0.9 + (10 - P.det) * 0.28)), A = blur(C.L, C.w, C.h, r1), B = blur(C.L, C.w, C.h, r1 * 2.4), th = 0.006 + (10 - P.det) * 0.003, n = C.L.length;
+        let T = new Float32Array(n); for (let p = 0; p < n; p++) { const d = e.onBlack ? A[p] - B[p] : B[p] - A[p]; T[p] = clamp01((d - th) / 0.01); }
+        const rw = sm * P.wt * 0.3; if (rw >= 0.5) { const Tb = blur(T, C.w, C.h, rw); for (let p = 0; p < n; p++) T[p] = clamp01((Tb[p] - 0.12) * 3.5); }
+        if (P.sh !== 'none') { const thr = 1 - P.dk / 100, g = Math.max(3, sm * 3.2), sp = Math.max(4, sm * 6);
+          for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const p = y * C.w + x, t = e.onBlack ? A[p] : 1 - A[p], k = (t - thr) / (1 - thr); if (k <= 0) continue; let c = 0;
+            if (P.sh === 'dots') { const gx = Math.floor(x / g), gy = Math.floor(y / g); if (hash(gx, gy) < k * 1.1) { const cx = (gx + 0.3 + 0.4 * hash(gy, gx)) * g, cy = (gy + 0.3 + 0.4 * hash(gx + 5, gy)) * g; c = clamp01(sm * 0.85 - Math.hypot(x - cx, y - cy) + 0.5); } }
+            else { const fv = (x + y) / sp - Math.floor((x + y) / sp) - 0.5; c = clamp01((0.18 * Math.min(1, k * 1.4) - Math.abs(fv)) * sp + 0.5); }
+            if (c > T[p]) T[p] = c; } }
+        const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
+    { id: 'xst', g: 'make', n: 'Cross-stitch', sub: 'A chart with a key', chart: 1, text: true, textLabel: 'Copy key',
+      p: [sl('st', 'Stitches across', 30, 150, 70), sl('nc', 'Colours', 2, 12, 8), seg('src', 'Colours from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'on')],
+      note: 'Colours are given as hex. Match them to your own threads.',
+      run(C, e, P) { return chartRun(C, e, P, 'x'); } },
+    { id: 'knit', g: 'make', n: 'Knitting chart', sub: 'Colourwork by the stitch', chart: 1, text: true, textLabel: 'Copy key',
+      p: [sl('st', 'Stitches across', 30, 150, 60), sl('nc', 'Colours', 2, 12, 5), seg('src', 'Colours from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'off')],
+      note: 'Each cell is one stitch, drawn a little wider than tall, as knit stitches are. Read right to left on knit rows.',
+      run(C, e, P) { return chartRun(C, e, P, 'k'); } },
   ];
   const FXM = {}; FX.forEach(f => { FXM[f.id] = f; });
-  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['pixel', 'Pixel']];
+  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['make', 'Maker'], ['pixel', 'Pixel']];
 
   function params(fx) { const o = {}; (fx.p || []).forEach(d => { o[d.k] = d.d; }); const s = S.fp[fx.id] || {}; Object.keys(s).forEach(k => { if (k !== 'inks') o[k] = s[k]; }); return o; }
   function envOf(fx, P) {
@@ -14916,8 +14995,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function render(maxSide) {
     const fx = FXM[S.fx] || FXM.orig, g = geom(maxSide), C = mkCtx(g), P = params(fx), e = envOf(fx, P), r = fx.run(C, e, P) || {};
     if (A.grain) grainOn(r.out, C.w, C.h, A.grain);
-    const cv = document.createElement('canvas'); cv.width = C.w; cv.height = C.h; const x = cv.getContext('2d'); x.putImageData(new ImageData(r.out, C.w, C.h), 0, 0);
+    const cv = document.createElement('canvas'); cv.width = C.w; cv.height = C.h + (r.foot || 0); const x = cv.getContext('2d'); x.putImageData(new ImageData(r.out, C.w, C.h), 0, 0);
     if (r.draw) r.draw(x);
+    if (r.foot && r.drawFoot) r.drawFoot(x, C.h, C.w);
     return { cv, r, C, fx, P, e };
   }
   let sT = 0;
@@ -14945,7 +15025,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // one main button, the rest quiet (11 Dec 2026, Paul: as few buttons as possible)
     const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">` +
       '<button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button>' +
-      (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">Copy as text</button>' : '') + '</div>';
+      (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">' + esc(fx.textLabel || 'Copy as text') + '</button>' : '') + '</div>';
     body.innerHTML = `${segH('data-grp', GRPS, grp)}
       <div class="pv-dx-g pv-st-g3">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}">${esc(f.n)}<span>${esc(f.sub)}</span></button>`).join('')}</div>
       ${setH || inkH || papH ? `<div class="pv-dx-h">${esc(fx.n)}</div>${setH}${inkH}${papH}` : ''}
@@ -15061,6 +15141,84 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     return new Blob(chunks, { type: 'application/pdf' });
   }
 
+  // ================= Print (art): frame sizes, a mat, a caption, a frame-ready PDF (11 Dec 2026) =================
+  const PSIZES = {
+    '5x7': { n: '5 × 7', w: 5, h: 7, u: 'in' }, '8x10': { n: '8 × 10', w: 8, h: 10, u: 'in' }, '11x14': { n: '11 × 14', w: 11, h: 14, u: 'in' },
+    '12x16': { n: '12 × 16', w: 12, h: 16, u: 'in' }, '16x20': { n: '16 × 20', w: 16, h: 20, u: 'in' }, '18x24': { n: '18 × 24', w: 18, h: 24, u: 'in' },
+    a4: { n: 'A4', w: 210 / 25.4, h: 297 / 25.4, u: 'mm', mm: [210, 297] }, a3: { n: 'A3', w: 297 / 25.4, h: 420 / 25.4, u: 'mm', mm: [297, 420] },
+    a2: { n: 'A2', w: 420 / 25.4, h: 594 / 25.4, u: 'mm', mm: [420, 594] }, c5070: { n: '50 × 70', w: 500 / 25.4, h: 700 / 25.4, u: 'cm', mm: [500, 700] } };
+  const MATS = { none: ['No mat', 'Edge to edge, cropped to fit'], thin: ['Thin mat', 'A narrow border'], wide: ['Wide mat', 'A gallery border'] };
+  const MATC = { white: { n: 'White', bg: '#fbfaf7', fg: '#1a1a1a', mute: '#6b665e' }, cream: { n: 'Cream', bg: '#f1ece3', fg: '#1a1a1a', mute: '#6b665e' }, black: { n: 'Black', bg: '#141414', fg: '#e9e4da', mute: '#9a958c' } };
+  const landOf = () => { const a = pic ? pic.naturalWidth / pic.naturalHeight : (+W.ar || 0.8); return a > 1.05; };
+  function pdims(id) { const F = PSIZES[id || S.psz] || PSIZES['8x10'], l = landOf(); return { F, wIn: l ? F.h : F.w, hIn: l ? F.w : F.h, land: l }; }
+  function psub(id) { const F = PSIZES[id], l = landOf(); if (F.u === 'in') return (l ? F.h + ' × ' + F.w : F.w + ' × ' + F.h) + ' in';
+    const [a, b] = F.mm, d = F.u === 'cm' ? 10 : 1; return (l ? b / d + ' × ' + a / d : a / d + ' × ' + b / d) + ' ' + F.u; }
+  // where the picture and the caption sit on the sheet, in pixels
+  function playout(PW, PH) {
+    const sh = Math.min(PW, PH), mat = S.mat !== 'none', cap = mat && S.cap === 'on';
+    if (!mat) return { x: 0, y: 0, w: PW, h: PH, cover: true, sh, cap: false };
+    const m = sh * (S.mat === 'wide' ? 0.14 : 0.06), capH = cap ? sh * 0.085 : 0;
+    const ax = m, ay = m, aw = PW - 2 * m, ah = PH - m - m * 1.35 - capH;
+    let dw = aw, dh = ah; if (pic) { const s = Math.min(aw / pic.naturalWidth, ah / pic.naturalHeight); dw = pic.naturalWidth * s; dh = pic.naturalHeight * s; }
+    else { const a = +W.ar || 0.8; if (aw / ah > a) dw = ah * a; else dh = aw / a; }
+    return { x: ax + (aw - dw) / 2, y: ay + (ah - dh) / 2, w: dw, h: dh, cover: false, sh, cap };
+  }
+  function drawPrint(x, PW, PH) {
+    const w = W, C = MATC[S.matc] || MATC.white, L = playout(PW, PH);
+    x.fillStyle = C.bg; x.fillRect(0, 0, PW, PH); x.textBaseline = 'alphabetic';
+    if (pic && !picErr) {
+      if (L.cover) { const s = Math.max(PW / pic.naturalWidth, PH / pic.naturalHeight), dw = pic.naturalWidth * s, dh = pic.naturalHeight * s;
+        x.imageSmoothingQuality = 'high'; x.drawImage(pic, (PW - dw) / 2, (PH - dh) / 2, dw, dh); }
+      else { x.imageSmoothingQuality = 'high'; x.drawImage(pic, L.x, L.y, L.w, L.h); }
+    } else { x.fillStyle = S.matc === 'black' ? '#2a2a2a' : '#d9d4cb'; x.fillRect(L.x, L.y, L.w, L.h); }
+    if (!L.cap) return;
+    const fT = L.sh * 0.021, fS = L.sh * 0.0105, cw = Math.max(L.w, PW * 0.3), X0 = L.x;
+    let y = L.y + L.h + L.sh * 0.02 + fT;
+    x.fillStyle = C.mute; x.font = `400 ${fS}px Inter, sans-serif`; const wm = tracked(x, 'THE ARTCHIVE', -1e5, -1e5, fS * 0.24);
+    tracked(x, 'THE ARTCHIVE', X0 + L.w, y, fS * 0.24, 'right');
+    x.fillStyle = C.fg; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, w.title || '', Math.max(cw - wm - fS * 3, cw * 0.4)), X0, y);
+    y += fS * 1.9; x.font = `400 ${fS}px Inter, sans-serif`; x.fillText(ellipsize(x, [w.artist, yearOf(w)].filter(Boolean).join(', '), cw), X0, y);
+    const l3 = [w.museum, w.photoCredit ? 'Photo: ' + w.photoCredit : ''].filter(Boolean).join(' · ');
+    if (l3) { y += fS * 1.8; x.fillStyle = C.mute; x.fillText(ellipsize(x, l3, cw), X0, y); }
+  }
+  function pdpiOf() { const { wIn, hIn } = pdims(), max = touch ? 16e6 : 40e6; return Math.min(300, Math.floor(Math.sqrt(max / (wIn * hIn)))); }
+  function sharpNote() {
+    if (!pic || picErr) return '';
+    const { wIn, hIn } = pdims(), PW = 1000, PH = PW * hIn / wIn, L = playout(PW, PH);
+    const s = L.cover ? Math.max(PW / pic.naturalWidth, PH / pic.naturalHeight) : L.w / pic.naturalWidth, d = Math.round(PW / wIn / s);
+    if (d >= 250) return `The picture prints at about ${d} dpi here: sharp.`;
+    if (d >= 150) return `The picture prints at about ${d} dpi here: fine at arm’s length.`;
+    return `The picture prints at about ${d} dpi here, so it will look soft. Try a smaller size.`;
+  }
+  function printPanel() {
+    const btns = (k, ids, cur, nm, sub) => ids.map(id => `<button type="button" data-${k}="${id}" class="${cur === id ? 'on' : ''}">${nm(id)}<span>${esc(sub(id))}</span></button>`).join('');
+    const inch = Object.keys(PSIZES).filter(k => PSIZES[k].u === 'in'), metric = Object.keys(PSIZES).filter(k => PSIZES[k].u !== 'in');
+    const ready = !!pic && !picErr, { F, wIn, hIn } = pdims(), d = pdpiOf();
+    const capRow = S.mat === 'none' ? '' : `<div class="pv-dx-h">Caption</div><div class="pv-dx-g">${btns('cap', ['on', 'off'], S.cap, id => id === 'on' ? 'Caption' : 'No caption', id => id === 'on' ? 'Title, maker, holder' : 'Just the picture')}</div>`;
+    const credNote = (w => (S.mat === 'none' || S.cap === 'off') && w.photoCredit ? `<br><br>The photograph asks for a credit: Photo: ${esc(w.photoCredit)}. Keep the caption on, or credit it beside the frame.` : '')(W);
+    body.innerHTML = `<div class="pv-dx-h">Frame size</div><div class="pv-dx-g">${btns('psz', inch, S.psz, id => PSIZES[id].n, psub)}</div>
+      <div class="pv-dx-h">Paper size</div><div class="pv-dx-g">${btns('psz', metric, S.psz, id => PSIZES[id].n, psub)}</div>
+      <div class="pv-dx-h">Mat</div><div class="pv-dx-g">${btns('mat', Object.keys(MATS), S.mat, id => MATS[id][0], id => MATS[id][1])}</div>
+      ${S.mat === 'none' ? '' : `<div class="pv-dx-h">Mat colour</div><div class="pv-dx-g">${btns('matc', Object.keys(MATC), S.matc, id => MATC[id].n, id => id === 'black' ? 'Light caption' : 'Dark caption')}</div>`}
+      ${capRow}
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="rpdf">Download print PDF</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="rjpg">JPEG</button></div></div>
+      <div class="pv-dx-note">${picErr ? 'This holder won’t let the picture be redrawn in the browser, so it can’t be set as a print here. The Download card in the open work hands over the full file.' : !pic ? 'Loading the picture…' : esc(`Trim size ${psub(S.psz)}, no bleed, ${d} dpi (${Math.round(wIn * d)} × ${Math.round(hIn * d)} px). ` + sharpNote())}${credNote}</div>`;
+    body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !ready; });
+    const pw = touch ? 800 : 1100; setAr(wIn / hIn);
+    fonts().then(() => { if (M !== 'print' || !W) return; const c = document.createElement('canvas'); c.width = pw; c.height = Math.round(pw * hIn / wIn); drawPrint(c.getContext('2d'), c.width, c.height); paintPreview(c); });
+  }
+  async function printCanvas() {
+    await fonts(); const { wIn, hIn } = pdims(), d = pdpiOf(), c = document.createElement('canvas');
+    c.width = Math.round(wIn * d); c.height = Math.round(hIn * d); drawPrint(c.getContext('2d'), c.width, c.height); return c;
+  }
+  // in Print, ask for the holder's larger file behind the screen one and swap it in if the browser may read it
+  function biggerPic(w, t) {
+    let src = null; try { src = window.pvBigSrc ? window.pvBigSrc(w, 2) : null; } catch (e) {}
+    if (!src || (pic && pic.src === src)) return;
+    Promise.race([loadImg(src), new Promise((_, r) => setTimeout(() => r(new Error('slow')), 12000))]).then(i => {
+      if (t !== tok || M !== 'print') return; if (readable(i) && (!pic || picErr || i.naturalWidth > pic.naturalWidth)) { pic = i; picErr = false; printPanel(); } }, () => {});
+  }
+
   // ---- events ----
   const fxNow = () => FXM[S.fx] || FXM.orig;
   const fpOf = (id) => (S.fp[id] = S.fp[id] || {});
@@ -15070,6 +15228,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const hx = e.target.closest('[data-hex]'); if (hx) { copyText(hx.dataset.hex, hx.querySelector('b')); return; }
     const lk = e.target.closest('[data-look]'); if (lk) { S.look = lk.dataset.look; keep(); palettePanel(); return; }
     for (const k of ['size', 'lay', 'plook']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); posterPanel(); return; } }
+    for (const k of ['psz', 'mat', 'matc', 'cap']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); printPanel(); return; } }
     if (M === 'studio') {
       const fx = fxNow(); let t;
       if ((t = e.target.closest('[data-grp]'))) { const g = t.dataset.grp; S.grp = g; const first = FX.find(f => f.g === g); S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
@@ -15108,6 +15267,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         if (a === 'pjpg') download(blob, fname(w, tag, 'jpg'));
         else download(await pdfOf(new Uint8Array(await blob.arrayBuffer()), F.wIn * 72, F.hIn * 72, c.width, c.height, w.title + (w.artist ? ' - ' + w.artist : '')), fname(w, tag, 'pdf'));
         busy(0); flash(ac, 'Saved'); }
+      else if (a === 'rpdf' || a === 'rjpg') { busy(1); flash(ac, 'Making the print…'); await new Promise(r => setTimeout(r, 30));
+        const c = await printCanvas(), blob = await toBlob(c, 'image/jpeg', 0.94), { F, wIn, hIn } = pdims(), tag = F.n.replace(/\s/g, '') + ' print';
+        if (a === 'rjpg') download(blob, fname(w, tag, 'jpg'));
+        else download(await pdfOf(new Uint8Array(await blob.arrayBuffer()), wIn * 72, hIn * 72, c.width, c.height, w.title + (w.artist ? ' - ' + w.artist : '')), fname(w, tag, 'pdf'));
+        busy(0); flash(ac, 'Saved'); }
     } catch (er) { busy(0); msg.textContent = 'That didn’t work in this browser.'; }
   });
   el.addEventListener('input', (e) => {
@@ -15145,16 +15309,19 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const cb = mk('lbColoursBtn', SVGA + '<rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg>');
   const sb = mk('lbStudioBtn', SVGA + '<path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg>');
   const pair = document.getElementById('lbPairBtn'), host = (pair || shareBtn).parentNode, after = pair ? pair.nextSibling : shareBtn;
-  host.insertBefore(cb, after); host.insertBefore(sb, after);
+  const pb = mk('lbPrintBtn', SVGA + '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/></svg>');
+  host.insertBefore(cb, after); host.insertBefore(sb, after); host.insertBefore(pb, after);
   const cur = () => (lb.classList.contains('open') ? state.currentList[state.activeWorkIndex] : null);
-  function sync() { const w = cur(); if (!w || w.isDetail) { cb.style.display = sb.style.display = 'none'; return; } const lit = isLit(w);
+  function sync() { const w = cur(); if (!w || w.isDetail) { cb.style.display = sb.style.display = pb.style.display = 'none'; return; } const lit = isLit(w);
+    pb.style.display = lit ? 'none' : ''; pb.setAttribute('aria-label', 'Print'); pb.dataset.tip = 'Print'; pb.dataset.tip2 = 'Frame sizes, a mat, a caption, a print PDF';
     cb.style.display = lit ? 'none' : ''; cb.setAttribute('aria-label', 'Colours'); cb.dataset.tip = 'Colours'; cb.dataset.tip2 = 'The palette as hex, a swatch card, .ase and .css';
     sb.style.display = ''; sb.setAttribute('aria-label', lit ? 'Poster' : 'Studio'); sb.dataset.tip = lit ? 'Poster' : 'Studio'; sb.dataset.tip2 = lit ? 'Set this line as a poster' : 'Effects, print looks, dithering'; }
   cb.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) open(w, 'colours'); });
   sb.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) open(w, 'studio'); });
+  pb.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) open(w, 'print'); });
   if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  window.pvStudio = { open, close, state: S, renderCard, render, posterCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
+  window.pvStudio = { open, close, state: S, renderCard, render, posterCanvas, printCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
 })();
 </script>
 <script id="detailsScript">
