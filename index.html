@@ -9,12 +9,12 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#0b0b0c">
-  <meta name="description" content="An archive of art, works, and words.">
+  <meta name="description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <link rel="canonical" href="https://www.paulmartincurry.com/artchive/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Artchive">
   <meta property="og:title" content="The Artchive">
-  <meta property="og:description" content="An archive of art, works, and words.">
+  <meta property="og:description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <meta property="og:url" content="https://www.paulmartincurry.com/artchive/">
   <meta property="og:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <meta property="og:image:alt" content="The Artchive, over Goya, Munch, Van Gogh, Fuseli, Friedrich and Böcklin">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Artchive">
-  <meta name="twitter:description" content="An archive of art, works, and words.">
+  <meta name="twitter:description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <script src="site-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3883,6 +3883,12 @@
     .pv-welcome h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.15; margin: 0 0 18px; color: var(--text); letter-spacing: 0; text-transform: none; }
     .pv-welcome p { margin: 0; color: var(--text); font-size: 0.98rem; line-height: 1.7; }
     .pv-welcome p span { display: block; white-space: nowrap; }
+    .pv-welcome p span.pv-wrap { white-space: normal; max-width: 30em; text-wrap: balance; }
+    .pv-welcome p span.pv-wrap:first-child { margin-bottom: 8px; }
+    .pv-welcome .pv-suggest .pv-mail { display: table; margin-top: 2px; }
+    .pv-welcome p span.pv-suggest { margin-top: 12px; font-size: 0.86rem; color: var(--text-muted); }
+    .pv-welcome .pv-mail { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border-active); white-space: nowrap; }
+    .pv-welcome .pv-mail:hover, .pv-welcome .pv-mail:focus-visible { color: var(--accent); }
     .pv-welcome h2, .pv-welcome p span, .pv-welcome-go { opacity: 0; transform: translateY(6px); transition: opacity 700ms ease, transform 800ms cubic-bezier(.22,.61,.36,1); }
     .pv-welcome.show h2 { transition-delay: 300ms; }
     .pv-welcome.show p span:nth-child(1) { transition-delay: 460ms; }
@@ -3980,7 +3986,7 @@
     #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: #eae8e3; font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
     #pvBoot.gone { opacity: 0; }
     @keyframes pvBootIn { from { opacity: 0; } to { opacity: .85; } }
-    .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
+    .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)):not(.pv-icrow) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
     .pv-like { margin: 22px 0 6px; }
     .pv-near { margin-top: 22px; }
     .pv-like-h { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
@@ -4070,6 +4076,9 @@
     #stageReadingWrap .chapbook-title { order: 2; font-size: 1.15rem; margin: 0 0 4px; }
     #stageReadingWrap .chapbook-author { order: 3; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
     #stageReadingWrap .chapbook-orig-script { order: 4; }
+    #stageReadingWrap .stage-pd { order: 3; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 14px 0 0; font-size: 0.66rem; letter-spacing: 0.06em; color: var(--text-muted); }
+    #stageReadingWrap .stage-pd[hidden] { display: none; }
+    #stageReadingWrap .stage-pd .text-action { font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 0; border-bottom: 1px solid var(--border-rule); }
     #stageReadingWrap .stage-longer { order: 5; margin: 40px 0 16px; padding-top: 18px; border-top: 1px solid var(--border-rule); font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); }
     #stageReadingWrap .stage-reading-text { order: 6; font-size: 1.22rem; color: var(--text-muted); }
     @media (max-width: 760px) { #stageReadingWrap .stage-pull { font-size: 1.5rem; } }
@@ -4302,8 +4311,7 @@
     .pv-wall-shapes button.on { color: var(--text) !important; border-bottom: 1px solid var(--accent); }
     @media (max-width: 720px) { .pv-wall-bar { flex-wrap: wrap; white-space: normal; justify-content: center; gap: 10px 14px; } }
     /* the diptych: a picture and a line side by side (9 Dec 2026; pairs from data/diptych.json, tools/pairs/) */
-    .footer-row:has(#lbPairBtn) { justify-content: flex-start; gap: 22px; }
-#lbPairBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: -8px 0 -8px auto; padding: 0; color: var(--text-muted); }
+#lbPairBtn.pv-pair-ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: 0; padding: 0; color: var(--text-muted); }
     .header-search-icon svg { width: 16px; height: 16px; display: block; }
 #lbPairBtn.pv-pair-ic:hover { color: var(--text); }
     #lbPairBtn.pv-pair-ic svg { width: 24px; height: 24px; }
@@ -4336,7 +4344,7 @@
     .pv-dip-q.pv-out { opacity: 0; transform: translateY(-4px); transition: opacity 180ms ease, transform 180ms ease; }
     .pv-dq-l { display: block; }
     .pv-dip-q.pv-anim .pv-dq-w { display: inline-block; animation: pvDqW 700ms cubic-bezier(.2,.7,.2,1) backwards; }
-    @keyframes pvDqW { from { opacity: 0; transform: translateY(.3em); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+    @keyframes pvDqW { from { opacity: 0; transform: translateY(.3em); } to { opacity: 1; transform: none; } }
     .pv-dip-cred > div { transition: opacity 600ms ease; }
     .pv-dip-cred > div.pv-out { opacity: 0; transition: opacity 200ms ease; }
     .pv-dip-bar .pv-dip-spin { transition: transform 120ms ease, background 160ms ease, color 160ms ease; }
@@ -4420,7 +4428,9 @@
     .pv-de-open { background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
     @media (max-width: 720px) { .pv-de-wrap { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; } }
     /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
-    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic, #lbPrintBtn.pv-pair-ic, #lbVectorBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: -8px 0 -8px -12px; } /* a tight group of four, 10 px apart, flush right (Paul, 11 Dec 2026) */
+    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic, #lbPrintBtn.pv-pair-ic, #lbVectorBtn.pv-pair-ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: 0; }
+    /* the tools get their own row at the top of the footer, above Download (Paul, 12 Dec 2026: six in the Share row felt crowded) */
+    .aside-footer .pv-icrow { justify-content: flex-start; gap: 16px; margin: -6px 0 6px -6px; }
     #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg, #lbDetailBtn.pv-pair-ic svg, #lbPrintBtn.pv-pair-ic svg, #lbVectorBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-studio .pv-dx { animation: none; }
     .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
@@ -4482,6 +4492,14 @@
 .pv-pile-menu button span{display:block;font-weight:400;font-size:11px;opacity:.6;margin-top:2px}
 .pv-pile-menu button:hover{background:rgba(255,255,255,.06)}
 body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-pile-menu button:hover{background:rgba(0,0,0,.05)}
+    /* touch screens (12 Dec 2026, device pass): bigger tap areas without changing the look. Small text buttons get an invisible pad; the × in every room grows to 44 px; hold-to-compare never selects its own label. */
+    @media (pointer: coarse) {
+      #prevArtBtn, #nextArtBtn, #lbSaveBtn, #lbHighResLink, #lbSourceLink, #lbShareBtn, .pv-wall-bar button { position: relative; }
+      #prevArtBtn::after, #nextArtBtn::after, #lbSaveBtn::after, #lbHighResLink::after, #lbSourceLink::after, #lbShareBtn::after, .pv-wall-bar button::after, .pv-dip-x::after, .pv-pr-x::after, .pv-card-x::after { content: ""; position: absolute; inset: -12px -8px; }
+      .pv-dip-x, .pv-pr-x { min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; top: 6px; right: 6px; }
+      .pv-wall-bar { gap: 12px 20px; padding: 12px 16px; }
+      [data-cmp] { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; touch-action: none; }
+    }
 </style>
 <style id="cutStyles">
 .pv-cut .pv-dx-side{width:300px;max-height:84vh;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
@@ -4911,6 +4929,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         <div class="chapbook-author" id="chapbookAuthor"></div>
         <div class="chapbook-orig-script" id="chapbookOriginalScript" dir="auto"></div>
         <blockquote class="stage-pull" id="lbPull"></blockquote>
+        <div class="stage-pd" id="lbPdRow" hidden><button class="text-action" id="lbPdBtn" type="button"></button><span id="lbPdCredit"></span></div>
         <div class="stage-longer" id="lbLongerLbl">Longer passage</div>
         <div class="stage-reading-text" id="lbReadingText"></div>
       </div>
@@ -5051,7 +5070,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=89242537ae"></script>
+  <script src="data/wall.js?v=971c18e38f"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -5236,6 +5255,38 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
     }
     setTimeout(ensureDetail, /#w\/|[?&]q=/.test(location.href) ? 0 : 400);
     document.addEventListener('artchive:detail', () => { if ((state.query || '').trim()) filterWorks(false); });
+
+    // Public-domain swap (Paul, 12 Dec 2026): a line quoted from a translation still in copyright keeps the famous
+    // wording by default. Where the record holds a public-domain translation of the same passage (pdHook from its
+    // olderText, see tools/rights/pd_swap.py), the open work offers a button that swaps it in: pull quote, longer
+    // passage, translator, source and rights line all change, so Poster, Quote as image, Pair, the tear sheet and the
+    // download pile use the free version too. The choice is kept per work in this browser (localStorage pvPdSwap).
+    const PD_KEY = 'pvPdSwap';
+    const pdSaved = () => { try { return new Set(JSON.parse(localStorage.getItem(PD_KEY) || '[]')); } catch (e) { return new Set(); } };
+    function pdApply(w, on) {
+      if (!w || !w.pdHook || !!w._pdOn === !!on) return;
+      if (!w._fam) w._fam = { hook: w.hook, fullText: w.fullText, translator: w.translator, wr: w.wr, sourceUrl: w.sourceUrl, highResUrl: w.highResUrl,
+        museum: w.museum, audit: w.audit, nc: w.nc, quote: w.quote, excerpt: w.excerpt };
+      if (on) {
+        Object.assign(w, { hook: w.pdHook, fullText: w.olderText || w.pdHook, translator: w.olderTranslator, wr: w.pdWr === 'us' ? 'us' : undefined,
+          sourceUrl: w.olderSourceUrl || w.sourceUrl, highResUrl: w.olderSourceUrl || w.highResUrl, museum: w.pdSrc || w.museum, audit: 'verified', nc: undefined,
+          quote: w.pdHook, excerpt: w.pdHook });
+      } else Object.assign(w, w._fam);
+      w._pdOn = !!on; w._searchIdx = null;
+    }
+    window.pvPdSwap = (w, on) => Promise.all([ensureDetail(), ensureTexts()]).then(() => {
+      pdApply(w, on);
+      const ids = pdSaved(); if (w._pdOn) ids.add(w.id); else ids.delete(w.id);
+      try { localStorage.setItem(PD_KEY, JSON.stringify([...ids])); } catch (e) {}
+      return w;
+    });
+    // put back what this browser chose once the detail and the texts have both arrived (they would overwrite a swap)
+    Promise.all([ensureDetail(), ensureTexts()]).then(() => {
+      const ids = pdSaved(); if (!ids.size) return;
+      for (const w of SEED_WORKS) if (ids.has(w.id)) pdApply(w, true);
+      const cur = state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex];
+      if (cur && cur._pdOn && lightbox.classList.contains('open')) openLightbox(state.activeWorkIndex);
+    });
 
     function matchCanonicalVerse(subjectShort, emotionShort, macroRegion, seedIndex) {
       const exactMatches = LIT_CANON.filter(l => l.subjectShort === subjectShort && l.emotionShort === emotionShort);
@@ -7196,6 +7247,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       }
       renderPaletteDots(w.palette || PALETTES_BY_MOOD['Resolve']);
 
+      { const r = document.getElementById('lbPdRow'); if (r) r.hidden = true; }
       if (w.itemType === 'literature') {
         stageImageWrap.style.display = 'none';
         if (detailLoupeBar) detailLoupeBar.classList.remove('visible');
@@ -7222,6 +7274,20 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         const lbPull = document.getElementById('lbPull'), lbLongerLbl = document.getElementById('lbLongerLbl');
         fillReader();
         if (!TEXTS_READY) ensureTexts().then(() => { if (state.currentList[state.activeWorkIndex] === w) fillReader(); });
+        // the public-domain swap, only where one exists (see pdApply)
+        const pdRow = document.getElementById('lbPdRow'), pdBtn = document.getElementById('lbPdBtn'), pdCred = document.getElementById('lbPdCredit');
+        const fillPd = () => {
+          if (!pdRow) return;
+          if (!w.pdHook) { pdRow.hidden = true; return; }
+          pdRow.hidden = false;
+          pdBtn.textContent = w._pdOn ? 'Famous wording' : 'Public-domain version';
+          pdBtn.dataset.tip = w._pdOn ? 'Back to the best-known translation, which is still in copyright'
+            : `Swap in an older translation that is free to use: ${w.olderTranslator || 'public domain'}`;
+          pdCred.textContent = w._pdOn ? `Translated by ${w.translator} · ${w.wr === 'us' ? 'Public domain in the United States' : 'Public domain'}` : '';
+          pdBtn.onclick = () => window.pvPdSwap(w, !w._pdOn).then(() => { if (state.currentList[state.activeWorkIndex] === w) openLightbox(state.activeWorkIndex); });
+        };
+        fillPd();
+        if (!DETAIL_READY) ensureDetail().then(() => { if (state.currentList[state.activeWorkIndex] === w) fillPd(); });
 
         const origBtn = document.getElementById('toggleOriginalScriptBtn');
         const origBox = document.getElementById('chapbookOriginalScript');
@@ -12876,14 +12942,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     acts.appendChild(icon('pvAbout', 'About', SV('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.4" fill="currentColor"/>'), () => window.pvWelcome(true)));
   })();
 
-  // Welcome card (Paul, 23 Nov 2026; his words; unsigned and four lines since 25 Nov 2026). Shows once, on a first visit to the wall itself (not when
+  // Welcome card (Paul, 23 Nov 2026; his words; rewritten by him 12 Dec 2026). Shows once, on a first visit to the wall itself (not when
   // someone arrives by a link to one work or a board, so they see what was sent to them first); the "i" icon brings it back.
   (function welcome() {
     const card = document.createElement('div'); card.className = 'pv-welcome'; card.hidden = true;
     card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', 'Welcome to the Artchive');
     card.innerHTML = `<div class="pv-welcome-in">
       <h2>Welcome to the Artchive.</h2>
-      <p><span>An archive of art, works, and words.</span><span>Images curated to be public domain and free to use.</span><span>Use it for inspiration or material.</span><span>Search, save, download, or share.</span></p>
+      <p><span class="pv-wrap">An archive of public domain art, works, and words actively sourced from international museums and institutions.</span><span>Use as inspiration and/or material.</span><span>Use as high-quality prints and/or wallpapers.</span><span>Use as art.</span><span class="pv-wrap pv-suggest">Suggest public domain additions or new features <a class="pv-mail" href="mailto:curator.theartchive@gmail.com">curator.theartchive@gmail.com</a></span></p>
     </div>`;
     document.body.appendChild(card);
     // Letters (10 Dec 2026): an email signup under the welcome lines, only once a Buttondown username is set in site-config.js.
@@ -12905,6 +12971,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           .catch(() => { msg.textContent = 'That didn’t go through. Try again in a moment.'; });
       });
     }
+    card.querySelector('.pv-mail').addEventListener('click', e => e.stopPropagation());
     // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card.
     const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Using what you find';
     card.querySelector('.pv-welcome-in').appendChild(faq);
@@ -12924,7 +12991,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     };
     card.addEventListener('click', close);
     card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
-    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
+    document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq, .pv-mail'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#((w|b|c)[\/=]|cut$)/.test(location.hash) || /[?&]q=/.test(location.search);
     if (!seen && !deep) setTimeout(() => window.pvWelcome(), 1200);
@@ -14159,7 +14226,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="474697095a">
+<script id="pvDoors" data-jsv="13bbea2cad">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Collage, the
 // Cutting table) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage button in Saved, the #d= and
@@ -14204,10 +14271,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   ];
   const btns = [];
   if (lb && shareBtn) {
+    const row = document.createElement('div'); row.className = 'footer-row pv-icrow';
+    const foot = shareBtn.closest('.aside-footer'); foot.insertBefore(row, foot.firstChild);
     for (const [id, svg, art, lit, go] of ICONS) {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'quiet-link pv-pair-ic'; b.id = id;
       b.innerHTML = SVGA + svg + '</svg>';
-      shareBtn.parentNode.insertBefore(b, shareBtn);
+      row.appendChild(b);
       b.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) go(w).catch(() => {}); });
       btns.push([b, art, lit]);
     }
@@ -14218,6 +14287,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         if (!w || w.isDetail || !t) { b.style.display = 'none'; continue; }
         b.style.display = ''; b.setAttribute('aria-label', t[0]); b.dataset.tip = t[0]; b.dataset.tip2 = t[1];
       }
+      row.style.display = btns.some(([b]) => b.style.display !== 'none') ? '' : 'none';
     };
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
   }

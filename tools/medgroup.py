@@ -23,7 +23,7 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') == 'thin':   # thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
+    if w.get('grow') in ('thin','wish1'):   # thin-labels round (7 Dec) and wishlist round (12 Dec 2026); thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
         return w.get('mgHint') or 'Craft & Object'
     if w.get('grow') in ('staedel3','staedel4','staedel5','staedel6','staedel7','staedel8','staedel9','staedel10'):   # Städel round three (6 Dec 2026): prints and drawings
         if w.get('grow')=='staedel10' and med.startswith('Oil on canvas'): return 'Painting'
