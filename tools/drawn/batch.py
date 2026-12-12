@@ -8,13 +8,18 @@ last={}
 def get(u):
     if not u.startswith('http'): return open('/home/user/artchive/'+u.split('?')[0],'rb').read()
     if 'paulmartincurry.com/artchive/' in u: return open('/home/user/artchive/'+u.split('/artchive/')[1].split('?')[0],'rb').read()
-    h=u.split('/')[2]; gap=4 if 'wikimedia' in h else 0.8
+    h=u.split('/')[2]; gap=9 if 'wikimedia' in h else 0.8
     w=last.get(h,0)+gap-time.time()
     if w>0: time.sleep(w)
     last[h]=time.time()
+    if 'wikimedia' in h:
+        import subprocess
+        r=subprocess.run(['curl','-sf','--max-time','40','-A',UA['User-Agent'],u],capture_output=True)
+        if r.returncode: raise Exception('curl %d'%r.returncode)
+        return r.stdout
     return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read()
 lim=int(sys.argv[1]) if len(sys.argv)>1 else len(Q)
-for q in Q[:lim]:
+for q in sorted(Q[:lim],key=lambda x:'wikimedia' in x['u']):
     i=q['id']
     if i in done or q['b'] or not q['u']: continue
     try:
