@@ -142,6 +142,11 @@ def main():
         hook = (w.get('hook') or '').strip()
         label = [x for x in [maker, w.get('dateLabel'), None if is_lit else w.get('medium'), None if is_lit else w.get('dimensions'), None if is_lit else w.get('movement'), None if is_lit else w.get('museum')] if x]
         desc = (hook.replace('\n', ' / ') if is_lit else note) or ', '.join(label)
+        if len(desc) < 90:
+            # A thin note or a short line makes a poor search snippet: add who, when and where.
+            tail = ', '.join(x for x in ([title] if is_lit else []) + [maker, w.get('dateLabel'), None if is_lit else w.get('museum')] if x and x.lower() not in desc.lower())
+            if tail:
+                desc = (desc.rstrip('.') + ('' if desc.rstrip()[-1:] in '!?' else '.') + f' {tail}.') if desc else tail
         desc = desc[:200]
         img = '' if is_lit else (w.get('imageUrl') or '')
         page_img = img if img.startswith('http') else ('../' + img if img else '')
