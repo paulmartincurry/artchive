@@ -5051,7 +5051,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=ee0b8f4511"></script>
+  <script src="data/wall.js?v=28a163309d"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -16473,8 +16473,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     try {
       await loadCuts();
       const n = K.count, [, W, H] = FMT[K.fmt];
-      if (full) K.pieces = K.pieces.filter(p => p.lock);
-      const keep = K.pieces.slice(0, n), used = new Set(keep.filter(p => p.lock).map(p => p.id));
+      const keep = K.pieces.filter(p => p.lock).concat(K.pieces.filter(p => !p.lock)).slice(0, n), used = new Set(keep.filter(p => p.lock).map(p => p.id));
       const ids = pool().filter(id => !used.has(id)); for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
       const S = slots(n, K.layout, W, H); const next = [];
       let cur = 0;
