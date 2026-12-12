@@ -5019,7 +5019,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         <!-- Collapsible Museum & Craft Specs Dossier (hidden until clicked) -->
         <div class="specs-accordion-wrap">
           <button class="specs-toggle-btn" id="toggleSpecsBtn" type="button">
-            <span>Details</span>
+            <span>Credit</span>
             <span id="specsToggleIcon">+</span>
           </button>
           <div class="specs-drawer" id="specsDrawer">
@@ -12844,7 +12844,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // A board travels by link: "Copy board link" in the Saved view copies the board you are looking at.
   (function boardLinkBtn() {
     const acts = document.querySelector('#savedKitBar .saved-kit-actions'); if (!acts) return;
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'text-action'; b.id = 'copyBoardLinkBtn'; b.textContent = 'Copy board link';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'text-action'; b.id = 'copyBoardLinkBtn'; b.textContent = 'Share board';
     b.dataset.tip = 'Copies a link to this board. Anyone who opens it sees these works and can keep the board.';
     acts.appendChild(b);
     const ids = () => (state.activeStack && state.activeStack !== 'ALL' ? (state.stacks[state.activeStack] || []) : [...state.savedIds]);
@@ -12853,7 +12853,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const url = window.pvBoardLink(state.activeStack && state.activeStack !== 'ALL' ? state.activeStack : 'Saved', list);
       try { await navigator.clipboard.writeText(url); b.textContent = 'Link copied'; }
       catch (e) { window.prompt('Copy this link', url); }
-      setTimeout(() => { b.textContent = 'Copy board link'; }, 2200);
+      setTimeout(() => { b.textContent = 'Share board'; }, 2200);
     });
   })();
   window.addEventListener('hashchange', () => { if (location.hash.startsWith('#b=') && readBoardHash()) refresh({ fade: true }); });
@@ -14508,9 +14508,26 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const cb = mk('boardPaletteBtn', 'Palette', 'Pulls five colours from every picture on the board, as a swatch card, .ase or .css.', openPalette);
     anchor.parentNode.insertBefore(cb, anchor.nextSibling); anchor.parentNode.insertBefore(pb, anchor.nextSibling);
   }
+  // Saved row, simplest first (12 Dec 2026): Collage, Present, Download pile, Share board; Tear sheet, Contact sheet and Palette under More
+  (function tidyRow() {
+    const acts = document.querySelector('#savedKitBar .saved-kit-actions'); if (!acts) return;
+    const g = (id) => document.getElementById(id);
+    ['boardCanvasBtn', 'presentBtn', 'downloadPileBtn', 'copyBoardLinkBtn'].forEach((id) => { const b = g(id); if (b) acts.appendChild(b); });
+    const more = document.createElement('div'); more.className = 'pv-kit-more';
+    const t = document.createElement('button'); t.type = 'button'; t.className = 'text-action'; t.id = 'savedMoreBtn'; t.textContent = 'More'; t.setAttribute('aria-expanded', 'false');
+    const menu = document.createElement('div'); menu.className = 'pv-kit-menu'; menu.hidden = true;
+    ['exportTearSheetBtn', 'collageBtn', 'boardPaletteBtn'].forEach((id) => { const b = g(id); if (b) menu.appendChild(b); });
+    more.append(t, menu); acts.appendChild(more);
+    const shut = () => { menu.hidden = true; t.setAttribute('aria-expanded', 'false'); };
+    t.addEventListener('click', (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; t.setAttribute('aria-expanded', String(!menu.hidden)); });
+    menu.addEventListener('click', () => setTimeout(shut, 0));
+    document.addEventListener('click', (e) => { if (!more.contains(e.target)) shut(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { e.stopPropagation(); shut(); } }, true);
+  })();
 })();
 </script>
 <style id="boardToolsStyles">
+.pv-kit-more{position:relative;display:inline-block}.pv-kit-menu{position:absolute;top:calc(100% + 6px);left:0;z-index:60;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:12px 14px;background:var(--bg,#0b0b0b);border:1px solid var(--line,rgba(255,255,255,.16));white-space:nowrap}.pv-kit-menu[hidden]{display:none}
 .pv-present{position:fixed;inset:0;z-index:10050;background:#000;color:#eae8e3;cursor:default;user-select:none}
 .pv-present[hidden]{display:none}
 .pv-present.pv-pr-idle{cursor:none}
