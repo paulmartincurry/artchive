@@ -4076,6 +4076,9 @@
     #stageReadingWrap .chapbook-title { order: 2; font-size: 1.15rem; margin: 0 0 4px; }
     #stageReadingWrap .chapbook-author { order: 3; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
     #stageReadingWrap .chapbook-orig-script { order: 4; }
+    #stageReadingWrap .stage-pd { order: 3; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 14px 0 0; font-size: 0.66rem; letter-spacing: 0.06em; color: var(--text-muted); }
+    #stageReadingWrap .stage-pd[hidden] { display: none; }
+    #stageReadingWrap .stage-pd .text-action { font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 0; border-bottom: 1px solid var(--border-rule); }
     #stageReadingWrap .stage-longer { order: 5; margin: 40px 0 16px; padding-top: 18px; border-top: 1px solid var(--border-rule); font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); }
     #stageReadingWrap .stage-reading-text { order: 6; font-size: 1.22rem; color: var(--text-muted); }
     @media (max-width: 760px) { #stageReadingWrap .stage-pull { font-size: 1.5rem; } }
@@ -4917,6 +4920,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         <div class="chapbook-author" id="chapbookAuthor"></div>
         <div class="chapbook-orig-script" id="chapbookOriginalScript" dir="auto"></div>
         <blockquote class="stage-pull" id="lbPull"></blockquote>
+        <div class="stage-pd" id="lbPdRow" hidden><button class="text-action" id="lbPdBtn" type="button"></button><span id="lbPdCredit"></span></div>
         <div class="stage-longer" id="lbLongerLbl">Longer passage</div>
         <div class="stage-reading-text" id="lbReadingText"></div>
       </div>
@@ -5057,7 +5061,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
 
 
-  <script src="data/wall.js?v=6d356567ee"></script>
+  <script src="data/wall.js?v=3f073d401a"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -5242,6 +5246,38 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
     }
     setTimeout(ensureDetail, /#w\/|[?&]q=/.test(location.href) ? 0 : 400);
     document.addEventListener('artchive:detail', () => { if ((state.query || '').trim()) filterWorks(false); });
+
+    // Public-domain swap (Paul, 12 Dec 2026): a line quoted from a translation still in copyright keeps the famous
+    // wording by default. Where the record holds a public-domain translation of the same passage (pdHook from its
+    // olderText, see tools/rights/pd_swap.py), the open work offers a button that swaps it in: pull quote, longer
+    // passage, translator, source and rights line all change, so Poster, Quote as image, Pair, the tear sheet and the
+    // download pile use the free version too. The choice is kept per work in this browser (localStorage pvPdSwap).
+    const PD_KEY = 'pvPdSwap';
+    const pdSaved = () => { try { return new Set(JSON.parse(localStorage.getItem(PD_KEY) || '[]')); } catch (e) { return new Set(); } };
+    function pdApply(w, on) {
+      if (!w || !w.pdHook || !!w._pdOn === !!on) return;
+      if (!w._fam) w._fam = { hook: w.hook, fullText: w.fullText, translator: w.translator, wr: w.wr, sourceUrl: w.sourceUrl, highResUrl: w.highResUrl,
+        museum: w.museum, audit: w.audit, nc: w.nc, quote: w.quote, excerpt: w.excerpt };
+      if (on) {
+        Object.assign(w, { hook: w.pdHook, fullText: w.olderText || w.pdHook, translator: w.olderTranslator, wr: w.pdWr === 'us' ? 'us' : undefined,
+          sourceUrl: w.olderSourceUrl || w.sourceUrl, highResUrl: w.olderSourceUrl || w.highResUrl, museum: w.pdSrc || w.museum, audit: 'verified', nc: undefined,
+          quote: w.pdHook, excerpt: w.pdHook });
+      } else Object.assign(w, w._fam);
+      w._pdOn = !!on; w._searchIdx = null;
+    }
+    window.pvPdSwap = (w, on) => Promise.all([ensureDetail(), ensureTexts()]).then(() => {
+      pdApply(w, on);
+      const ids = pdSaved(); if (w._pdOn) ids.add(w.id); else ids.delete(w.id);
+      try { localStorage.setItem(PD_KEY, JSON.stringify([...ids])); } catch (e) {}
+      return w;
+    });
+    // put back what this browser chose once the detail and the texts have both arrived (they would overwrite a swap)
+    Promise.all([ensureDetail(), ensureTexts()]).then(() => {
+      const ids = pdSaved(); if (!ids.size) return;
+      for (const w of SEED_WORKS) if (ids.has(w.id)) pdApply(w, true);
+      const cur = state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex];
+      if (cur && cur._pdOn && lightbox.classList.contains('open')) openLightbox(state.activeWorkIndex);
+    });
 
     function matchCanonicalVerse(subjectShort, emotionShort, macroRegion, seedIndex) {
       const exactMatches = LIT_CANON.filter(l => l.subjectShort === subjectShort && l.emotionShort === emotionShort);
@@ -7202,6 +7238,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       }
       renderPaletteDots(w.palette || PALETTES_BY_MOOD['Resolve']);
 
+      { const r = document.getElementById('lbPdRow'); if (r) r.hidden = true; }
       if (w.itemType === 'literature') {
         stageImageWrap.style.display = 'none';
         if (detailLoupeBar) detailLoupeBar.classList.remove('visible');
@@ -7228,6 +7265,20 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         const lbPull = document.getElementById('lbPull'), lbLongerLbl = document.getElementById('lbLongerLbl');
         fillReader();
         if (!TEXTS_READY) ensureTexts().then(() => { if (state.currentList[state.activeWorkIndex] === w) fillReader(); });
+        // the public-domain swap, only where one exists (see pdApply)
+        const pdRow = document.getElementById('lbPdRow'), pdBtn = document.getElementById('lbPdBtn'), pdCred = document.getElementById('lbPdCredit');
+        const fillPd = () => {
+          if (!pdRow) return;
+          if (!w.pdHook) { pdRow.hidden = true; return; }
+          pdRow.hidden = false;
+          pdBtn.textContent = w._pdOn ? 'Famous wording' : 'Public-domain version';
+          pdBtn.dataset.tip = w._pdOn ? 'Back to the best-known translation, which is still in copyright'
+            : `Swap in an older translation that is free to use: ${w.olderTranslator || 'public domain'}`;
+          pdCred.textContent = w._pdOn ? `Translated by ${w.translator} · ${w.wr === 'us' ? 'Public domain in the United States' : 'Public domain'}` : '';
+          pdBtn.onclick = () => window.pvPdSwap(w, !w._pdOn).then(() => { if (state.currentList[state.activeWorkIndex] === w) openLightbox(state.activeWorkIndex); });
+        };
+        fillPd();
+        if (!DETAIL_READY) ensureDetail().then(() => { if (state.currentList[state.activeWorkIndex] === w) fillPd(); });
 
         const origBtn = document.getElementById('toggleOriginalScriptBtn');
         const origBox = document.getElementById('chapbookOriginalScript');
