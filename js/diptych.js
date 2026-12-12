@@ -46,7 +46,6 @@
           '<button type="button" data-x="share" hidden>Share…</button>' +
           '<button type="button" data-x="copy">Copy image</button>' +
           '<button type="button" data-x="video">Make a video clip</button>' +
-          '<button type="button" data-x="replay" class="pv-dx-quiet">Play the preview</button>' +
         '</div>' +
         '<div class="pv-dx-note"></div>' +
         '<button type="button" class="pv-dx-back" data-x="back">Back to the pair</button>' +
@@ -175,7 +174,9 @@
     square: { n: 'Square', s: '1:1', W: 1080, H: 1080 }, wide: { n: 'Wide', s: '16:10', W: 2400, H: 1500, vW: 1920, vH: 1200 } };
   const LOOK = { dark: { n: 'Dark', bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.56)' },
     paper: { n: 'Paper', bg: '#f1ece3', fg: '#161514', mute: 'rgba(22,21,20,.56)' },
-    bleed: { n: 'Full bleed', bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.6)', bleed: true } };
+    bleed: { n: 'Full bleed', bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.6)', bleed: true },
+    // 12 Dec 2026 (Paul: fold the tools): Quote as image lives here now, as the pair without its picture
+    line: { n: 'Line only', bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.56)', noPic: true } };
   let X = { fmt: 'post', look: 'dark' };
   try { const sv = JSON.parse(localStorage.getItem('pvDipExport') || '{}'); if (FMT[sv.fmt]) X.fmt = sv.fmt; if (LOOK[sv.look]) X.look = sv.look; } catch (e) {}
   const sheet = el.querySelector('.pv-dx'), pvc = sheet.querySelector('canvas'), msg = sheet.querySelector('.pv-dx-msg'), xnote = sheet.querySelector('.pv-dx-note');
@@ -215,12 +216,16 @@
     const a = S.art, l = S.lit, F = FMT[fmtK], K = LOOK[lookK];
     const W = video && F.vW ? F.vW : F.W, H = video && F.vH ? F.vH : F.H, wide = W > H;
     try { await Promise.all([document.fonts.load(qFont(60)), document.fonts.load('500 30px "Cormorant Garamond"'), document.fonts.load('400 24px Inter'), document.fonts.load('500 24px Inter')]); } catch (e) {}
-    const pic = await getPic(a);
+    const pic = K.noPic ? null : await getPic(a);
     const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
-    const u = Math.min(W, H) / 1080, m = (wide ? 96 : 76) * u, foot = 92 * u, iw = pic.naturalWidth, ih = pic.naturalHeight;
+    const u = Math.min(W, H) / 1080, m = (wide ? 96 : 76) * u, foot = 92 * u, iw = pic ? pic.naturalWidth : 1, ih = pic ? pic.naturalHeight : 1;
     const L = { W, H, K, pic, wide, u, m, foot, text: l.hook || '', writer: l.artist || '' };
     const avail = H - m * 2 - foot;
-    if (K.bleed) {
+    if (K.noPic) {
+      // the line alone, as large as it fits, a little above the middle
+      const qw = W - m * 2 * (wide ? 2.2 : 1.15), f = fitQuote(x, L.text, qw, avail * 0.78, (wide ? 92 : 84) * u, 30 * u) || fitQuote(x, L.text, qw, avail, 30 * u, 15 * u) || { px: 15 * u, lines: wrap(x, L.text, qw), h: avail * 0.8 };
+      L.q = { x: (W - qw) / 2, w: qw, ...f, y: m + (avail - f.h - 50 * u) * 0.48 };
+    } else if (K.bleed) {
       // the picture runs to the edges and fades into the dark under the words
       if (wide) {
         const pw = W * 0.6; L.pr = { x: 0, y: 0, w: pw, h: H, fade: 'right' };
@@ -255,7 +260,7 @@
     x.font = `400 ${17 * u}px Inter, -apple-system, sans-serif`;
     const ac = [[a.title, 1], [' · ' + [a.artist, yearOf(a)].filter(Boolean).join(', '), 0]], lc = [[l.title, 1], [' · ' + [l.artist, yearOf(l)].filter(Boolean).join(', '), 0]];
     if (a.photoCredit) ac.push([' · Photo: ' + a.photoCredit, 0]); if (l.translator) lc.push([' · Translated by ' + l.translator, 0]);
-    L.cred = [ac, lc];
+    L.cred = K.noPic ? [lc] : [ac, lc];
     L.D = Math.min(12, Math.max(6.5, 1.2 + L.q.lines.length * 0.22 + 0.8 + 3.8));
     return L;
   }
@@ -264,13 +269,13 @@
     const { W, H, K, pic, u, m, foot } = L, fin = t == null, at = (s0, d) => fin ? 1 : ease((t - s0) / d);
     x.save(); x.fillStyle = K.bg; x.fillRect(0, 0, W, H);
     // the picture: fades up with a slow push in
-    const r = L.pr, pa = at(0, 1.4), z = fin ? 1 : 1.045 - 0.045 * ease(t / L.D);
-    x.globalAlpha = pa; x.save(); x.beginPath(); x.rect(r.x, r.y, r.w, r.h); x.clip();
+    const r = L.pr || { x: 0, y: 0, w: 0, h: 0 }, pa = at(0, 1.4), z = fin ? 1 : 1.045 - 0.045 * ease(t / L.D);
+    if (pic) { x.globalAlpha = pa; x.save(); x.beginPath(); x.rect(r.x, r.y, r.w, r.h); x.clip();
     const cx = r.x + r.w / 2, cy = r.y + r.h / 2; x.translate(cx, cy); x.scale(z, z); x.translate(-cx, -cy);
     if (L.src) x.drawImage(pic, r.x + L.src.ox, r.y + L.src.oy, pic.naturalWidth * L.src.s, pic.naturalHeight * L.src.s);
     else x.drawImage(pic, r.x, r.y, r.w, r.h);
-    x.restore(); x.globalAlpha = 1;
-    if (r.fade) {
+    x.restore(); x.globalAlpha = 1; }
+    if (pic && r.fade) {
       const g = r.fade === 'down' ? x.createLinearGradient(0, r.h * 0.5, 0, r.h) : x.createLinearGradient(r.w * 0.55, 0, r.w, 0);
       g.addColorStop(0, 'rgba(11,11,12,0)'); g.addColorStop(0.6, 'rgba(11,11,12,.72)'); g.addColorStop(1, K.bg);
       x.fillStyle = g; x.fillRect(r.x, r.y, r.w, r.h);
@@ -294,14 +299,14 @@
     x.font = `400 ${fs}px Inter, -apple-system, sans-serif`;
     const room = W - m * 2 - wmW - 40 * u;
     L.cred.forEach((parts, i) => {
-      let xx = m, left = room; const y = fy - fs * 1.6 * (1 - i);
+      let xx = m, left = room; const y = fy - fs * 1.6 * (L.cred.length - 1 - i);
       parts.forEach(([s, bright]) => { if (left < 20 * u) return; const tt = ellipsize(x, s, left); x.fillStyle = bright ? K.fg : K.mute; x.fillText(tt, xx, y); const w = x.measureText(tt).width; xx += w; left -= w; });
     });
     x.restore();
   }
   async function renderFinal(fmtK, lookK) { const L = await prepare(fmtK, lookK); const c = document.createElement('canvas'); c.width = L.W; c.height = L.H; paint(c.getContext('2d'), L); return c; }
   const clean = (s) => String(s || '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const fname = (ext) => (clean(S.art.title) + ' + ' + clean(S.lit.title)).slice(0, 90) + ' (' + FMT[X.fmt].n.toLowerCase() + ').' + ext;
+  const fname = (ext) => (LOOK[X.look].noPic ? clean(S.lit.title) + (S.lit.artist ? ' - ' + clean(S.lit.artist) : '') : clean(S.art.title) + ' + ' + clean(S.lit.title)).slice(0, 90) + ' (' + FMT[X.fmt].n.toLowerCase() + ').' + ext;
   function download(blob, name) {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
@@ -327,7 +332,7 @@
     xnote.textContent = (S.lit && nc && nc.has(S.lit.id)) ? 'This line is free for non-commercial use only: fine to post, not to sell.' : '';
   }
   function openSheet() {
-    if (!S.art || !S.lit) return;
+    if (!S.lit || (!S.art && !LOOK[X.look].noPic)) return;
     drawOpts(); sheet.hidden = false; el.classList.add('pv-dx-on');
     // a share sheet only where the phone or browser can take a file
     const sh = sheet.querySelector('[data-x="share"]'); sh.hidden = !canFiles(new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' }));
@@ -335,7 +340,9 @@
     sheet.querySelector('[data-x="video"]').hidden = !(window.MediaRecorder && HTMLCanvasElement.prototype.captureStream);
     preview(true);
   }
-  function closeSheet() { if (sheet.hidden) return; pvTok++; recTok++; cancelAnimationFrame(raf); sheet.hidden = true; el.classList.remove('pv-dx-on'); }
+  let lookWas = null;
+  async function quote(w) { await open(w); if (!S.lit) return; lookWas = X.look; X.look = 'line'; openSheet(); }
+  function closeSheet() { if (lookWas) { X.look = lookWas; lookWas = null; } if (sheet.hidden) return; pvTok++; recTok++; cancelAnimationFrame(raf); sheet.hidden = true; el.classList.remove('pv-dx-on'); }
   const flash = (b, t, back) => { const o = back || b.dataset.label || b.textContent; b.dataset.label = o; b.textContent = t; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = o; }, 2400); };
   async function blobOf(type) { const c = await renderFinal(X.fmt, X.look); return new Promise(r => c.toBlob(r, type, type === 'image/jpeg' ? 0.93 : undefined)); }
   // the clip: the same piece, built in real time on a canvas and recorded (mp4 where the browser records it, else webm)
@@ -358,7 +365,7 @@
     e.stopPropagation();
     if (e.target === sheet) { closeSheet(); return; }
     const f = e.target.closest('[data-fmt]'), k = e.target.closest('[data-look]');
-    if (f || k) { if (f) X.fmt = f.dataset.fmt; if (k) X.look = k.dataset.look; try { localStorage.setItem('pvDipExport', JSON.stringify(X)); } catch (er) {} drawOpts(); preview(false); return; }
+    if (f || k) { if (f) X.fmt = f.dataset.fmt; if (k) { X.look = k.dataset.look; lookWas = null; } try { localStorage.setItem('pvDipExport', JSON.stringify(X)); } catch (er) {} drawOpts(); preview(false); return; }
     const b = e.target.closest('[data-x]'); if (!b || b.disabled) return;
     const a = b.dataset.x;
     if (a === 'back') { closeSheet(); return; }
@@ -406,6 +413,6 @@
     window.__pvRestP.then(() => { const a = work(m[1]), l = work(m[2]); if (a && l) { backHash = ''; open(a, l); } });
   }
   fromHash(); window.addEventListener('hashchange', fromHash);
-  window.pvDiptych = { open, close, state: S, spin, openSheet, closeSheet, prepare, paint, renderFinal, record, X,
+  window.pvDiptych = { open, quote, close, state: S, spin, openSheet, closeSheet, prepare, paint, renderFinal, record, X,
     render: () => renderFinal(X.fmt, X.look) };
 })();

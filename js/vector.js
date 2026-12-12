@@ -305,8 +305,11 @@
     try { const K = kmeans(work(), 6); pal = K.cols.map(hex2).filter(h => h !== '#ffffff'); } catch (e) { pal = []; } panel(); run(); }
   function tuneAll() { P = {}; fit = {}; if (!picErr) try { work(); } catch (e) {} LOOKS.forEach(l => { try { A[l.id] = autoTune(l.id); } catch (e) { A[l.id] = Object.assign({}, l.d); } }); }
   function close() { el.hidden = true; tok++; document.documentElement.style.overflow = ''; W = null; pic = null; D = null; G = null; }
+  let moreOpen = false;
   function panel() { const L = LK[LOOK], q = prm(LOOK), dis = (LOOK === 'drawn' ? !DD : (!pic || picErr)) ? ' disabled' : '';
-    const sl = L.p.map(([k, lab, mn, mx, st]) => `<label class="pv-st-sl">${lab}<input type="range" min="${mn}" max="${mx}" step="${st}" value="${q[k]}" data-k="${k}"><output>${q[k]}</output></label>`).join('');
+    const slH = ([k, lab, mn, mx, st]) => `<label class="pv-st-sl">${lab}<input type="range" min="${mn}" max="${mx}" step="${st}" value="${q[k]}" data-k="${k}"><output>${q[k]}</output></label>`;
+    // 12 Dec 2026 (Paul: no more options than people use): two sliders show, the rest wait in More settings
+    const sl = L.p.slice(0, 2).map(slH).join(''), slMore = L.p.slice(2).map(slH).join('');
     const sws = ['#161514'].concat(pal.filter(h => h !== '#161514')).slice(0, 7);
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
       <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${S.ink}"></label></div>`;
@@ -315,9 +318,10 @@
       : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;
     body.innerHTML = `<div class="pv-dx-h">Look</div><div class="pv-dx-g">${LOOKS.filter(l => (l.id === 'drawn' ? hasDrawn : !picErr) || l.id === LOOK).map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}">${l.n}<span>${l.s}</span></button>`).join('')}</div>
-      ${sl}${extra}${inkRow}${paper}
+      ${sl}${inkRow}${paper}
+      <details class="pv-st-fold" data-vfold${moreOpen ? ' open' : ''}><summary>More settings</summary>${slMore}${extra}
       <div class="pv-st-lab">Corners</div><div class="pv-st-seg"><button type="button" data-corn="sharp" class="${S.corners !== 'round' ? 'on' : ''}">Sharp</button><button type="button" data-corn="round" class="${S.corners === 'round' ? 'on' : ''}">Round</button></div>
-      <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
+      <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div></details>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button></div>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
@@ -370,6 +374,7 @@
     if (t.dataset.k) { fit[LOOK] = 1; prm(LOOK)[t.dataset.k] = +t.value; t.nextElementSibling.textContent = t.value; schedule(); return; }
     if (t.hasAttribute('data-inkc')) { S.ink = t.value; S.inkMine = true; keep(); paintSoon(); } });
   el.addEventListener('change', (e) => { if (e.target.hasAttribute('data-inkc')) panel(); });
+  el.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-vfold')) moreOpen = e.target.open; }, true);
   el.addEventListener('pointerdown', (e) => { if (!pic || picErr || !G || !e.target.closest('[data-cmp]')) return; e.preventDefault(); cmp = true; paint(); });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => el.addEventListener(ev, (e) => { if (!cmp) return; if (ev !== 'pointerleave' || (e.target.closest && e.target.closest('[data-cmp]'))) { cmp = false; paint(); } }, true));
   document.addEventListener('keydown', (e) => {

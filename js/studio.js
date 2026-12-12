@@ -3,6 +3,9 @@
 // colours as hex, a swatch card, .ase and .css. Studio (sliders): sixteen looks in three groups (tone, print, pixel),
 // each with its own settings, inks and paper, then Adjust, Crop and turn, Hold to compare and three export sizes.
 // For writing the sliders open the Poster (A3 or 18 x 24, print-ready PDF). All drawn by hand in the browser.
+// 12 Dec 2026 (Paul: fold tools, trim options): the Poster is Print's mode for writing and shares its size picker;
+// Colours opens from the Colours fold and the Download card, not its own icon; Invert is gone; a look shows three
+// settings and keeps the rest in More settings; export size is a dropdown.
 (function studio() {
   const lb = document.getElementById('lightbox'), shareBtn = document.getElementById('lbShareBtn');
   if (!lb || !shareBtn) return;
@@ -83,7 +86,7 @@
     const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
     el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
-    const name = { colours: 'Colours', studio: 'Studio', poster: 'Poster', print: 'Print' }[M];
+    const name = { colours: 'Colours', studio: 'Studio', poster: 'Print', print: 'Print' }[M];
     tabs.innerHTML = `<span class="pv-st-mode">${name}</span>`; el.setAttribute('aria-label', name);
     el.classList.toggle('pv-st-isstudio', M === 'studio');
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
@@ -331,11 +334,6 @@
       run(C, e, P) { const L = blur(C.L, C.w, C.h, P.edge * C.side * 0.0015), t = P.lvl / 100, T = new Float32Array(L.length), o = O(C.w, C.h);
         for (let p = 0; p < L.length; p++) T[p] = clamp01((t - L[p]) / 0.03 + 0.5);
         fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
-    { id: 'inv', g: 'tone', n: 'Invert', sub: 'The negative', p: [seg('m', 'Mode', [['col', 'Colour'], ['mono', 'Mono']], 'col')],
-      run(C, e, P) { const o = O(C.w, C.h); for (let p = 0, i = 0; p < C.L.length; p++, i += 4) {
-        if (P.m === 'mono') { o[i] = o[i + 1] = o[i + 2] = (1 - C.L[p]) * 255; } else { o[i] = (1 - C.R[p]) * 255; o[i + 1] = (1 - C.G[p]) * 255; o[i + 2] = (1 - C.B[p]) * 255; } }
-        return { out: o }; } },
-
     { id: 'half', g: 'print', n: 'Halftone', sub: 'One screen of dots', paper: true, blackOk: true, svg: true,
       inks: [{ k: 'a', n: 'Ink', d: (e) => e.onBlack ? LIGHT : (lum(e.dark) < 0.3 ? e.dark : DARKINK) }],
       p: [seg('shape', 'Dot', [['round', 'Round'], ['square', 'Square'], ['line', 'Line']], 'round'), sl('lines', 'Lines', 30, 200, 90), sl('ang', 'Angle', 0, 90, 45, '°')],
@@ -501,15 +499,17 @@
   function studioPanel() {
     const side = el.querySelector('.pv-dx-side'), st = side.scrollTop, fx = FXM[S.fx] || FXM.orig, P = params(fx), grp = S.grp || fx.g;
     const segH = (attr, list, cur) => `<div class="pv-st-seg">${list.map(([v, n]) => `<button type="button" ${attr}="${v}" class="${String(cur) === String(v) ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`;
-    const setH = (fx.p || []).map(d => d.t === 'seg' ? `<div class="pv-st-lab">${esc(d.n)}</div><div class="pv-st-seg">${d.o.map(([v, n]) => `<button type="button" data-pseg="${d.k}" data-v="${v}" class="${P[d.k] === v ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`
-      : `<label class="pv-st-sl">${esc(d.n)}<input type="range" min="${d.min}" max="${d.max}" step="1" value="${P[d.k]}" data-p="${d.k}"><output>${P[d.k]}${d.u}</output></label>`).join('');
+    const pH = (d) => d.t === 'seg' ? `<div class="pv-st-lab">${esc(d.n)}</div><div class="pv-st-seg">${d.o.map(([v, n]) => `<button type="button" data-pseg="${d.k}" data-v="${v}" class="${P[d.k] === v ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`
+      : `<label class="pv-st-sl">${esc(d.n)}<input type="range" min="${d.min}" max="${d.max}" step="1" value="${P[d.k]}" data-p="${d.k}"><output>${P[d.k]}${d.u}</output></label>`;
+    const fold = (k, n, inner) => `<details class="pv-st-fold" data-fold="${k}"${S.folds[k] ? ' open' : ''}><summary>${n}</summary>${inner}</details>`;
+    // the first three settings show; the rest wait in More settings (12 Dec 2026, Paul: no more options than people use)
+    const ps = fx.p || [], setH = ps.slice(0, 3).map(pH).join('') + (ps.length > 3 ? fold('more', 'More settings', ps.slice(3).map(pH).join('')) : '');
     const e = envOf(fx, P), slots = (fx.inks || []).filter(s => !s.on || s.on(P));
     const inkH = slots.length ? `<div class="pv-st-lab">${slots.length > 1 ? 'Inks' : 'Ink'}</div><div class="pv-st-inks">${slots.map(s => `<button type="button" class="pv-st-ink ${pick === s.k ? 'on' : ''}" data-slot="${s.k}"><i style="background:${hexOf(e.ink(s.k))}"></i>${esc(s.n)}</button>`).join('')}</div>` +
       (pick && slots.some(s => s.k === pick) ? `<div class="pv-st-pick">${pal.length ? `<div class="pv-st-lab">From the picture</div><div class="pv-st-sws">${pal.map(h => `<button type="button" data-ink="${h}" style="background:${h}" data-tip="${h}" aria-label="${h}"></button>`).join('')}</div>` : ''}
         <div class="pv-st-lab">Riso drums</div><div class="pv-st-sws">${RISO.map(([n, h]) => `<button type="button" data-ink="${h}" style="background:${h}" data-tip="${esc(n)}" data-tip2="${h}" aria-label="${esc(n)}"></button>`).join('')}</div>
         <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${hexOf(e.ink(pick)).toLowerCase()}"></label><button type="button" class="pv-dx-quiet" data-ink="">Back to auto</button></div></div>` : '') : '';
     const papH = fx.paper ? `<div class="pv-st-lab">Paper</div>${segH('data-paper', Object.keys(PAPERS).filter(k => k !== 'black' || fx.blackOk).map(k => [k, PAPERS[k][0]]), e.pk)}` : '';
-    const fold = (k, n, inner) => `<details class="pv-st-fold" data-fold="${k}"${S.folds[k] ? ' open' : ''}><summary>${n}</summary>${inner}</details>`;
     const adjH = [['bri', 'Brightness', -50, 50, ''], ['con', 'Contrast', 50, 150, '%'], ['sat', 'Saturation', 0, 200, '%'], ['warm', 'Warmth', -50, 50, ''], ['grain', 'Grain', 0, 100, '']]
       .map(([k, n, a, b, u]) => `<label class="pv-st-sl">${n}<input type="range" min="${a}" max="${b}" step="1" value="${A[k]}" data-adj="${k}" data-u="${u}"><output>${A[k]}${u}</output></label>`).join('');
     const frH = `<div class="pv-st-lab">Crop</div>${segH('data-ratio', RATIOS, FR.ratio)}
@@ -518,14 +518,13 @@
     const ok = pic && !picErr;
     // one main button, the rest quiet (11 Dec 2026, Paul: as few buttons as possible)
     const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">` +
-      '<button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button>' +
+      `<select class="pv-st-sel" data-oszsel aria-label="Size">${Object.keys(OUTS).map(k => `<option value="${k}"${S.osz === k ? ' selected' : ''}>${OUTS[k][0]}, ${OUTS[k][1]} px</option>`).join('')}</select>` + '<button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button>' +
       (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">' + esc(fx.textLabel || 'Copy as text') + '</button>' : '') + '</div>';
     body.innerHTML = `${segH('data-grp', GRPS, grp)}
       <div class="pv-dx-g pv-st-g3">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}">${esc(f.n)}<span>${esc(f.sub)}</span></button>`).join('')}</div>
       ${setH || inkH || papH ? `<div class="pv-dx-h">${esc(fx.n)}</div>${setH}${inkH}${papH}` : ''}
       ${fold('adj', 'Adjust', adjH)}${fold('frame', 'Crop and turn', frH)}
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="sreset">Reset</button></div>
-      <div class="pv-st-lab">Size</div>${segH('data-osz', Object.keys(OUTS).map(k => [k, OUTS[k][0] + ', ' + OUTS[k][1] + ' px']), S.osz)}
       <div class="pv-dx-acts">${acts}</div>
       <div class="pv-dx-note">${esc(credit(W))}${fx.note ? ' ' + esc(fx.note) : ''}${fx.plates ? ' ' + esc(PLATENOTE) : ''}</div>`;
     body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !ok; });
@@ -561,27 +560,35 @@
   }
 
   // ================= Poster =================
-  const SIZES = { a3: { n: 'A3', sub: '297 × 420 mm', wIn: 297 / 25.4, hIn: 420 / 25.4 }, p1824: { n: '18 × 24', sub: 'inches', wIn: 18, hIn: 24 } };
   const LAYS = { flush: ['Flush', 'Big, left, upright'], centre: ['Centred', 'Italic, on the middle'] };
   function ncNote(w) {
     if (w.nc) return 'This line is free for non-commercial use only. Print it for your own wall; don’t sell it.';
     if (w.audit === 'quoted') return 'This line is quoted from a book still in copyright. Print it for your own wall; don’t sell it.';
     return '';
   }
+  // the size picker Print and the poster share: four common sizes, the rest in a dropdown
+  const MAINSZ = ['8x10', '11x14', '16x20', 'a3'];
+  function sizePick(port) {
+    const sub = (id) => port ? (PSIZES[id].u === 'in' ? PSIZES[id].w + ' × ' + PSIZES[id].h + ' in' : PSIZES[id].mm.map(v => v / (PSIZES[id].u === 'cm' ? 10 : 1)).join(' × ') + ' ' + PSIZES[id].u) : psub(id);
+    const other = !MAINSZ.includes(S.psz);
+    return `<div class="pv-dx-h">Size</div><div class="pv-dx-g">${MAINSZ.map(id => `<button type="button" data-psz="${id}" class="${S.psz === id ? 'on' : ''}">${PSIZES[id].n}<span>${esc(sub(id))}</span></button>`).join('')}</div>
+      <select class="pv-st-sel" data-pszsel aria-label="Other sizes"><option value=""${other ? '' : ' selected'}>Other sizes…</option>${Object.keys(PSIZES).filter(id => !MAINSZ.includes(id)).map(id => `<option value="${id}"${S.psz === id ? ' selected' : ''}>${PSIZES[id].n} (${esc(sub(id))})</option>`).join('')}</select>`;
+  }
+  const pF = () => { const F = PSIZES[S.psz] || PSIZES['8x10']; return { n: F.n, wIn: F.w, hIn: F.h }; };
   function posterPanel() {
     const grp = (k, obj, cur) => Object.keys(obj).map(id => { const o = obj[id], n = Array.isArray(o) ? o[0] : o.n, sub = Array.isArray(o) ? o[1] : o.sub;
       return `<button type="button" data-${k}="${id}" class="${cur === id ? 'on' : ''}">${n}<span>${esc(sub)}</span></button>`; }).join('');
     const nc = ncNote(W);
-    body.innerHTML = `<div class="pv-dx-h">Size</div><div class="pv-dx-g">${grp('size', SIZES, S.size)}</div>
+    body.innerHTML = `${sizePick(true)}
       <div class="pv-dx-h">Layout</div><div class="pv-dx-g">${grp('lay', LAYS, S.lay)}</div>
       <div class="pv-dx-h">Look</div><div class="pv-dx-g">${grp('plook', { paper: ['Paper', 'Black on cream'], dark: ['Dark', 'Light on black'] }, S.plook)}</div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="pdf">Download print PDF</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="pjpg">JPEG</button></div></div>
       <div class="pv-dx-note">${esc(dpiNote())}${nc ? '<br><br>' + esc(nc) : ''}</div>`;
-    const F = SIZES[S.size], pw = touch ? 900 : 1200; setAr(F.wIn / F.hIn);
+    const F = pF(), pw = touch ? 900 : 1200; setAr(F.wIn / F.hIn);
     fonts().then(() => { if (M !== 'poster' || !W) return; const c = document.createElement('canvas'); c.width = pw; c.height = Math.round(pw * F.hIn / F.wIn); drawPoster(c.getContext('2d'), c.width, c.height); paintPreview(c); });
   }
-  function dpiOf() { const F = SIZES[S.size], max = touch ? 16e6 : 40e6; return Math.min(300, Math.floor(Math.sqrt(max / (F.wIn * F.hIn)))); }
-  function dpiNote() { const F = SIZES[S.size], d = dpiOf(); return `Trim size ${F.n === 'A3' ? '297 × 420 mm' : '18 × 24 in'}, no bleed, ${d} dpi (${Math.round(F.wIn * d)} × ${Math.round(F.hIn * d)} px).`; }
+  function dpiOf() { const F = pF(), max = touch ? 16e6 : 40e6; return Math.min(300, Math.floor(Math.sqrt(max / (F.wIn * F.hIn)))); }
+  function dpiNote() { const F = pF(), d = dpiOf(); return `Trim size ${F.n}${PSIZES[S.psz] && PSIZES[S.psz].u === 'in' ? ' in' : ''}, no bleed, ${d} dpi (${Math.round(F.wIn * d)} × ${Math.round(F.hIn * d)} px).`; }
   function drawPoster(x, PW, PH) {
     const w = W, K = LOOK[S.plook], text = String(w.hook || w.quote || '').trim(), m = PW * 0.085, centre = S.lay === 'centre';
     x.fillStyle = K.bg; x.fillRect(0, 0, PW, PH); x.textBaseline = 'alphabetic';
@@ -614,7 +621,7 @@
     x.textAlign = 'left';
   }
   async function posterCanvas() {
-    await fonts(); const F = SIZES[S.size], d = dpiOf(), c = document.createElement('canvas');
+    await fonts(); const F = pF(), d = dpiOf(), c = document.createElement('canvas');
     c.width = Math.round(F.wIn * d); c.height = Math.round(F.hIn * d); drawPoster(c.getContext('2d'), c.width, c.height); return c;
   }
   // a one-page PDF at trim size holding the JPEG (DCT) at full resolution
@@ -686,12 +693,10 @@
   }
   function printPanel() {
     const btns = (k, ids, cur, nm, sub) => ids.map(id => `<button type="button" data-${k}="${id}" class="${cur === id ? 'on' : ''}">${nm(id)}<span>${esc(sub(id))}</span></button>`).join('');
-    const inch = Object.keys(PSIZES).filter(k => PSIZES[k].u === 'in'), metric = Object.keys(PSIZES).filter(k => PSIZES[k].u !== 'in');
     const ready = !!pic && !picErr, { F, wIn, hIn } = pdims(), d = pdpiOf();
     const capRow = S.mat === 'none' ? '' : `<div class="pv-dx-h">Caption</div><div class="pv-dx-g">${btns('cap', ['on', 'off'], S.cap, id => id === 'on' ? 'Caption' : 'No caption', id => id === 'on' ? 'Title, maker, holder' : 'Just the picture')}</div>`;
     const credNote = (w => (S.mat === 'none' || S.cap === 'off') && w.photoCredit ? `<br><br>The photograph asks for a credit: Photo: ${esc(w.photoCredit)}. Keep the caption on, or credit it beside the frame.` : '')(W);
-    body.innerHTML = `<div class="pv-dx-h">Frame size</div><div class="pv-dx-g">${btns('psz', inch, S.psz, id => PSIZES[id].n, psub)}</div>
-      <div class="pv-dx-h">Paper size</div><div class="pv-dx-g">${btns('psz', metric, S.psz, id => PSIZES[id].n, psub)}</div>
+    body.innerHTML = `${sizePick(false)}
       <div class="pv-dx-h">Mat</div><div class="pv-dx-g">${btns('mat', Object.keys(MATS), S.mat, id => MATS[id][0], id => MATS[id][1])}</div>
       ${S.mat === 'none' ? '' : `<div class="pv-dx-h">Mat colour</div><div class="pv-dx-g">${btns('matc', Object.keys(MATC), S.matc, id => MATC[id].n, id => id === 'black' ? 'Light caption' : 'Dark caption')}</div>`}
       ${capRow}
@@ -721,8 +726,7 @@
     if (e.target.closest('.pv-dip-x')) { close(); return; }
     const hx = e.target.closest('[data-hex]'); if (hx) { copyText(hx.dataset.hex, hx.querySelector('b')); return; }
     const lk = e.target.closest('[data-look]'); if (lk) { S.look = lk.dataset.look; keep(); palettePanel(); return; }
-    for (const k of ['size', 'lay', 'plook']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); posterPanel(); return; } }
-    for (const k of ['psz', 'mat', 'matc', 'cap']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); printPanel(); return; } }
+    for (const k of ['lay', 'plook', 'psz', 'mat', 'matc', 'cap']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); drawTab(); return; } }
     if (M === 'studio') {
       const fx = fxNow(); let t;
       if ((t = e.target.closest('[data-grp]'))) { const g = t.dataset.grp; S.grp = g; const first = FX.find(f => f.g === g); S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
@@ -757,7 +761,7 @@
         busy(0); flash(ac, 'Saved');
       }
       else if (a === 'pdf' || a === 'pjpg') { busy(1); flash(ac, 'Setting the type…'); await new Promise(r => setTimeout(r, 30));
-        const c = await posterCanvas(), blob = await toBlob(c, 'image/jpeg', 0.94), F = SIZES[S.size], tag = F.n.replace(/\s/g, '') + ' poster';
+        const c = await posterCanvas(), blob = await toBlob(c, 'image/jpeg', 0.94), F = pF(), tag = F.n.replace(/\s/g, '') + ' poster';
         if (a === 'pjpg') download(blob, fname(w, tag, 'jpg'));
         else download(await pdfOf(new Uint8Array(await blob.arrayBuffer()), F.wIn * 72, F.hIn * 72, c.width, c.height, w.title + (w.artist ? ' - ' + w.artist : '')), fname(w, tag, 'pdf'));
         busy(0); flash(ac, 'Saved'); }
@@ -776,7 +780,10 @@
     if (t.dataset.adj) { A[t.dataset.adj] = +t.value; t.nextElementSibling.textContent = t.value + (t.dataset.u || ''); schedule(); return; }
     if (t.hasAttribute('data-inkc') && pick) { const f = fpOf(fx.id); (f.inks = f.inks || {})[pick] = t.value.toUpperCase(); keepSoon(); schedule(); }
   });
-  el.addEventListener('change', (e) => { if (M === 'studio' && e.target.hasAttribute('data-inkc')) studioPanel(); });
+  el.addEventListener('change', (e) => { const t = e.target;
+    if (t.hasAttribute('data-pszsel')) { if (t.value) { S.psz = t.value; keep(); drawTab(); } return; }
+    if (t.hasAttribute('data-oszsel')) { S.osz = t.value; keep(); return; }
+    if (M === 'studio' && t.hasAttribute('data-inkc')) studioPanel(); });
   el.addEventListener('toggle', (e) => { const d = e.target; if (d && d.dataset && d.dataset.fold) { S.folds[d.dataset.fold] = d.open; keep(); } }, true);
   // hold to compare: the picture as it came, cropped the same way
   const cmpOff = () => { if (!cmp) return; cmp = false; schedule(); };

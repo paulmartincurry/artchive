@@ -1,6 +1,7 @@
 // Loaded on demand by window.pvLoad (pvDoors in index.html). Its icon, tips and routing live in pvDoors.
 /* Cutting table (12 Dec 2026): cut-outs from the archive, dealt, laid out and exported. Cut room = the export drawer. */
 (function () {
+  let optOpen = false;
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const clean = (s) => String(s || '').replace(/×/g, 'x').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[–—]/g, '-').replace(/[‘’]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -207,10 +208,10 @@
     const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
     cbody.querySelector('.pv-cut-opts').innerHTML =
       `<div class="pv-dx-h">Layout</div><div class="pv-dx-g">${g('layout', LAYOUTS)}</div>` +
-      `<div class="pv-dx-h">Pieces</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${COUNTS.map(n => `<button type="button" class="${K.count === n ? 'on' : ''}" data-o="count" data-v="${n}">${n}</button>`).join('')}</div>` +
+      `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Pieces</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${COUNTS.map(n => `<button type="button" class="${K.count === n ? 'on' : ''}" data-o="count" data-v="${n}">${n}</button>`).join('')}</div>` +
       `<div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
-      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Keep the colours</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>`;
+      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Keep the colours</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div></details>`;
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};
@@ -301,6 +302,8 @@
     document.body.appendChild(root);
     cv = root.querySelector('canvas'); cbody = root.querySelector('.pv-st-body'); cmsg = root.querySelector('.pv-dx-msg');
     root.querySelector('.pv-dip-x').addEventListener('click', close);
+    // 12 Dec 2026 (Paul: no more options than people use): count, format, ground and the toggles wait in More settings
+    cbody.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-cfold')) optOpen = e.target.open; }, true);
     cbody.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.deal) return deal(true);

@@ -4425,6 +4425,11 @@
     .pv-de-board, .pv-de-new { width: 100%; background: none; color: var(--text); border: 1px solid var(--border); border-radius: 0; font: 0.8rem/1.2 Inter, sans-serif; padding: 9px 10px; }
     .pv-de-board option { background: var(--bg, #0b0b0c); color: var(--text); }
     .pv-de-board:focus, .pv-de-new:focus { outline: none; border-color: var(--text-muted); }
+    /* 12 Dec 2026: dropdowns for the rarely used choices (Print's other sizes, Studio's export size) */
+    .pv-st-sel { background: none; color: var(--text); border: 1px solid var(--border); border-radius: 0; font: 0.78rem/1.2 Inter, sans-serif; padding: 7px 8px; cursor: pointer; }
+    .pv-st-sel option { background: var(--bg, #0b0b0c); color: var(--text); }
+    .pv-st-sel:focus { outline: none; border-color: var(--text-muted); }
+    select.pv-st-sel[data-pszsel] { display: block; width: 100%; margin: 8px 0 4px; }
     .pv-de-open { background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
     @media (max-width: 720px) { .pv-de-wrap { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; } }
     /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
@@ -13201,7 +13206,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   })();
   function placeCredit(w) {
     const dr = document.getElementById('specsDrawer'), org = document.getElementById('lbOrigin'), med = document.getElementById('lbMediumLine');
-    const cf = document.querySelector('.pv-fold[data-fold="colours"]'); if (cf) cf.hidden = true;   // 11 Dec 2026: the Colours icon in the Share row is the one home for the palette
     if (!dr || !org || !med) return;
     if (w && (w.fairUse || w.rightsTier === 'look')) { if (org.parentNode !== med.parentNode) med.after(org); }
     else if (org.parentNode !== dr) dr.prepend(org);
@@ -13223,6 +13227,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // the whole palette at once (2 Dec 2026): works that hold all these colours together
     const palAll = document.createElement('button'); palAll.type = 'button'; palAll.className = 'pv-palall'; palAll.textContent = 'All these colours together';
     lbPal.insertAdjacentElement('afterend', palAll);
+    // 12 Dec 2026 (Paul: fold the tools): the Colours panel opens from here and from the Download card, not its own icon
+    const palMore = document.createElement('button'); palMore.type = 'button'; palMore.className = 'pv-palall'; palMore.textContent = 'Swatch card, .ase, .css';
+    palAll.insertAdjacentElement('afterend', palMore);
+    palMore.addEventListener('click', (e) => { e.stopPropagation(); const w = state.currentList[state.activeWorkIndex]; if (w) window.pvLoad('studio').then(() => window.pvStudio.open(w, 'colours')).catch(() => {}); });
     palAll.addEventListener('click', (e) => {
       e.stopPropagation();
       const w = state.currentList[state.activeWorkIndex];
@@ -13886,7 +13894,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         '<button type="button" class="pv-sc-b pv-tc-act" data-a="save">Save image</button>';
       render(1080, 1350).then(c => { const p = card.querySelector('.pv-tc-prev'); if (p) p.getContext('2d').drawImage(c, 0, 0, p.width, p.height); });
     }
-    function sync() { const w = cur(); qb.style.display = (w && w.itemType === 'literature' && w.hook) ? '' : 'none'; card.hidden = true; }
+    // 12 Dec 2026 (Paul: fold the tools): the quote card moved into Pair's Save & share as the Line only look; this button stays hidden
+    function sync() { qb.style.display = 'none'; card.hidden = true; }
     function yearOf(w) { const d = String(w.dateLabel || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').trim(); }
     function wrapLines(ctx, text, maxW) {
       const out = [];
@@ -13978,6 +13987,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       card.innerHTML = '<div class="pv-sc-h">Download<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Frame it</span><span class="pv-dl-n">16:9, 9:16, 4:5, 1:1, phone</span></button>' +
+        '<button type="button" class="pv-sc-b pv-tc-act" data-k="cols"><span>Colours</span><span class="pv-dl-n">Swatch card, .ase, .css</span></button>' +   // 12 Dec 2026: Colours left the icon row
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="credit"><span>Copy credit</span><span class="pv-dl-n">C</span></button>' +
         `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>` +
         '<a class="pv-sc-sub pv-dl-use" href="rights.html#video" target="_blank" rel="noopener">Using these in a video or post</a>';   // 12 Dec 2026
@@ -14013,6 +14023,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       e.stopPropagation();
       const b = e.target.closest('[data-k]'); if (!b) return; const w = cur(); if (!w) return;
       if (b.dataset.k === 'wall') { card.hidden = true; wallpaper(w); return; }
+      if (b.dataset.k === 'cols') { card.hidden = true; window.pvLoad('studio').then(() => window.pvStudio.open(w, 'colours')).catch(() => {}); return; }
       if (b.dataset.k === 'credit') { const n = b.querySelector('.pv-dl-n'); copyCredit(w).then(ok => { n.textContent = ok ? 'Copied' : 'Couldn\u2019t copy'; setTimeout(() => { n.textContent = 'C'; }, 1600); }); return; }
       const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
       const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'));
@@ -14022,7 +14033,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) { e.stopPropagation(); card.hidden = true; } }, true);
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); card.hidden = true; hi.textContent = 'Download'; endWall(); return r; }; }
     hi.textContent = 'Download';
-    window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { const q = document.getElementById('lbQuoteImgBtn'); if (q && q.style.display !== 'none') q.click(); return; } if (card.hidden) open(); else card.hidden = true; };
+    window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { if (w.hook) window.pvLoad('diptych').then(() => window.pvDiptych.quote(w)).catch(() => {}); return; } if (card.hidden) open(); else card.hidden = true; };
 
     // Frame it (12 Dec 2026, for creators): a frame at a video or social shape over the picture,
     // dragged and sized to the crop wanted, cut from the largest file the holder lets the page read.
@@ -14226,7 +14237,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="13bbea2cad">
+<script id="pvDoors" data-jsv="b09a6c3b16">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Collage, the
 // Cutting table) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage button in Saved, the #d= and
@@ -14251,19 +14262,16 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // icon, art tip, writing tip (null: hidden on writing), what a click does
   const ICONS = [
     ['lbPairBtn', '<rect x="2.5" y="5" width="8.5" height="14"/><path d="M2.5 16l3-3.2 2.4 2.4L11 12.4"/><rect x="13" y="5" width="8.5" height="14"/><path d="M15.5 9.5h3.5M15.5 12.2h3.5M15.5 14.9h2"/>',
-      ['Pair with words', 'Set this picture beside a line of writing'], ['Pair with a picture', 'Set this line beside a picture'],
+      ['Pair with words', 'Set this picture beside a line of writing'], ['Pair with a picture', 'Set this line beside a picture, or save the line on its own as an image'],
       (w) => window.pvLoad('diptych').then(() => window.pvDiptych.open(w))],
-    ['lbColoursBtn', '<rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/>',
-      ['Colours', 'The palette as hex, a swatch card, .ase and .css'], null,
-      (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'colours'))],
     ['lbStudioBtn', '<path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/>',
-      ['Studio', 'Effects, print looks, dithering'], ['Poster', 'Set this line as a poster'],
+      ['Studio', 'Effects, print looks, dithering'], null,
       (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'studio'))],
     ['lbDetailBtn', '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><rect x="9" y="9" width="6" height="6"/>',
       ['Details', 'Box parts of the picture and save them to a board'], null,
       (w) => window.pvLoad('details').then(() => window.pvDetails.open(w, []))],
     ['lbPrintBtn', '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>',
-      ['Print', 'Frame sizes, a mat, a caption, a print PDF'], null,
+      ['Print', 'Frame sizes, a mat, a caption, a print PDF'], ['Print', 'Set this line as a poster to print'],
       (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'print'))],
     ['lbVectorBtn', '<path d="M5 19C7 9 17 15 19 5"/><rect x="3" y="17" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/>',
       ['Vector', 'Trace it as clean SVG: line art, ink, shapes'], null,

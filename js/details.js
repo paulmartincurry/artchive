@@ -275,12 +275,15 @@
       const cp = r && window.pvShapeClip ? ';clip-path:' + window.pvShapeClip(r) + ';box-shadow:none' : '';
       return `<div title="${i + 1}" style="width:${Math.round(52 * a)}px;background-image:url(&quot;${esc(W.imageUrl)}&quot;);background-size:${100 / wf}% ${100 / hf}%;background-position:${bx}% ${by}%${cp}"></div>`; }).join('');
   }
+  // 12 Dec 2026 (Paul: no more options than people use): shape and split wait in a fold; a free box is the default
+  let shapeOpen = false;
+  document.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-defold')) shapeOpen = e.target.open; }, true);
   function side() {
     if (!W) return;
     const n = boxes.length, bn = boardNames(), isNew = D.board === '__new', box = D.mode === 'box';
     body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g4">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
-      ${box ? `<div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
-      <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div>` : ''}
+      ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape and split${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
+      <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div></details>` : ''}
       ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
       <div class="pv-dx-h">Save to</div>
