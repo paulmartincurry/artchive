@@ -14243,7 +14243,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="f1e44fd7d3">
+<script id="pvDoors" data-jsv="e2da536e2a">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -14311,8 +14311,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     bc.dataset.tip = 'Opens this board as a canvas: lay its works and cut details out by hand, add ready-cut pieces, save it as one picture.';
     tear.parentNode.insertBefore(bc, tear.nextSibling);
     bc.addEventListener('click', (e) => { e.stopPropagation(); window.pvLoad('cut').then(() => window.pvCut.open((typeof state !== 'undefined' && state.activeStack) || 'ALL')).catch(() => {}); });
-    const cb = document.createElement('button'); cb.className = 'text-action'; cb.id = 'collageBtn'; cb.type = 'button'; cb.textContent = 'Contact sheet';
-    cb.dataset.tip = 'Lays the pictures in view out as one image automatically: edge to edge, or a numbered reference sheet.';
+    const cb = document.createElement('button'); cb.className = 'text-action'; cb.id = 'collageBtn'; cb.type = 'button'; cb.textContent = 'Tear sheet';
+    cb.dataset.tip = 'The board on one sheet: a picture laid out edge to edge or as a numbered reference, or a printable page with every label and note.';
     bc.parentNode.insertBefore(cb, bc.nextSibling);
     cb.addEventListener('click', (e) => { e.stopPropagation(); window.pvLoad('details').then(() => window.pvCollage.open()).catch(() => {}); }); }
   // addresses: #d=<art>~<line> opens a pair, #cut the last board's canvas; each room reads the hash itself when it loads
@@ -14508,7 +14508,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const cb = mk('boardPaletteBtn', 'Palette', 'Pulls five colours from every picture on the board, as a swatch card, .ase or .css.', openPalette);
     anchor.parentNode.insertBefore(cb, anchor.nextSibling); anchor.parentNode.insertBefore(pb, anchor.nextSibling);
   }
-  // Saved row, simplest first (12 Dec 2026): Collage, Present, Download pile, Share board; Tear sheet, Contact sheet and Palette under More
+  // Saved row, simplest first (12 Dec 2026): Collage, Present, Download pile, Share board; Tear sheet (the layout panel, whose quiet link opens the old printable page) and Palette under More
   (function tidyRow() {
     const acts = document.querySelector('#savedKitBar .saved-kit-actions'); if (!acts) return;
     const g = (id) => document.getElementById(id);
@@ -14516,7 +14516,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const more = document.createElement('div'); more.className = 'pv-kit-more';
     const t = document.createElement('button'); t.type = 'button'; t.className = 'text-action'; t.id = 'savedMoreBtn'; t.textContent = 'More'; t.setAttribute('aria-expanded', 'false');
     const menu = document.createElement('div'); menu.className = 'pv-kit-menu'; menu.hidden = true;
-    ['exportTearSheetBtn', 'collageBtn', 'boardPaletteBtn'].forEach((id) => { const b = g(id); if (b) menu.appendChild(b); });
+    ['collageBtn', 'boardPaletteBtn'].forEach((id) => { const b = g(id); if (b) menu.appendChild(b); });
+    const ts = g('exportTearSheetBtn'); if (ts) { ts.hidden = true; ts.style.display = 'none'; }
     more.append(t, menu); acts.appendChild(more);
     const shut = () => { menu.hidden = true; t.setAttribute('aria-expanded', 'false'); };
     t.addEventListener('click', (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; t.setAttribute('aria-expanded', String(!menu.hidden)); });
