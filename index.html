@@ -16079,14 +16079,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 
   // ---- the looks and their settings ----
   const LOOKS = [
-    { id: 'line', n: 'Line art', s: 'Edges as strokes, tattoo and flash', d: { detail: 55, weight: 2, shadows: 0, clean: 30, smooth: 2 },
-      p: [['detail', 'Detail', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['shadows', 'Shadows', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
-    { id: 'ink', n: 'Ink', s: 'Black and paper, for prints', d: { level: 0, clean: 15, smooth: 2 },
-      p: [['level', 'Level', -40, 40, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
-    { id: 'shapes', n: 'Shapes', s: 'Flat colour layers', d: { k: 5, simplify: 2, clean: 25, smooth: 2, tones: 0 },
-      p: [['k', 'Colours', 2, 8, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
-    { id: 'outline', n: 'Outline', s: 'Colouring-page lines', d: { k: 5, weight: 1, simplify: 2, clean: 25, smooth: 2, fill: 0 },
-      p: [['k', 'Regions', 2, 8, 1], ['weight', 'Line weight', 1, 5, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
+    { id: 'line', n: 'Line art', s: 'Edges as strokes, tattoo and flash', d: { detail: 50, weight: 2, abstract: 40, bold: 1, shadows: 0, clean: 30, smooth: 2 },
+      p: [['detail', 'Detail', 0, 100, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['shadows', 'Shadows', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
+    { id: 'ink', n: 'Ink', s: 'Black and paper, for prints', d: { level: 0, abstract: 20, clean: 15, smooth: 2 },
+      p: [['level', 'Level', -40, 40, 1], ['abstract', 'Abstract', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
+    { id: 'shapes', n: 'Shapes', s: 'Flat colour layers', d: { k: 5, abstract: 50, simplify: 2, clean: 25, smooth: 2, tones: 0 },
+      p: [['k', 'Colours', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
+    { id: 'outline', n: 'Outline', s: 'Colouring-page lines', d: { k: 5, abstract: 50, weight: 1, simplify: 2, clean: 25, smooth: 2, fill: 0 },
+      p: [['k', 'Regions', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
   ];
   const LK = {}; LOOKS.forEach(l => { LK[l.id] = l; });
   const PAPERS = { cream: '#f1ece3', white: '#ffffff', none: null };
@@ -16112,6 +16112,42 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = 0; for (let i = -r; i <= r; i++) { const yy = y + i < 0 ? 0 : y + i >= h ? h - 1 : y + i; v += K[i + r] * t[yy * w + x]; } o[y * w + x] = v; }
     return o; }
   function blurC(D, key, src, sigma) { const k = key + ':' + sigma.toFixed(2); return D.blur[k] || (D.blur[k] = blur(src, D.w, D.h, sigma)); }
+  // Abstraction before drawing (Winnemöller's video abstraction): an edge-preserving smooth so texture
+  // and brushwork drop out while the shapes' edges stay. A guided filter (He et al.) built from box means.
+  function boxMean(a, w, h, r) { const t = new Float32Array(a.length), o = new Float32Array(a.length), k = 2 * r + 1;
+    for (let y = 0; y < h; y++) { const s0 = y * w; let s = 0; for (let i = -r; i <= r; i++) s += a[s0 + Math.min(w - 1, Math.max(0, i))];
+      for (let x = 0; x < w; x++) { t[s0 + x] = s / k; s += a[s0 + Math.min(w - 1, x + r + 1)] - a[s0 + Math.max(0, x - r)]; } }
+    for (let x = 0; x < w; x++) { let s = 0; for (let i = -r; i <= r; i++) s += t[Math.min(h - 1, Math.max(0, i)) * w + x];
+      for (let y = 0; y < h; y++) { o[y * w + x] = s / k; s += t[Math.min(h - 1, y + r + 1) * w + x] - t[Math.max(0, y - r) * w + x]; } }
+    return o; }
+  function guided(a, w, h, r, eps) { const n = a.length, aa = new Float32Array(n); for (let i = 0; i < n; i++) aa[i] = a[i] * a[i];
+    const m = boxMean(a, w, h, r), m2 = boxMean(aa, w, h, r), A = new Float32Array(n), B = new Float32Array(n);
+    for (let i = 0; i < n; i++) { const v = m2[i] - m[i] * m[i], k = v / (v + eps); A[i] = k; B[i] = m[i] - k * m[i]; }
+    const mA = boxMean(A, w, h, r), mB = boxMean(B, w, h, r), o = new Float32Array(n); for (let i = 0; i < n; i++) o[i] = mA[i] * a[i] + mB[i]; return o; }
+  function abstr(D, key, src, amt) { if (!amt) return src; const k = 'ab:' + key + ':' + amt; if (D.blur[k]) return D.blur[k];
+    const r = Math.max(1, Math.round((1 + amt * 0.07) * Math.max(0.7, D.sc))), e = Math.pow((0.015 + amt * 0.0013) * 255, 2);
+    let o = guided(src, D.w, D.h, r, e); if (amt > 40) o = guided(o, D.w, D.h, r, e); return (D.blur[k] = o); }
+  // Lines that follow the form (Kang's flow-based DoG, simplified): the edge response is averaged along
+  // the local edge direction, so broken dashes join into strokes and stray specks fade.
+  function tangent(D, L, key) { const k = 'tan:' + key; if (D.blur[k]) return D.blur[k]; const { w, h, n } = D, sm = blur(L, w, h, 1.0 * D.sc);
+    const E = new Float32Array(n), F = new Float32Array(n), G = new Float32Array(n);
+    for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x;
+      const gx = (sm[i - w + 1] + 2 * sm[i + 1] + sm[i + w + 1]) - (sm[i - w - 1] + 2 * sm[i - 1] + sm[i + w - 1]);
+      const gy = (sm[i + w - 1] + 2 * sm[i + w] + sm[i + w + 1]) - (sm[i - w - 1] + 2 * sm[i - w] + sm[i - w + 1]);
+      E[i] = gx * gx; F[i] = gx * gy; G[i] = gy * gy; }
+    const sg = 2.0 * Math.max(0.7, D.sc), Eb = blur(E, w, h, sg), Fb = blur(F, w, h, sg), Gb = blur(G, w, h, sg), tx = new Float32Array(n), ty = new Float32Array(n);
+    for (let i = 0; i < n; i++) { const ph = 0.5 * Math.atan2(2 * Fb[i], Eb[i] - Gb[i]); tx[i] = -Math.sin(ph); ty[i] = Math.cos(ph); }
+    return (D.blur[k] = { tx, ty }); }
+  function alongFlow(v, T, w, h, S) { if (S < 1) return v; const o = new Float32Array(v.length), sg = Math.max(1, S / 2), wt = [];
+    for (let k = 0; k <= S; k++) wt.push(Math.exp(-k * k / (2 * sg * sg)));
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x, dx = T.tx[i], dy = T.ty[i]; let s = v[i] * wt[0], ws = wt[0];
+      for (let k = 1; k <= S; k++) { for (const sgn of [1, -1]) { const xx = Math.round(x + sgn * k * dx), yy = Math.round(y + sgn * k * dy);
+          if (xx < 0 || yy < 0 || xx >= w || yy >= h) continue; s += v[yy * w + xx] * wt[k]; ws += wt[k]; } }
+      o[i] = s / ws; }
+    return o; }
+  function dogLines(D, L, key, s, t, S) { const g1 = blur(L, D.w, D.h, s), g2 = blur(L, D.w, D.h, 1.6 * s), n = D.n, v = new Float32Array(n);
+    for (let i = 0; i < n; i++) v[i] = g1[i] - g2[i]; const f = alongFlow(v, tangent(D, L, key), D.w, D.h, S), m = new Uint8Array(n);
+    for (let i = 0; i < n; i++) if (f[i] < -t) m[i] = 1; return { m, g1 }; }
   function otsu(a) { const hist = new Float64Array(256); for (let i = 0; i < a.length; i++) hist[Math.max(0, Math.min(255, a[i] | 0))]++;
     const n = a.length; let sum = 0; for (let i = 0; i < 256; i++) sum += i * hist[i];
     let sB = 0, wB = 0, best = 0, thr = 128; for (let t = 0; t < 256; t++) { wB += hist[t]; if (!wB) continue; const wF = n - wB; if (!wF) break; sB += t * hist[t];
@@ -16131,8 +16167,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     return m; }
   const minArea = (D, c) => Math.round(c * c * D.w * D.h / 4e7);
   // k-means on the picture's colours, kept per k
-  function kmeans(D, k) { if (D.km[k]) return D.km[k];
-    const sg = 1.0 * D.sc, R = blurC(D, 'r', D.r, sg), G = blurC(D, 'g', D.g, sg), B = blurC(D, 'b', D.b, sg), n = D.n;
+  function kmeans(D, k, ab) { ab = ab || 0; const kk = k + ':' + ab; if (D.km[kk]) return D.km[kk];
+    const R = abstr(D, 'r', blurC(D, 'r', D.r, 0.6 * D.sc), ab), G = abstr(D, 'g', blurC(D, 'g', D.g, 0.6 * D.sc), ab), B = abstr(D, 'b', blurC(D, 'b', D.b, 0.6 * D.sc), ab), n = D.n;
     const step = Math.max(1, Math.floor(n / 20000)), sm = []; for (let i = 0; i < n; i += step) sm.push(i);
     const C = []; let f = sm[Math.floor(sm.length / 2)]; C.push([R[f], G[f], B[f]]);
     const dd = new Float32Array(sm.length).fill(1e12);
@@ -16147,7 +16183,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const ord = C.map((c, j) => [0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2], j]).sort((a, b) => b[0] - a[0]), rank = new Uint8Array(k); ord.forEach((o, r) => { rank[o[1]] = r; });
     for (let i = 0; i < n; i++) lab[i] = rank[lab[i]];
     const cols = ord.map(o => C[o[1]]);
-    return (D.km[k] = { lab, cols }); }
+    return (D.km[kk] = { lab, cols }); }
   function simplify(lab, w, h, k, passes, minA) { let a = Uint8Array.from(lab); const cnt = new Uint8Array(8);
     for (let p = 0; p < passes; p++) { const o = Uint8Array.from(a);
       for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { cnt.fill(0); const i = y * w + x;
@@ -16200,13 +16236,18 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 
   // ---- the looks themselves: geometry only, colours are put on when painting ----
   function geometry(D, look, q) { const { w, h, n } = D, sc = D.sc;
-    if (look === 'line') { const s = (0.6 + 0.5 * q.weight) * sc, g1 = blurC(D, 'l', D.lum, s), g2 = blurC(D, 'l', D.lum, 1.6 * s), t = 8 - q.detail * 0.075, m = new Uint8Array(n), sh = q.shadows * 1.1;
-      for (let i = 0; i < n; i++) if (g1[i] - g2[i] < -t || g1[i] < sh) m[i] = 1;
+    if (look === 'line') { const L = abstr(D, 'l', D.lum, q.abstract), s = (0.6 + 0.5 * q.weight) * sc, t = 8 - q.detail * 0.075, S = Math.round(3 * Math.max(0.7, sc)), sh = q.shadows * 1.1;
+      // hierarchy, as artists and tattooers do it: the big contours bold and always kept, the fine lines only where long enough to read
+      const fine = dogLines(D, L, q.abstract, s, t, S), m = fine.m;
+      const keepLen = Math.round((1 - q.detail / 100) * 140 * Math.max(0.7, sc) * Math.max(0.7, sc)) + 4;
+      parts(m, w, h, 1, (l, k) => { if (k < keepLen) for (let j = 0; j < k; j++) m[l[j]] = 0; });
+      if (q.bold) { const co = dogLines(D, L, q.abstract, s * 2.4, t * 1.15, Math.round(S * 1.6)).m; for (let i = 0; i < n; i++) if (co[i]) m[i] = 1; }
+      if (sh) for (let i = 0; i < n; i++) if (fine.g1[i] < sh) m[i] = 1;
       tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
-    if (look === 'ink') { const g = blurC(D, 'l', D.lum, 0.8 * sc), thr = otsu(g) + q.level, m = new Uint8Array(n);
+    if (look === 'ink') { const g = blur(abstr(D, 'l', D.lum, q.abstract), w, h, 0.6 * sc), thr = otsu(g) + q.level, m = new Uint8Array(n);
       for (let i = 0; i < n; i++) if (g[i] < thr) m[i] = 1;
       tidy(m, w, h, minArea(D, q.clean), true); const P = pathOf(loops(m, w, h), q.smooth); return { layers: [{ d: P.d, c: 'ink' }], count: P.c }; }
-    const K = kmeans(D, q.k), lab = simplify(K.lab, w, h, q.k, q.simplify, minArea(D, q.clean));
+    const K = kmeans(D, q.k, q.abstract), lab = simplify(K.lab, w, h, q.k, q.simplify, minArea(D, q.clean));
     if (look === 'shapes') { const layers = [{ rect: true, c: 0 }]; let count = 0;
       for (let r = 1; r < q.k; r++) { const m = new Uint8Array(n); for (let i = 0; i < n; i++) if (lab[i] >= r) m[i] = 1; const P = pathOf(loops(m, w, h), q.smooth); count += P.c; if (P.d) layers.push({ d: P.d, c: r }); }
       return { layers, count, cols: K.cols, k: q.k }; }
@@ -16247,7 +16288,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
       <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${S.ink}"></label></div>`;
     const extra = LOOK === 'shapes' ? `<div class="pv-st-lab">Colours</div><div class="pv-st-seg"><button type="button" data-tones="0" class="${q.tones ? '' : 'on'}">Picture</button><button type="button" data-tones="1" class="${q.tones ? 'on' : ''}">Ink tones</button></div>`
-      : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>` : '';
+      : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>`
+      : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;
     body.innerHTML = `<div class="pv-dx-h">Look</div><div class="pv-dx-g">${LOOKS.map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}">${l.n}<span>${l.s}</span></button>`).join('')}</div>
       ${sl}${extra}${inkRow}${paper}
@@ -16288,6 +16330,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (b.dataset.ink) { S.ink = b.dataset.ink; keep(); panel(); paintSoon(); return; }
     if (b.dataset.paper) { S.paper = b.dataset.paper; keep(); panel(); paintSoon(); return; }
     if (b.dataset.tones != null) { prm('shapes').tones = +b.dataset.tones; keep(); panel(); paintSoon(); return; }
+    if (b.dataset.bold != null) { prm('line').bold = +b.dataset.bold; keep(); panel(); schedule(0); return; }
     if (b.hasAttribute('data-fill')) { const q = prm('outline'); q.fill = q.fill ? 0 : 1; keep(); panel(); schedule(0); return; }
     if (b.dataset.fine != null) { S.fine = b.dataset.fine === '1'; keep(); panel(); schedule(0); return; }
     const a = b.dataset.a; if (!a) return;
