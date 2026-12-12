@@ -3895,6 +3895,12 @@
     .pv-welcome.closing { background: rgba(0,0,0,0); backdrop-filter: blur(0px); -webkit-backdrop-filter: blur(0px); transition-duration: 450ms; }
     .pv-welcome.closing .pv-welcome-in { opacity: 0; transform: translateY(-6px) scale(.99); transition: opacity 380ms ease, transform 450ms ease; transition-delay: 0ms; }
     /* A blank wall label for work that is not on the site: only as the first tile of a search plainly for it (25 Nov 2026) */
+    /* Where a woven search runs out of pictures (12 Dec 2026): a hairline label, then the words on a slightly warmer card */
+    .art-piece.pv-wordsline { cursor: default; display: flex; align-items: center; gap: 18px; padding: 30px 0 4px; box-sizing: border-box; background: transparent; border: 0; }
+    .art-piece.pv-wordsline::before, .art-piece.pv-wordsline::after { content: ''; flex: 1; border-top: 1px solid var(--border); }
+    .art-piece.pv-wordsline span { font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
+    .art-piece.pv-tail { --bg-plate: #1b1815; }
+    body.light-wall .art-piece.pv-tail { --bg-plate: #f4ecdd; }
     .art-piece.pv-placard { cursor: default; box-sizing: border-box; border: 1px solid var(--border); padding: 26px 24px 22px; background: transparent; }
     .pv-placard .pp-eyebrow { font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); }
     .pv-placard h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 1.5rem; line-height: 1.16; color: var(--text); margin: 16px 0 8px; letter-spacing: 0; text-transform: none; }
@@ -5860,7 +5866,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 
     function updateCountDisplay() {
       if (isArchiveFiltered()) {
-        const n = state.currentList.length;
+        const n = state.currentList.length - ((window.pvPulled && window.pvPulled.size) || 0);
         visibleCount.textContent = `${n.toLocaleString()} ${n === 1 ? 'match' : 'matches'}`;
         visibleCount.style.display = '';
       } else {
@@ -6151,6 +6157,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       // takes two columns so it is not shrunk to a sliver (Paul: wide work was at a disadvantage). See masonLayout().
       galleryGrid.classList.add('pv-mason');
       state.colElements = [galleryGrid];
+      // where a woven search runs out of pictures: one quiet line, then the words (12 Dec 2026)
+      state.pvTailAt = window.pvTailFor ? window.pvTailFor(state.currentList) : -1;
 
       if (typeof triggerRoomSoftSettle === 'function') triggerRoomSoftSettle(galleryGrid);
       appendNextBatch();
@@ -6161,7 +6169,14 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const startIdx = state.renderedCount;
       const nextEnd = Math.min(startIdx + PAGE_BATCH_SIZE, state.currentList.length);
       for (let i = startIdx; i < nextEnd; i++) {
+        if (i === state.pvTailAt) {
+          const rule = document.createElement('div');
+          rule.className = 'art-piece pv-wordsline'; rule.setAttribute('role', 'separator');
+          rule.innerHTML = '<span>Words only from here</span>';
+          galleryGrid.appendChild(rule);
+        }
         const cardEl = createCardElement(state.currentList[i], i);
+        if (state.pvTailAt >= 0 && i >= state.pvTailAt) cardEl.classList.add('pv-tail');
         const staggerMs = Math.min(240, (i - startIdx) * 20);
         cardEl.style.setProperty('--stagger-ms', `${staggerMs}ms`);
         cardEl.classList.add('cascade-in');
@@ -6199,7 +6214,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const colW = (W - colGap * (cols - 1)) / cols;
       // widths first, then read every height, then write every position (one read pass, one write pass)
       const spans = cards.map(el => masonSpan(state.currentList[+el.dataset.idx], cols));
-      cards.forEach((el, k) => { el.style.width = (spans[k] === 2 ? colW * 2 + colGap : colW) + 'px'; });
+      cards.forEach((el, k) => { el.style.width = (el.classList.contains('pv-wordsline') ? W : spans[k] === 2 ? colW * 2 + colGap : colW) + 'px'; });
       const hs = cards.map(el => el.offsetHeight);
       const H = new Array(cols).fill(0), pos = new Array(cards.length);
       const placeOne = k => { let c = 0; for (let j = 1; j < cols; j++) if (H[j] < H[c] - 0.5) c = j; pos[k] = [c, H[c]]; H[c] += hs[k] + rowGap; };
@@ -6210,6 +6225,9 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const tryWaiting = (force) => { wait = wait.filter(([k, n]) => { if (force || n >= 3 || level()) { placeTwo(k); return false; } return true; }); };
       for (let k = 0; k < cards.length; k++) {
         if (!hs[k]) { pos[k] = [0, 0]; continue; }   // a hidden card (its picture failed) takes no room
+        if (cards[k].classList.contains('pv-wordsline')) {   // the words-only line runs the full width under everything above it
+          tryWaiting(true); const t = Math.max(...H); pos[k] = [0, t]; H.fill(t + hs[k] + rowGap); continue;
+        }
         if (spans[k] === 2) { wait.push([k, 0]); tryWaiting(false); continue; }
         placeOne(k);
         wait.forEach(x => x[1]++); tryWaiting(false);
@@ -12180,14 +12198,42 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   const yr = w => (typeof w.yearNum === 'number' ? w.yearNum : 99999);
   // Art leads in search too (Paul, 27 Nov 2026: the words should never dominate a search). With All showing, results keep
-  // their order within pictures and within lines, but are laid three pictures to one line. Works the search names outright
-  // (every word of it in the title, maker or a nickname) stay at the head untouched, so a search for a writer or a known line
-  // still opens on it. Everything laid out is still a result of the search; only the order between pictures and lines changes.
+  // their order within pictures and within lines, but are dealt in a rhythm (12 Dec 2026, Paul: about one line to every two
+  // or three pictures): a a W a a a W. Works the search names outright (every word of it in the title, maker or a nickname)
+  // stay at the head untouched, so a search for a writer or a known line still opens on it. A search that is plainly for
+  // writing (a writer's name, or a form: sonnet, love poem) is not woven at all. When a search finds few pictures, up to six
+  // are drawn in from the pictures paired with its best lines (data/pairs.json), after the real ones. Once the pictures run
+  // out, the wall says so in one quiet line and the rest is words (pvTailFor, below; drawn in appendNextBatch).
+  const FORM_WORDS = new Set(('poem poems poetry sonnet sonnets haiku haikus ode odes elegy elegies ballad ballads limerick epigram epigrams ' +
+    'aphorism aphorisms proverb proverbs maxim maxims quote quotes quotation quotations speech speeches sermon sermons essay essays ' +
+    'epitaph epitaphs manifesto manifestos diary diaries journal journals psalm psalms verse verses lyric lyrics hymn hymns fable fables ' +
+    'riddle riddles slogan slogans headline headlines').split(' '));
+  let weaveFor = null;          // the query the last weave ran for (the tail line shows only under a woven search)
+  let pairsJ = null, thinFor = '', byId = null;
+  window.pvPulled = new Set();
+  const workById = id => { if (!byId || byId.size !== WORKS.length) byId = new Map(WORKS.map(w => [w.id, w])); return byId.get(id); };
+  function pullPictures(list, q) {
+    const isW = w => w.itemType === 'literature';
+    const art = list.filter(w => !isW(w)).length, lit = list.length - art;
+    if (art >= 10 || lit < 10) return [];
+    if (!pairsJ) { thinFor = q; try { loadPairs().then(j => { pairsJ = j || {}; if (thinFor === q && weaveQ() === q && (!state.spatialView || state.spatialView === 'wall') && !document.querySelector('.lightbox.open')) filterWorks(false); }); } catch (e) {} return []; }
+    const have = new Set(list.map(w => w.id)), score = new Map();
+    list.filter(isW).slice(0, 12).forEach((w, r) => (pairsJ[w.id] || []).forEach((id, k) => {
+      if (!have.has(id)) score.set(id, (score.get(id) || 0) + (12 - r) * (4 - k));
+    }));
+    return [...score.entries()].sort((x, y) => y[1] - x[1]).map(e => workById(e[0]))
+      .filter(w => w && !isW(w) && !w._broken && !w.isDetail && (!window.pvPass || window.pvPass(w))).slice(0, 6);
+  }
+  const weaveQ = () => (typeof normalizeSearchStr === 'function' ? normalizeSearchStr(state.query || '') : String(state.query || '').toLowerCase()).trim();
   function weaveSearch(list) {
-    const q = (typeof normalizeSearchStr === 'function' ? normalizeSearchStr(state.query || '') : String(state.query || '').toLowerCase()).trim();
+    const q = weaveQ();
     const words = q.split(/\s+/).filter(Boolean);
     if (!words.length || list.length < 6) return list;
     const isW = w => w.itemType === 'literature';
+    // plainly a writing search: a form word, or the name of a writer (and of no artist near the top)
+    if (words.some(x => FORM_WORDS.has(x))) return list;
+    const top = list.slice(0, 30), byName = w => { const t = ' ' + normalizeSearchStr(w.artist || '') + ' '; return words.every(x => t.includes(' ' + x + ' ')); };
+    if (top.some(w => isW(w) && byName(w)) && !top.some(w => !isW(w) && byName(w))) return list;
     const named = w => {
       const t = ' ' + (typeof normalizeSearchStr === 'function' ? normalizeSearchStr([w.title, w.artist, w.aliases].filter(Boolean).join(' ')) : '') + ' ';
       // a one-word search (hope, grief) names a picture by its title, but a line only by its writer or nickname
@@ -12197,13 +12243,17 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (isW(w) && normalizeSearchStr(String(w.title || '').split(/ — |: /)[0].replace(/\([^)]*\)/g, '')).trim() === q) return true;   // the work a card is from: Hávamál, Kalevala
       return words.length >= 3 && isW(w) && (' ' + normalizeSearchStr(w.hook || '') + ' ').includes(' ' + words.join(' ') + ' ');   // a remembered line
     };
+    const pulled = pullPictures(list, q);
+    pulled.forEach(w => window.pvPulled.add(w.id));
+    weaveFor = q;
     let lead = 0; while (lead < list.length && lead < 40 && named(list[lead])) lead++;
-    const out = list.slice(0, lead), rest = list.slice(lead), used = new Array(rest.length).fill(false);
+    const out = list.slice(0, lead), rest = list.slice(lead).concat(pulled), used = new Array(rest.length).fill(false);
     let head = 0, slot = 0, ai = 0, wi = 0;
     const next = (from, want) => { let i = from; while (i < rest.length && (used[i] || isW(rest[i]) !== want)) i++; return i; };
-    while (out.length < list.length) {
+    const total = list.length + pulled.length;
+    while (out.length < total) {
       while (head < rest.length && used[head]) head++;
-      const wantW = slot % 4 === 3;
+      const wantW = slot % 7 === 2 || slot % 7 === 6;
       ai = next(Math.max(ai, 0), false); wi = next(Math.max(wi, 0), true);
       let pick = wantW ? wi : ai;
       if (pick >= rest.length) pick = head;      // none of that kind left: take the next in rank
@@ -12211,7 +12261,17 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     return out;
   }
+  // Where the words-only tail of a woven search starts, or -1: only when at least three pictures come before it and four or
+  // more lines after it, so a stray last line never gets a heading of its own.
+  window.pvTailFor = function (list) {
+    if (!list || show !== 'both' || state.onlySaved || sharedBoard || picQuery || weaveFor === null || weaveFor !== weaveQ() || !weaveFor) return -1;
+    let last = -1; for (let i = list.length - 1; i >= 0; i--) if (list[i].itemType !== 'literature') { last = i; break; }
+    if (last < 0) return -1;
+    let art = 0; for (let i = 0; i <= last; i++) if (list[i].itemType !== 'literature') art++;
+    return (art >= 3 && list.length - last - 1 >= 4) ? last + 1 : -1;
+  };
   window.pvArrange = function (list, searchRanked) {
+    weaveFor = null; window.pvPulled = new Set();
     if (sharedBoard && !searchRanked) return list.slice().sort((a, b) => sharedBoard.pos.get(a.id) - sharedBoard.pos.get(b.id));
     if (picQuery && !searchRanked) return list.slice().sort((a, b) => picQuery.pos.get(a.id) - picQuery.pos.get(b.id));
     if (arrange === 'wall') {
@@ -12557,7 +12617,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (q) parts.push(['q', '', `“${q}”`]);
     if (arrange !== 'wall') parts.push(['arr', '', ARRANGE.find(a => a[0] === arrange)[1].toLowerCase()]);
     if (!parts.length) { read.innerHTML = ''; return; }
-    const n = state.currentList.length;
+    const n = state.currentList.length - (window.pvPulled ? window.pvPulled.size : 0);
     read.innerHTML = parts.map(p => `<button type="button" class="pv-chip" data-k="${p[0]}" data-v="${esc(p[1])}" title="Remove">${p[0] === 'shade' ? `<span class="pv-dot" style="background:${shade.dot || shade.hex};display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px"></span>` : ''}${esc(p[2])}</button>`).join('<span class="pv-sep">·</span>') +
       `<span class="pv-count">— ${n.toLocaleString()} ${n === 1 ? 'work' : 'works'}</span>` +
       (sharedBoard ? `<button type="button" class="pv-clear" data-k="keepboard">Keep this board</button>` : '') +
