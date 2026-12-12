@@ -3986,7 +3986,7 @@
     #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: #eae8e3; font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
     #pvBoot.gone { opacity: 0; }
     @keyframes pvBootIn { from { opacity: 0; } to { opacity: .85; } }
-    .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
+    .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)):not(.pv-icrow) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
     .pv-like { margin: 22px 0 6px; }
     .pv-near { margin-top: 22px; }
     .pv-like-h { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
@@ -4311,8 +4311,7 @@
     .pv-wall-shapes button.on { color: var(--text) !important; border-bottom: 1px solid var(--accent); }
     @media (max-width: 720px) { .pv-wall-bar { flex-wrap: wrap; white-space: normal; justify-content: center; gap: 10px 14px; } }
     /* the diptych: a picture and a line side by side (9 Dec 2026; pairs from data/diptych.json, tools/pairs/) */
-    .footer-row:has(#lbPairBtn) { justify-content: flex-start; gap: 22px; }
-#lbPairBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: -8px 0 -8px auto; padding: 0; color: var(--text-muted); }
+#lbPairBtn.pv-pair-ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: 0; padding: 0; color: var(--text-muted); }
     .header-search-icon svg { width: 16px; height: 16px; display: block; }
 #lbPairBtn.pv-pair-ic:hover { color: var(--text); }
     #lbPairBtn.pv-pair-ic svg { width: 24px; height: 24px; }
@@ -4429,7 +4428,9 @@
     .pv-de-open { background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
     @media (max-width: 720px) { .pv-de-wrap { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; } }
     /* design tools (10 Dec 2026): palette pull, picture filters, type poster; one home, opened from the open work */
-    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic, #lbPrintBtn.pv-pair-ic, #lbVectorBtn.pv-pair-ic { order: 9; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: -8px 0 -8px -12px; } /* a tight group of four, 10 px apart, flush right (Paul, 11 Dec 2026) */
+    #lbStudioBtn.pv-pair-ic, #lbColoursBtn.pv-pair-ic, #lbDetailBtn.pv-pair-ic, #lbPrintBtn.pv-pair-ic, #lbVectorBtn.pv-pair-ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; margin: 0; }
+    /* the tools get their own row at the top of the footer, above Download (Paul, 12 Dec 2026: six in the Share row felt crowded) */
+    .aside-footer .pv-icrow { justify-content: flex-start; gap: 16px; margin: -6px 0 6px -6px; }
     #lbStudioBtn.pv-pair-ic svg, #lbColoursBtn.pv-pair-ic svg, #lbDetailBtn.pv-pair-ic svg, #lbPrintBtn.pv-pair-ic svg, #lbVectorBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-studio .pv-dx { animation: none; }
     .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
@@ -14270,10 +14271,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   ];
   const btns = [];
   if (lb && shareBtn) {
+    const row = document.createElement('div'); row.className = 'footer-row pv-icrow';
+    const foot = shareBtn.closest('.aside-footer'); foot.insertBefore(row, foot.firstChild);
     for (const [id, svg, art, lit, go] of ICONS) {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'quiet-link pv-pair-ic'; b.id = id;
       b.innerHTML = SVGA + svg + '</svg>';
-      shareBtn.parentNode.insertBefore(b, shareBtn);
+      row.appendChild(b);
       b.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) go(w).catch(() => {}); });
       btns.push([b, art, lit]);
     }
@@ -14284,6 +14287,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         if (!w || w.isDetail || !t) { b.style.display = 'none'; continue; }
         b.style.display = ''; b.setAttribute('aria-label', t[0]); b.dataset.tip = t[0]; b.dataset.tip2 = t[1];
       }
+      row.style.display = btns.some(([b]) => b.style.display !== 'none') ? '' : 'none';
     };
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); sync(); return r; }; }
   }
