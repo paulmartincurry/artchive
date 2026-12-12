@@ -1,5 +1,5 @@
 /* Vector: loaded on demand by window.pvLoad('vector') from pvDoors in index.html. */
-/* Vector (12 Dec 2026): trace any artwork in the browser as a clean SVG. Line art, Ink, Shapes, Outline.
+/* Vector (12 Dec 2026), shown as Studio's Vector group since the same evening: trace any artwork in the browser as a clean SVG. Line art, Ink, Shapes, Outline.
    Prints and engravings trace close; paintings come out as a look you pick. Nothing is precomputed. */
 (function vector() {
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -34,6 +34,7 @@
   LOOKS.unshift({ id: 'drawn', n: 'Drawn', s: 'Lines by a trained drawing model', d: { weight: 0, clean: 10, smooth: 2 },
       p: [['weight', 'Line weight', 0, 3, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] });
   const LK = {}; LOOKS.forEach(l => { LK[l.id] = l; });
+  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['make', 'Maker'], ['pixel', 'Pixel'], ['vector', 'Vector']];
   // Precomputed drawings (Chan, Durand and Isola's informative-drawings model, run offline): data/drawn.json lists the works that have one
   let drawnP = null; const drawnList = () => drawnP || (drawnP = fetch('data/drawn.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})));
   const PAPERS = { cream: '#f1ece3', white: '#ffffff', none: null };
@@ -284,9 +285,9 @@
 
   // ---- the panel ----
   const el = document.createElement('div'); el.className = 'pv-dip pv-studio pv-st-isstudio pv-vec'; el.hidden = true;
-  el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Vector');
+  el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Studio');
   el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas></canvas><div class="pv-dx-msg"></div></div>
-    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Vector</span></div><div class="pv-st-body"></div></div></div></div>
+    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Studio</span></div><div class="pv-st-body"></div></div></div></div>
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(el);
   const dx = el.querySelector('.pv-dx'), cv = el.querySelector('.pv-dx-pv canvas'), msg = el.querySelector('.pv-dx-msg'), body = el.querySelector('.pv-st-body'), ttl = el.querySelector('.pv-st-title');
@@ -308,8 +309,8 @@
   let moreOpen = false;
   function panel() { const L = LK[LOOK], q = prm(LOOK), dis = (LOOK === 'drawn' ? !DD : (!pic || picErr)) ? ' disabled' : '';
     const slH = ([k, lab, mn, mx, st]) => `<label class="pv-st-sl">${lab}<input type="range" min="${mn}" max="${mx}" step="${st}" value="${q[k]}" data-k="${k}"><output>${q[k]}</output></label>`;
-    // 12 Dec 2026 (Paul: no more options than people use): two sliders show, the rest wait in More settings
-    const sl = L.p.slice(0, 2).map(slH).join(''), slMore = L.p.slice(2).map(slH).join('');
+    // 12 Dec 2026 (Paul: still too many options showing): one slider shows, everything else waits in More
+    const sl = L.p.slice(0, 1).map(slH).join(''), slMore = L.p.slice(1).map(slH).join('');
     const sws = ['#161514'].concat(pal.filter(h => h !== '#161514')).slice(0, 7);
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
       <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${S.ink}"></label></div>`;
@@ -317,13 +318,15 @@
       : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>`
       : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;
-    body.innerHTML = `<div class="pv-dx-h">Look</div><div class="pv-dx-g">${LOOKS.filter(l => (l.id === 'drawn' ? hasDrawn : !picErr) || l.id === LOOK).map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}">${l.n}<span>${l.s}</span></button>`).join('')}</div>
-      ${sl}${inkRow}${paper}
-      <details class="pv-st-fold" data-vfold${moreOpen ? ' open' : ''}><summary>More settings</summary>${slMore}${extra}
+    // Vector lives in Studio as its last group (12 Dec 2026, Paul): the same row of groups; another group hands the work back to Studio
+    body.innerHTML = `<div class="pv-st-seg">${GRPS.map(([v, n]) => `<button type="button" data-grp="${v}" class="${v === 'vector' ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <div class="pv-st-seg pv-st-looks">${LOOKS.filter(l => (l.id === 'drawn' ? hasDrawn : !picErr) || l.id === LOOK).map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}" data-tip="${esc(l.s)}">${l.n}</button>`).join('')}</div>
+      ${sl}
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button></div></div>
+      <details class="pv-st-fold" data-vfold${moreOpen ? ' open' : ''}><summary>More</summary>${slMore}${extra}${inkRow}${paper}
       <div class="pv-st-lab">Corners</div><div class="pv-st-seg"><button type="button" data-corn="sharp" class="${S.corners !== 'round' ? 'on' : ''}">Sharp</button><button type="button" data-corn="round" class="${S.corners === 'round' ? 'on' : ''}">Round</button></div>
-      <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div></details>
-      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div>
-      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button></div>
+      <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div></details>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
   function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Artchive.'].filter(Boolean).join(' '); }
   function noteText() { const s = G ? esc(G.count.toLocaleString() + ' shapes · about ' + Math.max(1, Math.round(svgOf().length / 1024)).toLocaleString() + ' KB') + '<br>' : '';
@@ -355,6 +358,8 @@
 
   // ---- input ----
   el.addEventListener('click', async (e) => { const b = e.target.closest('button'); if (!b || !el.contains(b)) return;
+    if (b.dataset.grp) { if (b.dataset.grp === 'vector') return; const w = W, g = b.dataset.grp; dx.classList.add('pv-busy');
+      window.pvLoad('studio').then(() => { dx.classList.remove('pv-busy'); if (el.hidden || W !== w) return; close(); window.pvStudio.open(w, 'studio', { grp: g }); }).catch(() => dx.classList.remove('pv-busy')); return; }
     if (b.dataset.look) { LOOK = b.dataset.look; panel(); schedule(0); return; }
     if (b.dataset.ink) { S.ink = b.dataset.ink; S.inkMine = false; keep(); panel(); paintSoon(); return; }
     if (b.dataset.paper) { S.paper = b.dataset.paper; keep(); panel(); paintSoon(); return; }

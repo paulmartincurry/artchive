@@ -81,7 +81,8 @@
     return p.slice(0, 5);
   }
 
-  function open(w, mode) {
+  function open(w, mode, opt) {
+    if (opt && opt.grp && FX.some(f => f.g === opt.grp)) { S.grp = opt.grp; S.fx = (S.gfx[opt.grp] && FXM[S.gfx[opt.grp]]) ? S.gfx[opt.grp] : FX.find(f => f.g === opt.grp).id; }
     W = w; pal = []; pic = null; picErr = false; const t = ++tok;
     const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
@@ -473,7 +474,8 @@
       run(C, e, P) { return chartRun(C, e, P, 'k'); } },
   ];
   const FXM = {}; FX.forEach(f => { FXM[f.id] = f; });
-  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['make', 'Maker'], ['pixel', 'Pixel']];
+  // Vector is a group here too (12 Dec 2026, Paul: fold Vector into Studio). Its engine stays in js/vector.js; picking the group hands the work over
+  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['make', 'Maker'], ['pixel', 'Pixel'], ['vector', 'Vector']];
 
   function params(fx) { const o = {}; (fx.p || []).forEach(d => { o[d.k] = d.d; }); const s = S.fp[fx.id] || {}; Object.keys(s).forEach(k => { if (k !== 'inks') o[k] = s[k]; }); return o; }
   function envOf(fx, P) {
@@ -502,8 +504,8 @@
     const pH = (d) => d.t === 'seg' ? `<div class="pv-st-lab">${esc(d.n)}</div><div class="pv-st-seg">${d.o.map(([v, n]) => `<button type="button" data-pseg="${d.k}" data-v="${v}" class="${P[d.k] === v ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`
       : `<label class="pv-st-sl">${esc(d.n)}<input type="range" min="${d.min}" max="${d.max}" step="1" value="${P[d.k]}" data-p="${d.k}"><output>${P[d.k]}${d.u}</output></label>`;
     const fold = (k, n, inner) => `<details class="pv-st-fold" data-fold="${k}"${S.folds[k] ? ' open' : ''}><summary>${n}</summary>${inner}</details>`;
-    // the first three settings show; the rest wait in More settings (12 Dec 2026, Paul: no more options than people use)
-    const ps = fx.p || [], setH = ps.slice(0, 3).map(pH).join('') + (ps.length > 3 ? fold('more', 'More settings', ps.slice(3).map(pH).join('')) : '');
+    // 12 Dec 2026 (Paul: still too many options showing): one setting shows, everything else waits in More
+    const ps = fx.p || [], setH = ps.slice(0, 1).map(pH).join(''), setMore = ps.slice(1).map(pH).join('');
     const e = envOf(fx, P), slots = (fx.inks || []).filter(s => !s.on || s.on(P));
     const inkH = slots.length ? `<div class="pv-st-lab">${slots.length > 1 ? 'Inks' : 'Ink'}</div><div class="pv-st-inks">${slots.map(s => `<button type="button" class="pv-st-ink ${pick === s.k ? 'on' : ''}" data-slot="${s.k}"><i style="background:${hexOf(e.ink(s.k))}"></i>${esc(s.n)}</button>`).join('')}</div>` +
       (pick && slots.some(s => s.k === pick) ? `<div class="pv-st-pick">${pal.length ? `<div class="pv-st-lab">From the picture</div><div class="pv-st-sws">${pal.map(h => `<button type="button" data-ink="${h}" style="background:${h}" data-tip="${h}" aria-label="${h}"></button>`).join('')}</div>` : ''}
@@ -512,22 +514,22 @@
     const papH = fx.paper ? `<div class="pv-st-lab">Paper</div>${segH('data-paper', Object.keys(PAPERS).filter(k => k !== 'black' || fx.blackOk).map(k => [k, PAPERS[k][0]]), e.pk)}` : '';
     const adjH = [['bri', 'Brightness', -50, 50, ''], ['con', 'Contrast', 50, 150, '%'], ['sat', 'Saturation', 0, 200, '%'], ['warm', 'Warmth', -50, 50, ''], ['grain', 'Grain', 0, 100, '']]
       .map(([k, n, a, b, u]) => `<label class="pv-st-sl">${n}<input type="range" min="${a}" max="${b}" step="1" value="${A[k]}" data-adj="${k}" data-u="${u}"><output>${A[k]}${u}</output></label>`).join('');
-    const frH = `<div class="pv-st-lab">Crop</div>${segH('data-ratio', RATIOS, FR.ratio)}
+    const frH = `${segH('data-ratio', RATIOS, FR.ratio)}
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-rot="-90">Rotate left</button><button type="button" class="pv-dx-quiet" data-rot="90">Rotate right</button><button type="button" class="pv-dx-quiet ${FR.flip ? 'on' : ''}" data-flip>Flip</button></div>
       ${FR.ratio !== 'orig' ? '<div class="pv-dx-note">Drag the picture to move the crop.</div>' : ''}`;
     const ok = pic && !picErr;
-    // one main button, the rest quiet (11 Dec 2026, Paul: as few buttons as possible)
-    const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">` +
-      `<select class="pv-st-sel" data-oszsel aria-label="Size">${Object.keys(OUTS).map(k => `<option value="${k}"${S.osz === k ? ' selected' : ''}>${OUTS[k][0]}, ${OUTS[k][1]} px</option>`).join('')}</select>` + '<button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button>' +
-      (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">' + esc(fx.textLabel || 'Copy as text') + '</button>' : '') + '</div>';
+    // one main button and the look's own export; size, JPEG and Copy wait in More
+    const own = (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">' + esc(fx.textLabel || 'Copy as text') + '</button>' : '');
+    const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">${own}<button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button></div>`;
+    const saveH = `<div class="pv-dx-h">Save</div><select class="pv-st-sel" data-oszsel aria-label="Size">${Object.keys(OUTS).map(k => `<option value="${k}"${S.osz === k ? ' selected' : ''}>${OUTS[k][0]}, ${OUTS[k][1]} px</option>`).join('')}</select>` +
+      '<div class="pv-st-row pv-st-acts2"><button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button><button type="button" class="pv-dx-quiet" data-a="sreset">Reset</button></div>';
     body.innerHTML = `${segH('data-grp', GRPS, grp)}
-      <div class="pv-dx-g pv-st-g3">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}">${esc(f.n)}<span>${esc(f.sub)}</span></button>`).join('')}</div>
-      ${setH || inkH || papH ? `<div class="pv-dx-h">${esc(fx.n)}</div>${setH}${inkH}${papH}` : ''}
-      ${fold('adj', 'Adjust', adjH)}${fold('frame', 'Crop and turn', frH)}
-      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button><button type="button" class="pv-dx-quiet" data-a="sreset">Reset</button></div>
+      <div class="pv-st-seg pv-st-looks">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}" data-tip="${esc(f.sub)}">${esc(f.n)}</button>`).join('')}</div>
+      ${setH}
       <div class="pv-dx-acts">${acts}</div>
+      ${fold('more', 'More', `${setMore}${inkH}${papH}<div class="pv-dx-h">Adjust</div>${adjH}<div class="pv-dx-h">Crop and turn</div>${frH}${saveH}`)}
       <div class="pv-dx-note">${esc(credit(W))}${fx.note ? ' ' + esc(fx.note) : ''}${fx.plates ? ' ' + esc(PLATENOTE) : ''}</div>`;
-    body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !ok; });
+    body.querySelectorAll('.pv-dx-acts button:not([data-cmp]), .pv-st-acts2 button:not([data-a="sreset"])').forEach(b => { b.disabled = !ok; });
     side.scrollTop = st;
     el.querySelector('.pv-dx-pv').classList.toggle('pv-st-grab', FR.ratio !== 'orig' && ok);
     if (picErr) { msg.textContent = "This museum's server won't let the picture be redrawn here. The picture itself is still free to download from its page."; pvc.width = 10; pvc.height = 10; return; }
@@ -729,7 +731,9 @@
     for (const k of ['lay', 'plook', 'psz', 'mat', 'matc', 'cap']) { const b = e.target.closest(`[data-${k}]`); if (b) { S[k] = b.dataset[k]; keep(); drawTab(); return; } }
     if (M === 'studio') {
       const fx = fxNow(); let t;
-      if ((t = e.target.closest('[data-grp]'))) { const g = t.dataset.grp; S.grp = g; const first = FX.find(f => f.g === g); S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
+      if ((t = e.target.closest('[data-grp]'))) { const g = t.dataset.grp;
+        if (g === 'vector') { const w = W; busy(1); window.pvLoad('vector').then(() => { busy(0); if (el.hidden || W !== w) return; close(); window.pvVector.open(w); }).catch(() => busy(0)); return; }
+        S.grp = g; const first = FX.find(f => f.g === g); S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-fx]'))) { S.fx = t.dataset.fx; S.grp = FXM[S.fx].g; S.gfx[S.grp] = S.fx; pick = ''; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-pseg]'))) { fpOf(fx.id)[t.dataset.pseg] = t.dataset.v; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-slot]'))) { pick = pick === t.dataset.slot ? '' : t.dataset.slot; studioPanel(); return; }

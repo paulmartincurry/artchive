@@ -4463,6 +4463,7 @@
     .pv-st-mode { display: block; font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text); padding: 10px 0; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
     .pv-st-lab { font: 500 0.6rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); margin: 12px 0 6px; }
     .pv-st-seg { display: flex; flex-wrap: wrap; gap: 4px; }
+    .pv-st-looks { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.08); } .pv-st-looks + .pv-st-sl, .pv-st-looks + .pv-st-lab { margin-top: 14px; }
     .pv-st-seg button { background: none; border: 1px solid var(--border); color: var(--text-muted); font: 0.7rem/1 Inter, sans-serif; padding: 7px 8px; cursor: pointer; }
     .pv-st-seg button:hover { color: var(--text); border-color: var(--text-muted); }
     .pv-st-seg button.on { color: var(--text); border-color: var(--accent); }
@@ -14243,7 +14244,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="e2da536e2a">
+<script id="pvDoors" data-jsv="1547f17ca9">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -14271,7 +14272,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       ['Pair with words', 'Set this picture beside a line of writing'], ['Pair with a picture', 'Set this line beside a picture, or save the line on its own as an image'],
       (w) => window.pvLoad('diptych').then(() => window.pvDiptych.open(w))],
     ['lbStudioBtn', '<path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/>',
-      ['Studio', 'Effects, print looks, dithering'], null,
+      ['Studio', 'Effects, print looks, dithering, vector tracing'], null,
       (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'studio'))],
     ['lbDetailBtn', '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><rect x="9" y="9" width="6" height="6"/>',
       ['Details', 'Box parts of the picture and save them to a board'], null,
@@ -14279,9 +14280,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     ['lbPrintBtn', '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>',
       ['Print', 'Frame sizes, a mat, a caption, a print PDF'], ['Print', 'Set this line as a poster to print'],
       (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'print'))],
-    ['lbVectorBtn', '<path d="M5 19C7 9 17 15 19 5"/><rect x="3" y="17" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/>',
-      ['Vector', 'Trace it as clean SVG: line art, ink, shapes'], null,
-      (w) => window.pvLoad('vector').then(() => window.pvVector.open(w))],
   ];
   const btns = [];
   if (lb && shareBtn) {
