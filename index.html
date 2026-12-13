@@ -8241,6 +8241,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     return true;
   };
+  window.pvList = () => state.currentList;   // the back office's Theme Fill reads the site's own search results (13 Dec 2026)
   window.pvActive = () => !!sharedBoard || !!picQuery || show !== 'both' || arrange !== 'wall' || !!shade || !!span || FACETS.some(f => sel[f.id].size);
   // The rest of the library arrived (data/rest.js, 3 Dec 2026). On the plain wall its works go behind what is
   // already listed, so nothing on screen moves; with a search, a colour, Saved or a board set, the wall is redrawn once.
