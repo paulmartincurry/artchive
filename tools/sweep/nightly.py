@@ -11,6 +11,9 @@ SAMPLE = 5            # works tried per host each night
 KEEP = 60             # nights kept in the log
 STREAK_TO_ACT = 3     # nights down in a row before the Sunday sweep acts on a host
 REFERER = 'https://www.paulmartincurry.com/artchive/'
+# Hosts whose bot wall refuses the GitHub runner while visitors load them fine (the Art Institute's
+# Cloudflare answers 403). Still sampled and logged, but marked 'refused', never 'down'.
+REFUSES_CHECKER = {'www.artic.edu'}
 UA = 'ArtchiveHealthCheck/1.0 (+https://github.com/paulmartincurry/artchive)'
 
 site_js, log_path = sys.argv[1], sys.argv[2]
