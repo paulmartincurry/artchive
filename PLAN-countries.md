@@ -1,0 +1,83 @@
+# Thin countries: the source plan
+
+Paul, 13 Dec 2026: use the country counts to grow the weak countries. Never lower the bar. New sources are welcome, above all holders in that country or holders with a lot of its art. It should become a sizable addition over several rounds.
+
+The counts come from the `country` field (`tools/countries.py`) and show in the back office Places tab. This file says where each thin country can be fed from, what has been tried, and what to do next. Log each round in `docs/HISTORY.md`.
+
+## Where the art stands (artworks per country)
+
+| Country | Before round one | After |
+|---|---|---|
+| Russia | 91 | 132 |
+| Norway | 66 | 89 |
+| Ireland | 22 | 44 |
+| Hungary | 16 | 41 |
+| Australia | 3 | 33 |
+| Canada | 16 | 30 |
+| Brazil | 6 | 25 |
+| Portugal | 1 | 21 |
+| Argentina | 3 | 16 |
+| New Zealand | 7 | 13 |
+| Armenia | 9 | 13 |
+| Estonia | 1 | 11 |
+| Ukraine | 7 | 11 |
+| Venezuela | 0 | 8 |
+| Philippines | 4 | 8 |
+| Chile | 6 | 8 |
+| Latvia | 0 | 5 |
+| Georgia | 0 | 3 |
+| Uruguay | 0 | 3 |
+| Bulgaria | 1 | 3 |
+| Cuba | 1 | 2 |
+| Croatia, Serbia, Albania | 0 | 1 each |
+
+Also fed, not thin: Spain 310 to 350, Czechia 37 to 44, Korea 72 to 76, Poland, Denmark, Greece, Mexico, Peru, Iran, Turkey (a few each).
+
+Still thin and not touched yet: Scotland (38), Wales, Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Lithuania, Slovenia, Iceland, Finland beyond the Ateneum set.
+
+## Method that works (round one)
+
+1. Wikidata SPARQL (`query.wikidata.org/sparql` answers the sandbox): paintings with an image whose maker was a citizen of the country and died before 1956, best known first (sitelinks). `tools/round/countries1/cand.py`.
+2. The Commons file page for each (`index.php?title=File:…&action=raw` answers the sandbox): keep only files with a public-domain tag. `raw.py`.
+3. Look at every picture. Wikimedia throttles thumbnails to the sandbox (about one in 20 seconds), so the contact sheets were drawn in Paul's Chrome on a commons.wikimedia.org tab, eight to a screen, and the pipeline's 500 px copies were cut from those screenshots.
+4. Second look at full screen size, one line per work in `ann2.txt` (subject, mood, score, what is in the picture, tags, or X and why).
+5. CLIP check against the site before building (12 repeats cut), then `build.py`, the usual pipeline, and notes from the English Wikipedia article on that exact painting (`fetchwiki.py`, `mk.py`, `tools/notes/apply.py`).
+
+Rules kept: Commons public-domain tag required; dated 1930 or earlier; no date, no entry; originals under 700 px on the long side are held back for a bigger file; pictures photographed in their frames are held back for a clean file; Mexican makers who died after 1925 stay out (Mexico's term is 100 years); Spain is 80 years after death (Torres-García waits until 2030).
+
+## Holders, country by country
+
+Checked and NOT usable as free art: Nasjonalmuseet Oslo (CC BY-NC), National Gallery Prague (commercial use by request).
+
+Worth wiring next (terms to confirm on each holder's own page before the first pick):
+- **Korea:** National Museum of Korea (KOGL Type 1 on many objects, commercial use allowed with credit). Also the Cleveland, Met and LACMA Korean rooms, already reachable.
+- **New Zealand:** Te Papa (API, many images "No known copyright restrictions"); Auckland Art Gallery.
+- **Slovakia, Czechia:** webumenia.sk (already used; public-domain works downloadable), Moravian Gallery.
+- **Hungary:** Hungarian National Gallery through Commons (deeper pool than round one took: Rippl-Rónai, Ferenczy, Mednyánszky, Gulácsy, Vaszary).
+- **Portugal:** MNAA and Chiado through Commons and Google Art Project files (Nuno Gonçalves's Saint Vincent panels, Josefa de Óbidos, Domingos Sequeira, Henrique Pousão, Silva Porto).
+- **Australia:** National Gallery of Victoria, Art Gallery of NSW and the State Library of NSW (many out-of-copyright images; check each holder's reuse line). Aboriginal work stays under the standing call: nothing a community restricts.
+- **Canada:** National Gallery of Canada and the McMichael through Commons (Group of Seven members who died before 1956: MacDonald, Varley's early work is not free yet, Milne d. 1953, Morrice, Suzor-Coté, Krieghoff, Paul Kane).
+- **Latin America:** Museu Paulista and Pinacoteca de São Paulo (large Wikimedia partnerships, public-domain tags), MNBA Buenos Aires through Commons, Museo de Arte de Lima, Museo Nacional de Colombia.
+- **Europeana:** one search across many national holders with a rights filter (public domain, CC0, CC BY); the key-less portal search is reachable, the API needs a key.
+- **Scotland and Wales:** National Galleries of Scotland (CC BY-NC on most: check), so use Commons for Raeburn, Ramsay, Wilkie, Nasmyth, McTaggart, the Glasgow Boys, and Richard Wilson, Augustus and Gwen John (d. 1939) for Wales.
+- **Ukraine, Armenia, Georgia:** Commons by maker (Pymonenko's safer subjects, Murashko, Vasylkivsky, Trush, Novakivsky; Aivazovsky's Armenian subjects, Bashinjaghian, more Sureniants; more Pirosmani in bigger files, Gudiashvili is not free).
+- **Vietnam, Thailand, Indonesia, the Philippines:** Hidalgo and more Luna on Commons; Raden Saleh (Rijksmuseum and Commons); Vietnamese painting before 1930 is mostly not free yet, so look to objects (Cleveland, the Met, the Walters) instead.
+
+## Leads held from round one (good pictures, wrong file)
+
+Bigger file needed: Malevich's Black Circle and Black Cross, Roberts's Bailed Up, McCubbin's Down on His Luck, Goldie and Steele's Arrival of the Maoris, Romero de Torres's La Fuensanta, Michelena's Bolívar portraits, Bryullov's Fortune-teller Svetlana, and the others marked "file too small" in `ann2.txt`.
+
+Clean file needed (frame or border in the photograph): Casas's tandem self-portrait with Pere Romeu, Kandinsky's Yellow-Red-Blue, Vasnetsov's Knight at the Crossroads, Tom Thomson's Spring Ice, Pueyrredón's Manuelita Rosas, Basawan.
+
+Licence tag to settle: Surikov's Morning of the Streltsy Execution, Kandinsky's Composition VIII, Fortuny's Odalisque, Barabás's Liszt, Hamel, Zacharie Vincent's self-portrait, Barradas's Atocha, Herrán's Tehuana and El gallero, Arrieta, Jara's The Wake, Segal's View from the Window, Chae Yong-sin's Unnangjasang, Cano's Horizontes, Mãe Preta, Parra, Ralli, Rizos.
+
+Bad Wikidata dates to fix by hand before they can come in: Astrup's Midsummer Eve Bonfire, Moholy-Nagy's Z VIII; della Valle's Game of Pato and Figari's Pericón carry no date at all.
+
+## Left out on judgment (round one)
+
+Under the children line: Sorolla's naked boys on the beach, Munch's Puberty, Hamilton's Cupid and Psyche, Baca-Flor's Abel. Under the hate line: Brocos's Ham's Redemption (a painting made to argue for racial whitening), Čapek's African King, a Landaluze caricature. As needless risk: one Pymonenko, one Grigorescu, Osman Hamdi's Mihrab. Kept: Sorolla's Sad Inheritance, Lycett's Corroboree at Newcastle, Orpen's war dead.
+
+## Open questions for Paul
+
+- Region follows the maker's own country in this round (Krøyer under Denmark, Pirosmani under Georgia, Luna under the Philippines even when painted in Paris), except Kandinsky (Germany) and Juan Gris (France), who keep the place the site already files them under. Three older Sittow works still read Netherlands while the two new ones read Estonia.
+- Half the round (187 works) is label only: no English Wikipedia article on the exact painting. Notes for those need another source (the holder's page, or Wikipedia in the work's own language under the translation rule, if Paul extends it from museum text to encyclopedia text).
