@@ -37,11 +37,41 @@ with cf.ThreadPoolExecutor(10) as ex:
         done[key] = st; n += 1
         if n % 1000 == 0: json.dump(done, open(resf, 'w')); print(n, flush=True)
 json.dump(done, open(resf, 'w'))
+# One more try for anything that failed, so a blip on the night doesn't read as a break.
+again = [(k, u) for k, u in todo if done[k] not in ('ok', 'skip-commons')]
+if again:
+    print('retrying', len(again), flush=True)
+    with cf.ThreadPoolExecutor(5) as ex:
+        for (k, _), st in zip(again, ex.map(lambda t: probe(t[1]), again)): done[k] = st
+    json.dump(done, open(resf, 'w'))
+
+# The nightly host log (health-log branch, written by .github/workflows/nightly-hosts.yml).
+# A whole host goes on DOWN_HOSTS only after STREAK nights down in a row, and comes off after STREAK nights up.
+import re
+streak_txt = []
+try:
+    subprocess.run(['git', '-C', ROOT, 'fetch', '-q', 'origin', 'health-log'], check=True, capture_output=True)
+    log = json.loads(subprocess.run(['git', '-C', ROOT, 'show', 'FETCH_HEAD:log.json'], check=True, capture_output=True).stdout)
+    N = log.get('streakToAct', 3); st = log.get('streak', {})
+    down_now = re.search(r"DOWN_HOSTS\s*=\s*\(([^)]*)\)", open(os.path.join(ROOT, 'tools/build_pages.py')).read())
+    down_now = set(re.findall(r"'([^']+)'", down_now.group(1))) if down_now else set()
+    act = sorted(h for h, e in st.items() if e['state'] == 'down' and e['nights'] >= N and h not in down_now)
+    wait = sorted(f"{h} ({e['nights']})" for h, e in st.items() if e['state'] == 'down' and e['nights'] < N)
+    back = sorted(h for h in down_now if st.get(h, {}).get('state') == 'up' and st[h]['nights'] >= N)
+    partial = sorted(h for h, e in st.items() if e['state'] == 'partial')
+    streak_txt = [f"nightly log: {len(log['nights'])} nights, last {log['nights'][-1]['date']}",
+                  f"down {N}+ nights, add to DOWN_HOSTS: {act or 'none'}",
+                  f"down fewer nights, wait (don't touch their works): {wait or 'none'}",
+                  f"on DOWN_HOSTS but up {N}+ nights, take off: {back or 'none'}",
+                  f"partly answering last night: {partial or 'none'}"]
+except Exception as e:
+    streak_txt = [f"nightly log not read ({e.__class__.__name__}); act on whole hosts only with Paul's yes"]
 
 byid = {w['id']: w for w in W}
 bad = [(k, v) for k, v in done.items() if v not in ('ok', 'skip-commons')]
 hosts = collections.Counter(byid[k.split('|')[0]].get('imageUrl', '').split('/')[2] if '//' in byid[k.split('|')[0]].get('imageUrl', '') else 'local' for k, _ in bad)
 with open(os.path.join(out, 'report.txt'), 'w') as f:
+    f.write('\n'.join(streak_txt) + '\n')
     f.write(f"checked {len(done)}; bad {len(bad)}\nbad by host: {dict(hosts)}\n")
     for k, v in sorted(bad):
         i, field = k.split('|'); w = byid[i]

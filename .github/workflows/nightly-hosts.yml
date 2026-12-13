@@ -1,0 +1,41 @@
+# Nightly host check: samples a few pictures from every image host and logs who answered.
+# Read-only for the site. The log lives on the health-log branch, so main gets no nightly commits
+# and the site is not rebuilt. The Sunday sweep and the back office Health tab read it.
+name: Nightly host check
+on:
+  schedule:
+    - cron: '17 9 * * *'   # 3:17 am Chicago (CST)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: nightly-hosts
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+          sparse-checkout: |
+            tools/sweep
+            data/site.js
+          sparse-checkout-cone-mode: false
+      - name: Get the log branch
+        run: |
+          if git ls-remote --exit-code "https://github.com/${GITHUB_REPOSITORY}.git" health-log >/dev/null; then
+            git clone --depth 1 --branch health-log "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" log
+          else
+            mkdir log && cd log && git init -q -b health-log && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+      - name: Check hosts
+        run: python3 site/tools/sweep/nightly.py site/data/site.js log/log.json
+      - name: Save the log
+        run: |
+          cd log
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add log.json
+          git commit -q -m "Host check $(date -u +%F)" || exit 0
+          git push -q origin health-log

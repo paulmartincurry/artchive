@@ -353,10 +353,17 @@
     $('hBig').textContent = bad.length ? bad.length + ' down' : 'All well';
     $('hText').textContent = (bad.length ? bad.slice(0, 3).map(r => r.name.replace(/^www\./, '')).join(', ') + (bad.length > 3 ? ' and ' + (bad.length - 3) + ' more' : '') + '. '
       : (hosts.length - badHosts.length) + ' of ' + hosts.length + ' image hosts answering. ') + 'Checked ' + ago(h.at) + '.';
-    $('hTable').innerHTML = '<tr><th>What</th><th></th><th>Works</th><th>Notes</th></tr>' + h.rows.map(r =>
-      `<tr><td>${esc(r.name)}</td><td class="${r.ok == null ? 'wait' : r.ok ? 'ok' : 'bad'}">${r.ok == null ? '…' : r.ok ? 'OK' : 'Down'}</td><td class="n">${r.n != null ? r.n.toLocaleString() : ''}</td><td class="n">${esc(r.note || '')}</td></tr>`).join('');
+    const st = (nightly && nightly.streak) || {}, N = (nightly && nightly.streakToAct) || 3;
+    const nightCell = r => { const e = r.host && st[r.name]; if (!e || e.state === 'up') return '';
+      return e.state === 'down' ? `<span class="${e.nights >= N ? 'bad' : 'wait'}">down ${e.nights} night${e.nights > 1 ? 's' : ''}</span>` : 'patchy'; };
+    $('hTable').innerHTML = `<tr><th>What</th><th></th><th>Works</th><th title="The nightly check (3:17 am Chicago). The Sunday sweep only acts on a host down ${N} nights in a row.">Nightly</th><th>Notes</th></tr>` + h.rows.map(r =>
+      `<tr><td>${esc(r.name)}</td><td class="${r.ok == null ? 'wait' : r.ok ? 'ok' : 'bad'}">${r.ok == null ? '…' : r.ok ? 'OK' : 'Down'}</td><td class="n">${r.n != null ? r.n.toLocaleString() : ''}</td><td class="n">${nightCell(r)}</td><td class="n">${esc(r.note || '')}</td></tr>`).join('');
     $('hMsg').textContent = 'Checked ' + ago(h.at) + '.';
   }
+  // The nightly host log, kept on the health-log branch by .github/workflows/nightly-hosts.yml.
+  let nightly = null;
+  fetch('https://raw.githubusercontent.com/paulmartincurry/artchive/health-log/log.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null).then(j => { nightly = j; const p = store.get('officeHealth', null); if (p) drawHealth(p); }).catch(() => {});
   let running = false;
   async function runHealth() {
     if (running || !(window.SEED_WORKS || []).length) return; running = true; $('hMsg').textContent = 'Checking…'; $('hRun').disabled = true;
