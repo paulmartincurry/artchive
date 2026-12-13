@@ -355,7 +355,7 @@
       : (hosts.length - badHosts.length) + ' of ' + hosts.length + ' image hosts answering. ') + 'Checked ' + ago(h.at) + '.';
     const st = (nightly && nightly.streak) || {}, N = (nightly && nightly.streakToAct) || 3;
     const nightCell = r => { const e = r.host && st[r.name]; if (!e || e.state === 'up') return '';
-      return e.state === 'down' ? `<span class="${e.nights >= N ? 'bad' : 'wait'}">down ${e.nights} night${e.nights > 1 ? 's' : ''}</span>` : 'patchy'; };
+      return e.state === 'down' ? `<span class="${e.nights >= N ? 'bad' : 'wait'}">down ${e.nights} night${e.nights > 1 ? 's' : ''}</span>` : e.state === 'partial' ? 'patchy' : ''; };
     $('hTable').innerHTML = `<tr><th>What</th><th></th><th>Works</th><th title="The nightly check (3:17 am Chicago). The Sunday sweep only acts on a host down ${N} nights in a row.">Nightly</th><th>Notes</th></tr>` + h.rows.map(r =>
       `<tr><td>${esc(r.name)}</td><td class="${r.ok == null ? 'wait' : r.ok ? 'ok' : 'bad'}">${r.ok == null ? '…' : r.ok ? 'OK' : 'Down'}</td><td class="n">${r.n != null ? r.n.toLocaleString() : ''}</td><td class="n">${nightCell(r)}</td><td class="n">${esc(r.note || '')}</td></tr>`).join('');
     $('hMsg').textContent = 'Checked ' + ago(h.at) + '.';

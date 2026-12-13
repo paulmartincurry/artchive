@@ -47,13 +47,13 @@ for (h, w), (ok, why) in zip(jobs, res):
     e['tried'] += 1
     if ok: e['ok'] += 1
     else: e['bad'].append([w['id'], why[:60]])
-for e in hosts.values():
-    e['state'] = 'up' if e['ok'] == e['tried'] else ('down' if e['ok'] == 0 else 'partial')
+for h, e in hosts.items():
+    e['state'] = 'up' if e['ok'] == e['tried'] else ('refused' if h in REFUSES_CHECKER else 'down' if e['ok'] == 0 else 'partial')
 
 try: log = json.load(open(log_path))
 except Exception: log = {'nights': []}
 # If nothing at all answered, the checker was offline, not the museums: keep the night but mark it blind and don't count it.
-blind = all(e['ok'] == 0 for e in hosts.values())
+blind = all(e['ok'] == 0 for h, e in hosts.items() if h not in REFUSES_CHECKER)
 night = {'date': today, 'hosts': hosts}
 if blind: night['blind'] = True
 log['nights'] = [x for x in log['nights'] if x['date'] != today] + [night]
@@ -72,6 +72,6 @@ for h in set(k for x in seen for k in x['hosts']):
 log.update(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
            streakToAct=STREAK_TO_ACT, streak=streak)
 json.dump(log, open(log_path, 'w'), indent=0, separators=(',', ':'))
-down = sorted(h for h, e in hosts.items() if e['state'] != 'up')
+down = sorted(h for h, e in hosts.items() if e['state'] not in ('up', 'refused'))
 if blind: print(today, 'nothing answered: the checker looks offline, night not counted')
 print(today, len(hosts), 'hosts,', len(jobs), 'pictures tried; not all up:', ', '.join(f"{h} ({hosts[h]['state']}, {streak.get(h, {}).get('nights', 0)} nights)" for h in down) or 'none')

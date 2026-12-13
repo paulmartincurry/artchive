@@ -48,6 +48,7 @@ if again:
 # The nightly host log (health-log branch, written by .github/workflows/nightly-hosts.yml).
 # A whole host goes on DOWN_HOSTS only after STREAK nights down in a row, and comes off after STREAK nights up.
 import re
+byid0 = {w['id']: w for w in W}
 streak_txt = []
 try:
     subprocess.run(['git', '-C', ROOT, 'fetch', '-q', 'origin', 'health-log'], check=True, capture_output=True)
@@ -56,6 +57,13 @@ try:
     down_now = re.search(r"DOWN_HOSTS\s*=\s*\(([^)]*)\)", open(os.path.join(ROOT, 'tools/build_pages.py')).read())
     down_now = set(re.findall(r"'([^']+)'", down_now.group(1))) if down_now else set()
     act = sorted(h for h, e in st.items() if e['state'] == 'down' and e['nights'] >= N and h not in down_now)
+    # This run's own view: if most hosts failed here too, this machine can't see out, so go by the log alone.
+    hb = collections.defaultdict(lambda: [0, 0])
+    for k, v in done.items():
+        u = byid0[k.split('|')[0]].get('imageUrl', '')
+        if k.endswith('|imageUrl') and '//' in u and v != 'skip-commons': hb[u.split('/')[2]][v == 'ok'] += 1
+    blind_here = sum(1 for b in hb.values() if b[1] == 0) > 0.8 * max(1, len(hb))
+    if not blind_here: act = [h for h in act if hb.get(h, [0, 0])[1] == 0]
     wait = sorted(f"{h} ({e['nights']})" for h, e in st.items() if e['state'] == 'down' and e['nights'] < N)
     back = sorted(h for h in down_now if st.get(h, {}).get('state') == 'up' and st[h]['nights'] >= N)
     partial = sorted(h for h, e in st.items() if e['state'] == 'partial')
@@ -63,7 +71,8 @@ try:
                   f"down {N}+ nights, add to DOWN_HOSTS: {act or 'none'}",
                   f"down fewer nights, wait (don't touch their works): {wait or 'none'}",
                   f"on DOWN_HOSTS but up {N}+ nights, take off: {back or 'none'}",
-                  f"partly answering last night: {partial or 'none'}"]
+                  f"partly answering last night: {partial or 'none'}",
+                  "this machine couldn't reach most hosts, so the list above goes by the nightly log alone" if blind_here else "hosts to add were also down in this run"]
 except Exception as e:
     streak_txt = [f"nightly log not read ({e.__class__.__name__}); act on whole hosts only with Paul's yes"]
 
