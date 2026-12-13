@@ -81,6 +81,7 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:16px 0; }
 .row.bar { justify-content:space-between; margin:0 0 14px; }
 .row.send { margin-top:34px; gap:6px; } .row.send .primary { margin-right:8px; }
+[hidden] { display:none !important; }
 .xp { display:flex; gap:10px; align-items:center; flex:1; } .xp[hidden] { display:none; } .xp input { flex:1; color-scheme:dark; }
 .row.tidy { margin:4px 0 0; gap:2px; } .row.tidy button { font-size:.6rem; color:var(--text-faint); }
 button.quiet.on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
@@ -171,10 +172,10 @@ html.locked #gate{display:flex}
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="One theme, ending with a creation">Theme</button></div></div>
+    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
     <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="Add eight works closest to this colour, ones not sent before first">Fill</button></div>
     <div id="kTheme" hidden>
-      <div class="row"><input id="kTopic" placeholder="The theme" aria-label="The theme"></div>
+      <div class="row"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Add eight works, one per maker, ones not sent before first">Fill</button></div>
       <div class="row"><input id="crUrl" style="flex:1;min-width:160px" placeholder="The creation: paste an image link" aria-label="Image link for the creation"><button id="crUp" class="quiet" title="Upload a picture to Buttondown and use it here">Upload</button><input id="crFile" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden></div>
     </div>
     <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
@@ -358,7 +359,10 @@ html.locked #gate{display:flex}
   ['subject', 'intro', 'outro'].forEach(k => { if (state[k] == null) state[k] = ''; });
   // Two letters a week (Paul, 13 Dec 2026): Color of the Week, the whole letter one colour; and a Theme letter that
   // ends with a creation (his for now, readers' later, with credit) and an invitation to send one in. Each keeps its own count.
-  const KINDS = { colour: ['Color of the Week', 'plate'], theme: ['Theme', 'letter'] };
+  // The second letter rotates Theme, Nation, Year (Paul, 13 Dec 2026); all three end with the creation.
+  const KINDS = { colour: ['Color of the Week', 'plate'], theme: ['Theme', 'letter'], nation: ['Nation', 'letter'], year: ['Year', 'letter'] };
+  const OTHERS = ['theme', 'nation', 'year'];
+  const nextOther = () => OTHERS[(OTHERS.indexOf(store.get('officeOtherLast', 'year')) + 1) % OTHERS.length];
   const INVITE = 'Made something with the archive? Reply to this email and send it. The best get shared here, with credit.';
   if (!KINDS[state.kind]) state.kind = 'theme';
   if (!state.cr) state.cr = {};
@@ -402,7 +406,8 @@ html.locked #gate{display:flex}
   // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
   function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
     const log = store.get('officeLog', []).filter(e => !(e.issue === state.issue && e.via === via));
-    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k[state.kind] = Math.max(k[state.kind] || 0, kNo()); store.set('officeKinds', k); }
+    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k[state.kind] = Math.max(k[state.kind] || 0, kNo()); store.set('officeKinds', k);
+      if (OTHERS.includes(state.kind)) store.set('officeOtherLast', state.kind); }
     log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -575,7 +580,8 @@ ${tailBlock()}
   drawLay();
 
   function drawKind() { document.querySelectorAll('[data-kind]').forEach(b => b.classList.toggle('on', b.dataset.kind === state.kind));
-    $('kColour').hidden = state.kind !== 'colour'; $('kTheme').hidden = state.kind !== 'theme';
+    $('kColour').hidden = state.kind !== 'colour'; $('kTheme').hidden = state.kind === 'colour';
+    $('kTopic').placeholder = 'The ' + state.kind; $('kTopic').setAttribute('aria-label', 'The ' + state.kind); $('kFill2').hidden = state.kind === 'theme';
     document.querySelector('[data-look="tint"]').hidden = state.kind !== 'colour';
     const f = document.activeElement;
     if (f !== $('kHex')) $('kHex').value = state.hex || '#b33a2c'; if (f !== $('kName')) $('kName').value = state.cname || '';
@@ -594,6 +600,17 @@ ${tailBlock()}
     const seen = new Set(), got = [];
     for (const w of fresh(ranked)) { if (w.artist && w.artist !== 'Maker unknown' && seen.has(w.artist)) continue; seen.add(w.artist); got.push(w); if (got.length === 8) break; }
     got.forEach(w => state.items.push({ id: w.id, note: false })); show(ranked.slice(0, 40), 'Closest to ' + hx + '. '); draw(); save(); };
+  // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
+  const placeOf = w => norm(w.country || String(w.region || '').split('(')[0]);
+  $('kFill2').onclick = () => { const q = norm(state.theme).trim(); if (!q) { $('fMsg').textContent = 'Name the ' + state.kind + ' first.'; return; }
+    let hits;
+    if (state.kind === 'year') { const m = /^(\d{1,4})\s*(bc|bce)?$/.exec(q.replace(/[^\da-z ]/g, '').trim()); if (!m) { $('fMsg').textContent = 'A year like 1889, or 480 BC.'; return; }
+      const y = m[2] ? -(+m[1]) : +m[1]; hits = W.filter(w => !isLit(w) && w.yearNum === y); }
+    else { const re = new RegExp('(^|[^a-z])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])'); hits = W.filter(w => !isLit(w) && re.test(placeOf(w))); }
+    hits = hits.filter(w => !state.items.some(i => i.id === w.id)).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
+    const seen = new Set(), got = [];
+    for (const w of fresh(hits)) { if (w.artist && w.artist !== 'Maker unknown' && seen.has(w.artist)) continue; seen.add(w.artist); got.push(w); if (got.length === 8) break; }
+    got.forEach(w => state.items.push({ id: w.id, note: false })); show(hits, hits.length + ' found. '); draw(); save(); };
   // The creation's picture: a link, or a file uploaded to Buttondown's image store.
   $('crUp').onclick = () => { if (!key()) { $('xMsg').innerHTML = '<a href="#settings">Add the Buttondown key</a> to upload, or paste a link.'; return; } $('crFile').click(); };
   $('crFile').onchange = () => { const f = $('crFile').files[0]; $('crFile').value = ''; if (!f) return;
@@ -624,7 +641,7 @@ ${tailBlock()}
     if (!state.bdId) return make();
     return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
   }
-  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; freshKind(state.kind === 'colour' ? 'theme' : 'colour'); drawKind(); drawLook();
+  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; freshKind(state.kind === 'colour' ? nextOther() : 'colour'); drawKind(); drawLook();
     state.subject = state.intro = state.outro = ''; state.items = []; drawLay(); save(); document.dispatchEvent(new Event('off:log')); draw(); panel(''); $('xMsg').innerHTML = msg; }
   function panel(which) { $('xPanel').hidden = !which; $('xTestRow').hidden = which !== 'test'; $('xSchedRow').hidden = which !== 'sched';
     document.querySelectorAll('[data-x]').forEach(b => b.classList.toggle('on', b.dataset.x === which)); }
