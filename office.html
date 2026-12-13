@@ -15,76 +15,112 @@
 -->
 <style>
 :root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#75716a;
-  --border:rgba(255,255,255,.09); --border-rule:rgba(255,255,255,.17); --border-active:rgba(255,255,255,.48); --accent:#b33a2c; --track:.16em; }
+  --border:rgba(255,255,255,.09); --border-rule:rgba(255,255,255,.17); --border-active:rgba(255,255,255,.48); --accent:#b33a2c; --track:.16em;
+  --serif:'Cormorant Garamond',Georgia,serif; }
 * { box-sizing:border-box; }
 html,body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,-apple-system,Helvetica,Arial,sans-serif; font-weight:300; }
 a { color:inherit; }
 ::selection { background:var(--accent); color:#f3ece6; }
-.wrap { max-width:1180px; margin:0 auto; padding:28px 28px 80px; }
-header { display:flex; align-items:baseline; justify-content:space-between; gap:20px; padding-bottom:22px; border-bottom:1px solid var(--border); }
-.wm { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.18rem; letter-spacing:.2em; text-decoration:none; }
-.wm small { font-family:Inter,sans-serif; font-size:.66rem; letter-spacing:var(--track); color:var(--text-muted); margin-left:14px; }
-.cap { font-size:.7rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
+.wrap { max-width:1240px; margin:0 auto; padding:34px 48px 120px; }
+@media (max-width:760px) { .wrap { padding:22px 22px 90px; } }
+header { display:flex; align-items:baseline; gap:40px; padding-bottom:26px; border-bottom:1px solid var(--border); }
+.wm { font-family:var(--serif); font-size:1.18rem; letter-spacing:.2em; text-decoration:none; white-space:nowrap; }
+.wm small { font-family:Inter,sans-serif; font-size:.62rem; letter-spacing:var(--track); color:var(--text-faint); margin-left:14px; }
+.cap { font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
 a.cap { text-decoration:none; } a.cap:hover { color:var(--text); }
-h2 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:1.7rem; margin:48px 0 14px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
-.card { border:1px solid var(--border); background:var(--bg-elevated); padding:20px 20px 18px; min-height:150px; display:flex; flex-direction:column; }
-.card h3 { margin:0 0 8px; font-weight:400; font-size:.72rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
-.card .big { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.5rem; margin:2px 0 8px; }
-.card p { margin:0 0 12px; font-size:.86rem; line-height:1.55; color:var(--text-muted); }
-.card .links { margin-top:auto; display:flex; flex-wrap:wrap; gap:14px; }
-button, .btn { background:none; border:1px solid var(--border); color:var(--text); font:inherit; font-size:.68rem; letter-spacing:var(--track); text-transform:uppercase; padding:8px 13px; cursor:pointer; border-radius:0; text-decoration:none; display:inline-block; }
+nav { display:flex; gap:28px; margin-left:auto; }
+nav a { font-size:.68rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; }
+nav a:hover { color:var(--text); } nav a.on { color:var(--text); border-bottom-color:var(--accent); }
+header .out { color:var(--text-faint); }
+@media (max-width:860px) { header { flex-wrap:wrap; gap:14px; } header .out { margin-left:auto; } nav { order:3; width:100%; margin:4px 0 0; gap:20px; overflow-x:auto; } }
+@media (max-width:480px) { .wm small { display:none; } nav { gap:16px; } nav a { font-size:.62rem; letter-spacing:.12em; } }
+h2 { font-family:var(--serif); font-weight:400; font-size:1.6rem; margin:80px 0 10px; }
+.sec { padding-top:64px; } .sec[hidden], .pk[hidden] { display:none; }
+
+/* Today */
+.clock { display:flex; align-items:flex-end; gap:36px; flex-wrap:wrap; margin:0 0 72px; }
+.clock .t { font-family:var(--serif); font-weight:300; font-size:clamp(4rem,10vw,7.5rem); line-height:.8; font-variant-numeric:lining-nums tabular-nums; }
+.clock .d { font-family:var(--serif); font-size:1.5rem; line-height:1.2; }
+.clock .note { margin-top:6px; }
+.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 48px; }
+.stats.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+@media (max-width:980px) { .stats, .stats.three { grid-template-columns:repeat(2,minmax(0,1fr)); gap:48px 40px; } }
+@media (max-width:540px) { .stats, .stats.three { grid-template-columns:1fr; gap:40px; } }
+.stat { border-top:1px solid var(--border-rule); padding-top:18px; display:flex; flex-direction:column; min-width:0; }
+.stat .big { font-family:var(--serif); font-size:2.9rem; line-height:1; margin:22px 0 12px; font-variant-numeric:lining-nums; }
+.stat > .cap + p { margin-top:12px; } .stat p { margin:0 0 6px; font-size:.84rem; line-height:1.55; color:var(--text-muted); } .stat p:empty { display:none; }
+.stat p a { color:var(--text); text-decoration:none; border-bottom:1px solid var(--border-rule); } .stat p a:hover { border-bottom-color:var(--text-muted); }
+.stat .links { margin-top:auto; padding-top:18px; display:flex; flex-wrap:wrap; gap:8px 18px; }
+.stat input { margin:10px 0 0; }
+#vSpark svg { display:block; width:100%; height:38px; margin:0 0 10px; }
+.tops { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:96px; font-size:.86rem; color:var(--text-muted); } .tops:empty { display:none; }
+@media (max-width:640px) { .tops { grid-template-columns:1fr; } }
+.tops ol { margin:16px 0 0; padding:0; list-style:none; counter-reset:t; }
+.tops li { counter-increment:t; display:flex; gap:14px; align-items:baseline; padding:10px 0; border-top:1px solid var(--border); line-height:1.4; }
+.tops li:before { content:counter(t); font-family:var(--serif); color:var(--text-faint); width:1em; }
+.tops li a { color:var(--text); text-decoration:none; flex:1; } .tops li a:hover { text-decoration:underline; text-underline-offset:3px; }
+.tops li .w { flex:1; color:var(--text); } .tops li span { color:var(--text-faint); font-variant-numeric:tabular-nums; }
+.tops li.none:before { content:''; width:0; }
+
+/* controls */
+button, .btn { background:none; border:1px solid var(--border-rule); color:var(--text); font:inherit; font-size:.64rem; letter-spacing:var(--track); text-transform:uppercase; padding:9px 14px; cursor:pointer; border-radius:0; text-decoration:none; display:inline-block; white-space:nowrap; }
 button:hover, .btn:hover { border-color:var(--text-muted); }
 button.on { border-color:var(--accent); color:var(--text); }
+button.primary { background:var(--text); color:var(--bg); border-color:var(--text); font-weight:400; }
+button.primary:hover { background:#fff; }
+button.quiet { border-color:transparent; color:var(--text-muted); padding-left:8px; padding-right:8px; }
+button.quiet:hover { color:var(--text); border-color:transparent; }
 button:disabled { opacity:.4; cursor:default; }
+.seg { display:inline-flex; } .seg button { border-color:transparent; color:var(--text-faint); padding:7px 10px; }
+.seg button:hover { color:var(--text); border-color:transparent; } .seg button.on { color:var(--text); border-color:transparent; box-shadow:inset 0 -1px 0 var(--accent); }
 input, textarea { background:none; border:0; border-bottom:1px solid var(--border-rule); color:var(--text); font:inherit; font-size:.95rem; padding:7px 0; width:100%; outline:none; border-radius:0; }
 input:focus, textarea:focus { border-bottom-color:var(--border-active); }
+input::placeholder { color:var(--text-faint); }
+input.find { font-family:var(--serif); font-size:1.5rem; padding:6px 0 10px; }
 textarea { resize:vertical; min-height:70px; line-height:1.55; }
-label.f { display:block; margin:14px 0 4px; }
-.builder { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:30px; align-items:start; }
-@media (max-width:900px) { .builder { grid-template-columns:1fr; } }
-.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:12px 0; }
-.results { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:10px; margin-top:12px; max-height:430px; overflow:auto; }
-.res { border:1px solid var(--border); cursor:pointer; background:#151413; font-size:.72rem; line-height:1.35; color:var(--text-muted); }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:16px 0; }
+.row.bar { justify-content:space-between; margin:0 0 14px; }
+.row.send { margin-top:34px; gap:6px; } .row.send .primary { margin-right:8px; }
+.colpick { display:inline-flex; align-items:center; gap:2px; margin-left:auto; }
+.swatch { width:26px; height:26px; padding:0; border:1px solid var(--border); background:none; cursor:pointer; }
+.msg { font-size:.8rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
+.note { font-size:.8rem; line-height:1.6; color:var(--text-faint); max-width:720px; }
+
+/* builders */
+.builder { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:64px; align-items:start; }
+@media (max-width:980px) { .builder { grid-template-columns:1fr; gap:48px; } }
+.results { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:12px; margin-top:14px; max-height:440px; overflow:auto; }
+.results:empty { display:none; }
+.res { position:relative; border:1px solid var(--border); cursor:pointer; background:#151413; font-size:.72rem; line-height:1.35; color:var(--text-muted); }
 .res:hover { border-color:var(--text-muted); }
 .res img { width:100%; aspect-ratio:4/5; object-fit:cover; display:block; background:#151413; }
-.res .q { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; color:var(--text); font-size:.95rem; padding:10px 9px 0; aspect-ratio:4/5; overflow:hidden; }
-.res .t { padding:6px 8px 8px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-.items { margin-top:10px; }
-.item { display:flex; gap:12px; align-items:center; border-top:1px solid var(--border); padding:10px 0; font-size:.84rem; }
-.item img { width:46px; height:46px; object-fit:cover; flex:0 0 auto; }
-.item .qq { width:46px; height:46px; flex:0 0 auto; display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:1.6rem; color:var(--text-muted); border:1px solid var(--border); }
-.item .tx { flex:1; min-width:0; } .item .tx div { color:var(--text-muted); font-size:.76rem; margin-top:2px; }
-.item button { padding:5px 8px; }
-.item label { font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); display:flex; gap:5px; align-items:center; white-space:nowrap; }
-.item input[type=checkbox] { width:auto; }
-iframe { width:100%; height:880px; border:1px solid var(--border); border-top:0; background:#0b0b0c; display:block; }
-.inbox { display:flex; gap:14px; align-items:baseline; border:1px solid var(--border); padding:12px 14px; font-size:.95rem; }
-#pSubject { flex:1; outline:none; min-height:1.2em; } #pSubject:empty:before { content:attr(data-ph); color:var(--text-faint); font-style:italic; }
-.msg { font-size:.82rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
-.note { font-size:.82rem; line-height:1.6; color:var(--text-faint); max-width:720px; }
-.swatch { width:30px; height:30px; padding:0; border:1px solid var(--border); background:none; }
-nav { display:flex; gap:22px; margin-left:auto; }
-nav a { font-size:.7rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); text-decoration:none; padding-bottom:3px; border-bottom:1px solid transparent; }
-nav a:hover { color:var(--text); } nav a.on { color:var(--text); border-bottom-color:var(--accent); }
-.hclock { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.05rem; color:var(--text-muted); min-width:4.5em; text-align:right; font-variant-numeric:tabular-nums; }
-@media (max-width:760px) { header { flex-wrap:wrap; } nav { order:3; width:100%; margin:6px 0 0; overflow-x:auto; } .hclock { margin-left:auto; } }
-.sec { padding-top:34px; } .sec[hidden], .pk[hidden] { display:none; }
-.clock { margin:6px 0 30px; } .clock .t { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:clamp(3.4rem,9vw,6.4rem); line-height:1; font-variant-numeric:tabular-nums; }
-.clock .t small { font-size:.36em; color:var(--text-faint); margin-left:.25em; } .clock .cap { margin-top:12px; } .clock .note { margin-top:6px; }
-.card.wide { grid-column:span 2; } @media (max-width:620px) { .card.wide { grid-column:auto; } }
-#vSpark svg { display:block; width:100%; height:44px; margin:0 0 12px; }
-.tops { display:grid; grid-template-columns:1fr 1fr; gap:18px; font-size:.8rem; color:var(--text-muted); margin-bottom:12px; } .tops:empty { display:none; }
-.tops ol { margin:6px 0 0; padding-left:18px; } .tops li { margin:3px 0; line-height:1.4; } .tops li span { color:var(--text-faint); }
-.res { position:relative; } .res.used { opacity:.55; } .res .u, .item .u { font-size:.6rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--accent); }
+.res .q { font-family:var(--serif); font-style:italic; color:var(--text); font-size:.95rem; padding:10px 9px 0; aspect-ratio:4/5; overflow:hidden; }
+.res .t { padding:6px 8px 0; margin-bottom:8px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.res.used { opacity:.55; } .res .u, .item .u { font-size:.58rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--accent); }
 .res .u { position:absolute; top:5px; left:5px; background:rgba(11,11,12,.85); padding:2px 5px; }
 .tiles .res.sel { border-color:var(--accent); outline:1px solid var(--accent); }
+.items { margin-top:26px; } .items:empty { display:none; }
+.item { display:flex; gap:14px; align-items:center; border-top:1px solid var(--border); padding:12px 0; font-size:.86rem; }
+.item:last-child { border-bottom:1px solid var(--border); }
+.item img { width:44px; height:44px; object-fit:cover; flex:0 0 auto; }
+.item .qq { width:44px; height:44px; flex:0 0 auto; display:flex; align-items:center; justify-content:center; font-family:var(--serif); font-size:1.6rem; color:var(--text-muted); border:1px solid var(--border); }
+.item .tx { flex:1; min-width:0; } .item .tx div { color:var(--text-muted); font-size:.76rem; margin-top:3px; }
+.item button { border-color:transparent; color:var(--text-faint); padding:5px 6px; font-size:.8rem; letter-spacing:0; }
+.item button:hover { color:var(--text); border-color:transparent; }
+.item label { font-size:.62rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); display:flex; gap:6px; align-items:center; white-space:nowrap; margin-right:6px; cursor:pointer; }
+.item input[type=checkbox] { width:auto; accent-color:var(--accent); }
+iframe { width:100%; height:880px; border:1px solid var(--border); border-top:0; background:#0b0b0c; display:block; }
+.inbox { border:1px solid var(--border); padding:14px 18px; font-size:.95rem; }
+#pSubject { display:block; outline:none; min-height:1.2em; } #pSubject:empty:before { content:attr(data-ph); color:var(--text-faint); }
+.tabs { display:flex; gap:28px; margin:0 0 40px; }
+.tabs button { border:0; border-bottom:1px solid transparent; padding:0 0 4px; color:var(--text-muted); }
+.tabs button:hover { color:var(--text); } .tabs button.on { color:var(--text); border-bottom-color:var(--accent); }
 .stage { width:100%; max-height:76vh; object-fit:contain; display:block; border:1px solid var(--border); background:#151413; }
 .stage.pick { cursor:crosshair; }
-.tabs { margin:0 0 20px; }
-.tbl { width:100%; border-collapse:collapse; font-size:.84rem; margin-top:16px; } .tbl td, .tbl th { text-align:left; padding:9px 10px 9px 0; border-top:1px solid var(--border); vertical-align:top; }
-.tbl th { font-weight:400; font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
+.tbl { width:100%; border-collapse:collapse; font-size:.84rem; margin-top:20px; } .tbl td, .tbl th { text-align:left; padding:11px 12px 11px 0; border-top:1px solid var(--border); vertical-align:top; }
+.tbl th { font-weight:400; font-size:.62rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
 .tbl .ok { color:#8fae86; } .tbl .bad { color:#d0705f; } .tbl .wait { color:var(--text-faint); } .tbl td.n { color:var(--text-muted); font-variant-numeric:tabular-nums; }
+.tbl a { text-decoration:none; } .tbl a:hover { text-decoration:underline; text-underline-offset:3px; }
 .past { font-size:.84rem; }
 html.locked .wrap{display:none}
 #gate{display:none;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:14px}
@@ -113,43 +149,42 @@ html.locked #gate{display:flex}
 <header>
   <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
   <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#settings">Settings</a></nav>
-  <span class="hclock" id="hClock"></span>
-  <a class="cap" href="index.html">Back to the wall</a>
+  <a class="cap out" href="index.html">The wall</a>
 </header>
 
 <section class="sec" id="s-today">
-  <div class="clock"><div class="t" id="clkT"></div><div class="cap" id="clkD"></div><div class="note" id="clkN"></div></div>
-  <div class="grid">
-    <div class="card wide" id="cVisitors"><h3>Visitors · last 7 days</h3><div class="big" id="vBig">Not set up</div><div id="vSpark"></div><p id="vText">GoatCounter counts visits without cookies.</p><div class="tops" id="vTop"></div><div class="links" id="vLinks"></div></div>
-    <div class="card" id="cLetters"><h3>Letters</h3><div class="big" id="lBig">Not set up</div><p id="lText">Buttondown holds the list, the signups and the sending.</p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
-    <div class="card"><h3>The site</h3><div class="big" id="sBig">…</div><p id="sText">The repository, Google's view of the pages, and where the site is hosted.</p>
+  <div class="clock"><div class="t" id="clkT"></div><div class="when"><div class="d" id="clkD"></div><div class="note" id="clkN"></div></div></div>
+  <div class="stats">
+    <div class="stat" id="cVisitors"><span class="cap">Visitors · 7 days</span><div class="big" id="vBig">–</div><div id="vSpark"></div><p id="vText"></p><div class="links" id="vLinks"></div></div>
+    <div class="stat" id="cLetters"><a class="cap" href="#letters">Letters</a><div class="big" id="lBig">–</div><p id="lText"></p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
+    <div class="stat"><span class="cap">The site</span><div class="big" id="sBig">…</div><p id="sWords"></p><p id="sText"></p>
       <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
-    <div class="card"><h3>Health</h3><div class="big" id="hBig">Not checked yet</div><p id="hText">Whether every image host, the pages and the services answer.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
+    <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
   </div>
+  <div class="tops" id="vTop"></div>
 </section>
 
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <label class="f cap" for="nFind">Add from the archive</label>
-    <input id="nFind" placeholder="A title, a maker, a word, or a work's link">
+    <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
     <div class="row">
-      <button id="aPic">A picture, at random</button><button id="aLine">A line, at random</button>
-      <input id="aHex" type="color" class="swatch" value="#b33a2c" aria-label="Pick a colour"><button id="aCol">Works in this colour</button>
+      <button id="aPic" class="quiet">Random picture</button><button id="aLine" class="quiet">Random line</button>
+      <span class="colpick"><input id="aHex" type="color" class="swatch" value="#b33a2c" aria-label="Pick a colour"><button id="aCol" class="quiet" title="Works closest to this colour">By colour</button></span>
     </div>
     <div class="msg" id="fMsg">Loading the archive…</div>
     <div class="results" id="results"></div>
     <div class="items" id="items"></div>
-    <div class="row" style="margin-top:22px">
-      <button id="xDraft">Send to Buttondown as a draft</button><button id="xCopy">Copy the email</button><button id="xDl">Download .html</button><button id="xClear">Start over</button>
+    <div class="row send">
+      <button id="xDraft" class="primary" title="It lands in Buttondown unsent. Check it there, send yourself a test, then send.">Draft in Buttondown</button>
+      <button id="xCopy" class="quiet" title="Copy the email to paste into Buttondown">Copy</button><button id="xDl" class="quiet" title="Download the email as .html">Download</button><button id="xClear" class="quiet">Start over</button>
     </div>
     <div class="msg" id="xMsg"></div>
-    <p class="note">Write the subject, the opening and the closing straight into the preview. The draft lands in Buttondown unsent: look at it there, send yourself a test, then send. A work marked Used has gone out before.</p>
   </div>
-  <div><div class="row" style="margin:0 0 10px;justify-content:space-between"><div class="cap">Preview · click any words to change them</div><div class="row" style="margin:0;gap:6px"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
-    <div class="row" style="margin:0 0 6px;gap:6px"><span class="cap" style="margin-right:4px">Layout</span><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
-    <div class="msg" id="layMsg" style="margin:0 0 12px"></div>
-    <div class="inbox"><span class="cap">Subject</span><span id="pSubject" contenteditable="true" data-ph="Click to write a subject"></span></div>
+  <div>
+    <div class="row bar"><div class="seg"><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
+      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
+    <div class="inbox"><span id="pSubject" contenteditable="true" data-ph="Subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
 <h2>Past letters</h2>
@@ -157,21 +192,21 @@ html.locked #gate{display:flex}
 </section>
 
 <section class="sec" id="s-posts" hidden>
-<div class="row tabs"><button data-pk="colour">Colour of the Week</button><button data-pk="look">Look closer</button></div>
+<div class="tabs"><button data-pk="colour">Colour of the Week</button><button data-pk="look">Look closer</button></div>
 <div class="pk" id="pk-colour">
   <div class="builder">
     <div>
-      <div class="row"><input id="cwHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="cwHexT" style="width:110px" aria-label="Hex code"><input id="cwName" style="flex:1;min-width:160px" placeholder="Its name (Madder red, Prussian blue)"></div>
-      <label class="f cap" for="cwCap">Caption on the card</label><input id="cwCap" placeholder="A line, if you want one">
-      <div class="row"><button id="cwFind">Find works in this colour</button><button id="cwAuto">Pick nine again</button></div>
-      <div class="msg" id="cwMsg">Pick a colour. The archive is searched across every colour in each picture.</div>
+      <div class="row"><input id="cwHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="cwHexT" style="width:96px" aria-label="Hex code"><input id="cwName" style="flex:1;min-width:160px" placeholder="Its name" aria-label="The colour's name"></div>
+      <div class="row"><input id="cwCap" placeholder="A caption, if you want one" aria-label="Caption"></div>
+      <div class="row"><button id="cwFind" class="primary">Find works</button><button id="cwAuto" class="quiet">Pick nine again</button></div>
+      <div class="msg" id="cwMsg"></div>
       <div class="results tiles" id="cwTiles"></div>
     </div>
     <div>
-      <div class="row" style="margin:0 0 8px;gap:6px"><span class="cap">Format</span><button data-cf="story">Story 9:16</button><button data-cf="post">Post 4:5</button><button data-cf="pin">Pin 2:3</button></div>
-      <div class="row" style="margin:0 0 12px;gap:6px"><span class="cap">Look</span><button data-cl="dark">Dark</button><button data-cl="paper">Paper</button></div>
+      <div class="row bar"><div class="seg"><button data-cf="story" title="9:16">Story</button><button data-cf="post" title="4:5">Post</button><button data-cf="pin" title="2:3">Pin</button></div>
+        <div class="seg"><button data-cl="dark">Dark</button><button data-cl="paper">Paper</button></div></div>
       <canvas id="cwCanvas" class="stage"></canvas>
-      <div class="row"><button id="cwDl">Download collage</button><button id="cwZip">Download carousel (.zip)</button><button id="cwLink">Copy the colour link</button></div>
+      <div class="row send"><button id="cwDl" class="primary">Download</button><button id="cwZip" class="quiet" title="Each picture as a slide, plus the collage">Carousel .zip</button><button id="cwLink" class="quiet" title="Opens the wall on this colour">Copy link</button></div>
       <div class="msg" id="cwOut"></div>
     </div>
   </div>
@@ -179,12 +214,12 @@ html.locked #gate{display:flex}
 <div class="pk" id="pk-look" hidden>
   <div class="builder">
     <div>
-      <label class="f cap" for="lcFind">Find a detailed work</label><input id="lcFind" placeholder="Bosch, Bruegel, Taima Mandala, a title">
+      <input id="lcFind" class="find" placeholder="Find a work full of detail: Bosch, Bruegel" aria-label="Find a work">
       <div class="results" id="lcRes"></div>
-      <div class="row"><span class="cap">Crop shape</span><button data-lr="0.8">4:5</button><button data-lr="0.5625">9:16</button><button data-lr="1">1:1</button></div>
-      <div class="msg" id="lcMsg">Pick a work, then drag boxes on it. Each box becomes a slide.</div>
+      <div class="row"><div class="seg"><button data-lr="0.8">4:5</button><button data-lr="0.5625">9:16</button><button data-lr="1">1:1</button></div></div>
+      <div class="msg" id="lcMsg">Pick a work, then drag boxes on it.</div>
       <div class="items" id="lcBoxes"></div>
-      <div class="row"><button id="lcZip">Download the slides (.zip)</button><button id="lcClear">Clear the boxes</button></div>
+      <div class="row send"><button id="lcZip" class="primary">Download slides</button><button id="lcClear" class="quiet">Clear</button></div>
       <div class="msg" id="lcOut"></div>
     </div>
     <div><canvas id="lcStage" class="stage pick"></canvas></div>
@@ -193,18 +228,18 @@ html.locked #gate{display:flex}
 </section>
 
 <section class="sec" id="s-health" hidden>
-  <div class="row"><button id="hRun">Check now</button><span class="msg" id="hMsg" style="margin:0"></span></div>
+  <div class="row"><button id="hRun" class="primary">Check now</button><span class="msg" id="hMsg" style="margin:0"></span></div>
   <table class="tbl" id="hTable"></table>
-  <p class="note">This page checks from your browser, so it sees what a visitor sees. The weekly sweep runs every Sunday at 11:37 pm Chicago time, checks every file, and sends you a short report.</p>
+  <p class="note">Checked from this browser, as a visitor sees it. The full sweep runs Sundays at 11:37 pm Chicago time.</p>
 </section>
 
 <section class="sec" id="s-settings" hidden>
-<div class="grid">
-  <div class="card"><h3>Your own visits</h3><p>Leave this browser's visits out of the count.</p><div class="row"><button id="noCount">Count my visits: on</button></div></div>
-  <div class="card"><h3>Buttondown</h3><p>The API key lets drafts go straight to Buttondown and shows the list here. It stays in this browser.</p>
-    <input id="bdKey" type="password" autocomplete="off" aria-label="Buttondown API key"><div class="row"><button id="bdSave">Keep here</button><button id="bdForget">Forget</button></div><div class="msg" id="kMsg"></div></div>
-  <div class="card"><h3>GoatCounter</h3><p>A token with "read statistics" shows visits, top works and searches on Today. GoatCounter: Settings, then API. It stays in this browser.</p>
-    <input id="gcKey" type="password" autocomplete="off" aria-label="GoatCounter API token"><div class="row"><button id="gcSave">Keep here</button><button id="gcForget">Forget</button></div><div class="msg" id="gMsg"></div></div>
+<div class="stats three">
+  <div class="stat"><span class="cap">Your visits</span><p>Leave this browser out of the count.</p><div class="row"><button id="noCount">Count my visits: on</button></div></div>
+  <div class="stat"><span class="cap">Buttondown key</span><p>Sends drafts and shows the list. Kept in this browser.</p>
+    <input id="bdKey" type="password" autocomplete="off" aria-label="Buttondown API key"><div class="row"><button id="bdSave">Keep</button><button id="bdForget" class="quiet">Forget</button></div><div class="msg" id="kMsg"></div></div>
+  <div class="stat"><span class="cap">GoatCounter token</span><p>Needs Read statistics. Kept in this browser.</p>
+    <input id="gcKey" type="password" autocomplete="off" aria-label="GoatCounter API token"><div class="row"><button id="gcSave">Keep</button><button id="gcForget" class="quiet">Forget</button></div><div class="msg" id="gMsg"></div></div>
 </div>
 </section>
 </div>
@@ -228,21 +263,18 @@ html.locked #gate{display:flex}
 
   // ---- launchpad ----
   if (C.goatcounter) {
-    $('vBig').textContent = C.goatcounter + '.goatcounter.com';
-    $('vText').textContent = 'Add a GoatCounter token in Settings to see the numbers here.';
-    $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'Open the dashboard');
+    $('vText').innerHTML = '<a href="#settings">Add the token</a> to see the numbers.';
+    $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'GoatCounter');
   } else $('vLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#1-visitors-goatcounter', 'How to set it up');
   const key = () => store.get('officeBdKey', '');
   function letters() {
     if (!C.buttondown) { $('lLinks').innerHTML = link('https://github.com/paulmartincurry/artchive/blob/main/BACK-OFFICE.md#2-letters-buttondown', 'How to set it up'); return; }
-    $('lBig').textContent = 'buttondown.com/' + C.buttondown;
-    $('lText').textContent = 'Signups from the welcome card land in your Buttondown list.';
-    $('lLinks').innerHTML = link('https://buttondown.com/subscribers', 'Subscribers') + link('https://buttondown.com/emails', 'Emails') + link('https://buttondown.com/' + C.buttondown, 'Public page');
-    if (!key()) return;
+    $('lLinks').innerHTML = '<a class="cap" href="#letters">Write</a>' + link('https://buttondown.com/subscribers', 'Buttondown');
+    if (!key()) { $('lText').innerHTML = '<a href="#settings">Add the key</a> to see the list.'; return; }
     fetch('https://api.buttondown.com/v1/subscribers?page_size=1', { headers: { Authorization: 'Token ' + key() } })
       .then(r => r.ok ? r.json() : Promise.reject(r.status))
-      .then(j => { if (typeof j.count === 'number') $('lBig').textContent = j.count.toLocaleString() + (j.count === 1 ? ' subscriber' : ' subscribers'); })
-      .catch(() => {});
+      .then(j => { if (typeof j.count === 'number') { $('lBig').textContent = j.count.toLocaleString(); $('lText').textContent = j.count === 1 ? 'subscriber' : 'subscribers'; } })
+      .catch(e => { $('lText').textContent = 'Buttondown did not answer' + (e === 401 ? ': check the key in Settings.' : '.'); });
   }
   letters();
   const noCount = () => { try { return localStorage.getItem('artchiveNoCount') === '1'; } catch (e) { return false; } };
@@ -263,7 +295,7 @@ html.locked #gate{display:flex}
   const s = document.createElement('script'); s.src = 'data/site.js?o' + v;
   s.onload = () => { W = (window.SEED_WORKS || []).filter(w => !w._broken); W.forEach(w => byId[w.id] = w);
     const A = window.SEED_WORKS || [], art = A.filter(w => !/^LIT-/.test(w.id)).length;
-    $('sBig').textContent = art.toLocaleString() + ' art · ' + (A.length - art).toLocaleString() + ' words';
+    $('sBig').textContent = art.toLocaleString(); $('sWords').textContent = 'works of art, and ' + (A.length - art).toLocaleString() + ' pieces of writing.';
     $('fMsg').textContent = ''; draw(); document.dispatchEvent(new Event('off:works')); };
   s.onerror = () => { $('fMsg').textContent = 'The archive did not load. Reload the page.'; };
   document.head.appendChild(s);
@@ -281,7 +313,7 @@ html.locked #gate{display:flex}
   function show(list, why) { lastList = list; lastWhy = why;
     $('results').innerHTML = list.slice(0, 40).map(w => `<div class="res${used(w.id) ? ' used' : ''}" data-id="${w.id}" title="Add">${isLit(w)
       ? `<div class="q">${esc(String(w.hook || '').slice(0, 140))}</div>` : `<img loading="lazy" src="${esc(img(w))}" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div>${usedTag(w.id)}</div>`).join('');
-    $('fMsg').textContent = list.length ? (why || '') + 'Click one to add it.' : 'Nothing found.';
+    $('fMsg').textContent = list.length ? (why || '').trim() : 'Nothing found.';
   }
   const fresh = a => { const f = a.filter(w => !used(w.id)); return f.length ? f : a; };
   $('results').onclick = e => { const r = e.target.closest('.res'); if (r) add(r.dataset.id); };
@@ -484,24 +516,24 @@ ${close}
     if (state.layout === 'single' || state.layout === 'plate') { const f = state.items.find(it => byId[it.id] && !isLit(byId[it.id])); if (f && det(byId[f.id]).note && f.note === false && !f.noteSet) f.note = true; }
     drawLay(); draw(); save(); });
   function drawLay() { document.querySelectorAll('[data-lay]').forEach(b => b.classList.toggle('on', b.dataset.lay === state.layout));
-    $('layMsg').textContent = LAYS[state.layout][1] + ' Next letter: ' + LAYS[nextLay(state.layout)][0] + '.'; }
+    document.querySelectorAll('[data-lay]').forEach(b => { b.title = LAYS[b.dataset.lay][1]; }); }
   drawLay();
 
   $('xCopy').onclick = () => { const h = emailHtml();
-    const ok = () => $('xMsg').textContent = 'Copied. In Buttondown, paste it into a new email.';
+    const ok = () => $('xMsg').textContent = 'Copied. Paste it into a new Buttondown email.';
     try { navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([h], { type: 'text/plain' }) })]).then(ok, () => navigator.clipboard.writeText(h).then(ok)); }
     catch (e) { navigator.clipboard.writeText(h).then(ok); } };
   $('xDl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fullDoc()], { type: 'text/html' }));
     a.download = (state.subject || 'artchive-letter').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '.html'; a.click(); };
   $('xDraft').onclick = () => {
-    if (!key()) { $('xMsg').textContent = 'Put your Buttondown API key in Settings first.'; return; }
+    if (!key()) { $('xMsg').textContent = 'Add the Buttondown key in Settings first.'; return; }
     if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return; }
     $('xMsg').textContent = 'Sending the draft…';
     fetch('https://api.buttondown.com/v1/emails', { method: 'POST', headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' },
       body: JSON.stringify({ subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), status: 'draft' }) })
       .then(r => r.json().then(j => [r.ok, j], () => [r.ok, {}]))
       .then(([ok, j]) => { if (ok) markSent('draft'); $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
-      .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy the email instead.'; });
+      .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy instead.'; });
   };
   render();
 

@@ -17,14 +17,13 @@
     const p = {}; CHI.formatToParts(now).forEach(x => p[x.type] = x.value);
     const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), mins = (+p.hour) * 60 + (+p.minute), at = 23 * 60 + 37;
     let d = (7 - wd) % 7; if (d === 0 && mins >= at) d = 7;
-    if (d === 0) return mins >= at - 60 ? 'The weekly sweep runs within the hour (11:37 pm Chicago).' : 'The weekly sweep runs tonight at 11:37 pm Chicago time.';
-    return 'The weekly sweep runs on Sunday, ' + (d === 1 ? 'tomorrow' : 'in ' + d + ' days') + ', at 11:37 pm Chicago time.';
+    if (d === 0) return mins >= at - 60 ? 'The weekly sweep runs within the hour.' : 'The weekly sweep runs tonight, 11:37 pm Chicago time.';
+    return 'The weekly sweep runs ' + (d === 1 ? 'tomorrow' : 'Sunday') + ', 11:37 pm Chicago time.';
   }
   function tick() {
     const n = new Date();
-    $('hClock').textContent = pad(n.getHours()) + ':' + pad(n.getMinutes());
-    $('clkT').innerHTML = pad(n.getHours()) + ':' + pad(n.getMinutes()) + '<small>' + pad(n.getSeconds()) + '</small>';
-    $('clkD').textContent = n.toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    const t = pad(n.getHours()) + ':' + pad(n.getMinutes()); if ($('clkT').textContent !== t) $('clkT').textContent = t;
+    $('clkD').textContent = n.toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long' });
     if (n.getSeconds() === 0 || !$('clkN').textContent) $('clkN').textContent = untilSweep(n);
   }
   tick(); setInterval(tick, 1000);
@@ -32,8 +31,10 @@
   // ---------- visitors (GoatCounter) ----------
   const gc = () => { try { const v = localStorage.getItem('officeGcKey'); if (!v) return ''; try { return JSON.parse(v); } catch (e) { return v; } } catch (e) { return ''; } };
   const gcBase = () => 'https://' + C.goatcounter + '.goatcounter.com/api/v0/';
-  const gcGet = (path, tok) => fetch(gcBase() + path, { headers: { Authorization: 'Bearer ' + (tok || gc()), 'Content-Type': 'application/json' } })
-    .then(r => r.ok ? r.json() : Promise.reject(r.status));
+  // GoatCounter allows a few calls a second; a 429 waits and tries again instead of showing as a failure.
+  const gcGet = (path, tok, tries = 3) => fetch(gcBase() + path, { headers: { Authorization: 'Bearer ' + (tok || gc()) } })
+    .then(r => r.ok ? r.json() : r.status === 429 && tries > 1 ? new Promise(ok => setTimeout(ok, 1500)).then(() => gcGet(path, tok, tries - 1)) : Promise.reject(r.status),
+          e => tries > 1 ? new Promise(ok => setTimeout(ok, 1500)).then(() => gcGet(path, tok, tries - 1)) : Promise.reject('no answer'));
   function spark(vals) {
     if (!vals.length) return ''; const mx = Math.max(1, ...vals), w = 300, h = 44, st = w / Math.max(1, vals.length - 1);
     const pts = vals.map((v, i) => (i * st).toFixed(1) + ',' + (h - 4 - (v / mx) * (h - 10)).toFixed(1)).join(' ');
@@ -45,35 +46,37 @@
     return null;
   }
   let slugs = null; const slugIndex = () => { if (!slugs && O.D) { slugs = {}; for (const k in O.D) if (O.D[k].slug) slugs[O.D[k].slug] = k; } return slugs || {}; };
+  let vBusy = null;
   function visitors(force) {
-    if (!C.goatcounter || !gc()) {
-      if (C.goatcounter) $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'Open the dashboard') + ' <a class="cap" href="#settings">Add the token</a>';
-      return;
-    }
+    if (!C.goatcounter || !gc()) return;
+    if (vBusy) return vBusy;
     const cached = (() => { try { const c = JSON.parse(sessionStorage.getItem('officeGcCache') || 'null'); return c && Date.now() - c.at < 600000 ? c : null; } catch (e) { return null; } })();
     const done = c => drawVisitors(c);
     if (cached && !force) return done(cached);
     const end = new Date(), s7 = new Date(Date.now() - 6 * 864e5), s30 = new Date(Date.now() - 29 * 864e5);
-    $('vText').textContent = 'Fetching the numbers…';
-    Promise.all([gcGet('stats/total?start=' + day(s7) + '&end=' + day(end)), gcGet('stats/hits?start=' + day(s30) + '&end=' + day(end) + '&limit=100')])
+    $('vText').textContent = '…';
+    vBusy = Promise.all([gcGet('stats/total?start=' + day(s7) + '&end=' + day(end)), gcGet('stats/hits?start=' + day(s30) + '&end=' + day(end) + '&limit=100')])
       .then(([t, h]) => { const c = { at: Date.now(), total: t.total, days: (t.stats || []).map(x => x.daily || 0), hits: (h.hits || []).map(x => ({ p: x.path, t: x.title, n: x.count, e: x.event })) };
         try { sessionStorage.setItem('officeGcCache', JSON.stringify(c)); } catch (e) {} done(c); })
-      .catch(e => { $('vText').textContent = 'GoatCounter did not answer' + (e === 401 || e === 403 ? ': the token was refused. Make a new one in Settings.' : '.'); });
+      .catch(e => { $('vText').innerHTML = e === 401 || e === 403 ? 'GoatCounter refused the token. <a href="#settings">Make a new one</a>.' : 'GoatCounter did not answer (' + esc(e) + '). <a href="#" class="vRe">Try again</a>'; })
+      .then(() => { vBusy = null; });
+    return vBusy;
   }
   function drawVisitors(c) {
     const today = c.days.length ? c.days[c.days.length - 1] : 0;
-    $('vBig').textContent = (c.total || 0).toLocaleString() + (c.total === 1 ? ' visit' : ' visits');
+    $('vBig').textContent = (c.total || 0).toLocaleString();
     $('vSpark').innerHTML = spark(c.days);
-    $('vText').textContent = today.toLocaleString() + ' today. Checked ' + ago(c.at) + '.';
+    $('vText').textContent = (c.total === 1 ? 'visit' : 'visits') + ', ' + today.toLocaleString() + ' today.';
     const works = [], searches = [];
     c.hits.forEach(h => { if (h.e && /^search\//.test(h.p)) searches.push(h); else { const w = workFromPath(h.p); if (w) works.push([w, h.n]); } });
     const merged = {}; works.forEach(([w, n]) => { merged[w.id] = merged[w.id] ? [w, merged[w.id][1] + n] : [w, n]; });
     const tw = Object.values(merged).sort((a, b) => b[1] - a[1]).slice(0, 5), ts = searches.sort((a, b) => b.n - a.n).slice(0, 5);
-    $('vTop').innerHTML = `<div><span class="cap">Most opened · 30 days</span><ol>${tw.length ? tw.map(([w, n]) => `<li><a href="${esc(O.page(w))}" target="_blank" rel="noopener">${esc(w.title)}</a> <span>${n}</span></li>`).join('') : '<li><span>None yet</span></li>'}</ol></div>
-      <div><span class="cap">Most searched · 30 days</span><ol>${ts.length ? ts.map(h => `<li>${esc(h.p.slice(7))} <span>${h.n}</span></li>`).join('') : '<li><span>None yet</span></li>'}</ol></div>`;
-    $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'Open the dashboard') + ' <a class="cap" href="#" id="vRe">Refresh</a>';
-    $('vRe').onclick = e => { e.preventDefault(); visitors(true); };
+    const none = '<li class="none"><span>Nothing yet</span></li>';
+    $('vTop').innerHTML = `<div><span class="cap">Most opened · 30 days</span><ol>${tw.length ? tw.map(([w, n]) => `<li><a href="${esc(O.page(w))}" target="_blank" rel="noopener">${esc(w.title)}</a><span>${n}</span></li>`).join('') : none}</ol></div>
+      <div><span class="cap">Most searched · 30 days</span><ol>${ts.length ? ts.map(h => `<li><span class="w">${esc(h.p.slice(7))}</span><span>${h.n}</span></li>`).join('') : none}</ol></div>`;
+    $('vLinks').innerHTML = link('https://' + C.goatcounter + '.goatcounter.com', 'GoatCounter') + '<a class="cap vRe" href="#" title="Checked ' + esc(ago(c.at)) + '">Refresh</a>';
   }
+  document.addEventListener('click', e => { const a = e.target.closest('.vRe'); if (a) { e.preventDefault(); visitors(true); } });
   document.addEventListener('off:detail', () => { slugs = null; try { const c = JSON.parse(sessionStorage.getItem('officeGcCache') || 'null'); if (c) drawVisitors(c); } catch (e) {} });
   document.addEventListener('off:works', () => visitors());
   visitors();
@@ -90,8 +93,8 @@
     const log = store.get('officeLog', []), st = O.state, L = O.LAYS;
     const sent = log.filter(e => e.via === 'draft'), last = sent[sent.length - 1];
     const now = L[st.layout] ? L[st.layout][0] + ' No. ' + st.issue : '';
-    $('lLast').innerHTML = (last ? 'Last sent: <b>' + esc(last.subject || ('No. ' + last.issue)) + '</b>, ' + esc(new Date(last.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short' })) + '. ' : 'Nothing sent from here yet. ')
-      + (now ? 'On the desk: ' + esc(now) + '.' : '');
+    $('lLast').innerHTML = (now ? '<a href="#letters">' + esc(now) + '</a> on the desk.' : '')
+      + (last ? ' Last sent ' + esc(new Date(last.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short' })) + '.' : '');
   }
   function pastLetters() {
     const log = store.get('officeLog', []).slice().reverse();
@@ -126,7 +129,7 @@
   // ---------- the site card ----------
   fetch('https://api.github.com/repos/paulmartincurry/artchive/commits?per_page=1').then(r => r.ok ? r.json() : Promise.reject())
     .then(a => { const c = a[0]; if (!c) return; const msg = String(c.commit.message).split('\n')[0];
-      $('sText').innerHTML = 'Last change ' + esc(ago(new Date(c.commit.committer.date).getTime())) + ': ' + esc(msg.length > 90 ? msg.slice(0, 88) + '…' : msg) + '.'; })
+      $('sText').innerHTML = '<a href="' + esc(c.html_url) + '" target="_blank" rel="noopener" title="' + esc(msg) + '">Updated ' + esc(ago(new Date(c.commit.committer.date).getTime())) + '</a>.'; })
     .catch(() => {});
 
   // ---------- a store-only zip writer ----------
@@ -190,7 +193,7 @@
       let best = 9; p.slice(0, 5).forEach((h, i) => { const d = dist(h) + 0.012 * i; if (d < best) best = d; });
       return [best - 0.03 * ((w.taste || 0) / 100), w]; }).filter(Boolean).sort((a, b) => a[0] - b[0]);
     cw.list = sc.slice(0, 60).map(x => x[1]); autoPick();
-    $('cwMsg').textContent = cw.list.length ? 'The 60 closest. Nine are picked, one per maker; click a picture to add or drop it.' : 'Nothing close. Try another colour.';
+    $('cwMsg').textContent = cw.list.length ? 'The 60 closest, nine picked. Click to add or drop.' : 'Nothing close. Try another colour.';
   }
   function autoPick(shuffle) { const seen = new Set(), out = [], src = shuffle ? cw.list.slice().sort(() => Math.random() - 0.5) : cw.list;
     src.forEach(w => { const m = (w.artist || '').toLowerCase(); if (out.length < 9 && !seen.has(m)) { seen.add(m); out.push(w.id); } });
@@ -286,8 +289,8 @@
     $('lcMsg').textContent = 'Loading the largest file…';
     let im = await loadImg(bigSrc(w), 25000).catch(() => null); if (!im) im = await loadImg(O.img(w), 20000).catch(() => null);
     if (lc.w !== w) return;
-    if (!im) { $('lcMsg').textContent = 'This holder won\'t let the browser use the file, so it can\'t be cut here. Try another work.'; drawStage(); return; }
-    lc.im = im; $('lcMsg').textContent = im.naturalWidth + ' × ' + im.naturalHeight + ' px. Drag boxes on the picture; each becomes a slide.'; drawStage(); };
+    if (!im) { $('lcMsg').textContent = 'This holder blocks the file here. Try another work.'; drawStage(); return; }
+    lc.im = im; $('lcMsg').textContent = im.naturalWidth + ' × ' + im.naturalHeight + ' px. Drag boxes; each one is a slide.'; drawStage(); };
   document.querySelectorAll('[data-lr]').forEach(b => b.onclick = () => { lc.ratio = +b.dataset.lr; store.set('officeLcRatio', lc.ratio); onBtns('data-lr', String(lc.ratio)); drawStage(); });
   onBtns('data-lr', String(lc.ratio));
   function drawStage() { const cv = $('lcStage'), ctx = cv.getContext('2d');
@@ -347,8 +350,9 @@
   function drawHealth(h) {
     if (!h) return; const bad = h.rows.filter(r => r.ok === false), hosts = h.rows.filter(r => r.host);
     const badHosts = hosts.filter(r => r.ok === false);
-    $('hBig').textContent = bad.length ? bad.length + (bad.length === 1 ? ' thing needs a look' : ' things need a look') : 'All well';
-    $('hText').textContent = hosts.length + ' image hosts, ' + (hosts.length - badHosts.length) + ' answering. Checked ' + ago(h.at) + '.';
+    $('hBig').textContent = bad.length ? bad.length + ' down' : 'All well';
+    $('hText').textContent = (bad.length ? bad.slice(0, 3).map(r => r.name.replace(/^www\./, '')).join(', ') + (bad.length > 3 ? ' and ' + (bad.length - 3) + ' more' : '') + '. '
+      : (hosts.length - badHosts.length) + ' of ' + hosts.length + ' image hosts answering. ') + 'Checked ' + ago(h.at) + '.';
     $('hTable').innerHTML = '<tr><th>What</th><th></th><th>Works</th><th>Notes</th></tr>' + h.rows.map(r =>
       `<tr><td>${esc(r.name)}</td><td class="${r.ok == null ? 'wait' : r.ok ? 'ok' : 'bad'}">${r.ok == null ? '…' : r.ok ? 'OK' : 'Down'}</td><td class="n">${r.n != null ? r.n.toLocaleString() : ''}</td><td class="n">${esc(r.note || '')}</td></tr>`).join('');
     $('hMsg').textContent = 'Checked ' + ago(h.at) + '.';
