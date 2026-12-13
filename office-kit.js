@@ -91,7 +91,7 @@
   let bdEmails = null;
   function lettersCard() {
     const log = store.get('officeLog', []), st = O.state, L = O.LAYS;
-    const sent = log.filter(e => e.via === 'draft'), last = sent[sent.length - 1];
+    const sent = log.filter(e => e.via === 'sent' || e.via === 'scheduled'), last = sent[sent.length - 1];
     const now = L[st.layout] ? L[st.layout][0] + ' No. ' + st.issue : '';
     $('lLast').innerHTML = (now ? '<a href="#letters">' + esc(now) + '</a> on the desk.' : '')
       + (last ? ' Last sent ' + esc(new Date(last.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short' })) + '.' : '');
@@ -104,13 +104,13 @@
         return `<tr><td>${e.absolute_url && st !== 'draft' ? `<a href="${esc(e.absolute_url)}" target="_blank" rel="noopener">${esc(e.subject || '(no subject)')}</a>` : esc(e.subject || '(no subject)')}</td><td class="n">${esc(st)}</td><td class="n">${d ? esc(new Date(d).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' })) : ''}</td></tr>`; }).join('') + '</table>';
     } else if (log.length) {
       $('past').innerHTML = '<table class="tbl"><tr><th>Issue</th><th>How</th><th>Date</th><th>Works</th></tr>' + log.slice(0, 20).map(e =>
-        `<tr><td>${esc(e.subject || ('No. ' + e.issue))}</td><td class="n">${e.via === 'draft' ? 'Sent as a draft' : 'Cleared'}</td><td class="n">${esc(new Date(e.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' }))}</td><td class="n">${(e.ids || []).length}</td></tr>`).join('') + '</table>';
+        `<tr><td>${esc(e.subject || ('No. ' + e.issue))}</td><td class="n">${({ draft: 'Drafted', sent: 'Sent', scheduled: 'Scheduled' })[e.via] || 'Cleared'}</td><td class="n">${esc(new Date(e.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' }))}</td><td class="n">${(e.ids || []).length}</td></tr>`).join('') + '</table>';
     }
   }
   function buildUsed() {
     const U = {}, st = O.state;
-    store.get('officeLog', []).forEach(e => { if (e.via !== 'draft' || e.issue === st.issue) return; (e.ids || []).forEach(id => { if (!U[id]) U[id] = 'No. ' + e.issue; }); });
-    (bdEmails || []).forEach(e => { const b = String(e.body || ''), tag = String(e.subject || 'a letter').slice(0, 28);
+    store.get('officeLog', []).forEach(e => { if ((e.via !== 'sent' && e.via !== 'scheduled') || e.issue === st.issue) return; (e.ids || []).forEach(id => { if (!U[id]) U[id] = 'No. ' + e.issue; }); });
+    (bdEmails || []).forEach(e => { if (e.status === 'draft') return; const b = String(e.body || ''), tag = String(e.subject || 'a letter').slice(0, 28);
       let m; const r1 = /#w\/((?:VAULT|LIT)-\d+)/g; while ((m = r1.exec(b))) if (!U[m[1]]) U[m[1]] = tag;
       const r2 = /w\/([a-z0-9-]+)\.html/g; const sx = slugIndex(); while ((m = r2.exec(b))) { const id = sx[m[1]]; if (id && !U[id]) U[id] = tag; } });
     window.OFF_USED = U; O.reshow();

@@ -81,6 +81,10 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:16px 0; }
 .row.bar { justify-content:space-between; margin:0 0 14px; }
 .row.send { margin-top:34px; gap:6px; } .row.send .primary { margin-right:8px; }
+.xp { display:flex; gap:10px; align-items:center; flex:1; } .xp[hidden] { display:none; } .xp input { flex:1; color-scheme:dark; }
+.row.tidy { margin:4px 0 0; gap:2px; } .row.tidy button { font-size:.6rem; color:var(--text-faint); }
+button.quiet.on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
+.msg a { color:var(--text); }
 .colpick { display:inline-flex; align-items:center; gap:2px; margin-left:auto; }
 .swatch { width:26px; height:26px; padding:0; border:1px solid var(--border); background:none; cursor:pointer; }
 .msg { font-size:.8rem; color:var(--text-muted); min-height:1.2em; margin-top:8px; }
@@ -176,9 +180,14 @@ html.locked #gate{display:flex}
     <div class="results" id="results"></div>
     <div class="items" id="items"></div>
     <div class="row send">
-      <button id="xDraft" class="primary" title="It lands in Buttondown unsent. Check it there, send yourself a test, then send.">Draft in Buttondown</button>
-      <button id="xCopy" class="quiet" title="Copy the email to paste into Buttondown">Copy</button><button id="xDl" class="quiet" title="Download the email as .html">Download</button><button id="xClear" class="quiet">Start over</button>
+      <button id="xDraft" class="primary" title="Save it to Buttondown as a draft, unsent. Clicking again updates the same draft.">Save draft</button>
+      <button id="xTest" class="quiet" data-x="test" title="Send it to your own address only">Test</button><button id="xSched" class="quiet" data-x="sched">Schedule</button><button id="xSend" class="quiet" title="Sends to the whole list, after a second click">Send now</button>
     </div>
+    <div class="row" id="xPanel" hidden>
+      <span id="xTestRow" class="xp" hidden><input id="xTestTo" type="email" placeholder="Your address" aria-label="Test address"><button id="xTestGo">Send test</button></span>
+      <span id="xSchedRow" class="xp" hidden><input id="xWhen" type="datetime-local" aria-label="When to send"><button id="xSchedGo">Schedule it</button></span>
+    </div>
+    <div class="row tidy"><button id="xCopy" class="quiet" title="Copy the email to paste anywhere">Copy</button><button id="xDl" class="quiet" title="Download the email as .html">Download</button><button id="xClear" class="quiet">Start over</button></div>
     <div class="msg" id="xMsg"></div>
   </div>
   <div>
@@ -355,7 +364,7 @@ html.locked #gate{display:flex}
     if (a === 'note') L[i].note = b.checked; else if (a === 'x') L.splice(i, 1);
     else { const j = a === 'up' ? i - 1 : i + 1; if (j >= 0 && j < L.length) [L[i], L[j]] = [L[j], L[i]]; }
     draw(); save(); };
-  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent('cleared'); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; draw(); save(); };
+  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent('cleared'); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; delete state.bdId; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; draw(); save(); };
   let armed = 0; function confirmClear() { if (Date.now() - armed < 3000) return true; armed = Date.now(); $('xMsg').textContent = 'Click Start over again to clear the draft.'; return false; }
 
   // ---- the email: tables and inline styles, so mail apps keep the look ----
@@ -525,16 +534,55 @@ ${close}
     catch (e) { navigator.clipboard.writeText(h).then(ok); } };
   $('xDl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fullDoc()], { type: 'text/html' }));
     a.download = (state.subject || 'artchive-letter').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '.html'; a.click(); };
-  $('xDraft').onclick = () => {
-    if (!key()) { $('xMsg').textContent = 'Add the Buttondown key in Settings first.'; return; }
-    if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return; }
-    $('xMsg').textContent = 'Sending the draft…';
-    fetch('https://api.buttondown.com/v1/emails', { method: 'POST', headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' },
-      body: JSON.stringify({ subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), status: 'draft' }) })
-      .then(r => r.json().then(j => [r.ok, j], () => [r.ok, {}]))
-      .then(([ok, j]) => { if (ok) markSent('draft'); $('xMsg').innerHTML = ok ? 'In Buttondown as a draft. ' + link('https://buttondown.com/emails', 'Open it') : 'Buttondown said no: ' + esc(JSON.stringify(j.detail || j).slice(0, 200)); })
-      .catch(() => { $('xMsg').textContent = 'Buttondown did not answer. Use Copy instead.'; });
-  };
+  // ---- Buttondown: one email per letter (state.bdId), updated in place; test, schedule or send it from here ----
+  const BD = 'https://api.buttondown.com/v1/emails';
+  const bdCall = (url, method, body) => fetch(url, { method, headers: { Authorization: 'Token ' + key(), 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
+    .then(r => r.text().then(t => { let j = {}; try { j = t ? JSON.parse(t) : {}; } catch (e) {} return r.ok ? j : Promise.reject(j.detail || j.message || ('answered ' + r.status)); }),
+          () => Promise.reject('did not answer'));
+  const why = e => typeof e === 'string' ? e : JSON.stringify(e).slice(0, 200);
+  const ready = () => { if (!key()) { $('xMsg').innerHTML = '<a href="#settings">Add the Buttondown key</a> first.'; return false; }
+    if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return false; } return true; };
+  // Create the draft, or bring the existing one up to date. Never sends.
+  function pushDraft() {
+    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml() };
+    const make = () => bdCall(BD, 'POST', Object.assign({ status: 'draft' }, body)).then(j => { state.bdId = j.id; store.set('officeDraft', state); return j; });
+    if (!state.bdId) return make();
+    return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
+  }
+  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; state.layout = nextLay(state.layout);
+    state.subject = state.intro = state.outro = ''; state.items = []; drawLay(); save(); document.dispatchEvent(new Event('off:log')); draw(); panel(''); $('xMsg').innerHTML = msg; }
+  function panel(which) { $('xPanel').hidden = !which; $('xTestRow').hidden = which !== 'test'; $('xSchedRow').hidden = which !== 'sched';
+    document.querySelectorAll('[data-x]').forEach(b => b.classList.toggle('on', b.dataset.x === which)); }
+  $('xDraft').onclick = () => { if (!ready()) return; $('xMsg').textContent = 'Saving the draft…';
+    pushDraft().then(() => { $('xMsg').innerHTML = 'Saved in Buttondown as a draft. ' + link('https://buttondown.com/emails/' + state.bdId, 'Open it'); }, e => { $('xMsg').textContent = 'Buttondown said no: ' + why(e); }); };
+  // Test: to one address only (kept in this browser), never the list.
+  $('xTest').onclick = () => { if (!ready()) return; panel($('xTestRow').hidden ? 'test' : '');
+    if (!$('xTestTo').value) $('xTestTo').value = store.get('officeTestTo', ''); if (!$('xTestRow').hidden) $('xTestTo').focus(); };
+  $('xTestGo').onclick = () => { const to = $('xTestTo').value.trim(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) { $('xMsg').textContent = 'That address does not look right.'; return; }
+    store.set('officeTestTo', to); $('xMsg').textContent = 'Sending a test to ' + to + '…';
+    pushDraft().then(() => bdCall(BD + '/' + state.bdId + '/send-draft', 'POST', { recipients: [to] }))
+      .then(() => { $('xMsg').textContent = 'Test sent to ' + to + '. Only you got it.'; }, e => { $('xMsg').textContent = 'The test did not go: ' + why(e); }); };
+  // Schedule: a date and time in this browser's time zone.
+  const localIso = d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+  $('xSched').onclick = () => { if (!ready()) return; panel($('xSchedRow').hidden ? 'sched' : '');
+    if (!$('xWhen').value) { const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(9, 0, 0, 0); $('xWhen').value = localIso(d); } $('xWhen').min = localIso(new Date()); };
+  $('xSchedGo').onclick = () => { const when = new Date($('xWhen').value); if (!$('xWhen').value || isNaN(when) || when < Date.now() + 60000) { $('xMsg').textContent = 'Pick a time in the future.'; return; }
+    const label = when.toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    $('xMsg').textContent = 'Scheduling…';
+    pushDraft().then(() => bdCall(BD + '/' + state.bdId, 'PATCH', { status: 'scheduled', publish_date: when.toISOString() }))
+      .then(() => wentOut('scheduled', 'Scheduled for ' + esc(label) + '. ' + link('https://buttondown.com/emails', 'See it in Buttondown') + ' (you can unschedule it there).'),
+            e => { $('xMsg').textContent = 'Not scheduled: ' + why(e); }); };
+  // Send now: two clicks, the second within five seconds, and it says how many people it reaches.
+  let sendArmed = 0;
+  $('xSend').onclick = () => { if (!ready()) return;
+    if (Date.now() - sendArmed > 5000) { sendArmed = Date.now(); panel('');
+      $('xMsg').textContent = 'This goes to everyone on the list. Click Send now again to send.';
+      fetch('https://api.buttondown.com/v1/subscribers?page_size=1', { headers: { Authorization: 'Token ' + key() } }).then(r => r.json()).then(j => {
+        if (typeof j.count === 'number' && Date.now() - sendArmed < 5000) $('xMsg').textContent = 'This goes to ' + j.count.toLocaleString() + (j.count === 1 ? ' subscriber' : ' subscribers') + '. Click Send now again to send.'; }).catch(() => {});
+      return; }
+    sendArmed = 0; $('xMsg').textContent = 'Sending…';
+    pushDraft().then(() => bdCall(BD + '/' + state.bdId, 'PATCH', { status: 'about_to_send' }))
+      .then(() => wentOut('sent', 'Sent. ' + link('https://buttondown.com/emails', 'Watch it go out in Buttondown') + '.'), e => { $('xMsg').textContent = 'Not sent: ' + why(e); }); };
   render();
 
   // ---- for office-kit.js ----
