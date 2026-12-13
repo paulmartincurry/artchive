@@ -103,6 +103,7 @@ button.quiet.on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
 .res .t { padding:6px 8px 0; margin-bottom:8px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
 .res.used { opacity:.55; } .res .u, .item .u { font-size:.58rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--accent); }
 .res .u { position:absolute; top:5px; left:5px; background:rgba(11,11,12,.85); padding:2px 5px; }
+.res.in { border-color:var(--accent); outline:1px solid var(--accent); opacity:1; }
 .tiles .res.sel { border-color:var(--accent); outline:1px solid var(--accent); }
 .items { margin-top:26px; } .items:empty { display:none; }
 .item { display:flex; gap:14px; align-items:center; border-top:1px solid var(--border); padding:12px 0; font-size:.86rem; }
@@ -173,9 +174,9 @@ html.locked #gate{display:flex}
 <div class="builder">
   <div>
     <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
-    <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="Add eight works closest to this colour, ones not sent before first">Fill</button></div>
+    <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="The works closest to this colour, unsent first">Find</button></div>
     <div id="kTheme" hidden>
-      <div class="row"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Add eight works, one per maker, ones not sent before first">Fill</button></div>
+      <div class="row"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
       <div class="row"><input id="crUrl" style="flex:1;min-width:160px" placeholder="The creation: paste an image link" aria-label="Image link for the creation"><button id="crUp" class="quiet" title="Upload a picture to Buttondown and use it here">Upload</button><input id="crFile" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden></div>
     </div>
     <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
@@ -332,12 +333,13 @@ html.locked #gate{display:flex}
   const usedTag = id => used(id) ? `<div class="u">Used · ${esc(used(id))}</div>` : '';
   let lastList = null, lastWhy = '';
   function show(list, why) { lastList = list; lastWhy = why;
-    $('results').innerHTML = list.slice(0, 40).map(w => `<div class="res${used(w.id) ? ' used' : ''}" data-id="${w.id}" title="Add">${isLit(w)
+    $('results').innerHTML = list.slice(0, 60).map(w => `<div class="res${used(w.id) ? ' used' : ''}${state.items.some(i => i.id === w.id) ? ' in' : ''}" data-id="${w.id}" title="Add or take out">${isLit(w)
       ? `<div class="q">${esc(String(w.hook || '').slice(0, 140))}</div>` : `<img loading="lazy" src="${esc(img(w))}" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div>${usedTag(w.id)}</div>`).join('');
     $('fMsg').textContent = list.length ? (why || '').trim() : 'Nothing found.';
   }
   const fresh = a => { const f = a.filter(w => !used(w.id)); return f.length ? f : a; };
-  $('results').onclick = e => { const r = e.target.closest('.res'); if (r) add(r.dataset.id); };
+  $('results').onclick = e => { const r = e.target.closest('.res'); if (!r) return; const i = state.items.findIndex(x => x.id === r.dataset.id);
+    if (i < 0) add(r.dataset.id); else { state.items.splice(i, 1); draw(); save(); } };
   let tq = 0;
   $('nFind').oninput = () => { clearTimeout(tq); tq = setTimeout(find, 250); };
   function find() {
@@ -379,6 +381,7 @@ html.locked #gate{display:flex}
   function save() { store.set('officeDraft', state); render(); }
   function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
   function draw() {
+    document.querySelectorAll('#results .res').forEach(r => r.classList.toggle('in', state.items.some(i => i.id === r.dataset.id)));
     $('items').innerHTML = state.items.map((it, i) => { const w = byId[it.id]; if (!w) return '';
       return `<div class="item" data-i="${i}">${isLit(w) ? '<span class="qq">“</span>' : `<img src="${esc(img(w))}" alt="">`}
         <div class="tx">${esc(w.title)}<div>${esc(w.artist)}${w.dateLabel ? ' · ' + esc(w.dateLabel) : ''}</div>${usedTag(w.id)}</div>
@@ -586,7 +589,7 @@ ${tailBlock()}
 
   function drawKind() { document.querySelectorAll('[data-kind]').forEach(b => b.classList.toggle('on', b.dataset.kind === state.kind));
     $('kColour').hidden = state.kind !== 'colour'; $('kTheme').hidden = state.kind === 'colour';
-    $('kTopic').placeholder = 'The ' + state.kind; $('kTopic').setAttribute('aria-label', 'The ' + state.kind); $('kFill2').hidden = state.kind === 'theme';
+    $('kTopic').placeholder = 'The ' + state.kind; $('kTopic').setAttribute('aria-label', 'The ' + state.kind); 
     document.querySelector('[data-look="tint"]').hidden = state.kind !== 'colour';
     const f = document.activeElement;
     if (f !== $('kHex')) $('kHex').value = state.hex || '#b33a2c'; if (f !== $('kName')) $('kName').value = state.cname || '';
@@ -598,24 +601,42 @@ ${tailBlock()}
   $('kName').oninput = () => { state.cname = $('kName').value.trim(); autoSubject(); save(); };
   $('kTopic').oninput = () => { state.theme = $('kTopic').value.trim(); autoSubject(); save(); };
   $('crUrl').oninput = () => { const u = $('crUrl').value.trim(); if (u) state.cr.img = u; else delete state.cr.img; save(); };
-  // Fill: eight works closest to the colour, one per maker, works not sent before first.
+  // Find: the 60 works closest to the colour, unsent first.
   $('kFill').onclick = () => { const hx = state.hex || '#b33a2c', c = rgb(hx);
     const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
-    const ranked = W.filter(w => !isLit(w) && (w.palette || [])[0] && !state.items.some(i => i.id === w.id)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 160).map(x => x[1]);
-    const seen = new Set(), got = [];
-    for (const w of fresh(ranked)) { if (w.artist && w.artist !== 'Maker unknown' && seen.has(w.artist)) continue; seen.add(w.artist); got.push(w); if (got.length === 8) break; }
-    got.forEach(w => state.items.push({ id: w.id, note: false })); show(ranked.slice(0, 40), 'Closest to ' + hx + '. '); draw(); save(); };
+    const ranked = W.filter(w => !isLit(w) && (w.palette || [])[0] && !state.items.some(i => i.id === w.id)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 60).map(x => x[1]);
+    fillWith(ranked, 'Closest to ' + hx + '. '); };
   // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
   const placeOf = w => norm(w.country || String(w.region || '').split('(')[0]);
+  // Theme: the site's own search (meaning and all, so "grief" works), run in a hidden copy of the wall; its order is kept.
+  let siteSeq = 0;
+  function siteSearch(q) {
+    const seq = ++siteSeq; let f = $('siteFrame'); if (f) f.remove();
+    f = document.createElement('iframe'); f.id = 'siteFrame'; f.hidden = true; f.setAttribute('aria-hidden', 'true');
+    f.src = 'index.html?q=' + encodeURIComponent(q); document.body.appendChild(f);
+    return new Promise((ok, no) => { const t0 = Date.now(); let last = '', since = Date.now();
+      const tick = () => { if (seq !== siteSeq) return no('stopped');
+        let ids = null; try { const w = f.contentWindow, b = w.document.querySelector('header .header-search-box');
+          if (w.__pvRestReady && w.pvList && !(b && b.classList.contains('pv-thinking'))) ids = w.pvList().map(x => x.id); } catch (e) {}
+        const k = ids ? ids.slice(0, 40).join() : ''; if (k !== last) { last = k; since = Date.now(); }
+        if (ids && ids.length && Date.now() - since > 2500) { f.remove(); return ok(ids); }
+        if (Date.now() - t0 > 60000) { f.remove(); return ids && ids.length ? ok(ids) : no('the search did not finish'); }
+        setTimeout(tick, 400); };
+      tick(); });
+  }
+  // Find pulls up candidates, unsent first; Paul picks what goes in (click a tile to add it, again to take it out).
+  function fillWith(hits, why) { show(hits.filter(w => !used(w.id)).concat(hits.filter(w => used(w.id))), why + 'Pick what goes in.'); }
   $('kFill2').onclick = () => { const q = norm(state.theme).trim(); if (!q) { $('fMsg').textContent = 'Name the ' + state.kind + ' first.'; return; }
+    if (state.kind === 'theme') { $('fMsg').textContent = 'Searching the site for ' + state.theme + '…';
+      siteSearch(state.theme).then(ids => fillWith(ids.map(id => byId[id]).filter(w => w && !state.items.some(i => i.id === w.id)), 'The site’s search for ' + state.theme + '. '),
+        e => { if (e !== 'stopped') $('fMsg').textContent = 'The search did not work (' + e + '). Try again.'; });
+      return; }
     let hits;
     if (state.kind === 'year') { const m = /^(\d{1,4})\s*(bc|bce)?$/.exec(q.replace(/[^\da-z ]/g, '').trim()); if (!m) { $('fMsg').textContent = 'A year like 1889, or 480 BC.'; return; }
       const y = m[2] ? -(+m[1]) : +m[1]; hits = W.filter(w => !isLit(w) && w.yearNum === y); }
     else { const re = new RegExp('(^|[^a-z])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])'); hits = W.filter(w => !isLit(w) && re.test(placeOf(w))); }
     hits = hits.filter(w => !state.items.some(i => i.id === w.id)).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
-    const seen = new Set(), got = [];
-    for (const w of fresh(hits)) { if (w.artist && w.artist !== 'Maker unknown' && seen.has(w.artist)) continue; seen.add(w.artist); got.push(w); if (got.length === 8) break; }
-    got.forEach(w => state.items.push({ id: w.id, note: false })); show(hits, hits.length + ' found. '); draw(); save(); };
+    fillWith(hits, hits.length + ' found. '); };
   // The creation's picture: a link, or a file uploaded to Buttondown's image store.
   $('crUp').onclick = () => { if (!key()) { $('xMsg').innerHTML = '<a href="#settings">Add the Buttondown key</a> to upload, or paste a link.'; return; } $('crFile').click(); };
   $('crFile').onchange = () => { const f = $('crFile').files[0]; $('crFile').value = ''; if (!f) return;

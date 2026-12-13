@@ -10,7 +10,7 @@ window.ARTCHIVE = {
 
 (function () {
   var c = window.ARTCHIVE;
-  var off = false; try { off = localStorage.getItem('artchiveNoCount') === '1'; } catch (e) {}
+  var off = false; try { off = localStorage.getItem('artchiveNoCount') === '1' || window.top !== window; } catch (e) { off = true; }   // framed (the back office's search): never counted
   if (!c.goatcounter || off || !/paulmartincurry\.com$/.test(location.hostname)) return;
   var s = document.createElement('script');
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
