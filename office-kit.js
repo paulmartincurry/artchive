@@ -92,7 +92,7 @@
   function lettersCard() {
     const log = store.get('officeLog', []), st = O.state, L = O.LAYS;
     const sent = log.filter(e => e.via === 'sent' || e.via === 'scheduled'), last = sent[sent.length - 1];
-    const now = L[st.layout] ? L[st.layout][0] + ' No. ' + st.issue : '';
+    const now = O.issueName ? O.issueName() : (L[st.layout] ? L[st.layout][0] + ' No. ' + st.issue : '');
     $('lLast').innerHTML = (now ? '<a href="#letters">' + esc(now) + '</a> on the desk.' : '')
       + (last ? ' Last sent ' + esc(new Date(last.date).toLocaleDateString('en-US', { day: 'numeric', month: 'short' })) + '.' : '');
   }
