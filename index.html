@@ -2593,6 +2593,12 @@
     .pv-map-name em { font-style: normal; font-family: inherit; font-size: 0.72rem; margin-left: 6px; opacity: .6; }
     .pv-map-name.is-hot { color: var(--text); }
     .pv-map-name.is-on { color: var(--text); box-shadow: inset 0 -1px 0 var(--accent); }
+    .pv-ctys { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border, rgba(127,127,127,.2)); max-height: 34vh; overflow-y: auto; }
+    .pv-cty + .pv-cty { margin-top: 10px; }
+    .pv-cty h4 { margin: 0 0 2px; font: 500 0.66rem/1.4 Inter, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted); }
+    .pv-cty-list { display: flex; flex-wrap: wrap; gap: 0 16px; }
+    .pv-cty-list .pv-map-name { font-size: 0.95rem; }
+    .pv-cty-hint { margin: 10px 0 0; font-size: 0.8rem; color: var(--text-muted); opacity: .7; }
     .pv-map-wait { height: 300px; }
     /* the dissolve between walls; the page stays live under it so a drag is never interrupted */
     ::view-transition { pointer-events: none; }
@@ -3489,7 +3495,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=a9e8bad328"></script>
+  <script src="data/wall.js?v=a05d0d6650"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -7089,7 +7095,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     function getWorkSearchIndex(w) {
       if (w._searchIdx) return w._searchIdx;
       const high = normalizeSearchStr(`${w.title || ''} ${w.artist || ''} ${w.emotionShort || ''} ${w.subjectShort || ''} ${w.aliases || ''} ${w.movements || ''}`);   // movements: hidden movement and school tags (6 Dec 2026)
-      const mid = normalizeSearchStr(`${w.region || ''} ${w.macroRegion || ''} ${w.medium || ''} ${w.macroMedium || ''} ${w.colorFamily || ''} ${w.graphicForm || ''} ${w.dateLabel || ''}`);
+      const mid = normalizeSearchStr(`${w.region || ''} ${w.country || ''} ${w.macroRegion || ''} ${w.medium || ''} ${w.macroMedium || ''} ${w.colorFamily || ''} ${w.graphicForm || ''} ${w.dateLabel || ''}`);
       const low = normalizeSearchStr(`${w.craftSpec || ''} ${w.note || ''} ${w.hook || ''} ${w.excerpt || ''} ${w.fullText || ''} ${w.olderText || ''} ${w.translator || ''} ${w.olderTranslator || ''} ${w.searchTags || ''} ${w.museum || ''} ${w.themes || ''}`);
       const vocab = Array.from(new Set(`${high} ${mid}`.split(' ').filter(t => t.length >= 4)));
       const yNum = typeof w.yearNum === 'number' ? w.yearNum : parseYearNumJs(null, w.dateLabel);
@@ -7889,6 +7895,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // Era is a span you draw on a timeline; Region is a map (22 Nov 2026). Both keep their own state below.
     { id: 'era', label: 'Era', opts: [] },
     { id: 'region', label: 'Region', field: 'place', opts: PLACES.map(r => [r, r]) },
+    // Countries live inside the Region panel, never on the row (13 Dec 2026): field `country`, from tools/countries.py.
+    { id: 'country', label: 'Country', field: 'country', opts: [] },
     { id: 'medium', label: 'Medium', field: 'medGroup', only: 'art', opts: MEDGROUPS.map(m => [m, m]) },
     { id: 'theme', label: 'Theme', field: 'shelf', only: 'writing', opts: ['Love', 'God', 'Earth', 'Death', 'War', 'Art'].map(m => [m, m]) },
     { id: 'form', label: 'Form', get: formOf, only: 'writing', opts: ['Poem', 'Prose', 'Letter', 'Speech', 'Slogan & chant', 'Headline', 'Play', 'Scripture & prayer', 'Aphorism & philosophy', 'Diary & notebook', 'Manifesto'].map(m => [m, m]) },
@@ -7921,6 +7929,24 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
 
   const sel = {}; FACETS.forEach(f => sel[f.id] = new Set());
+  // ---- countries: each region lists the countries of the works on it (a country can sit under two, as Hawaiʻi does) ----
+  let ctyOf = null, ctyN = -1;
+  function regionCountries() {
+    if (ctyOf && ctyN === WORKS.length) return ctyOf;
+    ctyOf = {}; ctyN = WORKS.length;
+    WORKS.forEach(w => { if (w.place && w.country) (ctyOf[w.place] = ctyOf[w.place] || new Set()).add(w.country); });
+    return ctyOf;
+  }
+  // A region with a country picked inside it narrows to those countries; other picked regions stay whole.
+  function placePass(w) {
+    const rs = sel.region, cs = sel.country;
+    if (!rs.size && !cs.size) return true;
+    if (cs.has(w.country)) return true;
+    if (!rs.has(w.place)) return false;
+    const inR = regionCountries()[w.place];
+    for (const c of cs) if (inR && inR.has(c)) return false;
+    return true;
+  }
   // ---- colour: names by measured strength, or one exact shade (21 Nov 2026) ----
   const CNAMES = ['Red', 'Orange', 'Gold', 'Green', 'Blue', 'Brown', 'Black', 'Grey', 'Cream'];
   const CFLOOR = 6;                                  // a named colour must carry at least this much of the picture (0-100)
@@ -8196,6 +8222,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (show === 'writing' && !isLit(w)) return false;
     for (const f of FACETS) {
       const s = sel[f.id];
+      if (f.id === 'region' || f.id === 'country') continue;   // placePass below
       if (f.id === skip || !s.size || (inRoom && f.only === 'art')) continue;
       if (f.only === 'writing' && !isLit(w)) return false;
       let v = f.get ? f.get(w) : w[f.field];
@@ -8203,6 +8230,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (f.id === 'medium' && isLit(w)) return false;   // a medium choice means art
       if (!s.has(v)) return false;
     }
+    if (skip !== 'region' && !placePass(w)) return false;
     if (span && skip !== 'era') { const y = w.yearNum; if (typeof y !== 'number' || y < span[0] || y > span[1]) return false; }
     if (sharedBoard && !sharedBoard.pos.has(w.id)) return false;
     if (picQuery && !picQuery.pos.has(w.id)) return false;
@@ -8397,7 +8425,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   function refresh(opts) {
     // a filter that is not on the row any more stops filtering
-    const vis = new Set((show === 'writing' ? ROW_WRITING : ROW_ART));
+    const vis = new Set((show === 'writing' ? ROW_WRITING : ROW_ART).concat('country'));
     FACETS.forEach(f => { if (!vis.has(f.id)) sel[f.id].clear(); });
     if (show === 'writing') { if (shade) { shade = null; scoreShade(); } if (arrange === 'colour') arrange = 'wall'; }
     else if (WRITING_ONLY_ARR.includes(arrange)) arrange = 'wall';
@@ -8450,6 +8478,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function facetLabel(f) {
     if (f.id === 'era') return span ? `${esc(spanLabel())}<span class="pv-x" aria-hidden="true">×</span>` : esc(f.label);
     if (f.id === 'tone' && shade) return `<span class="pv-dot" style="background:${shade.dot || shade.hex}"></span>${esc(shade.label)}<span class="pv-x" aria-hidden="true">×</span>`;
+    if (f.id === 'region' && sel.country.size) {
+      const rc = regionCountries(), names = [...sel.country].concat([...sel.region].filter(r => ![...sel.country].some(c => rc[r] && rc[r].has(c))));
+      return `${names.length === 1 ? esc(names[0]) : `${esc(f.label)} · ${names.length}`}<span class="pv-x" aria-hidden="true">×</span>`;
+    }
     const s = [...sel[f.id]];
     if (!s.length) return esc(f.label);
     const o = f.opts.filter(x => sel[f.id].has(x[0]));
@@ -8460,7 +8492,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function drawTools() {
 
     toolsEl.innerHTML = rowFacets().map(f => {
-      const set = sel[f.id].size > 0 || (f.id === 'tone' && !!shade) || (f.id === 'era' && !!span);
+      const set = sel[f.id].size > 0 || (f.id === 'region' && sel.country.size > 0) || (f.id === 'tone' && !!shade) || (f.id === 'era' && !!span);
       return `<button type="button" class="pv-tool${openId === f.id ? ' is-open' : ''}${set ? ' is-set' : ''}" data-pv-tool="${f.id}" aria-expanded="${openId === f.id}" aria-label="${esc(f.label)}">${facetLabel(f)}</button>`;
     }).join('');
     // Arrange and More are off the row (Paul, 23 Nov 2026): search and the filters do that work now; the sun icon is light or dark.
@@ -8580,12 +8612,20 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     base.forEach(w => { if (w.place) cnt[w.place] = (cnt[w.place] || 0) + 1; });
     const paths = MAP.regions.map(r => `<path data-pv-opt="${esc(r.id)}" class="${sel.region.has(r.id) ? 'is-on' : ''}${cnt[r.id] ? '' : ' is-none'}" d="${r.d}"><title>${esc(r.id)} · ${(cnt[r.id] || 0).toLocaleString()}</title></path>`).join('');
     const list = PLACES.map(r => `<button type="button" class="pv-map-name${sel.region.has(r) ? ' is-on' : ''}" data-pv-opt="${esc(r)}" data-place="${esc(r)}" aria-pressed="${sel.region.has(r)}">${esc(r)}<em>${(cnt[r] || 0).toLocaleString()}</em></button>`).join('');
+    // the countries of each picked region, most works first
+    const ccnt = {}, rc = regionCountries();
+    base.forEach(w => { if (w.country && w.place) { const k = w.place + '|' + w.country; ccnt[k] = (ccnt[k] || 0) + 1; } });
+    const ctys = PLACES.filter(r => sel.region.has(r) && rc[r]).map(r => {
+      const cs = [...rc[r]].filter(c => ccnt[r + '|' + c]).sort((a, b) => ccnt[r + '|' + b] - ccnt[r + '|' + a] || a.localeCompare(b));
+      if (!cs.length) return '';
+      return `<div class="pv-cty"><h4>${esc(r)}</h4><div class="pv-cty-list">` + cs.map(c => `<button type="button" class="pv-map-name${sel.country.has(c) ? ' is-on' : ''}" data-pv-cty="${esc(c)}" aria-pressed="${sel.country.has(c)}">${esc(c)}<em>${ccnt[r + '|' + c].toLocaleString()}</em></button>`).join('') + `</div></div>`;
+    }).join('');
     const n = state.currentList.length;
     pop.innerHTML = `<h3>Region <span style="letter-spacing:0;text-transform:none;opacity:.7">· choose one or more</span></h3>` +
       `<svg class="pv-map" viewBox="0 0 ${MAP.w} ${MAP.h}" aria-label="World map of regions"><path class="pv-map-sphere" d="${MAP.sphere}"></path>${paths}</svg>` +
-      `<div class="pv-map-names">${list}</div>` +
+      `<div class="pv-map-names">${list}</div>` + (ctys ? `<div class="pv-ctys">${ctys}</div>` : `<p class="pv-cty-hint">Pick a region to see its countries.</p>`) +
       `<div class="pv-done"><span data-pv-count="1">${n.toLocaleString()} works</span>` +
-      (sel.region.size ? `<button type="button" data-pv-clear="1">Clear region</button>` : '') + `<button type="button" data-pv-close="1">Done</button></div>`;
+      (sel.region.size || sel.country.size ? `<button type="button" data-pv-clear="1">Clear region</button>` : '') + `<button type="button" data-pv-close="1">Done</button></div>`;
   }
   // hovering a region lights its name, and the other way round
   const mapHot = (id) => pop.querySelectorAll('.pv-map [data-pv-opt], .pv-map-name').forEach(el => el.classList.toggle('is-hot', !!id && el.dataset.pvOpt === id));
@@ -8599,6 +8639,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const id = b.dataset.pvTool;
     if (e.target.classList.contains('pv-x')) {
       if (id === 'arrange') arrange = 'wall'; else if (id === 'era') span = null; else if (sel[id]) sel[id].clear();
+      if (id === 'region') sel.country.clear();
       if (id === 'tone') { shade = null; scoreShade(); }
       openId = ''; refresh(); drawPop(); return;
     }
@@ -8610,13 +8651,16 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const sw = e.target.closest('[data-pv-shade]');
     if (e.target.closest('[data-pv-anytoggle]')) { pickOpen = !pickOpen; drawPop(); return; }
     if (sw) { const same = shade && shade.hex === sw.dataset.pvShade.toUpperCase(); setShade(same ? null : sw.dataset.pvShade, sw.dataset.label); return; }
+    const ct = e.target.closest('[data-pv-cty]');
+    if (ct) { const v = ct.dataset.pvCty; sel.country.has(v) ? sel.country.delete(v) : sel.country.add(v); Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
     if (o) {   // several values per facet: toggle and keep the panel open
       if (openId === 'tone' && shade) { shade = null; scoreShade(); }
       const s = sel[openId], v = o.dataset.pvOpt;
       s.has(v) ? s.delete(v) : s.add(v);
+      if (openId === 'region' && !s.has(v)) { const rc = regionCountries()[v]; if (rc) rc.forEach(c => { if (![...s].some(r => (regionCountries()[r] || new Set()).has(c))) sel.country.delete(c); }); }
       Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return;
     }
-    if (e.target.closest('[data-pv-clear]')) { sel[openId].clear(); if (openId === 'era') span = null; if (openId === 'tone') { shade = null; scoreShade(); } Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
+    if (e.target.closest('[data-pv-clear]')) { sel[openId].clear(); if (openId === 'region') sel.country.clear(); if (openId === 'era') span = null; if (openId === 'tone') { shade = null; scoreShade(); } Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
     if (e.target.closest('[data-pv-close]')) { close(); return; }
     const a = e.target.closest('[data-pv-arr]');
     if (a) { arrange = a.dataset.pvArr; openId = ''; refresh(); drawPop(); window.scrollTo({ top: 0 }); return; }
@@ -8668,7 +8712,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const tones = FACETS[0].opts.filter(o => sel.tone.has(o[0]));
     if (tones.length) parts.push(['tone', '', tones.map(o => o[1]).join(' with ')]);
     if (span) parts.push(['era', '', spanLabel()]);
-    FACETS.slice(1).forEach(f => f.opts.forEach(o => { if (sel[f.id].has(o[0])) parts.push([f.id, o[0], o[1]]); }));
+    const rcN = regionCountries(), narrowed = r => [...sel.country].some(c => rcN[r] && rcN[r].has(c));   // a region cut down to countries shows only the countries
+    FACETS.slice(1).forEach(f => f.opts.forEach(o => { if (sel[f.id].has(o[0]) && !(f.id === 'region' && narrowed(o[0]))) parts.push([f.id, o[0], o[1]]); }));
+    sel.country.forEach(c => parts.push(['country', c, c]));
     const q = (state.query || '').trim();
     if (q) parts.push(['q', '', `“${q}”`]);
     if (arrange !== 'wall') parts.push(['arr', '', ARRANGE.find(a => a[0] === arrange)[1].toLowerCase()]);
