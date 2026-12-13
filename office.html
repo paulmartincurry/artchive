@@ -152,7 +152,7 @@ html.locked #gate{display:flex}
 <div class="wrap">
 <header>
   <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
-  <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#settings">Settings</a></nav>
+  <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
   <a class="cap out" href="index.html">The wall</a>
 </header>
 
@@ -242,6 +242,11 @@ html.locked #gate{display:flex}
   <p class="note">Checked from this browser, as a visitor sees it. A quick host check runs nightly; the full sweep runs Sundays at 11:37 pm Chicago time.</p>
 </section>
 
+<section class="sec" id="s-places" hidden>
+  <p class="note" style="margin-top:0">Works per country, today's borders, from each work's own place line (tools/countries.py). Thin rows are where to look for the next holder. A country can sit under two regions (Hawaiʻi under Oceania).</p>
+  <table class="tbl" id="pTable"><tr><td class="wait">Loading…</td></tr></table>
+</section>
+
 <section class="sec" id="s-settings" hidden>
 <div class="stats three">
   <div class="stat"><span class="cap">Your visits</span><p>Leave this browser out of the count.</p><div class="row"><button id="noCount">Count my visits: on</button></div></div>
@@ -263,7 +268,7 @@ html.locked #gate{display:flex}
   const link = (href, text) => `<a class="cap" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
   // ---- sections ----
-  const SECS = ['today', 'letters', 'posts', 'health', 'settings'];
+  const SECS = ['today', 'letters', 'posts', 'health', 'places', 'settings'];
   function go() { let h = (location.hash || '').slice(1); if (!SECS.includes(h)) h = 'today';
     SECS.forEach(x => { $('s-' + x).hidden = x !== h; });
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
@@ -593,4 +598,37 @@ ${close}
 })();
 </script>
 <script src="office-kit.js"></script>
+<script>
+// Places (13 Dec 2026, Paul: see the weak spots so we know where to look for more)
+(function () {
+  const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const ORDER = ['Europe', 'North America', 'East Asia', 'South Asia', 'Middle East & North Africa', 'Latin America & Caribbean', 'Africa', 'Southeast Asia', 'Central Asia', 'Oceania'];
+  let done = false;
+  function draw() {
+    const S = window.SEED_WORKS; if (done || !S || !S.length) return; done = true;
+    const reg = {}, none = { art: 0, lit: 0 };
+    S.forEach(w => {
+      if (w.isDetail) return;
+      const k = /^LIT-/.test(w.id) ? 'lit' : 'art';
+      if (!w.country) { none[k]++; return; }
+      const r = w.place || 'No region', R = reg[r] = reg[r] || {}, c = R[w.country] = R[w.country] || { art: 0, lit: 0 };
+      c[k]++;
+    });
+    const regs = ORDER.filter(r => reg[r]).concat(Object.keys(reg).filter(r => !ORDER.includes(r)));
+    const n = (c) => c.art + c.lit, cell = v => `<td class="n">${v ? v.toLocaleString() : '–'}</td>`;
+    let h = '<tr><th>Country</th><th>Art</th><th>Writing</th><th>All</th></tr>';
+    regs.forEach(r => {
+      const cs = Object.entries(reg[r]).sort((a, b) => n(b[1]) - n(a[1]) || a[0].localeCompare(b[0]));
+      const t = cs.reduce((a, [, c]) => ({ art: a.art + c.art, lit: a.lit + c.lit }), { art: 0, lit: 0 });
+      h += `<tr><th colspan="1" style="padding-top:26px">${esc(r)} · ${cs.length} countries</th>${cell(t.art)}${cell(t.lit)}${cell(n(t))}</tr>`;
+      cs.forEach(([c, v]) => { h += `<tr${n(v) < 10 ? ' class="wait"' : ''}><td>${esc(c)}</td>${cell(v.art)}${cell(v.lit)}${cell(n(v))}</tr>`; });
+    });
+    h += `<tr><th style="padding-top:26px">No country given</th>${cell(none.art)}${cell(none.lit)}${cell(n(none))}</tr>`;
+    h += `<tr><td colspan="4" class="wait">Roman Empire, Europe, Near East, space and the like: places too broad to pin to one country.</td></tr>`;
+    document.getElementById('pTable').innerHTML = h;
+  }
+  const go = () => { if (location.hash === '#places') { if (window.SEED_WORKS && window.SEED_WORKS.length) draw(); else setTimeout(go, 400); } };
+  document.addEventListener('off:section', go); addEventListener('load', go); go();
+})();
+</script>
 </body></html>
