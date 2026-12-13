@@ -373,12 +373,6 @@
 "n": 65
 },
 {
-"name": "Viktor Vasnetsov",
-"born": 1848,
-"died": 1926,
-"n": 64
-},
-{
 "name": "Cimabue",
 "born": 1240,
 "died": 1302,
@@ -418,18 +412,6 @@
 "name": "Frédéric Auguste Bartholdi",
 "born": 1834,
 "died": 1904,
-"n": 54
-},
-{
-"name": "Isaac Levitan",
-"born": 1860,
-"died": 1900,
-"n": 54
-},
-{
-"name": "Valentin Serov",
-"born": 1865,
-"died": 1911,
 "n": 54
 },
 {
@@ -487,12 +469,6 @@
 "n": 50
 },
 {
-"name": "Niko Pirosmani",
-"born": 1862,
-"died": 1918,
-"n": 49
-},
-{
 "name": "Pierre Louÿs",
 "born": 1870,
 "died": 1925,
@@ -547,12 +523,6 @@
 "n": 44
 },
 {
-"name": "Alexander Ivanov",
-"born": 1806,
-"died": 1858,
-"n": 44
-},
-{
 "name": "Arnolfo di Cambio",
 "born": 1242,
 "died": 1306,
@@ -581,12 +551,6 @@
 "born": 1873,
 "died": 1915,
 "n": 43
-},
-{
-"name": "Alexei Savrasov",
-"born": 1830,
-"died": 1897,
-"n": 42
 },
 {
 "name": "Antoine Bourdelle",
@@ -643,21 +607,9 @@
 "n": 40
 },
 {
-"name": "Nikolai Ge",
-"born": 1831,
-"died": 1894,
-"n": 40
-},
-{
 "name": "Sophia Tolstaya",
 "born": 1844,
 "died": 1919,
-"n": 40
-},
-{
-"name": "Vasily Polenov",
-"born": 1844,
-"died": 1927,
 "n": 40
 },
 {
@@ -895,13 +847,6 @@
 "n": 23
 },
 {
-"name": "The Lunch",
-"maker": "Diego Velázquez",
-"year": 1617,
-"holder": "Hermitage Museum",
-"n": 23
-},
-{
 "name": "The Torment of Saint Anthony",
 "maker": "Michelangelo",
 "year": 1487,
@@ -913,13 +858,6 @@
 "maker": "Johannes Vermeer",
 "year": 1660,
 "holder": "Metropolitan Museum of Art",
-"n": 23
-},
-{
-"name": "Women in the Garden",
-"maker": "Claude Monet",
-"year": 1866,
-"holder": "Musée d'Orsay",
 "n": 23
 },
 {
@@ -1007,13 +945,6 @@
 "n": 21
 },
 {
-"name": "Apollo in the Forge of Vulcan",
-"maker": "Diego Velázquez",
-"year": 1630,
-"holder": "Museo del Prado",
-"n": 21
-},
-{
 "name": "Indian Widow",
 "maker": "Joseph Wright of Derby",
 "year": 1785,
@@ -1060,13 +991,6 @@
 "maker": "Edgar Degas",
 "year": 1863,
 "holder": "Musée d'Orsay",
-"n": 21
-},
-{
-"name": "They Did Not Expect Him",
-"maker": "Ilya Repin",
-"year": 1888,
-"holder": "Tretyakov Gallery",
 "n": 21
 },
 {
@@ -1203,13 +1127,6 @@
 "n": 19
 },
 {
-"name": "Girl with peaches",
-"maker": "Valentin Serov",
-"year": 1887,
-"holder": "Tretyakov Gallery",
-"n": 19
-},
-{
 "name": "In the Summer",
 "maker": "Pierre-Auguste Renoir",
 "year": 1868,
@@ -1326,13 +1243,6 @@
 "maker": "Vincent van Gogh",
 "year": 1889,
 "holder": "National Gallery",
-"n": 19
-},
-{
-"name": "Woman in the Garden",
-"maker": "Claude Monet",
-"year": 1867,
-"holder": "Hermitage Museum",
 "n": 19
 },
 {
@@ -1490,13 +1400,6 @@
 "n": 18
 },
 {
-"name": "The Farmers' Lunch",
-"maker": "Diego Velázquez",
-"year": 1618,
-"holder": "Museum of Fine Arts, Budapest",
-"n": 18
-},
-{
 "name": "The First Mourning",
 "maker": "William-Adolphe Bouguereau",
 "year": 1888,
@@ -1543,13 +1446,6 @@
 "maker": "Raphael",
 "year": 1505,
 "holder": "National Gallery",
-"n": 17
-},
-{
-"name": "Bridal Procession on the Hardangerfjord",
-"maker": "Hans Gude",
-"year": 1848,
-"holder": "National Museum of Art, Architecture and Design",
 "n": 17
 },
 {
@@ -1693,13 +1589,6 @@
 "n": 17
 },
 {
-"name": "Religious Procession in Kursk Province",
-"maker": "Ilya Repin",
-"year": 1880,
-"holder": "Tretyakov Gallery",
-"n": 17
-},
-{
 "name": "Rembrandt and Saskia in the parable of the Prodigal Son",
 "maker": "Rembrandt",
 "year": 1635,
@@ -1760,13 +1649,6 @@
 "maker": "Piet Mondrian",
 "year": 1942,
 "holder": "Kunstmuseum Den Haag",
-"n": 17
-},
-{
-"name": "Walk on the Beach",
-"maker": "Joaquín Sorolla",
-"year": 1909,
-"holder": "Sorolla Museum",
 "n": 17
 },
 {
@@ -1966,13 +1848,6 @@
 "n": 16
 },
 {
-"name": "The Appearance of Christ Before the People",
-"maker": "Alexander Ivanov",
-"year": 1847,
-"holder": "Tretyakov Gallery",
-"n": 16
-},
-{
 "name": "The Architect's Dream",
 "maker": "Thomas Cole",
 "year": 1840,
@@ -1983,13 +1858,6 @@
 "name": "The Bacchanal of the Andrians",
 "maker": "Titian",
 "year": 1523,
-"holder": "Museo del Prado",
-"n": 16
-},
-{
-"name": "The Colossus",
-"maker": "Francisco Goya",
-"year": 1818,
 "holder": "Museo del Prado",
 "n": 16
 },
@@ -2169,13 +2037,6 @@
 "n": 15
 },
 {
-"name": "In the Arbour",
-"maker": "Aleksander Gierymski",
-"year": 1882,
-"holder": "National Museum in Warsaw",
-"n": 15
-},
-{
 "name": "Infanta Margarita Teresa in a Blue Dress",
 "maker": "Diego Velázquez",
 "year": 1659,
@@ -2295,13 +2156,6 @@
 "n": 15
 },
 {
-"name": "Portrait of Doña Isabel de Porcel",
-"maker": "Francisco Goya",
-"year": 1800,
-"holder": "National Gallery",
-"n": 15
-},
-{
 "name": "Portrait of Jacob de Gheyn III",
 "maker": "Rembrandt",
 "year": 1632,
@@ -2390,13 +2244,6 @@
 "maker": "Jacques-Louis David",
 "year": 1789,
 "holder": "Department of Paintings of the Louvre",
-"n": 15
-},
-{
-"name": "The Milkmaid of Bordeaux",
-"maker": "Francisco Goya",
-"year": 1827,
-"holder": "Museo del Prado",
 "n": 15
 },
 {
@@ -2554,31 +2401,10 @@
 "n": 14
 },
 {
-"name": "Hercules Fighting the Nemean Lion",
-"maker": "Francisco de Zurbarán",
-"year": 1634,
-"holder": "Museo del Prado",
-"n": 14
-},
-{
-"name": "Hip, Hip, Hurrah!",
-"maker": "Peder Severin Krøyer",
-"year": 1888,
-"holder": "Fürstenberg Gallery",
-"n": 14
-},
-{
 "name": "In the Conservatory",
 "maker": "Édouard Manet",
 "year": 1878,
 "holder": "Alte Nationalgalerie",
-"n": 14
-},
-{
-"name": "Infanta Margarita Teresa in a Pink Dress",
-"maker": "Juan Bautista Martínez del Mazo",
-"year": 1665,
-"holder": "Museo del Prado",
 "n": 14
 },
 {
@@ -2757,13 +2583,6 @@
 "n": 14
 },
 {
-"name": "Suprematist Composition",
-"maker": "Kazimir Malevich",
-"year": 1916,
-"holder": "Brett Gorvy",
-"n": 14
-},
-{
 "name": "The Apotheosis of Homer",
 "maker": "Jean-Auguste-Dominique Ingres",
 "year": 1827,
@@ -2845,13 +2664,6 @@
 "maker": "William-Adolphe Bouguereau",
 "year": 1886,
 "holder": "Joslyn Art Museum",
-"n": 14
-},
-{
-"name": "The Rooks Have Returned",
-"maker": "Alexei Savrasov",
-"year": 1871,
-"holder": "Tretyakov Gallery",
 "n": 14
 },
 {
