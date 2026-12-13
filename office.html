@@ -171,6 +171,12 @@ html.locked #gate{display:flex}
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
+    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="One theme, ending with a creation">Theme</button></div></div>
+    <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="Add eight works closest to this colour, ones not sent before first">Fill</button></div>
+    <div id="kTheme" hidden>
+      <div class="row"><input id="kTopic" placeholder="The theme" aria-label="The theme"></div>
+      <div class="row"><input id="crUrl" style="flex:1;min-width:160px" placeholder="The creation: paste an image link" aria-label="Image link for the creation"><button id="crUp" class="quiet" title="Upload a picture to Buttondown and use it here">Upload</button><input id="crFile" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden></div>
+    </div>
     <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
     <div class="row">
       <button id="aPic" class="quiet">Random picture</button><button id="aLine" class="quiet">Random line</button>
@@ -192,7 +198,7 @@ html.locked #gate{display:flex}
   </div>
   <div>
     <div class="row bar"><div class="seg"><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
-      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
+      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button><button data-look="tint" title="The letter in the colour itself">Colour</button></div></div>
     <div class="inbox"><span id="pSubject" contenteditable="true" data-ph="Subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
@@ -355,6 +361,17 @@ html.locked #gate{display:flex}
   // ---- the draft (kept in this browser) ----
   const state = store.get('officeDraft', { subject: '', intro: '', outro: '', items: [] });
   ['subject', 'intro', 'outro'].forEach(k => { if (state[k] == null) state[k] = ''; });
+  // Two letters a week (Paul, 13 Dec 2026): Color of the Week, the whole letter one colour; and a Theme letter that
+  // ends with a creation (his for now, readers' later, with credit) and an invitation to send one in. Each keeps its own count.
+  const KINDS = { colour: ['Color of the Week', 'plate'], theme: ['Theme', 'letter'] };
+  const INVITE = 'Made something with the archive? Reply to this email and send it. The best get shared here, with credit.';
+  if (!KINDS[state.kind]) state.kind = 'theme';
+  if (!state.cr) state.cr = {};
+  const kNo = () => (store.get('officeKinds', {})[state.kind] || 0) + 1;
+  function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = KINDS[kind][1]; state.cr = {}; state.theme = state.cname = ''; delete state.autoSubj;
+    if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
+  function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme || '');
+    if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
   function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
   function draw() {
@@ -369,7 +386,7 @@ html.locked #gate{display:flex}
     if (a === 'note') L[i].note = b.checked; else if (a === 'x') L.splice(i, 1);
     else { const j = a === 'up' ? i - 1 : i + 1; if (j >= 0 && j < L.length) [L[i], L[j]] = [L[j], L[i]]; }
     draw(); save(); };
-  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent('cleared'); state.issue++; state.layout = nextLay(state.layout); } delete state.iss; delete state.bdId; drawLay(); state.subject = state.intro = state.outro = ''; state.items = []; draw(); save(); };
+  $('xClear').onclick = () => { if (!confirmClear()) return; if (state.items.length) { markSent('cleared'); state.issue++; } delete state.iss; delete state.bdId; freshKind(state.kind); drawKind(); drawLay(); drawLook(); state.subject = state.intro = state.outro = ''; state.items = []; draw(); save(); };
   let armed = 0; function confirmClear() { if (Date.now() - armed < 3000) return true; armed = Date.now(); $('xMsg').textContent = 'Click Start over again to clear the draft.'; return false; }
 
   // ---- the email: tables and inline styles, so mail apps keep the look ----
@@ -390,12 +407,18 @@ html.locked #gate{display:flex}
   // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
   function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
     const log = store.get('officeLog', []).filter(e => !(e.issue === state.issue && e.via === via));
-    log.push({ issue: state.issue, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
+    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k[state.kind] = Math.max(k[state.kind] || 0, kNo()); store.set('officeKinds', k); }
+    log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `${LAYS[state.layout][0]} No. ${state.issue} · ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `${KINDS[state.kind][0]} No. ${kNo()} · ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
   let EDIT = false;
-  const L = () => LOOKS[state.look] || LOOKS.dark;
+  // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
+  function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
+    const ink = lum > 0.5 ? '#141311' : '#f4f1ea', ik = rgb(ink);
+    const mix = t => '#' + ik.map((v, i) => Math.round(v * (1 - t) + x[i] * t).toString(16).padStart(2, '0')).join('');
+    return { bg: h, ink, body: mix(0.08), soft: mix(0.16), cap: mix(0.28), faint: mix(0.36), rule: mix(0.72) }; }
+  const L = () => state.look === 'tint' ? (state.kind === 'colour' ? tint(state.hex || '#b33a2c') : LOOKS.dark) : LOOKS[state.look] || LOOKS.dark;
   const txt = t => esc(t).replace(/\n/g, '<br>');
   const ed = (key, ph) => EDIT ? ` data-e="${key}" contenteditable="true" data-ph="${esc(ph || '')}"` : '';
   const paras = (t, key, ph) => { const c = L(), ps = String(t || '').trim().split(/\n\s*\n/).filter(Boolean);
@@ -474,6 +497,25 @@ html.locked #gate{display:flex}
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
     return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
+  function headBlock() {
+    const c = L();
+    if (state.kind === 'colour') { const hx = (state.hex || '#b33a2c').toUpperCase();
+      const band = state.look === 'tint' ? '' : `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
+      const name = state.cname || EDIT ? `<div${ed('cname', 'The colour’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
+      return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:11px;letter-spacing:2px;color:${c.cap};margin-top:8px;">${hx}</div></td></tr>`; }
+    return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The theme')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
+  }
+  // Colour letters end on a link to the wall in that colour; Theme letters on the creation and the invitation.
+  function tailBlock() {
+    const c = L(), cap = `font-family:${SANS};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
+    if (state.kind === 'colour') return `<tr><td style="padding:30px 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}#c=${(state.hex || '#b33a2c').slice(1).toLowerCase()}" style="${cap}color:${c.ink};">The whole wall in this colour</a></td></tr>`;
+    const cr = state.cr || {}, opt = (k, d, ph, st) => { const t = val(cr, k, d); return t || EDIT ? `<div${ed('cr_' + k, ph)} style="${st}">${txt(t)}</div>` : ''; };
+    const made = cr.img ? opt('h', 'Made this week', 'A heading', cap)
+      + `<img src="${esc(cr.img)}" width="560" alt="${esc(val(cr, 't', '') || 'A creation')}" style="display:block;width:100%;max-width:560px;height:auto;border:0;margin-top:16px;">`
+      + opt('t', '', 'Its title', `font-family:${SERIF};font-size:22px;line-height:1.2;color:${c.ink};margin-top:16px;`)
+      + opt('by', 'By Paul Curry', 'Who made it', cap + 'margin-top:8px;') : '';
+    return `<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};">${made}${opt('inv', INVITE, 'An invitation', `font-family:${SANS};font-size:14px;line-height:1.6;color:${c.soft};margin-top:${cr.img ? 24 : 0}px;`)}</td></tr>`;
+  }
   function emailHtml() {
     const c = L();
     const open = state.intro.trim() || EDIT ? `<tr><td style="padding:0 0 18px;">${paras(state.intro, 'intro', 'Write an opening…')}</td></tr>` : '';
@@ -481,9 +523,11 @@ html.locked #gate{display:flex}
     return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${c.bg};"><tr><td align="center" style="padding:36px 16px 40px;">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;">
 ${masthead()}
+${headBlock()}
 ${open}
 ${blocks()}
 ${close}
+${tailBlock()}
 <tr><td style="padding:30px 0 0;border-top:1px solid ${c.rule};font-family:${SANS};font-size:12px;line-height:1.6;color:${c.faint};text-align:center;">An archive of art, works, and words.<br><a href="${SITE}" style="color:${c.cap};">paulmartincurry.com/artchive</a></td></tr>
 </table></td></tr></table>`;
   }
@@ -514,9 +558,11 @@ ${close}
       if (a && !(e.metaKey || e.ctrlKey)) e.preventDefault();
     });
     doc.addEventListener('input', e => { const el = e.target.closest('[data-e]'); if (!el) return;
-      const t = el.innerText.replace(/ /g, ' ').replace(/\n{3,}/g, '\n\n').replace(/\s+$/, '');
+      const t = (el.style.textTransform === 'uppercase' ? el.textContent : el.innerText).replace(/ /g, ' ').replace(/\n{3,}/g, '\n\n').replace(/\s+$/, '');
       const [k, n] = el.dataset.e.split(':');
       if (k === 'iss') state.iss = el.textContent.replace(/\s+/g, ' ').trim();
+      else if (k === 'cname' || k === 'theme') { state[k] = el.textContent.replace(/\s+/g, ' ').trim(); autoSubject(); $('pSubject').textContent = state.subject; drawKind(); }
+      else if (k.startsWith('cr_')) state.cr[k.slice(3)] = t;
       else if (k === 'intro' || k === 'outro') { state[k] = t; }
       else if (state.items[+n]) state.items[+n][k] = t;
       store.set('officeDraft', state); });
@@ -533,6 +579,35 @@ ${close}
     document.querySelectorAll('[data-lay]').forEach(b => { b.title = LAYS[b.dataset.lay][1]; }); }
   drawLay();
 
+  function drawKind() { document.querySelectorAll('[data-kind]').forEach(b => b.classList.toggle('on', b.dataset.kind === state.kind));
+    $('kColour').hidden = state.kind !== 'colour'; $('kTheme').hidden = state.kind !== 'theme';
+    document.querySelector('[data-look="tint"]').hidden = state.kind !== 'colour';
+    const f = document.activeElement;
+    if (f !== $('kHex')) $('kHex').value = state.hex || '#b33a2c'; if (f !== $('kName')) $('kName').value = state.cname || '';
+    if (f !== $('kTopic')) $('kTopic').value = state.theme || ''; if (f !== $('crUrl')) $('crUrl').value = state.cr.img || ''; }
+  document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { if (state.kind === b.dataset.kind) return;
+    const keep = { h: state.hex }; freshKind(b.dataset.kind); state.hex = keep.h; if (state.subject === state.autoSubj || !state.subject) state.subject = '';
+    autoSubject(); drawKind(); drawLay(); drawLook(); draw(); save(); });
+  $('kHex').oninput = () => { state.hex = $('kHex').value; $('aHex').value = state.hex; save(); };
+  $('kName').oninput = () => { state.cname = $('kName').value.trim(); autoSubject(); save(); };
+  $('kTopic').oninput = () => { state.theme = $('kTopic').value.trim(); autoSubject(); save(); };
+  $('crUrl').oninput = () => { const u = $('crUrl').value.trim(); if (u) state.cr.img = u; else delete state.cr.img; save(); };
+  // Fill: eight works closest to the colour, one per maker, works not sent before first.
+  $('kFill').onclick = () => { const hx = state.hex || '#b33a2c', c = rgb(hx);
+    const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
+    const ranked = W.filter(w => !isLit(w) && (w.palette || [])[0] && !state.items.some(i => i.id === w.id)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 160).map(x => x[1]);
+    const seen = new Set(), got = [];
+    for (const w of fresh(ranked)) { if (w.artist && w.artist !== 'Maker unknown' && seen.has(w.artist)) continue; seen.add(w.artist); got.push(w); if (got.length === 8) break; }
+    got.forEach(w => state.items.push({ id: w.id, note: false })); show(ranked.slice(0, 40), 'Closest to ' + hx + '. '); draw(); save(); };
+  // The creation's picture: a link, or a file uploaded to Buttondown's image store.
+  $('crUp').onclick = () => { if (!key()) { $('xMsg').innerHTML = '<a href="#settings">Add the Buttondown key</a> to upload, or paste a link.'; return; } $('crFile').click(); };
+  $('crFile').onchange = () => { const f = $('crFile').files[0]; $('crFile').value = ''; if (!f) return;
+    const fd = new FormData(); fd.append('image', f); $('xMsg').textContent = 'Uploading ' + f.name + '…';
+    fetch('https://api.buttondown.com/v1/images', { method: 'POST', headers: { Authorization: 'Token ' + key() }, body: fd })
+      .then(r => r.ok ? r.json() : r.text().then(t => Promise.reject('answered ' + r.status + ' ' + t.slice(0, 120))), () => Promise.reject('did not answer'))
+      .then(j => { if (!j.image) return Promise.reject('no link came back'); state.cr.img = j.image; drawKind(); save(); $('xMsg').textContent = 'Uploaded.'; },
+            e => { $('xMsg').textContent = 'The upload did not work (' + why(e) + '). Paste a link instead.'; }); };
+  drawKind(); drawLook();
   $('xCopy').onclick = () => { const h = emailHtml();
     const ok = () => $('xMsg').textContent = 'Copied. Paste it into a new Buttondown email.';
     try { navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([h], { type: 'text/plain' }) })]).then(ok, () => navigator.clipboard.writeText(h).then(ok)); }
@@ -554,7 +629,7 @@ ${close}
     if (!state.bdId) return make();
     return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
   }
-  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; state.layout = nextLay(state.layout);
+  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; freshKind(state.kind === 'colour' ? 'theme' : 'colour'); drawKind(); drawLook();
     state.subject = state.intro = state.outro = ''; state.items = []; drawLay(); save(); document.dispatchEvent(new Event('off:log')); draw(); panel(''); $('xMsg').innerHTML = msg; }
   function panel(which) { $('xPanel').hidden = !which; $('xTestRow').hidden = which !== 'test'; $('xSchedRow').hidden = which !== 'sched';
     document.querySelectorAll('[data-x]').forEach(b => b.classList.toggle('on', b.dataset.x === which)); }
@@ -591,7 +666,7 @@ ${close}
   render();
 
   // ---- for office-kit.js ----
-  window.OFF = { esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add,
+  window.OFF = { issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add,
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();
