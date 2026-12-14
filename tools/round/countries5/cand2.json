@@ -1,0 +1,1428 @@
+[
+{
+"q": "Q111716675",
+"c": "Azerbaijan",
+"title": "Women wedding",
+"artist": "Azim Azimzade",
+"death": "1943",
+"sl": 0,
+"img": "Azerbaijani_wedding.jpg",
+"coll": [
+"National Art Museum of Azerbaijan"
+],
+"inc": "1930",
+"k": "e000",
+"tags": [
+"pd-old-50"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q18507559",
+"c": "Azerbaijan",
+"title": "Refugee Woman",
+"artist": "Bahruz Kangarli",
+"death": "1922",
+"sl": 2,
+"img": "Bahruz_Kangarli_-_Qaçqın_qadın.jpg",
+"coll": [
+"National Art Museum of Azerbaijan"
+],
+"inc": "1920",
+"k": "e001",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1922"
+],
+"pd": true
+},
+{
+"q": "Q67204348",
+"c": "Egypt",
+"title": "Greek Poet Fernand Mazade",
+"artist": "Georges Hanna Sabbagh",
+"death": "1951",
+"sl": 0,
+"img": "Georges_Sabbagh_-_Greek_Poet_Fernand_Mazade_-_Google_Art_Project.jpg",
+"coll": [
+"Mathaf"
+],
+"inc": "1918",
+"k": "e002",
+"tags": [
+"pd-art-two"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q105416089",
+"c": "Egypt",
+"title": "Landscape",
+"artist": "Georges Hanna Sabbagh",
+"death": "1951",
+"sl": 0,
+"img": "Georges_sabbagh_paysage_022010).jpg",
+"coll": [],
+"inc": "1918",
+"k": "e003",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto|deathyear=1951"
+],
+"pd": true
+},
+{
+"q": "Q106211460",
+"c": "Iran",
+"title": "Iranian Music Group",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "IranianMusicGroup.jpg",
+"coll": [],
+"inc": "1886",
+"k": "e004",
+"tags": [
+"pd-art-two-auto"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q110934132",
+"c": "Iran",
+"title": "fortune teller",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Rammal_by_Kamal_al-Molk,_1309_AH.jpg",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1892",
+"k": "e005",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-iran|deathyear=1940|country=iran"
+],
+"pd": true
+},
+{
+"q": "Q116408569",
+"c": "Iran",
+"title": "The Little Beggars",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Les_Petites_Mendicantes_-_Kamal-ol-molk_-_Golestan_Palace_(after_William-Adolphe_Bouguereau).png",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1889",
+"k": "e006",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-iran|deathyear=1940|country=iran"
+],
+"pd": true
+},
+{
+"q": "Q116702321",
+"c": "Iran",
+"title": "Corner of Golestan Palace",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Corner_of_Golestan_Palace_-_Kamal-ol-molk_-_Golestan_Palace.png",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1885",
+"k": "e007",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired\n |deathyear=1940\n"
+],
+"pd": true
+},
+{
+"q": "Q116727441",
+"c": "Iran",
+"title": "Self Portrait of Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Self_Portrait_by_Kamal-ol-molk,_1336_AH.jpg",
+"coll": [
+"Malek National Library and Museum"
+],
+"inc": "1917",
+"k": "e008",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-iran|deathyear=1940|country=iran"
+],
+"pd": true
+},
+{
+"q": "Q125503432",
+"c": "Iran",
+"title": "Uncle Sadigh Shirazi",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Amoo_Sadegh_Shirazi_by_Kamalolmolk.jpg",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1892",
+"k": "e009",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1940"
+],
+"pd": true
+},
+{
+"q": "Q126890666",
+"c": "Iran",
+"title": "Royal camp in Lar plain",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Golestan_Palace,_Terhan_-_Iran_(30283926948).jpg",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1888",
+"k": "e010",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-iran"
+],
+"pd": true
+},
+{
+"q": "Q126890766",
+"c": "Iran",
+"title": "The view of Shahrestanak fountain",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Paintings_by_Kamal-ol-molk_in_the_Golestan_Palace_by_Mardetanha_7827_16.jpg",
+"coll": [
+"Golestan Palace"
+],
+"inc": "1912",
+"k": "e011",
+"tags": [
+"pd-iran"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q131339243",
+"c": "Iran",
+"title": "Shilat River, Farahabad",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "رودخانه_شیلات_فرح‌آباد.jpg",
+"coll": [
+"Astan Quds Razavi Museum"
+],
+"inc": "1875",
+"k": "e012",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-iran|deathyear=1940|country=iran"
+],
+"pd": true
+},
+{
+"q": "Q134581280",
+"c": "Iran",
+"title": "Boy with Sailor Costume",
+"artist": "Kamal-ol-molk",
+"death": "1940",
+"sl": 0,
+"img": "Boy_with_Sailor_Costume.jpg",
+"coll": [
+"Mostazafan Foundation"
+],
+"inc": "1914",
+"k": "e013",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-iran|deathyear=1940"
+],
+"pd": true
+},
+{
+"q": "Q104833163",
+"c": "Iran",
+"title": "Portrait of Nasir al-Din Shah Qajar",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 1,
+"img": "Naser_al-Din_Shah_Qajar_by_Abul-Hasan_Ghaffari,_1859.jpg",
+"coll": [
+"Department of Islamic Arts of the Louvre"
+],
+"inc": "1859",
+"k": "e014",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1866"
+],
+"pd": true
+},
+{
+"q": "Q140766151",
+"c": "Iran",
+"title": "Portrait d'Ardashir Mirza, gouverneur de Téhéran (1853-1856)",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 1,
+"img": "Portrait_d'Ardashir_Mirza,_gouverneur_de_Téhéran_(1853-1856)_-_Louvre_MAO_788_-_v4.jpg",
+"coll": [
+"Department of Islamic Arts of the Louvre"
+],
+"inc": "1854",
+"k": "e015",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1866"
+],
+"pd": true
+},
+{
+"q": "Q140779164",
+"c": "Iran",
+"title": "Portrait de Dust Ali Khan Mu'ayyir al-Mamalik Nizam al-Dawla",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 1,
+"img": "Portrait_of_Dust_Ali_Khan_Mayer_Mamluk_Nizam_al-Dawla._Attributed_to_Abu_al-Hasan_Ghaffari,_Tehran,_circa_1860.jpg",
+"coll": [
+"Department of Islamic Arts of the Louvre"
+],
+"inc": "1860",
+"k": "e016",
+"tags": [
+"pd-art-100"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q62732710",
+"c": "Iran",
+"title": "Jalal al-Din Mirza, son of Fath-Ali Shah Qajar",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 0,
+"img": "Jalal_al-Din_Mirza,_son_of_Fath-Ali_Shah_Qajar.jpg",
+"coll": [
+"Arthur M. Sackler Gallery"
+],
+"inc": "1859",
+"k": "e017",
+"tags": [
+"pd-art"
+],
+"inner": [
+"1=pd-old-auto-1923|deathyear=1866|country=iran"
+],
+"pd": true
+},
+{
+"q": "Q104833242",
+"c": "Iran",
+"title": "Portrait of Imad Al-Dawla",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 0,
+"img": "Imad_Al-Dawla_Or._4938,_f.7.jpg",
+"coll": [
+"British Library"
+],
+"inc": "1860",
+"k": "e018",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1866"
+],
+"pd": true
+},
+{
+"q": "Q104833284",
+"c": "Iran",
+"title": "Portrait of Nawab (Vice-Regent) Khusraw Khan",
+"artist": "Mirza Abolhassan Khan Ghaffari",
+"death": "1866",
+"sl": 0,
+"img": "Portrait_of_Nawab_(Vice-Regent)_Khusraw_Khan.jpg",
+"coll": [
+"Israel Museum"
+],
+"inc": "1852",
+"k": "e019",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1866"
+],
+"pd": true
+},
+{
+"q": "Q29643076",
+"c": "Iran",
+"title": "Portrait of Muhammad Shah Qadjar (1834-1848)",
+"artist": "Muhammad Hasan Afshar",
+"death": "1880",
+"sl": 1,
+"img": "Portrait_of_Muhammad_Shah_Qadjar_-_MV_6700_-_v1.JPG",
+"coll": [
+"Department of Islamic Arts of the Louvre",
+"Louvre-Lens",
+"Musée de l'Histoire de France"
+],
+"inc": "1837",
+"k": "e020",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-100"
+],
+"pd": true
+},
+{
+"q": "Q67204081",
+"c": "Iraq",
+"title": "Portrait of Mohamed Darouich al Allousi",
+"artist": "Abdul Qadir Al Rassam",
+"death": "1952",
+"sl": 0,
+"img": "Abdul_Qadir_al-Rassam_-_Portrait_of_Mohamed_Darouich_al_Allousi_-_Google_Art_Project.jpg",
+"coll": [
+"Mathaf"
+],
+"inc": "1924",
+"k": "e021",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired\n |deathyear=1952\n"
+],
+"pd": true
+},
+{
+"q": "Q112118055",
+"c": "Iraq",
+"title": "View in Baghdad",
+"artist": "Abdul Qadir Al Rassam",
+"death": "1952",
+"sl": 0,
+"img": "Abdul-qadir-al-rassamview_of_baghdad-c_1920.jpg",
+"coll": [
+"http://www.wikidata.org/.well-known/genid/ad1e3bbd8f6cabf20b5d162817190d27"
+],
+"inc": "1915",
+"k": "e022",
+"tags": [
+"pd-old-70-1923"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q142172306",
+"c": "Iraq",
+"title": "Watermelon Sellers",
+"artist": "Abdul Qadir Al Rassam",
+"death": "1952",
+"sl": 0,
+"img": "Abdul_Qadir_al-Rassam_-_Watermelon_Sellers.jpg",
+"coll": [],
+"inc": "1930",
+"k": "e023",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-iraq"
+],
+"pd": true
+},
+{
+"q": "Q113087475",
+"c": "Israel",
+"title": "Binding of Isaac",
+"artist": "Yosef Zvi Geiger",
+"death": "1944",
+"sl": 1,
+"img": "The_Binding_of_Isaac_Yosef_Zvi_Geiger.jpg",
+"coll": [],
+"inc": "1890",
+"k": "e024",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-70"
+],
+"pd": true
+},
+{
+"q": "Q67204163",
+"c": "Lebanon",
+"title": "Melons",
+"artist": "Daoud Corm",
+"death": "1930",
+"sl": 0,
+"img": "Daoud_Corm_-_Melons_-_Google_Art_Project.jpg",
+"coll": [],
+"inc": "1899",
+"k": "e025",
+"tags": [
+"pd-art-two-auto"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q67419243",
+"c": "Lebanon",
+"title": "Title Unknown",
+"artist": "Daoud Corm",
+"death": "1930",
+"sl": 0,
+"img": "Daoud_Corm_-_Title_Unknown_-_Google_Art_Project.jpg",
+"coll": [
+"Mathaf"
+],
+"inc": "1917",
+"k": "e026",
+"tags": [
+"pd-art-two-auto"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q132148856",
+"c": "Lebanon",
+"title": "Portrait of Dignitary",
+"artist": "Daoud Corm",
+"death": "1930",
+"sl": 0,
+"img": "Daoud_Corm_-_Portrait_of_Dignitary_-_Agial_Art_Gallery.jpg",
+"coll": [
+"Agial Art Gallery"
+],
+"inc": "1913",
+"k": "e027",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148856\n |photo date = 2025-02-03 16:27:58\n"
+],
+"pd": true
+},
+{
+"q": "Q132148858",
+"c": "Lebanon",
+"title": "Portrait of Dignitary",
+"artist": "Habib Srour",
+"death": "1938",
+"sl": 0,
+"img": "Habib_Srour_-_Portrait_of_Dignitary_-_Agial_Art_Gallery.jpg",
+"coll": [
+"Agial Art Gallery"
+],
+"inc": "1905",
+"k": "e028",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148858\n |photo date = 2025-02-03 16:28:25\n"
+],
+"pd": true
+},
+{
+"q": "Q116299041",
+"c": "Lebanon",
+"title": "Portrait of Rihani",
+"artist": "Kahlil Gibran",
+"death": "1931",
+"sl": 0,
+"img": "Painting_by_Khalil-Gibran_titled_Portrait_of_Rihani.jpg",
+"coll": [],
+"inc": "1910",
+"k": "e029",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1931"
+],
+"pd": true
+},
+{
+"q": "Q117006713",
+"c": "Lebanon",
+"title": "without title",
+"artist": "Kahlil Gibran",
+"death": "1931",
+"sl": 0,
+"img": "Obra_sin_título_por_Gibran_Khalil_Gibran.jpg",
+"coll": [
+"Museo Soumaya"
+],
+"inc": "1915",
+"k": "e030",
+"tags": [],
+"inner": [],
+"pd": false
+},
+{
+"q": "Q135111864",
+"c": "Lebanon",
+"title": "Hands, Female, Nude, Baby",
+"artist": "Kahlil Gibran",
+"death": "1931",
+"sl": 0,
+"img": "Brooklyn_Museum_-_Hands_Female_Nude_Baby_-_Kahlil_Gibran.jpg",
+"coll": [
+"Brooklyn Museum"
+],
+"inc": "1919",
+"k": "e031",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1931"
+],
+"pd": true
+},
+{
+"q": "Q132147502",
+"c": "Lebanon",
+"title": "Nude (Nude – Carrie)",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Nude_(Nude_-_Carrie)_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1922",
+"k": "e032",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132147502\n |photo date = 2025-02-03 16:16:38\n"
+],
+"pd": true
+},
+{
+"q": "Q132148838",
+"c": "Lebanon",
+"title": "Italian Orientalist",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Italian_Orientalist_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1920",
+"k": "e033",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata    = q132148838\n |photo date  = 2025-02-03 16:21:17\n"
+],
+"pd": true
+},
+{
+"q": "Q132148840",
+"c": "Lebanon",
+"title": "Lady With a Rose",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Lady_With_a_Rose_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1907",
+"k": "e034",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148840\n |photo date = 2025-02-03 16:22:36\n"
+],
+"pd": true
+},
+{
+"q": "Q132148843",
+"c": "Lebanon",
+"title": "Infinity",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Infinity_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1916",
+"k": "e035",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148843\n |photo date = 2025-02-03 16:23:01\n"
+],
+"pd": true
+},
+{
+"q": "Q132148845",
+"c": "Lebanon",
+"title": "Self-Portrait",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Self-Portrait_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1928",
+"k": "e036",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148845\n |photo date = 2025-02-03 16:23:24\n"
+],
+"pd": true
+},
+{
+"q": "Q132148847",
+"c": "Lebanon",
+"title": "The Artist's Cousin",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_The_Artist's_Cousin_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1920",
+"k": "e037",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148847\n |photo date = 2025-02-03 16:23:40\n"
+],
+"pd": true
+},
+{
+"q": "Q132148849",
+"c": "Lebanon",
+"title": "Greek Merchant",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_Greek_Merchant_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1900",
+"k": "e038",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148849\n |photo date = 2025-02-03 16:24:17\n"
+],
+"pd": true
+},
+{
+"q": "Q132148851",
+"c": "Lebanon",
+"title": "L'Angelique",
+"artist": "Khalil Saleeby",
+"death": "1928",
+"sl": 0,
+"img": "Khalil_Saleeby_-_L'Angelique_-_AUB_Art_Collection.jpg",
+"coll": [
+"AUB Art Galleries and Collections"
+],
+"inc": "1920",
+"k": "e039",
+"tags": [
+"art photo",
+"licensed-pd"
+],
+"inner": [
+"wikidata   = q132148851\n |photo date = 2025-02-03 16:24:27\n"
+],
+"pd": true
+},
+{
+"q": "Q56230404",
+"c": "South Africa",
+"title": "Royal Visit 1925",
+"artist": "Harry Stratford Caldecott",
+"death": "1929",
+"sl": 0,
+"img": "Harry_Caldecott_-_Royal_Visit_1925_-_Google_Art_Project.jpg",
+"coll": [
+"South African National Gallery"
+],
+"inc": "1925",
+"k": "e040",
+"tags": [
+"pd-art-two-auto"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q56230417",
+"c": "South Africa",
+"title": "The Cricket Match (Malay Quarter)",
+"artist": "Harry Stratford Caldecott",
+"death": "1929",
+"sl": 0,
+"img": "Harry_Caldecott_-_The_Cricket_Match_(Malay_Quarter)_-_Google_Art_Project.jpg",
+"coll": [
+"South African National Gallery"
+],
+"inc": "1924",
+"k": "e041",
+"tags": [
+"pd-art-two"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q56239412",
+"c": "South Africa",
+"title": "City Hall, Cape Town 1917",
+"artist": "Robert Gwelo Goodman",
+"death": "1939",
+"sl": 0,
+"img": "Robert_Gwelo_Goodman_-_City_Hall,_Cape_Town_1917_-_Google_Art_Project.jpg",
+"coll": [
+"South African National Gallery"
+],
+"inc": "1917",
+"k": "e042",
+"tags": [
+"pd-art-two-auto"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q98144257",
+"c": "South Africa",
+"title": "The Karroo, Cape Of Good Hope At Evening",
+"artist": "Robert Gwelo Goodman",
+"death": "1939",
+"sl": 0,
+"img": "Robert_Gwelo_Goodman_-_The_Karroo,_Cape_Of_Good_Hope_At_Evening_-_1924P249_-_Birmingham_Museums_Trust.jpg",
+"coll": [
+"Birmingham Museums Trust"
+],
+"inc": "1923",
+"k": "e043",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1939"
+],
+"pd": true
+},
+{
+"q": "Q98151504",
+"c": "South Africa",
+"title": "Welgelegen, Near Groote Schur, South Africa",
+"artist": "Robert Gwelo Goodman",
+"death": "1939",
+"sl": 0,
+"img": "Robert_Gwelo_Goodman_-_Welgelegen,_Near_Groote_Schur,_South_Africa_-_1924P248_-_Birmingham_Museums_Trust.jpg",
+"coll": [
+"Birmingham Museums Trust"
+],
+"inc": "1924",
+"k": "e044",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1939"
+],
+"pd": true
+},
+{
+"q": "Q28016146",
+"c": "Syria",
+"title": "King George V (1865-1936)",
+"artist": "Moussa Ayoub",
+"death": "1955",
+"sl": 0,
+"img": "MOUSSA_AYOUB_(1873-1955)_King_George_V_(1865-1936)_-_RCIN_401162_-_Royal_Collection_of_the_United_Kingdom.jpg",
+"coll": [
+"Royal Collection"
+],
+"inc": "1914",
+"k": "e045",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-1923\n |deathyear=1955\n"
+],
+"pd": true
+},
+{
+"q": "Q119171016",
+"c": "Syria",
+"title": "Edward Cazalet (1894–1916)",
+"artist": "Moussa Ayoub",
+"death": "1955",
+"sl": 0,
+"img": "Portrait_of_Edward_Cazalet_(by_Moussa_Ayoub)_–_Eton_College.jpg",
+"coll": [
+"Eton College"
+],
+"inc": "1916",
+"k": "e046",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1955"
+],
+"pd": true
+},
+{
+"q": "Q119211811",
+"c": "Syria",
+"title": "Council of the College, 1926–1927",
+"artist": "Moussa Ayoub",
+"death": "1955",
+"sl": 0,
+"img": "1926-1927_Council_of_the_College_(by_Moussa_Ayoub)_–_Hunterian_Museum.jpg",
+"coll": [
+"Hunterian Museum"
+],
+"inc": "1928",
+"k": "e047",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1955"
+],
+"pd": true
+},
+{
+"q": "Q116136465",
+"c": "Turkey",
+"title": "Young Girl",
+"artist": "Abdülmecid II",
+"death": "1944",
+"sl": 0,
+"img": "Halife_Abdülmecid_Efendi_–_Young_Girl_–_Google_Art_Project.jpg",
+"coll": [
+"Sakıp Sabancı Museum"
+],
+"inc": "1906",
+"k": "e048",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-1923\n |deathyear=1944\n"
+],
+"pd": true
+},
+{
+"q": "Q115743450",
+"c": "Turkey",
+"title": "Kızkulesi (Maiden's Tower)",
+"artist": "Hoca Ali Rıza",
+"death": "1930",
+"sl": 0,
+"img": "Hoca_ali_rıza_kızkulesi_1894.jpg",
+"coll": [],
+"inc": "1894",
+"k": "e049",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1930"
+],
+"pd": true
+},
+{
+"q": "Q117529297",
+"c": "Turkey",
+"title": "Landscape",
+"artist": "Hoca Ali Rıza",
+"death": "1930",
+"sl": 0,
+"img": "Hoca_ali_rıza_manzara_1898.jpg",
+"coll": [],
+"inc": "1898",
+"k": "e050",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1930"
+],
+"pd": true
+},
+{
+"q": "Q117529948",
+"c": "Turkey",
+"title": "Kızkulesi (Maiden's Tower)",
+"artist": "Hoca Ali Rıza",
+"death": "1930",
+"sl": 0,
+"img": "Hoca_ali_rıza_kızkulesi_1904.jpg",
+"coll": [],
+"inc": "1904",
+"k": "e051",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1930"
+],
+"pd": true
+},
+{
+"q": "Q20472036",
+"c": "Turkey",
+"title": "Municipal Activity",
+"artist": "Hüseyin Avni Lifij",
+"death": "1927",
+"sl": 1,
+"img": "Kalkınma-Belediye_Faallyeti.jpg",
+"coll": [
+"Istanbul Painting and Sculpture Museum"
+],
+"inc": "1913",
+"k": "e052",
+"tags": [
+"art photo",
+"pd-art"
+],
+"inner": [
+"wikidata           = q20472036 \n |artist             = \n |title              = \n |description        = ",
+"pd-old-auto-expired|deathyear=1927"
+],
+"pd": true
+},
+{
+"q": "Q139744282",
+"c": "Turkey",
+"title": "Sultan Selim III in His Room",
+"artist": "Konstantin Kapıdağlı",
+"death": "1900",
+"sl": 1,
+"img": "Konstantin_Kapidagli_002.jpg",
+"coll": [
+"Topkapı Palace Museum"
+],
+"inc": "1803",
+"k": "e053",
+"tags": [
+"pd-art"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q139744901",
+"c": "Turkey",
+"title": "Enthronement ceremony of Selim III",
+"artist": "Konstantin Kapıdağlı",
+"death": "1900",
+"sl": 1,
+"img": "Konstantin_Kapidagli._Jülüs_ceremony_(Enthronement_ceremony)_of_Selim_III._c._1789._Topkapi_Saray_museum..jpg",
+"coll": [
+"National Palaces Painting Museum",
+"Topkapı Palace Museum"
+],
+"inc": "1789",
+"k": "e054",
+"tags": [
+"pd-art"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q110637856",
+"c": "Turkey",
+"title": "Posthumous portrait of sultan Mustafa II",
+"artist": "Levni",
+"death": "1732",
+"sl": 0,
+"img": "Mustafa_II_dressed_in_full_armour.JPG",
+"coll": [
+"Department of Islamic Arts of the Louvre"
+],
+"inc": "1715",
+"k": "e055",
+"tags": [
+"pd-old"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q28820578",
+"c": "Turkey",
+"title": "Sunset on the Sea",
+"artist": "Mıgırdiç Civanyan",
+"death": "1906",
+"sl": 0,
+"img": "M._Chivanyan,_Sunset_on_the_sea,_1900s.jpg",
+"coll": [
+"National Gallery of Armenia"
+],
+"inc": "1900",
+"k": "e056",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1906"
+],
+"pd": true
+},
+{
+"q": "Q25479053",
+"c": "Turkey",
+"title": "Kur’an Tilaveti / Reciting the Quran",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 3,
+"img": "Osman_Hamdi_Bey_-_Kur’an_Tilaveti_,_Reciting_the_Quran_-_Google_Art_Project.jpg",
+"coll": [
+"Sakıp Sabancı Museum"
+],
+"inc": "1910",
+"k": "e057",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-100-1923|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q31188374",
+"c": "Turkey",
+"title": "Turkish Street Scene",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 3,
+"img": "1888_Bey_Persischer_Teppichhändler_auf_der_Straße_anagoria.JPG",
+"coll": [
+"Alte Nationalgalerie"
+],
+"inc": "1888",
+"k": "e058",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q69257018",
+"c": "Turkey",
+"title": "Girl Reciting Qur'an",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 3,
+"img": "Young_woman_reading_(1880),_by_Osman_Hamdi_Bey.jpg",
+"coll": [
+"Islamic Arts Museum Malaysia",
+"http://www.wikidata.org/.well-known/genid/a5847158ea0ac04eef7f23e162f92709"
+],
+"inc": "1880",
+"k": "e059",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-1923|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q99486841",
+"c": "Turkey",
+"title": "Flowers in a White Vase",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 3,
+"img": "Osman_Hamdi_Bey_-_Beyaz_Vazoda_Çiçekler_,_Flowers_in_a_White_Vase_-_Google_Art_Project.jpg",
+"coll": [],
+"inc": "1876",
+"k": "e060",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-100-1923|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q6074944",
+"c": "Turkey",
+"title": "Naile Hanım Portresi / Portrait of Naile Hanım",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Osman_Hamdi_Bey_-_Naile_Hanım_Portresi_,_Portrait_of_Naile_Hanım_-_Google_Art_Project.jpg",
+"coll": [
+"Sakıp Sabancı Museum"
+],
+"inc": "1910",
+"k": "e061",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-100-1923|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q20470708",
+"c": "Turkey",
+"title": "Arzuhalci / Public Scribe",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Osman_Hamdi_Bey_-_Arzuhalci_,_Public_Scribe_-_Google_Art_Project.jpg",
+"coll": [
+"Sakıp Sabancı Museum"
+],
+"inc": "1910",
+"k": "e062",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-100-1923|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q25473610",
+"c": "Turkey",
+"title": "Ladies Taking A Walk",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Osman_Hamdi_Bey_002.jpg",
+"coll": [
+"Osman Hamdi Bey Museum"
+],
+"inc": "1887",
+"k": "e063",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q25479050",
+"c": "Turkey",
+"title": "Lilac Collecting Girl",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Osman_Hamdi_Bey_-_Leylak_Toplayan_Kız.jpg",
+"coll": [],
+"inc": "1881",
+"k": "e064",
+"tags": [
+"pd-old-100",
+"pd-turkey",
+"pd-uraa"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q25975637",
+"c": "Turkey",
+"title": "Girl With Pink Cap",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Pembe_Başlıklı_Kız.png",
+"coll": [
+"Pera Museum"
+],
+"inc": "1904",
+"k": "e065",
+"tags": [
+"cc-by-sa-4.0"
+],
+"inner": [],
+"pd": false
+},
+{
+"q": "Q31188051",
+"c": "Turkey",
+"title": "Kökenoğlu Rıza Efendi",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Kökenoğlu_Rıza_Efendi.png",
+"coll": [
+"Pera Museum"
+],
+"inc": "1871",
+"k": "e066",
+"tags": [
+"cc-by-sa-4.0",
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1910"
+],
+"pd": true
+},
+{
+"q": "Q50113263",
+"c": "Turkey",
+"title": "Fountain of Youth",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 2,
+"img": "Berlin,_Alte_Nationalgalerie,_Osman_Hamdi_Bey,_der_Wunderbrunnen.JPG",
+"coll": [
+"Alte Nationalgalerie"
+],
+"inc": "1904",
+"k": "e067",
+"tags": [],
+"inner": [],
+"pd": false
+},
+{
+"q": "Q112971979",
+"c": "Turkey",
+"title": "Koranic Instruction",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 1,
+"img": "Koranic_Instruction_by_Osman_Hamdy_Bey,_1890.jpg",
+"coll": [
+"Najd Collection",
+"http://www.wikidata.org/.well-known/genid/b4095b42a989aca35ee7cfc0ddebfb66"
+],
+"inc": "1890",
+"k": "e068",
+"tags": [
+"pd-old-100-1923"
+],
+"inner": [],
+"pd": true
+},
+{
+"q": "Q119155928",
+"c": "Turkey",
+"title": "A Young Emir Studying",
+"artist": "Osman Hamdi Bey",
+"death": "1910",
+"sl": 0,
+"img": "Osman_Hamdi_(1842-1910)_-_A_Young_Emir_Studying_-_WAG_2953_-_Walker_Art_Gallery.jpg",
+"coll": [
+"Walker Art Gallery"
+],
+"inc": "1905",
+"k": "e069",
+"tags": [
+"pd-art"
+],
+"inner": [
+"pd-old-auto-expired|deathyear=1910"
+],
+"pd": true
+}
+]
