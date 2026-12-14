@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>if(location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
+  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Artchive</title>
@@ -2307,7 +2307,7 @@
       transition: background 900ms ease, backdrop-filter 900ms ease, -webkit-backdrop-filter 900ms ease; }
     .pv-welcome[hidden] { display: none; }
     .pv-welcome.show { background: rgba(0,0,0,.42); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
-    .pv-welcome-in { width: max-content; max-width: min(640px, 100%); padding: 40px 48px 40px; background: var(--bg-elevated, #141414); border: 1px solid var(--border);
+    .pv-welcome-in { width: max-content; max-width: min(640px, 100%); max-height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 40px 48px 40px; background: var(--bg-elevated, #141414); border: 1px solid var(--border);
       box-shadow: 0 30px 80px rgba(0,0,0,.5); opacity: 0; transform: translateY(14px) scale(.985);
       transition: opacity 700ms cubic-bezier(.22,.61,.36,1) 120ms, transform 900ms cubic-bezier(.22,.61,.36,1) 120ms; }
     .pv-welcome.show .pv-welcome-in { opacity: 1; transform: none; }
@@ -9071,7 +9071,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       card.tabIndex = -1; setTimeout(() => card.focus({ preventScroll: true }), 60);
     };
     card.addEventListener('click', close);
-    card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
+    // A scroll closes the card, unless the card is taller than the screen (a small phone, a phone on its side): then it scrolls (14 Dec 2026).
+    const inner = card.querySelector('.pv-welcome-in'), tall = () => inner.scrollHeight > inner.clientHeight + 2;
+    const scrollAway = () => { if (!tall()) close(); };
+    card.addEventListener('wheel', scrollAway, { passive: true }); card.addEventListener('touchmove', scrollAway, { passive: true });
     document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq, .pv-mail'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#((w|b|c)[\/=]|cut$)/.test(location.hash) || /[?&]q=/.test(location.search);
@@ -10238,7 +10241,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="c79313fb02">
+<script id="pvDoors" data-jsv="9a4571d70a">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
