@@ -445,12 +445,6 @@
 "n": 52
 },
 {
-"name": "Vasily Perov",
-"born": 1834,
-"died": 1882,
-"n": 52
-},
-{
 "name": "Polykleitos",
 "born": -489,
 "died": -419,
@@ -544,12 +538,6 @@
 "name": "Michelozzo",
 "born": 1396,
 "died": 1472,
-"n": 43
-},
-{
-"name": "Nadežda Petrović",
-"born": 1873,
-"died": 1915,
 "n": 43
 },
 {
@@ -705,13 +693,6 @@
 "year": 1888,
 "holder": null,
 "n": 31
-},
-{
-"name": "The Painter's Studio",
-"maker": "Gustave Courbet",
-"year": 1850,
-"holder": "Musée d'Orsay",
-"n": 30
 },
 {
 "name": "The Source",
