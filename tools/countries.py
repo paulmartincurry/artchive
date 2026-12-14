@@ -95,6 +95,7 @@ C = [
  ('Turkey', ME, r'Turkey|Türkiye|Turkish|Ottoman|Istanbul|Constantinople|Byzanti|Anatolia|Asia Minor|Iznik|Bursa|Ephesus|Smyrna|Izmir|Pergamon|'
                 r'Troy\b|Hittite|Lydia|Phrygia|Cappadocia|Caria|Ionia|Konya|Milesian|Uşak|Ushak|Ladik|Ghiordes|Kula\b|Halicarnassus|Bodrum|Sardis|Miletus|Aphrodisias|Antioch|Edessa|Urfa|Trebizond|Nicaea|Ankara'),
  ('Egypt', ME, r'Egypt|Cairo|Luxor|Karnak|Amarna|Giza|Memphis \(Egypt|Saqqara|Alexandria|Sinai|Fayum|Faiyum|Coptic|Abydos|Aswan|Nile\b|Mamluk|Fatimid|Ptolemaic|Pharao|Dendera|Edfu|Deir el|Hermopolis|Akhmim|Antinoopolis|Oxyrhynchus|Naukratis'),
+ ('South Sudan', AF, r'South Sudan'),
  ('Sudan', AF, r'Sudan|Nubia|Kush|Meroë|Meroe|Kerma|Napata'),
  ('Libya', ME, r'Libya|Cyrene|Tripoli|Leptis'), ('Tunisia', ME, r'Tunis|Carthage|Kairouan|El Djem'),
  ('Algeria', ME, r'Algeri|Constantine \(Alg|Hippo Regius'), ('Morocco', ME, r'Morocc|Marrakesh|Marrakech|Fez\b|Fès|Tangier|Rabat|Meknes'),
