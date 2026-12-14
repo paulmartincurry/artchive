@@ -6,45 +6,47 @@ The counts come from the `country` field (`tools/countries.py`) and show in the 
 
 ## Where the art stands (artworks per country)
 
-| Country | Before round one | After round one | After round two | After round three |
-|---|---|---|---|---|
-| Scotland | 38 | 38 | 145 |  |
-| Korea | 72 | 76 | 136 |  |
-| Russia | 91 | 132 |  | 184 |
-| Norway | 66 | 89 |  |  |
-| Ireland | 22 | 44 |  | 66 |
-| Hungary | 16 | 41 |  | 79 |
-| Australia | 3 | 33 | 111 |  |
-| Canada | 16 | 30 | 77 |  |
-| Brazil | 6 | 25 | 77 |  |
-| Portugal | 1 | 21 |  | 36 |
-| Argentina | 3 | 16 |  |  |
-| New Zealand | 7 | 13 |  |  |
-| Armenia | 9 | 13 |  | 16 |
-| Estonia | 1 | 11 |  | 15 |
-| Ukraine | 7 | 11 |  | 36 |
-| Venezuela | 0 | 8 |  |  |
-| Philippines | 4 | 8 |  |  |
-| Chile | 6 | 8 |  |  |
-| Latvia | 0 | 5 |  | 18 |
-| Georgia | 0 | 3 |  | 6 |
-| Uruguay | 0 | 3 |  |  |
-| Bulgaria | 1 | 3 |  | 9 |
-| Cuba | 1 | 2 |  |  |
-| Albania | 0 | 1 |  |  |
-| Wales |  | 2 |  | 23 |
-| Czechia | 37 | 44 |  | 71 |
-| Romania |  | 47 |  | 54 |
-| Slovenia | 0 | 0 |  | 12 |
-| Serbia | 0 | 1 |  | 9 |
-| Croatia | 0 | 1 |  | 7 |
-| Lithuania |  | 5 |  | 9 |
-| Belarus | 0 | 0 |  | 3 |
-| Iceland | 0 | 0 |  | 1 |
+| Country | Before round one | After round one | After round two | After round three | After round four |
+|---|---|---|---|---|---|
+| Scotland | 38 | 38 | 145 |  |  |
+| Korea | 72 | 76 | 136 |  |  |
+| Russia | 91 | 132 |  | 184 |  |
+| Norway | 66 | 89 |  |  |  |
+| Ireland | 22 | 44 |  | 66 |  |
+| Hungary | 16 | 41 |  | 79 |  |
+| Australia | 3 | 33 | 111 |  |  |
+| Canada | 16 | 30 | 77 |  |  |
+| Brazil | 6 | 25 | 77 |  |  |
+| Portugal | 1 | 21 |  | 36 |  |
+| Argentina | 3 | 16 |  |  | 71 |
+| New Zealand | 7 | 13 |  |  | 60 |
+| Armenia | 9 | 13 |  | 16 |  |
+| Estonia | 1 | 11 |  | 15 |  |
+| Ukraine | 7 | 11 |  | 36 |  |
+| Venezuela | 0 | 8 |  |  | 17 |
+| Philippines | 4 | 8 |  |  | 33 |
+| Chile | 6 | 8 |  |  | 20 |
+| Latvia | 0 | 5 |  | 18 |  |
+| Georgia | 0 | 3 |  | 6 |  |
+| Uruguay | 0 | 3 |  |  |  |
+| Bulgaria | 1 | 3 |  | 9 |  |
+| Cuba | 1 | 2 |  |  |  |
+| Albania | 0 | 1 |  |  |  |
+| Wales |  | 2 |  | 23 |  |
+| Czechia | 37 | 44 |  | 71 |  |
+| Romania |  | 47 |  | 54 |  |
+| Slovenia | 0 | 0 |  | 12 |  |
+| Serbia | 0 | 1 |  | 9 |  |
+| Croatia | 0 | 1 |  | 7 |  |
+| Lithuania |  | 5 |  | 9 |  |
+| Belarus | 0 | 0 |  | 3 |  |
+| Iceland | 0 | 0 |  | 1 |  |
 
 Also fed, not thin: Spain 310 to 350, Czechia 37 to 44, Poland, Denmark, Greece, Mexico, Peru, Iran, Turkey (a few each).
 
 Still thin after round three: Iceland (1), Belarus (3), Georgia (6), Croatia (7), Serbia, Bulgaria and Lithuania (9 each), Slovenia (12). Commons has little more for them in files big enough, so the next step there is each country's own holders. Not touched yet: Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Finland beyond the Ateneum set, Albania, North Macedonia, Bosnia, Montenegro, Moldova.
+
+Round four also fed, from a low start: Thailand 20 to 71, Vietnam 11 to 36, Colombia 20 to 44, Sri Lanka 2 to 22, Myanmar 10 to 26, Ecuador 6 to 22, Uruguay 3 to 17, Bolivia 6 to 12, Mongolia 4 to 10, Bangladesh 2 to 8, Cuba 2 to 8, Puerto Rico 4 to 9. Still thin after round four: Cuba, Puerto Rico, Bangladesh (under 10), Bolivia, Mongolia, and one work each for Taiwan, Paraguay and El Salvador; nothing at all for Laos, Haiti, Nicaragua. Round five is Africa and the Middle East: by modern country the site has nothing for the Democratic Republic of the Congo, Kenya, Senegal or Saudi Arabia, and under ten for South Africa (3), Lebanon (3), Algeria (3), Tunisia (4), Ghana (6), Israel (9); Egypt, Iran, Turkey, Ethiopia, Iraq, Syria and Nigeria are already well fed.
 
 ## Method that works (round one)
 
@@ -78,6 +80,20 @@ What changed in the method:
 - **Notes from 22 Wikipedias.** `notes/sl.py` asks Wikidata for every article on the work and on the maker, `notes/fw.py` fetches the work's own-language article first. Russian 46, English 43, Hungarian 37, Czech 27, Ukrainian 24, Portuguese 15, Latvian 13, Slovenian 10, Serbian 8, and a few each from Romanian, Bulgarian, Croatian, Lithuanian, Polish, Estonian, Armenian, Belarusian, Georgian, Italian, French, Dutch, German and Icelandic. 105 works have an article of their own; the rest lean on the maker's article, so those notes are the picture plus facts about the maker.
 
 Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand, the National Museum of Korea, Vietnam and Thailand through objects); (5) Africa and the Middle East. The small countries above need their own holders, not more Commons.
+
+## Round four (14 Dec 2026): Latin America beyond Brazil, and Asia
+
+404 works, `grow: 'countries4'`, kit in `tools/round/countries4/` (paintings at the top level, `cma/` and `met/` for the object picks, `notes/` for the notes kit). Full log in docs/HISTORY.md. What worked: for South-East Asia, Sri Lanka and Mongolia the art that meets the bar is sculpture, ceramics and manuscripts, so the round took objects from Cleveland (`?culture=<country>&cc0=1`) and the Met's Open Access API (search by `geoLocation` and department, public-domain only, picked from contact sheets); painting came from Wikidata and Commons as before.
+
+### Held from round four: find a bigger file, a date or a clean attribution
+
+- About 25 New Zealand pictures whose only Commons file is a 480 px Auckland Art Gallery copy (Goldie, Lindauer, Van der Velden, Hodgkins and others; listed in `held.json`). Te Papa has an API with "No known copyright restrictions" images, but it needs a key: ask Paul before registering.
+- No date on record: Luna's Una Chula II, Hidalgo's After the Typhoon and A Lady in the Moonlight, Holguín's Virgin of the Rosary, works by Morel and Lira, Pueyrredón's Assassination of Maza, Villalpando's Annunciation.
+- Lindauer's Ana Rupene and Child (Pitt Rivers): record date "1860s" is impossible; other versions exist with real dates.
+- Doña Mariana Belsunse (Bermejo or Díaz: attribution unsettled). Barradas and Figari: files too small.
+- Puerto Rico: the Smithsonian American Art Museum's Teodoro Vidal Collection (Campeche and santos) through the Smithsonian API; needs the key from Paul's private memory.
+- Commons category crawls not yet done for Oller, Andrés de Santa María, Epifanio Garay, Juan Francisco González, Reverón, Romañach.
+- Trimmed for Mexico and Peru (good, under the score floor for countries that are not thin): 27 in `trimmed.json`, including a casta painting.
 
 ### Held from round three (good pictures, file under 700 px): find a bigger file
 
@@ -136,3 +152,5 @@ Under the children line: Sorolla's naked boys on the beach, Munch's Puberty, Ham
 - Round two: three works are label only because no article says anything about them (VAULT-21053, 21125, 21126). Parreiras's The End of Romance is 1915 on Wikidata and 1912 in the Portuguese article's list; the label keeps 1915. The English article calls The Skating Minister "attributed to" Raeburn while the holder and Wikidata give it to him; the label follows the holder.
 - Round three, where things are filed. Makers born in what is now Ukraine went to Ukraine where the candidate list had them there (Kuindzhi, Kuznetsov, Bashkirtseff), while Repin, Malevich, Aivazovsky, Levitsky and Borovikovsky stay under Russia as the site already had them. Lavery and Orpen are under Ireland. Gwen John and Richard Wilson are under Wales, though one older Gwen John still reads England. Pascin is under Bulgaria, Yehuda Pen under Belarus, Arthur Segal under Romania. Say if any of these should move.
 - Round three: one work is label only (VAULT-21550, Ženíšek's Oldřich and Božena; no article found). Thirteen have no holder on the label (VAULT-21410, 21411, 21449, 21458, 21485, 21490, 21511, 21561 to 21566) and 72 no medium, because neither Wikidata nor Commons states one. Levitan's Above Eternal Peace takes its holder (Tretyakov Gallery) from the Russian article.
+- Round four: Goldie's and Lindauer's portraits of named Māori sitters are in (Te Aho, Guide Sophia and two more, VAULT-21894, 21895, 21912, 21913). They are public domain and widely reproduced, but descendants regard them as ancestors, and commercial reuse of them is a sore point in New Zealand. Asked of Paul 14 Dec 2026: keep, or keep off the print and poster tools.
+- Round four filing: Gil de Castro's Isabel Riquelme is under Chile (painted there, of a Chilean sitter) though he was Peruvian; Frances Hodgkins (d. 1947) is in on Commons public-domain tags for works before 1930.
