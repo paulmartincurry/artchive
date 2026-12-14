@@ -39,6 +39,9 @@ with cf.ThreadPoolExecutor(10) as ex:
 json.dump(done, open(resf, 'w'))
 # One more try for anything that failed, so a blip on the night doesn't read as a break.
 again = [(k, u) for k, u in todo if done[k] not in ('ok', 'skip-commons')]
+fetched = [k for k, _ in todo if done[k] != 'skip-commons']
+if fetched and len(again) > 0.8 * len(fetched):
+    print('most images failed: this machine looks blocked, skipping the retry', flush=True); again = []
 if again:
     print('retrying', len(again), flush=True)
     with cf.ThreadPoolExecutor(5) as ex:
