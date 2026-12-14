@@ -308,15 +308,17 @@
     return c;
   }
 
+  // On a phone or tablet the keyboard hints mean nothing: say what the fingers do (simulated iPhone pass, 14 Dec 2026).
+  const TOUCH = (() => { try { return matchMedia('(pointer: coarse)').matches && !matchMedia('(pointer: fine)').matches; } catch (e) { return false; } })();
   function build() {
     root = document.createElement('div'); root.className = 'pv-dip pv-studio pv-cut'; root.hidden = true;
     root.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas aria-label="Board canvas"></canvas><div class="pv-dx-msg" hidden></div></div>
       <div class="pv-dx-side"><div class="pv-st-title">Collage</div><div class="pv-st-tabs"><span class="pv-st-mode pv-cut-board"></span></div><div class="pv-st-body">
-        <div class="pv-dx-note">Tap a work below to put it on the canvas. Drag to move; scroll or pinch to size; [ and ] turn.</div>
+        <div class="pv-dx-note">${TOUCH ? 'Tap a work below to put it on the canvas. Drag to move; pinch to size and turn.' : 'Tap a work below to put it on the canvas. Drag to move; scroll or pinch to size; [ and ] turn.'}</div>
         <div class="pv-cut-piece" hidden></div>
         <div class="pv-dx-h">On this board</div><div class="pv-cut-kit"></div><div class="pv-dx-note pv-cut-bnote" hidden></div>
         <details class="pv-cut-more"><summary>Add pieces</summary>
-          <div class="pv-dx-note">Ready-cut pieces from the archive. Deal (or space) adds a handful; deal again to swap them. Keep the ones you want on the board.</div>
+          <div class="pv-dx-note">Ready-cut pieces from the archive. Deal${TOUCH ? '' : ' (or space)'} adds a handful; deal again to swap them. Keep the ones you want on the board.</div>
           <button type="button" class="pv-cut-spin" data-deal="1">Deal</button>
           <div class="pv-dx-g pv-cut-dn" style="grid-template-columns:repeat(4,1fr)"></div>
           <div class="pv-dx-h">Themes</div><div class="pv-dx-note">Tap to pick, tap again to cross out.</div><div class="pv-cut-chips"></div>

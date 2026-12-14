@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>if(location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
+  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Artchive</title>
@@ -2307,7 +2307,7 @@
       transition: background 900ms ease, backdrop-filter 900ms ease, -webkit-backdrop-filter 900ms ease; }
     .pv-welcome[hidden] { display: none; }
     .pv-welcome.show { background: rgba(0,0,0,.42); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
-    .pv-welcome-in { width: max-content; max-width: min(640px, 100%); padding: 40px 48px 40px; background: var(--bg-elevated, #141414); border: 1px solid var(--border);
+    .pv-welcome-in { width: max-content; max-width: min(640px, 100%); max-height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 40px 48px 40px; background: var(--bg-elevated, #141414); border: 1px solid var(--border);
       box-shadow: 0 30px 80px rgba(0,0,0,.5); opacity: 0; transform: translateY(14px) scale(.985);
       transition: opacity 700ms cubic-bezier(.22,.61,.36,1) 120ms, transform 900ms cubic-bezier(.22,.61,.36,1) 120ms; }
     .pv-welcome.show .pv-welcome-in { opacity: 1; transform: none; }
@@ -2582,12 +2582,23 @@
     .pv-tl-ticks span { position: absolute; top: 5px; transform: translateX(-50%); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--text-muted); white-space: nowrap; }
     .pv-tl-ticks span:first-child { transform: none; }
     .pv-tl-ticks span:last-child { transform: translateX(-100%); }
-    .pv-map { display: block; width: 100%; height: auto; margin: 2px 0 10px; }
-    .pv-map-sphere { fill: none; stroke: var(--border-rule); stroke-width: .6; }
-    .pv-map path[data-pv-opt] { fill: var(--text-muted); opacity: .34; stroke: var(--bg-elevated, #141413); stroke-width: .5; cursor: pointer; transition: fill 160ms ease, opacity 160ms ease; }
+    .pv-map { display: block; width: 100%; height: auto; max-height: 44vh; margin: 2px 0 10px; }
+    .pv-map-sphere { fill: none; stroke: var(--border-rule); stroke-width: .6; vector-effect: non-scaling-stroke; }
+    .pv-map path[data-pv-opt] { fill: var(--text-muted); opacity: .34; stroke: var(--bg-elevated, #141413); stroke-width: .5; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill 160ms ease, opacity 160ms ease; }
+    /* countries (14 Dec 2026): drawn over a picked region; the map glides to the region, then to the country */
+    .pv-map.is-zoom path[data-pv-opt] { opacity: 0; }
+    .pv-map.is-zoom path[data-pv-opt].is-hot { opacity: .1; }
+    .pv-map-bg path { fill: var(--text-muted); opacity: .16; stroke: var(--bg-elevated, #141413); stroke-width: .5; vector-effect: non-scaling-stroke; pointer-events: none; }
+    .pv-map path[data-pv-cty] { fill: var(--text-muted); opacity: .5; stroke: var(--bg-elevated, #141413); stroke-width: .7; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill 200ms ease, opacity 200ms ease; animation: pvCtyIn 420ms ease both; }
+    .pv-map path[data-pv-cty].is-hot { opacity: .85; }
+    .pv-map path[data-pv-cty].is-on { fill: var(--accent); opacity: 1; }
+    .pv-map path[data-pv-cty].is-dim { opacity: .3; }
+    @keyframes pvCtyIn { from { opacity: 0; } }
+    .pv-map.is-moving path[data-pv-cty] { animation: none; }
     .pv-map path[data-pv-opt].is-hot { opacity: .62; }
     .pv-map path[data-pv-opt].is-on { fill: var(--accent); opacity: 1; }
     .pv-map path[data-pv-opt].is-none { opacity: .14; }
+    .pv-map.is-zoom path[data-pv-opt], .pv-map.is-zoom path[data-pv-opt].is-on, .pv-map.is-zoom path[data-pv-opt].is-none { opacity: 0; }
     .pv-map-names { display: flex; flex-wrap: wrap; gap: 0 18px; }
     .pv-map-name { background: none; border: 0; padding: 4px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.02rem; color: var(--text-muted); cursor: pointer; }
     .pv-map-name em { font-style: normal; font-family: inherit; font-size: 0.72rem; margin-left: 6px; opacity: .6; }
@@ -7927,6 +7938,57 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const B = location.pathname.replace(/[^/]*$/, '');
     return mapP || (mapP = fetch(B + 'data/regions.json').then(r => r.json()).then(j => (MAP = j)).catch(() => null));
   }
+  // country outlines and region frames, same projection (tools/maps): fetched behind the map, the first time it opens
+  let CMAP = null, cmapP = null;
+  function loadCountryMap() {
+    const B = location.pathname.replace(/[^/]*$/, '');
+    return cmapP || (cmapP = fetch(B + 'data/countries-map.json').then(r => r.json()).then(j => (CMAP = j)).catch(() => { cmapP = null; return null; }));
+  }
+  // ---- the glide: the map's viewBox eases from where it is to the picked region or country ----
+  const WORLD = [0, 0, 720, 360];
+  let mapVB = WORLD.slice(), mapTo = WORLD.slice(), mapRaf = 0;
+  function frameFor(boxes) {
+    if (!boxes.length) return WORLD.slice();
+    let [x0, y0, x1, y1] = boxes.reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]);
+    let w = Math.max(x1 - x0, 6), h = Math.max(y1 - y0, 3);
+    w *= 1.45; h *= 1.45;                                  // room round the edges
+    if (w / h < 2) w = h * 2; else h = w / 2;              // the panel's 2 : 1
+    w = Math.max(w, 26); h = w / 2;                        // a speck like Monaco still shows its coast
+    if (w > 720) return WORLD.slice();
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    return [cx - w / 2, cy - h / 2, w, h];
+  }
+  function mapTarget() {
+    if (!CMAP) return sel.region.size ? frameFor([...sel.region].map(r => MAP_RB(r)).filter(Boolean)) : WORLD.slice();
+    const cs = [...sel.country].map(c => CMAP.countries[c] && CMAP.countries[c].b).filter(Boolean);
+    if (cs.length) return frameFor(cs);
+    return frameFor([...sel.region].map(r => CMAP.regions[r]).filter(Boolean));
+  }
+  const MAP_RB = r => CMAP && CMAP.regions[r];
+  function setVB(svg, v) { if (svg) svg.setAttribute('viewBox', v.map(n => n.toFixed(3)).join(' ')); }
+  function glide() {
+    const to = mapTarget();
+    if (to.every((v, i) => Math.abs(v - mapTo[i]) < 1e-6) && mapRaf) return;
+    mapTo = to;
+    cancelAnimationFrame(mapRaf); mapRaf = 0;
+    if (to.every((v, i) => Math.abs(v - mapVB[i]) < 1e-3)) return;
+    const svg0 = pop.querySelector('.pv-map');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !svg0) { mapVB = to.slice(); setVB(svg0, mapVB); return; }
+    const from = mapVB.slice(), t0 = performance.now();
+    const fc = [from[0] + from[2] / 2, from[1] + from[3] / 2], tc = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    const lw0 = Math.log(from[2]), lw1 = Math.log(to[2]);
+    const dur = Math.min(1300, 650 + 120 * Math.abs(lw1 - lw0));   // longer for a deeper zoom
+    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const step = (now) => {
+      const t = Math.min(1, (now - t0) / dur), e = ease(t), w = Math.exp(lw0 + (lw1 - lw0) * e), h = w / 2;
+      const cx = fc[0] + (tc[0] - fc[0]) * e, cy = fc[1] + (tc[1] - fc[1]) * e;
+      mapVB = [cx - w / 2, cy - h / 2, w, h];
+      const svg = pop.querySelector('.pv-map'); setVB(svg, mapVB);
+      if (svg) svg.classList.toggle('is-moving', t < 1);
+      mapRaf = t < 1 ? requestAnimationFrame(step) : 0;
+    };
+    mapRaf = requestAnimationFrame(step);
+  }
 
   const sel = {}; FACETS.forEach(f => sel[f.id] = new Set());
   // ---- countries: each region lists the countries of the works on it (a country can sit under two, as Hawaiʻi does) ----
@@ -8611,7 +8673,21 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     const base = countBase('region'), cnt = {};
     base.forEach(w => { if (w.place) cnt[w.place] = (cnt[w.place] || 0) + 1; });
+    if (!CMAP) loadCountryMap().then(j => { if (j && openId === 'region') drawPop(); });
+    // once the outlines are here and a region is picked, the map turns into countries: every land outline faint,
+    // the countries with works in the picked regions brighter and clickable; the region shapes stay as invisible click areas
+    const zoom = !!CMAP && (sel.region.size > 0 || sel.country.size > 0);
     const paths = MAP.regions.map(r => `<path data-pv-opt="${esc(r.id)}" class="${sel.region.has(r.id) ? 'is-on' : ''}${cnt[r.id] ? '' : ' is-none'}" d="${r.d}"><title>${esc(r.id)} · ${(cnt[r.id] || 0).toLocaleString()}</title></path>`).join('');
+    let cpaths = '', bg = '';
+    const BG_SKIP = { 'United Kingdom': 1, 'Tibet': 1, 'Martinique': 1, 'Guadeloupe': 1, 'French Guiana': 1 };   // drawn inside another outline
+    if (zoom) bg = Object.keys(CMAP.countries).filter(c => !BG_SKIP[c]).map(c => `<path d="${CMAP.countries[c].d}"></path>`).join('');
+    if (CMAP) {
+      const cn = {}; base.forEach(w => { if (w.country && sel.region.has(w.place)) cn[w.country] = (cn[w.country] || 0) + 1; });
+      const anyOn = [...sel.country].some(c => cn[c]);
+      const ar = c => { const b = CMAP.countries[c].b; return (b[2] - b[0]) * (b[3] - b[1]); };   // big first, so England sits on the UK and Tibet on China
+      cpaths = Object.keys(cn).filter(c => CMAP.countries[c]).sort((a, b) => (sel.country.has(a) - sel.country.has(b)) || ar(b) - ar(a))
+        .map(c => `<path data-pv-cty="${esc(c)}" class="${sel.country.has(c) ? 'is-on' : anyOn ? 'is-dim' : ''}" d="${CMAP.countries[c].d}"><title>${esc(c)} · ${cn[c].toLocaleString()}</title></path>`).join('');
+    }
     const list = PLACES.map(r => `<button type="button" class="pv-map-name${sel.region.has(r) ? ' is-on' : ''}" data-pv-opt="${esc(r)}" data-place="${esc(r)}" aria-pressed="${sel.region.has(r)}">${esc(r)}<em>${(cnt[r] || 0).toLocaleString()}</em></button>`).join('');
     // the countries of each picked region, most works first
     const ccnt = {}, rc = regionCountries();
@@ -8623,15 +8699,16 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }).join('');
     const n = state.currentList.length;
     pop.innerHTML = `<h3>Region <span style="letter-spacing:0;text-transform:none;opacity:.7">· choose one or more</span></h3>` +
-      `<svg class="pv-map" viewBox="0 0 ${MAP.w} ${MAP.h}" aria-label="World map of regions"><path class="pv-map-sphere" d="${MAP.sphere}"></path>${paths}</svg>` +
+      `<svg class="pv-map${zoom ? ' is-zoom' : ''}" viewBox="${mapVB.map(n => n.toFixed(3)).join(' ')}" aria-label="World map of regions and countries"><path class="pv-map-sphere" d="${MAP.sphere}"></path><g class="pv-map-bg">${bg}</g>${paths}<g class="pv-map-ctys">${cpaths}</g></svg>` +
       `<div class="pv-map-names">${list}</div>` + (ctys ? `<div class="pv-ctys">${ctys}</div>` : `<p class="pv-cty-hint">Pick a region to see its countries.</p>`) +
       `<div class="pv-done"><span data-pv-count="1">${n.toLocaleString()} works</span>` +
       (sel.region.size || sel.country.size ? `<button type="button" data-pv-clear="1">Clear region</button>` : '') + `<button type="button" data-pv-close="1">Done</button></div>`;
+    glide();
   }
-  // hovering a region lights its name, and the other way round
-  const mapHot = (id) => pop.querySelectorAll('.pv-map [data-pv-opt], .pv-map-name').forEach(el => el.classList.toggle('is-hot', !!id && el.dataset.pvOpt === id));
-  pop.addEventListener('pointerover', e => { if (openId !== 'region') return; const t = e.target.closest('[data-pv-opt]'); mapHot(t ? t.dataset.pvOpt : ''); });
-  pop.addEventListener('pointerleave', () => { if (openId === 'region') mapHot(''); });
+  // hovering a region or a country lights its name, and the other way round
+  const mapHot = (k, id) => pop.querySelectorAll('.pv-map [data-pv-opt], .pv-map [data-pv-cty], .pv-map-name').forEach(el => el.classList.toggle('is-hot', !!id && (k === 'opt' ? el.dataset.pvOpt : el.dataset.pvCty) === id));
+  pop.addEventListener('pointerover', e => { if (openId !== 'region') return; const t = e.target.closest('[data-pv-opt], [data-pv-cty]'); mapHot(t && t.dataset.pvCty ? 'cty' : 'opt', t ? (t.dataset.pvCty || t.dataset.pvOpt) : ''); });
+  pop.addEventListener('pointerleave', () => { if (openId === 'region') mapHot('opt', ''); });
   function close() { openId = ''; drawTools(); drawPop(); }
   window.pvClosePop = () => { if (openId) close(); };
 
@@ -8994,7 +9071,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       card.tabIndex = -1; setTimeout(() => card.focus({ preventScroll: true }), 60);
     };
     card.addEventListener('click', close);
-    card.addEventListener('wheel', close, { passive: true }); card.addEventListener('touchmove', close, { passive: true });
+    // A scroll closes the card, unless the card is taller than the screen (a small phone, a phone on its side): then it scrolls (14 Dec 2026).
+    const inner = card.querySelector('.pv-welcome-in'), tall = () => inner.scrollHeight > inner.clientHeight + 2;
+    const scrollAway = () => { if (!tall()) close(); };
+    card.addEventListener('wheel', scrollAway, { passive: true }); card.addEventListener('touchmove', scrollAway, { passive: true });
     document.addEventListener('keydown', (e) => { if (!card.hidden && (e.key === 'Escape' || (e.key === 'Enter' && !(e.target && e.target.closest && e.target.closest('.pv-letters, .pv-faq, .pv-mail'))))) { e.preventDefault(); e.stopPropagation(); close(); } }, true);
     let seen = false; try { seen = localStorage.getItem('pvWelcomeSeen') === '1'; } catch (e) {}
     const deep = /^#((w|b|c)[\/=]|cut$)/.test(location.hash) || /[?&]q=/.test(location.search);
@@ -10161,7 +10241,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="c79313fb02">
+<script id="pvDoors" data-jsv="9a4571d70a">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
