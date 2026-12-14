@@ -6,36 +6,45 @@ The counts come from the `country` field (`tools/countries.py`) and show in the 
 
 ## Where the art stands (artworks per country)
 
-| Country | Before round one | After round one | After round two |
-|---|---|---|---|
-| Scotland | 38 | 38 | 145 |
-| Korea | 72 | 76 | 136 |
-| Russia | 91 | 132 |  |
-| Norway | 66 | 89 |  |
-| Ireland | 22 | 44 |  |
-| Hungary | 16 | 41 |  |
-| Australia | 3 | 33 | 111 |
-| Canada | 16 | 30 | 77 |
-| Brazil | 6 | 25 | 77 |
-| Portugal | 1 | 21 |  |
-| Argentina | 3 | 16 |  |
-| New Zealand | 7 | 13 |  |
-| Armenia | 9 | 13 |  |
-| Estonia | 1 | 11 |  |
-| Ukraine | 7 | 11 |  |
-| Venezuela | 0 | 8 |  |
-| Philippines | 4 | 8 |  |
-| Chile | 6 | 8 |  |
-| Latvia | 0 | 5 |  |
-| Georgia | 0 | 3 |  |
-| Uruguay | 0 | 3 |  |
-| Bulgaria | 1 | 3 |  |
-| Cuba | 1 | 2 |  |
-| Croatia, Serbia, Albania | 0 | 1 each |  |
+| Country | Before round one | After round one | After round two | After round three |
+|---|---|---|---|---|
+| Scotland | 38 | 38 | 145 |  |
+| Korea | 72 | 76 | 136 |  |
+| Russia | 91 | 132 |  | 184 |
+| Norway | 66 | 89 |  |  |
+| Ireland | 22 | 44 |  | 66 |
+| Hungary | 16 | 41 |  | 79 |
+| Australia | 3 | 33 | 111 |  |
+| Canada | 16 | 30 | 77 |  |
+| Brazil | 6 | 25 | 77 |  |
+| Portugal | 1 | 21 |  | 36 |
+| Argentina | 3 | 16 |  |  |
+| New Zealand | 7 | 13 |  |  |
+| Armenia | 9 | 13 |  | 16 |
+| Estonia | 1 | 11 |  | 15 |
+| Ukraine | 7 | 11 |  | 36 |
+| Venezuela | 0 | 8 |  |  |
+| Philippines | 4 | 8 |  |  |
+| Chile | 6 | 8 |  |  |
+| Latvia | 0 | 5 |  | 18 |
+| Georgia | 0 | 3 |  | 6 |
+| Uruguay | 0 | 3 |  |  |
+| Bulgaria | 1 | 3 |  | 9 |
+| Cuba | 1 | 2 |  |  |
+| Albania | 0 | 1 |  |  |
+| Wales |  | 2 |  | 23 |
+| Czechia | 37 | 44 |  | 71 |
+| Romania |  | 47 |  | 54 |
+| Slovenia | 0 | 0 |  | 12 |
+| Serbia | 0 | 1 |  | 9 |
+| Croatia | 0 | 1 |  | 7 |
+| Lithuania |  | 5 |  | 9 |
+| Belarus | 0 | 0 |  | 3 |
+| Iceland | 0 | 0 |  | 1 |
 
 Also fed, not thin: Spain 310 to 350, Czechia 37 to 44, Poland, Denmark, Greece, Mexico, Peru, Iran, Turkey (a few each).
 
-Still thin and not touched yet: Wales, Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Lithuania, Slovenia, Iceland, Finland beyond the Ateneum set.
+Still thin after round three: Iceland (1), Belarus (3), Georgia (6), Croatia (7), Serbia, Bulgaria and Lithuania (9 each), Slovenia (12). Commons has little more for them in files big enough, so the next step there is each country's own holders. Not touched yet: Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Finland beyond the Ateneum set, Albania, North Macedonia, Bosnia, Montenegro, Moldova.
 
 ## Method that works (round one)
 
@@ -58,7 +67,25 @@ What changed in the method:
 - **Title clash.** The app folds works that share a title and maker. Generic object titles under "Maker unknown" (Standing Buddha, Jar) need the date added after a comma; do not drop the object.
 - **Notes** from Wikipedia in English, Portuguese, French and Spanish: 60 from an article on the painting, 221 from the maker's article (`notes/dig3.py`, `notes/mk2.py`, the notes themselves in `notes/b01..b07.txt`).
 
-Next rounds, in the order proposed to Paul: (3) Russia, Ireland, Ukraine, Portugal, Hungary, Czechia and the Balkans; (4) Latin America beyond Brazil and Asia (Te Papa for New Zealand, the National Museum of Korea, Vietnam and Thailand through objects); (5) Africa and the Middle East. Wales is still untouched.
+## Round three (14 Dec 2026): Russia, Ireland, Wales and Eastern Europe
+
+270 works, `grow: 'countries3'`, kit in `tools/round/countries3/`. Russia 52, Hungary 38, Czechia 27, Ukraine 25, Ireland 22, Wales 21, Portugal 15, Latvia 13, Slovenia 12, Serbia 8, Romania 7, Bulgaria 6, Croatia 6, Lithuania 4, Estonia 4, Armenia 3, Belarus 3, Georgia 3, Iceland 1.
+
+What changed in the method:
+- **A higher bar where a country already had a round.** 785 candidates were looked at and 392 marked good. Russia, Hungary, Czechia and Ireland then kept only the top scores (`TRIM` in `build3.py`; 71 good pictures passed over, listed in `trimmed.json`), so the round's weight went to the countries with little or nothing.
+- **Sizes from the file page.** `sz3.py` reads the original's size from the Commons HTML page; 39 picks were held for files under 700 px.
+- **Repeats at 0.86, not 0.92.** The CLIP check at 0.92 found nothing; at 0.86 it found Grigorescu's Guard at Chailly, already here as The Watchman at Chailly. Check the lower band by eye when a maker is already on the site.
+- **Notes from 22 Wikipedias.** `notes/sl.py` asks Wikidata for every article on the work and on the maker, `notes/fw.py` fetches the work's own-language article first. Russian 46, English 43, Hungarian 37, Czech 27, Ukrainian 24, Portuguese 15, Latvian 13, Slovenian 10, Serbian 8, and a few each from Romanian, Bulgarian, Croatian, Lithuanian, Polish, Estonian, Armenian, Belarusian, Georgian, Italian, French, Dutch, German and Icelandic. 105 works have an article of their own; the rest lean on the maker's article, so those notes are the picture plus facts about the maker.
+
+Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand, the National Museum of Korea, Vietnam and Thailand through objects); (5) Africa and the Middle East. The small countries above need their own holders, not more Commons.
+
+### Held from round three (good pictures, file under 700 px): find a bigger file
+
+Vrubel, Girl Against a Persian Carpet; Vereshchagin, Suppression of the Indian Revolt by the English; Bakst, Zinaida Gippius; Serov, Maria Akimova; Żukowski, Winter Landscape, Vyatka; Orpen, Winston Churchill and Homage to Manet; Barry, Philoctetes on the Island of Lemnos; O'Conor, Glade; Osborne, Apple Gathering, Quimperlé; Trevor, The Fisherman's Mother; Gwen John, The Pilgrim; Amadeo de Souza-Cardoso, Carnation Girl and Canção Popular; Columbano, Maria Cristina Bordalo Pinheiro, Teófilo Braga and The Old Man of the Restelo; Sousa Lopes, At the Park and O cinzelador; Roque Gameiro, self-portrait; Mucha, Woman in the Wilderness; Grigorescu, Cheerful Peasant; Novakivsky, self-portrait; Tadevosyan, Genius and the Crowd and Mount Ararat from Ejmiadzin; Sureniants, Women Leaving the Church at Ani and Serenade; Bashinjaghian, Aragats, Rainy Day in Sevan and the House of Abovyan; Drazdovich, Vseslav of Polotsk in the Dungeon; Mitov, Male Head; Petrov, The Church of St Sofia; Angelov, Harvest in Chepinsko; Mrkvička, Rachenitsa; Benković, Hagar and Ishmael; Hollósy, Head of a Girl in a Kerchief; Mägi, Kasaritsa Landscape; Laikmaa, Marie Under.
+
+No dependable date: Bashinjaghian, Armenian Village at Sunrise; Pirosmani, The White Restaurant; Kobilca, self-portrait; Ažbe, Bearded Old Man. Dated past 1930: Krychevsky's self-portrait in a white coat (1926 to 1932), Novakivsky's Flood (1930 to 1931).
+
+Clean file needed (frame or border in the photograph): Shevchenko, Kramskoi and Bryullov self-portraits; Munkácsy, The Condemned Cell II; several Osborne, Kavanagh and Jack Yeats pictures; Vasnetsov, The Frog Tsarevna; Manievich; Khrutsky's still lifes; Gabashvili.
 
 ### Held from round two (good pictures, file under 700 px): find a bigger file
 
@@ -107,3 +134,5 @@ Under the children line: Sorolla's naked boys on the beach, Munch's Puberty, Ham
 - Region follows the maker's own country in this round (Krøyer under Denmark, Pirosmani under Georgia, Luna under the Philippines even when painted in Paris), except Kandinsky (Germany) and Juan Gris (France), who keep the place the site already files them under. Three older Sittow works still read Netherlands while the two new ones read Estonia.
 - Answered 13 Dec 2026: Paul said yes to notes from Wikipedia in other languages, and all 372 round-one works now carry a note.
 - Round two: three works are label only because no article says anything about them (VAULT-21053, 21125, 21126). Parreiras's The End of Romance is 1915 on Wikidata and 1912 in the Portuguese article's list; the label keeps 1915. The English article calls The Skating Minister "attributed to" Raeburn while the holder and Wikidata give it to him; the label follows the holder.
+- Round three, where things are filed. Makers born in what is now Ukraine went to Ukraine where the candidate list had them there (Kuindzhi, Kuznetsov, Bashkirtseff), while Repin, Malevich, Aivazovsky, Levitsky and Borovikovsky stay under Russia as the site already had them. Lavery and Orpen are under Ireland. Gwen John and Richard Wilson are under Wales, though one older Gwen John still reads England. Pascin is under Bulgaria, Yehuda Pen under Belarus, Arthur Segal under Romania. Say if any of these should move.
+- Round three: one work is label only (VAULT-21550, Ženíšek's Oldřich and Božena; no article found). Thirteen have no holder on the label (VAULT-21410, 21411, 21449, 21458, 21485, 21490, 21511, 21561 to 21566) and 72 no medium, because neither Wikidata nor Commons states one. Levitan's Above Eternal Peace takes its holder (Tretyakov Gallery) from the Russian article.

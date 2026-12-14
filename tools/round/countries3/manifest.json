@@ -1,0 +1,2702 @@
+[
+{
+"id": "VAULT-21296",
+"idx": 0,
+"key": "e000",
+"q": "Q16679343",
+"file": "Levitan_nad_vech_pok28.jpg",
+"artist": "Isaac Levitan",
+"title": "Above Eternal Peace",
+"country": "Russia"
+},
+{
+"id": "VAULT-21297",
+"idx": 1,
+"key": "e001",
+"q": "Q4109497",
+"file": "Levitan_vesna_bolsh_voda.jpg",
+"artist": "Isaac Levitan",
+"title": "Spring. High Water",
+"country": "Russia"
+},
+{
+"id": "VAULT-21298",
+"idx": 2,
+"key": "e002",
+"q": "Q4337609",
+"file": "Levitan_Sokolniki_Autumn_1879.jpg",
+"artist": "Isaac Levitan",
+"title": "Autumn Day. Sokolniki",
+"country": "Russia"
+},
+{
+"id": "VAULT-21299",
+"idx": 4,
+"key": "e004",
+"q": "Q7765607",
+"file": "Ivan_Grohar_-_Sejalec.jpg",
+"artist": "Ivan Grohar",
+"title": "The Sower",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21300",
+"idx": 6,
+"key": "e006",
+"q": "Q4468257",
+"file": "Левитан_У_омута.jpg",
+"artist": "Isaac Levitan",
+"title": "By the Pool",
+"country": "Russia"
+},
+{
+"id": "VAULT-21301",
+"idx": 7,
+"key": "e007",
+"q": "Q21771319",
+"file": "Lithuanian_Girl_with_Palm_Sunday_Fronds.jpeg",
+"artist": "Kanutas Ruseckas",
+"title": "Lithuanian Girl with Palm Sunday Fronds",
+"country": "Lithuania"
+},
+{
+"id": "VAULT-21302",
+"idx": 10,
+"key": "e010",
+"q": "Q4311015",
+"file": "Шишкин_И._И._(1891)_На_севере_диком.jpg",
+"artist": "Ivan Shishkin",
+"title": "In the Wild North…",
+"country": "Russia"
+},
+{
+"id": "VAULT-21303",
+"idx": 12,
+"key": "e012",
+"q": "Q22055510",
+"file": "Jūlijs_Feders_-_The_Gauja_Valley_-_Google_Art_Project.jpg",
+"artist": "Jūlijs Feders",
+"title": "The Gauja Valley",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21304",
+"idx": 13,
+"key": "e013",
+"q": "Q45057895",
+"file": "Левитан_Сумерки._Стога.jpg",
+"artist": "Isaac Levitan",
+"title": "Twilight. Haystacks",
+"country": "Russia"
+},
+{
+"id": "VAULT-21305",
+"idx": 15,
+"key": "e015",
+"q": "Q24057722",
+"file": "An_Englishman_in_Moscow,_by_Kazimir_Malevich.jpg",
+"artist": "Kazimir Malevich",
+"title": "An Englishman in Moscow",
+"country": "Russia"
+},
+{
+"id": "VAULT-21306",
+"idx": 19,
+"key": "e019",
+"q": "Q4373337",
+"file": "Vladimir_Borovikovskiy_-_Портрет_М.И.Лопухиной_-_Google_Art_Project.jpg",
+"artist": "Vladimir Borovikovsky",
+"title": "Portrait of Maria Lopukhina",
+"country": "Russia"
+},
+{
+"id": "VAULT-21307",
+"idx": 20,
+"key": "e020",
+"q": "Q11824935",
+"file": "Ilya_Repin_-_Портрет_композитора_М.П.Мусоргского_-_Google_Art_Project.jpg",
+"artist": "Ilya Repin",
+"title": "Portrait of Modest Mussorgsky",
+"country": "Russia"
+},
+{
+"id": "VAULT-21308",
+"idx": 23,
+"key": "e023",
+"q": "Q4195524",
+"file": "Wiktor_Michajlowitsch_Wassnezow_004.jpg",
+"artist": "Viktor Vasnetsov",
+"title": "Ivan Tsarevich on the Grey Wolf",
+"country": "Russia"
+},
+{
+"id": "VAULT-21309",
+"idx": 24,
+"key": "e024",
+"q": "Q4318013",
+"file": "Ivan_Nikolayevich_Kramskoi_-_Inconsolable_grief,_1884.jpg",
+"artist": "Ivan Kramskoi",
+"title": "Inconsolable Grief",
+"country": "Russia"
+},
+{
+"id": "VAULT-21310",
+"idx": 26,
+"key": "e026",
+"q": "Q11819873",
+"file": "Igorsvyat.jpg",
+"artist": "Viktor Vasnetsov",
+"title": "After Prince Igor's Battle with the Polovtsy",
+"country": "Russia"
+},
+{
+"id": "VAULT-21311",
+"idx": 27,
+"key": "e027",
+"q": "Q19694502",
+"file": "Vasnetsov_samolet.jpg",
+"artist": "Viktor Vasnetsov",
+"title": "The Flying Carpet",
+"country": "Russia"
+},
+{
+"id": "VAULT-21312",
+"idx": 28,
+"key": "e028",
+"q": "Q55822130",
+"file": "Yermolova.jpg",
+"artist": "Valentin Serov",
+"title": "Portrait of Maria Yermolova",
+"country": "Russia"
+},
+{
+"id": "VAULT-21313",
+"idx": 30,
+"key": "e030",
+"q": "Q18689417",
+"file": "Vasily_Surikov_-_Yermak's_Conquest_of_Siberia_-_Google_Art_Project.jpg",
+"artist": "Vasily Surikov",
+"title": "Yermak's Conquest of Siberia",
+"country": "Russia"
+},
+{
+"id": "VAULT-21314",
+"idx": 31,
+"key": "e031",
+"q": "Q4205261",
+"file": "Brjullov_Italianskoe_Utro.jpg",
+"artist": "Karl Bryullov",
+"title": "Italian Morning",
+"country": "Russia"
+},
+{
+"id": "VAULT-21315",
+"idx": 32,
+"key": "e032",
+"q": "Q3272319",
+"file": "1875._Kuindzhi_Mariupol.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "Chumak Road in Mariupol",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21316",
+"idx": 33,
+"key": "e033",
+"q": "Q4252630",
+"file": "Archip_Iwanowitsch_Kuindshi_008.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "Lake Ladoga",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21317",
+"idx": 34,
+"key": "e034",
+"q": "Q4411981",
+"file": "Arkhip_Kuindzhi_-_North.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "The North",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21318",
+"idx": 35,
+"key": "e035",
+"q": "Q16518912",
+"file": "Тройка_-_Василий_Григорьевич_Перов_(1866).jpg",
+"artist": "Vasily Perov",
+"title": "Troika",
+"country": "Russia"
+},
+{
+"id": "VAULT-21319",
+"idx": 36,
+"key": "e036",
+"q": "Q18683418",
+"file": "Boris_Kustodiev_-_Shrovetide_-_Google_Art_Project.jpg",
+"artist": "Boris Kustodiev",
+"title": "Maslenitsa (Shrovetide)",
+"country": "Russia"
+},
+{
+"id": "VAULT-21320",
+"idx": 37,
+"key": "e037",
+"q": "Q29458467",
+"file": "Kustodiyev_bolshevik.JPG",
+"artist": "Boris Kustodiev",
+"title": "The Bolshevik",
+"country": "Russia"
+},
+{
+"id": "VAULT-21321",
+"idx": 40,
+"key": "e040",
+"q": "Q4167947",
+"file": "Terror_Antiquus_by_L.Bakst_(1908).jpg",
+"artist": "Léon Bakst",
+"title": "Terror Antiquus",
+"country": "Russia"
+},
+{
+"id": "VAULT-21322",
+"idx": 48,
+"key": "e048",
+"q": "Q21086420",
+"file": "Woodcutter_by_Kazimir_Malevich.jpg",
+"artist": "Kazimir Malevich",
+"title": "The Woodcutter",
+"country": "Russia"
+},
+{
+"id": "VAULT-21323",
+"idx": 53,
+"key": "e053",
+"q": "Q59136337",
+"file": "Sophia_Alekseyevna,_by_Ilya_Repin.jpg",
+"artist": "Ilya Repin",
+"title": "Tsarevna Sophia at the Novodevichy Convent",
+"country": "Russia"
+},
+{
+"id": "VAULT-21324",
+"idx": 54,
+"key": "e054",
+"q": "Q4127730",
+"file": "1888._Nikolaj_Alexandrowitsch_Jaroschenko_008.jpg",
+"artist": "Nikolai Yaroshenko",
+"title": "Life Is Everywhere",
+"country": "Russia"
+},
+{
+"id": "VAULT-21325",
+"idx": 55,
+"key": "e055",
+"q": "Q107454953",
+"file": "MametzWood_Christopher_Williams.jpg",
+"artist": "Christopher Williams",
+"title": "The Welsh at Mametz Wood",
+"country": "Wales"
+},
+{
+"id": "VAULT-21326",
+"idx": 57,
+"key": "e057",
+"q": "Q16672456",
+"file": "Moonlight_night_by_Ivan_Kramskoy_(GTG).jpeg",
+"artist": "Ivan Kramskoi",
+"title": "Moonlit Night",
+"country": "Russia"
+},
+{
+"id": "VAULT-21327",
+"idx": 59,
+"key": "e059",
+"q": "Q18238631",
+"file": "Mikhail_Vrubel_-_Flying_Demon_-_Google_Art_Project.jpg",
+"artist": "Mikhail Vrubel",
+"title": "The Flying Demon",
+"country": "Russia"
+},
+{
+"id": "VAULT-21328",
+"idx": 60,
+"key": "e060",
+"q": "Q7225002",
+"file": "SurikovMenshikovBerezovo.jpg",
+"artist": "Vasily Surikov",
+"title": "Menshikov in Berezovo",
+"country": "Russia"
+},
+{
+"id": "VAULT-21329",
+"idx": 61,
+"key": "e061",
+"q": "Q18689416",
+"file": "Vasily_Surikov_-_Suvorov_Crossing_the_Alps_in_1799_-_Google_Art_Project.jpg",
+"artist": "Vasily Surikov",
+"title": "Suvorov Crossing the Alps",
+"country": "Russia"
+},
+{
+"id": "VAULT-21330",
+"idx": 62,
+"key": "e062",
+"q": "Q117767319",
+"file": "Mika_Morozov.jpg",
+"artist": "Valentin Serov",
+"title": "Mika Morozov",
+"country": "Russia"
+},
+{
+"id": "VAULT-21331",
+"idx": 64,
+"key": "e064",
+"q": "Q61286508",
+"file": "Kuindzhi_Ai-Petri_Crimea_1898_1908.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "Ai-Petri. Crimea",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21332",
+"idx": 65,
+"key": "e065",
+"q": "Q3206145",
+"file": "Kuindzhi_Dnieper_in_the_morning_1881.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "The Dnieper in the Morning",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21333",
+"idx": 66,
+"key": "e066",
+"q": "Q4310991",
+"file": "Kuindzhi_At_Valaam_island_1873.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "On the Island of Valaam",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21334",
+"idx": 67,
+"key": "e067",
+"q": "Q4327763",
+"file": "00Kuindzhi_NochnoeGRM1.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "Night",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21335",
+"idx": 68,
+"key": "e068",
+"q": "Q4373703",
+"file": "Kuindzhi_After_a_rain_1879.jpg",
+"artist": "Arkhip Kuindzhi",
+"title": "After the Rain",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21336",
+"idx": 69,
+"key": "e069",
+"q": "Q18689412",
+"file": "Vasily_Perov_-_Портрет_Ф.М.Достоевского_-_Google_Art_Project.jpg",
+"artist": "Vasily Perov",
+"title": "Portrait of Fyodor Dostoevsky",
+"country": "Russia"
+},
+{
+"id": "VAULT-21337",
+"idx": 76,
+"key": "e076",
+"q": "Q10816070",
+"file": "Chesmabattle.jpg",
+"artist": "Ivan Aivazovsky",
+"title": "Battle of Chesma",
+"country": "Russia"
+},
+{
+"id": "VAULT-21338",
+"idx": 86,
+"key": "e086",
+"q": "Q4426802",
+"file": "Kramskoi_Meditator_1876.jpg",
+"artist": "Ivan Kramskoi",
+"title": "The Contemplator",
+"country": "Russia"
+},
+{
+"id": "VAULT-21339",
+"idx": 87,
+"key": "e087",
+"q": "Q18246642",
+"file": "Kramskoi_Nekrasov_in_bed.jpg",
+"artist": "Ivan Kramskoi",
+"title": "Nekrasov in the Period of the Last Songs",
+"country": "Russia"
+},
+{
+"id": "VAULT-21340",
+"idx": 89,
+"key": "e089",
+"q": "Q19973621",
+"file": "Vasnetsov_Snegurochka.jpg",
+"artist": "Viktor Vasnetsov",
+"title": "The Snow Maiden",
+"country": "Russia"
+},
+{
+"id": "VAULT-21341",
+"idx": 90,
+"key": "e090",
+"q": "Q56042970",
+"file": "Vasnetsov_Ioann_4.jpg",
+"artist": "Viktor Vasnetsov",
+"title": "Ivan the Terrible",
+"country": "Russia"
+},
+{
+"id": "VAULT-21342",
+"idx": 95,
+"key": "e095",
+"q": "Q12142550",
+"file": "Mikhail_Vrubel_Portrait_of_Savva_Mamontov.jpg",
+"artist": "Mikhail Vrubel",
+"title": "Portrait of Savva Mamontov",
+"country": "Russia"
+},
+{
+"id": "VAULT-21343",
+"idx": 97,
+"key": "e097",
+"q": "Q4424346",
+"file": "Смертельно_раненный.jpg",
+"artist": "Vasily Vereshchagin",
+"title": "Mortally Wounded",
+"country": "Russia"
+},
+{
+"id": "VAULT-21344",
+"idx": 99,
+"key": "e099",
+"q": "Q4074575",
+"file": "Wassilij_Dimitriewitsch_Polenow_001.jpg",
+"artist": "Vasily Polenov",
+"title": "Grandmother's Garden",
+"country": "Russia"
+},
+{
+"id": "VAULT-21345",
+"idx": 102,
+"key": "e102",
+"q": "Q4340473",
+"file": "Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg",
+"artist": "Vasily Perov",
+"title": "Hunters at Rest",
+"country": "Russia"
+},
+{
+"id": "VAULT-21346",
+"idx": 105,
+"key": "e105",
+"q": "Q30889924",
+"file": "Moscow_Tavern_(Kustodiev).jpg",
+"artist": "Boris Kustodiev",
+"title": "Moscow Tavern",
+"country": "Russia"
+},
+{
+"id": "VAULT-21347",
+"idx": 107,
+"key": "e107",
+"q": "Q104861303",
+"file": "KustodiyevSemenov_Kapitsa.JPG",
+"artist": "Boris Kustodiev",
+"title": "Portrait of Professors Kapitsa and Semyonov (Портрет профессоров Капицы и Семёнова)",
+"country": "Russia"
+},
+{
+"id": "VAULT-21348",
+"idx": 108,
+"key": "e108",
+"q": "Q16346518",
+"file": "Iwan_Iwanowitsch_Schischkin_-_Rain_in_an_Oak_Forest.jpg",
+"artist": "Ivan Shishkin",
+"title": "Rain in an Oak Forest",
+"country": "Russia"
+},
+{
+"id": "VAULT-21349",
+"idx": 113,
+"key": "e113",
+"q": "Q28802973",
+"file": "Janis_Rozentāls_-_After_Church_-_Google_Art_Project.jpg",
+"artist": "Janis Rozentāls",
+"title": "After Church",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21350",
+"idx": 114,
+"key": "e114",
+"q": "Q24174938",
+"file": "Merry_brothers_1887.jpg",
+"artist": "Uroš Predić",
+"title": "Happy Brothers",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21351",
+"idx": 115,
+"key": "e115",
+"q": "Q22056410",
+"file": "Ivana_Kobilca_-_Poletje.jpg",
+"artist": "Ivana Kobilca",
+"title": "Summer",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21352",
+"idx": 116,
+"key": "e116",
+"q": "Q46278665",
+"file": "Ivana_Kobilca_-_Kofetarica.jpg",
+"artist": "Ivana Kobilca",
+"title": "Coffee Drinker",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21353",
+"idx": 119,
+"key": "e119",
+"q": "Q12142548",
+"file": "Dmitry_Levitsky_-_Портрет_П.А.Демидова_-_Google_Art_Project.jpg",
+"artist": "Dmitry Levitsky",
+"title": "Portrait of Procope Demidov",
+"country": "Russia"
+},
+{
+"id": "VAULT-21354",
+"idx": 123,
+"key": "e123",
+"q": "Q98410461",
+"file": "Repin_17October.jpg",
+"artist": "Ilya Repin",
+"title": "17 October 1905",
+"country": "Russia"
+},
+{
+"id": "VAULT-21355",
+"idx": 124,
+"key": "e124",
+"q": "Q98411001",
+"file": "Ilja_Jefimowitsch_Repin_013.jpg",
+"artist": "Ilya Repin",
+"title": "The Raising of Jairus's Daughter",
+"country": "Russia"
+},
+{
+"id": "VAULT-21356",
+"idx": 133,
+"key": "e133",
+"q": "Q105815590",
+"file": "Портрет_Лесі_Українки_(Іван_Труш).jpg",
+"artist": "Ivan Trush",
+"title": "Portrait of Lesya Ukrainka",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21357",
+"idx": 134,
+"key": "e134",
+"q": "Q135409152",
+"file": "Porträt_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg",
+"artist": "Nikolai Kuznetsov",
+"title": "Portrait of Pyotr Tchaikovsky",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21358",
+"idx": 138,
+"key": "e138",
+"q": "Q119011556",
+"file": "Thomas_Jones_The_Bard_1774.jpg",
+"artist": "Thomas Jones",
+"title": "The Bard",
+"country": "Wales"
+},
+{
+"id": "VAULT-21359",
+"idx": 145,
+"key": "e145",
+"q": "Q24089335",
+"file": "1872_Vereshchagin_Triumphierend_anagoria.JPG",
+"artist": "Vasily Vereshchagin",
+"title": "They Are Triumphant",
+"country": "Russia"
+},
+{
+"id": "VAULT-21360",
+"idx": 147,
+"key": "e147",
+"q": "Q135885724",
+"file": "Portrait_of_Count_Felix_Sumarokov-Elston.jpg",
+"artist": "Valentin Serov",
+"title": "Portrait of Count Felix Sumarokov-Elston, later Prince Yusupov",
+"country": "Russia"
+},
+{
+"id": "VAULT-21361",
+"idx": 150,
+"key": "e150",
+"q": "Q18114400",
+"file": "Wassilij_Grigorjewitsch_Perow_006.jpg",
+"artist": "Vasily Perov",
+"title": "Easter Procession in a Village",
+"country": "Russia"
+},
+{
+"id": "VAULT-21362",
+"idx": 164,
+"key": "e164",
+"q": "Q28813248",
+"file": "Суренянц._Женщина-рыцарь.jpeg",
+"artist": "Vardges Sureniants",
+"title": "The Knight Woman",
+"country": "Armenia"
+},
+{
+"id": "VAULT-21363",
+"idx": 172,
+"key": "e172",
+"q": "Q77963501",
+"file": "Wounded_Poacher_Henry_Jones_Thaddeus.jpg",
+"artist": "Henry Jones Thaddeus",
+"title": "The Wounded Poacher",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21364",
+"idx": 173,
+"key": "e173",
+"q": "Q77901175",
+"file": "Sarah_Purser_Le_petit_dejeuner.jpg",
+"artist": "Sarah Purser",
+"title": "Le Petit Déjeuner",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21365",
+"idx": 176,
+"key": "e176",
+"q": "Q43861028",
+"file": "William_Orpen-Self-Portrait-1917.jpg",
+"artist": "William Orpen",
+"title": "Self-Portrait",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21366",
+"idx": 178,
+"key": "e178",
+"q": "Q28540691",
+"file": "Daniel_Maclise_(1806-1870)_-_Scene_from_'Twelfth_Night'_('Malvolio_and_the_Countess')_-_N00423_-_National_Gallery.jpg",
+"artist": "Daniel Maclise",
+"title": "Malvolio and the Countess, from 'Twelfth Night'",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21367",
+"idx": 184,
+"key": "e184",
+"q": "Q119050570",
+"file": "Daniel_Maclise_(1806-1870)_-_The_Sleeping_Beauty_-_HAPMG,_1920.53_-_Hartlepool_Museums_and_Heritage_Service.jpg",
+"artist": "Daniel Maclise",
+"title": "The Sleeping Beauty",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21368",
+"idx": 185,
+"key": "e185",
+"q": "Q18686361",
+"file": "James_Barry_-_King_Lear_Weeping_over_the_Dead_Body_of_Cordelia_-_Google_Art_Project.jpg",
+"artist": "James Barry",
+"title": "King Lear Weeping Over the Dead Body of Cordelia",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21369",
+"idx": 189,
+"key": "e189",
+"q": "Q99806768",
+"file": "Norman_Garstin_-_It_Raineth_Every_Day_1889.jpg",
+"artist": "Norman Garstin",
+"title": "The Rain It Raineth Every Day",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21370",
+"idx": 190,
+"key": "e190",
+"q": "Q28802976",
+"file": "Janis_Rozentāls_-_The_Painter’s_Studio_-_Google_Art_Project.jpg",
+"artist": "Janis Rozentāls",
+"title": "The Painter’s Studio",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21371",
+"idx": 193,
+"key": "e193",
+"q": "Q97221433",
+"file": "Rusiecki-Żniwiarka.jpg",
+"artist": "Kanutas Ruseckas",
+"title": "Reaper",
+"country": "Lithuania"
+},
+{
+"id": "VAULT-21372",
+"idx": 194,
+"key": "e194",
+"q": "Q119139271",
+"file": "Sir_John_Lavery_–_Under_the_Cherry_Tree.jpg",
+"artist": "John Lavery",
+"title": "Under the Cherry Tree",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21373",
+"idx": 198,
+"key": "e198",
+"q": "Q28541937",
+"file": "Sir_John_Lavery_-_The_Jockeys’_Dressing_Room_at_Ascot.jpg",
+"artist": "John Lavery",
+"title": "The Jockeys’ Dressing Room at Ascot",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21374",
+"idx": 199,
+"key": "e199",
+"q": "Q109910389",
+"file": "The_Tennis_Party,_by_John_Lavery.jpg",
+"artist": "John Lavery",
+"title": "The Tennis Party",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21375",
+"idx": 202,
+"key": "e202",
+"q": "Q22921088",
+"file": "Anton_Karinger_-_Triglav_iz_Bohinja.jpg",
+"artist": "Anton Karinger",
+"title": "View of Mount Triglav from Bohinj",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21376",
+"idx": 203,
+"key": "e203",
+"q": "Q106624813",
+"file": "Matija_Jama_-_Vrbe.jpg",
+"artist": "Matija Jama",
+"title": "Willows",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21377",
+"idx": 204,
+"key": "e204",
+"q": "Q38526517",
+"file": "Ivan_Grohar_-_Pomlad.jpg",
+"artist": "Ivan Grohar",
+"title": "Spring",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21378",
+"idx": 206,
+"key": "e206",
+"q": "Q29982591",
+"file": "Munkácsy_Golgota.JPG",
+"artist": "Mihály Munkácsy",
+"title": "Golgotha",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21379",
+"idx": 210,
+"key": "e210",
+"q": "Q54319165",
+"file": "MunkácsyKopulono.jpg",
+"artist": "Mihály Munkácsy",
+"title": "Woman Churning Butter",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21380",
+"idx": 212,
+"key": "e212",
+"q": "Q111089816",
+"file": "Пимоненкоg.jpg",
+"artist": "Mykola Pymonenko",
+"title": "Idyll",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21381",
+"idx": 213,
+"key": "e213",
+"q": "Q111822246",
+"file": "PimonenkoNK_PashalZautrRYB.jpg",
+"artist": "Mykola Pymonenko",
+"title": "Waiting for the Blessing",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21382",
+"idx": 214,
+"key": "e214",
+"q": "Q123614066",
+"file": "Пимоненко_М_Весілля_в_Київській_губернії_1891.PNG",
+"artist": "Mykola Pymonenko",
+"title": "Wedding in Kyiv Province",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21383",
+"idx": 215,
+"key": "e215",
+"q": "Q111042861",
+"file": "Oleksandr_Murashko_-_Annunciation_-_1907-08.jpg",
+"artist": "Oleksandr Murashko",
+"title": "The Annunciation",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21384",
+"idx": 216,
+"key": "e216",
+"q": "Q111082137",
+"file": "Girl_in_a_Red_Hat_-_Oleksandr_Murashko.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Girl in a Red Hat",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21385",
+"idx": 220,
+"key": "e220",
+"q": "Q17325362",
+"file": "De_schoonzuster_van_de_schilderes_Rijksmuseum_SK-A-1988.jpeg",
+"artist": "Marie Bashkirtseff",
+"title": "The Artist's Sister-in-Law",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21386",
+"idx": 222,
+"key": "e222",
+"q": "Q18689053",
+"file": "Richard_Wilson_-_Llyn-y-Cau,_Cader_Idris_-_Google_Art_Project.jpg",
+"artist": "Richard Wilson",
+"title": "Llyn-y-Cau, Cader Idris",
+"country": "Wales"
+},
+{
+"id": "VAULT-21387",
+"idx": 226,
+"key": "e226",
+"q": "Q23758052",
+"file": "Richard_Wilson_-_The_Destruction_of_Niobe's_Children_-_Google_Art_Project.jpg",
+"artist": "Richard Wilson",
+"title": "The Destruction of the Children of Niobe",
+"country": "Wales"
+},
+{
+"id": "VAULT-21388",
+"idx": 227,
+"key": "e227",
+"q": "Q23758180",
+"file": "Richard_Wilson_-_Dinas_Bran_from_Llangollen_-_Google_Art_Project.jpg",
+"artist": "Richard Wilson",
+"title": "Dinas Bran from Llangollen",
+"country": "Wales"
+},
+{
+"id": "VAULT-21389",
+"idx": 230,
+"key": "e230",
+"q": "Q28047589",
+"file": "Richard_Wilson_(1713-1714-1782)_-_Flora_Macdonald_-_NPG_5848_-_National_Portrait_Gallery.jpg",
+"artist": "Richard Wilson",
+"title": "Flora Macdonald",
+"country": "Wales"
+},
+{
+"id": "VAULT-21390",
+"idx": 232,
+"key": "e232",
+"q": "Q28537047",
+"file": "Richard_Wilson_(1713-1714-1782)_-_Lake_Avernus_and_the_Island_of_Capri_-_N00304_-_National_Gallery.jpg",
+"artist": "Richard Wilson",
+"title": "Lake Avernus and the Island of Capri",
+"country": "Wales"
+},
+{
+"id": "VAULT-21391",
+"idx": 234,
+"key": "e234",
+"q": "Q1910985",
+"file": "ThomasJonesMauerInNeapel.jpg",
+"artist": "Thomas Jones",
+"title": "A Wall in Naples",
+"country": "Wales"
+},
+{
+"id": "VAULT-21392",
+"idx": 235,
+"key": "e235",
+"q": "Q18689406",
+"file": "Valentin_Serov_-_Портрет_Г.Л.Гиршман_-_Google_Art_Project.jpg",
+"artist": "Valentin Serov",
+"title": "Portrait of Henriette Girshman",
+"country": "Russia"
+},
+{
+"id": "VAULT-21393",
+"idx": 238,
+"key": "e238",
+"q": "Q24084093",
+"file": "Vereshchagin_Napoleon_near_Borodino.jpg",
+"artist": "Vasily Vereshchagin",
+"title": "Napoleon near Borodino",
+"country": "Russia"
+},
+{
+"id": "VAULT-21394",
+"idx": 239,
+"key": "e239",
+"q": "Q24084656",
+"file": "Двери_Тимура_(Тамерлана).jpg",
+"artist": "Vasily Vereshchagin",
+"title": "The Doors of Tamerlane",
+"country": "Russia"
+},
+{
+"id": "VAULT-21395",
+"idx": 240,
+"key": "e240",
+"q": "Q123012549",
+"file": "Stenka_Razin_by_Vasily_Surikov_1906.jpg",
+"artist": "Vasily Surikov",
+"title": "Stepan Razin",
+"country": "Russia"
+},
+{
+"id": "VAULT-21396",
+"idx": 249,
+"key": "e249",
+"q": "Q10349894",
+"file": "Cardoso10.jpg",
+"artist": "Amadeo de Souza-Cardoso",
+"title": "Title Unknown (LA)",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21397",
+"idx": 250,
+"key": "e250",
+"q": "Q10368659",
+"file": "Amadeo_de_Souza_Cardoso_-_The_Leap_of_the_Rabbit_-_Google_Art_Project.jpg",
+"artist": "Amadeo de Souza-Cardoso",
+"title": "The Leap of the Rabbit",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21398",
+"idx": 251,
+"key": "e251",
+"q": "Q16496832",
+"file": "Amadeo_de_Souza-Cardoso-8.jpg",
+"artist": "Amadeo de Souza-Cardoso",
+"title": "Title Unknown (Boats), 1913",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21399",
+"idx": 255,
+"key": "e255",
+"q": "Q28680853",
+"file": "Amadeo_de_Souza-Cardoso,_1915-16_-_The_little_bright_house_-_Landscape.jpg",
+"artist": "Amadeo de Souza-Cardoso",
+"title": "The Little Bright House",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21400",
+"idx": 256,
+"key": "e256",
+"q": "Q28680854",
+"file": "Amadeo_de_Souza-Cardoso,_Untitled_(Coty),_1917,_oil_and_collage_on_canvas,_94_x_76_cm.jpg",
+"artist": "Amadeo de Souza-Cardoso",
+"title": "Coty",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21401",
+"idx": 257,
+"key": "e257",
+"q": "Q10342638",
+"file": "Jose_malhoa_outono.jpg",
+"artist": "José Malhoa",
+"title": "Autumn (Outono)",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21402",
+"idx": 258,
+"key": "e258",
+"q": "Q28680984",
+"file": "Malhoa_February_2015-3a.jpg",
+"artist": "José Malhoa",
+"title": "The Promises",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21403",
+"idx": 268,
+"key": "e268",
+"q": "Q28680982",
+"file": "António_Carneiro_-_Young_Lady_from_Minho_-_Google_Art_Project.jpg",
+"artist": "António Carneiro",
+"title": "Woman of Minho",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21404",
+"idx": 277,
+"key": "e277",
+"q": "Q59162220",
+"file": "Car_Simeon_Bulharsky_-_Alfons_Mucha.jpg",
+"artist": "Alphonse Mucha",
+"title": "The Slav Epic: Tsar Simeon I of Bulgaria",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21405",
+"idx": 280,
+"key": "e280",
+"q": "Q60616782",
+"file": "Mucha_Na_Krizku.jpg",
+"artist": "Alphonse Mucha",
+"title": "The Slav Epic: The Meeting at Křížky",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21406",
+"idx": 281,
+"key": "e281",
+"q": "Q60616794",
+"file": "Mucha_Zruseni_nevolnictvi.jpg",
+"artist": "Alphonse Mucha",
+"title": "The Slav Epic: The Abolition of Serfdom in Russia",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21407",
+"idx": 285,
+"key": "e285",
+"q": "Q30333587",
+"file": "Nicolae_Grigorescu_-_Tiganca_din_Ghergani.jpg",
+"artist": "Nicolae Grigorescu",
+"title": "Gypsy Girl from Ghergani",
+"country": "Romania"
+},
+{
+"id": "VAULT-21409",
+"idx": 291,
+"key": "e291",
+"q": "Q39143995",
+"file": "Nicolae_Grigorescu_041.jpg",
+"artist": "Nicolae Grigorescu",
+"title": "Portrait of the Great Ban Năsturel Herescu (Portretul marelui ban Năsturel Herescu)",
+"country": "Romania"
+},
+{
+"id": "VAULT-21410",
+"idx": 294,
+"key": "e294",
+"q": "Q131324861",
+"file": "Bakst_Uhzin1902.jpg",
+"artist": "Léon Bakst",
+"title": "Supper",
+"country": "Russia"
+},
+{
+"id": "VAULT-21411",
+"idx": 299,
+"key": "e299",
+"q": "Q97197204",
+"file": "Uroš_Predić_-_Deca_pod_dudom,_1887.jpg",
+"artist": "Uroš Predić",
+"title": "Children under a Mulberry Tree",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21412",
+"idx": 304,
+"key": "e304",
+"q": "Q26247521",
+"file": "Yeghishe_Tadevosian.jpg",
+"artist": "Yeghishe Tadevosyan",
+"title": "Worship of the Cross",
+"country": "Armenia"
+},
+{
+"id": "VAULT-21413",
+"idx": 305,
+"key": "e305",
+"q": "Q26247580",
+"file": "Женщина,_читающая_в_саду_(Портрет_Жюстины,_жены_художника).jpeg",
+"artist": "Yeghishe Tadevosyan",
+"title": "The Artist's Wife, Justine",
+"country": "Armenia"
+},
+{
+"id": "VAULT-21414",
+"idx": 310,
+"key": "e310",
+"q": "Q111042983",
+"file": "Abraham_Manievich._Autumn.jpg",
+"artist": "Abraham Manievich",
+"title": "Autumn",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21415",
+"idx": 311,
+"key": "e311",
+"q": "Q16693590",
+"file": "Jan_Chrucki._Partret_nieviadomaj_z_kvietkami_i_fruktami,_1838.jpg",
+"artist": "Ivan Khrutsky",
+"title": "Portrait of an Unknown Woman with Flowers and Fruit",
+"country": "Belarus"
+},
+{
+"id": "VAULT-21416",
+"idx": 321,
+"key": "e321",
+"q": "Q104425009",
+"file": "JulesPascin-1927-Zimette_and_Mireille.png",
+"artist": "Jules Pascin",
+"title": "Zimette and Mireille",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21417",
+"idx": 324,
+"key": "e324",
+"q": "Q106696723",
+"file": "Hermine_David_par_Jules_Pascin_Lyon_MBA_1937-39.jpg",
+"artist": "Jules Pascin",
+"title": "Hermine David",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21418",
+"idx": 330,
+"key": "e330",
+"q": "Q60332070",
+"file": "Никола_Маринов_-_Портрет_на_жената_на_художника_Фредерика_(1908).jpg",
+"artist": "Nikola Marinov",
+"title": "Portrait of the Artist Frederica",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21419",
+"idx": 333,
+"key": "e333",
+"q": "Q28797248",
+"file": "Vlaho_Bukovac_-_Mrs_Richard_Le_Doux_-_Google_Art_Project.jpg",
+"artist": "Vlaho Bukovac",
+"title": "Mrs Richard Le Doux",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21420",
+"idx": 334,
+"key": "e334",
+"q": "Q28840323",
+"file": "Vlaho_Bukovac_-_La_Grande_Iza_-_Google_Art_Project.jpg",
+"artist": "Vlaho Bukovac",
+"title": "La Grande Iza",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21421",
+"idx": 338,
+"key": "e338",
+"q": "Q119143857",
+"file": "Samson_Fox_by_Vlaho_Bukovac.jpg",
+"artist": "Vlaho Bukovac",
+"title": "Samson Fox",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21422",
+"idx": 342,
+"key": "e342",
+"q": "Q131766798",
+"file": "Homer_uči_Dantea_Shakespearea_i_Goethea_pjevati.JPG",
+"artist": "Bela Čikoš Sesija",
+"title": "Homer Teaches Dante, Shakespeare and Goethe to Sing",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21423",
+"idx": 345,
+"key": "e345",
+"q": "Q123518099",
+"file": "Celestin_Medović_-_Abrahamova_žrtva_(cropped).jpg",
+"artist": "Mato Celestin Medović",
+"title": "The Sacrifice of Isaac",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21424",
+"idx": 355,
+"key": "e355",
+"q": "Q138349988",
+"file": "Celebration._Pirosmani.jpg",
+"artist": "Niko Pirosmani",
+"title": "The Feast of Five Princes",
+"country": "Georgia"
+},
+{
+"id": "VAULT-21425",
+"idx": 356,
+"key": "e356",
+"q": "Q142320343",
+"file": "Niko_Pirosmani_Margarita_1909.jpg",
+"artist": "Niko Pirosmani",
+"title": "Actress Margarita",
+"country": "Georgia"
+},
+{
+"id": "VAULT-21426",
+"idx": 358,
+"key": "e358",
+"q": "Q38521049",
+"file": "Thorarinn_thingvellir.jpg",
+"artist": "Þórarinn B. Þorláksson",
+"title": "Þingvellir",
+"country": "Iceland"
+},
+{
+"id": "VAULT-21427",
+"idx": 359,
+"key": "e359",
+"q": "Q18685351",
+"file": "Francis_Danby_-_The_Deluge_-_Google_Art_Project.jpg",
+"artist": "Francis Danby",
+"title": "The Deluge",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21428",
+"idx": 364,
+"key": "e364",
+"q": "Q23700692",
+"file": "Thomas_Hickey_-_Purniya,_Chief_Minister_of_Mysore_-_Google_Art_Project.jpg",
+"artist": "Thomas Hickey",
+"title": "Purniya, Chief Minister of Mysore",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21429",
+"idx": 371,
+"key": "e371",
+"q": "Q77996096",
+"file": "Mass_in_a_Connemara_Cabin_by_Aloysius_O'Kelly_(1883).png",
+"artist": "Aloysius O'Kelly",
+"title": "Mass in a Connemara Cabin",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21430",
+"idx": 384,
+"key": "e384",
+"q": "Q52131703",
+"file": "James_Arthur_O'Connor_(1792-1841)_-_The_Field_of_Waterloo_-_515545_-_National_Trust.jpg",
+"artist": "James Arthur O'Connor",
+"title": "The Field of Waterloo",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21431",
+"idx": 398,
+"key": "e398",
+"q": "Q27870379",
+"file": "Roderic_O'Conor_-_La_Ferme_(The_Farm)_-_1958-13_-_Auckland_Art_Gallery.jpg",
+"artist": "Roderic O'Conor",
+"title": "La Ferme (The Farm)",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21432",
+"idx": 400,
+"key": "e400",
+"q": "Q28472457",
+"file": "Roderic_O'Conor_-_Mixed_flowers_on_pink_cloth_-_Google_Art_Project.jpg",
+"artist": "Roderic O'Conor",
+"title": "Mixed Flowers on Pink Cloth",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21433",
+"idx": 402,
+"key": "e402",
+"q": "Q77949770",
+"file": "A_Reclining_Nude_before_a_Mirror_P1180.jpg",
+"artist": "Roderic O'Conor",
+"title": "A Reclining Nude Before a Mirror",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21434",
+"idx": 403,
+"key": "e403",
+"q": "Q77952149",
+"file": "Conor_bretonne.jpg",
+"artist": "Roderic O'Conor",
+"title": "La Jeune Bretonne",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21435",
+"idx": 414,
+"key": "e414",
+"q": "Q17492762",
+"file": "William_Orpen_The_Café_Royal,_London.jpg",
+"artist": "William Orpen",
+"title": "The Café Royal in London",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21436",
+"idx": 416,
+"key": "e416",
+"q": "Q19968975",
+"file": "William_Orpen_-_Night_(no._2)_-_Google_Art_Project.jpg",
+"artist": "William Orpen",
+"title": "Night",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21437",
+"idx": 418,
+"key": "e418",
+"q": "Q20198363",
+"file": "Self-Portrait_MET_DT5425.jpg",
+"artist": "William Orpen",
+"title": "Self-Portrait, 1910",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21438",
+"idx": 422,
+"key": "e422",
+"q": "Q119011308",
+"file": "James_Barry_(1741-1806)_-_Self_Portrait_-_564-1870_-_Victoria_and_Albert_Museum.jpg",
+"artist": "James Barry",
+"title": "Self-Portrait",
+"country": "Ireland"
+},
+{
+"id": "VAULT-21439",
+"idx": 426,
+"key": "e426",
+"q": "Q28797820",
+"file": "Johans_Valters_-_Ducks_-_Google_Art_Project.jpg",
+"artist": "Johann Walter-Kurau",
+"title": "Ducks",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21440",
+"idx": 427,
+"key": "e427",
+"q": "Q28797821",
+"file": "Johans_Valters_-_Expressive_firs_-_Google_Art_Project.jpg",
+"artist": "Johann Walter-Kurau",
+"title": "Expressive Firs",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21441",
+"idx": 428,
+"key": "e428",
+"q": "Q28797822",
+"file": "Johans_Valters_-_Forest_(Morning_Sun)_-_Google_Art_Project.jpg",
+"artist": "Johann Walter-Kurau",
+"title": "Forest (Morning Sun)",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21442",
+"idx": 429,
+"key": "e429",
+"q": "Q28797823",
+"file": "Johans_Valters_-_Mountain_near_Metzinger_-_Google_Art_Project.jpg",
+"artist": "Johann Walter-Kurau",
+"title": "Mountain near Metzingen",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21443",
+"idx": 430,
+"key": "e430",
+"q": "Q28802975",
+"file": "Janis_Rozentāls_-_Mother_and_Child_-_Google_Art_Project.jpg",
+"artist": "Janis Rozentāls",
+"title": "Mother and Child",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21444",
+"idx": 431,
+"key": "e431",
+"q": "Q28802977",
+"file": "Janis_Rozentāls_-_Under_the_Rowan_Tree_-_Google_Art_Project.jpg",
+"artist": "Janis Rozentāls",
+"title": "Under the Rowan Tree",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21445",
+"idx": 432,
+"key": "e432",
+"q": "Q28808859",
+"file": "Jāzeps_Grosvalds_-_In_the_Outskirts_of_Paris_-_Google_Art_Project.jpg",
+"artist": "Jāzeps Grosvalds",
+"title": "In the Outskirts of Paris",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21446",
+"idx": 433,
+"key": "e433",
+"q": "Q28808860",
+"file": "Jāzeps_Grosvalds_-_Kurds_on_the_Roof_-_Google_Art_Project.jpg",
+"artist": "Jāzeps Grosvalds",
+"title": "Kurds on the Roof",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21447",
+"idx": 435,
+"key": "e435",
+"q": "Q28808863",
+"file": "Jāzeps_Grosvalds_-_Three_Crosses_-_Google_Art_Project.jpg",
+"artist": "Jāzeps Grosvalds",
+"title": "Three Crosses",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21448",
+"idx": 438,
+"key": "e438",
+"q": "Q28810769",
+"file": "Vilhelms_Purvītis_-_Spring_Waters_(Maestoso)_-_Google_Art_Project.jpg",
+"artist": "Vilhelms Purvītis",
+"title": "Spring Waters (Maestoso)",
+"country": "Latvia"
+},
+{
+"id": "VAULT-21449",
+"idx": 441,
+"key": "e441",
+"q": "Q115483023",
+"file": "Iehuda_PEN_1907?_Old_Woman_Reading.jpg",
+"artist": "Yehuda Pen",
+"title": "Old Woman Reading",
+"country": "Belarus"
+},
+{
+"id": "VAULT-21450",
+"idx": 442,
+"key": "e442",
+"q": "Q117774594",
+"file": "Yehuda_Pen-The_Clockmaker.jpg",
+"artist": "Yehuda Pen",
+"title": "The Watchmaker",
+"country": "Belarus"
+},
+{
+"id": "VAULT-21451",
+"idx": 462,
+"key": "e462",
+"q": "Q28840299",
+"file": "Mališa_Glišić_-_Pine_Trees_-_Google_Art_Project.jpg",
+"artist": "Mališa Glišić",
+"title": "Pine Trees",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21452",
+"idx": 465,
+"key": "e465",
+"q": "Q112960485",
+"file": "Hajduk_Veljko,_Stevan_Todorović.jpg",
+"artist": "Stevan Todorović",
+"title": "Hajduk Veljko by the Cannon",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21453",
+"idx": 466,
+"key": "e466",
+"q": "Q28840304",
+"file": "Nadežda_Petrović_-_Belgrade_Suburb_-_Google_Art_Project.jpg",
+"artist": "Nadežda Petrović",
+"title": "Belgrade Suburb",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21454",
+"idx": 467,
+"key": "e467",
+"q": "Q110301352",
+"file": "Nadežda_Petrović_-_Ksenija_Atanasijević_-_Google_Art_Project.jpg",
+"artist": "Nadežda Petrović",
+"title": "Ksenija Atanasijević",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21455",
+"idx": 468,
+"key": "e468",
+"q": "Q115526166",
+"file": "Kosovo_Maiden,_Uroš_Predić,_1919.jpg",
+"artist": "Uroš Predić",
+"title": "Kosovo Maiden",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21456",
+"idx": 478,
+"key": "e478",
+"q": "Q127018984",
+"file": "Anton_Karinger_-_Mangartsko_jezero.jpg",
+"artist": "Anton Karinger",
+"title": "Lake under Mangart",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21457",
+"idx": 482,
+"key": "e482",
+"q": "Q111822237",
+"file": "Anton_Ažbe_1900_Village_choir.jpg",
+"artist": "Anton Ažbe",
+"title": "Village Choir",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21458",
+"idx": 483,
+"key": "e483",
+"q": "Q123371761",
+"file": "Anton_Ažbe_1886_Avtoportret.jpg",
+"artist": "Anton Ažbe",
+"title": "Self-Portrait",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21459",
+"idx": 488,
+"key": "e488",
+"q": "Q28006508",
+"file": "Ivan_Grohar_-_Das_Feld_von_Raholin_-_581_-_Österreichische_Galerie_Belvedere.jpg",
+"artist": "Ivan Grohar",
+"title": "The Field of Rafolče",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21460",
+"idx": 489,
+"key": "e489",
+"q": "Q46277171",
+"file": "Grohar_larch.jpg",
+"artist": "Ivan Grohar",
+"title": "Larch",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21461",
+"idx": 493,
+"key": "e493",
+"q": "Q116443816",
+"file": "Volbenk_Danijel_Erberg.jpg",
+"artist": "Fortunat Bergant",
+"title": "Volbenk Danijel Erberg",
+"country": "Slovenia"
+},
+{
+"id": "VAULT-21462",
+"idx": 497,
+"key": "e497",
+"q": "Q28809816",
+"file": "Munkácsy,_Mihály_-_Dusty_Road_II_-_Google_Art_Project.jpg",
+"artist": "Mihály Munkácsy",
+"title": "Dusty Road II",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21463",
+"idx": 503,
+"key": "e503",
+"q": "Q111042925",
+"file": "Olexandr_murashko_Prachka.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Washerwoman",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21464",
+"idx": 504,
+"key": "e504",
+"q": "Q111082122",
+"file": "Olexandr_murashko_Avtoportret_1918.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Self-Portrait",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21465",
+"idx": 505,
+"key": "e505",
+"q": "Q111082149",
+"file": "Olexandr_murashko_Portret_Yeleny_Prahovoji.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Portrait of Olena Prakhova",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21466",
+"idx": 506,
+"key": "e506",
+"q": "Q111088900",
+"file": "Olexandr_murashko_Zyma.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Winter",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21467",
+"idx": 508,
+"key": "e508",
+"q": "Q111179145",
+"file": "Олександр_Мурашко._Похорон_кошового._Oleksandr_Murashko._Burial_of_a_Kish_Otaman.jpg",
+"artist": "Oleksandr Murashko",
+"title": "Funeral of the Kish Otaman",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21468",
+"idx": 513,
+"key": "e513",
+"q": "Q25301453",
+"file": "Trush_Nasturtiums_III.jpg",
+"artist": "Ivan Trush",
+"title": "Nasturtiums III",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21469",
+"idx": 514,
+"key": "e514",
+"q": "Q17495997",
+"file": "Marie_Bashkirtseff_-_A_meeting_-_Google_Art_Project.jpg",
+"artist": "Marie Bashkirtseff",
+"title": "The Meeting",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21470",
+"idx": 515,
+"key": "e515",
+"q": "Q19962600",
+"file": "Bashkirtseff_-_In_the_Studio.jpg",
+"artist": "Marie Bashkirtseff",
+"title": "In the Studio",
+"country": "Ukraine"
+},
+{
+"id": "VAULT-21471",
+"idx": 518,
+"key": "e518",
+"q": "Q19883539",
+"file": "CRI_166814.jpg",
+"artist": "Gwen John",
+"title": "Girl with Bare Shoulders",
+"country": "Wales"
+},
+{
+"id": "VAULT-21472",
+"idx": 519,
+"key": "e519",
+"q": "Q19883597",
+"file": "Gwen_John_-_Girl_Reading_at_a_Window,_1911,_421.1971.jpg",
+"artist": "Gwen John",
+"title": "Girl Reading at a Window",
+"country": "Wales"
+},
+{
+"id": "VAULT-21473",
+"idx": 520,
+"key": "e520",
+"q": "Q20421749",
+"file": "Gwen_John_-_The_friends,_c._1898-1899,_1737-4.jpg",
+"artist": "Gwen John",
+"title": "Interior with Figures",
+"country": "Wales"
+},
+{
+"id": "VAULT-21474",
+"idx": 521,
+"key": "e521",
+"q": "Q20422080",
+"file": "Gwen_John_-_The_nun_-_Google_Art_Project.jpg",
+"artist": "Gwen John",
+"title": "The Nun",
+"country": "Wales"
+},
+{
+"id": "VAULT-21475",
+"idx": 522,
+"key": "e522",
+"q": "Q23028489",
+"file": "Gwen_John_-_Self-portrait_(1902).jpg",
+"artist": "Gwen John",
+"title": "Self-Portrait",
+"country": "Wales"
+},
+{
+"id": "VAULT-21476",
+"idx": 528,
+"key": "e528",
+"q": "Q23700949",
+"file": "James_Dickson_Innes_-_Deep_Twilight,_Pyrenees_-_Google_Art_Project.jpg",
+"artist": "James Dickson Innes",
+"title": "Deep Twilight, Pyrenees",
+"country": "Wales"
+},
+{
+"id": "VAULT-21477",
+"idx": 529,
+"key": "e529",
+"q": "Q28537751",
+"file": "James_Dickson_Innes_(1887-1914)_-_Arenig,_Sunny_Evening_-_N05367_-_National_Gallery.jpg",
+"artist": "James Dickson Innes",
+"title": "Arenig, Sunny Evening",
+"country": "Wales"
+},
+{
+"id": "VAULT-21478",
+"idx": 530,
+"key": "e530",
+"q": "Q28539464",
+"file": "James_Dickson_Innes_(1887-1914)_-_Arenig,_North_Wales_-_N04385_-_National_Gallery.jpg",
+"artist": "James Dickson Innes",
+"title": "Arenig, North Wales",
+"country": "Wales"
+},
+{
+"id": "VAULT-21479",
+"idx": 532,
+"key": "e532",
+"q": "Q28802961",
+"file": "James_D._Innes_-_Spanish_landscape_-_Google_Art_Project.jpg",
+"artist": "James Dickson Innes",
+"title": "Spanish Landscape",
+"country": "Wales"
+},
+{
+"id": "VAULT-21480",
+"idx": 533,
+"key": "e533",
+"q": "Q50813241",
+"file": "James_Dickson_Innes_(1887-1914)_-_Arenig_Fawr,_North_Wales_-_2457_-_Fitzwilliam_Museum.jpg",
+"artist": "James Dickson Innes",
+"title": "Arenig Fawr, North Wales",
+"country": "Wales"
+},
+{
+"id": "VAULT-21481",
+"idx": 535,
+"key": "e535",
+"q": "Q64686102",
+"file": "Barmouth_(4702774).jpg",
+"artist": "Christopher Williams",
+"title": "Barmouth",
+"country": "Wales"
+},
+{
+"id": "VAULT-21482",
+"idx": 545,
+"key": "e545",
+"q": "Q23759345",
+"file": "Thomas_Jones_-_The_Vale_of_Pencerrig_-_Google_Art_Project.jpg",
+"artist": "Thomas Jones",
+"title": "The Vale of Pencerrig",
+"country": "Wales"
+},
+{
+"id": "VAULT-21483",
+"idx": 550,
+"key": "e550",
+"q": "Q64686522",
+"file": "South_Wales_industrial_landscape.jpg",
+"artist": "Penry Williams",
+"title": "South Wales Industrial Landscape",
+"country": "Wales"
+},
+{
+"id": "VAULT-21484",
+"idx": 553,
+"key": "e553",
+"q": "Q19963600",
+"file": "José_Malhoa_-_O_Ateliê_do_Estatuário_Simões_de_Almeida.jpg",
+"artist": "José Malhoa",
+"title": "The Studio of the Sculptor Simões de Almeida",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21485",
+"idx": 556,
+"key": "e556",
+"q": "Q59503637",
+"file": "José_Malhoa_-_As_Padeiras,_Mercado_em_Figueiró.jpg",
+"artist": "José Malhoa",
+"title": "The Bread Sellers, a Market in Figueiró",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21486",
+"idx": 574,
+"key": "e574",
+"q": "Q101626427",
+"file": "Sousa_Lopes_Ondinas_1908.jpg",
+"artist": "Adriano de Sousa Lopes",
+"title": "The Undines (As Ondinas)",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21487",
+"idx": 579,
+"key": "e579",
+"q": "Q17492217",
+"file": "José_Júlio_de_Souza_Pinto_(1856—1939)._Potatoes.jpg",
+"artist": "José Júlio de Sousa Pinto",
+"title": "The Potato Harvest",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21488",
+"idx": 581,
+"key": "e581",
+"q": "Q20392214",
+"file": "In_the_fields_(Dans_les_champs).jpg",
+"artist": "José Júlio de Sousa Pinto",
+"title": "In the Fields",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21489",
+"idx": 585,
+"key": "e585",
+"q": "Q60254757",
+"file": "José_Veloso_Salgado_February_2015-1a.jpg",
+"artist": "Veloso Salgado",
+"title": "Youth",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21490",
+"idx": 597,
+"key": "e597",
+"q": "Q99373524",
+"file": "Carro_de_bois_-_Ernesto_Condeixa.png",
+"artist": "Ernesto Ferreira Condeixa",
+"title": "Ox Cart (Carro de bois)",
+"country": "Portugal"
+},
+{
+"id": "VAULT-21491",
+"idx": 608,
+"key": "e608",
+"q": "Q50774355",
+"file": "Ladislav_Mednyánszky_-_Spiš_Landscape_in_Winter_-_K_11076_-_Slovak_National_Gallery.jpg",
+"artist": "Ladislav Mednyánszky",
+"title": "Spiš Landscape in Winter",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21492",
+"idx": 612,
+"key": "e612",
+"q": "Q50630886",
+"file": "Ladislav_Mednyánszky_-_Vineyard_-_O_755_-_Slovak_National_Gallery.jpg",
+"artist": "Ladislav Mednyánszky",
+"title": "Vineyard",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21493",
+"idx": 613,
+"key": "e613",
+"q": "Q50630911",
+"file": "Ladislav_Mednyánszky_-_Watering_Place_with_Ravens_-_O_754_-_Slovak_National_Gallery.jpg",
+"artist": "Ladislav Mednyánszky",
+"title": "Watering Place with Ravens",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21494",
+"idx": 615,
+"key": "e615",
+"q": "Q105367596",
+"file": "Aba-Novák_Self-Portrait_with_Pipe_1926.jpg",
+"artist": "Vilmos Aba-Novák",
+"title": "Self-Portrait with Pipe",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21495",
+"idx": 618,
+"key": "e618",
+"q": "Q28798000",
+"file": "Lotz,_Károly_-_Horses_in_a_Rainstorm_-_Google_Art_Project.jpg",
+"artist": "Károly Lotz",
+"title": "Horses in a Rainstorm",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21496",
+"idx": 623,
+"key": "e623",
+"q": "Q28798008",
+"file": "Madarász,_Viktor_-_Péter_Zrínyi_and_Kristóf_Frangepán_in_Prison_at_Wiener_Neustadt_-_Google_Art_Project.jpg",
+"artist": "Viktor Madarász",
+"title": "Péter Zrínyi and Kristóf Frangepán in Prison at Wiener Neustadt",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21497",
+"idx": 624,
+"key": "e624",
+"q": "Q28798009",
+"file": "Madarász,_Viktor_-_The_Mourning_of_László_Hunyadi_-_Google_Art_Project.jpg",
+"artist": "Viktor Madarász",
+"title": "The Mourning of László Hunyadi",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21498",
+"idx": 625,
+"key": "e625",
+"q": "Q51133699",
+"file": "Hollósy_Tengerihántás_1885.JPG",
+"artist": "Simon Hollósy",
+"title": "Husking Maize",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21499",
+"idx": 631,
+"key": "e631",
+"q": "Q51135521",
+"file": "Rippl_Lazarine_and_Anella_in_the_Park.jpg",
+"artist": "József Rippl-Rónai",
+"title": "I Am Painting Lazarine and Anella in the Park, Hepi and the Others Are Hot",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21500",
+"idx": 632,
+"key": "e632",
+"q": "Q51135717",
+"file": "Rippl_Girls_Getting_Dressed.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Girls Getting Dressed (Red Furniture and Yellow Wall)",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21501",
+"idx": 633,
+"key": "e633",
+"q": "Q51135976",
+"file": "Rippl_Elza_Bányai_in_a_Black_Dress.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Zorka Bányai in a Black Dress",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21502",
+"idx": 634,
+"key": "e634",
+"q": "Q51142204",
+"file": "Rippl_Skittle-players.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Bowlers",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21503",
+"idx": 639,
+"key": "e639",
+"q": "Q105392377",
+"file": "Vaszary_Breakfast_in_the_Open_Air_1907.jpg",
+"artist": "János Vaszary",
+"title": "Breakfast in the Open Air",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21504",
+"idx": 641,
+"key": "e641",
+"q": "Q28797580",
+"file": "Barabás,_Miklós_-_The_Arrival_of_the_Bride_-_Google_Art_Project.jpg",
+"artist": "Miklós Barabás",
+"title": "The Arrival of the Bride",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21505",
+"idx": 642,
+"key": "e642",
+"q": "Q28798252",
+"file": "Vaszary,_János_-_Golden_Age_-_Google_Art_Project.jpg",
+"artist": "János Vaszary",
+"title": "Golden Age",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21506",
+"idx": 645,
+"key": "e645",
+"q": "Q123256267",
+"file": "Erzsébet_királyné_by_Székely_Bertalan.jpg",
+"artist": "Bertalan Székely",
+"title": "Queen Elisabeth",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21507",
+"idx": 649,
+"key": "e649",
+"q": "Q51134914",
+"file": "Károly_Ferenczy_(1862-1917)_Evening_in_March_(1902).jpg",
+"artist": "Károly Ferenczy",
+"title": "Evening in March",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21508",
+"idx": 650,
+"key": "e650",
+"q": "Q51135267",
+"file": "Ferenczy,_Károly_-_Summertime_(1906).jpg",
+"artist": "Károly Ferenczy",
+"title": "Picnic in May (Summer Day)",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21509",
+"idx": 651,
+"key": "e651",
+"q": "Q51135564",
+"file": "Ferenczy,_Károly_-_Archers_(1911).jpg",
+"artist": "Károly Ferenczy",
+"title": "Archers",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21510",
+"idx": 654,
+"key": "e654",
+"q": "Q114244266",
+"file": "Károly_Ferenczy_painter_(1862-1917)_Béni_and_Noémi.jpg",
+"artist": "Károly Ferenczy",
+"title": "Double Portrait (Béni and Noémi)",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21511",
+"idx": 655,
+"key": "e655",
+"q": "Q114244279",
+"file": "Károly_Ferenczy_-_Girls_tending_flowers.jpg",
+"artist": "Károly Ferenczy",
+"title": "Girls Tending Flowers",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21512",
+"idx": 656,
+"key": "e656",
+"q": "Q17490742",
+"file": "Rippl-Rónai_Aristide_Maillol_1899.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Aristide Maillol",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21513",
+"idx": 658,
+"key": "e658",
+"q": "Q20264765",
+"file": "Jozseph_Rippl-Rónaï_-_Slender_Woman_with_Vase_-_2011.308_-_Art_Institute_of_Chicago.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Slender Woman with Vase",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21514",
+"idx": 659,
+"key": "e659",
+"q": "Q28036922",
+"file": "József_Rippl-Rónai_-_Interior_-_2003.306_-_Museum_of_Fine_Arts,_Houston.jpg",
+"artist": "József Rippl-Rónai",
+"title": "Interior",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21515",
+"idx": 660,
+"key": "e660",
+"q": "Q51131656",
+"file": "Onarckep.jpg",
+"artist": "Bertalan Székely",
+"title": "Self-Portrait",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21516",
+"idx": 661,
+"key": "e661",
+"q": "Q51131669",
+"file": "El_descubrimiento_del_cuerpo_del_rey_Luis_II,_por_Bertalan_Székely.jpg",
+"artist": "Bertalan Székely",
+"title": "The Discovery of the Body of King Louis II",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21517",
+"idx": 663,
+"key": "e663",
+"q": "Q51133327",
+"file": "Gyárfás_Portrait_of_Bertalan_Karlovszky_1880.jpg",
+"artist": "Jenő Gyárfás",
+"title": "Portrait of Bertalan Karlovszky",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21518",
+"idx": 664,
+"key": "e664",
+"q": "Q51135744",
+"file": "Czigány_Self-Portrait_1913.jpg",
+"artist": "Dezső Czigány",
+"title": "Self-Portrait",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21519",
+"idx": 669,
+"key": "e669",
+"q": "Q51136010",
+"file": "The_Last_Supper_by_Gyula_Derkovits_1922.jpg",
+"artist": "Gyula Derkovits",
+"title": "Last Supper",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21520",
+"idx": 670,
+"key": "e670",
+"q": "Q105375494",
+"file": "Derkovits_Me_and_My_Wife_1927.jpg",
+"artist": "Gyula Derkovits",
+"title": "Me and My Wife",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21521",
+"idx": 672,
+"key": "e672",
+"q": "Q138793335",
+"file": "Concert_bay_Gyula_Derkovits_1922.jpg",
+"artist": "Gyula Derkovits",
+"title": "Concert",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21522",
+"idx": 675,
+"key": "e675",
+"q": "Q111602850",
+"file": "Czigány_Dezső_-_Színésznő_(c.1907).jpg",
+"artist": "Dezső Czigány",
+"title": "Actress",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21523",
+"idx": 681,
+"key": "e681",
+"q": "Q51135085",
+"file": "Fényes_Adolf_-_Babfejtők_(1904).jpg",
+"artist": "Adolf Fényes",
+"title": "Shelling Beans",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21524",
+"idx": 682,
+"key": "e682",
+"q": "Q51135478",
+"file": "Fényes_Adolf_-_Mákoskalács_(1910).jpg",
+"artist": "Adolf Fényes",
+"title": "Poppy-seed Cake",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21525",
+"idx": 683,
+"key": "e683",
+"q": "Q113531986",
+"file": "Fényes_Adolf_-_Csendélet_mézeskalács_szívvel_(1907).jpg",
+"artist": "Adolf Fényes",
+"title": "Still-Life with a Gingerbread Heart",
+"country": "Hungary"
+},
+{
+"id": "VAULT-21526",
+"idx": 687,
+"key": "e687",
+"q": "Q42727516",
+"file": "Georges_Kars,_Portrait_des_Malers_Maurice_Utrillo.jpg",
+"artist": "Georges Kars",
+"title": "Portrait of the Painter Utrillo",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21527",
+"idx": 688,
+"key": "e688",
+"q": "Q116443333",
+"file": "Vojtěch_Hynais_-_The_Judgement_of_Paris,_1892.jpg",
+"artist": "Vojtěch Hynais",
+"title": "The Judgement of Paris",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21528",
+"idx": 691,
+"key": "e691",
+"q": "Q117213506",
+"file": "Vojtěch_Hynais_-_Winter,_Study_for_a_painting_intended_for_the_National_Theatre_in_Prague_-_O_2735_-_National_Gallery_Prague.jpg",
+"artist": "Vojtěch Hynais",
+"title": "Winter, Study for a Painting for the National Theatre in Prague",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21529",
+"idx": 695,
+"key": "e695",
+"q": "Q108600987",
+"file": "Václav_Špála_-_Dvě_ženy_u_vody.jpg",
+"artist": "Václav Špála",
+"title": "Two Women by the Water (Dvě ženy u vody)",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21530",
+"idx": 696,
+"key": "e696",
+"q": "Q117214835",
+"file": "Václav_Špála_-_Autoportrét.jpg",
+"artist": "Václav Špála",
+"title": "Self-Portrait",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21531",
+"idx": 697,
+"key": "e697",
+"q": "Q117214856",
+"file": "Václav_Špála_-_Krajina_z_Dalmácie.jpg",
+"artist": "Václav Špála",
+"title": "Landscape in Dalmatia",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21532",
+"idx": 698,
+"key": "e698",
+"q": "Q117215030",
+"file": "Václav_Špála_-_Tři_pradleny.jpg",
+"artist": "Václav Špála",
+"title": "Three Washerwomen",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21533",
+"idx": 699,
+"key": "e699",
+"q": "Q117215037",
+"file": "Václav_Špála_-_Eva_s_jablkem.jpg",
+"artist": "Václav Špála",
+"title": "Eve with an Apple",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21534",
+"idx": 700,
+"key": "e700",
+"q": "Q28013364",
+"file": "Emil_Orlik_-_Winter_(1914).jpg",
+"artist": "Emil Orlík",
+"title": "Winter",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21535",
+"idx": 704,
+"key": "e704",
+"q": "Q114080732",
+"file": "Josef_Čapek_-_Head_-_O_11667_-_National_Gallery_Prague.jpg",
+"artist": "Josef Čapek",
+"title": "Head",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21536",
+"idx": 705,
+"key": "e705",
+"q": "Q117213555",
+"file": "1917_Čapek_Seemann_Nationalgalerie_Prag_anagoria.jpg",
+"artist": "Josef Čapek",
+"title": "Sailor",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21537",
+"idx": 707,
+"key": "e707",
+"q": "Q117214244",
+"file": "Josef_Čapek_-_Mother_and_Child_-_O_9211_-_National_Gallery_Prague.jpg",
+"artist": "Josef Čapek",
+"title": "Mother and Child",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21538",
+"idx": 709,
+"key": "e709",
+"q": "Q28797802",
+"file": "Jakub_Schikaneder_-_Evening_Street_-_Google_Art_Project.jpg",
+"artist": "Jakub Schikaneder",
+"title": "Evening Street",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21539",
+"idx": 712,
+"key": "e712",
+"q": "Q106858624",
+"file": "Jakub_Schikaneder_-_All_Souls'_Day.jpg",
+"artist": "Jakub Schikaneder",
+"title": "All Souls' Day",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21540",
+"idx": 713,
+"key": "e713",
+"q": "Q106858692",
+"file": "Jakub_Schikaneder_-_Snow_(Twilight_in_Winter).jpg",
+"artist": "Jakub Schikaneder",
+"title": "Snow",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21541",
+"idx": 715,
+"key": "e715",
+"q": "Q106858735",
+"file": "Jakub_Schikaneder_-_The_Sad_Way.JPG",
+"artist": "Jakub Schikaneder",
+"title": "Gloomy Journey",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21542",
+"idx": 717,
+"key": "e717",
+"q": "Q40198402",
+"file": "Plovdiv_Mrkvicka.jpg",
+"artist": "Ivan Mrkvička",
+"title": "A Marketplace in Plovdiv",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21543",
+"idx": 718,
+"key": "e718",
+"q": "Q117213459",
+"file": "Antonín_Hudeček_-_Evening_Silence_-_O_8411_-_National_Gallery_Prague.jpg",
+"artist": "Antonín Hudeček",
+"title": "Evening Silence",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21544",
+"idx": 720,
+"key": "e720",
+"q": "Q117214292",
+"file": "Antonín_Hudeček_-_Stream_in_the_Sunshine_(Pool_in_the_Woods)_-_O_8017_-_National_Gallery_Prague.jpg",
+"artist": "Antonín Hudeček",
+"title": "Stream in the Sunshine",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21545",
+"idx": 721,
+"key": "e721",
+"q": "Q50662846",
+"file": "František_Kaván_-_Red_Poppies_-_O_4549_-_Slovak_National_Gallery.jpg",
+"artist": "František Kaván",
+"title": "Red Poppies",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21546",
+"idx": 722,
+"key": "e722",
+"q": "Q55411657",
+"file": "Antonín_Procházka_-_Prometheus_1911.jpg",
+"artist": "Antonín Procházka",
+"title": "Prometheus",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21547",
+"idx": 725,
+"key": "e725",
+"q": "Q117214513",
+"file": "Antonín_Procházka_-_Circus_-_O_9109_-_National_Gallery_Prague.jpg",
+"artist": "Antonín Procházka",
+"title": "Circus",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21548",
+"idx": 727,
+"key": "e727",
+"q": "Q117213476",
+"file": "Jakub_Schikaneder_-_Early_Evening_at_Hradčany_-_O_13999_-_National_Gallery_Prague.jpg",
+"artist": "Jakub Schikaneder",
+"title": "Early Evening at Hradčany",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21549",
+"idx": 728,
+"key": "e728",
+"q": "Q117213521",
+"file": "Jakub_Schikaneder_-_Winter_Evening_in_Town_-_DO_6392_-_National_Gallery_Prague.jpg",
+"artist": "Jakub Schikaneder",
+"title": "Winter Evening in Town",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21550",
+"idx": 739,
+"key": "e739",
+"q": "Q117213473",
+"file": "Ženíšek.Oldřich.a.Božena.jpg",
+"artist": "František Ženíšek",
+"title": "Oldřich and Božena",
+"country": "Czechia"
+},
+{
+"id": "VAULT-21551",
+"idx": 744,
+"key": "e744",
+"q": "Q47518204",
+"file": "Arthur_Segal_-_Helgoland_-_BG-M_2424-81_-_Berlinische_Galerie.jpg",
+"artist": "Arthur Segal",
+"title": "Heligoland",
+"country": "Romania"
+},
+{
+"id": "VAULT-21552",
+"idx": 747,
+"key": "e747",
+"q": "Q58026054",
+"file": "Arthur_Segal_-_Regenbogen_(prismatisch).jpg",
+"artist": "Arthur Segal",
+"title": "Rainbow (prismatic)",
+"country": "Romania"
+},
+{
+"id": "VAULT-21553",
+"idx": 748,
+"key": "e748",
+"q": "Q111628068",
+"file": "Self-Portrait_Ion_Andreescu_1882.jpg",
+"artist": "Ion Andreescu",
+"title": "Self-Portrait",
+"country": "Romania"
+},
+{
+"id": "VAULT-21554",
+"idx": 751,
+"key": "e751",
+"q": "Q111821681",
+"file": "Bread_Line_Nicolae_Tonitza.jpg",
+"artist": "Nicolae Tonitza",
+"title": "Bread Line",
+"country": "Romania"
+},
+{
+"id": "VAULT-21555",
+"idx": 760,
+"key": "e760",
+"q": "Q100272615",
+"file": "Jaroslav_Věšín_-_The_Turkish_retreat_of_Lüleburgaz_(1914).jpg",
+"artist": "Jaroslav Věšín",
+"title": "The Turkish Retreat at Lüleburgaz",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21556",
+"idx": 761,
+"key": "e761",
+"q": "Q100272647",
+"file": "Jaroslav_Věšín_-_The_return_from_Marked_(1898).jpg",
+"artist": "Jaroslav Věšín",
+"title": "The Return from the Market",
+"country": "Bulgaria"
+},
+{
+"id": "VAULT-21557",
+"idx": 763,
+"key": "e763",
+"q": "Q55791133",
+"file": "K_magi_norra_maastik1908-10.jpg",
+"artist": "Konrad Mägi",
+"title": "Norwegian Landscape (Winter Landscape)",
+"country": "Estonia"
+},
+{
+"id": "VAULT-21558",
+"idx": 766,
+"key": "e766",
+"q": "Q55828462",
+"file": "Norra_maastik,_Konrad_Mägi,_EKM_j_44822_M_6959.jpg",
+"artist": "Konrad Mägi",
+"title": "Norwegian Landscape, 1909",
+"country": "Estonia"
+},
+{
+"id": "VAULT-21559",
+"idx": 768,
+"key": "e768",
+"q": "Q50335362",
+"file": "Nikolai_Triik._Old_Garden_TKM_0567M.jpg",
+"artist": "Nikolai Triik",
+"title": "Old Garden",
+"country": "Estonia"
+},
+{
+"id": "VAULT-21560",
+"idx": 772,
+"key": "e772",
+"q": "Q55869063",
+"file": "Ants_Laikmaa._Beduiinlanna_portree._1915.jpg",
+"artist": "Ants Laikmaa",
+"title": "Portrait of a Bedouin Woman",
+"country": "Estonia"
+},
+{
+"id": "VAULT-21561",
+"idx": 779,
+"key": "e779",
+"q": "Q38408654",
+"file": "Karas-Rimljanka_s_lutnjom.jpg",
+"artist": "Vjekoslav Karas",
+"title": "Roman Woman with a Lute",
+"country": "Croatia"
+},
+{
+"id": "VAULT-21562",
+"idx": 783,
+"key": "e783",
+"q": "Q140369966",
+"file": "Deer._Niko_Pirosmani._1909.jpg",
+"artist": "Niko Pirosmani",
+"title": "Deer",
+"country": "Georgia"
+},
+{
+"id": "VAULT-21563",
+"idx": 785,
+"key": "e785",
+"q": "Q107491951",
+"file": "Mikalojus_Konstantinas_Ciurlionis_-_FANTASY_(THE_DEMON)_-_1909.jpg",
+"artist": "Mikalojus Konstantinas Čiurlionis",
+"title": "Fantasy (The Demon)",
+"country": "Lithuania"
+},
+{
+"id": "VAULT-21564",
+"idx": 786,
+"key": "e786",
+"q": "Q125503918",
+"file": "Amzinybe.jpg",
+"artist": "Mikalojus Konstantinas Čiurlionis",
+"title": "Eternity",
+"country": "Lithuania"
+},
+{
+"id": "VAULT-21565",
+"idx": 789,
+"key": "e789",
+"q": "Q113759589",
+"file": "Uroš_Predić_-_Siroče.jpg",
+"artist": "Uroš Predić",
+"title": "Orphan on His Mother's Grave",
+"country": "Serbia"
+},
+{
+"id": "VAULT-21566",
+"idx": 794,
+"key": "e794",
+"q": "Q127271100",
+"file": "Ioan_Andreescu_-_Ulcică_cu_flori_de_câmp.jpg",
+"artist": "Ion Andreescu",
+"title": "Pitcher with Wildflowers",
+"country": "Romania"
+}
+]
