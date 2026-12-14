@@ -6,34 +6,36 @@ The counts come from the `country` field (`tools/countries.py`) and show in the 
 
 ## Where the art stands (artworks per country)
 
-| Country | Before round one | After |
-|---|---|---|
-| Russia | 91 | 132 |
-| Norway | 66 | 89 |
-| Ireland | 22 | 44 |
-| Hungary | 16 | 41 |
-| Australia | 3 | 33 |
-| Canada | 16 | 30 |
-| Brazil | 6 | 25 |
-| Portugal | 1 | 21 |
-| Argentina | 3 | 16 |
-| New Zealand | 7 | 13 |
-| Armenia | 9 | 13 |
-| Estonia | 1 | 11 |
-| Ukraine | 7 | 11 |
-| Venezuela | 0 | 8 |
-| Philippines | 4 | 8 |
-| Chile | 6 | 8 |
-| Latvia | 0 | 5 |
-| Georgia | 0 | 3 |
-| Uruguay | 0 | 3 |
-| Bulgaria | 1 | 3 |
-| Cuba | 1 | 2 |
-| Croatia, Serbia, Albania | 0 | 1 each |
+| Country | Before round one | After round one | After round two |
+|---|---|---|---|
+| Scotland | 38 | 38 | 145 |
+| Korea | 72 | 76 | 136 |
+| Russia | 91 | 132 |  |
+| Norway | 66 | 89 |  |
+| Ireland | 22 | 44 |  |
+| Hungary | 16 | 41 |  |
+| Australia | 3 | 33 | 111 |
+| Canada | 16 | 30 | 77 |
+| Brazil | 6 | 25 | 77 |
+| Portugal | 1 | 21 |  |
+| Argentina | 3 | 16 |  |
+| New Zealand | 7 | 13 |  |
+| Armenia | 9 | 13 |  |
+| Estonia | 1 | 11 |  |
+| Ukraine | 7 | 11 |  |
+| Venezuela | 0 | 8 |  |
+| Philippines | 4 | 8 |  |
+| Chile | 6 | 8 |  |
+| Latvia | 0 | 5 |  |
+| Georgia | 0 | 3 |  |
+| Uruguay | 0 | 3 |  |
+| Bulgaria | 1 | 3 |  |
+| Cuba | 1 | 2 |  |
+| Croatia, Serbia, Albania | 0 | 1 each |  |
 
-Also fed, not thin: Spain 310 to 350, Czechia 37 to 44, Korea 72 to 76, Poland, Denmark, Greece, Mexico, Peru, Iran, Turkey (a few each).
+Also fed, not thin: Spain 310 to 350, Czechia 37 to 44, Poland, Denmark, Greece, Mexico, Peru, Iran, Turkey (a few each).
 
-Still thin and not touched yet: Scotland (38), Wales, Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Lithuania, Slovenia, Iceland, Finland beyond the Ateneum set.
+Still thin and not touched yet: Wales, Vietnam (11), Thailand, Indonesia beyond the Rijksmuseum photographs, most of sub-Saharan Africa by modern country, Colombia, Ecuador, Bolivia, Lithuania, Slovenia, Iceland, Finland beyond the Ateneum set.
 
 ## Method that works (round one)
 
@@ -44,6 +46,29 @@ Still thin and not touched yet: Scotland (38), Wales, Vietnam (11), Thailand, In
 5. CLIP check against the site before building (12 repeats cut), then `build.py`, the usual pipeline, and notes from the English Wikipedia article on that exact painting (`fetchwiki.py`, `mk.py`, `tools/notes/apply.py`).
 
 Rules kept: Commons public-domain tag required; dated 1930 or earlier; no date, no entry; originals under 700 px on the long side are held back for a bigger file; pictures photographed in their frames are held back for a clean file; Mexican makers who died after 1925 stay out (Mexico's term is 100 years); Spain is 80 years after death (Torres-García waits until 2030).
+
+## Round two (13 to 14 Dec 2026): Korea, Canada, Australia, Brazil, Scotland
+
+344 works, `grow: 'countries2'`, kit in `tools/round/countries2/`. Paul's steer for this and later rounds: make thin countries a big focus, keep a list and go round the world, go wide, find new sources, and take nothing that does not merit it. He cares most about countries whose people would expect to find themselves here.
+
+What changed in the method:
+- **No Chrome needed.** `https://commons.wikimedia.org/w/thumb.php?f=<file>&w=500` gives the sandbox thumbnails at about 45 a minute (upload.wikimedia.org and Special:FilePath still throttle). Contact sheets are built locally with PIL (`sheet.py`, `mk_sheets.py`) and read as images. `commons.wikimedia.org/w/api.php` imageinfo answers for file sizes if called every six seconds.
+- **Korea came from Cleveland**, not Commons: the open-access API with `culture=Korea&cc0=1` (`korea/build_kr.py`), 60 objects with the museum's own text for notes.
+- **Sizes first.** Many Scottish pictures on Commons are 600 px copies from Art UK. Check the original's size before looking, or a third of the picks are held.
+- **Title clash.** The app folds works that share a title and maker. Generic object titles under "Maker unknown" (Standing Buddha, Jar) need the date added after a comma; do not drop the object.
+- **Notes** from Wikipedia in English, Portuguese, French and Spanish: 60 from an article on the painting, 221 from the maker's article (`notes/dig3.py`, `notes/mk2.py`, the notes themselves in `notes/b01..b07.txt`).
+
+Next rounds, in the order proposed to Paul: (3) Russia, Ireland, Ukraine, Portugal, Hungary, Czechia and the Balkans; (4) Latin America beyond Brazil and Asia (Te Papa for New Zealand, the National Museum of Korea, Vietnam and Thailand through objects); (5) Africa and the Middle East. Wales is still untouched.
+
+### Held from round two (good pictures, file under 700 px): find a bigger file
+
+Frederick Arthur Verner, Buffalo in Combat; Emily Carr, Guyasdoms D'Sonoqua; Paul Kane, Assiniboine Hunting Buffalo; Paul Kane, Scalp Dance by the Chualpays Indians; Cornelius Krieghoff, The Passing Storm, Saint-Ferréol; Cornelius Krieghoff, The Ice Bridge at Longue-Pointe; Cornelius Krieghoff, The Toll Gate; Cornelius Krieghoff, The Blizzard; James Wilson Morrice, Blanche Baume; Antoine Plamondon, Julie Papineau (née Bruneau) and her Daughter Ezilda; Tom Thomson, Burnt Land; Tom Thomson, Petawawa Gorges (Early Spring); Tom Thomson, Canadian Wildflowers; Henry Sandham, Hunters Returning with their Spoil; Ozias Leduc, Boy with Bread; David Milne, The Blue Rocker; David Milne, Black; William Cruikshank, Breaking a Road; Frederic Marlett Bell-Smith, The Artist Painting Queen Victoria; Paul Kane, Big Snake, Chief of the Blackfoot Indians, Recounting his War Exploits to Five Subordinate Chiefs; Emily Carr, Breton church; James Wilson Morrice, Quai des Grands-Augustins; John George Howard, Curling on the Don River, Toronto.; Lily Osman Adams, Trilliums; George Washington Lambert, The sonnet; George Washington Lambert, Self portrait with gladioli; E. Phillips Fox, The arbour; E. Phillips Fox, The lesson; Hugh Ramsay, Jeanne; Elioth Gruner, Bondi Beach; William Duke, Portrait of Hohepa Te Umuroa; Jane Sutherland, Field naturalists; Clarice Beckett, Beaumaris Foreshore; Clarice Beckett, Evening Return; Lucílio de Albuquerque, The Awakening of Icarus; Ismael Nery, Self-portrait; Eliseu Visconti, Retrato da escultora Nicolina Vaz de Assis; Eliseu Visconti, Autorretrato c.1910; Aurélio de Figueiredo, The last Ball; Lucílio de Albuquerque, Anchieta Writing a Poem to the Virgin; Giovanni Battista Castagneto, Backyard; Henry Raeburn, Portrait of Sir Walter Scott; William Allan, The Murder of David Rizzio; David Roberts, Mont St Michel; Allan Ramsay, Lady Susan Fox-Strangways; Alexander Ignatius Roche, A Newhaven Fishwife; William McTaggart, The Storm; William McTaggart, Cornfield, Sandy Dean; Arthur Melville, Christmas Eve: 'And there was no room for them in the inn' (unfinished); Thomas Millie Dow, The Hudson River; Joseph Noel Paton, The Bluidie Tryste; George Leslie Hunter, Cottages, Fife; George Leslie Hunter, Stubble Field; George Henry, Barr, Ayrshire; David Allan, Jean Duff (1746–1805), Lady Grant; William Brymner, Early Moonrise in September; William Strang, The Red Fez: Self Portrait; James Paterson, The German fleet after surrender, Firth of Forth, 21 November 1918; Samuel Peploe, Pink Roses, Chinese Vase; Samuel Peploe, Barra; Samuel Peploe, Etaples; Samuel Peploe, On the French Coast; Samuel Peploe, Île de Bréhat; Francis Cadell, Iona Croft; John Pettie, Sir David Murray, 1849 - 1933. Artist; Alexander Runciman, The Death of Dido; Jacob More, The Falls of Clyde (Corra Linn); Jacob More, Mount Vesuvius in Eruption; John Runciman, King Lear in the Storm; Horatio McCulloch, Inverlochy Castle; Elizabeth MacNicol, Under the Apple Tree; David Young Cameron, The Hill of the Winds; John Quinton Pringle, Poultry Yard, Gartcosh; George Henry, Felicity; Joseph Farquharson, The Hour of Prayer - Interior of the Mosque Sultan Hassan, Cairo; George Henry, Spring in the Birch Wood.
+
+No date on the record: James Wilson Morrice, Market Scene; Oscar Pereira da Silva, Nau Capitania de Cabral, Índios a Bordo da Capitania de Cabral.
+
+### Left out on judgment (round two)
+
+Under the children line: Paul Peel's Venetian Bather, John Duncan's Angus Og. Framed or white-bordered photographs: Hunter's Reflections, Balloch and his Dahlias, Paton's Home. Unnamed portraits of Aboriginal people, anything dated after 1930, and black-and-white photographs of paintings. Two Korean objects that were near-twins of pieces already here, and Roberts's Israelites Leaving Egypt (already on the site as VAULT-9301).
 
 ## Holders, country by country
 
@@ -80,4 +105,5 @@ Under the children line: Sorolla's naked boys on the beach, Munch's Puberty, Ham
 ## Open questions for Paul
 
 - Region follows the maker's own country in this round (Krøyer under Denmark, Pirosmani under Georgia, Luna under the Philippines even when painted in Paris), except Kandinsky (Germany) and Juan Gris (France), who keep the place the site already files them under. Three older Sittow works still read Netherlands while the two new ones read Estonia.
-- Half the round (187 works) is label only: no English Wikipedia article on the exact painting. Notes for those need another source (the holder's page, or Wikipedia in the work's own language under the translation rule, if Paul extends it from museum text to encyclopedia text).
+- Answered 13 Dec 2026: Paul said yes to notes from Wikipedia in other languages, and all 372 round-one works now carry a note.
+- Round two: three works are label only because no article says anything about them (VAULT-21053, 21125, 21126). Parreiras's The End of Romance is 1915 on Wikidata and 1912 in the Portuguese article's list; the label keeps 1915. The English article calls The Skating Minister "attributed to" Raeburn while the holder and Wikidata give it to him; the label follows the holder.
