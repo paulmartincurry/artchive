@@ -50,6 +50,8 @@ Round four also fed, from a low start: Thailand 20 to 71, Vietnam 11 to 36, Colo
 
 Round five (14 Dec 2026) fed Africa and the Middle East: DR Congo 33 to 62, Mali 18 to 43, Ghana 6 to 24, Cameroon 7 to 24, Morocco 14 to 30, Côte d'Ivoire 12 to 23, South Africa 3 to 14, Sierra Leone 4 to 13, Algeria 3 to 10, Angola 5 to 12, Tunisia 4 to 11, Gabon 3 to 8, Palestine 5 to 10, Uganda 2 to 6, Lebanon 3 to 6, Yemen 1 to 4, Saudi Arabia 0 to 3. Still thin after round five: Kenya and Senegal (nothing), Liberia, Benin (the republic) and South Sudan (1 each), Madagascar, Mozambique (2), Guinea, Zimbabwe, Saudi Arabia, Azerbaijan (3), Yemen, Tanzania, Republic of the Congo (4), Burkina Faso (5), Lebanon, Uganda (6), Gabon, Sudan (8). Israel, Lebanon, South Africa and Egypt have almost no modern painting here: Commons has little in files big enough, so the next step is their own holders.
 
+Round six (15 Dec 2026) started lap two: Laos 0 to 17, Kenya 0 to 13, Niger 0 to 9, Liberia 1 to 10, Benin 1 to 8, Senegal 0 to 5, Bolivia 12 to 28, Papua New Guinea 11 to 22, Bangladesh 8 to 14, Burkina Faso 5 to 10, Taiwan 1 to 6, Tanzania, Yemen and Somalia up four each, and first works for Haiti, Zambia, Rwanda, Chad, Nicaragua and Malawi.
+
 ## Method that works (round one)
 
 1. Wikidata SPARQL (`query.wikidata.org/sparql` answers the sandbox): paintings with an image whose maker was a citizen of the country and died before 1956, best known first (sitelinks). `tools/round/countries1/cand.py`.
@@ -91,12 +93,26 @@ Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand,
 
 235 works, `grow: 'countries5'`, kit in `tools/round/countries5/` (paintings at the top level, `cma/` and `met/` for the object picks, `notes/` for the painting notes). Full log in docs/HISTORY.md. What worked: almost everything came from objects, 108 from Cleveland's African Art and Textiles departments (CC0) and 98 from the Met (the Rockefeller Wing and Islamic Art, public domain only); Wikidata and Commons gave only 29 paintings that met the bar, most of them Ottoman and Qajar.
 
+## Round six (15 Dec 2026): lap two, the countries at nothing or nearly
+
+147 works, `grow: 'countries6'`, kit in `tools/round/countries6/` (`mia/` for the Minneapolis objects, `ph/` for the Kenya and Senegal pictures). Full log in docs/HISTORY.md. What worked: the Minneapolis Institute of Art's search API takes a country (`country:"Kenya" rights_type:"Public Domain" image:valid`) and holds free objects for most of the thin list: Laos 0 to 17, Kenya 0 to 13 (with ten 1936 Matson photographs from the Library of Congress), Niger 0 to 9, Liberia 1 to 10, Benin 1 to 8, Bolivia 12 to 28, Papua New Guinea 11 to 22, Senegal 0 to 5 (with three pictures from the New York Public Library).
+
+### Leads and limits from round six
+
+- Minneapolis is now used up for the 36 countries searched (the list is in `mia/mia.py`); every record it returned was looked at. Other thin countries have not been asked of it yet: the smallest European ones, the Caribbean, Central Asia, the Pacific beyond Papua New Guinea.
+- The date rule for unnamed makers: take what the museum marks Public Domain, drop anything dated 1960 or later or whose record or materials point that late. Works dated only "20th century" say in their auditNote that the free tier rests on the museum's mark.
+- Kenya and Senegal dead ends, do not retry: the Smithsonian's National Museum of African Art (113 open-access records, none from either), Natural History anthropology (pictures not CC0), the Met (not public domain or no picture), Wikidata and Commons painters (in copyright).
+- Senegal is still thin (5). NYPL has more Senegal prints and Fortier postcards, but its online files stop at 760 px; each record carries a `highResLink` to a full TIFF, which would need hosting (the R2 bucket could hold them). The Library of Congress's Africana Historic Postcard Collection has Fortier's Dakar cards at full size, but the Library says some of that collection may be rights-restricted: usable where the maker and date settle it (Fortier died in 1928).
+- The Matson collection has about 180 more Kenya negatives from the same 1936 trip, and the same for Uganda, Tanzania and Sudan; ten were taken, the rest looked at and left.
+- Still at nothing: Saudi Arabia, and most of the smallest European countries' modern painting. Still under five: Haiti (2), Zambia, Rwanda, Chad (2 each), Nicaragua, Malawi (1 each).
+- Left out on the standing calls, do not re-pick: Kenyan vigango, Sande and Poro helmet masks, the Makonde mask with hair, Lobi shrine figures, vodun power figures, the Egungun headdress, Ewe twin figures, the Asa mask.
+
 ### Leads from round five
 
 - Held (`held.json`): Al Rassam's Watermelon Sellers (dated only "1930s", maker died 1952: US copyright unclear); Osman Hamdi Bey's Lilac Collecting Girl and A Young Emir Studying (files under 600 px on the short side).
 - No free-licence tag on Commons: Gibran's paintings (the Gibran Museum's files) and a Corm portrait; one South African picture is CC BY-SA from a private uploader with no source.
 - A Commons category crawl of South African, Turkish and Egyptian painters was started and not looked at (the lists sat in the round's working folder, not the kit); redo it by maker and pick by eye. Check each maker's death year first.
-- Kenya and Senegal: nothing from this round's Cleveland and Met picks carries either country. Not yet tried: the Smithsonian's National Museum of African Art (needs the Smithsonian key from Paul's private memory).
+- Kenya and Senegal: nothing from this round's Cleveland and Met picks carried either country. Round six filled both from Minneapolis, the Library of Congress and NYPL; the Smithsonian was tried then and has nothing free.
 - Left out on the standing calls, do not re-pick: Cleveland's Lobi shrine figure and Ogboni onílé, objects with human hair or teeth, one with a restricted picture.
 - Holders not yet checked for the Middle East and South Africa: the Sakıp Sabancı and Pera museums (their Google Art Project files on Commons carried this round's Osman Hamdi pictures), the Israel Museum, the Sursock Museum in Beirut, Iziko in Cape Town.
 
@@ -167,6 +183,6 @@ Under the children line: Sorolla's naked boys on the beach, Munch's Puberty, Ham
 - Round two: three works are label only because no article says anything about them (VAULT-21053, 21125, 21126). Parreiras's The End of Romance is 1915 on Wikidata and 1912 in the Portuguese article's list; the label keeps 1915. The English article calls The Skating Minister "attributed to" Raeburn while the holder and Wikidata give it to him; the label follows the holder.
 - Round three, where things are filed. Makers born in what is now Ukraine went to Ukraine where the candidate list had them there (Kuindzhi, Kuznetsov, Bashkirtseff), while Repin, Malevich, Aivazovsky, Levitsky and Borovikovsky stay under Russia as the site already had them. Lavery and Orpen are under Ireland. Gwen John and Richard Wilson are under Wales, though one older Gwen John still reads England. Pascin is under Bulgaria, Yehuda Pen under Belarus, Arthur Segal under Romania. Say if any of these should move.
 - Round three: one work is label only (VAULT-21550, Ženíšek's Oldřich and Božena; no article found). Thirteen have no holder on the label (VAULT-21410, 21411, 21449, 21458, 21485, 21490, 21511, 21561 to 21566) and 72 no medium, because neither Wikidata nor Commons states one. Levitan's Above Eternal Peace takes its holder (Tretyakov Gallery) from the Russian article.
-- Round four: Goldie's and Lindauer's portraits of named Māori sitters are in (Te Aho, Guide Sophia and two more, VAULT-21894, 21895, 21912, 21913). They are public domain and widely reproduced, but descendants regard them as ancestors, and commercial reuse of them is a sore point in New Zealand. Asked of Paul 14 Dec 2026: keep, or keep off the print and poster tools.
-- Round five: Sabbagh (d. 1951) and Al Rassam (d. 1952) are in on Commons public-domain tags for works of 1918 and 1924, like Hodgkins in round four. "Angola or Democratic Republic of the Congo" records file under the first country named.
+- Closed 15 Dec 2026 (Paul left the open questions to Claude): Goldie's and Lindauer's portraits of named Māori sitters (VAULT-21894, 21895, 21912, 21913) stay on the site and are kept off the Print room (`noPrint: true`; the icon is hidden and Studio will not open in Print for them), out of respect for the sitters as taonga. Any later portrait of a named Māori ancestor gets the same flag.
+- Closed 15 Dec 2026: pre-1930 works by makers who died 1947 to 1952 stay (Hodgkins d. 1947, Sabbagh d. 1951, Al Rassam d. 1952): life plus 70 has run out for all three, and the works are before 1930. "Angola or Democratic Republic of the Congo" records file under the first country named.
 - Round four filing: Gil de Castro's Isabel Riquelme is under Chile (painted there, of a Chilean sitter) though he was Peruvian; Frances Hodgkins (d. 1947) is in on Commons public-domain tags for works before 1930.

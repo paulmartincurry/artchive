@@ -83,6 +83,7 @@
 
   function open(w, mode, opt) {
     if (opt && opt.grp && FX.some(f => f.g === opt.grp)) { S.grp = opt.grp; S.fx = (S.gfx[opt.grp] && FXM[S.gfx[opt.grp]]) ? S.gfx[opt.grp] : FX.find(f => f.g === opt.grp).id; }
+    if (w && w.noPrint && mode === 'print' && !isLit(w)) mode = 'studio';   // works kept off Print (15 Dec 2026)
     W = w; pal = []; pic = null; picErr = false; const t = ++tok;
     const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
