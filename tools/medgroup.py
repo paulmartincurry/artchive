@@ -23,9 +23,9 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') in ('countries6', 'countries7', 'countries8') and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
+    if w.get('grow') in ('countries6', 'countries7', 'countries8', 'countries10') and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
         return {'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph', 'Print & Woodcut': 'Print'}[mm]
-    if w.get('grow') in ('countries8', 'countries9') and mm in ('Craft & Object', 'Drawing & Watercolour'):   # round eight (15 Dec 2026): fans, combs, buttons, cutlery and the watercolours and war sketches, set in build
+    if w.get('grow') in ('countries8', 'countries9', 'countries10') and mm in ('Craft & Object', 'Drawing & Watercolour'):   # round eight (15 Dec 2026): fans, combs, buttons, cutlery and the watercolours and war sketches, set in build
         return mm
     if w.get('grow') in ('thin','wish1'):   # thin-labels round (7 Dec) and wishlist round (12 Dec 2026); thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
         return w.get('mgHint') or 'Craft & Object'

@@ -97,6 +97,20 @@ Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand,
 
 Round nine (15 Dec 2026) took painters from Wikidata and Commons for the countries at nothing or nearly: Slovenia 12 to 35, Croatia 8 to 20, Luxembourg 4 to 12, Malta 2 to 10, Belarus 3 to 8, Georgia 6 to 11, and first works for Trinidad and Tobago, North Macedonia and Moldova.
 
+Round ten (15 Dec 2026) asked the Met by place: Guyana 1 to 8, Paraguay 1 to 6, Kazakhstan 2 to 8, and first works for Montenegro and Bahrain.
+
+## Round ten (15 Dec 2026): the Met by place
+
+34 objects, `grow: 'countries10'`, kit in `tools/round/countries10/`. Full log in docs/HISTORY.md. Montenegro 0 to 1, Guyana 1 to 8, Paraguay 1 to 6, Kazakhstan 2 to 8, Bahrain 0 to 3, and one or two each for Malawi, Chad, Moldova, Bosnia and Herzegovina, Greenland, Samoa, El Salvador, Nicaragua, Honduras.
+
+### Leads and limits from round ten
+
+- The Met's search lives at `collectionapi.metmuseum.org/public/collection/v1.1/search` (the v1 search was retired on 1 Oct 2026 and answers 410). It takes `geoLocation=<place>&hasImages=true&q=*&limit=100&offset=0`. Object records are still at `/public/collection/v1/objects/<id>`. The Met's web pages refuse the sandbox, so there is no curator text: notes come from the record alone.
+- All 51 places in `q.py` have been looked at. Nothing public domain for Togo (31 records), Namibia, Senegal (83), Iceland (18), Rwanda, Zambia, Suriname, Mauritania, Guinea-Bissau, Kuwait; nothing at all for Libya, Oman, Martinique, Trinidad, Botswana, the Central African Republic.
+- Still at nothing: Libya, Togo, Namibia, the Central African Republic. One each: Montenegro, Martinique, Oman, Iceland, Bahamas. These wait for a new holder; every open source reachable from the sandbox has been asked.
+- More of the same, looked at and left: nine more Guyana instruments (plainer, or old black-and-white shots), three more Kazakh plaques (near twins), four Saudi instruments (black-and-white), 110 sherds from Dhahran.
+- Held: the Cloisters' silver drinking bowl (hanap) of 1350 to 1375, 'Eastern European or Bosnian or Serbian (?)': a fine object, but it would be filed on a question mark.
+
 ## Round nine (15 Dec 2026): painters for the countries at nothing or one
 
 78 paintings, `grow: 'countries9'`, kit in `tools/round/countries9/`, from Wikidata and Commons by maker. Full log in docs/HISTORY.md. Slovenia 12 to 35, Croatia 8 to 20, Luxembourg 4 to 12, Malta 2 to 10, Belarus 3 to 8, Georgia 6 to 11, Trinidad and Tobago 0 to 4, North Macedonia 0 to 3, Moldova 0 to 2, Latvia 18 to 21, Azerbaijan 5 to 8, Bosnia and Herzegovina 1 to 2, Lithuania 9 to 10.
