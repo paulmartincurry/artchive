@@ -82,6 +82,52 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .row.bar { justify-content:space-between; margin:0 0 14px; }
 .row.send { margin-top:34px; gap:6px; } .row.send .primary { margin-right:8px; }
 [hidden] { display:none !important; }
+    .pv-tl { position: relative; padding: 6px 0 22px; cursor: crosshair; touch-action: none; user-select: none; }
+    .pv-tl-svg { display: block; width: 100%; height: 92px; }
+    .pv-tl-svg rect { fill: var(--text-muted); opacity: .42; transition: fill 160ms ease, opacity 160ms ease; }
+    .pv-tl-svg rect.is-on { fill: var(--accent); opacity: 1; }
+    .pv-tl-band { position: absolute; top: 0; bottom: 22px; border-left: 1px solid var(--accent); border-right: 1px solid var(--accent); pointer-events: none; }
+    .pv-tl-ticks { position: absolute; left: 0; right: 0; bottom: 0; height: 16px; border-top: 1px solid var(--border-rule); }
+    .pv-tl-ticks span { position: absolute; top: 5px; transform: translateX(-50%); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--text-muted); white-space: nowrap; }
+    .pv-tl-ticks span:first-child { transform: none; }
+    .pv-tl-ticks span:last-child { transform: translateX(-100%); }
+    .pv-map { display: block; width: 100%; height: auto; max-height: 44vh; margin: 2px 0 10px; }
+    .pv-map-sphere { fill: none; stroke: var(--border-rule); stroke-width: .6; vector-effect: non-scaling-stroke; }
+    .pv-map path[data-pv-opt] { fill: var(--text-muted); opacity: .34; stroke: var(--bg); stroke-width: .5; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill 160ms ease, opacity 160ms ease; }
+    /* countries (14 Dec 2026): drawn over a picked region; the map glides to the region, then to the country */
+    .pv-map.is-zoom path[data-pv-opt] { opacity: 0; }
+    .pv-map.is-zoom path[data-pv-opt].is-hot { opacity: .1; }
+    .pv-map-bg path { fill: var(--text-muted); opacity: .16; stroke: var(--bg); stroke-width: .5; vector-effect: non-scaling-stroke; pointer-events: none; }
+    .pv-map path[data-pv-cty] { fill: var(--text-muted); opacity: .5; stroke: var(--bg); stroke-width: .7; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill 200ms ease, opacity 200ms ease; animation: pvCtyIn 420ms ease both; }
+    .pv-map path[data-pv-cty].is-hot { opacity: .85; }
+    .pv-map path[data-pv-cty].is-on { fill: var(--accent); opacity: 1; }
+    .pv-map path[data-pv-cty].is-dim { opacity: .3; }
+    @keyframes pvCtyIn { from { opacity: 0; } }
+    .pv-map.is-moving path[data-pv-cty] { animation: none; }
+    .pv-map path[data-pv-opt].is-hot { opacity: .62; }
+    .pv-map path[data-pv-opt].is-on { fill: var(--accent); opacity: 1; }
+    .pv-map path[data-pv-opt].is-none { opacity: .14; }
+    .pv-map.is-zoom path[data-pv-opt], .pv-map.is-zoom path[data-pv-opt].is-on, .pv-map.is-zoom path[data-pv-opt].is-none { opacity: 0; }
+    .pv-map-names { display: flex; flex-wrap: wrap; gap: 0 18px; }
+    .pv-map-name { background: none; border: 0; padding: 4px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.02rem; color: var(--text-muted); cursor: pointer; }
+    .pv-map-name em { font-style: normal; font-family: inherit; font-size: 0.72rem; margin-left: 6px; opacity: .6; }
+    .pv-map-name.is-hot { color: var(--text); }
+    .pv-map-name.is-on { color: var(--text); box-shadow: inset 0 -1px 0 var(--accent); }
+    .pv-ctys { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border, rgba(127,127,127,.2)); max-height: 34vh; overflow-y: auto; }
+    .pv-cty + .pv-cty { margin-top: 10px; }
+    .pv-cty h4 { margin: 0 0 2px; font: 500 0.66rem/1.4 Inter, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted); }
+    .pv-cty-list { display: flex; flex-wrap: wrap; gap: 0 16px; }
+    .pv-cty-list .pv-map-name { font-size: 0.95rem; }
+    .pv-cty-hint { margin: 10px 0 0; font-size: 0.8rem; color: var(--text-muted); opacity: .7; }
+@keyframes pvCtyIn { from { opacity: 0; } }
+.pv-yrs { display:flex; align-items:flex-end; gap:2px; height:54px; margin:6px 0 4px; }
+.pv-yrs button { flex:1; min-width:0; padding:0; border:0; background:none; height:100%; display:flex; flex-direction:column; justify-content:flex-end; cursor:pointer; }
+.pv-yrs button i { display:block; background:var(--text-muted); opacity:.42; min-height:2px; }
+.pv-yrs button:hover i { opacity:.8; } .pv-yrs button.is-on i { background:var(--accent); opacity:1; }
+.pv-yr-ends { display:flex; justify-content:space-between; font-size:.6rem; letter-spacing:.08em; color:var(--text-muted); }
+#kPick { margin:6px 0 4px; } #kPick button { text-transform:none; letter-spacing:0; border:0; padding:4px 0; white-space:nowrap; }
+#kPick .pv-yrs button { padding:0; } #kPick .pv-lbl { font-family:var(--serif); font-size:1.3rem; margin:8px 0 0; min-height:1.6rem; }
+
 .xp { display:flex; gap:10px; align-items:center; flex:1; } .xp[hidden] { display:none; } .xp input { flex:1; color-scheme:dark; }
 .row.tidy { margin:4px 0 0; gap:2px; } .row.tidy button { font-size:.6rem; color:var(--text-faint); }
 button.quiet.on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
@@ -176,7 +222,8 @@ html.locked #gate{display:flex}
     <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
     <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="The works closest to this colour, unsent first">Find</button></div>
     <div id="kTheme" hidden>
-      <div class="row"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
+      <div class="row" id="kTopicRow"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
+      <div id="kPick" hidden></div>
       <div class="row"><input id="crUrl" style="flex:1;min-width:160px" placeholder="The creation: paste an image link" aria-label="Image link for the creation"><button id="crUp" class="quiet" title="Upload a picture to Buttondown and use it here">Upload</button><input id="crFile" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden></div>
     </div>
     <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
@@ -199,7 +246,7 @@ html.locked #gate{display:flex}
     <div class="msg" id="xMsg"></div>
   </div>
   <div>
-    <div class="row bar"><div class="seg"><button data-lay="letter">Letter</button><button data-lay="plate">Plate</button><button data-lay="index">Index</button><button data-lay="single">Single</button></div>
+    <div class="row bar"><span></span>
       <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button><button data-look="tint" title="The letter in the colour itself">Colour</button></div></div>
     <div class="inbox"><span id="pSubject" contenteditable="true" data-ph="Subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
@@ -374,7 +421,7 @@ html.locked #gate{display:flex}
   if (!KINDS[state.kind]) state.kind = 'theme';
   if (!state.cr) state.cr = {};
   const kNo = () => (store.get('officeKinds', {})[state.kind] || 0) + 1;
-  function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = KINDS[kind][1]; state.cr = {}; state.theme = state.cname = ''; delete state.autoSubj;
+  function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj;
     if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
   function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme || '');
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
@@ -403,13 +450,11 @@ html.locked #gate{display:flex}
   const LOOKS = { dark: { bg: '#0b0b0c', ink: '#eceae4', body: '#d8d5ce', soft: '#b9b5ad', cap: '#9e9a92', faint: '#75716a', rule: '#2a2927' },
                   paper: { bg: '#f3efe7', ink: '#1b1a18', body: '#2e2c28', soft: '#4a4741', cap: '#6f6a61', faint: '#8a857b', rule: '#d8d1c4' } };
   if (!state.look) state.look = 'dark';
-  // Four layouts in one family (same wordmark, type, colours and foot), taken in turn so each letter
-  // looks related to the last without being the same. Start over moves to the next one and the next number.
-  const LAYS = { letter: ['Letter', 'Your words, then the works one under another.'], plate: ['Plate', 'One picture leads, the rest follow in pairs.'],
-                 index: ['Index', 'A numbered list of finds, small pictures beside the words.'], single: ['Single', 'One work looked at closely, a few more after it.'] };
-  const ORDER = Object.keys(LAYS), nextLay = l => ORDER[(ORDER.indexOf(l) + 1) % ORDER.length];
+  // One template for every letter (Paul, 15 Dec 2026: no layout choices): the wordmark and issue line centred, the
+  // heading and opening, the first picture large, the rest of the pictures in pairs, lines full width, then the close.
+  const LAYS = { plate: ['Letter', ''] };
   const last = store.get('officeLast', null);
-  if (!state.layout) state.layout = last ? nextLay(last.layout) : 'letter';
+  state.layout = 'plate';
   if (!state.issue) state.issue = last ? last.issue + 1 : 1;
   // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
   function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
@@ -469,37 +514,9 @@ html.locked #gate{display:flex}
     }
     return out.join('\n');
   }
-  // Index and the tail of Single: numbered rows, a small picture beside the words.
-  function idxRow(it, i, n) {
-    const w = byId[it.id], c = L(), d = det(w), num = String(n).padStart(2, '0');
-    const cap = `font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
-    const left = `<td width="40" valign="top" style="font-family:${SERIF};font-size:16px;color:${c.faint};padding-top:2px;">${num}</td>`;
-    let body;
-    if (isLit(w)) body = `<td valign="top"><a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:21px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
-        <div${ed('m:' + i)} style="${cap}margin-top:12px;">${txt(val(it, 'm', w.artist))}</div>
-        <div${ed('c:' + i)} style="font-family:${SANS};font-size:12px;color:${c.faint};margin-top:3px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + (d.translator ? ' · tr. ' + d.translator : '')))}</div></td>`;
-    else body = `<td width="170" valign="top" style="padding-right:18px;"><a href="${esc(page(w))}"><img src="${esc(img(w))}" width="170" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:170px;height:auto;border:0;"></a></td>
-        <td valign="top"><div style="font-family:${SERIF};font-size:19px;line-height:1.25;color:${c.ink};"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)}>${txt(val(it, 't', w.title))}</span></a></div>
-        <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
-        <div${ed('c:' + i)} style="font-family:${SANS};font-size:12px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', [w.medium, w.museum].filter(Boolean).join(' · ')))}</div>${it.note && (it.n != null || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:13px;line-height:1.55;color:${c.soft};margin-top:10px;">${txt(val(it, 'n', d.note))}</div>` : ''}</td>`;
-    return row(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>${left}${body}</tr></table>`, c, i, w, it, '24px 0');
-  }
-  function blocks() {
-    const c = L(), its = state.items, ok = its.map((it, i) => [it, i]).filter(([it]) => byId[it.id]);
-    if (state.layout === 'plate') return stack(true);
-    if (state.layout === 'index') return ok.map(([it, i], n) => idxRow(it, i, n + 1)).join('\n');
-    if (state.layout === 'single') {
-      if (!ok.length) return '';
-      const [it, i] = ok[0], w = byId[it.id];
-      const head = row(inner(it, i, false, true), c, i, w, it, '0 0 34px').replace('border-top:1px solid ' + c.rule + ';', '');
-      const more = ok.slice(1);
-      return head + (more.length ? `\n<tr><td style="padding:30px 0 6px;border-top:1px solid ${c.rule};font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};">Also in the archive</td></tr>\n`
-        + more.map(([it2, i2], n) => idxRow(it2, i2, n + 1).replace('border-top:1px solid ' + c.rule + ';', '')).join('\n') : '');
-    }
-    return stack(false);
-  }
+  const blocks = () => stack(true);
   function masthead() {
-    const c = L(), lay = state.layout, left = lay === 'plate' || lay === 'index';
+    const c = L(), left = false;
     const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
     const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;">THE ARTCHIVE</a>`;
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
@@ -511,7 +528,7 @@ html.locked #gate{display:flex}
       const band = state.look === 'tint' ? '' : `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
       const name = state.cname || EDIT ? `<div${ed('cname', 'The colour’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
       return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:11px;letter-spacing:2px;color:${c.cap};margin-top:8px;">${hx}</div></td></tr>`; }
-    return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The theme')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
+    return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The ' + state.kind)} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
   }
   // Colour letters end on a link to the wall in that colour; Theme letters on the creation and the invitation.
   function tailBlock() {
@@ -580,22 +597,19 @@ ${tailBlock()}
   document.querySelectorAll('[data-look]').forEach(b => b.onclick = () => { state.look = b.dataset.look; drawLook(); save(); });
   function drawLook() { document.querySelectorAll('[data-look]').forEach(b => b.classList.toggle('on', b.dataset.look === state.look)); }
   drawLook();
-  document.querySelectorAll('[data-lay]').forEach(b => b.onclick = () => { state.layout = b.dataset.lay;
-    if (state.layout === 'single' || state.layout === 'plate') { const f = state.items.find(it => byId[it.id] && !isLit(byId[it.id])); if (f && det(byId[f.id]).note && f.note === false && !f.noteSet) f.note = true; }
-    drawLay(); draw(); save(); });
-  function drawLay() { document.querySelectorAll('[data-lay]').forEach(b => b.classList.toggle('on', b.dataset.lay === state.layout));
-    document.querySelectorAll('[data-lay]').forEach(b => { b.title = LAYS[b.dataset.lay][1]; }); }
-  drawLay();
+  function drawLay() {}
 
   function drawKind() { document.querySelectorAll('[data-kind]').forEach(b => b.classList.toggle('on', b.dataset.kind === state.kind));
     $('kColour').hidden = state.kind !== 'colour'; $('kTheme').hidden = state.kind === 'colour';
+    $('kTopicRow').hidden = state.kind === 'nation' || state.kind === 'year'; $('kPick').hidden = !$('kTopicRow').hidden;
+    if (state.kind === 'nation' || state.kind === 'year') drawPick();
     $('kTopic').placeholder = 'The ' + state.kind; $('kTopic').setAttribute('aria-label', 'The ' + state.kind); 
     document.querySelector('[data-look="tint"]').hidden = state.kind !== 'colour';
     const f = document.activeElement;
     if (f !== $('kHex')) $('kHex').value = state.hex || '#b33a2c'; if (f !== $('kName')) $('kName').value = state.cname || '';
     if (f !== $('kTopic')) $('kTopic').value = state.theme || ''; if (f !== $('crUrl')) $('crUrl').value = state.cr.img || ''; }
   document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { if (state.kind === b.dataset.kind) return;
-    const keep = { h: state.hex }; freshKind(b.dataset.kind); state.hex = keep.h; if (state.subject === state.autoSubj || !state.subject) state.subject = '';
+    const keep = { h: state.hex, auto: state.subject === state.autoSubj }; freshKind(b.dataset.kind); state.hex = keep.h; if (keep.auto) state.subject = '';
     autoSubject(); drawKind(); drawLay(); drawLook(); draw(); save(); });
   $('kHex').oninput = () => { state.hex = $('kHex').value; $('aHex').value = state.hex; save(); };
   $('kName').oninput = () => { state.cname = $('kName').value.trim(); autoSubject(); save(); };
@@ -608,6 +622,101 @@ ${tailBlock()}
     fillWith(ranked, 'Closest to ' + hx + '. '); };
   // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
   const placeOf = w => norm(w.country || String(w.region || '').split('(')[0]);
+  // ---- Nation and Year (Paul, 15 Dec 2026): a version of the wall's Region map and Era timeline, not a search box. ----
+  // Pick a region and the map eases into it; pick a country and its works come up to choose from.
+  // Drag across the timeline for a span, then tap one year in the strip under it. Same data and scales as the wall.
+  let MAP = null, CMAP = null, mapP = null, mapVB = [0, 0, 720, 360], mapRaf = 0;
+  const loadMaps = () => mapP || (mapP = Promise.all([fetch('data/regions.json').then(r => r.json()), fetch('data/countries-map.json').then(r => r.json())])
+    .then(([a, b]) => { MAP = a; CMAP = b; }).catch(() => { mapP = null; }));
+  const PLACES = ['North America', 'Latin America & Caribbean', 'Europe', 'Middle East & North Africa', 'Africa', 'South Asia', 'Central Asia', 'East Asia', 'Southeast Asia', 'Oceania'];
+  function frameFor(boxes) {
+    if (!boxes.length) return [0, 0, 720, 360];
+    let [x0, y0, x1, y1] = boxes.reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]);
+    let w = Math.max(x1 - x0, 6) * 1.45, h = Math.max(y1 - y0, 3) * 1.45;
+    if (w / h < 2) w = h * 2; w = Math.max(w, 26); if (w > 720) return [0, 0, 720, 360];
+    return [(x0 + x1) / 2 - w / 2, (y0 + y1) / 2 - w / 4, w, w / 2];
+  }
+  function glide() {
+    const to = state.country && CMAP.countries[state.country] ? frameFor([CMAP.countries[state.country].b]) : state.reg && CMAP.regions[state.reg] ? frameFor([CMAP.regions[state.reg]]) : [0, 0, 720, 360];
+    cancelAnimationFrame(mapRaf); const from = mapVB.slice(), t0 = performance.now();
+    const lw0 = Math.log(from[2]), lw1 = Math.log(to[2]), fc = [from[0] + from[2] / 2, from[1] + from[3] / 2], tc = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    const dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.min(1300, 650 + 120 * Math.abs(lw1 - lw0));
+    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const step = now => { const t = dur ? Math.min(1, (now - t0) / dur) : 1, e = ease(t), w = Math.exp(lw0 + (lw1 - lw0) * e);
+      const cx = fc[0] + (tc[0] - fc[0]) * e, cy = fc[1] + (tc[1] - fc[1]) * e; mapVB = [cx - w / 2, cy - w / 4, w, w / 2];
+      const svg = document.querySelector('#kPick .pv-map'); if (svg) { svg.setAttribute('viewBox', mapVB.map(n => n.toFixed(3)).join(' ')); svg.classList.toggle('is-moving', t < 1); }
+      mapRaf = t < 1 ? requestAnimationFrame(step) : 0; };
+    mapRaf = requestAnimationFrame(step);
+  }
+  function drawNation() {
+    const box = $('kPick');
+    if (!MAP || !CMAP) { box.innerHTML = '<div class="msg">Loading the map…</div>'; loadMaps().then(() => { if (state.kind === 'nation') drawPick(); }); return; }
+    const rc = {}, cc = {}; W.forEach(w => { if (w.place) rc[w.place] = (rc[w.place] || 0) + 1; if (w.place && w.country) { const k = w.place + '|' + w.country; cc[k] = (cc[k] || 0) + 1; } });
+    const reg = state.reg, zoom = !!reg;
+    const ctys = reg ? Object.keys(cc).filter(k => k.startsWith(reg + '|')).map(k => [k.split('|')[1], cc[k]]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])) : [];
+    const SKIP = { 'United Kingdom': 1, 'Tibet': 1, 'Martinique': 1, 'Guadeloupe': 1, 'French Guiana': 1 };
+    const bg = zoom ? Object.keys(CMAP.countries).filter(c => !SKIP[c]).map(c => `<path d="${CMAP.countries[c].d}"></path>`).join('') : '';
+    const ar = c => { const b = CMAP.countries[c].b; return (b[2] - b[0]) * (b[3] - b[1]); };
+    const cp = ctys.filter(([c]) => CMAP.countries[c]).sort((a, b) => (( a[0] === state.country) - (b[0] === state.country)) || ar(b[0]) - ar(a[0]))
+      .map(([c, n]) => `<path data-pv-cty="${esc(c)}" class="${c === state.country ? 'is-on' : state.country ? 'is-dim' : ''}" d="${CMAP.countries[c].d}"><title>${esc(c)} · ${n.toLocaleString()}</title></path>`).join('');
+    const regs = MAP.regions.map(r => `<path data-pv-opt="${esc(r.id)}" class="${r.id === reg ? 'is-on' : ''}${rc[r.id] ? '' : ' is-none'}" d="${r.d}"><title>${esc(r.id)} · ${(rc[r.id] || 0).toLocaleString()}</title></path>`).join('');
+    box.innerHTML = `<svg class="pv-map${zoom ? ' is-zoom' : ''}" viewBox="${mapVB.map(n => n.toFixed(3)).join(' ')}" aria-label="World map"><path class="pv-map-sphere" d="${MAP.sphere}"></path><g class="pv-map-bg">${bg}</g>${regs}<g>${cp}</g></svg>`
+      + `<div class="pv-map-names">${PLACES.map(r => `<button type="button" class="pv-map-name${r === reg ? ' is-on' : ''}" data-pv-opt="${esc(r)}">${esc(r)}<em>${(rc[r] || 0).toLocaleString()}</em></button>`).join('')}</div>`
+      + (ctys.length ? `<div class="pv-ctys"><div class="pv-cty-list">${ctys.map(([c, n]) => `<button type="button" class="pv-map-name${c === state.country ? ' is-on' : ''}" data-pv-cty="${esc(c)}">${esc(c)}<em>${n.toLocaleString()}</em></button>`).join('')}</div></div>` : '');
+    glide();
+  }
+  // the timeline: the wall's squeezed axis (deep past narrow, the last centuries wide)
+  const TK = [[-40000, 0], [-3000, 0.04], [0, 0.13], [1000, 0.23], [1400, 0.32], [1600, 0.46], [1800, 0.63], [1900, 0.81], [2030, 1]];
+  const yToT = y => { if (y <= TK[0][0]) return 0; if (y >= 2030) return 1; for (let i = 1; i < TK.length; i++) if (y <= TK[i][0]) { const [y0, t0] = TK[i - 1], [y1, t1] = TK[i]; return t0 + (t1 - t0) * (y - y0) / (y1 - y0); } return 1; };
+  const tToY = t => { for (let i = 1; i < TK.length; i++) if (t <= TK[i][1]) { const [y0, t0] = TK[i - 1], [y1, t1] = TK[i]; return y0 + (y1 - y0) * (t - t0) / (t1 - t0); } return 2030; };
+  const niceY = (y, up) => { const st = y < -3000 ? 1000 : y < 0 ? 100 : y < 1400 ? 50 : y < 1800 ? 10 : 5; return (up ? Math.ceil : Math.floor)(y / st) * st; };
+  const fmtY = y => (y < 0 ? `${Math.abs(y).toLocaleString()} BC` : String(Math.min(y, 2026)));
+  const spanLbl = sp => sp ? (sp[0] === sp[1] ? fmtY(sp[0]) : `${fmtY(sp[0])}–${fmtY(sp[1])}`) : '';
+  const NB = 90;
+  function drawYear() {
+    const box = $('kPick'), bins = new Array(NB).fill(0), sp = state.span;
+    W.forEach(w => { if (typeof w.yearNum === 'number') bins[Math.min(NB - 1, Math.floor(yToT(w.yearNum) * NB))]++; });
+    const mx = Math.max(1, ...bins), Wd = 556, H = 92, t0 = sp ? yToT(sp[0]) : 0, t1 = sp ? yToT(sp[1]) : 1;
+    const bars = bins.map((n, i) => { const h = n ? Math.max(1.5, Math.sqrt(n / mx) * H) : 0, mid = (i + 0.5) / NB, on = sp && mid >= t0 - 0.5 / NB && mid <= t1 + 0.5 / NB;
+      return `<rect class="${on ? 'is-on' : ''}" x="${(i * Wd / NB).toFixed(1)}" y="${(H - h).toFixed(1)}" width="${(Wd / NB - 1).toFixed(1)}" height="${h.toFixed(1)}"></rect>`; }).join('');
+    const ticks = [[-40000, 'Deep past'], [1000, '1000'], [1400, '1400'], [1600, '1600'], [1800, '1800'], [1900, '1900'], [2030, 'Now']].map(([y, l]) => `<span style="left:${(yToT(y) * 100).toFixed(2)}%">${l}</span>`).join('');
+    // the strip of single years inside the span (the last span drawn, kept while a year inside it is picked)
+    const wide = state.wide || sp; let strip = '';
+    if (wide && wide[1] - wide[0] <= 120 && wide[1] > wide[0]) { const yc = {}; W.forEach(w => { if (w.yearNum >= wide[0] && w.yearNum <= wide[1]) yc[w.yearNum] = (yc[w.yearNum] || 0) + 1; });
+      const m2 = Math.max(1, ...Object.values(yc)), ys = []; for (let y = wide[0]; y <= wide[1]; y++) ys.push(y);
+      strip = `<div class="pv-yrs">${ys.map(y => `<button type="button" data-yr="${y}" class="${sp && sp[0] === y && sp[1] === y ? 'is-on' : ''}" title="${fmtY(y)} · ${yc[y] || 0}"><i style="height:${yc[y] ? Math.max(4, Math.sqrt(yc[y] / m2) * 100) : 0}%"></i></button>`).join('')}</div><div class="pv-yr-ends"><span>${fmtY(wide[0])}</span><span>tap one year</span><span>${fmtY(wide[1])}</span></div>`; }
+    box.innerHTML = `<div class="pv-tl"><svg class="pv-tl-svg" viewBox="0 0 ${Wd} ${H}" preserveAspectRatio="none" aria-label="Works by year. Drag to choose a span.">${bars}</svg>`
+      + `<i class="pv-tl-band"${sp ? ` style="left:${t0 * 100}%;width:${Math.max(0.4, (t1 - t0) * 100)}%"` : ' hidden'}></i><div class="pv-tl-ticks">${ticks}</div></div>${strip}`;
+    const tl = box.querySelector('.pv-tl'); let a = null;
+    const tAt = e => { const r = tl.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)); };
+    const setFrom = (ta, tb) => { let lo = Math.min(ta, tb), hi = Math.max(ta, tb);
+      if (hi - lo < 1 / NB) { const b = Math.min(NB - 1, Math.floor(lo * NB)); lo = b / NB; hi = (b + 1) / NB; }
+      state.span = state.wide = [niceY(tToY(lo), false), niceY(tToY(hi), true)]; };
+    tl.addEventListener('pointerdown', e => { tl.setPointerCapture(e.pointerId); a = tAt(e); setFrom(a, a); drawYearLite(); e.preventDefault(); });
+    tl.addEventListener('pointermove', e => { if (a === null || !tl.hasPointerCapture(e.pointerId)) return; setFrom(a, tAt(e)); drawYearLite(); });
+    const up = () => { if (a === null) return; a = null; pickedYear(); };
+    tl.addEventListener('pointerup', up); tl.addEventListener('pointercancel', up);
+  }
+  // while dragging, only the bars and the band move
+  function drawYearLite() { const sp = state.span, t0 = yToT(sp[0]), t1 = yToT(sp[1]), band = document.querySelector('#kPick .pv-tl-band');
+    document.querySelectorAll('#kPick .pv-tl-svg rect').forEach((r, i) => { const mid = (i + 0.5) / NB; r.classList.toggle('is-on', mid >= t0 - 0.5 / NB && mid <= t1 + 0.5 / NB); });
+    if (band) { band.hidden = false; band.style.left = t0 * 100 + '%'; band.style.width = Math.max(0.4, (t1 - t0) * 100) + '%'; } }
+  function pickedYear() { const sp = state.span; state.theme = spanLbl(sp); autoSubject(); $('pSubject').textContent = state.subject;
+    const hits = W.filter(w => w.yearNum >= sp[0] && w.yearNum <= sp[1] && !state.items.some(i => i.id === w.id)).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
+    drawYear(); fillWith(hits, spanLbl(sp) + ' · ' + hits.length.toLocaleString() + ' found. '); save(); }
+  function pickedNation() { const c = state.country; state.theme = c; autoSubject(); $('pSubject').textContent = state.subject;
+    const hits = W.filter(w => w.country === c && !state.items.some(i => i.id === w.id)).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
+    drawNation(); fillWith(hits, c + ' · ' + hits.length.toLocaleString() + ' found. '); save(); }
+  function drawPick() { if (state.kind === 'nation') drawNation(); else if (state.kind === 'year') drawYear(); }
+  $('kPick').addEventListener('click', e => {
+    const c = e.target.closest('[data-pv-cty]'), r = e.target.closest('[data-pv-opt]'), y = e.target.closest('[data-yr]');
+    if (c) { state.country = c.dataset.pvCty; pickedNation(); return; }
+    if (r) { const v = r.dataset.pvOpt; state.reg = state.reg === v ? null : v; delete state.country; drawNation(); save(); return; }
+    if (y) { state.span = [+y.dataset.yr, +y.dataset.yr]; pickedYear(); }
+  });
+  $('kPick').addEventListener('pointerover', e => { const t = e.target.closest('[data-pv-cty], [data-pv-opt]'); const id = t && (t.dataset.pvCty || t.dataset.pvOpt);
+    document.querySelectorAll('#kPick [data-pv-cty], #kPick [data-pv-opt]').forEach(el => el.classList.toggle('is-hot', !!id && (el.dataset.pvCty || el.dataset.pvOpt) === id)); });
+  document.addEventListener('off:works', () => { if (!$('kPick').hidden) drawPick(); });
   // Theme: the site's own search (meaning and all, so "grief" works), run in a hidden copy of the wall; its order is kept.
   let siteSeq = 0;
   function siteSearch(q) {
