@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Ornamental_band,_frigate_bird_feathers,_spondylus_disks,_shell,_shark_teeth,_Nauru,_1891_-_Staatlichen_Museums_f%C3%BCr_V%C3%B6lkerkunde_M%C3%BCnchen_-_DSC08300.JPG):
+Commons file: Ornamental band, frigate bird feathers, spondylus disks, shell, shark teeth, Nauru, 1891 - Staatlichen Museums für Völkerkunde München - DSC08300.JPG
+== {{int:filedesc}} ==
+{{Information
+|Description=Exhibit in the Oceanic collection of the Staatlichen Museums für Völkerkunde München, Maximilianstraße 42, Munich, Germany.
+Ornamental band made of  frigate bird feathers, spondylus disks, shell, shark teeth, Nauru, 1891.
+|Source={{self-photographed}}
+|Date=2011-05-03 03:48:56
+|Author=Daderot
+|Permission=Public domain.
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-self}}
+
+[[Category:Museum Fünf Kontinente – Dauerausstellung Ozeanien]]
+[[Category:Art of Micronesia]]
+[[Category:Files uploaded by Daderot]]
+[[Category:Taken with Sony DSC-H55]]
+[[Category:Traditional clothing of Nauru]]

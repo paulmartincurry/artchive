@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Archaeological sites in Failaka Island}}
+|date=2026-11-20 12:13:56
+|source={{own}}
+|author=[[User:Ghasem bavi|Ghasem bavi]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+{{Wikimedians of Kuwait User Group}}[[Category:Failaka Island Photowalking 2026]][[Category:Archaeological sites on Failaka Island]]
