@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Oualata Decorative Secondary Entrance}}
+|Source={{own photo}}
+|Date={{Original upload date|2012-03-11}}
+|Author={{user at project|Kurt Dundy|wikipedia|en}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|author={{User at project|Kurt Dundy|wikipedia|en}}|Cc-by-3.0}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Oualata+Decorative+Secondary+Entrance.jpg}}
+{| class="wikitable filehistory"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2012-03-11 12:42 || 1944×2592× (2151604 bytes) || [[:en:User:Kurt Dundy|Kurt Dundy]] || ''<nowiki>Personal photo</nowiki>''
+|}
+
+[[Category:Oualata]]
+[[Category:Doors in Mauritania]]
