@@ -23,7 +23,7 @@ def group(w):
     pl = w.get('place') or ''
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') == 'countries6' and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
+    if w.get('grow') in ('countries6', 'countries7') and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
         return {'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph', 'Print & Woodcut': 'Print'}[mm]
     if w.get('grow') in ('thin','wish1'):   # thin-labels round (7 Dec) and wishlist round (12 Dec 2026); thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
         return w.get('mgHint') or 'Craft & Object'
@@ -252,7 +252,7 @@ def group(w):
     if has(t, MAPW) and not has(med, r'tapestry|embroider') and mm in ('Diagram, Cyanotype & Textile', 'Print & Woodcut', 'Scroll & Paper', 'Letterform, Score & Ephemera'): return 'Map & Chart'
     if mm not in ('Painting', 'Sculpture & Metalwork') and has(med, TEXT) and not has(med, PAINTMS + r'|on silk|on cotton|ink and colou?r'): return 'Textile'
     if mm == 'Sculpture & Metalwork':
-        if has(t, BUILD) and not has(t, r'lamp|effigy|bust|figure|statue|model|vessel|box|tile|panel|plaque|fragment|relief from|cadaver|mourner|buddha|from the tomb'): return 'Building & Site'
+        if has(t, BUILD) and not has(t, r'lamp|effigy|bust|head of|figure|statue|model|vessel|box|tile|panel|plaque|fragment|relief from|cadaver|mourner|buddha|from the tomb'): return 'Building & Site'
         if has(t, SCULPW): return 'Sculpture'
         if has(both, CRAFT): return 'Craft & Object'
         return 'Sculpture'

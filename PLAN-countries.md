@@ -52,6 +52,8 @@ Round five (14 Dec 2026) fed Africa and the Middle East: DR Congo 33 to 62, Mali
 
 Round six (15 Dec 2026) started lap two: Laos 0 to 17, Kenya 0 to 13, Niger 0 to 9, Liberia 1 to 10, Benin 1 to 8, Senegal 0 to 5, Bolivia 12 to 28, Papua New Guinea 11 to 22, Bangladesh 8 to 14, Burkina Faso 5 to 10, Taiwan 1 to 6, Tanzania, Yemen and Somalia up four each, and first works for Haiti, Zambia, Rwanda, Chad, Nicaragua and Malawi.
 
+Round seven (15 Dec 2026) went on with lap two from Minneapolis: Uzbekistan 24 to 42, Bhutan 1 to 15, Guatemala 14 to 26, Afghanistan 31 to 39, Costa Rica 14 to 22, Panama 25 to 30, Fiji 0 to 4, Kyrgyzstan 0 to 4, Kazakhstan 0 to 2, Turkmenistan 3 to 7, Israel 10 to 14, and first works for Botswana, the Cook Islands, Kiribati, New Caledonia, Tonga and Vanuatu.
+
 ## Method that works (round one)
 
 1. Wikidata SPARQL (`query.wikidata.org/sparql` answers the sandbox): paintings with an image whose maker was a citizen of the country and died before 1956, best known first (sitelinks). `tools/round/countries1/cand.py`.
@@ -92,6 +94,18 @@ Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand,
 ## Round five (14 Dec 2026): Africa and the Middle East
 
 235 works, `grow: 'countries5'`, kit in `tools/round/countries5/` (paintings at the top level, `cma/` and `met/` for the object picks, `notes/` for the painting notes). Full log in docs/HISTORY.md. What worked: almost everything came from objects, 108 from Cleveland's African Art and Textiles departments (CC0) and 98 from the Met (the Rockefeller Wing and Islamic Art, public domain only); Wikidata and Commons gave only 29 paintings that met the bar, most of them Ottoman and Qajar.
+
+## Round seven (15 Dec 2026): Central Asia, the Pacific, Central America, Bhutan
+
+119 works, `grow: 'countries7'`, kit in `tools/round/countries7/`, all from the Minneapolis Institute of Art. Full log in docs/HISTORY.md.
+
+### Leads and limits from round seven
+
+- Minneapolis is now used up for every thin country: both rounds' lists are in the two `mia/mia.py` files. It had nothing usable for the Caribbean, Saudi Arabia and the Gulf, Iceland, the Baltics, Belarus, Georgia, Slovenia, Rwanda, Chad or Malawi. It still holds more Uzbek suzanis and ikats (about 140 looked at and left), Guatemalan weavings (about 95) and Bhutanese cloths (35): good, but those countries are no longer thin.
+- Still at nothing: Togo (Minneapolis's Togo records are Ewe twin figures and a power figure, passed over), Trinidad and Tobago, Barbados, North Macedonia, Bosnia and Herzegovina, Montenegro, Moldova, Luxembourg, Oman, Libya, Namibia, the Central African Republic (no entry in `tools/countries.py` yet; the Nzakara harp files under DR Congo). Still under five: Saudi Arabia (3), Haiti, Rwanda, Chad, Nicaragua, Kazakhstan, Malta, Samoa, Albania (2 each), Malawi, Iceland, Bahamas, Paraguay, El Salvador (1 each).
+- Next places to look: Cleveland's open-access API by culture has a few each for Bulgaria (11), Lithuania (9), Hawaii (7), Serbia (6), Belarus (4), Albania (4), Fiji (3). The Met's search API refused the sandbox on 15 Dec; try again for the Caribbean (Taíno objects in the Rockefeller Wing) and Oceania. For the Caribbean's painting (Haiti, Cuba, Jamaica, Puerto Rico) look for a holder with open images: the Museo de Arte de Ponce, the Smithsonian American Art Museum, and Commons for Puerto Rico's Oller and Campeche, Cuban painters on Commons by maker. Makers and death years here are leads from memory, not checked.
+- For the small European countries the way is still their own national galleries and Commons by maker, as the per-country list further down says. Check every maker's death year from a fetched source before picking; none were checked in this round.
+- Left out, do not re-pick: the Ewe figures 4476 and 28111, the Solomon Islands bonito-society bowl 95061, the Togo power figure, the Tairona earring filed under Ecuador (90790), the "Macedonia" panel 12560, the Bhutanese Tara painting 90698.
 
 ## Round six (15 Dec 2026): lap two, the countries at nothing or nearly
 
