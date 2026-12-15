@@ -1,0 +1,29 @@
+{{Art Photo
+ |artist           = 
+ |title            =
+ |object type      = statue
+ |description      = {{en|Apollo kitharoidos (holding a lyre). Marble, Roman artwork, 2nd century CE, influence of Hellenistic statuary of the 2nd century BC. From the Temple of Apollo at Cyrene (modern Libya).}}
+{{fr|Apollon citharède (à la lyre). Marbre, œuvre romaine, IIe siècle ap. J.-C., influence de la statuaire hellénistique du IIe siècle av. J.-C. Provenance : temple d'Apollon à Cyrène (actuelle Libye).}}
+{{it|Apollo citaredo. Marmo, opera romana del II sec. d.C., influenza della scultura ellenistica del II sec. a.C. Da Tempio di Apollo a Cirene.}}
+ |date             = {{Other date|century|2|era=AD}}
+ |medium           = {{Technique|marble}}
+ |dimensions       = {{Size|cm|height=228}}
+ |gallery          = {{Institution:British Museum}}
+ |location         = Main floor, room 22, Greek & Rome
+ |references       = {{British Museum online|460420}}
+ |object history   =
+ |credit line      = {{ProvenanceEvent|type=excavation|newowner=[[:en:Robert Murdoch Smith|Sir Robert Murdoch Smith]] & Commander Edwin Augustus Porcher|date=1861}}
+ |notes            =
+ |accession number = GR 1861.7-25.1 (Cat. Sculpture 1380)
+ |source           = {{own}}
+ |photo date       = 2006
+ |photographer     = [[User:Jastrow|Marie-Lan Nguyen]]
+ |artwork license  = {{PD-old-100}}
+ |photo license    = {{PD-self}}
+ |other versions   = <gallery>
+Image:Apollo Kitharoidos BM 1380.jpg
+Image:Apollo Kitharoidos BM 1380 non-nude version.jpg</gallery>
+}}
+
+[[Category:Apollo of Cyrene]]
+[[Category:Taken with Nikon D70]]

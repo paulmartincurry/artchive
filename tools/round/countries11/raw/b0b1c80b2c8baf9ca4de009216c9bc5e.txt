@@ -1,0 +1,16 @@
+{{Artwork
+|Title={{it|1=''San Marino risolleva la Repubblica''}}
+|object type = painting 
+|Technique={{Technique|oil|canvas}}
+|Dimensions={{Size|cm|234| 160 }}
+|Location={{en|1=Città di San Marino, Museo di Stato}}
+|Institution={{en|1=Museo di Stato}}
+|Notes=
+|Source= [http://www.digicard.sm/index.taf?a=scheda&code=1]
+|Year=1740
+|Artist = {{creator:Pompeo Batoni}}
+|Permission={{PD-Art|PD-old-auto-expired|deathyear=1787}}
+|Other versions=
+}}
+
+[[Category:Religious paintings by Pompeo Batoni]]

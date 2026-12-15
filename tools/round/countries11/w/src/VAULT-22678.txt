@@ -1,0 +1,36 @@
+Record (https://commons.wikimedia.org/wiki/File:Maiestas_Domini_Sant_Esteve_Espai_Columba.jpg):
+Commons file: Maiestas Domini Sant Esteve Espai Columba.jpg
+== {{int:filedesc}} ==
+{{Art Photo
+ |artist               = {{Unknown|artist}} 
+ |title                 = 
+ |object type      = 
+ |description      = 
+{{ca|Crist en Majestat, absis de l'església de Santa Coloma, Andorra la Vella.}}
+{{en|Christ in Majesty, from the apse of the Santa Coloma church in Andorra la Vella.}}
+{{fr|Christ en majesté, abside de l'église Santa Coloma à Andorre-la-Vieille.}}
+ |date                = {{Other date|ca|1200}}
+ |medium          = {{Technique|fresco|on=stone}}
+ |dimensions     = 
+ |gallery            = Espai Columba, Andorra
+ |location          =
+ |references      = 
+ |object history = 
+ |credit line      = 
+ |exhibition history = 
+ |notes             =
+ |accession number = 
+ |source           = {{own}}
+ |photo date       = 2024-09-01
+ |photographer     = [[user:Jastrow|Marie-Lan Nguyen]]{{Credit line |Author = © Marie-Lan Nguyen | Other = Wikimedia Commons |License = [https://creativecommons.org/licenses/by/4.0/ CC-BY 4.0]|Style=wiki}}
+ |artwork license  = {{PD-old-100-1923}}
+ |photo license    = {{PD-self}}
+ |other versions   = 
+}}
+
+[[Category:Frescos of Christ in Majesty]]
+[[Category:Interior of Església de Santa Coloma d'Andorra]]
+[[Category:Espai Columba]]
+
+From https://en.wikipedia.org/wiki/Church_of_Santa_Coloma_d%27Andorra (fetched 15 Dec 2026):
+n the [[Cultural Heritage of Andorra]]. It is dedicated to [[Columba of Sens]], patron saint of Andorra. The nave of the church was built in the 8th or 9th century, and the tower in the 12th century. In the church are visible remnants of murals made in the 12th century by the Master of Sant Coloma. Most of the murals were removed in 1933 and were in [[Berlin]] until 2007. These murals are now present in the Andorran Government Exhibition Hall. == History == [[File:Crkva sv. Kolumbe.jpg|thumb|Interior]] The Church of Santa Coloma d'Andorra in [[Santa Coloma d'Andorra|Santa Coloma]], [[Andorra la Vella]] Parish is Andorra's oldest church.<ref name=":0">{{cite web |tit

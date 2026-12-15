@@ -1,0 +1,81 @@
+Record (https://commons.wikimedia.org/wiki/File:Apostles_with_the_Virgin_from_Sant_Rom%C3%A0_de_les_Bons_-_Google_Art_Project.jpg):
+Commons file: Apostles with the Virgin from Sant Romà de les Bons - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q23936491
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date={{other date|~|1164}}
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_id = 466155
+|artist_last_name = Unknown
+|absolute_url = /collection/museu-nacional-dart-de-catalunya/artwork/apostles-with-the-virgin-from-sant-roma-de-les-bons-unknown/598416/
+|artist_display_name = {{unknown|author}}
+|collection_detail_url = /collection/museu-nacional-dart-de-catalunya/
+|collection_display_name = Museu Nacional d'Art de Catalunya - MNAC, Barcelona
+|collection_id = 497131
+|collection_website = http://www.mnac.cat/
+|created = 12/28/2011 4:40:02 PM
+|detail_url = /collection/museu-nacional-dart-de-catalunya/artwork/apostles-with-the-virgin-from-sant-roma-de-les-bons-unknown/598416/
+|earliest_date = 1164
+|facet_cultural = Religion
+|facet_medium = Fresco transferred to canvas
+|has_streetview = True
+|height = 1714
+|id = 598416
+|in_streetview = True
+|latest_date = 1164
+|latest_date_display = Around 1164
+|level_detail_url = /collection/museu-nacional-dart-de-catalunya/level/ground-floor/2552108/
+|level_display_name = Ground floor
+|modified = 3/24/2012 7:22:00 AM
+|museum_internal_id = 015783-000
+|object_link = http://art.mnac.cat/fitxatecnica.html;jsessionid=?inventoryNumber=015783-000&lang=en
+|object_link_source = Museu Nacional d'Art de Catalunya
+|object_work_type = Mural painting
+|pivot_earliest_decade = 1160
+|pivot_latest_decade = 1170
+|place_name = Sant Romà de les Bons
+|place_type = Provenance
+|pretty_dimensions = w3505 x h1714 x d35 cm
+|pretty_display_date = Around 1164
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 2.0398406374502
+|record_type = Object
+|room_detail_url = /collection/museu-nacional-dart-de-catalunya/level/ground-floor/2552108/room-11/598332/
+|room_display_name = Room 11
+|slug = apostles-with-the-virgin-from-sant-roma-de-les-bons-unknown
+|title = Apostles with the Virgin from Sant Romà de les Bons
+|title_firstletter = a
+|width = 3505
+|Artwork_history = Donated by Lluís Plandiura, 1932
+|Inventory_number = 015783-000
+|Medium = Fresco transferred to canvas
+|Tag = Religion
+|special:url_id = zAGIexeYw7KBxA
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1299}}
+
+[[Category:Google Art Project works by unknown artist]]
+[[Category:Apostles from Sant Romà de les Bons]]
+
+From https://ca.wikipedia.org/wiki/Sant_Rom%C3%A0_de_les_Bons (fetched 15 Dec 2026):
+6/07/2003 | designacio1_id = {{Patrimoni Cultural d'Andorra|23}} }} '''Sant Romà de les Bons''' és un temple situat sobre una roca que domina el [[Conjunt de les Bons|conjunt històric de les Bons]], a la parròquia d'[[Encamp]], [[Principat d'Andorra]]. Va ser construïda a mitjans del segle [[XII]], immediatament abans de consagrar-se el 23 gener de [[1164]].<ref name=":0">{{Ref-publicació|cognom=Planas|nom=Marta|publicació=Andorra Romànica|data=1992|article=Sant Romà de les Bons}}</ref> És declarada [[Bé d'interès cultural (Andorra)|bé d'interès cultural]] l'any 2003, la màxima categoria de protecció d'un bé immoble segons la Llei 9/2003, modificada l

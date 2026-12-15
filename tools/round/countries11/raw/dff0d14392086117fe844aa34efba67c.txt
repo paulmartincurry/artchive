@@ -1,0 +1,27 @@
+
+=={{int:Filedesc}}==
+{{LargeImage}}
+{{Information
+|description = {{en|1=Title and date supplied by cataloger. Available also through the Library of Congress Web site as a raster image. Model housed in a cloth covered box with a clear plastic cover. Square rebbelib used by the Marshallese to navigate the Pacific Ocean by canoe off the coast of the Marshall Islands.  Indicates sailing directions for atolls and islands in both the Ratak (eastern) and Ralik (western) chains of the Marshall Islands.  Seashells depict the atoll and island locations.  Atoll and island names are typed on strips of paper which are glued onto the wooden sticks.  Each straight stick represents regular currents or waves around the low-lying atolls while the curved sticks depict ocean swells.}}
+|date = {{other date|s|1920}}
+|author = {{Unknown|1=Author}}
+|source = https://www.loc.gov/item/2010586182/
+|permission = {{LOC-map|id=g9461p.ct003132}}
+|other versions = <gallery>
+(Marshall Islands stick chart, Rebbelib type). LOC 2010586182.tif
+</gallery>
+|other fields 1 =
+ {{information field|name=Title|value=[Marshall Islands stick chart, Rebbelib type].}}
+ {{information field|name=Shelf ID|value=G9461.P5 1920 .M24}}
+|other fields =
+ {{information field|name=Location|value=Marshall Islands}}
+ {{information field|name=Part of|value=American Memory · General Maps · Catalog · Geography And Map Division}}
+ {{information field|name=Subject|value=Aids To Navigation · Maps · Marshall Islands · Nautical Charts}}
+}}
+
+=={{int:License-header}}==
+{{PD-Art|PD-old-80-1923}}
+
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Stick charts]]

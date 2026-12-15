@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|Rock engraving, Twyfelfontein, Nabimia.}}
+|date=2011-01
+|source={{own}}
+|author=[[voy:ru:User:(WT-ru) Digr|:ru:User:(WT-ru) Digr]]
+|permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{Self|cc-by-sa-3.0|author={{User at wikivoyage old|(WT-shared) Digr|wts}}}}
+
+== {{Original upload log}} ==
+{{wikivoyage|wts}} {{original description page|wts.wikivoyage-old|NA_Twy_Rock_Engrav.JPG}}
+* 2011-03-04 17:13 [http://wts.wikivoyage-old.org/wiki/user%3A%28WT-shared%29_Digr (WT-shared) Digr]{{Dead link|date=August 2023 |bot=InternetArchiveBot |fix-attempted=yes }} 3400×2800 (2980756 bytes) ''<nowiki>== Summary == {{Imagecredit |credit=[[:ru:User:Digr]] |captureDate=01/2011 |location=Twyfelfontein |source=Own work |caption=Nabimia, Twyfel (Import from wikitravel.org/shared)</nowiki>''
+
+[[Category:Files by Wikivoyage user Digr]]
+[[Category:Rock art of Twyfelfontein]]
+[[Category:Petroglyphs of giraffes]]
+[[Category:Taken with Olympus E-620]]

@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Bird atop a crocodile, mosaic in the eastern church, Olbia (Qasr Libya), Libya.}}
+|date=1st millennium AD
+|source=Association for Roman Archaeology https://twitter.com/romanarchaeouk/status/1015647215321305088
+|author={{unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-70}}
+
+[[Category:Trochilus (crocodile bird)]]
+[[Category:Ancient Roman mosaics in Libya]]
+[[Category:Byzantine mosaics in Libya]]
+[[Category:Olbia (Libya)]]

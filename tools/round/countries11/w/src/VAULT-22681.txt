@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Mattang_type)._LOC_2010586180.jpg):
+Commons file: (Marshall Islands stick chart, Mattang type). LOC 2010586180.jpg
+
+=={{int:Filedesc}}==
+{{LargeImage}}
+{{Information
+|description = {{en|1=Title and date supplied by cataloger. Available also through the Library of Congress Web site as a raster image. Model housed in a cloth covered box with a clear plastic cover. "This class of stick chart was used as a training aid and represents no particular geographical area. They were usually symmetrical in shape.  The shells represent any island and the pattern of waves are shown as they converge or are deflected from the island.  An ancient Marshallese navigator could determine from his stick chart the relative location of his outrigger canoe in relation to the specific wave patterns observed and thence continue his voyage to his island destination." -- Label attached to shadow box.}}
+|date = {{other date|s|1920}}
+|author = {{Unknown|1=Author}}
+|source = https://www.loc.gov/item/2010586180/
+|permission = {{LOC-map|id=g9461p.ct003133}}
+|other versions = 
+|other fields 1 =
+ {{information field|name=Title|value=[Marshall Islands stick chart, Mattang type].}}
+ {{information field|name=Shelf ID|value=G9461.P5 1920 .M2}}
+|other fields =
+ {{information field|name=Location|value=Marshall Islands}}
+ {{information field|name=Part of|value=American Memory · General Maps · Catalog · Geography And Map Division}}
+ {{information field|name=Subject|value=Aids To Navigation · Maps · Marshall Islands · Nautical Charts}}
+}}
+
+=={{int:License-header}}==
+{{PD-Art|PD-old-80-1923}}
+
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Stick charts]]
+
+From https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart (fetched 15 Dec 2026):
+before accomplished. They also use different materials from those common in other parts of the world. They are an indication that ancient [[map]]s may have looked very different, and encoded different features from the earth, from the maps that we use today. The charts, unlike traditional [[map]]s, were studied and memorized prior to a voyage and were not consulted during a trip, as compared to traditional navigation techniques where consultation of a map is frequent and points and courses are plotted out both before and during navigation. Marshallese navigators used their senses and memory to guide them on voyages by crouching down or lying prone in the canoe to feel how 

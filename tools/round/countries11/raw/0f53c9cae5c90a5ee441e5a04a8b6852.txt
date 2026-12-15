@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Bronze Incense burner  
+Saruq Al Hadid, Dubai, United Arab Emirates  
+c. 1000 BCE  
+Dubai Culture and Arts Authority  }}
+|source={{own}}
+|author=[[User:Mnczubair|Mnczubair]]
+|date={{According to Exif data|2026-09-26}}
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-3.0}}
+
+{{Uploaded from Mobile|platform=Android|version=6.5.0~82994bf99}}
+
+[[Category:Galleries, Libraries, Archives and Museums (GLAM)]]
+[[Category:GLAM GCC]]

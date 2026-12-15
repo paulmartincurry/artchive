@@ -99,6 +99,24 @@ Round nine (15 Dec 2026) took painters from Wikidata and Commons for the countri
 
 Round ten (15 Dec 2026) asked the Met by place: Guyana 1 to 8, Paraguay 1 to 6, Kazakhstan 2 to 8, and first works for Montenegro and Bahrain.
 
+## Every nation (Paul, 15 Dec 2026): at least one real work for each
+
+Paul: "if we could get at least one artwork for essentially every nation that would be cool just to do... it's not like we ONLY need one, but at least one". One is the floor, not the cap; same bar; skip a country rather than add something that does not merit it. `python3 tools/round/countries11/nations.py` prints the count against 195 nations (`--all` counts writing too).
+
+**Round eleven (15 Dec 2026), first batch:** 55 works, `grow: 'countries11'`, kit in `tools/round/countries11/`, log in docs/HISTORY.md. 21 of the 39 nations at nothing now have a work: Singapore 9, Libya 7, Dominica 5, Seychelles 5, Marshall Islands 4, Namibia 4, Andorra 3, Saint Lucia, Lesotho, Eswatini, Saint Vincent, the United Arab Emirates and Belize 2 each, Grenada, San Marino, Guinea-Bissau, Liechtenstein, Antigua and Barbuda and the Central African Republic 1 each. 175 of 195.
+
+**Still at nothing (20):** Brunei, Burundi, Cabo Verde, Comoros, Djibouti, Equatorial Guinea, Eritrea, Gambia, Kuwait, Maldives, Mauritania, Mauritius (two pieces of writing, no art), Nauru, Palau, Qatar, Saint Kitts and Nevis, São Tomé and Príncipe, Timor-Leste, Togo, Tuvalu.
+
+**At one to three, to top up:** Antigua and Barbuda, Bahamas, Botswana, Central African Republic, Grenada, Guinea-Bissau, Iceland, Kiribati, Liechtenstein, Micronesia, Monaco, Montenegro, Oman, San Marino, Tonga, Vanuatu, Vatican City (1); Belize, Eswatini, Lesotho, Malawi, Rwanda, Saint Lucia, Saint Vincent, South Sudan, United Arab Emirates (2); Andorra, Bahrain, Barbados, Bosnia and Herzegovina, Chad, Madagascar, Moldova, Mozambique, Nicaragua, North Macedonia, Samoa, Saudi Arabia (3).
+
+### Leads and limits from round eleven
+
+- Pools that worked: the Rijksmuseum's photographs and postcards by place name (data and `iiif.micr.io` reach the sandbox; IIIF v3 will not upscale, so ask for `max` when a crop is under 960 px wide); Commons categories by findspot or site (category pages and file pages answer; the API mostly refuses); Commons paintings made in or for a country.
+- Leads not yet used: Rijksmuseum postcards for Saint Kitts ("A Carib inscription, Wingfield", "The Circus, Basseterre") and Djibouti (Place Ménélik), its Mauritius lithographs; Commons categories already listed in the working folder for Palau (bai gables), Mauritania (Walata house fronts), Timor-Leste (tais), Qatar (Al Jassasiya carvings), Kuwait (Failaka finds).
+- Held: the British Museum's Bijagós buffalo mask (Commons photograph), dated only "20th century" and acquired 1960; it needs a date. More Brunias for Dominica and Saint Vincent is on Commons from the Yale Center for British Art.
+- Refused the sandbox: Yale, Auckland Museum, Brooklyn, the Walters, MFA Houston. Te Papa and Harvard need keys.
+- Passed over: Brunias's A Family of Charaibes (nude children), a Chatoyer print with a library banner across the file.
+
 ## Round ten (15 Dec 2026): the Met by place
 
 34 objects, `grow: 'countries10'`, kit in `tools/round/countries10/`. Full log in docs/HISTORY.md. Montenegro 0 to 1, Guyana 1 to 8, Paraguay 1 to 6, Kazakhstan 2 to 8, Bahrain 0 to 3, and one or two each for Malawi, Chad, Moldova, Bosnia and Herzegovina, Greenland, Samoa, El Salvador, Nicaragua, Honduras.

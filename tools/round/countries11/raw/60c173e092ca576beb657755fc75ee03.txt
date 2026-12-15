@@ -1,0 +1,85 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q23758887
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date={{other date|~|1780}}
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_year = 1728
+|artist_death_year = 1796
+|artist_first_name = Agostino
+|artist_gender = male
+|artist_id = 2429275
+|artist_last_name = Brunias
+|artist_nationality = Italian, active in Britain (1758-1770; 1777-1780s)
+|artist_pretty_display_date = (1728 - 1796)
+|absolute_url = /collection/yale-center-for-british-art/artwork/market-day-roseau-dominica-agostino-brunias/2438419/
+|artist_display_name = Agostino Brunias
+|artist_role = Artist
+|canonical_artist_detail_url = /artist/agostino-brunias/6847111/
+|canonical_artist_id = 6847111
+|collection_detail_url = /collection/yale-center-for-british-art/
+|collection_display_name = Yale Center for British Art
+|collection_id = 2305845
+|collection_website = https://britishart.yale.edu/
+|created = 2/23/2012 11:41:01 PM
+|detail_url = /collection/yale-center-for-british-art/artwork/market-day-roseau-dominica-agostino-brunias/2438419/
+|earliest_date = 1775
+|earliest_date_display = ca. 1780
+|facet_cultural = children, boy, girl, men, women, Creole, market (event), selling, linen (material), drums (membranophones), stalls, canopy, produce stands, tent, chair, table, costume, toy, genre subject, merchants
+|facet_medium = Oil on canvas
+|height = 356
+|id = 2438419
+|in_streetview = False
+|latest_date = 1785
+|modified = 3/24/2012 9:39:11 PM
+|museum_internal_id = YCBA/lido-TMS-587
+|object_link = http://collections.britishart.yale.edu/vufind/Record/1670130
+|object_rights = Yale Center for British Art, Paul Mellon Collection
+|object_work_type = painting
+|pivot_earliest_decade = 1770
+|pivot_latest_decade = 1790
+|place_name = Bay G
+|place_part_of = Bay G
+|pretty_dimensions = w464 x h356 cm
+|pretty_display_date = ca. 1780
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.29620253164557
+|record_type = Item
+|slug = market-day-roseau-dominica-agostino-brunias
+|title = Market Day, Roseau, Dominica
+|title_firstletter = m
+|width = 464
+|Inscription = {{en|No inscription}}
+|Inscription:_Signed_and_Dated = {{en|Not signed, not dated}}
+|Location = {{en|Bay G, 408}}
+|Materials_Technique = {{en|Oil on canvas}}
+|Subject = {{en|children, boy, girl, men, women, Creole, market (event), selling, linen (material), drums (membranophones), stalls, canopy, produce stands, tent, chair, table, costume, toy, genre subject, merchants}}
+|special:url_id = awFc53Ft1CdsQw
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1796}}
+
+[[Category:Paintings of Dominica by Agostino Brunias]]
+[[Category:Dominica in the 18th century]]
+[[Category:Google Art Project works by Agostino Brunias]]
+[[Category:18th-century portrait paintings in the Yale Center for British Art]]
+[[Category:People of Dominica]]
+[[Category:Short gowns]]

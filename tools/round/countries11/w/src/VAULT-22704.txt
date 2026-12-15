@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Istanbul_Archaeology_Museum_Statue_of_Artemis_2nd_C_CE_Cyrene_(Libya)_4349.jpg):
+Commons file: Istanbul Archaeology Museum Statue of Artemis 2nd C CE Cyrene (Libya) 4349.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=I have no more information than in the name of the file.}}
+|date=2023-04-27 11:54:27
+|source={{own}}
+|author=[[User:Dosseman|Dosseman]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Ancient Roman statues in the Istanbul Archaeological Museums]]
+
+From https://en.wikipedia.org/wiki/Cyrene%2C_Libya (fetched 15 Dec 2026):
+ive name|grc|Κυρήνη}} | other_name = Kyrene | image = Cyrene8.jpg | image_size = 250px | image_alt = | image_caption = Sanctuary of Apollo at Cyrene | pushpin_map = Libya | pushpin_alt = | image_map_size = | pushpin_relief = yes | coordinates = {{coord|32|49|21|N|21|51|45|E|display=inline,title}} | location = [[Shahhat]], Jabal al Akhdar, [[Cyrenaica]], Libya | region = [[Jebel Akhdar, Libya|Jebel Akhdar]] | type = Settlement | part_of = | length = | width = | area = | height = | builder = Colonists from [[Santorini|Thera]] led by [[Battus I of Cyrene|Battus I]] | material = | built = 631 BC | abandoned = 7th century AD | periods = [[Archaic Greece]] to

@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Supported by Wikimedia CH|catname=GLAM and cultural support by Wikimedia CH|year=2017}}
+{{Art Photo
+ |wikidata           = Q37979948
+ |artwork license    = 
+ |photo description  = 
+ |photo date         = {{Taken on|2017-08-19 16:24|source=Exif}}
+ |photographer       = {{User:Rama/Rama-MEG}}
+ |source             = {{own}}
+ |photo license      = {{self|Cc-by-sa-3.0-fr|Cc-by-sa-2.0-fr|CeCILL|attribution=Rama}}
+ |other_versions     = 
+}}
+
+[[Category:Map of Ratak and Ralik-ETHOC 053477]]

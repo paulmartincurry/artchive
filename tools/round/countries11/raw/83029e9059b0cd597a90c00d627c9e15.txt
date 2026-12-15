@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Ferdinand Nigg, illustration zu dem märchen "Dornröschen". II. Preis im VII. Wettbewerbe der ''Deutscehn Kunst und Dekoration'' 1898/99.}}
+|date=1898/99
+|source=[https://digi.ub.uni-heidelberg.de/diglit/dkd1899_1900/0167?ft_query=f%20%20nigg&action=fulltextsearch&navmode=fulltextsearch ''Deutsche Kunst und Dekoration'']
+|author={{Creator:Ferdinand Nigg}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-70}}
+
+[[Category:Ferdinand Nigg]]
+[[Category:Nightmares in art]]
+[[Category:Art Nouveau plants]]

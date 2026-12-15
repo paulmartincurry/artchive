@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Artwork
+|medium = Stipple engraving and etching on moderately thick, moderately textured, beige wove paper
+|references = * [https://collections.britishart.yale.edu/catalog/tms:30565 https://collections.britishart.yale.edu/catalog/tms:30565]
+* [https://smartify.org/artworks/the-barbadoes-mulatto-girl https://smartify.org/artworks/the-barbadoes-mulatto-girl]
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Etchings in the Yale Center for British Art]]
+[[Category:Agostino Brunias]]
+[[Category:History of Barbados]]
+[[Category:Short gowns]]
