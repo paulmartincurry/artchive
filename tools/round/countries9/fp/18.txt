@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Ary Arcadie Lochakow (1892-1941)
+Le poète David Knut et sa première épouse, Sarra Groboys, 1923
+Huile sur toile - 92 x 73 cm
+Préempté par le Musée d’Art et d’Histoire du Judaïsme
+Photo : Millon}}
+|date=1923
+|source=https://www.latribunedelart.com/un-portrait-pour-le-mahj
+|author={{Creator:Ary Arcadie Lochakow}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1941}}
+
+[[Category:Ary Arcadie Lochakow]]
+[[Category:David Knout]]

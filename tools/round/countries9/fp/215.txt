@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127327152
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|sl=Roza Karinger in baronica Schmidburg}}
+| Description      = 
+| Year             = 1869
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|75|59.4}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| ID               = NG S 1563
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = {{NGOS|NGS1563}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Portrait paintings by Anton Karinger]]
+[[Category:1869 paintings in Slovenia]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:1869 portrait paintings of women]]
+[[Category:19th-century oil portraits of standing women at half length]]
+[[Category:19th-century portrait paintings of artist's wife]]

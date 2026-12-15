@@ -1,0 +1,31 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator:Vlaho Bukovac}}
+ |author             = 
+ |title              = {{title|hr=Japanka}}
+ |description        = {{en|1=Japanka}}
+ |date               = 1898
+ |medium             = 
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = http://www.haoss.org/t7700-vlaho-bukovac
+ |permission         = {{PD-old-70}}
+ |other_versions     = 
+ |wikidata           = Q135581162
+ |other_fields       =  
+}}
+
+[[Category:Portrait paintings by Vlaho Bukovac]]
+[[Category:1898 paintings by Vlaho Bukovac]]
+[[Category:Paintings of women holding Japanese fans]]

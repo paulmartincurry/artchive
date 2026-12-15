@@ -1,0 +1,66 @@
+{{Short description|1867 oil painting by Giuseppe Calì}}
+{{more citations needed|date=April 2016}}
+{{Infobox artwork
+| title = Death of Dragut
+| painting_alignment =
+| other_language_1 = 
+| other_title_1 = 
+| other_language_2 = 
+| other_title_2 = 
+| image =  Giuseppe Calì, Death of Dragut.jpg
+| image_upright = 
+| alt = 
+| caption = 
+| artist = [[Giuseppe Calì]]
+| catalogue = 
+| year =  {{start date|1867}}
+| completion_date =    <!-- For a more specific date (post-1583): {{start date|YYYY|MM|DD|df=y}} -->
+| medium = oil on canvas
+| subject = 
+| height_metric = 225    <!-- (i.e. in metric units) -->
+| width_metric =  170
+| length_metric = 
+| diameter_metric = 
+| height_imperial =    <!-- (i.e. in imperial units) -->
+| width_imperial = 
+| length_imperial = 
+| diameter_imperial = 
+| dimensions = 
+| dimensions_ref = 
+| metric_unit = cm     <!-- Note: this parameter must either use the value given or not be included -->
+| imperial_unit = in   <!-- Note: this parameter must either use the value given or not be included -->
+| condition = 
+| museum = [[MUŻA]], [[Valletta]], [[Malta]]
+| accession = 
+| coordinates =        <!-- Only use for the coordinates (when known) of the artwork itself, i.e. not for the site, building, structure, etc where it is kept, otherwise leave blank (or omit): {{coord|LAT|LON|type:landmark|display=inline,title}} -->
+| owner = 
+| preceded_by =        <!-- preceding work by the same artist -->
+| followed_by =        <!-- next work by the same artist -->
+| website =            <!-- Official webpage/site only: {{URL|example.com}} -->
+}}
+
+'''''Death of Dragut''''' is an oil painting by the Maltese artist [[Giuseppe Calì]], from 1867. It depicts the death of the Ottoman general [[Dragut]] during the [[Great Siege of Malta]] in 1565.
+
+==Description==
+It measures 225 x 170&nbsp;cm, and is in the collection of [[MUŻA]] in [[Valletta]], [[Malta]].
+
+==Analysis==
+The painting was Calì's signature work. It depicts the episode during the [[Great Siege of Malta]], when the Commander [[Dragut]] was fatally wounded. 
+During bombardment of [[Fort St. Elmo]], in June 1565, a shot from [[Fort St. Angelo]], across the [[Grand Harbour]], struck the ground close to the Turkish battery.<ref name="EU">{{Cite web|url=https://www.europeana.eu/portal/record/08533/artifact_aspx_id_273.html|title=Death of Dragut|website=www.europeana.eu|access-date=2016-04-28}}</ref> However, conflicting views exist which hold that the fatal siege fire originated from within the Ottoman Encampment.<ref>{{Cite web|url=http://www.timesofmalta.com/articles/view/20151003/local/fascinating-new-insights-into-great-siege-legends.586735|title=Fascinating new insights into Great Siege legends|last=Ltd|first=Allied Newspapers|website=Times of Malta|access-date=2016-04-28}}</ref>
+
+The painting shows the influence of [[Domenico Morelli]], and [[Eugène Delacroix]]. 
+It was painted in 1867, on Cali's return to Malta after his two years in Naples.
+It was bought by the Government.<ref name="EU" />
+
+==References==
+{{reflist}}
+
+[[Category:1867 paintings]]
+[[Category:Paintings in Malta]]
+[[Category:Maltese paintings]]
+[[Category:War paintings]]
+[[Category:Paintings about death]]
+[[Category:Paintings of people]]
+[[Category:Cultural depictions of Turkish people]]
+[[Category:Cultural depictions of military officers]]
+[[Category:Oil paintings on canvas]]

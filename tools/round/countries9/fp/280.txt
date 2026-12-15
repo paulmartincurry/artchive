@@ -1,0 +1,42 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Ivan Grohar}}
+ |author             = 
+ |title              = {{title|fr=Râteau (A fauchage)|lang=sl|Grabljice}}
+ |description        = 
+ |object type        = painting
+ |date               = 1902
+ |medium             = {{technique|oil|canvas}}
+ |dimensions         = {{size|cm|133.5|107.5}}
+ |institution        = {{Institution:City Museum of Ljubljana}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = [http://www.gorenjskiglas.si/article/20170518/C/170519800/1082/1039/podobe-iz-slovenskega-barbizona]
+ |source             = {{NGOS|ZDS2008084}}
+ |permission         = 
+ |other_versions     = <gallery>File:Ivan Grohar - Grabljice.jpg</gallery>
+ |wikidata           = Q115902505
+ |other_fields       = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1911}}
+{{assessments|slwiki=1}}
+
+[[Category:Landscape paintings by Ivan Grohar]]
+[[Category:1902 paintings in Slovenia]]
+[[Category:20th-century oil on canvas paintings in Slovenia]]
+[[Category:1902 paintings of peasant women]]
+[[Category:Paintings in the City Museum of Ljubljana]]
+[[Category:Women at work in art]]
+[[Category:Women at work in Slovenia]]
+[[Category:Women at work in the 20th century]]
+[[Category:Haymaking in art]]
+[[Category:Landscape paintings in the National Gallery of Slovenia]]

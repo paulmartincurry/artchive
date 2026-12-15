@@ -1,0 +1,42 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |object type = painting
+|artist           = {{Creator:Niko Pirosmani}}
+ |title            = {{LangSwitch
+  |az = ''Çarvadar''
+  |en = ''Tatar - Camel Driver''
+  |de = ''Kamel-Gemälde''
+  |ru = ''Верблюд с погонщиком''
+}}
+ |description      = 
+ |date             = {{other date|s|1900}}
+ |medium           = {{Technique|Oil|oilcloth}}
+ |dimensions       = 
+ |institution      = {{Institution:Art Museum of Georgia}}
+ |location         = Tbilisi
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = [http://diary-or-notes.cocolog-nifty.com/blog/files/Slide_Show_c.zip diary-or-notes.cocolog-nifty.com]
+ |permission       = 
+ |other_versions   = 
+}}
+
+
+[[Category:Camels in art]]
+[[Category:Paintings with male fur headgear]]
+[[Category:1900s paintings of people]]
+[[Category:Oil paintings]]
+[[Category:Georgia (country) in the 1900s]]
+[[Category:Niko Pirosmani at Art Museum of Georgia]]
+[[Category:Fur clothing of native people of Georgia]]
+[[Category:Fur fashion in 1905]]
+
+== Source: ==
+[http://diary-or-notes.cocolog-nifty.com/blog/2009/01/post-e8fb.html diary-or-notes.cocolog-nifty.com] {{Wayback|url=http://diary-or-notes.cocolog-nifty.com/blog/2009/01/post-e8fb.html |date=20090201042409 }}
+
+== {{int:license-header}} ==
+{{PD-art-two-auto|1918}}

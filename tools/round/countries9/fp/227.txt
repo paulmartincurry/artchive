@@ -1,0 +1,30 @@
+=={{int:filedesc}}==
+{{Artwork
+| wikidata    = 
+| Artist      = {{Creator:Matej Sternen}}
+| Title       = {{title|sl= Rdeči parazol}}
+| Description = 
+| date        = 1904
+| object type = painting 
+| medium      = {{Oil on canvas}}
+| Dimensions  = {{size|cm|125.5|85}}
+| Institution = {{Institution:National Gallery of Slovenia}}
+| ID          = NG S 2013
+| References  = 
+| Source      = {{NGOS|NGS2013}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1949}}
+{{assessments|slwiki=1}}
+
+[[Category:Genre paintings by Matej Sternen]]
+[[Category:20th-century genre paintings in the National Gallery of Slovenia]]
+[[Category:1904 oil on canvas paintings]]
+[[Category:1904 paintings in Slovenia]]
+[[Category:1904 genre paintings]]
+[[Category:20th-century oil on canvas paintings in Slovenia]]
+[[Category:20th-century oil paintings of standing women at three-quarter length]]
+[[Category:Paintings with umbrellas]]
+[[Category:Red umbrellas in art]]
+[[Category:Shirt waists]]

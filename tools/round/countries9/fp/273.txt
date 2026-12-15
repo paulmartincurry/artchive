@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = Q139601161
+| Artist           = {{Creator:Jurij Šubic}}
+| Title            = {{title|sl=Slikar (Gabriel) Desrivieres z materjo (Élisa Desrivières) v ateljeju|en=The Painter (Gabriel) Desrivières with his Mother (Élisa Desrivières) in a Studio|fr=Le peintre (Gabriel) Desrivières avec sa mère (Elisa Desrivières) dans l'atelier}}
+| Description      = {{fr|Le peintre Gabriel Desrivières avec sa mère Elisa Desrivières dans l'atelier}}
+{{en|The Painter Gabriel Desrivières with his Mother Élisa Desrivières in a Studio}}
+{{sl|Slikar Gabriel Desrivieres z materjo Élisa Desrivières v ateljeju}}
+| Year             = 1882
+| Dimensions       = {{size|cm|31|21}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1394
+| References       = 
+| Source           = {{NGOS|NGS1394}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1890}}
+
+[[Category:Paintings by Jurij Šubic]]
+[[Category:19th-century genre paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:Paintings of painters]]
+[[Category:Paintings of artists in the studio]]
+[[Category:Gabriel Desrivières]]
+[[Category:Élisa Desrivières]]

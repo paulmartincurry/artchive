@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Musha with wineskin by the Georgian painter Niko Pirosmani}}
+|date=2023-11-21 13:15:31
+|source={{own}}
+|author=[[User:Paradise Chronicle|Paradise Chronicle]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Niko Pirosmani at Art Museum of Georgia]]
+[[Category:Wineskins in art]]{{PD-art-two-auto|1918}}

@@ -1,0 +1,39 @@
+=={{int:filedesc}}==
+{{Artwork
+ |wikidata           = Q117599775
+ |artist             = {{Creator | Wikidata  = Q527645}}
+ |author             = 
+ |title              = {{title|fr=Dragueur sur la Moselle|en=Dredger on the Moselle|lb=Dragueur sur la Moselle}}
+ |description        = {{original caption|1=L’œuvre intitulée Dragueur sur la Moselle est une œuvre de Nico Klopp, un des plus importants peintres post-impressionniste luxembourgeois, co-fondateur du Salon de la Sécession de 1927, regroupement d’artistes défendant les premières positions modernes dans notre pays, inspiré des mouvements sécessionnistes de Munich (1892), Vienne (1897) et Berlin (1898). 
+Né en 1894, dans une famille de vignerons, Klopp fait ses études artistiques à Luxembourg (École d’Artisans), à Cologne, à Düsseldorf (Académie des Beaux-Arts) et finalement à Weimar. Influencé par Paul Cézanne et Vincent Van Gogh, il s’emploie à rendre des paysages et des natures mortes par des aplats de couleurs de plus en plus larges, avec des contours parfois très nets résultant de son travail de graveur. De son vivant, il participe à plusieurs expositions au Luxembourg, mais aussi à l’étranger (Nancy, Anvers, Trèves, Bruges, Duren etc.). <br>
+Notre peinture Dragueur sur la Moselle date de la fin de sa vie. Klopp simplifie le motif pour n’en retenir que l’essentiel. Par les contours nets des plans colorés, il fait ressortir les formes et les volumes. Il réagit ainsi contre l’Impressionnisme qui est allé jusqu’à la dissolution du monde visible. 
+Plusieurs toiles de 1926 à 1929 représentent le même sujet du dragueur sur le fleuve, dont pas moins de trois datant de 1928. L’année 1928 est très importante dans la carrière de l’artiste. Il se met à produire davantage de toiles de grandes dimensions, dans une maîtrise parfaite de la composition et avec une palette de couleurs très cohérente.  }}
+ |object type        = painting
+ |date               = 1928
+ |medium             = {{oil on canvas}}
+ |dimensions         = 75 x 80 cm
+ |institution        = {{Institution |wikidata= Q2585886}}
+ |department         = Art luxembourgeois
+ |accession number   = 1964-009/001
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = Post-impressionisme
+ |references         = [https://a-z.lu/primo-explore/fulldisplay?docid=ALEPH_LUX01001510344&vid=BIBNET&lang=en_US Polfer, M. (Dir.) (2017). MNHA 100 Objets. Luxembourg: Musée national d'histoire et d'art.] {{ISBN|978-2-87985-425-0}} p. 224-225 <br>[https://a-z.lu/primo-explore/fulldisplay?docid=ALEPH_LUX01000037309&vid=BIBNET&lang=en_US Raus, M. (1974). Nico Klopp : das Licht der Schatten. Schwebsange : Publications mosellanes.] p. 69 <br>[https://a-z.lu/primo-explore/fulldisplay?docid=ALEPH_LUX01000191581&vid=BIBNET&lang=en_US Reiles, P., Thill, G. Koltz, J.-L., Michels, C., & Musée national d'histoire et d'art (Luxembourg) (1994). Nico Klopp (1894-1930): peintures, dessins et gravures (Catalogue d'exposition). Livange : G. Klopp.] {{ISBN|2-906535-85-0}} p. 125
+ |source             = [https://collections.mnha.lu/object/mnha35458/1/ collections.mnha.lu]
+ |permission         = 
+ |other_versions     = 
+ |other_fields       = 
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Uploaded with VicuñaUploader]]
+[[Category:Photographs by Tom Lucas]]
+[[Category:1928 oil on canvas paintings]]
+[[Category:Moselle River in art]]
+[[Category:Paintings by Nico Klopp in MNAHA]]

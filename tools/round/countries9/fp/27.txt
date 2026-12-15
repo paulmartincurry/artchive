@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{artwork
+|description = {{lb|[[:lb:Dominique Lang|Dominique Lang]]:}}
+|title = ''Le barrage''.
+|date = 1913
+|source = L'art au Luxembourg de la Renaissance au début du XXIe siècle. Sous la direction d'[[:lb:Alex Langini|Alex Langini]]; 2006 Fonds Mercator / Dexia-BIL
+|medium = huile sur toile
+|dimensions = 80x67 cm 
+|artist =  {{Creator:Dominique Lang}}
+|wikidata = Q22671308
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1919|country=Luxembourg}}
+
+[[Category:Uploaded with VicuñaUploader]]
+[[Category:1913 paintings]]
+[[Category:Landscape paintings of Luxembourg]]
+[[Category:Oil on canvas]]
+[[Category:Paintings by Dominique Lang in MNAHA]]

@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q115912529
+| Artist           = {{creator:Ivan Tišov}}
+| Title            = {{title|hr=Dvije žene}}
+| Description      = 
+| Year             = {{other date|by|1928}}
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = 
+| Institution      = 
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = http://partage.muo.hr/?object=details&id=2011
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1928}}
+
+[[Category:Ivan Tišov]]
+[[Category:Paintings in the National Museum of Modern Art, Zagreb]]

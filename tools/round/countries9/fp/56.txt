@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata       = Q118854245
+|description    = {{en|1=Portrait of HM King George V of the United Kingdom. He is shown wearing his robes as Sovereign Head of the Most Venerable of the Hospital of Saint John of Jerusalem.}}
+|source         =[https://museumstjohn.org.uk/wp-content/uploads/2019/01/George-V-final.jpg museumstjohn.org.uk]
+|other versions = <gallery>HM King George V as Grand Master crop.jpg</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-art
+ |PD-old-auto-expired
+ |deathyear=1950
+}}
+{{DEFAULTSORT:1928; George V}}
+
+[[Category:George V of the United Kingdom in 1928]]
+[[Category:Paintings by Edward Caruana Dingli]]
+[[Category:Museum of the Order of Saint John, Clerkenwell|1928]]
+[[Category:Portrait paintings of George V of the United Kingdom|1928]]
+[[Category:20th-century oil portraits of sitting men at full length|1928]]
+[[Category:20th-century portrait paintings in ceremonial robes of chivalric orders|1928]]
+[[Category:Ceremonial robes of the Venerable Order of Saint John]]
+[[Category:Draped columns on pedestals in portrait paintings|1928]]
+[[Category:Paper sheets in portrait paintings|1928]]
+[[Category:Portrait paintings of men sitting in armchairs|1928]]
+[[Category:Fur robes in art]]

@@ -1,0 +1,27 @@
+=={{int:filedesc}}==
+
+{{Artwork
+|wikidata=Q27235494
+|artist     = {{Creator:Apollinary Goravsky}}
+|title      = Вечер в Минской губернии
+|description= {{ru|1=Картина Горавского Аполлинария Гиляриевича (1833-1900) "Вечер в Минской губернии", 1870-е.}}
+|date       = {{other date|s|1870}}
+|medium     = 
+|dimensions = 
+|institution= {{Institution:Belarusian National Arts Museum}}
+|location   = <!-- location within the museum -->
+|source     = Scan of reproduction
+|permission = Copyright expired, PD-Art
+|other versions=
+}}
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Paintings of country roads]]
+
+[[Category:19th-century landscape paintings in the National Arts Museum of the Republic of Belarus]]
+[[Category:Landscape paintings by Apollinary Goravsky]]
+[[Category:1870s landscape paintings]]
+[[Category:Paintings of trees]]
+[[Category:1870s paintings in Belarus]]
+[[Category:Paintings by Apollinary Goravsky in the National Arts Museum of the Republic of Belarus]]

@@ -1,0 +1,35 @@
+Commons file page, File:Anton Perko - Südländischer Arkadengang.jpg:
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127382880
+| Artist           = {{creator:Anton Perko}}
+| Title            = {{title|de=Südländischer Arkadengang}}
+| Description      = 
+| Year             = {{other date|by|1905}}
+| object type      = painting 
+| Technique        = {{technique|watercolor}}
+| Dimensions       = {{size|unit=cm|height=35|width=25}}
+| institution      = {{private collection}}
+| Location         = 
+| References       = 
+| Source           = https://www.blouinartinfo.com/galleryguide-venues/289588/past-results/105155?currency=usd
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:Paintings by Anton Perko]]
+[[Category:19th-century watercolor paintings]]
+[[Category:Watercolor paintings of landscapes]]
+[[Category:Arcades]]
+
+Wikidata Q127382880. Labels: de: Südländischer Arkadengang. Inception: 1905. Material: watercolor paint. Collection: . Inventory: . Creator: Anton Perko (born 1833, died 1905).
+
+Wikipedia (sl), Anton Perko:
+‎
+Anton Perko, avstro-ogrski mornariški častnik in slovenski slikar, * 5. julij 1833, Vransko, † 6. marec 1905, Dubrovnik.
+Anton Perko, marinist, se je rodil graščaku A. Perku v  graščini Podgrad (nem. Purgstall) pri Vranskem. Bil je avstro-ogrski mornariški častnik s činom poročnika linijske ladje (Linienschiffleutnant), kot slikar je bil nekaj časa učenec Sellenyja in Durand-Bragerja. Slikal je v olju in akvarelu. Leta 1866 je izdal »Lissa-Album« s 12 prizori iz bitke pri Visu. Leta 1875 je spremljal cesarja Franca Jožefa v Dalmacijo in dobil naslov »komornega mornariškega slikarja«. Kasneje je bil upravitelj Hradčanov v Pragi in tajnik tedanje prestolonaslednice Štefanije, 1895 pa se preselil v Dubrovnik. Več njegovih slik je v galeriji Joanneuma v Gradcu, dva akvarela pa na ogled v Albertini na Dunaju.
+== Slikovna zbirka ==
+<center>
+</center>
+== Sklici ==

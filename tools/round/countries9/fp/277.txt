@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Ivan Grohar}}
+ |author             = 
+ |title              = {{title|lang=sl|Brna}}
+ |description        = 
+ |object type        = painting
+ |date               = 1899
+ |medium             = {{technique|oil|canvas}}
+ |dimensions         = {{size|cm|66|96}}
+ |institution        = {{Institution:City Museum of Ljubljana}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = http://www.zeitenblicke.de/2006/2/Pavlinec/Abbildung16/fullscreen
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q115902479
+ |other_fields       = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1911}}
+
+[[Category:Genre paintings by Ivan Grohar]]
+[[Category:1899 paintings in Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:Paintings in the City Museum of Ljubljana]]
+[[Category:Masks of Slovenia]]

@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127327175
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|en=The Family Idyll, in the Background a View of Ortler from Mals}}
+| Description      = 
+| Year             = 1864
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|98|82}}
+| institution      = {{private collection}}
+| Location         = 
+| References       = 
+| Source           = {{dorotheum|7393480}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Landscape paintings by Anton Karinger]]
+[[Category:1860s landscape paintings from Slovenia]]
+[[Category:1864 oil on canvas paintings]]
+[[Category:1864 landscape paintings]]
+[[Category:Paintings of Ortler]]
+[[Category:Ortler in 1864]]
+[[Category:Mals in art]]
+[[Category:1864 paintings from Slovenia]]

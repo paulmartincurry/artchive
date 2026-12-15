@@ -1,0 +1,41 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Vlaho Bukovac}}
+ |author             = 
+ |title              = 
+ |description        = {{en|Illyrian Revival (curtain in the Croatian National Theater in Zagreb)}}
+{{fr|Renaissance illyrien (rideau peint au Théatre National Croate de Zagreb). Il est situé à Zagreb. La scène montre Ivan Gundulić, qui est assis sur une chaise sur la terrasse, et un groupe de réformateurs conduit par le croate Ljudevit Gaj, qui s'approche à droite. Gaj est suivi de Antun Mihanović, Ivan Mažuranić, Vatroslav Lisinski, Antun Nemčić, Petar Preradović et d'autres. Dans le coin droit de l'image se trouvent les acteurs croates les plus en vue : Adam Mandrović, Marija Ružička–Strozzi et Josip Freudenreich.}}
+{{hr|Ilirski preporod (svečani zastor Hrvatskog narodnog kazališta u Zagrebu). Nalazi se u Zagrebu. Na slici je prikazan Ivan Gundulić, koji sjedi na stolici na terasi, kao i grupa hrvatskih reformatora predvođenih Ljudevitom Gajem, koji mu se približavaju s desne strane. Gaja prate [[Antun Mihanović]], [[Ivan Mažuranić]], [[Vatroslav Lisinski]], [[Antun Nemčić]], [[Petar Preradović]] i drugi. U desnom kutu slike su tadasnji najznacajniji hrvatski glumci: [[Adam Mandrović]], [[Marija Ružička–Strozzi]] i [[Josip Freudenreich]].}}
+ |date               = 1896
+|object type = painting 
+ |medium             = {{oil on canvas}}
+ |dimensions         = {{size|cm|125|222}}
+ |institution        = 
+ |department         = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |accession number   = 
+ |place of creation  = 
+ |source             = {{unknown|source}}
+ |permission         = 
+ |other_versions     = 
+ |references         = 
+ |wikidata           = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1922}}
+
+[[Category:Curtains]]
+[[Category:19th-century decorative and applied arts]]
+[[Category:Art of Croatia]]
+[[Category:19th-century paintings in Croatia]]
+[[Category:Paintings by Vlaho Bukovac]]
+[[Category:1896 paintings by Vlaho Bukovac]]
+[[Category:Croatian National Theater in Zagreb]]
+[[Category:Petar Preradović]]
+[[Category:Marie Ružička Strozzi in art]]

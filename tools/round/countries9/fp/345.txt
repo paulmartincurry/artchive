@@ -1,0 +1,40 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |object type        = painting
+ |artist             = {{creator:Miroslav Kraljević}}
+ |author             = 
+ |title              = {{title|en=Bonvivant}}
+ |description        = „Bonvivant“, oil on canvas (90,2x68,4 cm) from 1908 by [[Croatia]]n painter [[Miroslav Kraljević]] (died in 1908.)
+ |date               = 2007-10-03
+ |medium             = {{oil on canvas}}
+ |dimensions         = 90,2 x 68,4 cm
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = Book „Painting in Yugoslavia“
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q123528097
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Art of Croatia]]
+[[Category:Portraits of Croatia]]
+[[Category:Josip Račić]]
+[[Category:Paintings by Miroslav Kraljević]]
+[[Category:Paintings in the National Museum of Modern Art, Zagreb]]
+[[Category:Men with top hats| 1908]]
+[[Category:Portrait paintings of men holding top hats]]
+[[Category:20th-century paintings in Croatia]]
+[[Category:1912 paintings]]

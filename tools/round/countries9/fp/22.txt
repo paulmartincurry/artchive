@@ -1,0 +1,31 @@
+=={{int:filedesc}}==
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator | Wikidata  = Q928638}}
+ |photographer       = {{Creator | Wikidata  = Q13105250}}
+ |title              = {{title|fr=Après-midi|en=Afternoon}}
+ |description        = {{fr|[[:fr:Joseph Kutter|Joseph Kutter]]: ''Après-midi''. }}
+ |depicted people    =  
+ |date               = 1916
+ |accession number   = 1941-100/017 
+ |medium             = {{oil on canvas}}
+ |dimensions         = {{size|cm|54.8|42.5}}
+ |institution        = {{Institution |wikidata= Q2585886}} 
+ |department         = Art luxembourgeois 
+ |credit line        = 
+ |inscriptions       = {{inscription|type=signed/date|position=lower right|Kutter 16}}  
+ |source             = [https://collections.mnha.lu/object/mnha13238/1/ collections.mnha.lu] 
+ |permission         = 
+ |other_versions     = 
+ |references         = [https://a-z.lu/primo-explore/fulldisplay?docid=ALEPH_LUX01000671557&vid=BIBNET&lang=en_US Koltz, J., & Thill, Edmond. (2008). Joseph Kutter : Catalogue raisonné de l'oeuvre (2e éd. revue et augmentée. ed.). Luxembourg: Ed. Saint-Paul.] {{ISBN|978-2-87963-713-6}} p. 258 ill. 23
+ |depicted place     =  
+ |wikidata           = Q130251999
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Uploaded with VicuñaUploader]]
+[[Category:Joseph Kutter]]
+[[Category:Paintings by Joseph Kutter in MNAHA]]
+[[Category:Photographs by Tom Lucas]]

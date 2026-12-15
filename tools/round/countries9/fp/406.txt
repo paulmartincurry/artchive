@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Artwork
+|object type = painting
+|artist = {{creator:Bahruz Kangarli}}
+|title={{title|az=Minarəsi dağıdılmış məscid}}
+|date=1920
+|source={{unknown|source}}
+|wikidata=Q135746748 
+|permission=
+|other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1922}}
+
+[[Category:Paintings by Bahruz Kangarli]]
+[[Category:1920 paintings in Azerbaijan]]
+[[Category:Paintings by Bahruz Kangarli in the Azerbaijan National Art Museum]]

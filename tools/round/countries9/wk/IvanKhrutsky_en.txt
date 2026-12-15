@@ -1,0 +1,66 @@
+{{One source|date=March 2026}}
+{{Infobox artist
+| name          = 
+| image         = Іван Хруцкі. Аўтапартрэт.jpg
+| imagesize     = 
+| caption       = Ivan Khrutsky, self-portrait, 1883
+| birth_name     =  
+| birth_date     = {{birth date|df=yes|1810|2|8}}
+| birth_place   = [[Beshankovichy Raion|Ulla]], [[Vitebsk Governorate]], [[Russian Empire]]
+| death_date     = {{death date and age|df=yes|1885|1|26|1810|2|8}}
+| death_place    = Zakharnichi, Russian Empire 
+| field         = Painter
+| training      = 
+| movement      = [[Realism (arts)|Realism]]
+| works         = 
+| patrons       = 
+| awards        = 
+| influenced by = 
+| education     = {{Imperial Academy of Arts|Member|1839}}
+}}
+{{commons category|Ivan Khrutsky}}
+
+'''Jan Chrucki''' (''Ivan Fomich Khrutsky'', {{langx|ru|link=no|Иван Фомич Хруцкий}}; {{langx|be|Іван Хруцкі}}; 1810–1885) was a [[Polish people|Polish]]-[[Russians|Russian]] painter of [[Belarusians|Belarusian]] descent known by his [[still life]]s and portraits.
+
+==Biography==
+He was born into a [[Greek-Catholic]] Polish-Belarusian family descended from the [[szlachta|nobility]] of [[Leliwa coat of arms]] in the village of [[Beshankovichy Raion|Ulla]], [[Vitebsk Governorate]]. His father Tomasz, like his relatives, was a Greek Catholic priest, his mother's name was Minadora (or Menodowa{{sfn|Miłobędzka|1962|p=174}}) Kuryłło. He was educated at the Piarist Lyceum in Polotsk, which had university rights, then in 1827 he went to [[St. Petersburg]]. He studied privately with George Dawe, then around 1830 entered the [[Imperial Academy of Arts]].{{sfn|Miłobędzka|1962|p=174}} There he established contacts with another Polish painter Jozef Oleszkiewicz, who introduced him to the Hermitage.{{sfn|Miłobędzka|1962|p=175}}
+
+His first known works are dated 1832. The paintings gradually gathered public and critical acclaim. Khrutsky also worked as an interior designer, and became a popular amongst the wealthy home owners. In 1836 he was awarded the ''Major Silver medal'' of the academy for his [[still-life]]s. Khrutsky also executed nice genre pictures and portraits. ''Old Woman Knitting a Sock'', brought him the Minor Gold medal of the academy. In 1839 he was awarded the title of the Academician.
+
+After his father's death in 1840 Khrutsky left St. Petersburg forever and settled in the family estate Zacharnicze (Zakharenichi, Zacharniczy), [[Polotsk]] region. This period was one of commissioned religious art, mostly from [[Lithuania]]. He spent a lot of time in Vilnius, where he made several works from nature on the orders of Jan Kazimierz Wilczyński for the "Album Wileńskie".{{sfn|Miłobędzka|1962|p=178}} Besides religious paintings he also worked on portraits, such as I.I. Glazunov's, {{ill|Józef Siemaszko|pl|Józef (Siemaszko)}}'s, {{ill|Mikołaj Malinowski|pl}}'s and others.
+
+He died in his estate in Zacharnicze in 1885.
+
+== Family ==
+In 1845 he married Anna Odrowąż-Bębnowska (b. 1822), daughter of Ksawery, captain in the [[Kościuszko Uprising]] of 1794. With her he had a daughter, Maria, and a son, Józef (d. 1918), who inherited the family estate.
+
+Two of Chrucki's brothers were also painters. The younger Andrzej - from 1845 a free student of St. Petersburg Academy of Fine Arts, who in 1854 was awarded the title "unclassified painter", from 1870, lived with his brother's family in Zacharnicze. Older brother Eustachy, a portrait painter, who graduated from the Academy of Fine Arts in 1842, also with the title of "unclassified painter", settled down in St. Petersburg.
+
+==Selected paintings==
+<gallery class="center" widths="150" heights="150">
+File:Vilnia, Kalvaryja. Вільня, Кальварыя (J. Chrucki, 1844-49).jpg|[[Verkiai Calvary]]
+File:Хруцкий В комнате(1854).jpg|In the Room
+File:Mikałaj Malinoŭski. Мікалай Маліноўскі (J. Chrucki, 1847).jpg|Portrait of historian and journalist [[Mikołaj Malinowski]] (1799-1865)
+File:Jan Chrucki. Naturmort z hrybami, 1842.jpg|Still life with Mushrooms
+</gallery>
+
+==References==
+{{reflist}}
+
+== Sources ==
+* {{cite journal |last=Miłobędzka |first=Joanna |title=Jan Chrucki - nowe dane do życia i twórczości |trans-title=Jan Chrucki - new data on life and work |url=https://digi.ub.uni-heidelberg.de/diglit/bhs1962/0187 |journal=Biuletyn historii sztuki |volume=24 |issue=1 |pages=171–184 |date=1962}}
+* {{cite journal |last=Kuznetsov |author-link=Sergey Kuznetsov (historian) |first=Sergey |title=Malarz Jan Chrucki. Portret XIX-wiecznego "artysty średniego" |trans-title=Painter Jan Chrucki. Portrait of a 19th century "middle artist" |url=https://digi.ub.uni-heidelberg.de/diglit/bhs1998/0056 |journal=Biuletyn historii sztuki |volume=60 |issue=1-2 |pages=49–67| date=1998}}
+
+==External links==
+*[https://www.abcgallery.com/K/khrutsky/khrutsky.html Works from Olga's Gallery]
+*[https://c-cafe.ru/days/bio/1/032.php Biography]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Chrucki, Jan}}
+[[Category:1810 births]]
+[[Category:1885 deaths]]
+[[Category:People from Beshankovichy district]]
+[[Category:People from Vitebsk Governorate]]
+[[Category:19th-century male artists from the Russian Empire]]
+[[Category:Painters from the Russian Empire]]

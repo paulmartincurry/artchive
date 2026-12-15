@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |wikidata         = Q124545740
+ |artist           = {{Creator:Alexander Mrevlishvili}}
+ |title            = {{title|en=At the Village Chancellery''}}
+ |description      = 
+ |date             = 1893
+ |object type      = painting 
+ |medium           = {{Oil on canvas}}
+ |dimensions       = {{size|cm|34|45}}
+ |institution      = {{Institution:Art Museum of Georgia}}
+ |location         = {{Tbilisi}}
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = [http://burusi.files.wordpress.com/2009/10/p1060732.jpg burusi.files.wordpress.com]
+ |permission       = 
+ |other_versions   = [[Image:A. Mrevlishvili. At the Village Chancellery. 1893.jpg|100px]]
+}}
+
+== {{int:source}} ==
+[http://burusi.wordpress.com/2009/10/23/aleksandre-mrevlishvili/ burusi.wordpress.com]
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1933}}
+
+[[Category:Alexander Mrevlishvili]]
+[[Category:1893 paintings from Russia]]
+[[Category:1893 in Georgia (country)]]
+[[Category:Chokha in art]]
+[[Category:Paintings of villages]]
+[[Category:Georgian paintings in Art Museum of Georgia]]
+[[Category:People of Georgia (country) in 1893]]

@@ -1,0 +1,9 @@
+=={{int:filedesc}}==
+{{Artwork
+|wikidata =Q132797786
+|Source=[https://www.connaissancedesarts.com/musees/musee-art-histoire-judaisme/aux-etats-unis-un-homme-decouvre-par-hasard-des-dizaines-doeuvres-dun-artiste-oublie-de-lecole-de-paris-11199421/ Connaissance des arts] [https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2025/02/cda25_actu_web_redecouverte_sf_lochakow_8-tt-width-653-height-871-fill-0-crop-0-bgcolor-eeeeee.jpg]
+}}
+== {{int:license-header}} ==
+{{PD-old-X-expired|deathyear=1941}}
+
+[[Category:Ary Arcadie Lochakow]]

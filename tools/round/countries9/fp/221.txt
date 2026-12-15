@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127327205
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|sl=Mojstrana z dolino Vrat}}
+| Description      = 
+| Year             = 1865
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|37.4|55.7}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| ID               = NG S 1564
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = {{NGOS|NGS1564}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Landscape paintings by Anton Karinger]]
+[[Category:Historical views of Mojstrana]]
+[[Category:1865 paintings in Slovenia]]
+[[Category:1860s landscape paintings from Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century landscape paintings in the National Gallery of Slovenia]]
+[[Category:Vrata Valley]]
+[[Category:1865 landscape paintings]]
+[[Category:Paintings of mountains in Slovenia]]

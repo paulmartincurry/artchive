@@ -1,0 +1,34 @@
+{{Infobox Person
+| name               = Anton Karinger
+| image              = Anton Karinger - Lastna podoba (cropped).jpg
+| caption            = Self-portrait
+| birth_date         = 23 October 1829
+| birth_place        = [[Ljubljana]]
+| death_date         = 14 March 1870
+| death_place        = [[Ljubljana]]
+}}
+'''Anton Karinger''' (1829–1870) was a Slovene painter and poet.
+
+He was a pupil of [[Franz Steinfeld|Steinfeld]] in Vienna and is known for landscapes and seascapes, mostly views of [[Carinthia]] and the [[Adriatic coast]].<ref>{{cite web |url=http://oxfordindex.oup.com/view/10.1093/benz/9780199773787.article.B00097225 |title=KARINGER, Anton (1829 - 1870), Painter |work=[[Bénézit]] |url-status=dead |archive-url=https://web.archive.org/web/20160611124149/http://oxfordindex.oup.com/view/10.1093/benz/9780199773787.article.B00097225 |archive-date=2016-06-11 |access-date=2016-05-16 }}</ref>
+
+<gallery>
+File:Anton Karinger - Deček s psom.jpg|''Portrait of a Boy with a Dog'', 1861
+File:Anton Karinger - Bohinjsko jezero.jpg|''View of [[Lake Bohinj]]'', 1862
+</gallery>
+
+His painting ''[[View of Mt. Triglav from Bohinj]]'', along with other paintings of [[Triglav]], became a symbol of the [[Carinthian Slovene]] people and is part of the core collection of the [[National Gallery of Slovenia]].
+
+== References ==
+{{reflist}}
+{{Commons category|Anton Karinger}}
+{{Slovenia-painter-stub}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Karinger, Anton}}
+[[Category:1829 births]]
+[[Category:1870 deaths]]
+[[Category:Painters from the Austrian Empire]]
+[[Category:Poets from the Austrian Empire]]
+[[Category:Slovenian painters]]
+[[Category:Slovenian male painters]]

@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Artwork
+|object type=painting
+|wikidata=Q105592641
+| artist = {{creator:Michel-Jean Cazabon}}
+|title = Shipping in a swell off the French coast
+|inscriptions = traces of an old inscription on the stretcher
+|medium = oil on canvas
+|dimensions = 14 7⁄8 x 21 1⁄4in. (37.8 x 50.9cm.)
+| date =
+|credit line =
+|accession number =
+| source = https://onlineonly.christies.com/s/topographical-pictures-including-china-trade-paintings/michel-jean-cazabon-1813-1888-23/102685 }}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1888}}
+
+[[Category:Michel-Jean Cazabon]]

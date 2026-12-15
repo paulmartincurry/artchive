@@ -1,0 +1,33 @@
+=={{int:filedesc}}==
+{{Artwork
+ |object type        = painting
+ |artist             = {{creator:Bahruz Kangarli}}
+ |author             = 
+ |title              = {{title|lang=ru|1=Пейзаж с домом}}
+ |description        = {{ru|1=Bahruz Kangarli - Пейзаж с домом}}
+ |date               = 1919
+ |medium             = 
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = {{own}}
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q131311675
+ |other_fields       = 
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Paintings by Bahruz Kangarli in the Azerbaijan National Art Museum]]
+[[Category:Paintings by Bahruz Kangarli]]

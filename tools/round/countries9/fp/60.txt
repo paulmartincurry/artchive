@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Artwork     
+  |wikidata         = Q112794982
+  |artist           = {{creator:Giorgio Pullicino}}
+  |title            = {{title|en=View of Manoel Island}}
+  |description      = 
+  |date             =
+  |object type      = painting  
+  |medium           = {{Oil on canvas}}
+  |dimensions       = 
+  |institution      = 
+  |location         = 
+  |references       =
+  |object history   = 
+  |credit line      =
+  |inscriptions     = 
+  |notes            = 
+  |accession number = 
+  |source           = {{own photo}}, Szilas in the National Museum of Fine Arts, Valletta     
+  |permission       = 
+  |other_versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-art|PD-old-100-1923}}
+
+[[Category:Paintings in MUŻA]]
+[[Category:Malta in art]]
+[[Category:Historical images of Manoel Island]]
+[[Category:Giorgio Pullicino]]
+[[Category:Malta in the 19th century]]
+[[Category:Historical images of Marsamxett Harbour]]
+[[Category:Taken with Canon EOS 500D]]

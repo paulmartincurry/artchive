@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{artwork
+|wikidata=Q105592652
+| artist = {{creator:Michel-Jean Cazabon}}
+|title = Unloading sugar cane at the Woodbrook Estate Factory, Port of Spain, Trinidad
+|inscriptions =
+|medium =oil on paper
+|dimensions = 9 1⁄2 x 12 1⁄4 in. (24.1 x 31.1cm.)
+| date =
+|credit line =
+|accession number =
+| source = https://onlineonly.christies.com/s/topographical-pictures-including-china-trade-paintings/michel-jean-cazabon-1813-1888-26/102687 }}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1888}}
+
+[[Category:Michel-Jean Cazabon]]

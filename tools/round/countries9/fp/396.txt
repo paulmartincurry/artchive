@@ -1,0 +1,67 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q28808864
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_year = 1891
+|artist_death_year = 1920
+|artist_gender = Male
+|artist_id = 28381951
+|artist_pretty_display_date = (1891 - 1920)
+|absolute_url = /collection/national-museum-latvia/artwork/three-women-on-the-street-of-baghdad-jazeps-grosvalds/28428298/
+|artist_display_name = Jāzeps Grosvalds
+|artist_role = Creator
+|canonical_artist_detail_url = /artist/j%C4%81zeps-grosvalds/28836413/
+|canonical_artist_id = 28836413
+|collection_detail_url = /collection/national-museum-latvia/
+|collection_display_name = Latvian National Museum of Art
+|collection_id = 28138414
+|collection_website = http://www.lnmm.lv/
+|detail_url = /collection/national-museum-latvia/artwork/three-women-on-the-street-of-baghdad-jazeps-grosvalds/28428298/
+|earliest_date = 1919
+|height = 100
+|id = 28428298
+|in_streetview = False
+|museum_internal_id = 17B
+|object_work_type = Painting
+|pivot_earliest_decade = 1910
+|pivot_latest_decade = 1920
+|pretty_dimensions = w82 x h100 cm
+|pretty_display_date = 1919
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 0.81640625
+|record_type = Object
+|slug = three-women-on-the-street-of-baghdad-jazeps-grosvalds
+|title = Three Women on the Street of Baghdad
+|title_firstletter = t
+|width = 82
+|special:url_id = NwGit1UP6Egm2g
+}}
+
+=={{int:license-header}}==
+{{PD-Art-two-auto|1920}}
+
+[[Category:Google Art Project works by Jāzeps Grosvalds]]
+[[Category:Baghdad in art]]
+[[Category:1919 paintings]]
+[[Category:1919 in Baghdad]]
+[[Category:Paintings by Jazeps Grosvalds in the Latvian National Museum of Arts]]
+[[Category:Paintings of three women]]
