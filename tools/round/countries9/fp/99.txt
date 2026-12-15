@@ -1,0 +1,38 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata=Q19961595
+|artist={{Creator:Ivan Khrutsky}}
+|title=
+|description=В комнатах усадьбы художника И.Ф. Хруцкого «Захарничи». 1855. Холст, масло. 67х84. ГТГ
+|date=1855
+|medium=
+|dimensions=
+|institution=
+|location=
+|references=
+|object history=
+|exhibition history=
+|credit line=
+|inscriptions=
+|notes=
+|accession number=
+|source=ГТГ
+|permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1885}}
+
+[[Category:Portraits by Ivan Khrutsky]]
+[[Category:Paintings of interiors of Russia]]
+[[Category:19th-century genre paintings in the Tretyakov Gallery]]
+[[Category:Portraits of artist's children]]
+[[Category:Paintings of interiors of art galleries]]
+[[Category:Portraits with guitars]]
+[[Category:Files, uploaded by Shakko from various sources]]
+[[Category:1855 paintings in Belarus]]
+[[Category:1850s interiors in art]]
+[[Category:Karl Bryullov]]
+[[Category:Scanned with Epos SmartEye PhotoScanner 1.2]]
+[[Category:Historical images of Zacharničy]]

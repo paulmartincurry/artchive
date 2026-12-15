@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q115912501
+| Artist           = {{Creator:Ivan Tišov}}
+| Title            = {{title|lang=fr|Studija Rebeke}}
+| Description      = 
+| Year             = 1894
+| object type      = painting 
+| Technique        = {{Oil on canvas}}
+| Dimensions       = 
+| Institution      = Moderna galerija, Zagreb
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = http://partage.muo.hr/?object=details&id=2016
+}}
+
+=={{int:license-header}}==
+{{PD-art|PD-old-auto-expired|deathyear=1928}}
+
+[[Category:Ivan Tišov]]
+[[Category:1894 oil on canvas paintings]]
+[[Category:1894 paintings of people]]
+[[Category:19th-century oil paintings of women at half length]]
+[[Category:19th-century paintings of Old Testament]]
+[[Category:Paintings of Rebecca]]
+[[Category:Paintings in the National Museum of Modern Art, Zagreb]]
+[[Category:Portrait paintings in Croatia]]

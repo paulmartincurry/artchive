@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{be-tarask|1=[[:be-tarask:Ліцьвіны|Ліцьвінка]] зь вербамі. Больш раньняя вэрсія твору, набытая [[:be-tarask:Іван Луцкевіч|Іванам Луцкевічам]] для [[:be-tarask:Беларускі музэй у Вільні|Віленскага беларускага музэю]]}}
+|Source         =Музэй Дом Ваньковічаў <br> Аляксей Ластоўскі, эл. архіў
+|Author         ={{Creator:Kanuty Rusiecki}}
+|Date           ={{other date|~|1847}}
+|other_versions =
+<gallery>
+Rusiecki-Litwinka z wierzbami.jpg
+</gallery>
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+[[Category:Paintings by Kanuty Rusiecki]]
+[[Category:Easter palms in Lithuania]]

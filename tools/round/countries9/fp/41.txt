@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = Q141495990
+|title={{title|lang=de|Gartenidylle}}
+|inscriptions={{inscription|Ed. Seydel|type=signature}}
+|object type = painting 
+|medium={{oil on canvas}}
+|dimensions=80 x 64 cm
+|Source=[http://www.dorotheum.com Dorotheum]
+|Date={{other date|by|1881}}
+|artist={{Creator:Gustav Eduard Seydel}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1881}}
+
+[[Category:Images from Dorotheum]]
+[[Category:Gustav Eduard Seydel]]
+[[Category:Paintings of people in gardens]]

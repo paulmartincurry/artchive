@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q126941861
+| Artist           = {{Creator:Anton Ažbe}}
+| Title            = {{title|en=Man in a bow tie|sl=Moški v kravati}}
+| Description      = {{en|Painted on the reverse of the [[:File:Anton Ažbe 1889 Bavarian man.jpg|''Bavarian man'']]}}
+| Year             = {{other date|~|1890}}
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = 
+| Institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = В. И. Барановский, И. Б. Хлебников. Антон Ажбе и художники России. М., 2001. {{ISBN|9619093607}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:1890 paintings in Slovenia]]
+[[Category:Paintings by Anton Ažbe]]
+[[Category:19th-century oil portraits of men at bust length]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:1890 portrait paintings of men]]
+[[Category:Portrait paintings of old men]]

@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{artwork
+|object type = painting
+|title={{title|en=Drunk [[:en:Khevsureti|Khevsur]]}}
+|Source=[http://beroma.livejournal.com/28181.html#cutid1 beroma.livejournal.com]  
+|Date={{otherdate|century|19}}
+|medium = {{technique|painting}}
+|artist={{Creator:Gigo Gabashvili}}
+|Permission=
+|other_versions=
+|wikidata=Q115055689
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Khevsurs]]
+[[Category:Khevsurs in art]]
+[[Category:Paintings of drunken people]]
+[[Category:Drunken males in art]]
+[[Category:Paintings by Gigo Gabashvili]]
+[[Category:Paintings with male fur headgear]]
+[[Category:19th-century fur fashion]]
+[[Category:Sheepskin headgear]]
+[[Category:Traditional fur clothing of Russia]]

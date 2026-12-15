@@ -1,0 +1,43 @@
+Commons file page, File:Berthe Brincour - Summer landscape.jpg:
+=={{int:filedesc}}==
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator:Berthe Brincour}}
+ |title              = {{title|de=Sommerlandschaft|en=Summer landscape|fr=Paysage d'été}}
+ |description        = {{en|1=Summer landscape by Berthe Brincour}}{{fr|1=Paysage d'été par Berthe Brincour}}
+ |date               = {{other date|ca|1905|1920}}
+ |medium             = {{oil on canvas}}
+ |dimensions         = 50 x 60.5 cm
+ |accession number   = 1942-088/001
+ |source             = [https://collections.mnaha.lu/object/mnha13100/1/ MNAHA Collections], photographer: Tom Lucas
+ |other_versions     =
+ |wikidata           = Q133238799
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1947|country=Luxembourg}}
+
+[[Category:Paintings by Berthe Brincour in the Musée national d'archéologie, d'histoire et d'art]]
+[[Category:GendergapNL2023]]
+[[Category:Rétrospective]]
+
+Wikidata Q133238799. Labels: en: Summer landscape; de: Sommerlandschaft; fr: Paysage d'été. Inception: 1912. Material: oil paint, canvas. Collection: National Museum of Archeology, History and Art. Inventory: . Creator: Berthe Brincour (born 1879, died 1947).
+
+Wikipedia (lb), Berthe Brincour:
+DBerthe Brincour, gebuer de 17. November 1879 an der Stad Lëtzebuerg, an do gestuerwen de 15. Mäerz 1947, war eng lëtzebuergesch Molerin.
+D'Berthe Brincour war d'Duechter vum Affekot Johann Joseph Brincour an der Maria Huber. Ëm 1910 huet si zu München Konscht studéiert. Duerno huet si zu Genf a Lausanne gewunnt.
+Tëscht 1934 an 1941 huet se zu Paräis gelieft an huet do an den Tuilleries an am Salon des Indépendants hir Biller presentéiert. Och am Salon vum Cercle artistique de Luxembourg waren hir Portraits-, Landschafts- a Blummebiller ze gesinn.
+1941 ass d'Berthe Brincour nees op Lëtzebuerg komm. Si huet hiert Wierk dem Lëtzebuerger Staat vermaach. En halleft Joer no hirem Doud gouf eng Retrospektiv-Ausstellug vun hire Wierker organiséiert. 1966 goufen hir Wierker an der Escher Konschtgalerie zesumme mat deene vum Sosthène Weis ausgestallt.
+== Bibliographie ==
+Armstrong, Jamie. "(Re)writing art histories for luxembourg. Impulses for a non-linear and inclusive approach." 100 Joer Lëtzebuerger Konscht. Luxembourg: LAC, 2021, 55 - 67. Print.
+Bisdorff, Georgette. „La collection luxembourgeouse du Musée national d'histoire et d'art. Berthe Brincour“ Ons Stad 69 (2002): 36. Print.
+Eischen, Linda. "Les femmes dans l'art luxembourgeois." Ons Stad 77 (2004): 12-18. Web.
+Mersch, Jules. Biographie nationale du pays de Luxembourg depuis ses origines jusqu’à nos jours. Luxembourg: J. Mersch, 1947. Print, pp.&nbsp;581–582.
+Kurz, Heidrun. "Brincour, Berthe". Allgemeines Künstlerlexikon - Internationale Künstlerdatenbank - Online. Berlin, New York: K. G. Saur, 2021. Web. Accessed 13.01.2022.
+==Wierk==
+==Kuckt och==
+* Lëscht vu lëtzebuergesche Konschtschafenden
+==Um Spaweck==
+Kategorie:Lëtzebuergesch Moler
+Kategorie:Gebuer 1879
+Kategorie:Gestuerwen 1947

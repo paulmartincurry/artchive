@@ -1,0 +1,23 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist=Gjorgji Andonov (1862-1933)
+|title={{LangSwitch
+    |en=Pastorale.
+    |mk=Пасторала.
+}}
+|description=
+|date=1915
+|object type = painting 
+|medium           = {{Oil on canvas}}
+|dimensions       = {{Size|cm|height=120|width=150}}
+|institution={{Institution:National Gallery, Skopje}}
+|source=Macedonian profan painting - National Gallery of macedonia
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art-two-auto|1933}}
+
+[[Category:Painters from North Macedonia]]
+[[Category:Agriculture in art in North Macedonia]]
+[[Category:Collections of the National Gallery of the Republic of Macedonia]]

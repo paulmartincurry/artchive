@@ -1,0 +1,70 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q28797824
+|commons_artist={{Creator:Johann Walter-Kurau}}
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_date_display = 1869
+|artist_birth_year = 1869
+|artist_death_date_display = 1932
+|artist_death_year = 1932
+|artist_first_name = Johann
+|artist_gender = Male
+|artist_id = 28147160
+|artist_last_name = Walter
+|artist_nationality = Latvian
+|artist_pretty_display_date = (1869 - 1932)
+|absolute_url = /collection/national-museum-latvia/artwork/trunks-and-foliage-johans-valters/28409589/
+|artist_display_name = Johans Valters
+|artist_role = Creator
+|canonical_artist_detail_url = /artist/j%C4%81nis-valters/28889348/
+|canonical_artist_id = 28889348
+|collection_detail_url = /collection/national-museum-latvia/
+|collection_display_name = Latvian National Museum of Art
+|collection_id = 28138414
+|collection_website = http://www.lnmm.lv/
+|detail_url = /collection/national-museum-latvia/artwork/trunks-and-foliage-johans-valters/28409589/
+|earliest_date = 1925
+|height = 73
+|id = 28409589
+|in_streetview = False
+|museum_internal_id = 4E
+|object_work_type = Painting
+|pivot_earliest_decade = 1920
+|pivot_latest_decade = 1930
+|pretty_dimensions = w62 x h73 cm
+|pretty_display_date = 1925
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 0.84375
+|record_type = Object
+|slug = trunks-and-foliage-johans-valters
+|title = Trunks and Foliage
+|title_firstletter = t
+|width = 62
+|special:url_id = PQEnzhXMs3iAkg
+}}
+
+=={{int:license-header}}==
+{{PD-Art-two|PD-old-auto|PD-1996|country=Latvia|reason=Latvia had 50 pma in 1996|deathyear=1932}}<!-- source country had 50 pma in 1996 -->
+
+[[Category:Google Art Project works by Johans Valters]]
+[[Category:Paintings of trees]]
+[[Category:1925 paintings]]
+[[Category:Paintings by Johann Walter-Kurau in the Latvian National Museum of Arts]]

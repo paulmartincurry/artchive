@@ -1,0 +1,37 @@
+{{Infobox artist
+| name          = Anton Gvajc
+| image         = Anton Gvajc.jpg
+| imagesize     =
+| caption       = 
+| birth_date     = {{Birth date|1865|08|21}}
+| birth_place      = [[Ljubljana]], [[Austrian Empire]]
+| death_date     = {{Death date and age|1935|8|3|1865|08|21}}
+| death_place    = [[Brežice]], [[Yugoslavia]]
+| field         = [[painting]]
+| training      = 
+| movement      = 
+| works         = 
+| influenced by = 
+| influenced    =
+| awards        = 
+}}
+'''Anton Gvajc''' ( 21 August 1865 - August 3 1935) was a [[Slovenes|Slovene]] [[Painting|painter]].<ref>[https://www.slovenska-biografija.si/oseba/sbi221550 Entry in slovenska biografija]</ref> The majority of his work is genre and landscape painting. He also worked as a teacher in Gorica, Trieste and Maribor.
+[[File:Anton Gvajc - Dobre moje kokoši.jpg|thumb|left|Anton Gvajc - My dear chicken (approx. 1903)]]
+
+== References ==
+{{reflist}}
+
+==External links==
+{{commonscat|Anton Gvajc}}
+
+{{Authority control}}
+{{DEFAULTSORT:Gvajc, Anton}}
+[[Category:1865 births]]
+[[Category:1935 deaths]]
+[[Category:Slovenian painters]]
+[[Category:Slovenian male painters]]
+[[Category:Artists from Ljubljana]]
+[[Category:Painters from Austria-Hungary]]
+
+
+{{Slovenia-artist-stub}}

@@ -1,0 +1,32 @@
+{{assessments|slwiki=1}}
+== {{int:filedesc}} ==
+{{Artwork
+| object type      = painting
+| Artist           = {{Creator:Anton Ažbe}}
+| Title            = {{title|sl=Zamorka}}
+| Description      = 
+| Year             = 1895
+| Technique        = {{technique|oil|wood}}
+| Dimensions       = {{size|cm|55|39.5}}
+| Institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1
+| References       = 
+| Source           = {{NGOS|NGS0001}}
+| Other_versions   = <gallery>Anton Azbe - Zamorka (alt).jpg|alt</gallery>
+| wikidata         = Q126915181
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:Paintings by Anton Ažbe]]
+[[Category:1895 paintings in Slovenia]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on panel paintings in Slovenia]]
+[[Category:1895 portrait paintings]]
+[[Category:1895 portrait paintings of women]]
+[[Category:19th-century oil portraits of women at bust length]]
+[[Category:Realist paintings in the National Gallery of Slovenia]]
+[[Category:Portrait paintings of women of Africa]]
+[[Category:Black Africans in art]]

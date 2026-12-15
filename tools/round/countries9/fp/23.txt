@@ -1,0 +1,29 @@
+=={{int:filedesc}}==
+{{Artwork
+|object type=painting
+ |artist             = {{Creator | Wikidata  = Q928638}}
+ |photographer       = Albert Biwer
+ |title              = {{title|fr=Famille à table|en=Family Around a Table}}
+ |description        = {{fr|[[:fr:Joseph Kutter|Joseph Kutter]]: ''Famille à table''. }}
+ |depicted people    =  
+ |date               = {{other date|~|1930}}
+ |accession number   = 2009-030/004 
+ |medium             = {{technique|Gouache|paper}}
+ |dimensions         = 47,4 x 52,5 cm  
+ |institution        = {{Institution |wikidata= Q2585886}} 
+ |department         = Art luxembourgeois
+ |credit line        = Legs Catherine Meyer-Kutter
+ |inscriptions       =  
+ |source             = [https://collections.mnha.lu/object/mnha31062/1/ collections.mnha.lu] 
+ |references         = [https://a-z.lu/primo-explore/fulldisplay?docid=ALEPH_LUX01000671557&vid=BIBNET&lang=en_US Koltz, J., & Thill, Edmond. (2008). Joseph Kutter : Catalogue raisonné de l'oeuvre (2e éd. revue et augmentée. ed.). Luxembourg: Ed. Saint-Paul.] {{ISBN|978-2-87963-713-6}} p. 401 ill. 317
+ |depicted place     = 
+|wikidata            = Q132158060
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Uploaded with VicuñaUploader]]
+[[Category:Joseph Kutter]]
+[[Category:Paintings by Joseph Kutter in MNAHA]]
+[[Category:20th-century paintings of families]]

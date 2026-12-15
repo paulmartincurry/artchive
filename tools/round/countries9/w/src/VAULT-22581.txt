@@ -1,0 +1,49 @@
+Commons file page, File:Anton Karinger - Mojstrana.jpg:
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127327205
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|sl=Mojstrana z dolino Vrat}}
+| Description      = 
+| Year             = 1865
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|37.4|55.7}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| ID               = NG S 1564
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = {{NGOS|NGS1564}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Landscape paintings by Anton Karinger]]
+[[Category:Historical views of Mojstrana]]
+[[Category:1865 paintings in Slovenia]]
+[[Category:1860s landscape paintings from Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century landscape paintings in the National Gallery of Slovenia]]
+[[Category:Vrata Valley]]
+[[Category:1865 landscape paintings]]
+[[Category:Paintings of mountains in Slovenia]]
+
+Wikidata Q127327205. Labels: sl: Mojstrana z dolino Vrat. Inception: 1865. Material: oil paint, canvas. Collection: National Gallery of Slovenia. Inventory: NG S 1564. Creator: Anton Karinger (born 1829, died 1870).
+
+Wikipedia (en), Anton Karinger:
+Anton Karinger (1829–1870) was a Slovene painter and poet.
+He was a pupil of Steinfeld in Vienna and is known for landscapes and seascapes, mostly views of Carinthia and the Adriatic coast.
+His painting View of Mt. Triglav from Bohinj, along with other paintings of Triglav, became a symbol of the Carinthian Slovene people and is part of the core collection of the National Gallery of Slovenia.
+== References ==
+
+Wikipedia (sl), Anton Karinger:
+Anton Karinger, slovenski slikar, * 23. november 1829, Ljubljana, † 14. marec 1870, Ljubljana.
+Karinger se je za slikarstvo odločil med in po končani vojaški karieri. Prvi pouk o risanju je dobil pri F. Kurzu na Mahrovi trgovski šoli v Ljubljani. V letih 1845 do 1847 je na dunajski akademiji študiral krajinarstvo, kasneje pa še v Münchenu figuraliko in arhitekturno slikarstvo. Od 1845 do 1861 je kot častnik avstrijske vojske služil v Črni gori in Dalmaciji.
+Karinger je od 1861 dalje živel v Ljubljani in se posvečal slikarstvu. Potoval je po Gorenjskem, Koroškem, Tirolskem in Bavarskem. Znan je predvsem kot romantični krajinar, kjer dramatično upodablja naravne sile. Osrednji Karingerjev motiv je slovenska gorska krajina: slikovita jezera, in reke (Blejsko jezero, Bohinjsko jezero, Kamniška Bistrica). Poleg krajin in mestnih vedut pa je Karinger slikal tudi portrete.
+== Znana dela ==
+== Sklici ==
+== Glej tudi ==
+* seznam slovenskih slikarjev
+== Viri ==
+*

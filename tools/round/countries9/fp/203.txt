@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127275280
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|sl=Gorsko jezero (Belopeško jezero, Klanško jezero)''}}
+| Description      = 
+| Year             = 1864
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|63.5|82.5}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| ID               = NG S 1909
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = {{NGOS|NGS1909}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Landscape paintings by Anton Karinger]]
+[[Category:1864 paintings in Slovenia]]
+[[Category:1860s landscape paintings from Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century landscape paintings in the National Gallery of Slovenia]]
+[[Category:1864 landscape paintings]]
+[[Category:Paintings of lakes in Slovenia]]

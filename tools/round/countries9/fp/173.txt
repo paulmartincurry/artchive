@@ -1,0 +1,32 @@
+== {{int:filedesc}} ==
+{{artwork
+|date= {{other date|b|1918-5}}
+|source={{Self-photographed}}
+|wikidata=Q136309944
+}}
+{{Information
+|description   =
+{{en|Painting in the {{Label|Q16375838|en}}, {{Label|Q230|en}}.}}
+{{es|Pintura conservada en el {{Label|Q16375838|es}}, en {{Label|Q230|es}}.}}
+{{it|Dipinto conservato {{Label|Q16375838|it}}, in {{Label|Q230|it}}.}}
+|date          ={{taken on|2021-05-04|location=Georgia (country)}}
+|source        ={{own}}
+|author        =[[User:Phyrexian|Phyrexian]]
+|other fields  ={{Camera|Nikon D3400}}
+}}
+
+== {{int:license-header}} ==
+{{Licensed-PD-Art |1=PD-old-auto-expired |2=Cc-by-sa-4.0|deathyear=1918}}
+
+[[Category:Niko Pirosmani at Sighnaghi Museum]]
+[[Category:Oil portraits in Georgia (country)]]
+[[Category:Oil on cardboard paintings in Georgia (country)]]
+[[Category:Paintings of Tamar of Georgia in Georgia]]
+[[Category:Bagrationi women in art]]
+[[Category:Files by Phyrexian - საქართველო]]
+[[Category:Quality images by Phyrexian]]
+[[Category:Quality images of paintings]]
+[[Category:Quality images of Kakheti]]
+[[Category:Quality images of museums]]
+[[Category:Museums in Georgia (country) photographed in 2021]]
+{{QualityImage}}

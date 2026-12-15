@@ -1,0 +1,41 @@
+=={{int:filedesc}}==
+{{Artwork
+ |wikidata           = Q141301758
+ |artist             = {{Creator:Edward Caruana Dingli}}
+ |author             = 
+ |title              = {{title|en=Maltese Landscape}}
+ |description        = {{en|1=E. Caruana Dingli, Maltese Landscape<br>
+oil on canvas<br>
+70 x 105.5cm (27 9/16 x 41 9/16in).}}
+ |object type        = painting
+ |date               = {{other date|~|1912}}
+ |medium             = {{oil on canvas}}
+ |dimensions         = {{size|cm|70|105.5}}
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = {{Bonhams online
+  |lot=213
+  |auction=21827
+  |location=London
+  |date=2014-12-03
+  }}
+ |permission         = 
+ |other_versions     = 
+}}
+
+=={{int:license-header}}==
+{{PD-art
+ |1=PD-old-auto-expired
+ |deathyear=1950
+}}
+
+[[Category:Paintings by Edward Caruana Dingli]]

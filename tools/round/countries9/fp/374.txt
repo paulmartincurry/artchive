@@ -1,0 +1,40 @@
+=={{int:filedesc}}==
+{{Artwork
+| source= [https://www.bonhams.com/auction/22469/lot/5004/bb-fagioni-italian-a-young-girl-returning-home-with-cuttings-29-x-21-12in/ bonhams.com]
+| references=
+| wikidata=Q124079239
+| object type= Painting
+| artist= {{Creator:Vlaho Bukovac}}
+| title= {{title|lang=it||en=A young girl returning home with cuttings}}
+| date= 1878
+| place of creation= [[Paris]], [[France]]
+| medium= {{technique|oil|canvas}}
+| dimensions= {{Size|unit=in|height=29|width=21.5}}
+| institution= {{private collection}}
+| description= A young girl returning home with cuttings (1878), by Vlaho Bukovac
+| inscriptions= {{signed|1=bottom|2=left|signed=J.B.Faggioni|dated=Paris 1878}}
+| notes=
+}}
+
+=={{int:license-header}}==
+{{PD-art|PD-old-auto-1923|deathyear=1922}}
+
+[[Category:Images from Bonhams]]
+[[Category:1878 oil on canvas paintings]]
+[[Category:Paintings from Croatia]]
+[[Category:1878 paintings from France]]
+[[Category:1878 paintings in unidentified private collections]]
+[[Category:1878 paintings by Vlaho Bukovac]]
+[[Category:People facing right in art]]
+[[Category:19th-century portrait paintings of standing girls at full length]]
+[[Category:People looking left in art]]
+[[Category:Paintings of people in Paris]]
+[[Category:Paintings of girls of Italy]]
+[[Category:Paintings of girls with flower baskets]]
+[[Category:Carrying in art]]
+[[Category:Cuttings]]
+[[Category:Paintings of people standing outdoors]]
+[[Category:1878 portrait paintings]]
+[[Category:People of Italy in 1878]]
+[[Category:Girls in 1878]]
+[[Category:Uploads by Niketto sr.]]

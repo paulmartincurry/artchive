@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q126936324
+| Artist           = {{Creator:Anton Ažbe}}
+| Title            = {{title|en={{Portrait of a girl}}}} (Portretna študija dekleta)
+| Description      = 
+| Year             = 1888
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = 
+| Institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1605
+| References       = В. И. Барановский, И. Б. Хлебников. Антон Ажбе и художники России. М., 2001. {{ISBN|9619093607}}, [https://www.ng-slo.si/si/register_works?p=2]
+| Source           = https://www.flickr.com/photos/amber-tree/15641396087
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:Paintings by Anton Ažbe]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:Portrait paintings of women of Slovenia]]
+[[Category:1888 paintings in Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century oil portraits of women at bust length]]
+[[Category:1888 portrait paintings of women]]

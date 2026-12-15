@@ -1,0 +1,88 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q28801427
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date= {{complex date|adj=2half|date=19|units=century}}
+|commons_medium={{watercolor on paper}}
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_date_display = 1816
+|artist_birth_place = Malta
+|artist_birth_year = 1816
+|artist_death_date_display = 1882
+|artist_death_place = Istanbul
+|artist_death_year = 1882
+|artist_first_name = Amadeo
+|artist_gender = Male
+|artist_id = 616055
+|artist_last_name = Preziosi
+|artist_nationality = Maltese
+|artist_pretty_display_date = (1816 - 1882)
+|absolute_url = /collection/pera-museum/artwork/the-grand-bazaar-amadeo-preziosi/609061/
+|artist_display_name = Amadeo Preziosi
+|canonical_artist_detail_url = /artist/amadeo-preziosi/4130504/
+|canonical_artist_id = 4130504
+|collection_detail_url = /collection/pera-museum/
+|collection_display_name = Pera Museum
+|collection_id = 486058
+|collection_website = http://www.peramuseum.org/
+|created = 1/3/2012 12:39:51 PM
+|detail_url = /collection/pera-museum/artwork/the-grand-bazaar-amadeo-preziosi/609061/
+|earliest_date = 1867
+|earliest_date_display = Second half of the 19th Century
+|height = 455
+|id = 609061
+|in_streetview = False
+|latest_date = 1870
+|latest_date_display = Second half of the 19th Century
+|modified = 3/24/2012 7:57:51 AM
+|museum_internal_id = PM_GAP_PC.009
+|object_link = http://en.peramuzesi.org.tr/exhibitions/detail_collection_exhibitions.aspx?SectionID=Pts3lFcKUHS%2fgiLKfG8BjA%3d%3d&ContentID=D2FnIB320FWRuOiWN7Rtow%3d%3d
+|object_rights = Suna and İnan Kıraç Foundation Collection
+|object_work_type = painting
+|pivot_earliest_decade = 1860
+|pivot_latest_decade = 1880
+|pretty_dimensions = w670 x h455 cm
+|pretty_display_date = Second half of the 19th Century
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.48405797101449
+|primary_image_rights = Suna and İnan Kıraç Foundation
+|record_type = Object
+|slug = the-grand-bazaar-amadeo-preziosi
+|title = The Grand Bazaar
+|title_firstletter = g
+|width = 670
+|Collection = Orientalist Paintings Collection
+|special:url_id = zQHvY6KtDCrzFQ
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1882}}
+
+[[Category:Google Art Project works by Amadeo Preziosi]]
+[[Category:Paintings of markets]]
+[[Category:1851-1900 paintings]]
+[[Category:19th-century orientalist paintings]]
+[[Category:Amedeo Preziosi]]
+[[Category:Genre paintings in the Pera Museum]]
+[[Category:Italian paintings in the Pera Museum]]
+[[Category:20th-century watercolor paintings]]
+[[Category:Paintings of fruit baskets]]
+[[Category:People with baskets in art]]
+[[Category:Paintings of people with animals]]
+[[Category:Bazaars in art]]

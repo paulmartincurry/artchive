@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Artwork
+  |title            = {{title|en=St Nicholas of Myra}}
+  |description      = 
+  |date             =
+|object type = painting  
+  |medium           = {{Oil on canvas}}
+  |dimensions       = 
+  |location         = Valletta
+  |references       =
+  |object history   = 
+  |credit line      =
+  |inscriptions     = 
+  |notes            = 
+  |accession number = 
+  |source           = {{own}} photo by Szilas in the National Museum of Fine Arts, Valletta
+  |permission       = {{PD-art|PD-old-100}}
+  |other_versions   = 
+  |wikidata         = Q115661251
+}}
+
+[[Category:Religious paintings in MUŻA]]
+[[Category:18th-century paintings of Saint Nicholas]]
+[[Category:Works by Francesco Vincenzo Zahra]]
+[[Category:Saint Nicholas and the boy with bowl]]

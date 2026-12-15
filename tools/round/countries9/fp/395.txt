@@ -1,0 +1,63 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q28808862
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium={{technique|gouache|and=watercolor|paper}}
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_year = 1891
+|artist_death_year = 1920
+|artist_gender = Male
+|artist_id = 28381951
+|artist_pretty_display_date = (1891 - 1920)
+|absolute_url = /collection/national-museum-latvia/artwork/path-of-the-nightmare-jazeps-grosvalds/28356373/
+|artist_display_name = Jāzeps Grosvalds
+|artist_role = Creator
+|canonical_artist_detail_url = /artist/j%C4%81zeps-grosvalds/28836413/
+|canonical_artist_id = 28836413
+|collection_detail_url = /collection/national-museum-latvia/
+|collection_display_name = Latvian National Museum of Art
+|collection_id = 28138414
+|collection_website = http://www.lnmm.lv/
+|detail_url = /collection/national-museum-latvia/artwork/path-of-the-nightmare-jazeps-grosvalds/28356373/
+|earliest_date = 1916
+|height = 23.2
+|id = 28356373
+|in_streetview = False
+|museum_internal_id = 17E
+|object_work_type = painting 
+|pivot_earliest_decade = 1910
+|pivot_latest_decade = 1920
+|pretty_dimensions = w26 x h23 cm
+|pretty_display_date = 1916
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.14031180400891
+|record_type = Object
+|slug = path-of-the-nightmare-jazeps-grosvalds
+|title = Path of the Nightmare
+|title_firstletter = p
+|width = 26.2
+|special:url_id = 4gEl9ZFozQM2jg
+}}
+
+=={{int:license-header}}==
+{{PD-Art-two-auto|1920}}
+
+[[Category:Google Art Project works by Jāzeps Grosvalds]]
+[[Category:Paintings by Jazeps Grosvalds in the Latvian National Museum of Arts]]

@@ -1,0 +1,39 @@
+== {{int:filedesc}} ==
+{{Artwork
+|object type = painting
+|Title=
+{{LangSwitch
+  |en = Signboard for a Pub at Zakataly
+  |es = Anuncio de bar de copas en Zakatala
+  |he = שלט פונדק זָקַלַטָה
+  |ru = Вывеска пивной Закатала
+  |uk = Вивіска пивниці Закатала
+}}
+|Technique=
+{{LangSwitch
+  |en = [[:en:Oil painting|Oil painting]] on oilcloth
+  |he = [[:he:צבע שמן|ציור שמן]] על שעוונית
+}}
+|Dimensions={{size|cm|92|120}}
+|Location={{Tbilisi}}
+|Gallery=
+{{LangSwitch
+  |en = [[:en:Art Museum of Georgia|The State Museum of Fine Arts of Georgia]]
+  |he = [[:he:מוזיאון האמנות של גאורגיה|מוזיאון האמנות של גאורגיה]]
+  |ka = [[:ka:ხელოვნების სახელმწიფო მუზეუმი|ხელოვნების სახელმწიფო მუზეუმი]]
+  |ru = [[:ru:Государственный музей искусств Грузии|Государственный музей искусств Грузии]]
+}}
+|Notes=
+|Source=[http://www.abcgallery.com/P/pirosmani/pirosmani79.jpg www.abcgallery.com]
+|Year={{other date|-|1895|1903}}
+|Artist={{Creator:Niko Pirosmani}}
+|Permission=
+|Other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-art-two-auto|1918}}
+
+[[Category:Beer in art]]
+[[Category:Oil paintings]]
+[[Category:Niko Pirosmani at Art Museum of Georgia]]

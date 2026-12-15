@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata=Q23047608
+| Artist           = {{Creator:Ivana Kobilca}}
+| Title            = ''{{self-portrait}}''
+| Description      = 
+| Year             = {{other date|and|1894|1895}}
+| Technique        = {{technique|oil|cardboard}}
+| Dimensions       = {{size|cm|60.5|35.5}}
+| institution      = {{private collection|location=Slovenia}}
+| Location         = <!-- location within the museum -->
+| References       = 
+| Source           = https://www.academia.edu/10294444/Ivana_Kobilca_a_Career_in_the_Context_of_Nineteenth-Century_Women_s_Painting
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1926}}
+
+[[Category:Portrait paintings by Ivana Kobilca]]
+[[Category:1890s portrait paintings from Slovenia]]
+[[Category:1890s oil portraits of women at half length]]
+[[Category:19th-century self-portrait paintings of women|1894c]]
+[[Category:1890s self-portrait paintings of women|1894c]]
+[[Category:1895 paintings in Slovenia]]
+[[Category:1894 portrait paintings|F]]
+[[Category:1895 portrait paintings|F]]
+[[Category:1895 portrait paintings of women|F]]
+[[Category:19th-century oil portraits of women at bust length|1894c]]
+[[Category:19th-century portrait paintings in Slovenia]]
+[[Category:19th-century portrait paintings of women with black dresses]]
+[[Category:19th-century oil on cardboard paintings in Slovenia]]
+[[Category:Realist paintings in Slovenia]]
+[[Category:Self-portraits in Slovenia]]

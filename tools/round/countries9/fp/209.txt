@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127324915
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|de=Im Kankerthall in Krain}}
+| Description      = 
+| Year             = 1862
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|77|63.5}}
+| institution      = {{private collection}}
+| Location         = 
+| References       = 
+| Source           = {{dorotheum|8821042}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Landscape paintings by Anton Karinger]]
+[[Category:1860s landscape paintings from Slovenia]]
+[[Category:1862 oil on canvas paintings]]
+[[Category:1862 landscape paintings]]
+[[Category:19th-century paintings of hunting]]

@@ -1,0 +1,30 @@
+== {{int:filedesc}} ==
+{{Artwork
+| object type      = painting
+| Artist           = {{creator:Srečko Magolič}}
+| Title            = {{title|lang=sl|Pogled na Šmarno goro in Šmartno.}}
+| Description      = 
+| Year             = 1904
+| inscriptions     = {{inscription|type=signed/date|position=lr}}
+| Technique        = {{technique|watercolor}}
+| Dimensions       = 
+| Institution      = 
+| References       = 
+| Source           = http://zgodovinanadlani.si/razglednica/smarna-gora-in-grmada/
+| wikidata         = Q115520440
+}}{{low quality}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1943}}
+
+[[Category:Paintings by Srečko Magolič]]
+[[Category:20th-century watercolor paintings in Slovenia]]
+[[Category:20th-century landscape paintings in Slovenia]]
+[[Category:20th-century paintings of Ljubljana]]
+[[Category:Mount Saint Mary in art]]
+[[Category:Šmartno pod Šmarno Goro]]
+[[Category:1904 paintings in Slovenia]]
+[[Category:1904 watercolor paintings]]
+[[Category:1900s landscape paintings from Slovenia]]
+[[Category:1904 landscape paintings]]
+[[Category:Grmada (Ljubljana)]]

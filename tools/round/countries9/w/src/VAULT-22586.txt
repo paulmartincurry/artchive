@@ -1,0 +1,40 @@
+Commons file page, File:Jurij Šubic - Slikar Desrivieres z materjo v ateljeju.jpg:
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = Q139601161
+| Artist           = {{Creator:Jurij Šubic}}
+| Title            = {{title|sl=Slikar (Gabriel) Desrivieres z materjo (Élisa Desrivières) v ateljeju|en=The Painter (Gabriel) Desrivières with his Mother (Élisa Desrivières) in a Studio|fr=Le peintre (Gabriel) Desrivières avec sa mère (Elisa Desrivières) dans l'atelier}}
+| Description      = {{fr|Le peintre Gabriel Desrivières avec sa mère Elisa Desrivières dans l'atelier}}
+{{en|The Painter Gabriel Desrivières with his Mother Élisa Desrivières in a Studio}}
+{{sl|Slikar Gabriel Desrivieres z materjo Élisa Desrivières v ateljeju}}
+| Year             = 1882
+| Dimensions       = {{size|cm|31|21}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1394
+| References       = 
+| Source           = {{NGOS|NGS1394}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1890}}
+
+[[Category:Paintings by Jurij Šubic]]
+[[Category:19th-century genre paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:Paintings of painters]]
+[[Category:Paintings of artists in the studio]]
+[[Category:Gabriel Desrivières]]
+[[Category:Élisa Desrivières]]
+
+Wikidata Q139601161. Labels: en: The Painter Desrivières with his Mother in a Studio; sl: Slikar Desrivières z materjo v ateljeju; fr: Le peintre Desrivières avec sa mère dans l'atelier. Inception: 1882. Material: oil paint, canvas. Collection: National Gallery of Slovenia. Inventory: NG S 1394. Creator: Jurij Šubic (born 1855, died 1890).
+
+Wikipedia (sl), Jurij Šubic:
+Jurij Šubic, slovenski slikar, * 13. april 1855, Poljane nad Škofjo Loko, † 8. september 1890, Leipzig, Nemčija.
+Jurij je bil sin slovenskega slikarja Štefana Šubica in brat Janeza Šubica. Rodbina Šubic iz Poljanske doline je imela več generacij podobarjev, slikarjev, arhitektov (Vladimir Šubic: Nebotičnik). Jurij velja za prvega slovenskega slikarja, ki je ustvarjal tudi pod francoskim vplivom. Med bivanjem v Normandiji in Parizu je spoznal pleneristično slikarstvo in problem upoštevanja naravne svetlobe. Med njegova najbolj znana dela spadajo oljne slike Pred lovom, Portret Ivana Tavčarja, Obiskovanja...
+== Življenje in delo ==
+Rodil se je očetu Štefanu in materi Ani (rojena Kisovic). Sprva se je šolal v očetovi delavnici v Poljanski dolini, nato pa na umetnostni akademiji na Dunaju. Živel in delal je na Avstrijskem, Moravskem, v Atenah, Franciji, zlasti v Parizu in Normandiji in tudi doma. Slikal je portrete, krajine, alegorije, prizore iz vsakdanjega življenja, oltarne in druge nabožne podobe itd. Bil je freskant, risar, ilustrator. Pogosto je pomagal raznim tujim slikarjem pri slikanju velikih platen. Posebej se je posvečal prikazu učinkov sončne svetlobe. Bil je med našimi vodilnimi slikarji realisti. Njegove nabožne podobe so med drugimi v Sorici, Poljanah, na Križni Gori, v cerkvi sv. Jakoba v Ljubljani; njegove dekoracije krase Schliemannovo palačo v Atenah (Iliou Mélathron), v Narodnem muzeju v Ljubljani pa je v vhodni veži njegova velika alegorična podoba štirih genijev: Umetnosti, Zgodovine, Prirodoslovja in Starinoslovja.
+Med prvimi je o njem in bratu Janezu med obema vojnama pisal France Mesesnel. Leta 2018 so v Narodni galeriji pripravili razstavo o Juriju Šubicu, ki je gostovala v Atenah, v Schliemannovi palači.
+== Sklici ==
+== Glej tudi ==
+*seznam slovenskih slikarjev

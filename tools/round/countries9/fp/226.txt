@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{pl|1=Ferdo Vesel, Slepe miši}}
+|date=1891
+|source=https://www.ng-slo.si/si/imagelib/full/default/ZBIRKE/NGS/NGS2124.jpg
+|author={{Creator:Ferdo Vesel}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Slepe miši (Ferdo Vesel)]]

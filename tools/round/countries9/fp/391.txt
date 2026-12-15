@@ -1,0 +1,44 @@
+=={{int:filedesc}}==
+{{Artwork
+ |object type = painting
+ |artist             ={{Creator:Kanuty Rusiecki}}
+ |author             =
+ |title              ={{pl|1=Portret żony Antoniny}}
+ |description        =
+ |date               ={{circa|1830}}
+ |medium             ={{Oil on canvas}}
+ |dimensions         ={{Size|cm|73.5|61}}
+ |institution        ={{Institution:National Museum, Kraków}}
+ |department         =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |accession number   =MNK II-a-59
+ |place of creation  =
+ |source             =[http://menas.lnb.lt/kanutport3.jpg]
+ |permission         =
+ |other_versions     =
+ |references         =
+ |wikidata           =Q104752219
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1860}}
+
+{{DEFAULTSORT:1830; Portret żony Antoniny}}
+[[Category:Portraits by Kanuty Rusiecki]]
+[[Category:19th-century portrait paintings in the National Museum in Kraków]]
+[[Category:Polish paintings in the National Museum in Kraków]]
+[[Category:19th-century portrait paintings of artist's wife]]
+[[Category:19th-century portrait paintings of females with brown dresses]]
+[[Category:19th-century portrait paintings in Poland]]
+[[Category:1830s oil portraits of women at half length]]
+[[Category:1830s portrait paintings from Poland (female)]]
+[[Category:1830 paintings from Poland]]
+[[Category:Portraits with shawls]]
+[[Category:Portrait paintings of women with earrings]]
+[[Category:1830s paintings from Lithuania]]
+[[Category:Portrait paintings of females of Lithuania]]

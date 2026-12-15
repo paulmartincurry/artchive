@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = 
+|artist           = {{Creator:Ivana Kobilca}}
+|title            = {{title|en=Ironers/Ironing women|sl=Likarice}}
+|description      = 
+|date             = 1891
+|object type = painting 
+|medium           = {{technique|oil|canvas}}
+|dimensions       = {{size|cm|100|80}}
+|institution      = {{private collection}}
+|location         = <!-- within the institution -->
+|references       = 
+|object history   = 
+|credit line      = 
+|inscriptions     = 
+|notes            = 
+|accession number = 
+|source           = https://www.academia.edu/10294444/Ivana_Kobilca_a_Career_in_the_Context_of_Nineteenth-Century_Women_s_Painting
+|permission       = 
+|other_versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1926}}
+
+[[Category:Women at work in art]]
+[[Category:Realist genre paintings]]
+[[Category:Paintings of people ironing]]
+[[Category:Genre paintings by Ivana Kobilca]]
+[[Category:Women's clothing and fashion in painting]]
+[[Category:19th-century domestic interiors in painting]]
+[[Category:19th-century paintings of workers]]
+
+[[Category:1891 paintings]]
+[[Category:Paintings of women doing laundry indoors]]

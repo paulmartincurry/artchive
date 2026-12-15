@@ -1,0 +1,24 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist           = {{Creator:Costa Scodreanu}}
+|title            = {{title
+                           |en={{Self-portrait}}
+                           |mk=Автопортрет.
+                    }}
+|description=
+|date             = 1902
+|object type      = painting 
+|medium           = {{Pastel}}
+|dimensions       = {{Size|cm|height=54|width=40}}
+|institution      = {{Institution:National Gallery, Skopje}}
+|source           = National Gallery of Macedonia
+|wikidata         = Q139691752
+}}
+
+=={{int:license-header}}==
+{{PD-Art-two-auto|1926}}
+
+[[Category:Costa Scodreanu]]
+[[Category:20th-century portrait paintings of men at bust length]]
+[[Category:20th-century portrait paintings in North Macedonia]]
+[[Category:Collections of the National Gallery of the Republic of Macedonia]]

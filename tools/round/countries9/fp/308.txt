@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127382880
+| Artist           = {{creator:Anton Perko}}
+| Title            = {{title|de=Südländischer Arkadengang}}
+| Description      = 
+| Year             = {{other date|by|1905}}
+| object type      = painting 
+| Technique        = {{technique|watercolor}}
+| Dimensions       = {{size|unit=cm|height=35|width=25}}
+| institution      = {{private collection}}
+| Location         = 
+| References       = 
+| Source           = https://www.blouinartinfo.com/galleryguide-venues/289588/past-results/105155?currency=usd
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:Paintings by Anton Perko]]
+[[Category:19th-century watercolor paintings]]
+[[Category:Watercolor paintings of landscapes]]
+[[Category:Arcades]]

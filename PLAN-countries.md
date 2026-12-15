@@ -95,6 +95,20 @@ Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand,
 
 235 works, `grow: 'countries5'`, kit in `tools/round/countries5/` (paintings at the top level, `cma/` and `met/` for the object picks, `notes/` for the painting notes). Full log in docs/HISTORY.md. What worked: almost everything came from objects, 108 from Cleveland's African Art and Textiles departments (CC0) and 98 from the Met (the Rockefeller Wing and Islamic Art, public domain only); Wikidata and Commons gave only 29 paintings that met the bar, most of them Ottoman and Qajar.
 
+Round nine (15 Dec 2026) took painters from Wikidata and Commons for the countries at nothing or nearly: Slovenia 12 to 35, Croatia 8 to 20, Luxembourg 4 to 12, Malta 2 to 10, Belarus 3 to 8, Georgia 6 to 11, and first works for Trinidad and Tobago, North Macedonia and Moldova.
+
+## Round nine (15 Dec 2026): painters for the countries at nothing or one
+
+78 paintings, `grow: 'countries9'`, kit in `tools/round/countries9/`, from Wikidata and Commons by maker. Full log in docs/HISTORY.md. Slovenia 12 to 35, Croatia 8 to 20, Luxembourg 4 to 12, Malta 2 to 10, Belarus 3 to 8, Georgia 6 to 11, Trinidad and Tobago 0 to 4, North Macedonia 0 to 3, Moldova 0 to 2, Latvia 18 to 21, Azerbaijan 5 to 8, Bosnia and Herzegovina 1 to 2, Lithuania 9 to 10.
+
+### Leads and limits from round nine
+
+- Wikidata by maker's country (died before 1956, has a Commons file) is now looked through for: Trinidad and Tobago, Bosnia, North Macedonia, Montenegro, Moldova, Luxembourg, Malta, Iceland, Belarus, Armenia, Georgia, Slovenia, Croatia, Lithuania, Latvia, Azerbaijan, Paraguay, Libya, Namibia, Togo. The pool (`pool.json`, 413) has nothing more that clears the bar at a usable size.
+- Still at nothing: Montenegro, Libya, Togo, Namibia, the Central African Republic. Wikidata and Commons have no painter for them with a file big enough; the open-access museums were asked in rounds six to eight. They wait for a new holder. Still one each: Guyana, Martinique, Oman, Malawi, Iceland, Paraguay, Bahamas.
+- Held for a bigger file (under about 600 px on the short side): Dimitar Zografski (North Macedonia), Špiro Bocarić (Montenegro), Juan Samudio (Paraguay), most of Stanisław Żukowski and Apollinary Goravsky, the Armenian picks, a Milman portrait at 547 px. Iceland's painters (Þórarinn B. Þorláksson, Ásgrímur Jónsson) have only small or post-1930 files.
+- Left out, do not re-pick: Laga's Bursa picture (a Turkish painter, not Libya); a Gabashvili with no date or holder; Bukovac files with thin records or a date conflict; Rusiecki's earlier version of VAULT-21301; a Khrutsky scan with a colour card; a framed Pirosmani photograph; Ažbe's half-nude of a sitter of unclear age; Seydel's genre piece; Medović's unnamed subject; the nude children by Walter-Kurau, Rozentāls and Bukovac.
+- Filing: Wańkowicz, Ruszczyc, Smokowski and Żukowski stay under Poland, Žabota under Slovakia, by the site's earlier calls; Rusiecki is on the site as Kanutas Ruseckas under Lithuania; Georgi Donev as Gjorgji Andonov.
+
 ## Round eight (15 Dec 2026): the Caribbean, Greenland, Luxembourg, small countries
 
 59 works, `grow: 'countries8'`, kit in `tools/round/countries8/`: 37 from the Smithsonian's open-access art and history museums (asked by place), 22 from Cleveland (asked by culture). Full log in docs/HISTORY.md. Haiti 2 to 8, Jamaica 13 to 20, Luxembourg 0 to 4, Greenland 0 to 3, Barbados 0 to 2; first works for Guyana, Martinique, Oman, Bosnia and Herzegovina.

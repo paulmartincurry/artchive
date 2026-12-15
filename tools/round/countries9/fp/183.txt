@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = Q117254170
+|Title={{title|en=A Kakhetian man with a jar}}
+|object type = painting 
+|Technique={{Oil on canvas}}
+|Dimensions={{size|cm|31|29}}
+|Location={{Tbilisi}}
+|Gallery=
+|Notes=
+|Source=ამირანაშვილი შ. ქართული ხელოვნების ისტორია. {{Tbilisi}}, 1971
+|Year=1883
+|Artist={{Creator:Romanoz Gvelesiani}}
+|Permission=
+|Other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1884}}
+
+[[Category:Romanoz Gvelesiani]]
+[[Category:1883 oil on canvas paintings]]
+[[Category:1883 in Georgia (country)]]
+[[Category:Georgian paintings in Art Museum of Georgia]]
+[[Category:People of Kakheti]]
+[[Category:Paintings of jugs]]
+[[Category:Jugs in Georgia]]
+[[Category:Kakheti in art]]
+[[Category:19th-century men of Georgia (country)]]

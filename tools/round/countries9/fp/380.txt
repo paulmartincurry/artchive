@@ -1,0 +1,19 @@
+{{Artwork
+|object type = painting
+|Title = {{sh|1=Isus prijatelj malenih}}
+|Artist = {{Creator:Vlaho Bukovac}}
+|Year = {{other date|?}}
+|Technique = Oil on canvas (?)
+|Dimensions =  ? cm
+|Gallery = Franciscan church of Our Lady
+|Location =  [[Tomislavgrad]], [[Bosnia and Herzegovina]]
+|Source =http://www.veritas.com.hr/slike/vb_isus_prijatelj_malenih.jpg
+|Permission = {{PD-Art|PD-old-auto|deathyear=1922}}
+}}
+
+[[Category:Paintings by Vlaho Bukovac]]
+[[Category:Paintings by Vlaho Bukovac, date missing]]
+[[Category:Paintings in Bosnia and Herzegovina]]
+[[Category:Paintings of the life and teachings of Jesus Christ]]
+[[Category:Roman Catholic churches in Tomislavgrad]]
+[[Category:Jesus Christ in art in Bosnia and Herzegovina]]

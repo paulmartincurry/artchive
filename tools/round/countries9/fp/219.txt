@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Artwork
+| wikidata         = Q127327196
+| Artist           = {{Creator:Anton Karinger}}
+| Title            = {{title|lang=sl|Pes}}
+| Description      = 
+| Year             = 1868
+| object type      = painting 
+| Technique        = {{technique|oil|canvas}}
+| Dimensions       = {{size|cm|58.2|68.8}}
+| institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1581
+| References       = 
+| Source           = {{NGOS|NGS1581}}
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1870}}
+
+[[Category:Portrait paintings by Anton Karinger]]
+[[Category:1868 paintings in Slovenia]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:1868 portrait paintings]]
+[[Category:1860s portrait paintings of dogs]]
+[[Category:1868 paintings of animals]]
+[[Category:Petit chien lion]]
+[[Category:Dog muzzles in art]]
+[[Category:Carpets in portrait paintings]]
+[[Category:Dogs on rugs and carpets]]
+[[Category:Paintings of dogs in Slovenia]]
+[[Category:Lion clipped dogs]]

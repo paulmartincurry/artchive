@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Artwork
+|object type=painting
+|wikidata=Q105592634
+| artist = {{creator:Michel-Jean Cazabon}}
+|title = Port of Spain from Fort George
+|inscriptions = with indistinct inscription 'H.P.M. Aynsley Esq. / Basque "..."' on the stretcher
+|medium = oil on canvas
+|dimensions = 18 x 24 in. (45.7 x 60.9 cm.)
+| date =
+|credit line =
+|accession number =
+| source = https://onlineonly.christies.com/s/topographical-pictures-including-china-trade-paintings/michel-jean-cazabon-1813-1888-22/102675 }}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1888}}
+
+[[Category:Michel-Jean Cazabon]]

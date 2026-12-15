@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{creator:Josip Račić}}
+ |author             =
+ |title              = {{title|en=Mother and a child}}
+ |wikidata           = Q123516667
+ |description        = „Mother and a child“, oil on canvas (90,2x68,4 cm) from 1908 by [[Croatia]]n painter [[Josip Račić]] (died in 1908.)
+ |date               = 2007-10-03
+ |object type        = painting 
+ |medium             = {{oil on canvas}}
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = Boook „Painting in Yugoslavia“
+ |permission         = 
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:Paintings of mothers and sons|1908]]
+[[Category:Portrait paintings in Croatia]]
+[[Category:Josip Račić]]
+[[Category:1908 portrait paintings]]
+[[Category:1908 oil on canvas paintings]]

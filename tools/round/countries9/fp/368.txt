@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator:Vlaho Bukovac}}
+ |author             =
+ |title              = {{title|en=Nude}}
+ |wikidata           = Q111586852
+ |description        = 
+ |date               = {{otherdate|circa|1900}}
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = http://conchigliadivenere.wordpress.com/category/bukovac-vlaho/
+ |permission         = 
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}{{PD-old-70}}
+
+[[Category:Armpits of topless females in art]]
+[[Category:Image overwrites by Jan Arkesteijn for independent review]]
+[[Category:Nudes by Vlaho Bukovac]]
+[[Category:Paintings by Vlaho Bukovac, date missing]]
+[[Category:Topless standing women in art]]

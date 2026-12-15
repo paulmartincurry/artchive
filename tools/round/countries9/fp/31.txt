@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator:Berthe Brincour}}
+ |title              = {{title|de=Sommerlandschaft|en=Summer landscape|fr=Paysage d'été}}
+ |description        = {{en|1=Summer landscape by Berthe Brincour}}{{fr|1=Paysage d'été par Berthe Brincour}}
+ |date               = {{other date|ca|1905|1920}}
+ |medium             = {{oil on canvas}}
+ |dimensions         = 50 x 60.5 cm
+ |accession number   = 1942-088/001
+ |source             = [https://collections.mnaha.lu/object/mnha13100/1/ MNAHA Collections], photographer: Tom Lucas
+ |other_versions     =
+ |wikidata           = Q133238799
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1947|country=Luxembourg}}
+
+[[Category:Paintings by Berthe Brincour in the Musée national d'archéologie, d'histoire et d'art]]
+[[Category:GendergapNL2023]]
+[[Category:Rétrospective]]

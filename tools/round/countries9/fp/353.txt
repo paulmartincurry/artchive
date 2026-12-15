@@ -1,0 +1,28 @@
+{{Watermark}}
+== {{int:filedesc}} ==
+{{Artwork
+| object type      = watercolor painting
+| Artist           = {{creator:Bela Čikoš Sesija}}
+| Title            = {{title|hr=Dante i Beatrice|en=Dante and Beatrice}}
+| Description      = 
+| Year             = 
+| Technique        = 
+| Dimensions       = 
+| Institution      = 
+| Location         = <!-- location within the museum -->
+| inscriptions     = {{inscription||type=signature/date|position=lower right|lang=~}}
+| References       = 
+| Source           = http://partage.muo.hr/?object=details&id=1976
+| wikidata         = Q131766770
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1931}}
+
+[[Category:Bela Čikoš Sesija]]
+[[Category:Paintings in the National Museum of Modern Art, Zagreb]]
+[[Category:Paintings of Dante Alighieri]]
+[[Category:Paintings from Croatia]]
+[[Category:20th-century paintings in Croatia]]
+[[Category:1904 watercolor paintings]]
+[[Category:1904 paintings]]

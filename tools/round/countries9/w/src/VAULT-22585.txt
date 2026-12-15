@@ -1,0 +1,51 @@
+Commons file page, File:Anton Gvajc - Jastog.jpg:
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{creator:Anton Gvajc}}
+ |author             = 
+ |title              = {{title|title|sl=Jastog|en=Lobster}}
+ |description        = 
+ |object type        = painting
+ |date               = {{other date|by|1900}}
+ |medium             = {{technique|oil|canvas}}
+ |dimensions         = {{size|cm|50|66.2}}
+ |institution        = {{Institution:National Gallery of Slovenia}}
+ |department         = 
+ |accession number   = NG S 3294
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = {{NGOS|NGS3294}}
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q126975015
+ |other_fields       = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1935}}
+
+[[Category:Paintings by Anton Gvajc]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century still-life paintings in the National Gallery of Slovenia]]
+[[Category:Still-life paintings with lemons]]
+[[Category:Still-life paintings of lobsters]]
+
+Wikidata Q126975015. Labels: sl: Jastog. Inception: 1900. Material: oil paint, canvas. Collection: National Gallery of Slovenia. Inventory: NG S 3294. Creator: Anton Gvajc (born 1865, died 1935).
+
+Wikipedia (en), Anton Gvajc:
+Anton Gvajc ( 21 August 1865 - August 3 1935) was a Slovene painter. The majority of his work is genre and landscape painting. He also worked as a teacher in Gorica, Trieste and Maribor.
+== References ==
+==External links==
+
+Wikipedia (sl), Anton Gvajc:
+Anton Gvajc, slovenski slikar, * 21. avgust 1865, Ljubljana, † 3. avgust 1935, Brežice.
+]]
+Gvajc je večinoma pretežno ukvarjal s krajinskim slikarstvom, vseskozi v strogem realizmu. Njegova najbolj znana dela so: Zapuščena pevka, Molitev v sili, Gradba in hramba jeruzalemskega mesta, Srečanje, Pastirčka, Moje kokoši, Gozd, Češnje in smokve, Pomlad, V gozdu, Počitek in Mesečina. Razstavljal je na prvi slovenski umetniški razstavi v Ljubljani leta 1900, prvi umetniški razstavi v Gorici v hiši Antona Dermote julija 1912, na prvi razstavi v Jakopičevem paviljonu, leta 1924 na razstavi slovenskih umetnin v Hodoninu ter še v Trstu, Zagrebu, Beogradu, Ljubljani, Mariboru in Sofiji. Preživljal se je kot učitelj likovne vzgoje na srednjih šolah v različnih krajih Slovenije.
+== Zunanje povezave ==
+*

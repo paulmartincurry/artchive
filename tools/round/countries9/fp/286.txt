@@ -1,0 +1,31 @@
+=={{int:filedesc}}==
+{{Artwork
+| wikidata         = Q126915178
+| Artist           = {{Creator:Anton Ažbe}}
+| Title            = {{title|sl=Polakt sedečega starca (Polakt starca z brado)|en=Bearded old man}}
+| Description      = 
+| date             = {{other date|<|1905}}
+| object type      = painting 
+| Technique        = {{Oil on canvas}}
+| Dimensions       = {{size|cm|95|77}}
+| Institution      = {{Institution:National Gallery of Slovenia}}
+| Location         = <!-- location within the museum -->
+| ID               = NG S 1607
+| References       = 
+| Source           = https://www.ng-slo.si/si/register_works?p=2
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1905}}
+
+[[Category:Paintings by Anton Ažbe]]
+[[Category:19th-century portrait paintings in the National Gallery of Slovenia]]
+[[Category:19th-century oil on canvas paintings in Slovenia]]
+[[Category:19th-century oil paintings of sitting men at three-quarter length]]
+[[Category:Topless men in paintings]]
+[[Category:Paintings of males in profile, facing left]]
+[[Category:Paintings of old men with white beards]]
+[[Category:Paintings of sitting old men]]
+[[Category:Realist paintings in the National Gallery of Slovenia]]
+[[Category:Topless sitting men in art]]
+[[Category:Taken with Nikon D1X]]

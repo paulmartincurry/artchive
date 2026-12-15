@@ -1,0 +1,50 @@
+Commons file page, File:Alexander Mrevlishvili. At the Village Chancellery. 1893.jpg:
+== {{int:filedesc}} ==
+{{Artwork
+ |wikidata         = Q124545740
+ |artist           = {{Creator:Alexander Mrevlishvili}}
+ |title            = {{title|en=At the Village Chancellery''}}
+ |description      = 
+ |date             = 1893
+ |object type      = painting 
+ |medium           = {{Oil on canvas}}
+ |dimensions       = {{size|cm|34|45}}
+ |institution      = {{Institution:Art Museum of Georgia}}
+ |location         = {{Tbilisi}}
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = [http://burusi.files.wordpress.com/2009/10/p1060732.jpg burusi.files.wordpress.com]
+ |permission       = 
+ |other_versions   = [[Image:A. Mrevlishvili. At the Village Chancellery. 1893.jpg|100px]]
+}}
+
+== {{int:source}} ==
+[http://burusi.wordpress.com/2009/10/23/aleksandre-mrevlishvili/ burusi.wordpress.com]
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1933}}
+
+[[Category:Alexander Mrevlishvili]]
+[[Category:1893 paintings from Russia]]
+[[Category:1893 in Georgia (country)]]
+[[Category:Chokha in art]]
+[[Category:Paintings of villages]]
+[[Category:Georgian paintings in Art Museum of Georgia]]
+[[Category:People of Georgia (country) in 1893]]
+
+Wikidata Q124545740. Labels: en: At the Village Chancellery. Inception: 1893. Material: oil paint, canvas. Collection: Art Museum of Georgia. Inventory: . Creator: Alexander Mrevlishvili (born 1866, died 1933).
+
+Wikipedia (en), Alexander Mrevlishvili:
+Alexander Mrevlishvili (; 1866–1933) was a Georgian artist who exemplified the realistic style during the transition to the 20th century." He is also seen as a representative of Georgian avant-gardism.
+Mrevlishvili undertook formal artistic education at the Moscow School of Painting, Sculpture and Architecture, where he studied from 1884 to 1890. Subsequently, Mrevlishvili continued his artistic training in Paris, France, (Académie Julian), attending from 1898 to 1901. He was influenced by the art group Peredvizhniki.
+His daughter  (1909–1992) was a children's poet.
+== Gallery ==
+== See also ==
+*Georgian art
+*Realism (art movement)
+*Irakli Gamrekeli
+== References ==
