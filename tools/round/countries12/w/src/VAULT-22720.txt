@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Botella_de_calabaza_ecuatoguineana_MNA.jpg):
+Commons file: Botella de calabaza ecuatoguineana MNA.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           =
+ |title            =
+ |description      ={{es|1=Botella de calabaza, Guinea Ecuatorial}}{{en|1=Calabash bottle, Equatorial Guinea}}
+ |date             =
+ |medium           =
+ |dimensions       ={{size|unit=cm|height=26|diameter=18}}
+ |institution      ={{Institution:Museo Nacional de Antropología (España)}}
+ |location         = 
+ |accession number =CE11295
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       =[http://ceres.mcu.es/pages/Main?idt=3826&inventary=CE11295&table=FMUS&museum=MNA]
+ |source           ={{Own}}
+ |permission       = 
+ |other_versions   =
+}}
+
+== {{int:license-header}} ==
+{{self|Attribution}}
+
+[[Category:Collections from Africa in the Museo Nacional de Antropología (España)]]
+[[Category:Bottle gourds in art]]
+[[Category:Art of Equatorial Guinea]]

@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Artwork
+|artist=
+|title={{nl|Kruis}}{{nl|Zilveren halskruis}}
+|description=
+|date={{other date|b|1988}}
+|medium=
+|dimensions=circa 8,1 x 3,6cm (3 3/16 x 1 7/16in.)
+|gallery=
+|location=
+|references=
+|object history=
+|credit line=
+|inscriptions=
+|notes= {{nl|<br/>''Culturele Herkomst'': Ethiopisch<br/>''Functionele categorie'': religious status symbols, symbolen van religieuze status<br/>''Geografische Herkomst'': Eritrea<br/>''Materiaal - hoofd'': zilverlegering<br/>''Objecttrefwoord'': hangers, kruisen<br/>''Techniek'': Gegoten, Gesoldeerd}}
+|accession number=5203-19
+|source={{KIT-ccid|160054}}
+|permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{KIT-license}}
+{{WikiAfrica/Tropenmuseum}}
+
+[[Category:Cross pendants]]
+[[Category:Silver pendants]]
+[[Category:Art of Eritrea]]
+[[Category:Taken with Nikon D100]]

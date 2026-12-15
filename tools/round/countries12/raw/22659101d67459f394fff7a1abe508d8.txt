@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{fr|1= Trois statues provenant du Togo, vers 1910. Elles appartiennent à la culture Kabiyé ( ou Kabyé ) mais leur style rappelle les oeuvres de la culture Lobi. Musée africain à Lyon.}}
+|Source={{own}}
+|Author=[[User:Vassil|Vassil]]
+|Date=2009-09-30
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-self}}
+
+[[Category:Collections of the Musée africain de Lyon]]
+[[Category:Art of Togo]]
+[[Category:Kabye]]
+[[Category:Taken with Nikon D90]]

@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Exhibit in the Museu do Oriente - Lisbon, Portugal. This work is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.}}
+|date=2014-10-05
+|source={{own}}
+|author=[[User:Daderot|Daderot]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:Arts and crafts of East Timor in the Museu do Oriente]]
+[[Category:Tais]]
+[[Category:Files uploaded by Daderot]]
