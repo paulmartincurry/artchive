@@ -3506,7 +3506,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=56c95f5e58"></script>
+  <script src="data/wall.js?v=61e6ef683b"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -10241,7 +10241,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="9a4571d70a">
+<script id="pvDoors" data-jsv="f30bfe7d3b">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -10293,7 +10293,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const w = cur();
       for (const [b, art, lit] of btns) {
         const t = isLit(w) ? lit : art;
-        if (!w || w.isDetail || !t) { b.style.display = 'none'; continue; }
+        if (!w || w.isDetail || !t || (b.id === 'lbPrintBtn' && w.noPrint)) { b.style.display = 'none'; continue; }   // noPrint: 15 Dec 2026, the Māori ancestor portraits stay off Print
         b.style.display = ''; b.setAttribute('aria-label', t[0]); b.dataset.tip = t[0]; b.dataset.tip2 = t[1];
       }
       row.style.display = btns.some(([b]) => b.style.display !== 'none') ? '' : 'none';
