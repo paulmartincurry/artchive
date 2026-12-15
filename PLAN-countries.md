@@ -95,6 +95,18 @@ Next rounds: (4) Latin America beyond Brazil, and Asia (Te Papa for New Zealand,
 
 235 works, `grow: 'countries5'`, kit in `tools/round/countries5/` (paintings at the top level, `cma/` and `met/` for the object picks, `notes/` for the painting notes). Full log in docs/HISTORY.md. What worked: almost everything came from objects, 108 from Cleveland's African Art and Textiles departments (CC0) and 98 from the Met (the Rockefeller Wing and Islamic Art, public domain only); Wikidata and Commons gave only 29 paintings that met the bar, most of them Ottoman and Qajar.
 
+## Round eight (15 Dec 2026): the Caribbean, Greenland, Luxembourg, small countries
+
+59 works, `grow: 'countries8'`, kit in `tools/round/countries8/`: 37 from the Smithsonian's open-access art and history museums (asked by place), 22 from Cleveland (asked by culture). Full log in docs/HISTORY.md. Haiti 2 to 8, Jamaica 13 to 20, Luxembourg 0 to 4, Greenland 0 to 3, Barbados 0 to 2; first works for Guyana, Martinique, Oman, Bosnia and Herzegovina.
+
+### Leads and limits from round eight
+
+- The Smithsonian query that works: `place:"X" AND online_media_type:Images AND media_usage:CC0 AND unit_code:(SAAM OR NMAI OR CHNDM OR NMAfA OR NPG OR NMAH OR ACM OR HMSG OR FSG OR NMAAHC OR NPM OR AAA)`. All 68 places in `siq.py`'s two runs have been looked at; Cleveland by culture is used up too. Neither has anything usable for Togo, Trinidad and Tobago, North Macedonia, Montenegro, Moldova, Libya, Namibia, Iceland, Rwanda, Chad, Malawi, Saudi Arabia or Senegal.
+- Still at nothing: Togo, Trinidad and Tobago, North Macedonia, Montenegro, Moldova, Libya, Namibia, the Central African Republic. One each: Bosnia and Herzegovina, Guyana, Martinique, Oman, Malawi, Iceland, Paraguay, Bahamas. Two or three: Barbados, Rwanda, Chad, Nicaragua, Kazakhstan, Malta, Samoa, Saudi Arabia, El Salvador, Greenland.
+- What is left is mostly painting by named makers, so the next rounds are Commons by maker with death years checked from a fetched source first: Trinidad (Cazabon), Iceland, Bosnia, North Macedonia, Montenegro, Moldova, Namibia and Libya through their national galleries or Wikidata lists. The Met's search API has not been retried since it refused the sandbox on 15 Dec.
+- More of the same, looked at and left: many more Church sketches of Jamaica at Cooper Hewitt (Jamaica is no longer thin), dozens more Muybridge views of Guatemala and Panama at the Smithsonian American Art Museum, more AEF war sketches of Luxembourg.
+- Left out, do not re-pick: Muybridge's "Laundry, Guatemala" and the colonial type postcards of the Caribbean; Blazys (died 1963); Cleveland's Fijian tapa "before 1971"; the Samoan panel with a queried origin; Cleveland's "Macedonia" coins (Greek Macedonia).
+
 ## Round seven (15 Dec 2026): Central Asia, the Pacific, Central America, Bhutan
 
 119 works, `grow: 'countries7'`, kit in `tools/round/countries7/`, all from the Minneapolis Institute of Art. Full log in docs/HISTORY.md.
