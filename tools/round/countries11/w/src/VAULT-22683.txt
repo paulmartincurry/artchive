@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Map_of_Ratak_and_Ralik-ETHOC_053477-P8190425-white.jpg):
+Commons file: Map of Ratak and Ralik-ETHOC 053477-P8190425-white.jpg
+== {{int:filedesc}} ==
+{{Supported by Wikimedia CH|catname=GLAM and cultural support by Wikimedia CH|year=2017}}
+{{Art Photo
+ |wikidata           = Q37979948
+ |artwork license    = 
+ |photo description  = 
+ |photo date         = {{Taken on|2017-08-19 16:24|source=Exif}}
+ |photographer       = {{User:Rama/Rama-MEG}}
+ |source             = {{own}}
+ |photo license      = {{self|Cc-by-sa-3.0-fr|Cc-by-sa-2.0-fr|CeCILL|attribution=Rama}}
+ |other_versions     = 
+}}
+
+[[Category:Map of Ratak and Ralik-ETHOC 053477]]
+Wikidata Q37979948. Label: squared map of Ratak and Ralik. Description: squared navigation map of Ratak and Ralik given in 1903 and purchased from Adolf Rittscher circa 1930. Inventory number: ETHOC 053477. Inception: 1900. Height 42 cm, width 27 cm.
+
+From https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart (fetched 15 Dec 2026):
+off the coast of the [[Marshall Islands]]. The charts represented major [[swell (ocean)|ocean swell]] patterns and the ways the [[islands]] disrupted those patterns, typically determined by sensing disruptions in ocean swells by islanders during sea navigation.<ref name="Asscher">Asscher 2002</ref> Most stick charts were made from the midribs of coconut fronds that were tied together to form an open framework. Island locations were represented by shells tied to the framework, or by the lashed junction of two or more sticks. The threads represented prevailing [[ocean surface wave]]-crests and directions they took as they approached islands and met other similar wave-crests formed by the ebb and flow of br

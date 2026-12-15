@@ -61,7 +61,7 @@ C = [
                r'Verona|Turin|Torino|Ravenna|Pisa|Lucca|Perugia|Assisi|Parma|Modena|Cremona|Bergamo|Brescia|Vicenza|Murano|Capri|Campania|'
                r'Lazio|Latium|Apulia|Puglia|Calabria|Magna Graecia|Paestum|Tarquinia|Cerveteri|Vulci|Chiusi|Arezzo|Orvieto|Ostia|Tivoli|Vatican|Leonardeschi|Bamboccianti|Liguria|Friuli|Trieste|Emilia|Marche|Abruzzo|Calabria|Piacenza|Rimini|Pesaro|Faenza|Deruta|Gubbio|Castelli|Trento|Bolzano|Lake Como|Como\b|Vaglia|Vicarello|Locri|Tarentum|Taranto|South Italian|Canosa|Amalfi'),
  ('Vatican City', EU, r'^Vatican City'),
- ('San Marino', EU, r'San Marino'), ('Monaco', EU, r'Monaco'),
+ ('San Marino', EU, r'San Marino'), ('Andorra', EU, r'Andorra'), ('Liechtenstein', EU, r'Liechtenstein'), ('Monaco', EU, r'Monaco'),
  ('Isle of Man', EU, r'Isle of Man'), ('Jersey', EU, r'Jersey(?!, Plem| City)|^Channel Islands'), ('Guernsey', EU, r'Guernsey'),
  ('Malta', EU, r'Malta|Maltese'),
  ('Spain', EU, r'Spain|Spanish(?! Netherlands)|Madrid|Seville|Sevilla|Toledo|Barcelona|Catalonia|Catalan|Castile|Castilian|Andalusia|'
@@ -114,7 +114,7 @@ C = [
  ('Nigeria', AF, r'Nigeria|Yoruba|Ife\b|Igbo|Nok\b|Hausa|Lagos|Benin City|Kingdom of Benin|Benin Kingdom|Edo peoples|Edo \(Nigeria|Court of Benin|Benin \(Nigeria|Owo|Oyo|Ijo|Ijaw|Calabar|Ekoi|Ejagham|Kano|Tiv\b|Jukun|Mumuye|Urhobo|Igala'),
  ('Benin', AF, r'Republic of Benin|Dahomey|Fon\b|Abomey|Porto-Novo|Benin\b'),
  ('Ghana', AF, r'Ghana|Gold Coast|Asante|Ashanti|Akan|Ewe\b|Kumasi|Fante'),
- ('Togo', AF, r'Togo'), ('Côte d\'Ivoire', AF, r'Côte d|Ivory Coast|Baule|Baoulé|Senufo|Dan\b|Guro|Lobi|We \(|Abidjan'),
+ ('Togo', AF, r'Togo'), ('Central African Republic', AF, r'Central African Republic'), ('Cabo Verde', AF, r'Cabo Verde|Cape Verde'), ('Comoros', AF, r'Comoro'), ('Seychelles', AF, r'Seychelles'), ('São Tomé and Príncipe', AF, r'São Tomé|Sao Tome'), ('Côte d\'Ivoire', AF, r'Côte d|Ivory Coast|Baule|Baoulé|Senufo|Dan\b|Guro|Lobi|We \(|Abidjan'),
  ('Mali', AF, r'Mali|Dogon|Bamana|Bambara|Djenné|Jenne|Timbuktu|Marka'),
  ('Burkina Faso', AF, r'Burkina|Mossi|Bwa\b|Upper Volta'),
  ('Niger', AF, r'Niger\b(?!ia)'), ('Senegal', AF, r'Senegal|Dakar|Wolof'), ('Guinea', AF, r'Guinea(?!-Bissau| Bissau|, New| \(New|-Conakry)|Baga\b|Conakry'),
@@ -164,7 +164,7 @@ C = [
  # --- Southeast Asia ---
  ('Indonesia', SE, r'Indonesia|Java|Bali|Sumatra|Dutch East Indies|Borneo \(Indonesia|Kalimantan|Sulawesi|Celebes|Moluccas|Maluku|Flores|Timor\b|Lombok|Batak|Dayak|Toraja|Majapahit|Borobudur|Yogyakarta|Surakarta|Batavia|Jakarta|Asmat|Papua \(Indonesia|West Papua'),
  ('Malaysia', SE, r'Malaysia|Malaya|Malay(?!ali)|Malacca|Melaka|Penang|Sarawak|Sabah|Borneo'),
- ('Singapore', SE, r'Singapore'), ('Brunei', SE, r'Brunei'),
+ ('Singapore', SE, r'Singapore'), ('Maldives', SA, r'Maldiv'), ('Brunei', SE, r'Brunei'),
  ('Thailand', SE, r'Thai|Siam|Bangkok|Ayutthaya|Sukhothai|Chiang Mai|Lan Na|Lanna|Ban Chiang|Dvaravati'),
  ('Cambodia', SE, r'Cambodia|Khmer|Angkor|Phnom Penh'),
  ('Vietnam', SE, r'Vietnam|Viet Nam|Annam|Tonkin|Cochinchina|Hanoi|Saigon|Hue\b|Champa|Cham\b|Dong Son|Đông Sơn'),
@@ -179,7 +179,7 @@ C = [
  ('Samoa', OC, r'Samoa'), ('Tonga', OC, r'Tonga'), ('Cook Islands', OC, r'Cook Islands|Rarotonga'), ('New Caledonia', OC, r'New Caledonia|Kanak'),
  ('Chile', LA, r'Easter Island|Rapa Nui'),
  ('United States', NA, r'Hawai'),
- ('Micronesia', OC, r'Caroline Island|Micronesia|Yap\b|Pohnpei|Chuuk'), ('Kiribati', OC, r'Kiribati|Gilbert Islands'), ('Marshall Islands', OC, r'Marshall Islands'),
+ ('Micronesia', OC, r'Caroline Island|Micronesia|Yap\b|Pohnpei|Chuuk'), ('Kiribati', OC, r'Kiribati|Gilbert Islands'), ('Nauru', OC, r'Nauru'), ('Tuvalu', OC, r'Tuvalu|Ellice Islands'), ('Marshall Islands', OC, r'Marshall Islands'),
  ('Palau', OC, r'Palau|Belau'),
  # --- Latin America & Caribbean ---
  ('Mexico', LA, r'Mexic|Mesoameric|Maya(?!n Revival)|Aztec|Nahua|Olmec|Teotihuacan|Toltec|Mixtec|Zapotec|Huastec|Totonac|Colima|Puebla|Jalisco|Nayarit|'
@@ -196,7 +196,7 @@ C = [
  ('Brazil', LA, r'Brazil|Brasil|Rio de Janeiro|São Paulo|Bahia|Amazon|Marajó|Marajoara|Santarém|Tapajós|Kayapo|Karajá'),
  ('Suriname', LA, r'Suriname|Surinam|Dutch Guiana'), ('Guyana', LA, r'Guyana|British Guiana|Demerara'), ('French Guiana', LA, r'French Guiana|Cayenne'),
  ('Cuba', LA, r'Cuba|Havana'), ('Haiti', LA, r'Haiti|Saint-Domingue'), ('Dominican Republic', LA, r'Dominican Republic|Santo Domingo|Hispaniola|Taíno|Taino'),
- ('Jamaica', LA, r'Jamaica'), ('Trinidad and Tobago', LA, r'Trinidad|Tobago'), ('Barbados', LA, r'Barbados'), ('Bahamas', LA, r'Bahamas'),
+ ('Jamaica', LA, r'Jamaica'), ('Trinidad and Tobago', LA, r'Trinidad|Tobago'), ('Barbados', LA, r'Barbados'), ('Dominica', LA, r'Dominica\b'), ('Saint Kitts and Nevis', LA, r'Saint Kitts|St\.? Kitts|Nevis'), ('Saint Vincent and the Grenadines', LA, r'Saint Vincent|St\.? Vincent'), ('Bahamas', LA, r'Bahamas'),
  ('Saint Lucia', LA, r'Saint Lucia|St\.? Lucia'), ('Grenada', LA, r'Grenada'), ('Antigua and Barbuda', LA, r'Antigua'), ('Bermuda', NA, r'Bermuda'),
  ('Curaçao', LA, r'Curaçao|Curacao'), ('U.S. Virgin Islands', LA, r'Virgin Islands|St\.? Croix|St\.? Thomas'),
  # --- North America ---
@@ -208,7 +208,7 @@ CR = [(n, r, re.compile(rx)) for n, r, rx in C]
 VAGUE = re.compile(r'^(Europe|Western Europe|Central Europe|Eastern Europe|Northern Europe|Southern Europe|Asia|East Asia|Central Asia|'
                    r'South Asia|Southeast Asia|Near East|Middle East|Ancient Near East|North Africa|West Africa|Central Africa|East Africa|'
                    r'Southern Africa|Africa|Oceania|Pacific|Melanesia|Polynesia|Micronesia$|Mediterranean|Roman Empire|Byzantine (tradition|world)|'
-                   r'Islamic world|Arabia|Space|The Moon|Moon|Mars|Antarctica|At sea|International|Worldwide|Lunar|Earth orbit|'
+                   r'Islamic world|Arabia|Space|The Moon|Moon|Mars\b|Antarctica|At sea|International|Worldwide|Lunar|Earth orbit|'
                    r'Outer solar|Saturn orbit|South Georgia|Latin America|Caribbean|Scandinavia|Balkans|Levant|Caucasus|Himalaya|Silk Road|Steppe)')
 ADJ = re.compile(r'(?i)(french|british|roman|english|dutch|spanish|portuguese|ottoman|american|german|danish|italian|russian|greek|venetian)$')
 REGION_OF = {n: r for n, r, _ in C}

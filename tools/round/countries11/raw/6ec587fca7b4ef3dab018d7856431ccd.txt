@@ -1,0 +1,31 @@
+== {{int:filedesc}} ==
+{{Art Photo
+ |artist               = {{Unknown|artist}} 
+ |title                 = 
+ |object type      = 
+ |description      = 
+{{ca|Crist en Majestat, absis de l'església de Santa Coloma, Andorra la Vella.}}
+{{en|Christ in Majesty, from the apse of the Santa Coloma church in Andorra la Vella.}}
+{{fr|Christ en majesté, abside de l'église Santa Coloma à Andorre-la-Vieille.}}
+ |date                = {{Other date|ca|1200}}
+ |medium          = {{Technique|fresco|on=stone}}
+ |dimensions     = 
+ |gallery            = Espai Columba, Andorra
+ |location          =
+ |references      = 
+ |object history = 
+ |credit line      = 
+ |exhibition history = 
+ |notes             =
+ |accession number = 
+ |source           = {{own}}
+ |photo date       = 2024-09-01
+ |photographer     = [[user:Jastrow|Marie-Lan Nguyen]]{{Credit line |Author = © Marie-Lan Nguyen | Other = Wikimedia Commons |License = [https://creativecommons.org/licenses/by/4.0/ CC-BY 4.0]|Style=wiki}}
+ |artwork license  = {{PD-old-100-1923}}
+ |photo license    = {{PD-self}}
+ |other versions   = 
+}}
+
+[[Category:Frescos of Christ in Majesty]]
+[[Category:Interior of Església de Santa Coloma d'Andorra]]
+[[Category:Espai Columba]]

@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Gladiator mosaic of a retiarius from Leptis Magna Libya 1st century CE}}
+|date=1st century CE
+|source=pinterest.com
+|author=1st century CE Roman mosaic artist
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-70}}
+
+[[Category:Mosaics of gladiators]]
+[[Category:Retiarii]]
+[[Category:1st-century mosaics]]
+[[Category:Ancient Roman mosaics in Libya]]
+[[Category:Ancient Roman art in Leptis Magna]]

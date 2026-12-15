@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Artwork
+|Wikidata = Q131580299
+|description={{fr|1=Les Caraïbes noirs de Saint-Vincent par Augustin Brunias, fin XVIIIe siècle. Musée d'Aquitaine}}
+|source={{own}}, [[User:Tylwyth Eldar|Tylwyth Eldar]], 2024-10-29 15:36:09
+|permission={{PD-old-100-1923}}
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Paintings in the Musée d'Aquitaine]]
+[[Category:Photographs by Tylwyth Eldar - Musée d'Aquitaine]]
+[[Category:Slave trade in the Musée d'Aquitaine]]
+[[Category:Agostino Brunias]]

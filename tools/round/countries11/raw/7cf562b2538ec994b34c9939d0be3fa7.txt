@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Artwork
+|medium = Watercolor and black ink over graphite on moderately thick, slightly textured, cream laid paper
+|references = * [https://collections.britishart.yale.edu/catalog/tms:4168 https://collections.britishart.yale.edu/catalog/tms:4168]
+* [https://smartify.org/artworks/a-view-on-the-island-of-antigua-the-english-barracks-and-saint-john-s-church-seen-from-the-hospital https://smartify.org/artworks/a-view-on-the-island-of-antigua-the-english-barracks-and-saint-john-s-church-seen-from-the-hospital]
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Watercolor paintings in the Yale Center for British Art]]
+[[Category:St. John's Cathedral (Antigua and Barbuda)]]
+[[Category:Thomas Hearne]]
+[[Category:Antigua and Barbuda in the 18th century]]

@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=I have no more information than in the name of the file.}}
+|date=2023-04-27 11:54:27
+|source={{own}}
+|author=[[User:Dosseman|Dosseman]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Ancient Roman statues in the Istanbul Archaeological Museums]]

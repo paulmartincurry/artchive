@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Photographed at the National Museum of Scotland, Edinburgh.
+
+|Source={{own}}
+|Date=2020-02-19 14:13:29
+|Author=Alf van Beem
+|Permission=
+|other_versions=
+}}
+{{Location|55.9471361111|-3.18940277778|heading:331.872985782}}
+== {{int:license-header}} ==
+{{PD-self}}
+[[Category:Statue of Asclepius - National Museum of Scotland]]
+[[Category:United Kingdom photographs taken on 2020-02-19]]
+[[Category:Photographs by Alf van Beem]]

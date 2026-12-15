@@ -1,0 +1,43 @@
+== {{int:filedesc}} ==
+<table cellpadding="4" class="toccolours vevent" style="width:100%;direction:{{#dir:{{int:lang}}}}">
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:center;font-size:1.6em;font-weight:bold">
+{{c|Art of Guinea-Bissau|Art of Guinea-Bissau - Sculpture of a woman}}
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:left">
+{{VI|[[:Category:Art of Guinea-Bissau|Art of Guinea-Bissau - Sculpture of a woman]]|06:31, 6 June 2015 (UTC)|
+subpage=Statuette de femme Archipel des Bijagos.jpg}}
+{{Information
+|Description= 
+{{en|1= Sculpture of a woman (Two views of the same object)
+:: '''Population''' :  Bijagos (Guinea-Bissau)
+:: ''' Materials''': Wood, natural dyes.
+:: ''' Size ''': 115 x 29 x 23 cm 
+:: '''Date of collection''': First quarter of the twentieth century}}
+{{fr|1= Sculpture représentant une femme (Deux vues du même objet) 
+:: '''Population''' :  Bijagos (Guinée-Bissau)
+:: '''Matériaux''' : Bois,  colorants naturels
+:: '''Taille''':  115 x 29 x 23  cm
+:: '''Date de collecte''' : Premier quart du XXe siècle}}
+{{:museum:Muséum de Toulouse}}
+{{Invno MHNT|ETH|AC.1270}}
+|Source={{own}}
+|Author=[[User:Archaeodontosaurus|Didier Descouens]]
+|Date=2015-01-21
+|Permission={{self|cc-by-sa-4.0}}
+|other_versions=
+}}
+{{location dec|43.59389716831656 |1.4492297172546387}}
+{{Supported_by_Projet_Phoebus}}
+</td></tr>
+</table>
+
+[[Category:Wood carving of Guinea-Bissau]]
+[[Category:Bijagó people]]
+[[Category:Collection of ethnology of the Muséum de Toulouse, Africa]]
+[[Category:Images by Archaeodontosaurus Ethnology]]
+[[Category:Muséum de Toulouse 150 ans]]
+
+[[Category:Valued Images by Archaeodontosaurus]]
+[[Category:Valued images supported by Wikimedia France]]
+[[Category:Valued images of Muséum de Toulouse]]
+[[Category:Supported by Wikimedia France]]
+[[Category:Valued images of ethnology]]

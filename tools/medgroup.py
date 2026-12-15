@@ -18,14 +18,16 @@ CRAFT = r'ceramic|porcelain|stoneware|earthenware|faience|fritware|glaze|pottery
 POSTERW = r'poster|placard|broadside|handbill|newspaper|magazine (page|cover)|periodical|sheet music|tarot|type specimen|manuale tipografico|majuscole|comic (page|strip)'
 MAPW = r'\bmap\b|mappa|star chart|planisph|celestial|\bglobe\b|cosmograph|utriusque cosmi|harmonia macrocosmica|uranometria|atlas(?! moth)|tabula|constellation|de revolutionibus'
 SCULPW = r'statue|figure|stele|stela|relief|head\b|bust|god\b|goddess|deity|buddha|bodhisattva|vishnu|shiva|krishna|ganesha|riding|mask|effigy|tomb|saint|virgin|christ|venus|apollo|dancer|warrior|guardian|lion|horse|bull'
+R11 = dict([(i, 'Building & Site') for i in ('VAULT-22690','VAULT-22691','VAULT-22692','VAULT-22693','VAULT-22701','VAULT-22702')] + [(i, 'Craft & Object') for i in ('VAULT-22699','VAULT-22700','VAULT-22666','VAULT-22667')] + [('VAULT-22705', 'Sculpture')])
 def group(w):
     mm = w.get('macroMedium') or ''; med = (w.get('medium') or '') + ' ' + (w.get('mediumUnchecked') or ''); t = w.get('title') or ''; both = med + ' ' + t
     pl = w.get('place') or ''
+    if w.get('id') in R11: return R11[w['id']]   # every-nation round eleven (15 Dec 2026): rock art, mosaics and three objects set by hand
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript
-    if w.get('grow') in ('countries6', 'countries7', 'countries8', 'countries10') and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
+    if w.get('grow') in ('countries6', 'countries7', 'countries8', 'countries10', 'countries11') and mm in ('Diagram, Cyanotype & Textile', 'Photograph & Film', 'Print & Woodcut'):   # thin countries, round six (15 Dec 2026): set in build from the holder's classification
         return {'Diagram, Cyanotype & Textile': 'Textile', 'Photograph & Film': 'Photograph', 'Print & Woodcut': 'Print'}[mm]
-    if w.get('grow') in ('countries8', 'countries9', 'countries10') and mm in ('Craft & Object', 'Drawing & Watercolour'):   # round eight (15 Dec 2026): fans, combs, buttons, cutlery and the watercolours and war sketches, set in build
+    if w.get('grow') in ('countries8', 'countries9', 'countries10', 'countries11') and mm in ('Craft & Object', 'Drawing & Watercolour'):   # round eight (15 Dec 2026): fans, combs, buttons, cutlery and the watercolours and war sketches, set in build
         return mm
     if w.get('grow') in ('thin','wish1'):   # thin-labels round (7 Dec) and wishlist round (12 Dec 2026); thin-labels round (7 Dec 2026): set in build from the holder's type, kept in mgHint
         return w.get('mgHint') or 'Craft & Object'

@@ -1,0 +1,103 @@
+Record (https://commons.wikimedia.org/wiki/File:Agostino_Brunias_-_Linen_Market,_Dominica_-_Google_Art_Project.jpg):
+Commons file: Agostino Brunias - Linen Market, Dominica - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q23759013
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date={{other date|~|1780}}
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=<gallery>
+Dominica Linen Market 1770s.jpg
+</gallery>
+|commons_zoom=
+
+|artist_birth_year = 1728
+|artist_death_year = 1796
+|artist_first_name = Agostino
+|artist_gender = male
+|artist_id = 2429275
+|artist_last_name = Brunias
+|artist_nationality = Italian, active in Britain (1758-1770; 1777-1780s)
+|artist_pretty_display_date = (1728 - 1796)
+|absolute_url = /collection/yale-center-for-british-art/artwork/linen-market-dominica-agostino-brunias/2443458/
+|artist_display_name = Agostino Brunias
+|artist_role = Artist
+|canonical_artist_detail_url = /artist/agostino-brunias/6847111/
+|canonical_artist_id = 6847111
+|collection_detail_url = /collection/yale-center-for-british-art/
+|collection_display_name = Yale Center for British Art
+|collection_id = 2305845
+|collection_website = http://britishart.yale.edu/
+|created = 2/23/2012 11:40:18 PM
+|detail_url = /collection/yale-center-for-british-art/artwork/linen-market-dominica-agostino-brunias/2443458/
+|earliest_date = 1775
+|earliest_date_display = ca. 1780
+|facet_cultural = servants, vegetables, children, men, women, Creole, market (event), selling, corncob, fruit, linen (material), stalls, produce stand, buildings, chairs, stools, costume, parasols, umbrellas, vase, basket, genre subject, boats, merchants
+|facet_medium = Oil on canvas
+|height = 498
+|id = 2443458
+|in_streetview = False
+|latest_date = 1785
+|modified = 3/24/2012 10:27:55 PM
+|museum_internal_id = YCBA/lido-TMS-586
+|object_link = http://collections.britishart.yale.edu/vufind/Record/1670119
+|object_rights = Yale Center for British Art, Paul Mellon Collection
+|object_work_type = painting
+|pivot_earliest_decade = 1770
+|pivot_latest_decade = 1790
+|place_name = Not on View
+|place_part_of = Not on View
+|pretty_dimensions = w686 x h498 cm
+|pretty_display_date = ca. 1780
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.3800539083558
+|record_type = Item
+|slug = linen-market-dominica-agostino-brunias
+|title = Linen Market, Dominica
+|title_firstletter = l
+|width = 686
+|Inscription = {{en|No inscription}}
+|Inscription:_Signed_and_Dated = {{en|Not signed, not dated}}
+|Location = {{en|Not on View}}
+|Materials_Technique = {{en|Oil on canvas}}
+|Subject = {{en|servants, vegetables, children, men, women, Creole, market (event), selling, corncob, fruit, linen (material), stalls, produce stand, buildings, chairs, stools, costume, parasols, umbrellas, vase, basket, genre subject, boats, merchants}}
+|special:url_id = RgEoCz1s7Zf74Q
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1796}}
+
+[[Category:Paintings of Dominica by Agostino Brunias]]
+[[Category:Dominica in the 18th century]]
+[[Category:Google Art Project works by Agostino Brunias]]
+
+[[Category:1770s paintings of people]]
+[[Category:1770s fashion]]
+[[Category:Buildings in Dominica]]
+[[Category:Markets in Dominica]]
+[[Category:Paintings of markets]]
+[[Category:Paintings with parasols]]
+[[Category:Paintings of slaves]]
+[[Category:18th-century portrait paintings in the Yale Center for British Art]]
+[[Category:Red umbrellas in art]]
+[[Category:Caribbean in the 1780s]]
+
+From https://en.wikipedia.org/wiki/Agostino_Brunias (fetched 15 Dec 2026):
+ [[Sir William Young, 1st Baronet|Sir William Young]]. Although he was primarily commissioned to paint the various planter families and their plantations in the West Indies, he also painted several scenes featuring [[Free person of color|free people of colour]] and cultural life in the West Indies. Brunias spent most of his West Indian career on the island of [[Dominica]], where he would die in 1796. Historians have made disparate assessments of Brunias's works; some praised his subversive depiction of West Indian culture, while others claimed it romanticised the harshness of plantation life. Haitian revolutionary [[Toussaint Louverture]] was a prominent admirer of 
+
+From https://en.wikipedia.org/wiki/Agostino_Brunias (fetched 15 Dec 2026):
+of color|free people of colour]] and cultural life in the West Indies. Brunias spent most of his West Indian career on the island of [[Dominica]], where he would die in 1796. Historians have made disparate assessments of Brunias's works; some praised his subversive depiction of West Indian culture, while others claimed it romanticised the harshness of plantation life. Haitian revolutionary [[Toussaint Louverture]] was a prominent admirer of his work. == Early life == [[File:The Barbadoes Mulatto Girl.jpg|thumb|250px|An engraving after an oil painting of Agostino Brunias titled ''Barbados Mulatto Girl''.]] Brunias was born in [[Rome]] ''c.'' 1730; the exact day 

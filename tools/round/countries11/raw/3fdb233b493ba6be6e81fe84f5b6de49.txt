@@ -1,0 +1,30 @@
+== {{int:filedesc}} ==
+{{Art Photo
+ |artist               = {{Unknown|artist}} 
+ |title                 = 
+ |object type      = 
+ |description      = 
+{{ca|Agnus Dei, arc d’accés a l’absis de l'església.}}
+{{en|Agnus Dei on the archway leading into the apse.}}
+{{fr|Agnus Dei sur l'arc d'accès à l'abside.}}
+ |date                = {{Other date|ca|1200}}
+ |medium          = {{Technique|fresco|on=stone}}
+ |dimensions     = 
+ |gallery            = Santa Coloma, Andorra la Vella
+ |location          =
+ |references      = 
+ |object history = 
+ |credit line      = 
+ |exhibition history = 
+ |notes             =
+ |accession number = 
+ |source           = {{own}}
+ |photo date       = 2024-09-01
+ |photographer     = [[user:Jastrow|Marie-Lan Nguyen]]{{Credit line |Author = © Marie-Lan Nguyen | Other = Wikimedia Commons |License = [https://creativecommons.org/licenses/by/4.0/ CC-BY 4.0]|Style=wiki}}
+ |artwork license  = {{PD-old-100-1923}}
+ |photo license    = {{PD-self}}
+ |other versions   = 
+}}
+
+[[Category:Agnus Dei in frescos]]
+[[Category:Interior of Església de Santa Coloma d'Andorra]]

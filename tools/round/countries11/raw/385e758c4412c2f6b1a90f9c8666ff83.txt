@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Bronze & Iron Alloy Dagger, Saruq Al Hadid (Image has been post processed to remove background)}}
+|date=2018-12-05
+|source={{own}}
+|author=[[User:Alexandermcnabb|Alexandermcnabb]]
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Saruq Al Hadid]]
+[[Category:Daggers of Asia]]

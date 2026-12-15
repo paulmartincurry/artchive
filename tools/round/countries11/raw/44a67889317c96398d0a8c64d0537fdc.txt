@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Löwen Platte von ''Twyfelfontein'' in Namibia (2014)}}
+{{en|1=Lion Plate at ''Twyfelfontein'' in Namibia (2014)}}
+|date=2014-10-13 13:08:24
+|source={{own}}
+|author=[[User:Olga Ernst|Olga Ernst]]
+|permission=
+|other versions=
+}}
+{{Location|-20.597752|14.374533}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Rock art of Twyfelfontein]]
+[[Category:Petroglyphs of lions]]
+[[Category:Petroglyphs of giraffes| ]]
+[[Category:October 2014 in Namibia]]
+[[Category:Namibia photographs taken on 2014-10-13]]
