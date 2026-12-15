@@ -1,0 +1,38 @@
+<!-- 
+ {{Artwork}} template generated using the [[:Commons:British Library/Mechanical Curator collection/script]] ingestion template.
+-->
+{{Artwork
+|artist            = {{Creator:Q.M.R. Ver Huell}}
+|title             = 
+|description       = 
+|date              = 1829
+|medium            = 
+|dimensions        = 
+|institution       = 
+|location          =
+|references        =
+|object history    =
+|credit line       =
+|inscriptions      =
+|notes             = The '''Tanrake island''' is a populated place in the Pacific Ocean. The location is 7.25°S 177.15°E. The dutch expedition found the Tanake Islands at the morning of June 14th, 1825 at the position 7°9'S 177°28'E (Logbook of the Fregate MARIA REIGERSBERG) and named the main island ''Nederlandsch Eiland''.
+|accession number  = British Library HMNTS	10002.d.10.
+|source            = Image extracted from page 297 of  ''Aanteekeningen gehouden op eene reis om de wereld; met het fregat de Maria Reigersberg in de Korvet de Pollux, in de jaren 1824, 1825, en 1826'', by TROOST, P.. Original held and digitised by the British Library. Copied [https://www.flickr.com/photos/britishlibrary/11007323154 from Flickr].
+
+''Note: The colours, contrast and appearance of these illustrations are unlikely to be true to life. They are derived from scanned images that have been enhanced for machine interpretation and have been altered from their originals.''
+{{Mechanical Curator image
+  |system=003679433|flickr=https://www.flickr.com/photos/britishlibrary/11007323154|sortkey=0297|hasLicense=yes
+}}
+|permission        = {{PD-old-70-1923}}
+|other_versions    = 
+}}
+
+{{DEFAULTSORT:1829 003679433 0297}}
+
+
+[[Category:History of Tuvalu]]
+[[Category:Tuvalu in art]]
+[[Category:Islands in art]]
+[[Category:Nui]]
+[[Category:Aanteekeningen gehouden op eene reis om de wereld; met het fregat de MARIA REIGERSBERG in de Korvet de POLLUX, in de jaren 1824, 1825, en 1826, ect. (1829) by TROOST]]
+[[Category:Tuvalu in the 19th century]]
+[[Category:Q.M.R. Ver Huell]]

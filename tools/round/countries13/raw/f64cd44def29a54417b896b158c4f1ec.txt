@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=* ''Ubuyeye'' : bracelet en perles de danseur Intore
+* Kayondo, Burundi, s.d.
+* Africa Museum, Tervuren, n° EO.0.0.41933
+* Don de l'ULB, 1947}}
+|date=2019-09-05 12:38:55
+|source={{own}}
+|author=[[User:Ji-Elle|Ji-Elle]]
+|permission=
+|other versions={{Image extracted|1=Kirundi pagebanner.jpg}}
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+
+[[Category:Ethnographic collections of the Royal Museum for Central Africa]]
+[[Category:Intore]]
+[[Category:Culture of Burundi]]
+[[Category:Bracelets]]
+[[Category:Beadwork from Africa]]

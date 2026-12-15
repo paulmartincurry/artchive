@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Friedhof der Freitagsmoschee, Malé, Malediven}}
+{{en|1=Cemetry of the Friday Mosque, Malé, Maldives}}
+|date=2018-11-06 13:48:31
+|source={{own}}
+|author=[[User:Zairon|Zairon]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Malé Friday Mosque]]

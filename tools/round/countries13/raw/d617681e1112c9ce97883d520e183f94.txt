@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Freitagsmoschee, Malé, Malediven}}
+{{en|1=Friday Mosque, Malé, Maldives}}
+|date=2018-11-06 13:47:05
+|source={{own}}
+|author=[[User:Zairon|Zairon]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Malé Friday Mosque]]
