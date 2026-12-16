@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           = {{unknown|artist}}
+ |title            =
+ |description      = {{en|Yangere slit drum. Wood, 19th century, Central African Republic (?).}}
+{{fr|Tambour à fente yangéré. Bois, XIXe siècle, République centrafricaine (?).}}
+ |date             = 
+ |medium           =
+ |dimensions       = H. 80 cm (31 ¼ in.), W. 231 cm (7 ft. 7 in.)
+ |gallery          = {{:Museum:Louvre}}
+ |location         = Pavillon des Sessions
+ |references       = 
+ |object history   =
+ |credit line      = Gift of Pierre Savorgnan de Brazza to the Musée d'ethnographie du Trocadéro, 1896; on deposit from the Muséum national d'histoire naturelle/Musée de l'Homme
+ |notes            =
+ |accession number = MH 96.28.72
+ |source           = [[User:Jastrow|Jastrow]] (2006)
+ |permission       = 
+ |other versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-self}}
+[[Category:African art in the Pavillon des Sessions]]
+[[Category:Art of the Central African Republic]]
+[[Category:Native African wood carving]]
+[[Category:African slit drums]]
+[[Category:Musical instruments of the Central African Republic]]
+[[Category:Taken with Nikon D70]]

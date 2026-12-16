@@ -206,7 +206,7 @@ C = [
 CR = [(n, r, re.compile(rx)) for n, r, rx in C]
 # lines that name no place we can pin today
 VAGUE = re.compile(r'^(Europe|Western Europe|Central Europe|Eastern Europe|Northern Europe|Southern Europe|Asia|East Asia|Central Asia|'
-                   r'South Asia|Southeast Asia|Near East|Middle East|Ancient Near East|North Africa|West Africa|Central Africa|East Africa|'
+                   r'South Asia|Southeast Asia|Near East|Middle East|Ancient Near East|North Africa|West Africa|Central Africa\b|East Africa|'
                    r'Southern Africa|Africa|Oceania|Pacific|Melanesia|Polynesia|Micronesia$|Mediterranean|Roman Empire|Byzantine (tradition|world)|'
                    r'Islamic world|Arabia|Space|The Moon|Moon|Mars\b|Antarctica|At sea|International|Worldwide|Lunar|Earth orbit|'
                    r'Outer solar|Saturn orbit|South Georgia|Latin America|Caribbean|Scandinavia|Balkans|Levant|Caucasus|Himalaya|Silk Road|Steppe)')

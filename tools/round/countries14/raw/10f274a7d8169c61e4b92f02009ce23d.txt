@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Madain Salih archaeological site}}
+|date={{Taken on|2021-06-01 18:22:00|location=Saudi Arabia}}
+|source=https://www.flickr.com/photos/prof_richard/51279775912/
+|author=[https://www.flickr.com/people/43714545@N06 Richard Mortel]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Prof. Mortel|sourceurl=https://flickr.com/photos/43714545@N06/51279775912|archive=|reviewdate=2022-02-25 22:09:13|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Qasr al-Farid]]
+[[Category:Photographs by Richard Mortel]]

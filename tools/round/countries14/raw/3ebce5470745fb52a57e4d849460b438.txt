@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Mask of the Mask Temple (N9-56) in Lamanai, Belize
+|Source={{own}}
+|Date=03/07/2007
+|Author=[http://www.marcinek.sk Tibor Marcinek]
+}}
+
+== {{int:license-header}} ==
+{{PD-self}}
+
+[[Category:Mask Temple Lamanai]]

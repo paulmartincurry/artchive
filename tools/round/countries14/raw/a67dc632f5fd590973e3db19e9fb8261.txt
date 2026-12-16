@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    = {{en|1='''''Sólarlag við Tjörnina''''' (''Sunset by [[:en:Tjörnin|Tjörnin]]'')}}
+|Source         = 
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: http://www.umm.is/UMMIS/Listamenn/Myndverk/559
+
+Published (in black and white) in "Selma Jónsdóttir (1967). ''Þórarinn B. Þorláksson: 1867-1967''. Reykjavík, Listasafn Íslands." page 7. This may or may not be its first publication.
+
+|Date           = 1905
+|Author         = [[:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]] (1867-1924)
+|Permission     = 
+|Other_versions = 
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto|1924}}
+{{PD-1996}}
+
+== {{int:license-header}} ==
+<!-- 
+[[Category:Art by Þórarinn B. Þorláksson]] -->
+
+== {{Original upload log}} ==
+
+{{transferred from|en.wikipedia||ftcg}} {{original description page|en.wikipedia|Solarlag_vid_tjornina.jpg}}
+
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 09:39, 12 August 2007 || 3,404 × 2,095 (232,955 bytes) || {{uv|Haukurth|w:en:}} || <nowiki>'''''Sólarlag við Tjörnina''''' (''Sunset by [[Tjörnin]]'') by [[Þórarinn B. Þorláksson]] (1867-1924). Made in 1905.
+
+==Source and copyright==
+
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obta</nowiki>
+|}
+[[Category:Þórarinn B. Þorláksson]]

@@ -1,0 +1,16 @@
+Record (https://commons.wikimedia.org/wiki/File:Huckerby_1921_Plate_V_(Mt_Rich).png):
+Commons file: Huckerby 1921 Plate V (Mt Rich).png
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Photograph of the main boulder at Mt. Rich Petroglyphs in Grenada, W.I.}}
+|date={{taken in|1921|location=Grenada}}
+|source=Huckerby, Thomas (1921), ''Petroglyphs of Grenada and a recently discovered petroglyph in St. Vincent'', Indian Notes and Monographs v.1(3), Heye Foundation, Museum of the American Indian, New York.
+|author=Thomas Huckerby
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Mt. Rich Petroglyphs]]

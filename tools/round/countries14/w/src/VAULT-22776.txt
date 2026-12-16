@@ -1,0 +1,82 @@
+Record (https://commons.wikimedia.org/wiki/File:Siapo_mamanu_(tapa_cloth)_-_Google_Art_Project.jpg):
+Commons file: Siapo mamanu (tapa cloth) - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Google Art Project
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_gender = Unknown
+|artist_id = 725044
+|artist_last_name = Unknown
+|absolute_url = /collection/te-papa/artwork/siapo-mamanu-tapa-cloth-unknown/371020/
+|alternate_object_id = 162815
+|artist_display_name = {{unknown|author}}
+|collection_detail_url = /collection/te-papa/
+|collection_display_name = Te Papa
+|collection_id = 340007
+|collection_website = http://www.tepapa.govt.nz/
+|created = 11/20/2011 8:59:55 PM
+|detail_url = /collection/te-papa/artwork/siapo-mamanu-tapa-cloth-unknown/371020/
+|earliest_date = 1800
+|earliest_date_display = 1890s
+|facet_medium = bark cloth
+bark cloth; pigment; tapa
+coverings
+|height = 1370
+|id = 371020
+|in_streetview = False
+|latest_date = 1900
+|latest_date_display = 1890s
+|modified = 3/24/2012 12:28:16 AM
+|museum_internal_id = FE000825
+|object_link = https://collections.tepapa.govt.nz/object/162815
+|object_link_rights = http://www.tepapa.govt.nz/Pages/Termsandconditions.aspx
+|object_link_source = Te Papa
+|object_rights = Gift of Mr Alexander Turnbull, 1913
+|object_work_type = coverings
+|pivot_earliest_decade = 1800
+|pivot_latest_decade = 1910
+|place_classification = 81010/nation
+|place_name = Samoa
+|place_type = creation
+|pretty_dimensions = w1275 x h1370 mm
+|pretty_display_date = 1890s
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.22781774580336
+|record_type = Object
+|slug = siapo-mamanu-tapa-cloth-unknown
+|title = Siapo mamanu (tapa cloth)
+|title_firstletter = s
+|width = 1275
+|Material_terms = bark cloth; pigment; tapa
+|Medium = bark cloth
+|Object_classification = coverings
+|special:url_id = jAHb3apLE1qMIw
+}}
+
+=={{int:license-header}}==
+{{PD-Art-two|Anonymous-EU|PD-1923}}
+
+[[Category:Google Art Project works by unknown artist]]
+[[Category:Google Art Project files requiring license verification]]
+[[Category:Art of Samoa]]
+
+From https://en.wikipedia.org/wiki/Tapa_cloth (fetched 16 Dec 2026):
+www.wikidata.org/wiki/Q124332398 |title=Flora: Celebrating our Botanical World |last2=Regnault |first2=Claire |last3=Rice |first3=Rebecca |last4=Awa |first4=Isaac Te |last5=Yates |first5=Rachel A. |date=2023-11-01 |publisher=Te Papa Press |isbn=978-1-9911509-1-2 |pages=101 |language=English}}</ref> In Samoa, it is called ''siapo'', and in Niue it is ''hiapo''. In Hawaii, it is known as ''[[kapa]]''. In [[Rotuma]], a Polynesian island part of [[Fiji]], it is called ''{{okina}}uha'' and in other Fijian islands it is called ''masi''.<ref>{{Cite book |url=https://www.wikidata.org/wiki/Q124332334 |title=Crafting Aotearoa: A Cultu

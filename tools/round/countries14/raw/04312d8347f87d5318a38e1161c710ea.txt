@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 12}}
+|date=2014-10-08 13:54:27
+|source={{own}}
+|author=[[User:Pnunn3|Patrick Nunn]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Federated States of Micronesia]]
+[[Category:Pohnpei]]
+[[Category:Nan Madol]]

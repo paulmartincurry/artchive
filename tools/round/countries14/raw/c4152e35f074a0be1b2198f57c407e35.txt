@@ -1,0 +1,52 @@
+== {{int:filedesc}} ==
+<table cellpadding="4" class="toccolours vevent" style="width:100%;direction:{{#dir:{{int:lang}}}}">
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:center;font-size:1.6em;font-weight:bold">
+''{{c|Sakalava people}}, door with a carved crocodile, nineteenth century
+</td></tr>
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:left">
+</td></tr>
+</table>
+{{VI|''[[:Category:Sakalava people|Sakalava people]], door with a carved crocodile, nineteenth century|18:29, 26 December 2014 (UTC)|
+subpage=Aristide Maria MHNT ETH AC 1176 Porte sculptée.jpg}}
+{{Information
+|Description= 
+{{en|1= Door with a carved crocodile. It was exhibited at the World Exhibition in Paris in 1900.
+:: '''Population''' : [[:en: Sakalava people|Sakalava people]] ( Madagascar)
+:: '''Collector and collection''': Aristide Maria
+:: '''Date of collection''': the nineteenth century (4th Quarter)
+:: '''Collection Method''': Military Shipping
+:: ''' Materials''': Wood
+:: ''' Size ''': 109x44x14  cm}}
+{{fr|1= Porte, avec un crocodile sculpté. Elle a été exposée à l’exposition universelle de Paris en 1900. 
+:: '''Population''' : [[:fr:Sakalava|Sakalava]] ( Madagascar)
+:: '''Collecteur et collection''' : Aristide Maria 
+:: '''Date de collecte''' : XIX ème siècle (4 ème Quart)
+:: '''Méthode de collecte''' : Expédition militaire avec Joseph Gallièni
+:: '''Matériaux''' : Bois
+:: '''Taille''': 109x44x14 cm}}
+{{:museum:Muséum de Toulouse}} {{Invno MHNT|ETH|AC 1176}}
+|Source={{own}}
+|Author=[[User:Archaeodontosaurus|Didier Descouens]]
+|Date=2014-11-19
+|Permission={{self|cc-by-sa-4.0}}
+|other_versions=
+}}
+{{location dec|43.59389716831656 |1.4492297172546387}}
+{{Supported_by_Projet_Phoebus}}
+
+[[Category:Images by Archaeodontosaurus Ethnology]]
+[[Category:Objects with black background]]
+[[Category:Aristide Maria’s collection]]
+[[Category:Art of Madagascar]]
+[[Category:Wooden statues]]
+[[Category:Sakalava people]]
+[[Category:Collection of ethnology of the Muséum de Toulouse, Africa]]
+[[Category:Sculptures in Madagascar]]
+[[Category:Pavillon de Madagascar de l'Exposition Universelle (1900)]]
+[[Category:Muséum de Toulouse 150 ans]]
+[[Category:Supported by Wikimedia France]]
+
+[[Category:Valued Images by Archaeodontosaurus]]
+[[Category:Valued images supported by Wikimedia France]]
+[[Category:Valued images of Muséum de Toulouse]]
+[[Category:Valued images of ethnology]]

@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Jabreen Castle (Oman)
+|Source=[https://www.flickr.com/photos/kewl/5315112323/ Tower]
+|Date=2010-12-17 05:47
+|Author=[https://www.flickr.com/photos/58411470@N00 Tristan] from Luxembourg, Luxembourg
+|Permission=
+|other_versions=
+}}
+{{Location dec|22.915119|57.248872|source:Flickr}}
+
+== {{int:license-header}} ==
+{{cc-by-2.0}}
+{{User:FlickreviewR/reviewed-pass|kewl|https://www.flickr.com/photos/58411470@N00/5315112323|20:15, 27 February 2011 (UTC)|cc-by-2.0|}}
+
+[[Category:Jabrin Castle]]
+[[Category:Files from Tristan Schmurr Flickr stream]]
+[[Category:Taken with Nikon D7000]]

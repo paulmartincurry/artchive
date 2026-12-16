@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Pétroglyphe à Maderas - Île d'Ometepe - Nicaragua.}}
+{{en|1=Petroglyph in Maderas - Ometepe Island - Nicaragua.}}
+|date=2015-01-24 07:50:35
+|source={{own}}
+|author=[[User:BluesyPete|BluesyPete]]
+|permission=
+|other versions=
+}}
+{{Location|11.483174|-85.536606}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Ometepe (archaeological site)]]
+[[Category:Petroglyphs in Nicaragua]]

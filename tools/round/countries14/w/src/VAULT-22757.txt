@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:GKS_1005_fol.,_0005v_-_15_(cropped).jpg):
+Commons file: GKS 1005 fol., 0005v - 15 (cropped).jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 5v of Flateyjarbók (GKS 1005), including the end of ''Eiríks saga víðförla'' and the start of ''Ólafs Saga Tryggvasonar''}}
+|date={{other date|between|1387|1394}}
+|source=https://handrit.is/manuscript/view/is/GKS02-1005/13#page/4v/mode/2up
+|author=Jón Þórðarson and Magnús Þórhallsson
+|permission=
+|other versions={{Extracted from|1=GKS 1005 fol., 0005v - 15.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Old Norse manuscripts]]
+[[Category:Manuscripts from Iceland]]
+[[Category:Flateyjarbók]]
+
+From https://en.wikipedia.org/wiki/Flateyjarb%C3%B3k (fetched 16 Dec 2026):
+ateyjarbók: Iceland and the Norwegian Dynastic Crisis of 1389|last=Ashman Rowe|first=Elizabeth|publisher=The University Press of Southern Denmark|year=2005|isbn=87-7838-927-5|series=The Viking Collection: Studies in Northern civilization|volume=15|location=Gylling|pages=11}}</ref> == Description == ''Flateyjarbók'' is the largest medieval Icelandic manuscript, comprising 225 written and illustrated vellum leaves. It contains mostly sagas of the Norse kings as found in the ''[[Heimskringla]]'', specifically the sagas about [[Olaf Tryggvason]], [[Olaf II of Norway|St. Olaf]], [[Sverre I of Norway|Sverre]], [[Hákon the Old]], [[Magnus the Good]], and [[Harald Hardrada]]. But they appear here expanded with add
+
+From https://en.wikipedia.org/wiki/Flateyjarb%C3%B3k (fetched 16 Dec 2026):
+ented the king with a second medieval manuscript, the ''[[Codex Regius]]'' (''Konungsbók eddukvæða''). It and ''Flateyjarbók'' survived the [[Copenhagen Fire of 1728]] and the [[Second Battle of Copenhagen]] in 1807 and were eventually repatriated to Iceland in 1971 as Icelandic national treasures. They are preserved and studied by the [[Árni Magnússon Institute for Icelandic Studies]]. == Contents == ''Flateyjarbók'' consists of the following texts: {{col-begin}} {{col-break}} * [[Geisli]] – a religious poem on St. [[Olaf II of Norway]] * [[Ólafs ríma Haraldssonar]] – a poem on St. [[Olaf II of Norway|Olaf]] in the [[rímur]] style, the earliest such poetry * [[Hyndluljóð]] * A s

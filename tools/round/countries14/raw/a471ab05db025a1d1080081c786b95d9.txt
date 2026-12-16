@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description	= {{en|Rock paintings in Tsodilo Hills, Botswana}}
+|Source		= originally posted to '''[[Flickr|Flickr]]''' as [https://www.flickr.com/photos/8942661@N02/2814041040 Tsodilo Hills, Botswana]
+|Date		= 2007-04-24 10:54:58
+|Author		= [https://www.flickr.com/photos/8942661@N02 Joachim Huber] 
+|Permission	= 
+|other_versions	=
+}}
+
+== {{int:license-header}} ==
+{{User:Flickr upload bot/upload|date=01:35, 6 September 2008 (UTC)|reviewer=Martin H.}}
+{{cc-by-sa-2.0}}
+
+[[Category:Tsodilo]]
+[[Category:Rock paintings in Botswana]]
+[[Category:Taken with Nikon D50]]

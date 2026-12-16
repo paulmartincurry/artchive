@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Man's_dance_mat_from_Fanning_Island,_Kiribati,_Honolulu_Museum_of_Art_accession_2013.JPG):
+Commons file: Man's dance mat from Fanning Island, Kiribati, Honolulu Museum of Art accession 2013.JPG
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=''Kabae'' (man's dance mat) from Fanning Island, Kiribati, early 20th century, pandanus (Pandanus tectorius), plaiting, Honolulu Museum of Art accession 2013}}
+|Source         ={{own}}
+|Author         =[[User:Hiart|Hiart]]
+|Date           ={{taken in|2015}}
+|Permission     =
+|other_versions =
+}}
+
+[[Category:Textiles of Oceania in the Honolulu Museum of Art]]
+[[Category:Plaited mats]]
+[[Category:Traditional clothing of Kiribati]]
+[[Category:Art of Kiribati]]
+
+== {{int:license-header}} ==
+{{self|Cc-zero}}

@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The 'Two Rhino' painting at Tsodilo.}}
+|date=2012-09-30 10:15:42
+|source={{own}}
+|author=[[User:Olsver|Oliver Vass]]
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Tsodilo]]
+[[Category:Rock paintings in Botswana]]
+[[Category:2 animals in art]]

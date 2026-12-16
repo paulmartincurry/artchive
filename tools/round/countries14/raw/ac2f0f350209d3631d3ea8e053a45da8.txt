@@ -1,0 +1,35 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator:Þórarinn B. Þorláksson}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1=''Sumarkvöld við Reykjavík'' (''Summer Evening in Reykjavík'') by [[:w:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]]. Made in 1904.}}
+ |date               = 1904
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = [http://www.umm.is/UMMIS/Listamenn/Myndverk/558 UMM.IS > Listamenn > Myndverk]
+ |permission         = Photographs which are not artworks have a copyright protection of 50 years from creation in Iceland. Thus it is not clear that this image is in the public domain in Iceland.
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1924}}
+
+[[Category:Þórarinn B. Þorláksson]]
+[[Category:Reykjavík in art]]
+[[Category:Paintings of summer evening]]
+[[Category:1904 in Reykjavík]]
+[[Category:1904 landscape paintings]]

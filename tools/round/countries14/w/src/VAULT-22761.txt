@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:Solarlag_vid_tjornina.jpg):
+Commons file: Solarlag vid tjornina.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description    = {{en|1='''''Sólarlag við Tjörnina''''' (''Sunset by [[:en:Tjörnin|Tjörnin]]'')}}
+|Source         = 
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: http://www.umm.is/UMMIS/Listamenn/Myndverk/559
+
+Published (in black and white) in "Selma Jónsdóttir (1967). ''Þórarinn B. Þorláksson: 1867-1967''. Reykjavík, Listasafn Íslands." page 7. This may or may not be its first publication.
+
+|Date           = 1905
+|Author         = [[:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]] (1867-1924)
+|Permission     = 
+|Other_versions = 
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto|1924}}
+{{PD-1996}}
+
+== {{int:license-header}} ==
+<!-- 
+[[Category:Art by Þórarinn B. Þorláksson]] -->
+
+== {{Original upload log}} ==
+
+{{transferred from|en.wikipedia||ftcg}} {{original description page|en.wikipedia|Solarlag_vid_tjornina.jpg}}
+
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 09:39, 12 August 2007 || 3,404 × 2,095 (232,955 bytes) || {{uv|Haukurth|w:en:}} || <nowiki>'''''Sólarlag við Tjörnina''''' (''Sunset by [[Tjörnin]]'') by [[Þórarinn B. Þorláksson]] (1867-1924). Made in 1905.
+
+==Source and copyright==
+
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obta</nowiki>
+|}
+[[Category:Þórarinn B. Þorláksson]]
+
+From https://en.wikipedia.org/wiki/Tj%C3%B6rnin (fetched 16 Dec 2026):
+{{Short description|Lake in Reykjavík, Iceland}} {{For|the island in Sweden|Tjörn}} {{Infobox body of water | name = Tjörnin | image = Tjörnin, Reykjavik.jpg | caption = Tjörnin as seen from Skothúsvegur (a bridge) | image_bathymetry = | caption_bathymetry = | location = [[Reykjavík]] | coordinates = {{coord|64|08|40|N|21|56|33|W|region:IS_type

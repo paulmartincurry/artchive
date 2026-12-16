@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Information
+|description   ={{en|1=A gouache paintings by Johann Ludwig Bleuler from the Rhine voyage series showing Vaduz and its castle hanging in the Schatzkammer of the Liechtensteiner Landesmuseum in Vaduz
+}}
+|date          ={{other date|after|1829}}
+|source        =picture taken at Museum
+|author        ={{Creator:Johann Ludwig Bleuler}}
+| other versions = [[File:CH-NB - Vaduz, Schloss und Ortschaft, von Norden - Collection Gugelmann - GS-GUGE-BLEULER-2b-26.tif|300px]]
+}}
+{{WikiAlpenforum}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Gouache paintings by Johann Ludwig Bleuler]]
+[[Category:Liechtenstein Treasure Chamber]]
+[[Category:1835 in Europe]]
+[[Category:History of Vaduz]]
+[[Category:Vaduz Castle]]
+[[Category:Alpine Rhine in art]]
+[[Category:Rhine in Liechtenstein]]
+[[Category:Barns in art]]
+[[Category:WikiAlpenforum 300 Jahre Liechtenstein]]
+[[Category:Files by User:Albinfo]]
+[[Category:Paintings of Liechtenstein]]

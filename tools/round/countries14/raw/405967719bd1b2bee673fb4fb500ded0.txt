@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Friese, El Castillo, Xunantunich
+| Source      = [https://www.flickr.com/photos/15558406@N03/7981048802/ Friese, El Castillo, Xunantunich]
+| Date        = 2012-03-22 12:19
+| Author      = [https://www.flickr.com/people/15558406@N03 cjuneau]
+| Permission  = 
+| other_versions={{Extracted from|1=Friese, El Castillo, Xunantunich (7981048802).jpg}}
+}}
+{{Location dec|17.089136|-89.141263|source:Flickr}}
+
+== {{int:license-header}} ==
+{{cc-by-2.0}}
+
+[[Category:El Castillo, Xunantunich]]

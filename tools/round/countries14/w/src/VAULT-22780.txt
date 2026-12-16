@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Poteau_fun%C3%A9raire_Bongo-Mus%C3%A9e_du_quai_Branly_(1).jpg):
+Commons file: Poteau funéraire Bongo-Musée du quai Branly (1).jpg
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Bongo : poteau funéraire. Soudan. 18e s. Bois, coquillages. Musée du quai Branly}}
+|date=2012-11-30 16:39:52
+|source={{own}}
+|author=[[User:Ji-Elle|Ji-Elle]]
+|permission=
+|other_versions=[[:File:Poteau funéraire Bongo-Musée du quai Branly (2).jpg]]
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Bongo art in the Musée du quai Branly]]
+[[Category:Funerary art]]
+[[Category:Art of South Sudan]]
+[[Category:East African art in the Musée du quai Branly]]
+[[Category:Posts in the Musée du quai Branly]]
+[[Category:Taken with Panasonic Lumix DMC-FZ28]]
+
+From https://en.wikipedia.org/wiki/Bongo_people_%28South_Sudan%29 (fetched 16 Dec 2026):
+{{Short description|Ethnic group in South Sudan}} {{distinguish|Bongo people (Gabon)}} The '''Bongo''' are a [[Central Sudanic languages|Central Sudanic]] speaking ethnic group, living at the eastern side of the [[White Nile|Albert Nile River]] in northwestern Uganda and in neighbouring [[South Sudan]] in small, scattered settlements south and e
