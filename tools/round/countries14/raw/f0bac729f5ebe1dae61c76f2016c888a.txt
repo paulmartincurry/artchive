@@ -1,0 +1,42 @@
+== {{int:filedesc}} ==
+<table cellpadding="4" class="toccolours vevent" style="width:100%;direction:{{#dir:{{int:lang}}}}">
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:center;font-size:1.6em;font-weight:bold">
+{{c|Art of Vanuatu|Pacific canoe prow}} - Vao Island in Vanuatu
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:left">
+{{VI|[[:Category:Art of Vanuatu|Pacific canoe prow]] - Vao Island in Vanuatu|18:30, 6 March 2015 (UTC)|
+subpage=Vanuatu MHNT ETH AC NG 29 pirogue.jpg}}
+{{Information
+|Description= 
+{{en|1= Pacific canoe prow. This bow is a frigate bird. It is secured with ligatures to the front of the canoe. It has a protective function. Its acquisition is inserted into a secondary ritual "maki" (grades hierarchy).
+:: '''Population''' : Vao Island (Malekula) in Vanuatu.
+:: '''Size''' : 80 x 13 x 16 cm 
+:: Multiple views of the same object.}}
+{{fr|1=  Proue de pirogue océanienne. Cette proue représente un oiseau frégate. Elle est fixée à l'aide de ligatures à l'avant de la pirogue. Elle a une fonction de protection. Son acquisition est insérée dans un rituel secondaire de "maki" (hiérarchie des grades).
+:: '''Population''' : île de Vao (Malekula) au Vanuatu.
+:: '''Taille''':80 x 13 x 16 cm
+::Plusieurs vues du même objet. }}
+{{:museum:Muséum de Toulouse}} {{Invno MHNT|ETH|AC NG 29}}
+|Source={{own}}
+|Author=[[User:Archaeodontosaurus|Didier Descouens]]
+|Date=2014-12-03
+|Permission={{self|cc-by-sa-4.0}}
+|other_versions=
+}}
+{{location dec|43.59389716831656 |1.4492297172546387}}
+{{Supported_by_Projet_Phoebus}}
+</td></tr>
+</table>
+
+[[Category:Collection of ethnology of the Muséum de Toulouse, Oceania]]
+[[Category:Images by Archaeodontosaurus Ethnology]]
+[[Category:Objects with black background]]
+[[Category:Art of Vanuatu]]
+[[Category:Muséum de Toulouse 150 ans]]
+[[Category:Supported by Wikimedia France]]
+[[Category:Canoe prows in museums]]
+
+[[Category:Valued Images by Archaeodontosaurus]]
+[[Category:Valued images of ethnology]]
+[[Category:Valued images supported by Wikimedia France]]
+[[Category:Valued images of Muséum de Toulouse]]
+[[Category:Taken with Nikon D800E]]

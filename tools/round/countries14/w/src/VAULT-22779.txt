@@ -1,0 +1,27 @@
+Record (https://commons.wikimedia.org/wiki/File:Couteau_Makaraka_(Soudan).jpg):
+Commons file: Couteau Makaraka (Soudan).jpg
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=* Couteau
+* Population Adio ou Makaraka
+* Soudan
+* Fin du 19e siècle
+* Fer, bois
+* Collection privée
+* Objet présenté lors de l'exposition ''Frapper le fer. L'art des forgerons africains'' au musée du quai Branly Jacques Chirac.}}
+|date=2020-02-13 14:39:05
+|source={{own}}
+|author=[[User:Ji-Elle|Ji-Elle]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Knives of Africa]]
+[[Category:Art of South Sudan]]
+[[Category:Makaraka]]
+
+From https://en.wikipedia.org/wiki/Adio_people (fetched 16 Dec 2026):
+{{Short description|Ethnic group indigenous to Central Africa}} {{infobox ethnic group | group = Adio | image = Richard Buchta - Portrait of a Zande (Makaraka) warrior.jpg | image_caption = Portrait of a Zande (Makaraka) warrior, {{circa|1877}} | total = | popplace = [[South Sudan]] | languages = [[Kakwa language|Kakwa]], [[Mundu language|Mundu]] | religions = {{hlist|[[Christianity]]|[[traditional African religions]]}} | related_groups = [[Azande people|Azande]], [[Kakwa people|Kakwa]], [[Mundu people|Mundu]] }} The '''Adio''' (also called '''Iddio''' or '''Makaraka''') are a

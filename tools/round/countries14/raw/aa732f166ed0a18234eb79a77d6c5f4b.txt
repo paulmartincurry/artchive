@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 5v of Flateyjarbók (GKS 1005), including the end of ''Eiríks saga víðförla'' and the start of ''Ólafs Saga Tryggvasonar''}}
+|date={{other date|between|1387|1394}}
+|source=https://handrit.is/manuscript/view/is/GKS02-1005/13#page/4v/mode/2up
+|author=Jón Þórðarson and Magnús Þórhallsson
+|permission=
+|other versions={{Extracted from|1=GKS 1005 fol., 0005v - 15.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Old Norse manuscripts]]
+[[Category:Manuscripts from Iceland]]
+[[Category:Flateyjarbók]]

@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Two_Rhino.jpg):
+Commons file: Two Rhino.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The 'Two Rhino' painting at Tsodilo.}}
+|date=2012-09-30 10:15:42
+|source={{own}}
+|author=[[User:Olsver|Oliver Vass]]
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Tsodilo]]
+[[Category:Rock paintings in Botswana]]
+[[Category:2 animals in art]]
+
+From https://en.wikipedia.org/wiki/Tsodilo (fetched 16 Dec 2026):
+{{Short description|UNESCO World Heritage Site in Botswana}} {{Use dmy dates|date=April 2022}} {{Infobox historic site | name = Tsodilo | image = Tsodilo rock paintings 1.jpg | image_caption = Rock art at Tsodilo | pushpin_map = Botswana#Africa | coordinates = {{coord|18|45|0|S|21|44|0|E|region:BW_type:landmark_source:dewiki|display=inline,title}} | locati

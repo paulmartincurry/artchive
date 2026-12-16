@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=The main painting of the Grand and General Council room in the Palazzo Publico of San Marino, depicting Saint Marinus transcending to heaven surounded by the people of San Marino.}}
+|date=2020-10-16
+|source={{own}}
+|author=[[User:SirFlemeingtonz|SirFlemeingtonz]]
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Paintings of Saint Marinus]]
+[[Category:Paintings in San Marino]]
+[[Category:Interior of the Palazzo pubblico (San Marino)]]
+[[Category:Emilio Retrosi]]

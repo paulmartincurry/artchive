@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{de|1=Felsbildzeichnungen im Ennedi, Abri de Terkei}}
+|date=2013-01-16
+|source={{own}}
+|author=[[User:Sven.oehm|Sven.oehm]]
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Rock art of the Ennedi Plateau]]
+[[Category:Horse Period]]

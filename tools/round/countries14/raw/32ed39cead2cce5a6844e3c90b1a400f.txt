@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Animal rock art at Tsodilo}}
+|date=2012-09-30 10:28:54
+|source={{own}}
+|author=[[User:Olsver|Oliver Vass]]
+|permission=
+|other_versions={{Image extracted|1=Tsodilo banner.jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Tsodilo]]
+[[Category:Rock paintings in Botswana]]

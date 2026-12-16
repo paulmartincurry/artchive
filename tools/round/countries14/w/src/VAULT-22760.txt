@@ -1,0 +1,55 @@
+Record (https://commons.wikimedia.org/wiki/File:Hekla_ur_Laugardal.jpg):
+Commons file: Hekla ur Laugardal.jpg
+{{Artwork
+ |artist             = {{original uploader|Haukurth|wikipedia|en}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1='''''Hekla úr Laugardal''''' (''[[:en:Hekla|Hekla]] from [[:en:Laugardalur|Laugardalur]]'') by [[:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]] (1867-1924). Made in 1922.
+
+==Source and copyright==
+
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: http://www.umm.is/UMMIS/Listamenn/Myndverk/561
+
+Published (in black and white) in "Björn Th. Björnsson (1964). ''Íslenzk myndlist''. Reykjavík, Helgafell." vol. I, page 91. This may or may not be the first publication.
+
+Note that even photographs which are not artworks have a copyright protection of 50 years from creation in Iceland. Thus it is not clear that this image is in the public domain in Iceland.}}
+ |date               = {{original upload date|2007-08-12}}
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = {{transferred from|en.wikipedia|Off2riorob|CommonsHelper}}
+ |permission         = PD-ART; PD-Art; PD-OLD-70.
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-70}}
+<!-- Templates "Template:Pd-old-70", "Template:Possibly non-free in US" were used in the original description page as well , but do not appear to exist on commons. -->
+
+== {{original upload log}} ==
+{{original description page|en.wikipedia|Hekla_ur_Laugardal.jpg}}
+* 2007-08-12 09:48 [[:en:User:Haukurth|Haukurth]] 3419×2524× (1179167 bytes) ''<nowiki>'''''Hekla úr Laugardal''''' (''[[Hekla]] from [[Laugardalur]]'') by [[Þórarinn B. Þorláksson]] (1867-1924). Made in 1922. ==Source and copyright== Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they o</nowiki>''
+
+[[Category:Hekla in art]]
+[[Category:Þórarinn B. Þorláksson]]
+[[Category:Laugardalur (park)]]
+[[Category:Volcanoes in Iceland in the 20th century]]
+[[Category:Hekla in 1922]]
+
+From https://en.wikipedia.org/wiki/Hekla (fetched 16 Dec 2026):
+{{Short description|Stratovolcano in South of Iceland}} {{for multi|the barque purchased in 1902 for use by the Scottish National Antarctic Expedition|Hekla (barque)|the skyscraper in France|Tour Hekla}} {{Use dmy dates|date=October 2020}} {{Infobox mountain | name = Hekla | image = 2006-05-21-153901 Iceland Stórinúpur.jpg | image_caption = Hekla and 
+
+From https://en.wikipedia.org/wiki/%C3%9E%C3%B3rarinn_B._%C3%9Eorl%C3%A1ksson (fetched 16 Dec 2026):
+ a clergyman father, who died when Þórarinn was just five years old. Originally trained and working as a [[bookbinding|bookbinder]], Þórarinn studied painting under a [[Copenhagen]]-trained Icelandic woman, [[Thóra Thoroddsen]]. In 1900 he was awarded a grant by the [[Althing|Icelandic Parliament]] to study art in Denmark, and he trained there from 1895 to 1899. Returning to Iceland, he held an exhibition of his works at a place perplexingly called Glasgow, in [[Reykjavík]], in the summer of 1900—the first exhibition of Icelandic painting in Iceland. Þórarinn's principal interest was [[landscape art|landscape painting]], and a dominant subject in thi

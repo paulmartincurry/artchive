@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Deity,_whale_tooth,_Ha'apai_island_group,_Tonga,_Bishop_Museum,_1986.278.001.JPG):
+Commons file: Deity, whale tooth, Ha'apai island group, Tonga, Bishop Museum, 1986.278.001.JPG
+== {{int:filedesc}} ==
+{{Information
+|Description=Deity, whale tooth, Ha'apai island group, Tonga, Bishop Museum, accession 1986.278.001
+|Source={{own}}
+|Date={{taken in|2013}}
+|Author= [[User:Hiart|Hiart]]
+|Permission=
+|other_versions=
+}}
+
+[[Category:Oceanic art in the Bernice Pauahi Bishop Museum|Tonga]]
+[[Category:Whale teeth]]
+[[Category:Art of Tonga]]
+[[Category:Haʻapai Islands]]
+
+== {{int:license-header}} ==
+{{self|Cc-zero}}

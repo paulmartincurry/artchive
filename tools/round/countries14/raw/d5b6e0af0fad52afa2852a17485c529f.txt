@@ -1,0 +1,31 @@
+{{Art Photo
+ |artist               = {{unknown|artist}}
+ |title                 = 
+ |object type      = 
+ |description      = 
+{{en|Funerary post (''aloalo'') of the Mahafaly people. From Madagascar.}}
+{{fr|1=Pilier funéraire (''aloalo'') de style mahafaly, Madagascar.}}
+ |date                = {{Complex date|date1=20|precision1=century|adj1=early}}
+ |dimensions     = {{Size|cm|height=186|width=20|depth=16.5}} {{Weight|kg|10.901}}
+ |medium          = {{Technique|wood}}
+ |gallery            = {{Institution:Musée du quai Branly}}
+ |location          = 
+ |references      = [https://www.quaibranly.fr/en/explore-collections/base/Work/action/show/notice/433022-poteau-funeraire/page/1/ Musée du quai Branly]
+ |object history = 
+ |exhibition history = “L'Afrique des routes”, Musée du quai Branly, {{Complex date|conj=between|date1=2017-01-31|date2=2017-11-12}}
+ |credit line      = {{ProvenanceEvent|type=transfer|oldowner=Musée de l'Homme|newowner=Musée du quai Branly}}
+ |notes             =
+ |accession number = 71.1965.16.22
+ |source           = {{own}}
+ |photo date       = 2017-11-11
+ |photographer     = [[user:Jastrow|Marie-Lan Nguyen]]{{Credit line |Author = © Marie-Lan Nguyen | Other = Wikimedia Commons |License = [https://creativecommons.org/licenses/by/4.0/ CC-BY 4.0]|Style=wiki}} 
+ |artwork license  = {{PD-old-100-1923}}
+ |photo license    = {{self|Cc-by-4.0}}
+ |other versions   = 
+}}
+
+[[Category:Culture of the Mahafaly people]]
+[[Category:East African art in the Musée du quai Branly]]
+[[Category:L'Afrique des routes]]
+[[Category:Wood carving of Madagascar]]
+[[Category:Aloalo]]

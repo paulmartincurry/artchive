@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Petroglyphs, Ometepe island, Nicaragua}}
+{{fr|1=Pétroglyphes, île d'Ometepe, Nicaragua}}
+|Source={{own}}
+|Author=[[User:ClaudeH|Claude Humbert]]
+|Date=2009-04
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|GFDL|cc-by-3.0}}
+
+[[Category:Petroglyphs in Nicaragua]]
+[[Category:Ometepe (archaeological site)]]
+[[Category:Taken with Canon PowerShot A640]]

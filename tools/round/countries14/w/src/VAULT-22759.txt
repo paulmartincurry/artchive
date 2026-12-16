@@ -1,0 +1,49 @@
+Record (https://commons.wikimedia.org/wiki/File:Foss_thorarinn.jpg):
+Commons file: Foss thorarinn.jpg
+{{Artwork
+ |artist             = {{original uploader|Haukurth|wikipedia|en}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1='''''Foss''''' (''Waterfall'') by [[:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]] (1867-1924). Made in 1909.
+
+==Source and copyright==
+
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: http://www.umm.is/UMMIS/Listamenn/Myndverk/560
+
+Note that even photographs which are not artworks have a copyright protection of 50 years from creation in Iceland. Thus it is not clear that this image is in the public domain in Iceland.}}
+ |date               = {{original upload date|2007-08-12}}
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = {{transferred from|en.wikipedia|Off2riorob|CommonsHelper}}
+ |permission         = PD-ART; PD-Art; PD-OLD-70.
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-70}}
+<!-- Templates "Template:Pd-old-70", "Template:Possibly non-free in US" were used in the original description page as well , but do not appear to exist on commons. -->
+
+== {{original upload log}} ==
+{{original description page|en.wikipedia|Foss_thorarinn.jpg}}
+* 2007-08-12 09:34 [[:en:User:Haukurth|Haukurth]] 3403×2115× (375206 bytes) ''<nowiki>'''''Foss''''' (''Waterfall'') by [[Þórarinn B. Þorláksson]] (1867-1924). Made in 1909. ==Source and copyright== Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: ht</nowiki>''
+
+[[Category:Þórarinn B. Þorláksson]]
+[[Category:20th-century paintings of waterfalls]]
+[[Category:1909 paintings]]
+[[Category:1909 in Iceland]]
+
+From https://en.wikipedia.org/wiki/%C3%9E%C3%B3rarinn_B._%C3%9Eorl%C3%A1ksson (fetched 16 Dec 2026):
+lir]]'']] '''Þórarinn Benedikt Þorláksson''' (February 14, 1867 – July 10, 1924)<ref name="kid">Kunst Index Danmark: [http://www.kulturarv.dk/kid/VisKunstner.do?kunstnerId=10882 Thorarinn B. Thorlaksson]. URL last accessed August 13, 2007.</ref> was one of [[Iceland]]'s first contemporary painters, the first Icelander to exhibit paintings in Iceland, and recipient of the first public grant that country made to a painter. == Early life and career == Þórarinn was born in 1867, the 13th of 14 children of a clergyman father, who died when Þórarinn was just five years old. Originally trained and working as a [[bookbinding|bookbinder]], Þórarinn stu

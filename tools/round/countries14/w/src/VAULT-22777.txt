@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:MAAP_couteau_de_jet_centrafricain.jpg):
+Commons file: MAAP couteau de jet centrafricain.jpg
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             =
+ |author             =[[User:Jebulon|Jebulon]] for photograph
+ |title              ={{fr|1=Couteau de jet rituel centrafricain}}
+{{en|1=ritual throwing blade from Centre African Republic}}{{ig|1=Mma a na-atụba maka emume sitere na Central African Republic}}{{Wiki Loves Africa 2026 country|CF}}
+ |object type        ={{fr|1=couteau de jet rituel, utilisé comme monnaie d'échange}}{{en|1=ritual throwing blade, used as trade currency}}
+ |description        =
+ |depicted people    =
+ |depicted place     =
+ |date               =end of 19th century, beginning XXth
+ |medium             ={{fr|1=fer et fibre végétale}}{{en|1=Iron and fibers}}
+ |dimensions         =
+ |institution        ={{Institution:Musée d'art et d'archéologie du Périgord}}
+ |department         =
+ |accession number   =A4375
+ |place of creation  =Centre African Republic
+ |place of discovery =
+ |object history     =ethnie Banda
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |source             ={{own}}
+ |permission         =
+ |other_versions     =
+ |wikidata           =
+}}
+{{retouched|artificial background}}
+
+{{Wiki Loves Africa 2026}}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:Images from Wiki Loves Africa 2026 in the Central African Republic]]
+[[Category:African throwing blades]]
+[[Category:Musée d'art et d'archéologie du Périgord]]
+[[Category:Banda people]]
+[[Category:Art of the Central African Republic]]
+[[Category:Quality images of Périgueux]]
+[[Category:Quality images by Jebulon]]
+[[Category:Quality images of the Central African Republic]]
+{{QualityImage}}

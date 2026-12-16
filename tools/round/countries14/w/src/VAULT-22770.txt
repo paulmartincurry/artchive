@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Decorated_basket,_kato,_Tonga,_18th_century.JPG):
+Commons file: Decorated basket, kato, Tonga, 18th century.JPG
+== {{int:filedesc}} ==
+{{Information
+|Description=Photographed at the National Museum of Scotland, Edinburgh.
+
+|Source={{own}}
+|Date=2020-02-19 13:53:47
+|Author=Alf van Beem
+|Permission=
+|other_versions=
+}}
+{{Location|55.9471861111|-3.188875|heading:173.255943349}}
+== {{int:license-header}} ==
+{{PD-self}}
+[[Category:Collection of the National Museum of Scotland]]
+[[Category:United Kingdom photographs taken on 2020-02-19]]
+[[Category:Objects from Tonga in museums]]
+[[Category:Art of Tonga]]
+[[Category:Photographs by Alf van Beem]]

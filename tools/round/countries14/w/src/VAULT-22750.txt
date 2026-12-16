@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:Mada'in_Saleh_2017.jpg):
+Commons file: Mada'in Saleh 2017.jpg
+=={{int:filedesc}}==
+{{Information
+|description=
+{{ar|1=[[w:ar:مدائن صالح|مدائن صالح]] موقع أثري يقع ب[[w:ar:محافظة العلا|محافظة العلا]] ضمن [[w:ar:المدينة المنورة (مقر الإمارة)|إمارة المدينة المنورة]]، [[w:ar:الحجاز|الحجاز]]، [[w:ar:السعودية|المملكة العربية السعودية]]. تعود غالبية الآثار إلى [[w:ar:مملكة الأنباط|مملكة الأنباط]] (القرن الأول الميلادي).}}
+{{en|1=Mada'in Saleh is an archaeological site located in the Sector of Al-`Ula within the Province of Al-Madinah, the Hejaz, Saudi Arabia. A majority of the vestiges date from the Nabatean kingdom (1st century AD).
+I believe and I'm sure I took that picture in Madain Saled on February, 19, 2017. and I'm responsible of that picture, it has copyright of Ahmad Hasanat }}
+|date=2017-02-16 17:40:03
+|source={{own}}
+|author=[[User:Alhasaam|Ahmad AlHasanat]]
+|permission=
+|other versions=
+|other fields={{OSMLink|type=way|OSM_ID=639423413}}
+}}
+{{Object location|26.7739853|37.9612054|source:OSM}}
+{{Assessments|quality=1|arwiki=1|arwiki-nom=مدائن صالح|fawiki=1}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+{{Wiki Loves Monuments 2017|sa}}
+
+[[Category:Qasr al-Farid]]
+[[Category:Cultural heritage monuments in Saudi Arabia]]
+[[Category:Uploaded via Campaign:wlm-sa]]
+[[Category:Arabia in the 1st century]]
+[[Category:Quality images of Saudi Arabia]]
+[[Category:Clouds and blue sky in Saudi Arabia]]
+[[Category:2017 in Saudi Arabia]]
+[[Category:2010s photographs of Saudi Arabia]]
+[[Category:Photographs taken on 2017-02-16]]
+[[Category:Landscapes of Al-'Ula]]
+
+From https://en.wikipedia.org/wiki/Hegra (fetched 16 Dec 2026):
+fessionals. Internally, tombs were collective family burial chambers containing multiple graves cut into walls or floors and added over time, reflecting prolonged and repeated use across generations.{{Sfn|Nehme|Al-Talhi|Villeneuve|2010|p=291–296}} == Gallery == <gallery mode="packed" heights="150"> File:Mada'in Saleh 2017.jpg|Qasr Al-Farid necropolis File:Madain Saleh (6735810223).jpg|Qasr Al-Farid necropolis File:Qasr al-Bint necropolis, IGN 45, Hegra (Mada'in Salih), the kingdom's second Nabatean capital after Petra, Saudi Arabia - 53533897287.jpg|Qasr al-Bint necropolis File:Madain Saleh (6730299351).jpg|Tombs in "Area C” File:مدائن صالح 2.j
+
+From https://en.wikipedia.org/wiki/Hegra (fetched 16 Dec 2026):
+ember 2022 |website=[[Smithsonian Magazine|Smithsonian]] |language=en}}</ref> ===Architecture === {{multiple image | align = right | direction = vertical | width = 200px | image1 = Qasr al Farid.JPG | caption1 = ''Qaṣr al-Farīd'' ({{langx|ar|{{script|Arab|قَصْر ٱلْفَرِيْد}}|lit=the Lonely Castle}}) in Mada'in Salih is the largest tomb at the archaeological site. The archaeological [[Vestigiality|vestige]]s of Mada'in Salih (above) are related to those of [[Petra]] (below), the Nabataean capital situated {{convert|500|km|mile|abbr=on}} north-west of Mada'in Salih.<ref name=whs/> | image2 = The Monastery, Petra, Jordan8.jpg | caption2 = [[Ed-Deir, Petra|Ed-
+
+From https://en.wikipedia.org/wiki/Hegra (fetched 16 Dec 2026):
+ in the area of [[Al-'Ula]]<ref>{{Cite web |title=Mada'in Saleh – Arabian Rock Art Heritage |url=http://saudi-archaeology.com/sites/madain-saleh/ |access-date=3 December 2022 |language=en-US}}</ref> within [[Medina Province (Saudi Arabia)|Medina Province]] in the [[Hejaz]] region, [[Saudi Arabia]]. A majority of the remains date from the time of the [[Nabataean Kingdom]], when the city was founded. The site constituted the kingdom's southernmost and second largest city after its capital, [[Petra]] (modern-day [[Jordan]]).<ref>{{cite news |website=[[BBC News]] |title=Saudi Arabia's silent desert city |first=Marjory |last=Woodfield |date=24 February 2022 |url=http://

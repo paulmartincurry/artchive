@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 76r of Flateyjarbók, showing the end of Hálfdanar þáttur svarta and the beginning of Haralds þáttur hárfagra}}
+|date={{other date|between|1387|1394}}
+|source=https://handrit.is/manuscript/view/is/GKS02-1005/13#page/4v/mode/2up
+|author=Jón Þórðarson and Magnús Þórhallsson
+|permission=
+|other versions={{Extracted from|1=GKS 1005 fol., 0076r - 156.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Flateyjarbók]]
+[[Category:Old Norse manuscripts]]
+[[Category:Medieval manuscripts from Iceland]]

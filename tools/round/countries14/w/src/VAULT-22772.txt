@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d'Aquitaine_-_Tapa.jpg):
+Commons file: Musée d'Aquitaine - Tapa.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Tapa, des îles Tonga, XIXe siècle, Musée d'Aquitaine}}
+|date=2024-10-29 15:38:14
+|source={{own}}
+|author=[[User:Tylwyth Eldar|Tylwyth Eldar]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Tapa (cloth)]]
+[[Category:Collections of Musée d'Aquitaine]]
+[[Category:Photographs by Tylwyth Eldar - Musée d'Aquitaine]]
+[[Category:Objects from Tonga in museums]]
+
+From https://en.wikipedia.org/wiki/Tapa_cloth (fetched 16 Dec 2026):
+ |language=en |volume=20 |issue=4 |pages=263–283 |doi=10.1080/08949460701424163 |issn=0894-9468 |s2cid=144540499|url-access=subscription }}</ref> The cloth is also known by a number of local names, although the term ''tapa'' is international and understood throughout the islands that use the cloth. In Tonga, the same cloth is known as ''ngatu'',<ref>{{Cite journal |last=Lythberg |first=Billie |date=2013-06-01 |title=Polyvocal Tongan barkcloths: contemporary ngatu and nomenclature at the Museum of New Zealand Te Papa Tongarewa |url=https://tuhinga.arphahub.com/article/34209/ |journal=Tuhinga |language=en |volume=24 |pages=85–104 |doi=10.38

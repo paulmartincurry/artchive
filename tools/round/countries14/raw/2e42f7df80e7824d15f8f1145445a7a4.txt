@@ -1,0 +1,30 @@
+=={{int:filedesc}}==
+{{Information
+|description=
+{{ar|1=[[w:ar:مدائن صالح|مدائن صالح]] موقع أثري يقع ب[[w:ar:محافظة العلا|محافظة العلا]] ضمن [[w:ar:المدينة المنورة (مقر الإمارة)|إمارة المدينة المنورة]]، [[w:ar:الحجاز|الحجاز]]، [[w:ar:السعودية|المملكة العربية السعودية]]. تعود غالبية الآثار إلى [[w:ar:مملكة الأنباط|مملكة الأنباط]] (القرن الأول الميلادي).}}
+{{en|1=Mada'in Saleh is an archaeological site located in the Sector of Al-`Ula within the Province of Al-Madinah, the Hejaz, Saudi Arabia. A majority of the vestiges date from the Nabatean kingdom (1st century AD).
+I believe and I'm sure I took that picture in Madain Saled on February, 19, 2017. and I'm responsible of that picture, it has copyright of Ahmad Hasanat }}
+|date=2017-02-16 17:40:03
+|source={{own}}
+|author=[[User:Alhasaam|Ahmad AlHasanat]]
+|permission=
+|other versions=
+|other fields={{OSMLink|type=way|OSM_ID=639423413}}
+}}
+{{Object location|26.7739853|37.9612054|source:OSM}}
+{{Assessments|quality=1|arwiki=1|arwiki-nom=مدائن صالح|fawiki=1}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+{{Wiki Loves Monuments 2017|sa}}
+
+[[Category:Qasr al-Farid]]
+[[Category:Cultural heritage monuments in Saudi Arabia]]
+[[Category:Uploaded via Campaign:wlm-sa]]
+[[Category:Arabia in the 1st century]]
+[[Category:Quality images of Saudi Arabia]]
+[[Category:Clouds and blue sky in Saudi Arabia]]
+[[Category:2017 in Saudi Arabia]]
+[[Category:2010s photographs of Saudi Arabia]]
+[[Category:Photographs taken on 2017-02-16]]
+[[Category:Landscapes of Al-'Ula]]

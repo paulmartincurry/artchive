@@ -1,0 +1,37 @@
+Record (https://commons.wikimedia.org/wiki/File:Poteaux_fun%C3%A9raires_de_Madagascar_(Mus%C3%A9e_du_quai_Branly,_Paris)_(31634029067).jpg):
+Commons file: Poteaux funéraires de Madagascar (Musée du quai Branly, Paris) (31634029067).jpg
+== {{int:filedesc}} ==
+{{Information
+| Description = <b>Poteaux funéraires de style Sakalava</b>
+fin 17è - début 18è siècle
+Bois, pigments, clous en fer
+à gauche : &quot;Couple&quot; conservé au Metropolitan Museum of Art à New-York
+à droite : &quot;Sculpture rituelle&quot; conservée au musée du quai Branly (mission Guillaume Grandidier) Don du Comité de Madagascar, exposition Universelle de 1900 à Paris. 
+
+Notice de poteau funéraire de droite dans la base de données du musée 
+<a href="https://www.quaibranly.fr/fr/explorer-les-collections/base/Work/action/show/notice/672701-aloalo/page/1/" rel="noreferrer nofollow">www.quaibranly.fr/fr/explorer-les-collections/base/Work/a...</a>
+
+
+Objets présentés dans l'exposition Madagascar au musée du quai Branly Jacques Chirac à Paris
+Commissaire : Aurélien Gaborit
+<i>Rencontre avec les arts de la Grande Île. Arts décoratifs, sculpture funéraire, peinture, photographie et création contemporaine : plus de 350 pièces lèvent le voile sur l’art, l’histoire et les cultures de Madagascar, terre d’échanges et d’influences.</i>
+
+Site de l'exposition &quot;Madagascar. Arts de la Grande Ile&quot; au musée du quai Branly Jacques Chirac à Paris
+<a href="https://www.quaibranly.fr/fr/expositions-evenements/au-musee/expositions/details-de-levenement/e/madagascar-37982/" rel="noreferrer nofollow">www.quaibranly.fr/fr/expositions-evenements/au-musee/expo...</a>
+| Source      = [https://www.flickr.com/photos/dalbera/31634029067/ Poteaux funéraires de Madagascar (Musée du quai Branly, Paris)]
+| Date        = 2019-01-01 18:38
+| Author      = [https://www.flickr.com/people/72746018@N00 Jean-Pierre Dalbéra] from Paris, France
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|48.861058|2.297880|source:Flickr}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=dalbera|sourceurl=https://flickr.com/photos/72746018@N00/31634029067|archive=https://web.archive.org/web/20200612114414/https://www.flickr.com/photos/72746018@N00/31634029067|reviewdate=2019-10-14 20:53:00|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:African art in the Musée du quai Branly]]
+[[Category:Photographs by Jean-Pierre Dalbéra]]
+[[Category:Paris photographs taken on 2019-01-01]]
+[[Category:Funerary art]]
+[[Category:Aloalo]]

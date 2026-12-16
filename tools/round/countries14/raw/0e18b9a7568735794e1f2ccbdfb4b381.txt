@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Bahla Fort, Oman}}
+|date={{Taken on|2022-01-10 14:16:07|location=Oman}}
+|source=https://www.flickr.com/photos/prof_richard/51839205862/
+|author=[https://www.flickr.com/people/43714545@N06 Richard Mortel]
+|permission=
+|other versions=
+}}
+{{Location|22.964417|57.299883}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Prof. Mortel|sourceurl=https://flickr.com/photos/43714545@N06/51839205862|archive=|reviewdate=2022-03-05 18:42:26|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Bahla Fort]]
+[[Category:Photographs by Richard Mortel]]

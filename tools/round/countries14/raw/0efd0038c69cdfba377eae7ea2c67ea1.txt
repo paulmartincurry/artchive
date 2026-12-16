@@ -1,0 +1,47 @@
+{{Artwork
+ |artist             = {{original uploader|Haukurth|wikipedia|en}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1='''''Hekla úr Laugardal''''' (''[[:en:Hekla|Hekla]] from [[:en:Laugardalur|Laugardalur]]'') by [[:en:Þórarinn B. Þorláksson|Þórarinn B. Þorláksson]] (1867-1924). Made in 1922.
+
+==Source and copyright==
+
+Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they obtained the image. Specific link: http://www.umm.is/UMMIS/Listamenn/Myndverk/561
+
+Published (in black and white) in "Björn Th. Björnsson (1964). ''Íslenzk myndlist''. Reykjavík, Helgafell." vol. I, page 91. This may or may not be the first publication.
+
+Note that even photographs which are not artworks have a copyright protection of 50 years from creation in Iceland. Thus it is not clear that this image is in the public domain in Iceland.}}
+ |date               = {{original upload date|2007-08-12}}
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = {{transferred from|en.wikipedia|Off2riorob|CommonsHelper}}
+ |permission         = PD-ART; PD-Art; PD-OLD-70.
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-70}}
+<!-- Templates "Template:Pd-old-70", "Template:Possibly non-free in US" were used in the original description page as well , but do not appear to exist on commons. -->
+
+== {{original upload log}} ==
+{{original description page|en.wikipedia|Hekla_ur_Laugardal.jpg}}
+* 2007-08-12 09:48 [[:en:User:Haukurth|Haukurth]] 3419×2524× (1179167 bytes) ''<nowiki>'''''Hekla úr Laugardal''''' (''[[Hekla]] from [[Laugardalur]]'') by [[Þórarinn B. Þorláksson]] (1867-1924). Made in 1922. ==Source and copyright== Obtained from umm.is, an information portal about Icelandic artists. They don't specify where they o</nowiki>''
+
+[[Category:Hekla in art]]
+[[Category:Þórarinn B. Þorláksson]]
+[[Category:Laugardalur (park)]]
+[[Category:Volcanoes in Iceland in the 20th century]]
+[[Category:Hekla in 1922]]

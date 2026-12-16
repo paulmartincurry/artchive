@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:Kiribati,_isole_gilbert,_spade_con_denti_di_squalo,_ante_1850_ca.jpg):
+Commons file: Kiribati, isole gilbert, spade con denti di squalo, ante 1850 ca.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Collections of Historiska Museet, Lund}}
+|date=2024-06-23 14:15:53
+|source={{own}}
+|author=[[User:Sailko|Francesco Bini]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+{{Supported by Wikimedia CH|catname=Images by Sailko - Supported by Wikimedia CH}}
+
+[[Category:Collections of Historiska Museet, Lund]]
+[[Category:Gilbertese shark tooth weapons]]
+[[Category:Photographs by User:Sailko]]
+[[Category:Photographs of decorative arts by User:Sailko - Weapons and armour]]

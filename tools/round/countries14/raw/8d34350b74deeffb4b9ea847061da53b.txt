@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|Monte Carlo, Blick von der Terrasse des Casinos auf Monaco, signiert, betitelt und datiert Franz Alt Monte Carlo 22. Juni 1884, Aquarell auf Papier, 17 x 27 cm}}
+|Source={{Dorotheum|ID=9423314}}
+|Date=1884-06-22
+|Author={{Creator:Franz Alt}}
+|Permission=
+|other_versions=
+}}
+{{PD-art|PD-old-auto-expired|deathyear=1914}}
+
+[[Category:Franz Alt]]
+[[Category:Paintings of Monaco]]
+[[Category:1884 watercolor paintings]]
+[[Category:1884 in Monaco]]
