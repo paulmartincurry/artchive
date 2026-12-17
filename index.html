@@ -2709,6 +2709,7 @@
     header .header-search-box { position: relative; }
     .pv-picbtn { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); background: none; border: 0; padding: 4px; color: var(--text-muted); cursor: pointer; line-height: 0; opacity: .7; }
     .pv-picbtn:hover { color: var(--text); opacity: 1; }
+    .header-search-clear.visible ~ .pv-picbtn { display: none; }   /* with words in the box the clear × takes this spot; the two sat on top of each other (17 Dec 2026) */
     header .header-search-box .header-search-input { padding-right: 46px !important; }
     @media (max-width: 720px) {   /* on a phone the tool cards are a sheet along the bottom, clear of the picture (2 Dec 2026) */
       .pv-tcard.pv-up, .pv-dl { position: fixed; left: 10px; right: 10px; bottom: 10px; top: auto; width: auto; z-index: 3000; max-height: 86vh; overflow-y: auto; }
@@ -2814,8 +2815,12 @@
       .pv-dx-pv canvas { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; }
       .pv-dx-side { width: 100%; }
       .pv-dip-stage, .pv-dip-cred { grid-template-columns: 1fr; }
-      .pv-dip-side { padding: 48px 18px 14px; }
-      .pv-dip-art img { max-height: 46vh; }
+      .pv-dip-stage { overflow-y: auto; align-content: start; }   /* on a phone the picture and a long line could not both fit: the picture slid up over its Lock button. Now the pair scrolls (17 Dec 2026) */
+      .pv-dip-stage { grid-auto-rows: max-content; }
+      .pv-dip-side { padding: 48px 18px 14px; min-height: 0; }
+      .pv-dip-art { display: block; }
+      .pv-dip-art img { margin: 0 auto; }
+      .pv-dip-art img { max-height: 30vh; }   /* was 46vh: small enough that the line shows under the picture without a scroll (17 Dec 2026) */
       .pv-dip-q { max-height: none; font-size: 1.3rem; }
       .pv-dip-cred > div { padding: 0 18px 8px; }
       .pv-dip-lock { top: 10px; left: 12px; }
