@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Asti_Cinzano_poster,_by_Leonetto_Cappiello.jpg):
+Commons file: Asti Cinzano poster, by Leonetto Cappiello.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Asti Cinzano is a painting by Leonetto Cappiello. It is one of his older works, painted in 1910. The painting is an advertisement for an Italian brand of vermouth, a fortified wine.}}
+|Source=Digital scan or reproduction of original poster artwork
+|Date=1920
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Asticinzano.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2007-03-29 19:40 || 268×425× (41922 bytes) || [[:en:User:Calliopejen|Calliopejen]] || ''<nowiki>Asti Cinzano is a painting by Leonetto Cappiello. It is one of his older works, painted in 1910. The painting is an advertisement for an Italian brand of vermouth, a fortified wine. {{art}}</nowiki>''
+|}
+
+[[Category:Cinzano advertisements by Leonetto Cappiello]]
+[[Category:Asti wine]]

@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Cat and Mouse Act poster}}
+|Source=Museum of London
+|Date=1914
+|Author=Women's Social and Political Union...NOR.
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-US}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Cat_and_Mouse_Act_Poster_-_1914.jpg}}
+* 2009-09-17 11:37 [[:en:User:Mr Mulliner|Mr Mulliner]] 390×600× (66967 bytes) ''<nowiki>{{Information |Description = Cat and Mouse Act poster |Source = Museum of London |Date = 1914 |Author = Women's Social and Political Union |Permission = |other_versions = }}</nowiki>''
+
+
+[[Category:George_Lansbury]]
+[[Category:Women's suffrage posters in the United Kingdom]]
+[[Category:Election posters in the United Kingdom]]
+[[Category:Women's suffrage in the United Kingdom]]
+[[Category:1914 posters of the United Kingdom]]
+[[Category:Women's suffrage in the 1910s]]
+[[Category:Cat and Mouse Act]]

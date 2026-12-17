@@ -1,0 +1,16 @@
+title: The Flying Raven, Ex Libris for "The Raven" by Edgar Allan Poe
+objectName: Print
+artistDisplayName: Edouard Manet
+artistDisplayBio: French, Paris 1832–1883 Paris
+artistRole: Artist
+objectDate: 1875
+medium: Lithograph on simili-parchment
+dimensions: Sheet: 6 1/8 x 11 5/8 in. (15.6 x 29.5 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Harris Brisbane Dick Fund, 1924
+accessionNumber: 24.30.27(1)
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/336392
+constituents: Artist: Edouard Manet; Author: Edgar Allan Poe; Translator: Stéphane Mallarmé
+tags: Birds

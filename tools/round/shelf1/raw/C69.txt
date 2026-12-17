@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Joost Schmidt Bauhausausstellung 1923}}
+|date=1923
+|source=https://www.widewalls.ch/artist/joost-schmidt/
+|author=Joost Schmidt
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old}}
+
+[[Category:Joost Schmidt]]
+[[Category:Bauhausausstellung von 1923]]

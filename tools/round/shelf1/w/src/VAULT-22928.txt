@@ -1,0 +1,62 @@
+Record (https://commons.wikimedia.org/wiki/File:Blaeu_Americae_Nova_Tabula_1614_(1617)_UTA.jpg):
+Commons file: Blaeu Americae Nova Tabula 1614 (1617) UTA.jpg
+== {{int:filedesc}} ==
+{{Map
+ |title             = {{la|'''''Americae Nova Tabula'''''}}
+ |description       = {{en|Famous as a decorative example of Dutch cartography, Blaeu's single-sheet general map of America has many connections to chartered companies. In addition to the Blaeu family's important status as map suppliers for the VOC and the WIC, the map itself contains references to various European company-funded discoveries. As part of the set of single-sheet general maps of the continents, it regularly appeared in Blaeu atlases from 1617 onward with few corrections. The map was one of the first popular maps to show the bay where Henry Hudson was cast adrift in 1611 on his last voyage which was funded by the Virginia and East India Companies of England. It also attempted to visualize some of the eastern Great Lakes up the St. Lawrence where a few French chartered companies sought to trade.
+
+Blaeu's map shows Tierra del Fuego at the tip of South America as an island, although the rare first state of the map issued in 1617 had shown it attached to a southern landmass labeled "Terra Australis Incognita". A Dutch expedition under Willem Cornelisz Schouten and Jacob le Maire had just circumnavigated the world in 1615-1616 and had discovered a new passage (Strait of Le Maire, shown on the map as Fretum le Maire) south of Magellan's strait, which proved that Tierra del Fuego was an island. This expedition was funded by the Australian Company, a short-lived Dutch rival to the VOC. Lawsuits between this company and the VOC had prevented Blaeu, who was sworn to secrecy, from incorporating the information on his 1617 map.
+
+In several cases, the decorative illustrations on and around the map also relate to chartered companies. Early Dutch expeditions sent by precursor companies of the VOC frequented Mocha Island off the coast of Chile and Olinda in Pernambuco, Brazil, seen in a couple of the vignettes at the upper left. By the 1630s the WIC effectively controlled some of these areas, if only temporarily. Throughout the map itself a number of East India merchantmen fly the Dutch tri-color. A simplified version of the Cross of Burgundy flag used by the Spanish as a naval ensign, for overseas territories, and as a battle flag signifies rival vessels.}}
+ |legend            =
+ |author            = {{Creator:Willem Jansz. Blaeu}} {{Creator:Joan Blaeu}} et al.
+ |date              = 1614
+ |source            = UTA Libraries ''Cartographic Connections'': [https://libguides.uta.edu/ld.php?content_id=41188478 {{I18n/map}}] / [https://libguides.uta.edu/ld.php?content_id=64509519 {{I18n/text}}]
+ |permission        =
+ |map date          =
+ |location          = {{Americas}}
+ |projection        =
+ |scale             = 
+ |zoom              =
+ |heading           =
+ |latitude          =
+ |longitude         =
+ |warp status       =
+ |warp url          =
+ |set               =
+ |sheet             =
+ |book author       = {{Creator:Willem Jansz. Blaeu}}
+ |book title        = ''Theatrum Orbis Terrarum''
+ |volume            =
+ |page              =
+ |type              =
+ |language          =
+ |publication place = {{Amsterdam}}
+ |publisher         = 
+ |printer           = 
+ |print date        = 1640
+ |institution       = {{Institution:University of Texas at Arlington}}
+ |credit line       = {{en|UTA Libraries Special Collections}}
+ |accession number  =
+ |dimensions        = {{Size|unit=cm|height=36|width=46}}
+ |scan resolution   =
+ |medium            = {{Technique|engraving|paper|color=colored}}
+ |inscriptions      = 
+ |notes             = 
+ |references        = {{cite book|author=Burden|title=The Mapping of North America I|pages=230-233}}
+
+{{cite book|author=Van der Krogt {{and}} de Groot|editor=Schilder|title=Atlas Blaeu-Van der Hem|volume=5|page=499|number=44:02}}
+
+{{cite book|author=Suarez, Thomas|title=Early Mapping of Southeast Asia|pages=201-204}}
+ |other versions    =
+}}
+
+=={{int:license-header}}==
+{{University of Texas at Arlington-cooperation}}
+{{PD-old-auto-expired|deathyear=1673}}
+
+[[Category:Maps contributed by the University of Texas at Arlington Libraries]]
+[[Category:Maps by Willem and Johannes Blaeu|1614]]
+[[Category:1610s maps of the Americas|1614]]
+[[Category:Latin-language maps of North America]]
+[[Category:Latin-language maps of South America]]

@@ -1,0 +1,20 @@
+  
+Reworked version of [[:de:Image:Tube_map_1908.jpg|Image:Tube_map_1908.jpg]] by [[User:Dodo von den Bergen|Dodo von den Bergen]] ([[User talk:Dodo von den Bergen|talk]]) <br>
+Original-Description: <small>(Uploaded by [[User:Dream out loud]])</small> 
+<br style='clear:both;' />
+----
+{{Information
+|Description=[[London Underground]] map from 1908
+|Source=http://homepage.ntlworld.com/clive.billson/tubemaps/1908.html
+|Date=1908
+|Author= {{unknown|Author}}
+|Permission={{PD-UK-unknown}}{{PD-1923}}
+|other_versions=[[Image:Tube_map_1908.jpg|200px|thumb|left|original]]
+}}
+----
+{{Bilderwerkstatt|editor=[[User:Dodo von den Bergen|Dodo von den Bergen]] ([[User talk:Dodo von den Bergen|talk]])|orig=Tube_map_1908.jpg|changes=Cropped, color}}
+Uploaded with ''[http://tools.wikimedia.de/~luxo/reworkhelper.html Reworkhelper]''
+
+[[Category:Old maps of the London Underground]]
+[[Category:1908 in rail transport in England]]
+[[Category:1908 in London]]

@@ -1,0 +1,17 @@
+title: Ex-libris of Manet
+objectName: Print
+artistDisplayName: Félix Bracquemond
+artistDisplayBio: French, Paris 1833–1914 Sèvres
+artistRole: Artist
+objectDate: 1875
+medium: Etching; third state of three
+dimensions: Sheet: 11 3/4 × 7 15/16 in. (29.8 × 20.1 cm)
+Plate: 4 5/8 × 2 3/16 in. (11.7 × 5.5 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1980
+accessionNumber: 1980.1061
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/384624
+constituents: Artist: Félix Bracquemond; Subject: Edouard Manet
+tags: Faces, Men

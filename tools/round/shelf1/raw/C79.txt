@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Poster of [[:en:Howard Thurston|Howard Thurston]], bearing the text "Thurston the Great Magician" and "The Wonder Show of the Universe".  Shows him with little devils on his shoulder.
+
+Note: Due to the original being covered in tape, a serial number, which the LoC says is "N.Y. no. 14232." was removed from outside the border, as not enough of it remained. This does not affect the appearance significantly, as they'd be almost entirely cropped out anyway at this crop.
+|Source={{loc|cph.3g12758}}
+|Date=1914 (copyright date)
+|Author=
+*Strobridge Litho. Co., Cincinnati & New York. (a.k.a. Strobridge & Co. Lith.)
+*Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+<gallery>
+Thurston the great magician the wonder show of the universe. LCCN2014636956.jpg|<div style="text-align:center">jpg</div>
+</gallery>
+* [[:File:Thurston the Great Magician - Strobridge Litho. Co..jpg]] - Restoration (JPEG)
+* [[:File:Thurston the Great Magician - Strobridge Litho. Co..png]] - Restoration (PNG)
+* [[:File:Thurston the Great Magician - Strobridge Litho. Co. - original.tif]] - Original scan (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=I'm a dealer in magic and spells|featured=1}}
+{{picture of the day|year=2029|month=10|day=31}}
+
+== {{int:license-header}} ==
+{{PD-US-expired}}
+
+[[Category:1914 theatre posters of the United States]]
+[[Category:Howard Thurston]]
+[[Category:Strobridge Lithographing Co.|Thurston 1914]]
+[[Category:Adam Cuerden's restorations]]
+[[Category:Featured pictures in the public domain]]
+[[Category:Featured pictures of theatre posters]]

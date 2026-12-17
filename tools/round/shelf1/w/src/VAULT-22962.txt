@@ -1,0 +1,61 @@
+Record (https://commons.wikimedia.org/wiki/File:(Treviso)_Chocolat_Klaus_-_Leonetto_Cappiello_-_Museo_Collezione_Salce_Treviso.jpg):
+Commons file: (Treviso) Chocolat Klaus - Leonetto Cappiello - Museo Collezione Salce Treviso.jpg
+== {{int:filedesc}} ==
+<table cellpadding="4" class="toccolours vevent" style="width:100%;direction:{{#dir:{{int:lang}}}}">
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:center;font-size:1.6em;font-weight:bold">
+{{c|Museo nazionale Collezione Salce|''Chocolat Klaus by Leonetto Cappiello'' - Museo nazionale Collezione Salce }}
+</td></tr>
+<tr><td colspan="2" style="vertical-align:top;background:#E3E3E3;text-align:left">
+{{VI|{{c|Museo nazionale Collezione Salce|''Chocolat Klaus by Leonetto Cappiello'' - Museo nazionale Collezione Salce }}|00:19, 24 October 2024 (UTC)|
+subpage=(Treviso) Chocolat Klaus - Leonetto Cappiello - Museo Collezione Salce Treviso.jpg}}
+{{Art Photo
+  |Wikidata           =    
+  |artist             = {{creator:Leonetto Cappiello}}
+  |title              = ''Chocolat Klaus''
+  | date              = 1903
+  | place of creation = Imprimerie Paul Vercasson - Paris
+  | dimensions        = 162 x 120 cm 
+  | description       = 
+  | object type       = Print
+  |medium             = {{mld
+    |en= Chromolithograph on paper, from the original deposited at the Musée d'Orsay in Paris
+    |fr= Chromolithographie sur papier, à partir de l'original déposé au musée d'Orsay à Paris
+    |it= Cromolitografia su carta, dall'originale depositato al Museo d'Orsay a Parigi
+}} 
+  |institution        = Museo Collezione Salce Treviso
+  |location           =   
+  |references         =http://www.collezionesalce.beniculturali.it/?q=scheda&id=20395 
+  |object history     =
+  |exhibition history = {{mld
+    |en= On loan to the Musei Civici - Santa Caterina for the exhibition ''DONNA IN SCENA'' 2024
+    |fr= Prêt au Musei civici - Santa Caterina pour l'exposition ''DONNA IN SCENA'' 2024
+    |it= In prestito ai Musei Civici - Santa Caterina per la mostra ''DONNA IN SCENA'' 2024
+}} 
+  |credit line        =
+  |inscriptions       =  
+  |notes              =  
+  |accession number   = 05 00675626 
+  |artwork license    = {{PD-old-auto|deathyear=1942}}
+  |photo description  =
+  |photographer       = [[User:Archaeodontosaurus|Didier Descouens]]
+  |Source             ={{own}}
+  |photo date         ={{taken on|2024-05-05|location=Italy}}
+|Permission={{NoImageNotes|1=[[File:No Facebook.svg|80px]]
+This file is copyrighted and has been released under a license which is incompatible with [https://www.facebook.com/legal/terms Facebook's licensing terms]. '''It is <u>not</u> permitted to upload this file at Facebook.''' }}{{self|cc-by-sa-4.0}}
+|other_versions=
+}}
+{{Object location|45.433561|12.3267904|region:IT}}
+</td></tr>
+</table>
+
+[[Category:Chocolat Klaus by Leonetto Cappiello]]
+[[Category:Images by Archaeodontosaurus Treviso - Art]]
+[[Category:Museo nazionale Collezione Salce]]
+
+[[Category:Valued Images by Archaeodontosaurus]]
+[[Category:Valued Images by Archaeodontosaurus Treviso]]
+[[Category:Valued images of paintings in Italy]]
+[[Category:Valued images of Treviso]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 17 Dec 2026):
+rtisers unprecedented visual impact. Under Vercasson, Cappiello abandoned the complex narrative backgrounds typical of late 19th-century posters. Instead, he pioneered the use of singular, exaggerated figures—often theatrical imps, dancers, or whimsical characters—set against dark, solid backdrops. His 1903 poster for ''Chocolat Klaus'' and is 1906 design for the green [[absinthe]] aperitif ''[[Maurin Quina]]'' (featuring a mischievous green devil sneaking a cork out of the bottle) exemplified this approach and solidified his reputation. Between 1901 and 1914, Cappiello produced hundreds of posters for Vercasson, establishing a ne

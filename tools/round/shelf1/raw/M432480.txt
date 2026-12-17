@@ -1,0 +1,16 @@
+title: Bookplate of George Washington
+objectName: Print
+artistDisplayName: Anonymous, British, 18th century
+artistRole: Artist
+objectDate: 1772
+medium: Etching and engraving
+dimensions: Plate: 3 11/16 × 2 3/8 in. (9.4 × 6.1 cm)
+Sheet: 4 1/16 × 2 7/8 in. (10.3 × 7.3 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Gift of William E. Baillie, 1920
+accessionNumber: 20.90.37(27)
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/432480
+constituents: Artist: Anonymous, British, 18th century
+tags: Birds, Coat of Arms

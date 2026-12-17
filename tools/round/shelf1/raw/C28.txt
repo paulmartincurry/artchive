@@ -1,0 +1,27 @@
+{{Artwork
+|artist={{Creator:Juan de la Cosa}}
+|title={{en|Called [[:en:Map of Juan de la Cosa|''Map of Juan de la Cosa'']].}}
+{{es|Llamado [[:es:Mapa de Juan de la Cosa|''Mapa de Juan de la Cosa'']].}}
+|description=
+|date=1500
+|medium={{technique|parchment}}
+|dimensions={{Size|cm|96|183}}
+|gallery={{:Institution:Museo Naval de Madrid}}
+|location={{en|Room VIII: Geographical discoveries (from 15th to 18th centuries).}}
+{{es|Sala VIII: Descubrimientos geográficos (siglos XV a XVIII).}}
+|references=[http://cvc.cervantes.es/ACTCULT/museo_naval/sala8/navios/navios_10.htm Centro Virtual Cervantes]
+|object history=
+|credit line=
+|inscriptions=
+|notes=
+|accession number=257
+|source=http://tonova.typepad.com/thesuddencurve/historical_blogs/
+|permission={{PD-old-100}}
+|other_versions={{Image extracted|1=Brazil - Juan de la Cosa.jpg}}[[File:1500 map by Juan de la Cosa.jpg|250px|upright version]]
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-expired}}
+
+[[Category:Map of Juan de la Cosa]]
+[[Category:1500s maps of the world]]

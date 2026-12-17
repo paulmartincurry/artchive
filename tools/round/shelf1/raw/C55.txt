@@ -1,0 +1,72 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_first_name = Redford
+|artist_id = 538157
+|artist_last_name = & Robins
+|absolute_url = /collection/museum-of-london/artwork/poster-redford-robins/534172/
+|artist_display_name = Redford & Robins
+|canonical_artist_detail_url = /artist/redford-robins/4126343/
+|canonical_artist_id = 4126343
+|collection_detail_url = /collection/museum-of-london/
+|collection_display_name = Museum of London
+|collection_id = 446008
+|collection_website = http://www.museumoflondon.org.uk/
+|created = 12/15/2011 3:55:28 PM
+|detail_url = /collection/museum-of-london/artwork/poster-redford-robins/534172/
+|earliest_date = 1840
+|facet_medium = paper
+|id = 534172
+|in_streetview = False
+|latest_date = 1850
+|modified = 3/24/2012 3:09:30 AM
+|museum_internal_id = 2007.1/183
+|object_link = http://www.museumoflondon.org.uk/Collections-Research/Collections-online/object.aspx?objectID=object-756145
+|object_link_rights = http://www.museumoflondon.org.uk/Corporate/Legal/Legalnotices
+|object_link_source = Museum of London
+|object_rights = digital image copyright Museum of London
+|object_work_type = print
+|pivot_earliest_decade = 1840
+|pivot_latest_decade = 1860
+|pretty_display_date = (1840 - 1850)
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 0.748046875
+|primary_image_rights = http://www.museumoflondon.org.uk/Corporate/Legal/Legalnotices
+|record_type = object
+|slug = poster-redford-robins
+|title = poster
+|title_firstletter = p
+|Materials = paper
+|special:url_id = 5wHWUntBX8ZEDg
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-70}}
+
+[[Category:Google Art Project works by Redford & Robins]]
+
+[[Category:Advertising posters of England]]
+[[Category:1840s posters of the United Kingdom]]
+[[Category:Fat face typefaces]]
+[[Category:Daniel O'Connell]]
+[[Category:Southwark, London]]
+[[Category:London in the 1840s]]

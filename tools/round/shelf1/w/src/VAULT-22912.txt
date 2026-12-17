@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg):
+Commons file: Cantino planisphere (1502).jpg
+{{LargeImage}}
+=={{int:filedesc}}==
+{{Map
+|description={{en|1=The [[:en:Cantino planisphere|Cantino planisphere]], completed by an unknown Portuguese cartographer in 1502, is one of the most precious cartographic documents of all time. It depicts the world, as it became known to the Europeans after the great exploration voyages at the end of the fifteenth and beginning of the sixteenth century to the Americas, Africa and India. It is now kept in the Biblioteca Universitaria Estense, Modena, Italy}}{{de|1=Die [[:de:Cantino-Planisphäre|Cantino-Planisphäre]] zeigt die den Europäern zu Beginn des 16. Jh. bekannte Welt. Sie wird heute in der ''Biblioteca Universitaria Estense'' in Modena, Italien aufbewahrt.}}
+|date=1502
+|source=Biblioteca Estense Universitaria, Modena, Italy
+|author=anonymous Portuguese (1502)
+|permission=
+|other_versions={{DerivativeVersions|Guadeloupe su planisphère de Cantino 1502.jpg}}
+
+|other_fields=
+|warp_status=warped
+|latitude=-62.69346/80.463919
+|longitude=-108.8371524/180.8269283
+}}
+{{Assessments|fawiki=1|fawiki-nom=Cantino planisphere (1502).jpg|featured=1|enwiki=1|enwiki-nom=Cantino planisphere|eswiki=1}}
+
+=={{int:license-header}}==
+{{PD-Scan|PD-old-100}}
+
+[[Category:Cantino map]]
+[[Category:Featured pictures by Alvesgaspar]]
+[[Category:Featured pictures in the public domain]]
+
+From https://en.wikipedia.org/wiki/Cantino_planisphere (fetched 17 Dec 2026):
+ena]], Italy]] The '''Cantino planisphere''' or '''Cantino world map''' is a manuscript [[Portugal|Portuguese]] [[world map]] preserved at the [[Biblioteca Estense]] in [[Modena]], Italy. It is named after '''Alberto Cantino''', an agent for the [[Ercole I d'Este, Duke of Ferrara|Duke of Ferrara]], who successfully smuggled it from [[Portugal]] to [[Italy]] in 1502. It measures {{cvt|220|x|105|cm}}.<ref>{{Cite journal|last=Gaspar|first=Joaquim Alves|date=2012|title=Blunders, Errors and Entanglements: Scrutinizing the Cantino Planisphere with a Cartometric Eye|journal=Imago Mundi|language=en|volume=64|issue=2|pages=181–200|doi=10.1080/03085694.2012.673762|s2ci
+
+From https://en.wikipedia.org/wiki/Cantino_planisphere (fetched 17 Dec 2026):
+'' is a manuscript [[Portugal|Portuguese]] [[world map]] preserved at the [[Biblioteca Estense]] in [[Modena]], Italy. It is named after '''Alberto Cantino''', an agent for the [[Ercole I d'Este, Duke of Ferrara|Duke of Ferrara]], who successfully smuggled it from [[Portugal]] to [[Italy]] in 1502. It measures {{cvt|220|x|105|cm}}.<ref>{{Cite journal|last=Gaspar|first=Joaquim Alves|date=2012|title=Blunders, Errors and Entanglements: Scrutinizing the Cantino Planisphere with a Cartometric Eye|journal=Imago Mundi|language=en|volume=64|issue=2|pages=181–200|doi=10.1080/03085694.2012.673762|s2cid=128787032 }}</ref> The planisphe

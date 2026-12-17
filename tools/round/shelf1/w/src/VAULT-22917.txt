@@ -1,0 +1,36 @@
+Record (https://commons.wikimedia.org/wiki/File:Ebstorfer_Weltkarte_2.jpg):
+Commons file: Ebstorfer Weltkarte 2.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata          = Q835613
+|author            = {{unknown|author}}
+|title             = 
+|description       = 
+|date              = {{other date|ca|1235}}
+|medium            = Ziegenpergament
+|place of creation = {{de|1=wahrscheinlich im Ebstorfer Kloster (Lüneburger Heide) hergestellt}}
+|source            = https://warnke.web.leuphana.de/hyperimage/EbsKart/index.html#O9999/
+|permission        =
+|other versions    = http://www2.leuphana.de/ebskart/originals/V1010.jpg
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+{{DEFAULTSORT:Ebstorf world map}}
+
+[[Category:Ebstorf world map|003]]
+[[Category:1235]]
+[[Category:Maps made in the 13th century]]
+[[Category:Medieval diagrams]]
+
+From https://en.wikipedia.org/wiki/Ebstorf_Map (fetched 17 Dec 2026):
+s|isbn=0-7083-1821-5|location=Cardiff|pages=77|oclc=52878148}}</ref> It was a very large map, painted on 30 sheets of sheepskin parchment sewn together and measuring around {{convert|3.6|x|3.6|m|ft}}{{snd}}a greatly elaborated version of the common medieval tripartite map ([[T and O map|T and O]]), centered on [[Jerusalem]] with east at the top.{{sfn |Pischke |2014}} The head of Christ was depicted at the top of the map, with his hands on either side and his feet at the bottom.<ref name=":1">{{Cite book|last=Edson|first=Evelyn|title=Mapping time and space : how medieval mapmakers viewed their world|date=1997|publisher=British Library|othe
+
+From https://en.wikipedia.org/wiki/Ebstorf_Map (fetched 17 Dec 2026):
+t was a very large map, painted on 30 sheets of sheepskin parchment sewn together and measuring around {{convert|3.6|x|3.6|m|ft}}{{snd}}a greatly elaborated version of the common medieval tripartite map ([[T and O map|T and O]]), centered on [[Jerusalem]] with east at the top.{{sfn |Pischke |2014}} The head of Christ was depicted at the top of the map, with his hands on either side and his feet at the bottom.<ref name=":1">{{Cite book|last=Edson|first=Evelyn|title=Mapping time and space : how medieval mapmakers viewed their world|date=1997|publisher=British Library|others=British Library|isbn=0-7123-4535-3|location=London|pages=138–139|oclc=38474419}}</ref> [[Rome]] is represented in the shape of a lio
+
+From https://en.wikipedia.org/wiki/Ebstorf_Map (fetched 17 Dec 2026):
+ror |author=Gervase of Tilbury |author-link=Gervase of Tilbury |others=S. E. Banks, J. W. Binns |orig-date=Approximately 1211 |date=30 May 2002 |publisher=Clarendon Press |isbn=0-19-820288-1 |location=Oxford |pages=xxxiv–xxxvi |oclc=47183479 }}</ref> some time between 1234 and 1240. ==Description== The map was found in a convent in [[Ebstorf]], northern Germany, in 1843.<ref>{{Cite book|last1=Bildhauer|first1=Bettina|title=The Monstrous Middle Ages|last2=Mills|first2=Robert|date=2003|publisher=University of Wales Press|others=International Medieval Congress|isbn=0-7083-1821-5|location=Cardiff|pages=77|oclc=52878148}}</ref> It was a very large map, painted
+
+From https://en.wikipedia.org/wiki/Ebstorf_Map (fetched 17 Dec 2026):
+ text around the map, which included descriptions of animals, the creation of the world, definitions of terms, and a sketch of the more common sort of T and O map with an explanation of how the world is divided into three parts. The map incorporated both pagan and biblical history.<ref name=":1" /> The original was destroyed in 1943 during Allied [[Bombing of Hanover in World War II|bombing of Hanover]] in World War II.<ref name="pis14">{{cite journal |title=The Ebstorf Map: tradition and contents of a medieval picture of the world |first=G. |last=Pischke |editor-first=G. P. |editor-last=Gregori |year=2014 |journal=History of 

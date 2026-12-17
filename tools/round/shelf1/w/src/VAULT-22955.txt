@@ -1,0 +1,18 @@
+Record (https://www.metmuseum.org/art/collection/search/908949):
+title: Ex Libris of the Printer's Devil
+objectName: Print
+artistDisplayName: Francis Scott King
+artistDisplayBio: American, Auburn, Maine 1850–1913 Newark, New Jersey
+artistRole: Engraver
+objectDate: 1896
+medium: Engraving; trial proof
+dimensions: Image: 11 7/16 × 8 11/16 in. (29 × 22 cm)
+Sheet: 16 7/8 × 13 15/16 in. (42.8 × 35.4 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Gift of William E. Baillie, 1927
+accessionNumber: 27.108.1
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/908949
+constituents: Engraver: Francis Scott King; Publisher: The Max WIlliams Co.
+tags: 

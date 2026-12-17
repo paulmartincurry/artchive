@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Figgins_sans-serif_specimen.jpg):
+Commons file: Figgins sans-serif specimen.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sample image of sans-serifs from the Figgins foundry of London.}}
+|date=1845-01-01
+|source=[https://archive.org/details/bub_gb_IkNPAAAAcAAJ Figgins Specimen Book]
+|author=Figgins Foundry of London
+|permission=
+|other versions={{Image extracted|1=Figgins sans-serif specimen (cropped).jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Typeface samples]]
+[[Category:Figgins foundry]]
+
+From https://en.wikipedia.org/wiki/Vincent_Figgins (fetched 17 Dec 2026):
+own type foundry in 1792. His company was extremely successful and, with its range of [[Didone (typography)|modern serif]] faces and [[display typeface]]s, had a strong influence on the styles of British printing in the nineteenth century. A successor company continued to make type until the 1970s. Figgins introduced or popularised both [[slab-serif]] and [[sans-serif]] typefaces, which have since become two of the main genres of typeface. He was also involved in local politics as a Councilman of the [[City of London]]. ==Family and early life== [[File:Joseph Jackson, Letter Founder.jpg|thumb|Engraved portrait of [[Joseph Jackson (typefounder)|Joseph Jackson]], Figgins' mas

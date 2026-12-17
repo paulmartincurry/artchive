@@ -1,0 +1,49 @@
+{{Assessments|arwiki=1|arwiki-nom=خريطة الإدريسي}}
+== {{int:filedesc}} ==
+
+{{ar|[[world map|خارطة العالم]] [[:ar:الإدريسي|للإدريسي]]، مخطوطة باللُغة العربيَّة من سنة 804هـ/'''1154م'''/م1456 A.D.
+
+لاحظ كيف أنَّ الجنوب وُضع أعلى الخارطة.
+
+* الخريطة معكوسة حيثُ أنَّ الجنوب في الأعلى
+* في الملكيَّة العامَّة كونها قديمة لا تخضع لحقوق التأليف والنشر.
+
+أُخذت النسخة الأولى من [http://www.henry-davis.com/MAPS/EMwebpages/219.html هذا الموقع]، وتحديدًا من [http://www.henry-davis.com/MAPS/EMimages/219.JPG هُنا].
+أمَّا النسخة الثانية فقد تمَّ قلبها وقصَّها، وأصلها [http://www.sindominio.net/labiblio/varios/IdrisiMap.jpg هُنا]
+
+وفقًا لمكتبة فرنسا الوطنيَّة، فإنَّ هُناك عشرُ نُسخٍ باقية من كتاب '''نزهة المشتاق في اختراق الآفاق''' أو '''كتاب روجر''' حول العالم. ومن بين هذه النُسخ العشر، فإنَّ ستَّة تضم خارطة مُستديرة في بداية المؤلَّف غير مذكورة في نص الإدريسي الأصلي".  [https://classes.bnf.fr/idrisi/grand/9_05.htm]
+
+هذه الصورة مأخوذة من مخطوطة نسخها علي بن الحسن الحوفي القاسمي في القاهرة سنة م1456، يُحتفظُ بها الآن في مكتبة بودليايان بأكسفورد. (Mss. Pococke 375 fol. 3v-4)
+
+'''مُلاحظة''': الخارطة في الأعلى مغلوطة ومقلوبة رأسًا على عقب.
+فلا تتشاطرها مع أحد عبر أي موقع أو في الواقع، واستبدلها بهذه النسخة 
+<br />
+[[:File:Al-Idrisi's world map Rotated 180 degrees.JPG]]}}
+
+{{en|1=[[:en:al-Idrisi|al-Idrisi]] [[world map]] in Arabic from 'Alî ibn Hasan al-Hûfî al-Qâsimî's 1456 copy, made at Cairo and now preserved at Oxford's Bodleian Library as MS. Pococke 375 fol. 3v-4. [https://classes.bnf.fr/idrisi/grand/9_05.htm According to the French National Library], "Ten copies of the ''Kitab Rujar'' [Book of Roger of Sicily; the ''Tabula Rogeriana''] exist worldwide today.  Of these ten, six contain at the start of the work a circular map of the world which is not mentioned in the text of al-Idris". The original text dates to 1154.
+
+Note that south is at the top of the map.
+
+The first version was uploaded from [http://www.henry-davis.com/MAPS/EMimages/219.JPG Henry Davis]; the second rotated and cropped from an original at [http://www.sindominio.net/labiblio/varios/IdrisiMap.jpg Sindominio.net]. The original image is also available at the Bodleian [http://bodley30.bodley.ox.ac.uk:8180/luna/servlet/detail/ODLodl~23~23~126595~142784:World-Map?qvq=w4s:/what/MS.%20Pococke%20375;lc:ODLodl~29~29,ODLodl~7~7,ODLodl~6~6,ODLodl~14~14,ODLodl~8~8,ODLodl~23~23,ODLodl~1~1,ODLodl~24~24&mi=0&trs=70# here].
+}} 
+{{es|1=Mapamundi pertenciente a la Tabula Rogeriana. Nótese que el sur aparece en la parte superior del mapa}}
+
+== Versions ==
+<gallery>
+Image:Al-Idrisi's world map Rotated 180 degrees.JPG|Rotated 180 degrees
+Image:Al-idrisi world map.jpg|Original picture.
+Image:Al-Idrisi's world map.JPG|This version (cropped).
+Image:1154 world map by Moroccan cartographer al-Idrisi for king Roger of Sicily.jpg|More cropped.
+Image:Wikipedia laurier cartographe.png|Wikimedia user awards
+1911 EB Map Fig 15.png | English and Latin version.
+</gallery>
+
+== {{int:license-header}} ==
+{{PD-Art|1=PD-old-auto-expired|deathyear=1166|country=Morocco|date=1154/1456 A.D}}
+
+[[Category:Round world map by Al-Idrisi]]
+[[Category:Arabic-language maps]]
+[[Category:Old manuscript maps]]
+[[Category:Artworks missing infobox template]]
+[[Category:Historic climate zones]]
+[[Category:Al-Wakwak]]

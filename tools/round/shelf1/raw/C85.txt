@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{sv|1=Affisch för världsutställningen i Paris 1889}}
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/chemins-de-fer-paris-lyon-mediterranee-exposition-universelle-de-paris-1889
+{{Institution:Carnavalet Museum}}
+|Author=M.S. (monogramme), dessinateur
+Imprimerie A. Maulde et Cie, imprimeur
+{{unknown|Author}}
+|Date=1889
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art-two|Anonymous-EU|PD-1923}}
+
+[[Category:Posters of the Exposition Universelle (1889)]]
+[[Category:Eiffel Tower during 1889 Exposition]]
+[[Category:Advertising posters for the Chemins de fer de Paris à Lyon et à la Méditerranée]]
+[[Category:Posters in Musée Carnavalet]]
+[[Category:Images from Paris Musées]]
+[[Category:1889 in rail transport in France]]

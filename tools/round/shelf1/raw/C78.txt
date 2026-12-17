@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=An advertising poster depicting [[w:Harry Kellar|Harry Kellar]] performing self [[w:decapitation|decapitation]].}}
+|Source=http://lcweb2.loc.gov/cgi-bin/query/i?pp/var:@field(NUMBER+@band(var+1638))
+|Author=Strobridge Lithographing Co.
+|Date=1897
+|Permission=
+|other_versions=
+}}
+{{LOC-image|id=var.1638}}
+
+== {{int:license-header}} ==
+{{PD-US}}
+
+[[Category:Harry Kellar]]
+[[Category:1897 posters]]
+[[Category:Strobridge Lithographing Co.]]
+[[Category:Headlessness]]
+[[Category:Decapitations of people in art]]
+[[Category:Performance posters of the United States]]

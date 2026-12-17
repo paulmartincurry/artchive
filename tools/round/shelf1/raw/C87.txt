@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=HyperFocal: 0}}
+|date=1896
+|source=https://sothebys-md.brightspotcdn.com/fb/7c/c59b74fc430688ce6b15b28d55b4/40.%20CINEMATOGRAPHE%20LUMIERE%201%20OF%203%20IMAGE.jpg
+|author={{Creator:Marcellin Auzolle}}
+|permission=
+|other versions=[[File:Cinématographe Lumière.jpg|300px]]
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+{{Uncategorized|year=2026|month=October|day=14}}

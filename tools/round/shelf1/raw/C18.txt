@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=''The Road From LONDON to the LANDS END Comencing at the Standard in Cornhill and Extending to Senan in Cornwall''
+|Source=http://www.priddyshard.com/history.htm#oldmaps
+|Date=1675
+|Author=John Ogilby (1600–1676)
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:John Ogilby (1675) Britannia Atlas]]

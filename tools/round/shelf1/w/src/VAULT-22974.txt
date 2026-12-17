@@ -1,0 +1,27 @@
+Record (https://commons.wikimedia.org/wiki/File:Paris_1889_plakat.jpg):
+Commons file: Paris 1889 plakat.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{sv|1=Affisch för världsutställningen i Paris 1889}}
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/chemins-de-fer-paris-lyon-mediterranee-exposition-universelle-de-paris-1889
+{{Institution:Carnavalet Museum}}
+|Author=M.S. (monogramme), dessinateur
+Imprimerie A. Maulde et Cie, imprimeur
+{{unknown|Author}}
+|Date=1889
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art-two|Anonymous-EU|PD-1923}}
+
+[[Category:Posters of the Exposition Universelle (1889)]]
+[[Category:Eiffel Tower during 1889 Exposition]]
+[[Category:Advertising posters for the Chemins de fer de Paris à Lyon et à la Méditerranée]]
+[[Category:Posters in Musée Carnavalet]]
+[[Category:Images from Paris Musées]]
+[[Category:1889 in rail transport in France]]
+
+From https://en.wikipedia.org/wiki/Exposition_Universelle_%281889%29 (fetched 17 Dec 2026):
+{{Short description|World's Fair held in Paris, France}} {{Infobox World's Fair | box_width = | class = Universal | category = Historical | image = Paris 1889 plakat.jpg | image_width = | caption = Poster | year = 1889 | name = {{lang|fr|Exposition universelle de 1889|italic=no}} | motto = | building = [[Eiffel Tower]] | area = {{convert|96|ha|acre|abbr=off}} | invent = Phonograph | visitors = 32,250,297 | organized = Charles Adolphe Alphand | cnt = 35 | org = | biz = 61,722 | country = [[France]] | city = [[Paris]] | venue = [[Champ de Mars]], [[Trocadéro, Paris|Trocadéro]] | coord = {{coord|48|51|30|N|2|17|39|E

@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{fr|Gravure: la Carte du Tendre, Paris, BNF.<br> La Carte de Tendre est la carte d’un pays imaginaire appelé « Tendre » imaginé au XVIIe siècle et inspiré par Clélie, Histoire romaine de Madeleine de Scudéry, par différentes personnalités dont Catherine de Rambouillet. On y retrouve tracées, sous forme de villages et de chemins, dans cette représentation topographique et allégorique, les différentes étapes de la vie amoureuse selon les Précieuses de l'époque. }}
+{{en|Allegorical map of the stages of love; starting near center top, one can go by way of the Reconaissance river (through the towns of Constante Amitié, Obeissance, Tendresse, Sensibilité, Grandes Services, Empressements, Assiduité, Petits Soins, Soumission, Complaisance) or by way of the Estime river (through the towns of Bonté, Respect, Exactitude, Generosité, Probité, Grand Coeur, Sincerité, Billet doux, Billet galant, Jolis Vers, and Grand esprit), or by way of the Inclination river (the most direct route) to arrive at the goal of Nouvelle Amitié.  However, avoid Meschanceté, Médisance, Perfidie, Indiscretion, and Orgueil near the Mer d'Inimitié, as well as Oubli, Legereté, Tiedeur, Inegalité, and Negligence on the side of the Lac D'Indiference...}}
+|Source=old engraving (see [[:fr:Carte_de_Tendre]])
+|Date=1654
+|Author={{Creator:François Chauveau}}
+|Permission=PD-old
+|other_versions=[[:File:Pays de Tendre.jpg]], [[:File:Carte du tendre.jpg]]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1676}}
+
+{{DEFAULTSORT:Carte du Tendre}}
+[[Category:Carte de tendre]]
+[[Category:François Chauveau]]
+[[Category:Maps made in the 17th century]]
+[[Category:1654 maps]]
+[[Category:Clélie, histoire romaine]]

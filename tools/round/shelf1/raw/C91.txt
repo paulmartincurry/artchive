@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|description= Winter Sale at {{c|Derry & Toms}}. Poster by {{c|Edward McKnight Kauffer}}, 1919 (Derry & Toms, a now defunct London department store)
+|date= 1919
+|source= https://www.periodpaper.com/collections/poster-images/products/1924-print-e-mcknight-kauffer-mini-poster-art-derry-toms-store-winter-sale-021553-mkp1-028
+|author={{c|Edward McKnight Kauffer}} (1890-1954)
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923}}
+
+[[Category:Posters by Edward McKnight Kauffer]]
+[[Category:1919 lithographs]]
+[[Category:1919 advertisements]]
+[[Category:1919 posters of the United Kingdom]]
+[[Category:Derry & Toms]]

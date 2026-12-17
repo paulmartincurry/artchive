@@ -1,0 +1,17 @@
+{{Information
+|Description=A delineation of the strata of England and Wales with part of Scotland. 
+(The first geological map of Britain, published by William Smith in 1815)
+|Source={{unknown|Source}}
+{{ar|1=خريطةُ وليام سميث الجيولوجية لإنجلترا وويلز وجنوب اسكتلندا، والتي تم الانتهاء منها في عام 1815م، وتُعتبر ثاني خريطة جيولوجيّة على النطاق الوطني، وكانت أدقَّ خريطةٍ في وقتها}}
+|Date=1815
+|Author=William Smith (1769-1839)
+|Permission={{PD-scan|PD-old-auto-expired|deathyear=1839}}
+|other_versions=
+}}
+
+
+[[Category:Geological maps of the United Kingdom]]
+
+[[Category:1810s maps of England and Wales|1815]]
+[[Category:William Smith (geologist)]]
+[[Category:1815 in geology]]

@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata          = Q835613
+|author            = {{unknown|author}}
+|title             = 
+|description       = 
+|date              = {{other date|ca|1235}}
+|medium            = Ziegenpergament
+|place of creation = {{de|1=wahrscheinlich im Ebstorfer Kloster (Lüneburger Heide) hergestellt}}
+|source            = https://warnke.web.leuphana.de/hyperimage/EbsKart/index.html#O9999/
+|permission        =
+|other versions    = http://www2.leuphana.de/ebskart/originals/V1010.jpg
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+{{DEFAULTSORT:Ebstorf world map}}
+
+[[Category:Ebstorf world map|003]]
+[[Category:1235]]
+[[Category:Maps made in the 13th century]]
+[[Category:Medieval diagrams]]

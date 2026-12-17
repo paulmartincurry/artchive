@@ -1,0 +1,16 @@
+title: Bookplate for H. W. Bryant of Portland Maine
+objectName: Print
+artistDisplayName: Winslow Homer
+artistDisplayBio: American, Boston, Massachusetts 1836–1910 Prouts Neck, Maine
+artistRole: Designer
+objectDate: 1893
+medium: Lithograph
+dimensions: sheet: 4 9/16 x 3 5/16 in. (11.6 x 8.4 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Gift of Sinclair Hamilton, 1960
+accessionNumber: 60.519
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/392278
+constituents: Designer: Winslow Homer
+tags: Mermaids

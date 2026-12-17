@@ -1,0 +1,34 @@
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Map
+|Description=Original map made by John Snow in 1854. Cholera cases are highlighted in black, showing the clusters of cholera cases (indicated by stacked rectangles) in the London epidemic of 1854. The map was created in order to better understand the pattern of cholera spread in the 1854 Broad Street cholera outbreak, which Snow would use as an example of how cholera spread via the fecal-oral route through water systems as opposed to the miasma theory of disease spread. The contaminated pump is located at the intersection of Broad Street and Cambridge Street (now Lexington Street), running into Little Windmill Street. The map marks an important part of the development of epidemiology as a field, and of disease mapping as a whole. 
+|Source= Map of the book [https://archive.org/details/b28985266/page/n57/mode/2up "On the Mode of Communication of Cholera"] by John Snow, originally published in 1854 by C.F. Cheffins, Lith, Southhampton Buildings, London, England.
+The uploaded images is a digitally enhanced version found on the [https://www.ph.ucla.edu/epi/snow/highressnowmap.html UCLA Department of Epidemiology website].
+|Date=1854
+|Author={{Creator:John Snow}}
+|other_versions=[[:File:Snow-cholera-map.jpg]]
+|warp_status=warped
+|latitude=51.5091122/51.5168847
+|longitude=-0.1441628/-0.1306517
+}}
+{{Assessments|enwiki=1|enwiki-nom=Snow cholera map}}
+
+== {{int:license-header}} ==
+{{ PD-Art | PD-old-auto-expired |deathyear= 1858}}
+
+== {{original upload log}} ==
+(All user names refer to en.wikipedia)
+* 2006-12-30 23:15 [[:en:User:Rewardiv|Rewardiv]] 3045×2840×8 (1183741 bytes) ''<nowiki>Original map made by John Snow in 1854, copied from http://matrix.msu.edu/~johnsnow/images/online_companion/chapter_images/fig12-5.jpg Author died in 1858, material is public domain.</nowiki>''
+
+[[Category:Dot maps of the United Kingdom]]
+[[Category:History of visualization]]
+[[Category:John Snow (physician)]]
+[[Category:1850s maps of London]]
+[[Category:Charles Frederick Cheffins]]
+[[Category:New Burlington Street]]
+[[Category:Public health]]
+[[Category:1854 Broad Street cholera outbreak]]
+[[Category:Cholera maps]]
+[[Category:Disease mapping]]
+[[Category:1854 maps]]
+[[Category:1854 in London]]

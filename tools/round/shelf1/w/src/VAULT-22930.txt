@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Doppelherzf%C3%B6rmige_Weltkarte_1531.jpg):
+Commons file: Doppelherzförmige Weltkarte 1531.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|Oronce Fine (1494-1555) Doppelherzförmige Weltkarte zuerst 1531)
+Auf dieser Karte ist erstmals das westliche Meer als Mare Magellanicum bezeichnet und die Magellanstraße beschriftet.}}
+|Source={{transferred from|de.wikipedia|Ireas|CommonsHelper}}
+|Date={{original upload date|2007-01-20}}
+|Author= {{Creator:Oronce Finé}}
+{{original uploader|Seebeer|wikipedia|de}}
+|Permission=
+|other_versions= [[:File:World map from 1532 .jpg]]
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+== {{Original upload log}} ==
+{{original description page|de.wikipedia|Doppelherzf%C3%B6rmige_Weltkarte_1531.jpg}}
+* 2007-01-20 17:15 [[:de:User:Seebeer|Seebeer]] 1404×996× (1218710 bytes) ''<nowiki>Oronce Fine (1494-1555) Doppelherzförmige Weltkarte zuerst 1531) Auf dieser Karte ist erstmals das westliche Meer als Mare Magellanicum bezeichnet und die Magellanstraße beschriftet.</nowiki>''
+
+[[Category:Nova et integra universi orbis descriptio (Oronce Fine)]]

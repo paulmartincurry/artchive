@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Untitiled aka Der Kuss (The Kiss), circa 1898, by Peter Behrens.}}
+|date=2017-04-14
+|source={{own}}
+|author=[[User:Caterpillar84|Caterpillar84]]
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Peter Behrens]]

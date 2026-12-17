@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{Information
+|description={{Title|1=A New Chart of History.|lang=en}}
+{{en|1=A color version of Joseph Priestley's A New Chart of History.
+
+:''To Benjamin Franklin LLD. FRS. This Chart In Testimony of Esteem & Friendship. Inscribed By his most obliged Humble Serv. Joseph Priestley.''
+}}
+|date=1769
+|source=https://pages.uoregon.edu/infographics/timeline/pages/index.html 
+|author=Joseph Priestley
+|permission= Image digitized from the collections and with the permission of the Library Company of Philadelphia
+|other_versions=
+|other_fields=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired | deathyear = 1804}}
+
+[[Category:Writings of Joseph Priestley]]
+[[Category:History timelines]]
+[[Category:1769 engravings]]
+[[Category:Blue, green, pink, yellow]]

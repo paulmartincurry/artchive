@@ -1,0 +1,42 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Nolli, Giovanni Battista (1692?-1756). Auteur du texte
+ |title              = La Topografia di Roma di / Gio. Battista Nolli, dalla maggiore in questa minor tavola dal medesimo ridotta. Piranesi e Nolli incisero
+ |description        = {{fr|1=Sujet : Rome
+Couverture : Italie
+Langue : italien
+Éditeur : il di primo del (Roma)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1748
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=67|height=46}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40716452p}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE C-4927}}
+{{ARK-BNF|ark:/12148/btv1b53064508x}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Maps from Gallica]]
+[[Category:Maps from Gallica needing categories]]
+[[Category:Nuova Topografia di Roma di Giovanni Battista Nolli (1748)]]
+[[Category:Giovanni Battista Nolli]]

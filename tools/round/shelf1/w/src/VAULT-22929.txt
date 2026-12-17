@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:1500_map_by_Juan_de_la_Cosa_rotated.jpg):
+Commons file: 1500 map by Juan de la Cosa rotated.jpg
+{{Artwork
+|artist={{Creator:Juan de la Cosa}}
+|title={{en|Called [[:en:Map of Juan de la Cosa|''Map of Juan de la Cosa'']].}}
+{{es|Llamado [[:es:Mapa de Juan de la Cosa|''Mapa de Juan de la Cosa'']].}}
+|description=
+|date=1500
+|medium={{technique|parchment}}
+|dimensions={{Size|cm|96|183}}
+|gallery={{:Institution:Museo Naval de Madrid}}
+|location={{en|Room VIII: Geographical discoveries (from 15th to 18th centuries).}}
+{{es|Sala VIII: Descubrimientos geográficos (siglos XV a XVIII).}}
+|references=[http://cvc.cervantes.es/ACTCULT/museo_naval/sala8/navios/navios_10.htm Centro Virtual Cervantes]
+|object history=
+|credit line=
+|inscriptions=
+|notes=
+|accession number=257
+|source=http://tonova.typepad.com/thesuddencurve/historical_blogs/
+|permission={{PD-old-100}}
+|other_versions={{Image extracted|1=Brazil - Juan de la Cosa.jpg}}[[File:1500 map by Juan de la Cosa.jpg|250px|upright version]]
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-expired}}
+
+[[Category:Map of Juan de la Cosa]]
+[[Category:1500s maps of the world]]
+
+From https://en.wikipedia.org/wiki/Map_of_Juan_de_la_Cosa (fetched 17 Dec 2026):
+{{Short description|World map made in 1500}} {{multiple image | align = right | direction = vertical | header = | header_align = | header_background = | footer = | footer_align = | width = 175 | image1 = 1500 map by Juan de la Cosa.jpg | width1 = 200 | caption1 = Map of Juan de la Cosa in its original orientation | image2 = 1500 map by Juan
+
+From https://en.wikipedia.org/wiki/Map_of_Juan_de_la_Cosa (fetched 17 Dec 2026):
+ction of the [[equator]] and the [[Tropic of Cancer]] on a nautical chart. The map is attributed to the [[Crown of Castile|Castilian]] navigator and cartographer [[Juan de la Cosa]] and was likely created in 1500. ==Description== Juan de la Cosa's map is a manuscript [[nautical chart]] of the world drawn on two joined sheets of [[parchment]] sewn onto a canvas backing. It measures 96 cm high by 183 cm wide. A legend written in Spanish at the western edge of the map translates as "Juan de la Cosa made this (map) in the port of Santa Maria in the year 1500".<ref>Davies 1976</ref> The overall style is similar to other contemporary charts 
+
+From https://en.wikipedia.org/wiki/Map_of_Juan_de_la_Cosa (fetched 17 Dec 2026):
+t. The map is attributed to the [[Crown of Castile|Castilian]] navigator and cartographer [[Juan de la Cosa]] and was likely created in 1500. ==Description== Juan de la Cosa's map is a manuscript [[nautical chart]] of the world drawn on two joined sheets of [[parchment]] sewn onto a canvas backing. It measures 96 cm high by 183 cm wide. A legend written in Spanish at the western edge of the map translates as "Juan de la Cosa made this (map) in the port of Santa Maria in the year 1500".<ref>Davies 1976</ref> The overall style is similar to other contemporary charts of the Mediterranean, especially maps produced in Majorca, an impo
+
+From https://en.wikipedia.org/wiki/Map_of_Juan_de_la_Cosa (fetched 17 Dec 2026):
+|Baron Charles Athanase Walckenaer]] early in the nineteenth century. In 1832 the German naturalist [[Alexander von Humboldt]] first identified it as an important historical document.<ref>Alves Gaspar 2017</ref> It was purchased by the Spanish government in 1853 and is part of the collection of the [[Museo Naval de Madrid|Naval Museum]] in Madrid.<ref>Davies 1976</ref> [[File:Conceptions Colomb map-en.svg|thumb|500px|left|Comparison of coastal outlines on maps of Juan de la Cosa and [[Martin Behaim]] with the true coastline]] {{clear}} ==See also== *[[Ancient world maps]] *[[World map]] *[[Cantino planisphere]] ==References== {{reflist}} ==
