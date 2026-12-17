@@ -1,0 +1,52 @@
+Record (https://commons.wikimedia.org/wiki/File:Mutzamodou._Port_d'Anjouan._(Moutsamoudou)_-_Cl(ich%C3%A9)_Eug(%C3%A8ne)_Gallois_-_btv1b53279923m.jpg):
+Commons file: Mutzamodou. Port d'Anjouan. (Moutsamoudou) - Cl(iché) Eug(ène) Gallois - btv1b53279923m.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Gallois, Eugène (1856-1916). Auteur de la conférence. Photographe de l'oeuvre reproduite
+Radiguet et Massiot. Photographe
+ |title              = Mutzamodou. Port d'Anjouan. [Moutsamoudou] / Cl[iché] Eug[ène] Gallois
+ |description        = {{fr|1=Sujet : Bateaux -- Comores
+Ports -- Comores
+Anjouan, Île d'
+Moutsamoudou
+Comores
+Paysages de mer
+Paysages de montagne
+Appartient à l’ensemble documentaire : PhoVerre3
+Couverture : Comores
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1902|1908}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=10|height=8,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb47234884f}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Société de Géographie, SG XEO-293}}
+{{ARK-BNF|ark:/12148/btv1b53279923m}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1916}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1900-1910)]]
+
+From https://en.wikipedia.org/wiki/Mutsamudu (fetched 17 Dec 2026):
+ca Time |utc_offset = +3 |time_zone_DST = |utc_offset_DST = |coordinates = {{Coord|12|10|03|S|44|23|38|E|type:cityregion:KM|display=inline,title}} |elevation = |elevation_ft = |postal_code_type = |postal_code = |area_code = 269 |website = |footnotes = }} '''Mutsamudu''' (also known as Moutsamoudou) is the second-largest city in the [[Comoros]].<ref>{{cite news |first=Suzanne |last=Daley |title=Indian Ocean Island Yearns to Retie Colonial Bond |url=https://www.nytimes.com/1997/09/29/world/mutsamudu-journal-indian-ocean-island-yearns-to-retie-colonial-bond.html |work=[[New York Times]] |date=1997-09-29 |access-date=2008-03-29 }}</ref> It i

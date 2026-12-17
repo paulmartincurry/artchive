@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(15_of_37).jpg):
+Commons file: Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213 (15 of 37).jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Maindron, Maurice (1857-1911). Photographe
+ |title              = Ensemble de photographies de Tadjoura et Obock (Djibouti)
+ |description        = {{fr|1=Sujet : Tadjoura (Djibouti) -- 1870-1914
+Obock (Djibouti) -- 1870-1914
+Numérisé par le partenaire
+Photographie
+Récits de voyages
+Langue : français
+Éditeur : Maurice Maindron (Djibouti)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1893
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=23|height=27,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45774658r}}
+ |source             = {{fr|1=Bibliothèque Carré d'art / Nîmes, IP074}}
+{{ARK-BNF|ark:/12148/btv1b101044213}} (15/37)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213]]
+Caption read from the print: No. 36. Danakil en Conseil (Obock).
+
+From https://en.wikipedia.org/wiki/Obock (fetched 17 Dec 2026):
+ ruling [[Somali people|Somali]] and [[Afar people|Afar]] [[Sultan]]s, which allowed it to expand the protectorate to include the [[Gulf of Tadjoura]].<ref name="Uwechue">Raph Uwechue, ''Africa year book and who's who'', (Africa Journal Ltd.: 1977), p. 209.</ref> Obock was originally significant as the site of the first [[France|French]] colony in the region, established by treaty with the local [[Afar people|Afar]] rulers on March 11, 1862.<ref name="Scott's monthly stamp journal">{{cite book|title=Scott's monthly stamp journal|url=https://books.google.com/books?id=FpguAAAAIAAJ|access-date=29 May 2011|date=1 January 1982|page=5}}</ref> The French were interested in having a [[coaling station]] for [[steamship]]s, which would become e
