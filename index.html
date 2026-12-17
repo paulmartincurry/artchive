@@ -8409,6 +8409,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const isW = w => w.itemType === 'literature';
     // plainly a writing search: a form word, or the name of a writer (and of no artist near the top)
     if (words.some(x => FORM_WORDS.has(x))) return list;
+    if (window.pvWhoLit && window.pvWhoLit(state.query)) return list;   // who made it: mystics, women sculptors, mexican artists (17 Dec 2026)
     const top = list.slice(0, 30), byName = w => { const t = ' ' + normalizeSearchStr(w.artist || '') + ' '; return words.every(x => t.includes(' ' + x + ' ')); };
     if (top.some(w => isW(w) && byName(w)) && !top.some(w => !isW(w) && byName(w))) return list;
     const named = w => {
@@ -9505,13 +9506,70 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   //   _near[maker]   under a Not in the Artchive placard: the search runs on what sits nearest to that maker's work
   const FILLER = new Set('something anything for a an the i im need want looking look ideas idea inspiration inspo my me find show give art artwork image images picture pictures of to on some cool good like that would work as make making with and in'.split(' '));
   let useKeys = null;
+  // "Who made it" searches (17 Dec 2026): the picture cannot answer these, so the maker's record does.
+  //   a group from the lexicon      women artists, black writers, mystics, court painters
+  //   a nationality and a role      mexican artists, japanese printmakers, russian writers  (the work's country)
+  //   a role alone, or with women   photographers, sculptors, women photographers           (the work's medium)
+  //   anything else before a role   "war artists": the role word stops counting as a title match
+  const isL = w => w.itemType === 'literature';
+  const ROLE = { artists: 'a', artist: 'a', art: 'a', artwork: 'a', artworks: 'a', painters: 'p', painter: 'p', paintings: 'p', photographers: 'ph', photographer: 'ph', photography: 'ph', photographs: 'ph',
+    sculptors: 'sc', sculptor: 'sc', sculpture: 'sc', sculptures: 'sc', printmakers: 'pr', printmaker: 'pr', prints: 'pr', illustrators: 'il', illustrator: 'il',
+    poets: 'l', poet: 'l', poetry: 'l', writers: 'l', writer: 'l', authors: 'l', author: 'l', novelists: 'l', literature: 'l', writing: 'l' };
+  const ROLE_OK = { a: w => !isL(w), p: w => w.medGroup === 'Painting' || w.medGroup === 'Drawing & Watercolour', ph: w => w.medGroup === 'Photograph', sc: w => w.medGroup === 'Sculpture',
+    pr: w => w.medGroup === 'Print', il: w => !isL(w) && ['Print', 'Drawing & Watercolour', 'Book & Manuscript', 'Poster & Graphic'].includes(w.medGroup), l: isL };
+  const LOOSE_ROLE = new Set(['art', 'artwork', 'artworks', 'paintings', 'photography', 'photographs', 'sculpture', 'sculptures', 'prints', 'poetry', 'literature', 'writing']);   // not people: only after a nationality or a group
+  const PL = p => ({ place: p });
+  const DEMO = { american: ['United States'], english: ['England', 'United Kingdom'], british: ['England', 'Scotland', 'Wales', 'United Kingdom', 'Isle of Man', 'Jersey'], scottish: ['Scotland'], welsh: ['Wales'], irish: ['Ireland'],
+    french: ['France'], italian: ['Italy'], german: ['Germany'], spanish: ['Spain'], dutch: ['Netherlands'], flemish: ['Belgium'], belgian: ['Belgium'], portuguese: ['Portugal'], swiss: ['Switzerland'], austrian: ['Austria'],
+    danish: ['Denmark'], swedish: ['Sweden'], norwegian: ['Norway'], finnish: ['Finland'], icelandic: ['Iceland'], scandinavian: ['Denmark', 'Sweden', 'Norway', 'Finland', 'Iceland'], nordic: ['Denmark', 'Sweden', 'Norway', 'Finland', 'Iceland'],
+    polish: ['Poland'], czech: ['Czechia'], slovak: ['Slovakia'], hungarian: ['Hungary'], romanian: ['Romania'], bulgarian: ['Bulgaria'], serbian: ['Serbia'], croatian: ['Croatia'], slovenian: ['Slovenia'], greek: ['Greece'],
+    russian: ['Russia'], ukrainian: ['Ukraine'], belarusian: ['Belarus'], lithuanian: ['Lithuania'], latvian: ['Latvia'], estonian: ['Estonia'], georgian: ['Georgia'], armenian: ['Armenia'],
+    turkish: ['Turkey'], ottoman: ['Turkey'], persian: ['Iran'], iranian: ['Iran'], iraqi: ['Iraq'], syrian: ['Syria'], lebanese: ['Lebanon'], israeli: ['Israel'], palestinian: ['Palestine'], egyptian: ['Egypt'], moroccan: ['Morocco'],
+    algerian: ['Algeria'], tunisian: ['Tunisia'], ethiopian: ['Ethiopia'], nigerian: ['Nigeria'], ghanaian: ['Ghana'], malian: ['Mali'], congolese: ['DR Congo', 'Republic of the Congo'], kenyan: ['Kenya'], 'south african': ['South Africa'],
+    indian: ['India'], pakistani: ['Pakistan'], bangladeshi: ['Bangladesh'], nepalese: ['Nepal'], nepali: ['Nepal'], tibetan: ['Tibet'], 'sri lankan': ['Sri Lanka'], afghan: ['Afghanistan'], uzbek: ['Uzbekistan'],
+    chinese: ['China', 'Taiwan'], japanese: ['Japan'], korean: ['Korea'], mongolian: ['Mongolia'], thai: ['Thailand'], vietnamese: ['Vietnam'], cambodian: ['Cambodia'], khmer: ['Cambodia'], burmese: ['Myanmar'], indonesian: ['Indonesia'],
+    javanese: ['Indonesia'], balinese: ['Indonesia'], filipino: ['Philippines'], philippine: ['Philippines'], australian: ['Australia'], 'new zealand': ['New Zealand'], canadian: ['Canada'], mexican: ['Mexico'], cuban: ['Cuba'],
+    haitian: ['Haiti'], jamaican: ['Jamaica'], 'puerto rican': ['Puerto Rico'], brazilian: ['Brazil'], argentine: ['Argentina'], argentinian: ['Argentina'], chilean: ['Chile'], peruvian: ['Peru'], colombian: ['Colombia'],
+    venezuelan: ['Venezuela'], bolivian: ['Bolivia'], ecuadorian: ['Ecuador'], uruguayan: ['Uruguay'], guatemalan: ['Guatemala'],
+    european: PL(['Europe']), asian: PL(['East Asia', 'South Asia', 'Southeast Asia', 'Central Asia']), 'east asian': PL(['East Asia']), 'south asian': PL(['South Asia']), 'southeast asian': PL(['Southeast Asia']),
+    'latin american': PL(['Latin America & Caribbean']), latin: PL(['Latin America & Caribbean']), latino: PL(['Latin America & Caribbean']), latina: PL(['Latin America & Caribbean']), hispanic: PL(['Latin America & Caribbean']), caribbean: PL(['Latin America & Caribbean']),
+    african: PL(['Africa']), 'middle eastern': PL(['Middle East & North Africa']), arab: PL(['Middle East & North Africa']), arabic: PL(['Middle East & North Africa']), 'north american': PL(['North America']),
+    oceanic: PL(['Oceania']), pacific: PL(['Oceania']), 'central asian': PL(['Central Asia']) };
+  // made by Indigenous makers, read from the work's own region line; pictures of them by outsiders (Catlin, Curtis) do not count
+  const NAT_NA = /navajo|din[eé]|lakota|sioux|haida|hopi|pueblo|inuit|cheyenne|tlingit|zuni|apache|kiowa|anishinaabe|ojibw|iroquois|haudenosaunee|kwakw|arapaho|mississippian|yup.ik|crow\b|native north america|northwest coast|plains \(north america\)/i;
+  const NAT_ALL = new RegExp(NAT_NA.source + '|m[aā]ori|aboriginal', 'i'), NATIVE_BY = /unknown|maker|weaver|artist|m[aā]ori|edmonia lewis|swift dog|old bull/i;
+  const NATIVE = { 'native american': NAT_NA, 'american indian': NAT_NA, 'first nations': NAT_NA, indigenous: NAT_ALL, native: NAT_ALL };
+  const WHO_FILL = new Set(['by', 'from', 'of', 'the', 'famous', 'great', 'best', 'important', 'well', 'known', 'major', 'early', 'and']);
+  function grp(v, k) {   // "@a|Names" art, "@l|Names" writing, "@Names" guessed from the key
+    const m = v.match(/^@(?:([al])\|)?(.*)$/s), names = m[2].split(',').map(x => x.trim()).filter(Boolean), set = names.map(x => ' ' + pNorm(x) + ' ');
+    const lit = m[1] ? m[1] === 'l' : /poet|poem|writer|writing|author|voices/.test(k);
+    const inSet = w => { const an = w._an || (w._an = ' ' + pNorm(w.artist) + ' '); return set.some(n => an.includes(n)); };
+    return { names, lit, inSet, test: w => isL(w) === lit && inSet(w) };
+  }
+  function who(raw) {
+    const t = pNorm(raw).split(' ').filter(Boolean); if (t.length < 1 || t.length > 5) return null;
+    const rw = t[t.length - 1], r = ROLE[rw]; if (!r) return null;
+    const mod = t.slice(0, -1).filter(x => !WHO_FILL.has(x)).join(' '), ok = ROLE_OK[r], k = normQ(raw);
+    if (!mod) return LOOSE_ROLE.has(rw) || r === 'a' || r === 'p' || r === 'l' ? null : { text: k, who: true, lit: false, test: ok };
+    const d = DEMO[mod];
+    if (d) { const cs = new Set(d.place || d), f = d.place ? 'place' : 'country'; return { text: k, who: true, lit: r === 'l', test: w => ok(w) && cs.has(w[f]) }; }
+    if (r !== 'l' && NATIVE[mod]) { const re = NATIVE[mod]; return { text: k + ' (Navajo, Lakota, Pueblo, Haida, Tlingit, Cheyenne' + (mod.includes('american') ? '' : ', Māori') + ')', who: true, lit: false, test: w => ok(w) && re.test(w.region || '') && NATIVE_BY.test(w.artist || '') }; }
+    if (/^(women|woman|female)$/.test(mod) && r !== 'l' && typeof LEX['women artists'] === 'string') { const g = grp(LEX['women artists'], ''); return { text: k, who: true, lit: false, test: w => ok(w) && g.inSet(w) }; }
+    const gv = LEX[mod + (r === 'l' ? ' writers' : ' artists')];
+    if (typeof gv === 'string' && gv[0] === '@') { const g = grp(gv, mod + (r === 'l' ? ' writers' : ' artists')); return { text: k + ' (' + g.names.slice(0, 24).join(', ') + ')', who: true, lit: g.lit, test: w => ok(w) && g.inSet(w) }; }
+    if (LOOSE_ROLE.has(rw)) return null;
+    const wide = widen(mod);
+    return { text: k + (wide ? ' (' + wide + ')' : ''), who: true, lit: r === 'l', drop: rw, ok };   // "war artists": "artists" is not a word to find in a title
+  }
+  window.pvWhoLit = q => { try { const r = rewrite(q); return !!(r && (r.test || r.ok)); } catch (e) { return false; } };
   function rewrite(raw) {
     if (!LEX) return null;
     const k = normQ(raw);
     const p = placardFor(raw);
     if (p && LEX._near) { const h = LEX._near[pNorm(p.a)]; if (h) return { text: h, near: true }; }
     const v = LEX[k];
-    if (typeof v === 'string' && v[0] === '@') { const names = v.slice(1).split(',').map(x => x.trim()).filter(Boolean); return { text: k + ' (' + names.slice(0, 24).join(', ') + ')', group: names.map(x => ' ' + pNorm(x) + ' '), lit: /poet|poem|writer|writing|author|voices/.test(k) }; }
+    if (typeof v === 'string' && v[0] === '@') { const g = grp(v, k); return { text: k + ' (' + g.names.slice(0, 24).join(', ') + ')', lit: g.lit, test: g.test }; }
+    const wh = who(raw); if (wh) return wh;
     if (!useKeys) useKeys = Object.keys(LEX).filter(x => typeof LEX[x] === 'string' && LEX[x][0] === '=').sort((a, b) => b.length - a.length);
     const pk = ' ' + pNorm(raw) + ' ', u = useKeys.find(x => pk.includes(' ' + x + ' '));
     if (u) { const rest = pk.replace(' ' + u + ' ', ' ').trim().split(' ').filter(t => t && !FILLER.has(t)); return { text: LEX[u].slice(1) + (rest.length ? ', ' + rest.join(' ') : ''), use: true }; }
@@ -9598,7 +9656,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const phrase = toks.join(' ');
       const rawN = normalizeSearchStr(raw || ''), rawLong = rawN.split(' ').length >= 3;
       const rw = rewrite(raw || ''), plac = placardFor(raw || '');
-      const wideToks = rw && rw.group ? [] : [...new Set(normalizeSearchStr(rw ? rw.text : widen(normQ(raw || ''))).split(' ').filter(t => t.length > 3 && !SEARCH_STOP_WORDS.has(t) && !toks.includes(t)))];
+      const wideToks = rw && rw.test ? [] : [...new Set(normalizeSearchStr(rw ? rw.text : widen(normQ(raw || ''))).split(' ').filter(t => t.length > 3 && !SEARCH_STOP_WORDS.has(t) && !toks.includes(t)))];
       const has = (set, t) => set.has(t) || set.has(t + 's') || set.has(t + 'es') || (t.endsWith('s') && set.has(t.slice(0, -1)));
       // A loose word or a misspelling that the word list maps to a movement or school ("surreal", "mediviel") counts
       // like the name itself for works carrying that tag (movements, 6 Dec 2026).
@@ -9638,20 +9696,22 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         if (HUB) sem -= HUB[i];
         const idx = getWorkSearchIndex(w);
         if (!idx._hi) { idx._hi = new Set(idx.highWords); idx._lo = new Set((idx.mid + ' ' + idx.low).split(' ')); }
-        let kw = 0;
-        if (toks.length) {
-          if (toks.length > 1 && ((' ' + idx.high + ' ').includes(' ' + phrase + ' ') || (' ' + idx.high + ' ').includes(' ' + rawN + ' '))) kw = 0.3;
+        const kwOf = (toks) => {
+          if (!toks.length) return 0;
+          if (toks.length > 1 && ((' ' + idx.high + ' ').includes(' ' + phrase + ' ') || (' ' + idx.high + ' ').includes(' ' + rawN + ' '))) return 0.3;
           // a line someone half remembers, word for word, in the quote or the text
-          else if (rawLong && (' ' + idx.low + ' ').includes(' ' + rawN + ' ')) kw = 0.25;
-          else if (toks.every(t => has(idx._hi, t))) kw = 0.2;
-          else {
-            // partly in the title or maker ("hokusai red mountain"): graded by how many words land there
-            const inHi = toks.filter(t => has(idx._hi, t)).length;
-            if (toks.length > 1 && inHi / toks.length >= 0.5) kw = 0.08 + 0.1 * inHi / toks.length;
-            else if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) kw = 0.06;
-          }
-        }
-        if (rw && rw.group) { const an = w._an || (w._an = ' ' + pNorm(w.artist) + ' '); kw = (w.itemType === 'literature') === rw.lit && rw.group.some(n => an.includes(n)) ? 0.3 : Math.min(kw, 0.03); }
+          if (rawLong && (' ' + idx.low + ' ').includes(' ' + rawN + ' ')) return 0.25;
+          if (toks.every(t => has(idx._hi, t))) return 0.2;
+          // partly in the title or maker ("hokusai red mountain"): graded by how many words land there
+          const inHi = toks.filter(t => has(idx._hi, t)).length;
+          if (toks.length > 1 && inHi / toks.length >= 0.5) return 0.08 + 0.1 * inHi / toks.length;
+          if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) return 0.06;
+          return 0;
+        };
+        let kw = kwOf(toks);
+        // who made it: the maker's record decides, and the typed words stop counting unless they are the title itself
+        if (rw && rw.test) { if (kw < 0.3 || normalizeSearchStr(w.title || '').replace(/^(the|a|an) /, '') !== rawN.replace(/^(the|a|an) /, '')) { if (rw.test(w)) { kw = 0.3; sem += 0.1 * ((w.taste ?? w.fame ?? 40) / 100); } else kw = Math.min(kw, 0.03); } }
+        else if (rw && rw.drop) { if (kw < 0.3) kw = rw.ok(w) ? kwOf(toks.filter(t => t !== rw.drop)) : Math.min(kw, 0.03); }
         else if (rw && rw.use) kw = 0;                       // "album cover" is what it is for, not what it shows
         else if ((rw || plac) && kw < 0.2) kw = 0;           // under a placard a shared first name is not a match (Frida Hansen for Frida Kahlo)
         // the search is the whole title, word for word: it leads over titles that only contain it ("the starry night", 11 Dec 2026)
