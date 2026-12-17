@@ -485,13 +485,13 @@ html.locked #gate{display:flex}
     const cap = `font-family:${SANS};font-size:${small ? 10 : 11}px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (isLit(w)) {
       const tr = d.translator ? ` · tr. ${d.translator}` : '';
-      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
+      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};display:block;"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
         <div${ed('m:' + i)} style="${cap}margin-top:16px;">${txt(val(it, 'm', w.artist))}</div>
         <div${ed('c:' + i)} style="font-family:${SANS};font-size:13px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + tr))}</div>`;
     }
     const note = it.note && (it.n != null || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:${small ? 13 : 14}px;line-height:1.6;color:${c.soft};margin-top:12px;">${txt(val(it, 'n', d.note))}</div>` : '';
-    return `<a href="${esc(page(w))}"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
-      <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)}>${txt(val(it, 't', w.title))}</span></a></div>
+    return `<a href="${esc(page(w))}" style="text-decoration:none;"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
+      <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)} style="color:${c.ink};">${txt(val(it, 't', w.title))}</span></a></div>
       <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
       <div${ed('c:' + i)} style="font-family:${SANS};font-size:${small ? 12 : 13}px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', [w.medium, w.museum].filter(Boolean).join(' · ')))}</div>${note}`;
   }
@@ -518,7 +518,7 @@ html.locked #gate{display:flex}
   function masthead() {
     const c = L(), left = false;
     const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
-    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;">THE ARTCHIVE</a>`;
+    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE ARTCHIVE</span></a>`;
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
     return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
@@ -533,7 +533,7 @@ html.locked #gate{display:flex}
   // Colour letters end on a link to the wall in that colour; Theme letters on the creation and the invitation.
   function tailBlock() {
     const c = L(), cap = `font-family:${SANS};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
-    if (state.kind === 'colour') return `<tr><td style="padding:30px 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}#c=${(state.hex || '#b33a2c').slice(1).toLowerCase()}" style="${cap}color:${c.ink};">The whole wall in this colour</a></td></tr>`;
+    if (state.kind === 'colour') return `<tr><td style="padding:30px 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}#c=${(state.hex || '#b33a2c').slice(1).toLowerCase()}" style="${cap}color:${c.ink};text-decoration:none;"><span style="color:${c.ink};border-bottom:1px solid ${c.ink};padding-bottom:2px;">The whole wall in this color</span></a></td></tr>`;
     const cr = state.cr || {}, opt = (k, d, ph, st) => { const t = val(cr, k, d); return t || EDIT ? `<div${ed('cr_' + k, ph)} style="${st}">${txt(t)}</div>` : ''; };
     const made = cr.img ? opt('h', 'Made this week', 'A heading', cap)
       + `<img src="${esc(cr.img)}" width="560" alt="${esc(val(cr, 't', '') || 'A creation')}" style="display:block;width:100%;max-width:560px;height:auto;border:0;margin-top:16px;">`
@@ -553,7 +553,7 @@ ${open}
 ${blocks()}
 ${close}
 ${tailBlock()}
-<tr><td style="padding:30px 0 0;border-top:1px solid ${c.rule};font-family:${SANS};font-size:12px;line-height:1.6;color:${c.faint};text-align:center;">An archive of art, works, and words.<br><a href="${SITE}" style="color:${c.cap};">paulmartincurry.com/artchive</a></td></tr>
+<tr><td style="padding:30px 0 0;border-top:1px solid ${c.rule};font-family:${SANS};font-size:12px;line-height:1.6;color:${c.faint};text-align:center;">An archive of art, works, and words.<br><a href="${SITE}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};border-bottom:1px solid ${c.cap};">paulmartincurry.com/artchive</span></a></td></tr>
 </table></td></tr></table>`;
   }
   const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;
@@ -769,9 +769,12 @@ ${tailBlock()}
   const why = e => typeof e === 'string' ? e : JSON.stringify(e).slice(0, 200);
   const ready = () => { if (!key()) { $('xMsg').innerHTML = '<a href="#settings">Add the Buttondown key</a> first.'; return false; }
     if (!state.subject.trim() || !state.items.length) { $('xMsg').textContent = 'Give it a subject and at least one work.'; return false; } return true; };
+  // Dry run against the real account (17 Dec 2026): Buttondown's default "modern" template puts its own heading, a white
+  // card and its blue on every link around the letter; "naked" is a paid plan, so drafts use "classic" (the letter, then a
+  // short footer). Its link colour is !important, so every link's words sit in a span that carries the letter's own colour.
   // Create the draft, or bring the existing one up to date. Never sends.
   function pushDraft() {
-    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml() };
+    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), template: 'classic' };
     const make = () => bdCall(BD, 'POST', Object.assign({ status: 'draft' }, body)).then(j => { state.bdId = j.id; store.set('officeDraft', state); return j; });
     if (!state.bdId) return make();
     return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
