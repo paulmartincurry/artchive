@@ -1,0 +1,259 @@
+# Under a "Not in the Artchive" placard: what the free collection has that sits nearest.
+# One maker per line: Name | words the search runs on in place of the name. Hidden, never shown.
+# Names must match the placard's maker name (data/placards.json, field a). Build: python3 tools/search/near.py
+Ai Weiwei | Chinese ceramics, Han dynasty urn, porcelain, protest, sunflower seeds
+Akira Kurosawa | samurai, warriors in rain, Japanese battle, ronin, storm
+Alberto Giacometti | thin standing figure, elongated bronze figure, walking man, gaunt sculpture
+Alberto Korda | portrait of a revolutionary, heroic portrait photograph
+Alexander Calder | mobile, wire figures, circus, playful abstract shapes, primary colours
+Alexander Rodchenko | constructivist poster, photomontage, bold diagonal, Soviet graphic design
+Alfred Hitchcock | suspense, shadow on a staircase, silhouette, birds attacking, fear, film still
+Andreas Gursky | vast panorama, repeated pattern, crowd from above, architecture
+Andrew Wyeth | lonely farmhouse, dry grass field, rural solitude, tempera, quiet window
+André Kertész | Paris street photograph, shadows, quiet street, 1920s photograph
+Andy Warhol | repeated portrait, bright flat colour, celebrity, soup can, screen print poster
+Anish Kapoor | mirror, void, deep red pigment, polished sphere
+Annie Leibovitz | celebrity portrait photograph, staged portrait
+Ansel Adams | mountain photograph, Yosemite, black and white landscape, moonrise, sierra
+Anselm Kiefer | scorched field, ruins, ash, heavy dark landscape, German myth
+Antony Gormley | standing figure, iron body, figure on the shore
+Banksy | satire, stencil, rat, protest, political caricature, girl with balloon
+Barnett Newman | colour field, single vertical line, vast flat red, abstract
+Bill Brandt | London night photograph, shadowed nude, fog, coal miners
+Billy Wilder | film noir, city night, venetian blind shadows, film still
+Brassaï | Paris at night, fog, street lamp, cafe, lovers, night photograph
+Carl Theodor Dreyer | Joan of Arc, close-up face, martyr, silent film still, vampire
+Charlie Chaplin | tramp, clown, silent film comedy, factory machine, film still
+Christo and Jeanne-Claude | wrapped drapery, veiled figure, fabric folds, shrouded
+Cindy Sherman | woman in disguise, staged self-portrait, masquerade, film still
+Cy Twombly | scribble, handwriting, scrawled lines, chalk on grey, calligraphy
+Damien Hirst | skull, specimen in a jar, butterflies, shark, vanitas, anatomy
+David Hockney | swimming pool, bright California colour, sunlit landscape, double portrait
+David Lean | desert caravan, vast dunes, epic landscape, camel riders
+Diane Arbus | strange portrait, twins, circus performers, outsiders, masks
+Diego Rivera | Mexican mural, workers, calla lilies, market, revolution, peasants, Posada
+Dorothea Tanning | dream, doors, girls in a corridor, surreal interior, sunflower
+Edward Hopper | lonely city, empty diner at night, window light, solitary figure, quiet street
+Edward Weston | close-up shell, pepper, nude form, sand dunes, sharp photograph
+Elizabeth Catlett | mother and child, Black woman, linocut, sharecropper, strong figure
+Emil Nolde | burning colour, stormy sea, sunflowers, masks, expressionist watercolour
+Faith Ringgold | story quilt, Harlem, rooftop, quilt with figures
+Federico Fellini | circus, clowns, carnival, dream procession, film still
+Francesca Woodman | blurred figure, ghostly self-portrait, decaying room, long exposure
+Francis Bacon | screaming pope, distorted face, raw meat, caged figure, anguish
+Francis Ford Coppola | war, jungle river, helicopter, family dinner in shadow
+Frank Frazetta | barbarian, warrior with sword, dragon, monster, heroic fantasy, Doré
+François Truffaut | boy running, Paris childhood, film still
+Frida Kahlo | self-portrait with flowers, Mexican folk painting, ex-voto, pain, monkey, thorn, wounded heart, Posada
+Fritz Lang | city of the future, robot, machine, shadows, expressionist film still
+George Grosz | Berlin caricature, grotesque faces, war profiteers, satire, Dix, Beckmann
+Georgia O'Keeffe | close-up flower, iris, desert bones, skull, New Mexico hills
+Gerhard Richter | blurred photograph, grey painting, candle, smeared abstract
+Giorgio de Chirico | empty piazza, long shadows, arcade, mannequin, statue, melancholy afternoon
+Gordon Parks | Harlem, Black family, segregation, portrait photograph, Depression
+Grant Wood | farm couple, rolling fields, Midwest, pitchfork, rural America
+Gregory Crewdson | suburban night, eerie light, staged twilight scene
+H. R. Giger | biomechanical, skeleton, monster, machine and bone, nightmare, anatomy
+Helen Frankenthaler | stained colour, washes, soft abstract, watercolour
+Henri Cartier-Bresson | street photograph, decisive moment, leap over a puddle, Paris
+Henri Matisse | dance, cut-outs, red room, odalisque, bright pattern, goldfish
+Henry Moore | reclining figure, mother and child, hollow form, sleepers in the shelter
+Hilma af Klint | spiritual abstraction, spirals, circles, occult diagram, theosophy, Kandinsky, colour wheel, swan
+Hiroshi Sugimoto | sea horizon, long exposure, empty theatre, grey sea
+Ingmar Bergman | death playing chess, knight, plague, faces in close-up, dance of death
+Irving Penn | fashion portrait, still life, studio corner, elegant
+Ishirō Honda | giant monster, sea monster, city destroyed, dragon, Kuniyoshi
+Ivan Albright | decaying flesh, wrinkled face, vanitas, door with funeral wreath
+Jackson Pollock | drips, tangled lines, all-over abstract, splatter, action
+Jacob Lawrence | migration, Harlem, flat bright shapes, workers, Black history
+James Whale | monster, laboratory, lightning, castle, gothic horror, film still
+Jasper Johns | flag, target, numbers, map, encaustic
+Jean Dubuffet | raw scribbled figures, childlike drawing, rough texture
+Jean-Luc Godard | Paris cafe, lovers, 1960s, film still
+Jean-Michel Basquiat | crown, skull, scrawled words, mask, anatomy, raw expressive figure
+Jeff Koons | balloon, shiny toy, kitsch porcelain figure
+Jeff Wall | staged street scene, gust of wind, Hokusai
+Joan Miró | stars, moon, bird, playful signs, biomorphic shapes, constellation
+Joseph Beuys | felt, sled, hare, shaman
+José Clemente Orozco | Mexican mural, Prometheus, fire, revolution, Zapata, Posada
+Judy Chicago | dinner table, embroidery, flower form, women's history
+Kara Walker | silhouette, cut paper, plantation, slavery
+Katsuhiro Otomo | city destroyed, explosion, motorcycles, Tokyo
+Kehinde Wiley | equestrian portrait, floral background, grand portrait, Napoleon crossing the Alps
+Keith Haring | dancing figures, bold outline, barking dog, radiant baby, pattern
+Kerry James Marshall | Black figures, barbershop, garden, portrait
+Leonora Carrington | alchemy, horse, witch, magical creatures, dream, Bosch
+Louise Bourgeois | spider, cell, mother, body fragments
+Lucian Freud | thick paint nude, heavy flesh, sleeping figure, unflinching portrait
+M. C. Escher | impossible staircase, tessellation, prison, Piranesi, perspective, hands drawing, reflection in a sphere, optical illusion
+Malick Sidibé | Bamako, dancing couple, studio portrait, patterned backdrop
+Man Ray | photogram, solarised nude, eye, surreal object, Dada
+Marc Chagall | flying lovers, fiddler, village, goat, dream, stained glass, blue
+Marcel Duchamp | readymade, urinal, bicycle wheel, nude descending a staircase, chess, Dada
+Margaret Bourke-White | steel mill, dam, factory, bread line, industrial photograph
+Marina Abramović | endurance, body, ritual, stare
+Mark Rothko | glowing colour, soft rectangles, red and black, dusk, chapel, twilight sky
+Maurizio Cattelan | banana, prank, fallen pope, taxidermy
+Max Ernst | forest, bird-headed figure, collage engraving, frottage, petrified city
+Norman Rockwell | small-town America, family dinner, boy and dog, magazine cover, Leyendecker
+Olafur Eliasson | artificial sun, fog, rainbow, light
+Orson Welles | deep shadows, low angle, mansion, snow globe, film noir
+Otto Dix | war wounded, trench, Berlin nightlife, grotesque portrait, Grosz
+Pablo Picasso | blue period, guitar, harlequin, cubist face, bull, weeping woman
+Paul Nash | war landscape, shattered trees, trenches, dead sea of aircraft
+Remedios Varo | alchemist, tower, owl woman, fantastical machine, dream
+René Magritte | bowler hat, apple, pipe, cloud sky, window, day and night, veiled lovers
+Richard Avedon | white background portrait, fashion, stark face
+Richard Serra | steel wall, curve, weight
+Ridley Scott | spaceship, rain city at night, gladiator, alien
+Robert Capa | soldier falling, landing beach, war photograph
+Robert Doisneau | kiss in the street, Paris, children playing
+Robert Frank | American road, jukebox, flag, diner
+Robert Mapplethorpe | calla lily, classical nude, tulip, black and white
+Robert Rauschenberg | collage, combine, newspaper, found objects
+Robert Smithson | spiral, salt lake, earthwork, stone circle
+Romare Bearden | collage, jazz, Harlem, train, conjure woman
+Roy Lichtenstein | comic panel, dots, crying woman, explosion, speech bubble
+Salvador Dalí | melting, dream desert, elephants on long legs, crutch, ants, Bosch, Arcimboldo
+Sebastião Salgado | workers, gold mine, migration, vast landscape
+Seydou Keïta | Bamako, studio portrait, patterned cloth
+Stanley Kubrick | symmetrical corridor, spaceship, monolith, hotel, mask ball
+Stephen Shore | parking lot, motel, American colour photograph
+Steve McCurry | portrait with piercing eyes, Afghanistan, monsoon
+Tamara de Lempicka | art deco portrait, glamorous woman, sleek, driving a car, Erté, fashion plate
+Tarsila do Amaral | Brazilian landscape, cactus, giant figure, bright sun
+Terrence Malick | wheat field at dusk, golden hour, prairie
+Tod Browning | vampire, sideshow, circus, cobwebs, gothic horror
+Tracey Emin | unmade bed, confession, neon handwriting
+Victor Fleming | yellow road, tornado, witch, burning city, technicolor
+Vittorio De Sica | bicycle, father and son, poor street in Rome
+Vivian Maier | street photograph, self-portrait in a shop window, Chicago, children
+W. Eugene Smith | country doctor, steel town, child in a garden path
+Weegee (Arthur Fellig) | crime scene, New York night, flash, tenement, crowd at Coney Island
+Wifredo Lam | jungle, masks, horse-headed woman, Afro-Cuban
+Willem de Kooning | slashing paint, woman with a grin, gestural abstract
+William Eggleston | tricycle, red ceiling, ordinary America in colour
+Wong Kar-wai | neon, rain, longing, narrow corridor, Hong Kong night
+Yasujirō Ozu | quiet room, tea, family, tatami, late autumn
+Yayoi Kusama | dots, pumpkin, infinity, nets, mirrors, pattern
+Yousuf Karsh | statesman portrait, dramatic studio light
+Walt Disney | storybook animals, fairy tale castle, mouse, forest creatures, Rackham
+Le Corbusier | modern architecture, concrete, plan, city of towers
+Georges Braque | cubist still life, guitar, violin, collage, birds
+Josef Albers | square within square, colour study, geometry
+Sonia Delaunay | discs of colour, rhythm, textile design, simultaneous contrast
+Victor Vasarely | optical pattern, grid, zebra, illusion
+Yves Klein | deep blue, monochrome, gold leaf, leap
+Niki de Saint Phalle | big bright women, tarot, mosaic, garden figures
+Saul Bass | bold cut-paper poster, spiral, jagged figure, film title
+Hergé | clear line, adventure, rocket, comic
+Jack Kirby | cosmic gods, heroes, thunder, machine
+Charles M. Schulz | boy and dog, comic strip, children
+Maurice Sendak | wild beasts, child in a wolf suit, forest at night, monsters, Doré
+Dick Bruna | rabbit, simple shapes, bright flat colour
+Eric Carle | caterpillar, collage, butterfly, bright insects
+Shel Silverstein | tree, boy, line drawing, nonsense verse
+Tove Jansson | trolls, valley, comet, sea storm, lighthouse
+Hayao Miyazaki | forest spirits, flying, castle in the sky, moss, cat, Hokusai
+Isao Takahata | fireflies, bamboo, moon princess, scroll
+Osamu Tezuka | robot boy, comic, phoenix
+Tim Burton | gothic, skeletons, crooked house, moon, bats, Gorey
+Guillermo del Toro | faun, labyrinth, monsters, ghosts, fairy tale horror, Goya
+David Lynch | red curtains, highway at night, small town dread, dream
+Andrei Tarkovsky | rain indoors, ruins, icon, burning house, mist, Bruegel hunters in the snow
+Wes Anderson | symmetry, pastel hotel, miniature, uniform, cross-section
+Quentin Tarantino | duel, swords, gunfight, crime
+Martin Scorsese | New York night, taxi, boxing, crucifixion
+Steven Spielberg | shark, moon, dinosaur, child and light
+George Lucas | space battle, desert planet, twin suns, knights
+Christopher Nolan | bat, city folding, dream, black hole, spinning top
+Peter Jackson | ring, wizard, mountain fortress, armies, dragons
+Sergio Leone | duel, desert, gunfighter, close-up eyes
+Alejandro Jodorowsky | tarot, holy mountain, alchemy, desert mystic
+Sergei Parajanov | pomegranates, icon, Armenian manuscript, tableau
+Satyajit Ray | Bengal village, train across a field, monsoon, childhood
+Sylvia Plath | bees, bell jar, daddy, mirror, tulips in hospital, despair, rebirth, Dickinson
+Anne Sexton | confession, witch, fairy tale retold, madness, mother
+Ted Hughes | crow, hawk, fox, pike, violence of nature
+Adrienne Rich | diving into the wreck, women's anger, power
+Frank O'Hara | lunch hour, New York, having a Coke with you, city love
+John Ashbery | mirror, drifting thought, self-portrait
+Lucille Clifton | survival, celebrate, Black woman, body, blessing
+Raymond Carver | kitchen table, drinking, marriage ending, plain speech
+Louise Glück | wild iris, garden, grief, myth, Persephone
+Joy Harjo | horses, sunrise, ancestors, Indigenous song
+Billy Collins | plain funny poem, dog, morning, reading
+Amanda Gorman | hill to climb, hope, nation, dawn
+Nikki Giovanni | Black pride, love poem, childhood
+Sharon Olds | body, parents, birth, intimacy
+W. S. Merwin | forest, vanishing, anniversary of my death
+Ocean Vuong | body, mother, war, tenderness, night sky
+Rupi Kaur | short love poem, healing, heartbreak, self-love, Sappho, Teasdale
+Leonard Cohen | hallelujah, crack where the light gets in, longing, psalm
+Patti Smith | Rimbaud, horses, rock poet, Blake
+Stephen King | haunted house, clown, small town horror, Poe, Lovecraft
+J. K. Rowling | wizard school, owl, castle, magic, alchemy
+George R. R. Martin | dragons, throne, winter, knights, wall of ice
+Terry Pratchett | wizards, death with a scythe, comic fantasy, turtle
+Neil Gaiman | dream, gods, graveyard, fairy tale, raven
+Roald Dahl | chocolate, giant, witches, fox, wicked nonsense verse
+Haruki Murakami | well, cat, jazz, lonely city, dream
+Margaret Atwood | handmaid, women under rule, wilderness
+Paulo Coelho | shepherd, desert journey, omen, treasure, alchemist
+Douglas Adams | space, absurd, end of the world, comic
+Isaac Asimov | robots, future city, stars
+Arthur C. Clarke | space station, monolith, stars, moon
+Stanisław Lem | alien ocean, robots, space
+Octavia E. Butler | future, survival, seed, change
+Thomas Pynchon | rocket, conspiracy, paranoia
+Don DeLillo | crowd, television, dread
+Donna Tartt | dark academia, Greek, murder among students, old books
+Sally Rooney | young lovers, letters, class, Dublin
+Zadie Smith | London, family, city voices
+Ralph Ellison | invisible, underground, Harlem, identity
+Flannery O'Connor | Southern gothic, grace, violence, peacock
+Truman Capote | murder in Kansas, New York party, breakfast
+Tennessee Williams | faded Southern belle, desire, glass animals
+Arthur Miller | witch trial, salesman, guilt
+Milan Kundera | lightness, exile, laughter and forgetting
+Italo Calvino | invisible cities, tarot, fables, travellers
+Umberto Eco | monastery library, labyrinth, medieval manuscript
+Salman Rushdie | midnight, Bombay, magic, exile
+Chinua Achebe | things fall apart, Igbo village, proverb
+Wole Soyinka | Yoruba, masks, death and the king's horseman
+Chimamanda Ngozi Adichie | Nigeria, women, single story
+Mario Vargas Llosa | Peru, dictator, jungle
+Isabel Allende | house of spirits, Chile, family ghosts
+Juan Rulfo | ghost town, Mexican desert, the dead speaking
+Octavio Paz | sun stone, Mexican solitude, labyrinth
+Alejandra Pizarnik | silence, night, small dark poem, death
+Antoine de Saint-Exupéry | little prince, desert, rose, fox, stars, aviator
+Astrid Lindgren | strong girl, horse, Swedish childhood
+Enid Blyton | children's adventure, picnic, island
+Colette | cats, Paris music hall, garden, desire
+Anaïs Nin | diary, desire, dream, Paris
+Henry Miller | Paris, hunger, sex, bohemian
+William S. Burroughs | cut-up, addiction, nightmare city
+Bertolt Brecht | epic theatre, war, song of the poor
+Stefan Zweig | old Vienna, chess, exile, nostalgia
+Mikhail Bulgakov | devil in Moscow, black cat, witch flying
+Boris Pasternak | snow, candle, revolution, lovers
+Aleksandr Solzhenitsyn | prison camp, Siberia, one day
+Nâzım Hikmet | prison poem, homeland, sea, hope
+Yoko Ono | instruction, imagine, sky, cut piece
+Zaha Hadid | curving architecture, future building
+Frank Gehry | titanium curves, crumpled architecture
+I. M. Pei | glass pyramid, geometry
+Buckminster Fuller | geodesic dome, diagram, future
+Walter Gropius | Bauhaus, modern building, glass and steel
+Alexander McQueen | skull, feathers, gothic gown, armour
+Vivienne Westwood | punk, tartan, corset
+Yves Saint Laurent | fashion plate, elegant dress, Mondrian
+Karl Lagerfeld | fashion plate, black and white, fan
+Shepard Fairey | propaganda poster, bold red and black, portrait poster
+Storm Thorgerson | prism, surreal landscape, album cover
+Gottfried Helnwein | bandaged child, hyperreal, wounded
+Takashi Murakami | smiling flowers, bright cartoon, skulls
+Fernando Botero | fat figures, round bodies, still life
+Friedensreich Hundertwasser | spirals, bright houses, onion domes
+Amrita Sher-Gil | Indian village women, Gauguin, Indian miniature painting

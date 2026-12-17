@@ -194,9 +194,24 @@ def main():
         if mine:
             more = f'<a class="all" href="../index.html?q={quote(maker)}">All {len(mine_all) + 1} on the wall</a>' if len(mine_all) > len(mine) else ''
             body.append(f'<section><h2>More by {esc(maker)}</h2><div class="{row}">' + ''.join(neighbour(o, True) for o in mine) + f'</div>{more}</section>')
+        # Structured data for search engines and assistants (17 Dec 2026): only what the page itself shows.
+        named = maker and not re.match(r'(?i)(maker|artist) unknown|anonymous|traditional', maker)
+        if is_lit:
+            ld = {'@context': 'https://schema.org', '@type': 'Quotation', 'name': title, 'text': hook or None,
+                  'creator': {'@type': 'Person', 'name': maker} if named else None}
+        else:
+            ld = {'@context': 'https://schema.org', '@type': 'VisualArtwork', 'name': title,
+                  'creator': {'@type': 'Person', 'name': maker} if named else None,
+                  'artMedium': w.get('medium') or None, 'image': img or None,
+                  'isAccessibleForFree': True if w.get('rightsTier') == 'free' else None}
+        ld.update({'dateCreated': str(w.get('dateLabel') or '') or None, 'description': note or None,
+                   'url': f'{SITE}w/{w["slug"]}.html',
+                   'isPartOf': {'@type': 'WebSite', 'name': 'The Artchive', 'url': SITE}})
+        ld_json = json.dumps({k: v for k, v in ld.items() if v is not None}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {MOVE}
+<script type="application/ld+json">{ld_json}</script>
 <script>var b=location.search.match(/[?&]b=([^&#]+)/);if(b)location.replace('../index.html#b='+b[1])</script>
 <link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml"><link rel="icon" href="{SITE}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{SITE}apple-touch-icon.png">
 <title>{esc(title)} — {esc(maker)} · The Artchive</title>
@@ -353,6 +368,19 @@ footer a{{margin-left:10px}}
     DET = os.path.join(ROOT, 'data', 'detail.json')
     if not os.path.exists(DET) or open(DET, encoding='utf-8').read() != detail_json:
         open(DET, 'w', encoding='utf-8').write(detail_json)
+    # The same records in 64 small files (17 Dec 2026): a work opened before detail.json has landed fetches only its
+    # own file (about 75 KB gzipped) and shows its note at once. Bucket = the number in the id, mod 64 (pvDetailFor in index.html).
+    DDIR = os.path.join(ROOT, 'data', 'd')
+    os.makedirs(DDIR, exist_ok=True)
+    buckets = [dict() for _ in range(64)]
+    for wid, d in detail.items():
+        m = re.search(r'(\d+)', wid)
+        buckets[(int(m.group(1)) if m else 0) % 64][wid] = d
+    for i, b in enumerate(buckets):
+        bj = json.dumps(b, ensure_ascii=False, separators=(',', ':'))
+        BP = os.path.join(DDIR, '%d.json' % i)
+        if not os.path.exists(BP) or open(BP, encoding='utf-8').read() != bj:
+            open(BP, 'w', encoding='utf-8').write(bj)
     TEXTS = os.path.join(ROOT, 'data', 'texts.json')
     if not os.path.exists(TEXTS) or open(TEXTS, encoding='utf-8').read() != texts_json:
         open(TEXTS, 'w', encoding='utf-8').write(texts_json)
