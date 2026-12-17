@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{sv|1=Tomtebobarnen, Elsa Beskow (vykort, K Hjelm Förlag)}}
+|date=1910
+|source=vykort, K Hjelm Förlag
+|author=Elsa Beskow
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Sweden-photo}}
+
+[[Category:Postcards by Elsa Beskow]]

@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:John_Tenniel_-_Illustration_from_The_Nursery_Alice_(1890)_-_c03757_07.jpg):
+Commons file: John Tenniel - Illustration from The Nursery Alice (1890) - c03757 07.jpg
+=={{int:filedesc}}==
+{{Artwork
+|artist            = {{Creator:John Tenniel}}
+|title             = 
+|description       = {{en|1=Illustration from ''The Nursery "Alice", containing twenty coloured enlargements from Tenniel's illustrations to "Alice's Adventures in Wonderland," with text adapted to nursery readers'' by Lewis Carroll. (London: Macmillan and Co. 1890)
+(Taken from British Library item Cup.410.g.74)}}
+|date              = 1890
+|medium            = 
+|dimensions        = 
+|institution       = {{Institution:British Library}}
+|location          =
+|references        =
+|object history    =
+|credit line       =
+|inscriptions      =
+|notes             = 
+|accession number  = Cup.410.g.74. 
+|source            = 
+{{British Library image
+  |ms-shelfmark=
+  |shelfmark=Cup.410.g.74.
+  |url=http://www.bl.uk/romantics-and-victorians/articles/understanding-alice
+}}
+|permission        = {{PD-100}}
+|other_versions    = 
+}}
+
+[[Category:British Library - Off the Map Alice Collection - Wonderland]]
+[[Category:The Nursery Alice (1890)]]
+[[Category:Alice at the Mad Tea Party]]
+[[Category:The Mad Hatter]]
+[[Category:Dormouse (Alice in Wonderland)]]
+[[Category:March Hare]]
+
+From https://en.wikipedia.org/wiki/The_Nursery_%22Alice%22 (fetched 17 Dec 2026):
+ceinwonderland150.com/|archive-date=March 12, 2016}}</ref> is an abridged version of ''[[Alice's Adventures in Wonderland]]'' (1865) by [[Lewis Carroll]], adapted by the author himself for children ''"from nought to five"''. It includes 20 of [[John Tenniel]]'s illustrations from the original book, redrawn, enlarged, coloured – and, in some cases, revised – by Tenniel himself. The book was published by [[Macmillan Publishers|Macmillan]] a quarter-century after the original ''Alice''. It features new illustrated front and back covers in full colour by [[E. Gertrude Thomson]], who was a good friend of Carroll.<ref>{{cite 
+
+From https://en.wikipedia.org/wiki/The_Nursery_%22Alice%22 (fetched 17 Dec 2026):
+atus=dead|archive-url=https://web.archive.org/web/20160312035209/http://aliceinwonderland150.com/|archive-date=March 12, 2016}}</ref> is an abridged version of ''[[Alice's Adventures in Wonderland]]'' (1865) by [[Lewis Carroll]], adapted by the author himself for children ''"from nought to five"''. It includes 20 of [[John Tenniel]]'s illustrations from the original book, redrawn, enlarged, coloured – and, in some cases, revised – by Tenniel himself. The book was published by [[Macmillan Publishers|Macmillan]] a quarter-century after the original ''Alice''. It features new illustrated front and back covers in full colour by [[E. Gertrude Thomson]], who was a good f

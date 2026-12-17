@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration of Dorothy, the Scarecrow, and the Tin Woodman from the 1907 book ''Ozma of Oz''. The illustration is captioned with "Dorothy related to them her own adventures".}}
+|date=1907
+|source=https://archive.org/details/ozmaofozrecordof00baum/page/136/mode/2up
+|author=John R. Neill
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Illustrations of Ozma of Oz (1907) by John R. Neill]]
+[[Category:Dorothy Gale]]
+[[Category:Scarecrow (Oz)]]
+[[Category:Tin Woodman]]

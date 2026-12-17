@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:John_Tenniel_-_Illustration_from_The_Nursery_Alice_(1890)_-_c06543_03.jpg):
+Commons file: John Tenniel - Illustration from The Nursery Alice (1890) - c06543 03.jpg
+=={{int:filedesc}}==
+{{Artwork
+|artist            = {{Creator:John Tenniel}}
+|title             = 
+|description       = {{en|1=Illustration from ''The Nursery "Alice", containing twenty coloured enlargements from Tenniel's illustrations to "Alice's Adventures in Wonderland," with text adapted to nursery readers'' by Lewis Carroll. (London: Macmillan and Co. 1890)
+(Taken from British Library item Cup.410.g.74)}}
+|date              = 1890
+|medium            = 
+|dimensions        = 
+|institution       = {{Institution:British Library}}
+|location          =
+|references        =
+|object history    =
+|credit line       =
+|inscriptions      =
+|notes             = 
+|accession number  = Cup.410.g.74. 
+|source            = 
+{{British Library image
+  |ms-shelfmark=
+  |shelfmark=Cup.410.g.74.
+  |url=http://www.bl.uk/romantics-and-victorians/articles/understanding-alice
+}}
+|permission        = {{PD-100}}
+|other_versions    = 
+}}
+
+
+
+[[Category:British Library - Off the Map Alice Collection - Wonderland]]
+[[Category:The Nursery Alice (1890)]]
+[[Category:Alice and Caterpillar]]
+[[Category:Hookahs in art]]
+
+From https://en.wikipedia.org/wiki/The_Nursery_%22Alice%22 (fetched 17 Dec 2026):
+ceinwonderland150.com/|archive-date=March 12, 2016}}</ref> is an abridged version of ''[[Alice's Adventures in Wonderland]]'' (1865) by [[Lewis Carroll]], adapted by the author himself for children ''"from nought to five"''. It includes 20 of [[John Tenniel]]'s illustrations from the original book, redrawn, enlarged, coloured – and, in some cases, revised – by Tenniel himself. The book was published by [[Macmillan Publishers|Macmillan]] a quarter-century after the original ''Alice''. It features new illustrated front and back covers in full colour by [[E. Gertrude Thomson]], who was a good friend of Carroll.<ref>{{cite 
+
+From https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland (fetched 17 Dec 2026):
+iel]], who was already famous as the chief cartoonist for ''Punch'', was approached by Carroll to provide the illustrations for the published novel.]] The manuscript was illustrated by Carroll, who added 37 illustrations—printed in a [[facsimile]] edition in 1887.{{sfn|Ray|1976|p=117}} John Tenniel provided 42 [[Wood engraving|wood-engraved]] illustrations for the 1865 published version of the book.<ref name="legendary">{{cite news|last1=Flood|first1=Alison|date=30 May 2016|title='Legendary' first edition of Alice in Wonderland set for auction at $2–3m|url=https://www.theguardian.com/books/2016/may/30/alice-in-wonderland-first-edition-christies-auction|access-date=24 January 2022|work=[[The G

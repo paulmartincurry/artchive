@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:One_More_Step,_Mr._Hands.jpg):
+Commons file: One More Step, Mr. Hands.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = Q110929720
+|title={{title|en="One more step, Mr. Hands," said I, "and I'll blow your brains out!"}}
+|Description={{en|1=Illustration by [[w:N.C. Wyeth|N.C. Wyeth]] for the 1911 edition of [[Robert Louis Stevenson|Robert Louis Stevenson's]] ''[[w:Treasure Island|Treasure Island]]''. }}
+|Source=This image was originally posted to '''[[w:Flickr|Flickr]]''' as [https://www.flickr.com/photos/15557349@N00/2274246135 N.C. Wyeth]
+|artist={{Creator:N. C. Wyeth}}
+|object type = painting 
+|medium= {{oil on canvas}}
+|institution= {{institution:New Britain Museum of American Art}}
+|Date=1911
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1945}}
+
+[[Category:Illustrations in the New Britain Museum of American Art]]
+[[Category:Treasure Island (1911)]]
+[[Category:1911 in art]]
+[[Category:Taken with Canon EOS 350D]]
+{{ImageNote|id=1|x=1300|y=240|w=1557|h=1862|dimx=4050|dimy=4964|style=2}}
+{{Q|Q3277939}}
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=986|y=2556|w=2344|h=2358|dimx=4050|dimy=4964|style=2}}
+{{Q|Q27926971}}
+{{ImageNoteEnd|id=2}}

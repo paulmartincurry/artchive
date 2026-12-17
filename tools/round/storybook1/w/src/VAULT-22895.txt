@@ -1,0 +1,18 @@
+Record (https://commons.wikimedia.org/wiki/File:Mors_lilla_Olle,_illustration_av_Elsa_Beskow,_1903.jpg):
+Commons file: Mors lilla Olle, illustration av Elsa Beskow, 1903.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{sv|1=Mors lilla Olle, illustration av Elsa Beskow, 1903, vykort K Hjelms förlag 16060}}
+|date=1903
+|source=postcard, K Hjelms förlag 16060
+|author=[[Elsa Beskow]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Sweden-photo}}
+
+[[Category:Mors lilla Olle (song)]]
+[[Category:Postcards by Elsa Beskow]]

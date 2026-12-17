@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Benjamin_bunny_onions.jpg):
+Commons file: Benjamin bunny onions.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration of Benjamin and Peter gathering onions, from ''[[:en:The Tale of Benjamin Bunny|The Tale of Benjamin Bunny]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14407 ''The Tale of Benjamin Bunny'']
+|Date=1904
+|author={{Creator:Beatrix Potter}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Benjamin+bunny+onions.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-05-29 07:51 || 1050×1200× (199879 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>{{Information |Description=Illustration of Benjamin and Peter gathering onions, from ''[[The Tale of Benjamin Bunny]]'' |Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14407 ''The Tale of Benjamin Bunny''] |Date=1904 |Author=[[Beatrix P</nowiki>''
+|}
+
+[[Category:Benjamin Bunny]]
+[[Category:Peter Rabbit]]
+[[Category:The Tale of Benjamin Bunny]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Benjamin_Bunny (fetched 17 Dec 2026):
+st night and the shoes have water in them when they are taken off the Scarecrow. Benjamin finds a [[Tam o' shanter (cap)|tam o' shanter]] hat on the Scarecrow as well, and does try it on, but the hat is too big for him. Benjamin decides they should use the handkerchief Peter had wrapped around him, to carry some onions, because they could give the onions to Peter’s mother as a present to get on her good side. Peter is terrified of lingering in the garden, fearing that Mr. and Mrs. McGregor might return, but Benjamin is right at home, telling Peter that he and his father (known as Old Mr. Bunny) come to the Garden
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Benjamin_Bunny (fetched 17 Dec 2026):
+receded_by=[[The Tailor of Gloucester]] |followed_by=[[The Tale of Two Bad Mice]] | wikisource = The Tale of Benjamin Bunny }} '''''The Tale of Benjamin Bunny''''' is a children's book written and illustrated by [[Beatrix Potter]], and first published by [[Frederick Warne & Co]]. in September 1904. The book is a sequel to ''[[The Tale of Peter Rabbit]]'' (1902), and tells of Peter's return to Mr. McGregor's garden with his cousin Benjamin to retrieve the clothes he lost there during his previous adventure. In ''Benjamin Bunny'', Potter deepened the rabbit universe she created in ''Peter Rabbit'', and, in doing so, suggested the rabbit world was parallel t
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Benjamin_Bunny (fetched 17 Dec 2026):
+itself. In 1903, Potter and her publisher decided her next book should be less complicated than her previous productions, and in ''Benjamin Bunny'' she created a simple, didactic tale for young children. The book's masterful illustrations were based upon the several gardens at the [[Lake District]] estate of Fawe Park, where Potter spent the summer of 1903. She was sensitive to the openings and endings of her books, and insisted ''Benjamin Bunny'' finish with the words "rabbit-tobacco", a term she appropriated from the [[Uncle Remus]] stories by [[Joel Chandler Harris]], one of her literary heroes. ''Benjamin Bunny'' was an instant commercial and pop

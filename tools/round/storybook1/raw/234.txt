@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Illustration from page 246 of ''The Boy's King Arthur'': "Sir Mador's spear brake all to pieces, but the other's spear held."}}
+|Source=''The Boy's King Arthur: Sir Thomas Malory's History of King Arthur and His Knights of the Round Table, Edited for Boys by Sidney Lanier'' (New York, Charles Scribner's Sons, 1922).  Scanned by [[User:Davepape|Dave Pape]].
+|Date=1922
+|Author={{Creator:N. C. Wyeth}}
+|Permission=PD-US
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-1923}}
+
+[[Category:The Boy's King Arthur (1922)]]
+[[Category:Knights of the Round Table]]
+[[Category:Jousting in art]]
+[[Category:Lancelot]]
+[[Category:Knights in art]]
+[[Category:Medieval knights on horseback]]

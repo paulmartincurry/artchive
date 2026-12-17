@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Little Red Riding Hood by Jessie Willcox Smith, 1911. From the book ''[https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847 A Child's Book of Stories]'' <small>([https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=1up&seq=285 link] to page)</small>.}}
+{{fr|1=Le Petit Chaperon rouge par Jessie Willcox Smith, 1911 }}
+|Source         =https://socialistreadinggroup.wordpress.com/2018/07/08/little-red-cap-and-brier-rose/
+|Author         =[[:en:Jessie Willcox Smith|Jessie Willcox Smith]] (1863 – 1935)
+|Date           =1911
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+
+[[Category:Girls with objects in art]]
+[[Category:Female people with footwear]]
+[[Category:Females watching in art]]
+[[Category:Art with brown background]]
+[[Category:Girls' hands]]
+[[Category:Females looking left in art]]
+[[Category:Eye contact in art]]
+[[Category:Illustrations of Little Red Riding Hood]]
+[[Category:1911 illustrations]]
+[[Category:A Child's Book of Stories]]
+[[Category:Big Bad Wolf]]

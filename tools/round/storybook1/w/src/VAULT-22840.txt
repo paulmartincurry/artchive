@@ -1,0 +1,38 @@
+Record (https://commons.wikimedia.org/wiki/File:TI-JimHawkins.jpg):
+Commons file: TI-JimHawkins.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator:N. C. Wyeth}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1=Jim Hawkins leaving his mother and the Admiral Benbow Inn.  Artwork by N. C. Wyeth.}}
+ |date               = 1911
+ |medium             =
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = [https://archive.org/details/treasureisland00steviala Internet Archive] or http://www.openlibrary.org/details/treasureisland00steviala
+ |permission         = 
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+{{PD-pre-1923}}
+
+[[Category:1911 paintings]]
+[[Category:Treasure Island (1911)]]
+
+From https://en.wikipedia.org/wiki/N._C._Wyeth (fetched 17 Dec 2026):
+drew Wyeth]] *[[Henriette Wyeth|Henriette Wyeth Hurd]] *[[Carolyn Wyeth]] *[[Ann Wyeth McCoy]] *[[Nathaniel Wyeth (inventor)|Nathaniel C. Wyeth]] }} | family = [[Jamie Wyeth]] (grandson) }} '''Newell Convers Wyeth''' (October 22, 1882 – October 19, 1945) was an American painter and [[illustrator]]. He was a student of [[Howard Pyle]] and became one of America's most well-known illustrators.<ref name=ARTSEDGE>{{cite web| author= Artsedge, John F. Kennedy Center for the Performing Arts| title= N. C. Wyeth: A Short Biography| url= http://artsedge.kennedy-center.org/content/2154/2154_illustrationwyeth_ncwyethbio.pdf| access-date= February 21, 2007|archive-url = https://web.archive.org/we

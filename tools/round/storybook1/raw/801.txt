@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |wikidata          = Q111663185
+ |artist            = {{Creator:Walter T. Crane}}
+ |title             = {{title|''La belle Dame Sans Merci''}} 
+ |description       = 
+ |date              = 1865
+ |object type       = painting  
+ |medium            = {{Technique|oil|canvas}}
+ |dimensions        = {{size|unit=cm|height=48|width=58}}
+ |institution       = 
+ |department        = 
+ |accession number  = 
+ |references        = 
+ |object history    = 
+*{{provenanceEvent|type=purchase|oldowner={{langswitch|de=dem Künstler|en=the artist}}|newowner=Mr Brown of Selkirk}}
+*Sotheby's, 18 June 1985, lot 24
+*Christopher Wood Gallery, {{London}}
+*{{Private collection}} 
+ |credit line       = 
+ |exhibition history= 
+ |inscriptions      = {{inscription|WCrane March 1865|lang=~|position=ll}}
+ |notes             = 
+ |source            = [https://www.sothebys.com/en/auctions/ecatalogue/2011/victorian-edwardian-art-l11132/lot.23.html Sotheby's, London, 17 Mai 2011, lot 23]
+ |permission        = 
+ |other_versions    = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1915}}
+{{DEFAULTSORT:Crane, Walter}}
+
+[[Category:Paintings by Walter Crane]]
+[[Category:La Belle Dame sans Merci]]
+[[Category:Images from Sotheby's]]
+[[Category:Medieval costumes in art]]

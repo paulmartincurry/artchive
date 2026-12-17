@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+| description = {{en|1=A Apple Pie illustration page - C Cut It - page ~11 - applepie0000unse_w1w0}}
+| author = {{Creator:Kate Greenaway}}
+| source = :{{IA|applepie0000unse_w1w0|reviewed=pd}}
+:[https://digitalcollections.nypl.org/items/6b26eaac-2b9c-1da7-e040-e00a18062258 New York Public Library]
+| date = 1886
+| permission = }}
+
+== {{int:license-header}} ==
+{{PD-old-auto|1=1901}}
+
+
+[[Category:A Apple Pie]]
+[[Category:Pies in art]]

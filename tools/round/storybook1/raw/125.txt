@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration for the book ''The Tailor of Gloucester''}}
+|date=1902
+|source=[https://www.wikiart.org/en/beatrix-potter/all-works#!#filterName:Series_illustrations-for-the-tailor-of-gloucester,resultType:masonry Wikiart]<br/>[[:File:Beatrix Potter - The Tailor of Gloucester.djvu|The Tailor of Gloucester]], 1902
+|author={{Creator:Beatrix Potter}}
+|permission=
+|other versions=<gallery>Beatrix Potter - The Tailor of Gloucester p.53.png</gallery>{{en|1=Retouched .png version}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|1943}}
+
+[[Category:The Tailor of Gloucester]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+[[Category:Uploads by User:ReneeWrites]]

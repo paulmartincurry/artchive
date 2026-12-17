@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|[[:en:Book frontispiece|Frontispiece]] showing Mrs. Tiggy-Winkle and her iron, from ''[[:en:The Tale of Mrs. Tiggy-Winkle|The Tale of Mrs. Tiggy-Winkle]]''}}
+|Source=[[:en:Project Gutenberg|Project Gutenberg]] scan of ''[http://www.gutenberg.org/ebooks/15137 The Tale of Mrs. Tiggy-Winkle]'', image taken from this [http://www.gutenberg.org/files/15137/15137-h/15137-h.htm HTML version], the relevant text for this illustration is "Mrs. Tiggy-winkle's nose went sniffle, sniffle, snuffle, and her eyes went twinkle, twinkle; and she fetched another hot iron from the fire."
+|Date=1905
+|Author={{Creator:Beatrix Potter}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Beatrix+Potter%2C+Mrs+Tiggy-Winkle%2C+Frontispiece.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2011-01-14 04:08 || 1022×1184× (89071 bytes) || [[:en:User:Ruhrfisch|Ruhrfisch]] || ''<nowiki>== Summary == {{Information |Description=[[Frontispiece]] showing Mrs. Tiggy-Winkle and her iron, from ''[[The Tale of Mrs. Tiggy-Winkle]]'' |Source=[[Project Gutenberg]] scan of ''[http://www.gutenberg.org/ebooks/15137 The Tale of Mrs. Tiggy-Winkle]'', i</nowiki>''
+|}
+
+
+[[Category:Mrs Tiggy-Winkle]]
+[[Category:Illustrations of children's books by Beatrix Potter]]

@@ -1,0 +1,47 @@
+Record (https://commons.wikimedia.org/wiki/File:Walter_T._Crane_-_La_belle_Dame_Sans_Merci_(1865).jpg):
+Commons file: Walter T. Crane - La belle Dame Sans Merci (1865).jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |wikidata          = Q111663185
+ |artist            = {{Creator:Walter T. Crane}}
+ |title             = {{title|''La belle Dame Sans Merci''}} 
+ |description       = 
+ |date              = 1865
+ |object type       = painting  
+ |medium            = {{Technique|oil|canvas}}
+ |dimensions        = {{size|unit=cm|height=48|width=58}}
+ |institution       = 
+ |department        = 
+ |accession number  = 
+ |references        = 
+ |object history    = 
+*{{provenanceEvent|type=purchase|oldowner={{langswitch|de=dem Künstler|en=the artist}}|newowner=Mr Brown of Selkirk}}
+*Sotheby's, 18 June 1985, lot 24
+*Christopher Wood Gallery, {{London}}
+*{{Private collection}} 
+ |credit line       = 
+ |exhibition history= 
+ |inscriptions      = {{inscription|WCrane March 1865|lang=~|position=ll}}
+ |notes             = 
+ |source            = [https://www.sothebys.com/en/auctions/ecatalogue/2011/victorian-edwardian-art-l11132/lot.23.html Sotheby's, London, 17 Mai 2011, lot 23]
+ |permission        = 
+ |other_versions    = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1915}}
+{{DEFAULTSORT:Crane, Walter}}
+
+[[Category:Paintings by Walter Crane]]
+[[Category:La Belle Dame sans Merci]]
+[[Category:Images from Sotheby's]]
+[[Category:Medieval costumes in art]]
+
+From https://en.wikipedia.org/wiki/Walter_Crane (fetched 17 Dec 2026):
+f Shalott - Google Art Project.jpg|{{center|''[[The Lady of Shalott]]'', <br>[[oil on canvas]], 1862}} File:Walter T. Crane - Ruth and Boaz (1863).jpg|{{center|''[[Ruth (biblical figure)|Ruth]] and [[Boaz]]'', oil on canvas, 1863}} File:Walter T. Crane - La belle Dame Sans Merci (1865).jpg|{{center|''La belle Dame Sans Merci'', oil on canvas, 1865}} File:The Frog Asks To Be Allowed To Enter The Castle - Illustration For The Frog Prince by Walter C ... - Walter Crane - ABDAG003355.jpg|''The Frog Asks To Be Allowed To Enter The Castle'' – Illustration for the Frog Prince, 1874 File:Walter T. Crane - The Renaissance of Venus (1877).jpg| ''The R
+
+From https://en.wikipedia.org/wiki/Walter_Crane (fetched 17 Dec 2026):
+{{Short description|British artist and book illustrator (1845–1915)}} {{Use British English|date=November 2026}} {{Use dmy dates|date=June 2023}} {{Infobox person | image = Walter crane small.jpg | caption = Walter Crane, c. 1886 | birth_date = {{birth date|1845|8|15|df=y}} | birth_place = [[Liverpool]], [[Lancashire]], England | death_date = {{death date and age|1
+
+From https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci (fetched 17 Dec 2026):
+see]] – ''[[La Belle Dame sans Merci (Dicksee)|La Belle Dame sans Merci]]'', 1902]] [[File:La Belle Dame sans Merci - Punch cartoon - Project Gutenberg eText 19105.png|thumb|''[[Punch (magazine)|Punch]]'' magazine cartoon, 1920]] "'''La Belle Dame sans Merci'''" ("The Beautiful Lady without Mercy") is a [[ballad]] produced by the English poet [[John Keats]] in 1819. The title was derived from the title of a 15th-century poem by [[Alain Chartier]] called ''[[La Belle Dame sans Mercy|La Belle Dame sans Merci]]''.<ref name="symons_2004_title" /> Considered an English classic, the poem is an example of Keats' poetic preoccupation with love and death.<ref name="ev

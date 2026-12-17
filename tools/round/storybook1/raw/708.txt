@@ -1,0 +1,63 @@
+<!--This file was moved here using FileImporter from https://en.wikipedia.org/wiki/File:Elsa_Beskow_-_Tomtebobarnen,_f%C3%A4rgplansch_till_3-e_uppslaget_-_Google_Art_Project.jpg-->
+=={{int:filedesc}}==
+{{Google Art Project
+|wiki_title=
+|wiki_artist=
+|wiki_year=
+|wiki_creationLocation=
+|wiki_type=
+|wiki_height=
+|wiki_width=
+|wiki_depth=
+|wiki_units=
+|wiki_city=
+|wiki_museum=
+|wiki_source=
+|wiki_permission=
+|wiki_other=
+
+|artist_birth_year = 1874
+|artist_death_year = 1953
+|artist_gender = Female
+|artist_id = 786386
+|artist_nationality = Swedish
+|artist_pretty_display_date = (1874 - 1953)
+|absolute_url = /collection/nationalmuseum-stockholm/artwork/tomtebobarnen-fargplansch-till-3e-uppslaget-elsa-beskow/776511/
+|artist_display_name = Elsa Beskow
+|canonical_artist_detail_url = /artist/elsa-beskow/4131540/
+|canonical_artist_id = 4131540
+|collection_detail_url = /collection/nationalmuseum-stockholm/
+|collection_display_name = Nationalmuseum Stockholm
+|collection_id = 392279
+|collection_website = http://www.nationalmuseum.se/
+|detail_url = /collection/nationalmuseum-stockholm/artwork/tomtebobarnen-fargplansch-till-3e-uppslaget-elsa-beskow/776511/
+|earliest_date = 1900
+|earliest_date_display = early 1900s
+|facet_medium = Watercolour
+|height = 230
+|id = 776511
+|in_streetview = False
+|latest_date = 1910
+|museum_internal_id = NMH 4/1974
+|object_rights = Nationalmuseum
+|object_work_type = Drawing/watercolour
+|pivot_earliest_decade = 1900
+|pivot_latest_decade = 1920
+|pretty_dimensions = w310 x h230 cm
+|pretty_display_date = early 1900s
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.33333333333333
+|record_type = Object
+|slug = tomtebobarnen-fargplansch-till-3e-uppslaget-elsa-beskow
+|title = Tomtebobarnen, färgplansch till 3:e uppslaget
+|title_firstletter = t
+|width = 310
+|Medium = Watercolour
+}}
+
+=={{int:license-header}}==
+{{PD-art|PD-old-auto-expired|deathyear=1953}}
+
+[[Category:Google Art Project works by Elsa Beskow]]
+[[Category:Paintings]]
+[[Category:Elsa Beskow]]

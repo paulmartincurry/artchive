@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:Beatrix_Potter_-The_tailor_Mouse.jpg):
+Commons file: Beatrix Potter -The tailor Mouse.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Frontispiece: The Tailor Mouse c.1902 Helen Beatrix Potter 1866-1943 Presented by Capt. K.W.G. Duke RN 1946 http://www.tate.org.uk/art/work/A01089}}
+|date=1902
+|source=https://www.tate.org.uk/art/artworks/potter-frontispiece-the-tailor-mouse-a01089
+|author={{creator:Beatrix Potter}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-70-1923}}
+
+[[Category:The Tailor of Gloucester]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+
+From https://en.wikipedia.org/wiki/The_Tailor_of_Gloucester (fetched 17 Dec 2026):
+KO | oclc = 884366 | preceded_by = [[The Tale of Squirrel Nutkin]] | followed_by = [[The Tale of Benjamin Bunny]] | wikisource = The Tailor of Gloucester }} '''''The Tailor of Gloucester''''' is a [[Christmas]] [[Children's literature|children's book]] written and illustrated by [[Beatrix Potter]], privately printed by the author in 1902, and published in a trade edition by [[Frederick Warne & Co.]] in October 1903. The story is about a [[tailor]] whose work on a waistcoat is finished by the grateful mice he rescues from his cat and was based on a real-world incident involving a tailor and his assistants. For years, Potter declared

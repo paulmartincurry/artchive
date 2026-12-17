@@ -1,0 +1,58 @@
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': shakespearescome00shak2 ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fshakespearescome00shak2%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidshakespearescome00shak2 Shakespeare's comedy of A midsummer-night's dream]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1914 1914] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1910 1910s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorShakespeare__William__1564_1616 Shakespeare, William, 1564-1616] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorRobinson__W__Heath__William_Heath___1872_1944__ill Robinson, W. Heath (William Heath), 1872-1944, ill]<br>
+'''Subjects''': <br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherNew_York___H__Holt New York : H. Holt]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorNew_York_Public_Library New York Public Library]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorInternet_Archive Internet Archive]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/shakespearescome00shak2/shakespearescome00shak2_wm#page/n96/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/shakespearescome00shak2 Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidshakespearescome00shak2 All Images From Book]<br>
+Click here to [https://archive.org/stream/shakespearescome00shak2/shakespearescome00shak2_wm#page/n96/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''Fairy. Those that Hobgoblin call you, and sweet Puck,You do their work, and they shall have good luck. jTAA — 1 &lt;^/d''<br>
+'''Text Appearing After Image:'''<br>
+''''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1914
+|author=[https://www.flickr.com/people/126377022@N07 Internet Archive Book Images]
+|source=https://www.flickr.com/photos/internetarchivebookimages/14750493714/
+* Source book page: https://archive.org/stream/shakespearescome00shak2/shakespearescome00shak2_wm#page/n96/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:shakespearescome00shak2
+*bookyear:1914
+*bookdecade:1910
+*bookcentury:1900
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Shakespeare__William__1564_1616%2F bookauthor:Shakespeare__William__1564_1616]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Robinson__W__Heath__William_Heath___1872_1944__ill%2F bookauthor:Robinson__W__Heath__William_Heath___1872_1944__ill]
+*bookpublisher:New_York___H__Holt
+*bookcontributor:New_York_Public_Library
+*booksponsor:Internet_Archive
+*bookleafnumber:96
+*bookcollection:newyorkpubliclibrary
+*bookcollection:iacl
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-27}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14750493714|2015-10-25 09:30:31|No known copyright restrictions|}}
+
+
+[[Category:Shakespeare's comedy of A midsummer-night's dream (1914)]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:Bottom (Shakespearian character)]]

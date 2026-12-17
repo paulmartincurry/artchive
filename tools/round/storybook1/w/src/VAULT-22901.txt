@@ -1,0 +1,27 @@
+Record (https://commons.wikimedia.org/wiki/File:Randolph_Caldecott_-_Picture_Book_No._1_-_page_7_-_The_Diverting_History_of_John_Gilpin,_Illustration_5_(2nd_colour).jpg):
+Commons file: Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).jpg
+== {{int:filedesc}} ==
+{{Information
+|Description=Fifth illustration and second colour illustration [the book contains several small black and white illustrations] from Randolph Caldecott's illustrations to ''[[:en:The Diverting History of John Gilpin|The Diverting History of John Gilpin]]''. Page 7 in edition given. The poem is by [[:en:William Cowper|William Cowper]] (1731-1800). 
+|Source={{cite book|last=Caldecott|first=Randolph|coauthors=et al.|title=R. Caldecott's Picture Book No 1: John Gilpin, The Three Jovial Huntsmen, & The Mad Dog|publisher=Frederick Warne & Co. Ltd.|location=London & New York|date={{other date|circa|1917}} (all were originally published earlier)}}
+|Date=Original illustrations from  1878; this edition from around 1917.
+|Author={{Creator:Randolph Caldecott}} 
+Restored by 
+{{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).jpg]] - Restoration (JPEG)
+*[[:File:Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).png]] - Restoration (PNG)
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+[[Category:The Diverting History of John Gilpin]]
+[[Category:Adam Cuerden's restorations]]
+
+From https://en.wikipedia.org/wiki/The_Diverting_History_of_John_Gilpin (fetched 17 Dec 2026):
+{{Use dmy dates|date=April 2022}} {{Italic title}} [[File:Randolph Caldecott collection-page 0066 crop-balance-cenhance.jpg|thumb|400px|1878 illustration by [[Randolph Caldecott]]]] '''''The Diverting History of John Gilpin Shewing how he went Farther than he intended, and came safe Home again''''' is a comic [[ballad]] by [[William Cowper]] written in [[1782 in poetry|1782]].<ref>{{Citation |last= Cowper |first= William |author-link= William Cowper |title= The Diverting History of John Gilpin |place= London |publisher= Frederick Warne and Co. |url= https://www.gutenberg.org/files/11979/11979-h/11979-h.htm }}</ref> The ballad concerns a draper called [[John Gilpin]] who
+
+From https://en.wikipedia.org/wiki/Randolph_Caldecott (fetched 17 Dec 2026):
+ printing|colour printer]] using [[chromoxylography|coloured woodblocks]], lost the services of [[Walter Crane]] as his children's book illustrator and asked Caldecott for illustrations for two Christmas books. The results were ''[[This Is the House That Jack Built|The House that Jack Built]]'' and ''[[The Diverting History of John Gilpin]]'', published in 1878. Many of Evans’ original printing blocks survive and are held at [[St Bride Library]] in London. Unlike Crane, Caldecott did not illustrate children's stories so much as interpret them. The stories and rhymes were all of his choosing. In some cases, he wrote or re-wrote the text, and he peopled the

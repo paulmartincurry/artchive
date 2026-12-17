@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=(Illustration by William Heath Robinson in ''Fairy tales from Hans Christian Andersen'')}}
+|date=1899
+|source=[https://archive.org/details/fairytalesfromha00ande3 ''Fairy tales from Hans Christian Andersen'']
+|author= {{Creator:William Heath Robinson}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Fairy tales from Hans Christian Andersen (Robinson)]]
+[[Category:William Heath Robinson]]
+[[Category:The Snow Queen]]

@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:TI-billy.jpg):
+Commons file: TI-billy.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Billy Bones by [[:wikisource:en:w:N. C. Wyeth|en:w:N. C. Wyeth]]
+from 1911 edition of [[:wikisource:en:Treasure Island|en:Treasure Island]]}}
+|Source={{transferred from|en.wikisource|Billinghurst|CommonsHelper}} also: [http://www.openlibrary.org/details/treasureisland00steviala]
+|Date={{original upload date|2007-02-01}}
+|Author={{Creator:N. C. Wyeth}}
+|Permission=PD-OLD-60-1923; PD/1923.
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{Pd/1923|1945}}
+
+== {{original upload log}} ==
+{{original description page|en.wikisource|TI-billy.jpg}}
+* 2007-02-01 20:50 [[:wikisource:en:User:Sherurcij|Sherurcij]] 518×660× (70625 bytes) ''<nowiki>Billy Bones by [[w:N. C. Wyeth]] from 1911 edition of [[Treasure Island]] </nowiki>''
+
+[[Category:1911 in art]]
+[[Category:Treasure Island (1911)]]
+
+From https://en.wikipedia.org/wiki/N._C._Wyeth (fetched 17 Dec 2026):
+p://artsedge.kennedy-center.org/content/2154/2154_illustrationwyeth_ncwyethbio.pdf| access-date= February 21, 2007|archive-url = https://web.archive.org/web/20070210110823/http://artsedge.kennedy-center.org/content/2154/2154_illustrationwyeth_ncwyethbio.pdf |archive-date = February 10, 2007}}</ref> Wyeth created more than 3,000 paintings and illustrated 112 books<ref name=Smithsonian-Andrew>{{cite magazine| author= Adams, Henry| title= Wyeth's World| magazine= Smithsonian|date=June 2006| url= http://www.smithsonianmagazine.com/issues/2006/june/wyeth.php?page=2| access-date= February 21, 2007}}</ref> &mdash; 25 of them for ''[[Charles Scribner's Sons|Scribne

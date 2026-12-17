@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=From ''[https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=1up&seq=1 A Child's Book of Stories]'' by Penrhyn W.  Coussens, illustrated by Jessie Willcox Smith. New York: Duffield and Company, 1911.}}
+|date=1911
+|source=https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847
+|author=Jessie Willcox Smith 
+|permission=
+|other versions=<gallery>Jack ^ the Beanstalk - panoramio.jpg
+Jack ^ the Beanstalk - Taken on the Tuesday, 3rd January 2012 at 11-24am. - panoramio.jpg
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:A Child's Book of Stories]]
+[[Category:Jack and the Beanstalk]]

@@ -1,0 +1,33 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist            = {{Creator:John Tenniel}}
+|title             = 
+|description       = {{en|1=Illustration from ''The Nursery "Alice", containing twenty coloured enlargements from Tenniel's illustrations to "Alice's Adventures in Wonderland," with text adapted to nursery readers'' by Lewis Carroll. (London: Macmillan and Co. 1890)
+(Taken from British Library item Cup.410.g.74)}}
+|date              = 1890
+|medium            = 
+|dimensions        = 
+|institution       = {{Institution:British Library}}
+|location          =
+|references        =
+|object history    =
+|credit line       =
+|inscriptions      =
+|notes             = 
+|accession number  = Cup.410.g.74. 
+|source            = 
+{{British Library image
+  |ms-shelfmark=
+  |shelfmark=Cup.410.g.74.
+  |url=http://www.bl.uk/romantics-and-victorians/articles/understanding-alice
+}}
+|permission        = {{PD-100}}
+|other_versions    = 
+}}
+
+
+
+[[Category:British Library - Off the Map Alice Collection - Wonderland]]
+[[Category:The Nursery Alice (1890)]]
+[[Category:Alice and Caterpillar]]
+[[Category:Hookahs in art]]

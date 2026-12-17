@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:Smithsnowred.jpg):
+Commons file: Smithsnowred.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1="Snow White and Rose Red" <small>([https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=20 source])</small>. From ''[https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=1up&seq=1 A Child's Book of Stories]'' by Penrhyn W.  Coussens <small>([https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=180 link] to page)</small>, illustrated by Jessie Willcox Smith. New York: Duffield and Company, 1911.}}
+|date=1911
+|source=https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=180
+|author={{Creator:Jessie Willcox Smith}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:A Child's Book of Stories]]
+[[Category:Snow White and Rose Red]]
+
+From https://en.wikipedia.org/wiki/Jessie_Willcox_Smith (fetched 17 Dec 2026):
+ted stories and articles for clients such as ''[[The Century Magazine|Century]]'', ''[[Collier's]]'', ''[[Frank Leslie's Illustrated Newspaper|Leslie's Weekly]]'', ''[[Harper's Magazine|Harper's]]'', ''[[McClure's]]'', ''[[Charles Scribner's Sons|Scribners]]'', and the ''[[Ladies' Home Journal]]''. She had an ongoing relationship with ''[[Good Housekeeping]]'', which included a long-running [[Mother Goose]] series of illustrations and also the creation of all the ''Good Housekeeping'' covers from December 1917 to 1933. Smith illustrated over sixty books, including notable works like [[Louisa May Alcott]]'s ''[[Little Women]]'' and ''[[An Old-Fashioned Girl]]'', [[Henry Wadsworth Longfellow]]'s ''[[Evangeline]]'', and [[Rober

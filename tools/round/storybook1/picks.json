@@ -1,0 +1,959 @@
+[
+{
+"t": "File:Jabberwocky.jpg",
+"w": 4238,
+"h": 6362,
+"c": "John Tenniel's illustrations of Through the Looking-Glass and What Alice Found There",
+"k": "tenniel",
+"r": 1,
+"i": 1
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 23.jpg",
+"w": 2808,
+"h": 3785,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 10
+},
+{
+"t": "File:Alice par John Tenniel 30.png",
+"w": 2482,
+"h": 3614,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 38
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 01.jpg",
+"w": 2672,
+"h": 3856,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 20
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 42.jpg",
+"w": 2623,
+"h": 3531,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 30
+},
+{
+"t": "File:Humpty Dumpty Tenniel.png",
+"w": 1881,
+"h": 2048,
+"c": "John Tenniel's illustrations of Through the Looking-Glass and What Alice Found There",
+"k": "tenniel",
+"r": 1,
+"i": 26
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 10.jpg",
+"w": 2654,
+"h": 2862,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 62
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 34.jpg",
+"w": 2677,
+"h": 3162,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 54
+},
+{
+"t": "File:De Alice's Abenteuer im Wunderland Carroll pic 31.jpg",
+"w": 2431,
+"h": 3054,
+"c": "John Tenniel's illustrations of Alice's Adventures in Wonderland",
+"k": "tenniel",
+"r": 0,
+"i": 66
+},
+{
+"t": "File:John Tenniel - Illustration from The Nursery Alice (1890) - c03757 07.jpg",
+"w": 2000,
+"h": 1357,
+"c": "The Nursery Alice (1890)",
+"k": "tenniel",
+"r": 2,
+"i": 60
+},
+{
+"t": "File:John Tenniel - Illustration from The Nursery Alice (1890) - c06543 03.jpg",
+"w": 1440,
+"h": 2000,
+"c": "The Nursery Alice (1890)",
+"k": "tenniel",
+"r": 2,
+"i": 27
+},
+{
+"t": "File:PSM V85 D618 Dropping the pilot bismarck.png",
+"w": 1782,
+"h": 2742,
+"c": "Dropping the Pilot",
+"k": "tenniel",
+"r": 3,
+"i": 13
+},
+{
+"t": "File:Beatrix Potter -The tailor Mouse.jpg",
+"w": 1344,
+"h": 1536,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 100
+},
+{
+"t": "File:Beatrix Potter - The Tailor of Gloucester p.47.jpg",
+"w": 1287,
+"h": 1536,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 109
+},
+{
+"t": "File:Beatrix Potter - The Tailor of Gloucester p.14.jpg",
+"w": 1267,
+"h": 1536,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 127
+},
+{
+"t": "File:Beatrix Potter - The Tailor of Gloucester p.23.jpg",
+"w": 1278,
+"h": 1536,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 114
+},
+{
+"t": "File:Beatrix Potter - The Tailor of Gloucester p.53.jpg",
+"w": 1269,
+"h": 1536,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 125
+},
+{
+"t": "File:Squireel Nutkin 2.jpeg",
+"w": 1032,
+"h": 1194,
+"c": "The Tale of Squirrel Nutkin",
+"k": "potter",
+"r": 1,
+"i": 97
+},
+{
+"t": "File:Squirrel Nutkin Mr Brown.jpg",
+"w": 1029,
+"h": 1176,
+"c": "The Tale of Squirrel Nutkin",
+"k": "potter",
+"r": 1,
+"i": 101
+},
+{
+"t": "File:Benjamin bunny onions.jpg",
+"w": 1050,
+"h": 1200,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 137
+},
+{
+"t": "File:Beatrix Potter, Benjamin Bunny, Mrs Rabbits shop.jpg",
+"w": 1046,
+"h": 1200,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 138
+},
+{
+"t": "File:Beatrix Potter, Mrs Tiggy-Winkle, Frontispiece.jpg",
+"w": 1022,
+"h": 1184,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"i": 826
+},
+{
+"t": "File:BeatrixPotter MrsTiggyWinkle-22.jpg",
+"w": 1059,
+"h": 1182,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"r": 0,
+"i": 139
+},
+{
+"t": "File:Jemima1.jpg",
+"w": 1012,
+"h": 1200,
+"c": "Illustrations of children's books by Beatrix Potter",
+"k": "potter",
+"i": 829
+},
+{
+"t": "File:Attack on a Galleon.jpg",
+"w": 2668,
+"h": 3298,
+"c": "Howard Pyle's Book of Pirates",
+"k": "pyle",
+"r": 0,
+"i": 150
+},
+{
+"t": "File:Pyle pirates city.jpg",
+"w": 1968,
+"h": 2952,
+"c": "Howard Pyle's Book of Pirates",
+"k": "pyle",
+"r": 0,
+"i": 198
+},
+{
+"t": "File:Bunker Hill by Pyle.jpg",
+"w": 1599,
+"h": 1060,
+"c": "Paintings by Howard Pyle",
+"k": "pyle",
+"r": 1,
+"i": 166
+},
+{
+"t": "File:Howard Pyle - ‘My hatred of him seemed suddenly to have taken to itself wings’ (A Wounded Enemy) - Google Art Project.jpg",
+"w": 4001,
+"h": 2838,
+"c": "Paintings by Howard Pyle",
+"k": "pyle",
+"r": 1,
+"i": 141
+},
+{
+"t": "File:P2, Harper's Magazine, 1907--The Rat Trap.jpg",
+"w": 2600,
+"h": 3952,
+"c": "Illustrations by Howard Pyle",
+"k": "pyle",
+"r": 2,
+"i": 207
+},
+{
+"t": "File:Arthur-Pyle How Arthur drew forth ye sword.JPG",
+"w": 1284,
+"h": 1500,
+"c": "The Story of King Arthur and His Knights",
+"k": "pyle",
+"r": 4,
+"i": 197
+},
+{
+"t": "File:Arthur-Pyle Queen Morgana le Fey.JPG",
+"w": 1334,
+"h": 1500,
+"c": "The Story of King Arthur and His Knights",
+"k": "pyle",
+"r": 4,
+"i": 164
+},
+{
+"t": "File:Pyle pirates deckfight edited.jpg",
+"w": 1992,
+"h": 2992,
+"c": "Howard Pyle's Book of Pirates",
+"k": "pyle",
+"r": 0,
+"i": 178
+},
+{
+"t": "File:Pg 196 - The Buccaneer was a Picturesque Fellow.jpg",
+"w": 1468,
+"h": 2252,
+"c": "Howard Pyle's Book of Pirates",
+"k": "pyle",
+"i": 842
+},
+{
+"t": "File:Pg 084 - Kidd on the Deck of the Adventure Galley.jpg",
+"w": 1356,
+"h": 2126,
+"c": "Howard Pyle's Book of Pirates",
+"k": "pyle",
+"i": 843
+},
+{
+"t": "File:Pyle pirate marooned.jpg",
+"w": 2816,
+"h": 1776,
+"c": "Harper's Magazine illustrations by Howard Pyle",
+"k": "pyle",
+"i": 844
+},
+{
+"t": "File:The Mermaid (1910) by Howard Pyle.jpg",
+"w": 825,
+"h": 1200,
+"c": "Paintings by Howard Pyle",
+"k": "pyle",
+"i": 846
+},
+{
+"t": "File:TI-parrot.jpg",
+"w": 4200,
+"h": 5178,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 212
+},
+{
+"t": "File:One More Step, Mr. Hands.jpg",
+"w": 4050,
+"h": 4964,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 219
+},
+{
+"t": "File:Treasure Island-Scribner's-1911.jpg",
+"w": 2625,
+"h": 3774,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 239
+},
+{
+"t": "File:TI-JimHawkins.jpg",
+"w": 2042,
+"h": 2624,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 251
+},
+{
+"t": "File:N. C. Wyeth - Captain Smollet Defies the Mutineers.jpg",
+"w": 3096,
+"h": 3746,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 233
+},
+{
+"t": "File:TI-billy.jpg",
+"w": 2056,
+"h": 2594,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 269
+},
+{
+"t": "File:TI-BlackDog.jpg",
+"w": 2056,
+"h": 2585,
+"c": "Treasure Island (1911)",
+"k": "wyeth",
+"r": 2,
+"i": 275
+},
+{
+"t": "File:Boys King Arthur - N. C. Wyeth - title page.jpg",
+"w": 1700,
+"h": 2208,
+"c": "The Boy's King Arthur (1922)",
+"k": "wyeth",
+"r": 3,
+"i": 220
+},
+{
+"t": "File:Boys King Arthur - N. C. Wyeth - p246.jpg",
+"w": 1603,
+"h": 1991,
+"c": "The Boy's King Arthur (1922)",
+"k": "wyeth",
+"r": 3,
+"i": 234
+},
+{
+"t": "File:Boys King Arthur - N. C. Wyeth - p38.jpg",
+"w": 1600,
+"h": 1983,
+"c": "The Boy's King Arthur (1922)",
+"k": "wyeth",
+"r": 3,
+"i": 252
+},
+{
+"t": "File:The mysterious stranger (1922) (14784051035).jpg",
+"w": 2448,
+"h": 3596,
+"c": "The Mysterious Stranger (1922)",
+"k": "wyeth",
+"r": 5,
+"i": 215
+},
+{
+"t": "File:N. C. Wyeth Robin Hood Nottingham 1917 illustration.jpg",
+"w": 2528,
+"h": 3562,
+"c": "Robin Hood and his Adventures (1902, Creswick)",
+"k": "wyeth",
+"r": 7,
+"i": 216
+},
+{
+"t": "File:A Apple Pie, C.jpg",
+"w": 1574,
+"h": 1302,
+"c": "A Apple Pie",
+"k": "greenaway",
+"r": 2,
+"i": 291
+},
+{
+"t": "File:The Cherry Woman - Kate Greenaway - 62 1924 118.jpg",
+"w": 2093,
+"h": 2480,
+"c": "Kate Greenaway",
+"k": "greenaway",
+"r": 0,
+"i": 319
+},
+{
+"t": "File:The Garden Seat - Kate Greenaway - 62 1924 111.jpg",
+"w": 2480,
+"h": 2019,
+"c": "Kate Greenaway",
+"k": "greenaway",
+"r": 0,
+"i": 320
+},
+{
+"t": "File:Kate Greenaway - The Elf Ring.jpg",
+"w": 2216,
+"h": 2754,
+"c": "Kate Greenaway",
+"k": "greenaway",
+"r": 0,
+"i": 316
+},
+{
+"t": "File:Two Children with Staffs LACMA M.46.7.17.jpg",
+"w": 1843,
+"h": 2100,
+"c": "Kate Greenaway",
+"k": "greenaway",
+"r": 0,
+"i": 325
+},
+{
+"t": "File:Little Red Riding Hood - J. W. Smith.jpg",
+"w": 1900,
+"h": 2734,
+"c": "A Child's Book of Stories",
+"k": "jwsmith",
+"r": 1,
+"i": 336
+},
+{
+"t": "File:At the back of the North Wind (1919) (14773111653).jpg",
+"w": 2120,
+"h": 2756,
+"c": "At the back of the North Wind (1919)",
+"k": "jwsmith",
+"r": 2,
+"i": 365
+},
+{
+"t": "File:Water Babies(Restored, Alternate crop 2).jpg",
+"w": 1977,
+"h": 2692,
+"c": "The Water Babies (1916, Smith)",
+"k": "jwsmith",
+"r": 3,
+"i": 352
+},
+{
+"t": "File:Smithsnowred.jpg",
+"w": 1517,
+"h": 2256,
+"c": "A Child's Book of Stories",
+"k": "jwsmith",
+"r": 1,
+"i": 364
+},
+{
+"t": "File:A Child's Book of Stories The Goose Girl.jpg",
+"w": 1526,
+"h": 2229,
+"c": "A Child's Book of Stories",
+"k": "jwsmith",
+"r": 1,
+"i": 378
+},
+{
+"t": "File:A Child's Book of Stories Jack and the Bean-stalk.jpg",
+"w": 1533,
+"h": 2238,
+"c": "A Child's Book of Stories",
+"k": "jwsmith",
+"r": 1,
+"i": 357
+},
+{
+"t": "File:Children's book week, November 15th to 20th 1920. More books in the home! - DPLA - 48cd3747e3dc7047bcc70d271e164c18.jpg",
+"w": 2874,
+"h": 4518,
+"c": "Illustrations by Jessie Willcox Smith",
+"k": "jwsmith",
+"r": 0,
+"i": 394
+},
+{
+"t": "File:Elizabeth Shippen Green, Life was made for love and cheer, 1904.jpg",
+"w": 3147,
+"h": 5194,
+"c": "Elizabeth Shippen Green",
+"k": "esgreen",
+"r": 0,
+"i": 395
+},
+{
+"t": "File:The Journey.jpg",
+"w": 2996,
+"h": 4480,
+"c": "Elizabeth Shippen Green",
+"k": "esgreen",
+"r": 0,
+"i": 397
+},
+{
+"t": "File:P535, Harper's Magazine 1907--The Navarrese.jpg",
+"w": 2792,
+"h": 4416,
+"c": "Elizabeth Shippen Green",
+"k": "esgreen",
+"r": 0,
+"i": 404
+},
+{
+"t": "File:P531, Harper's Magazine 1907--The Navarrese.jpg",
+"w": 2872,
+"h": 4504,
+"c": "Elizabeth Shippen Green",
+"k": "esgreen",
+"r": 0,
+"i": 400
+},
+{
+"t": "File:The Wonderful Wizard of Oz Book - p81.jpg",
+"w": 3413,
+"h": 4517,
+"c": "Illustrations of The Wonderful Wizard of Oz by William Wallace Denslow",
+"k": "denslow",
+"r": 0,
+"i": 443
+},
+{
+"t": "File:The Wonderful Wizard of Oz Book - p123.jpg",
+"w": 3552,
+"h": 4792,
+"c": "Illustrations of The Wonderful Wizard of Oz by William Wallace Denslow",
+"k": "denslow",
+"r": 0,
+"i": 428
+},
+{
+"t": "File:The Wonderful Wizard of Oz Book - p103.jpg",
+"w": 3563,
+"h": 4622,
+"c": "Illustrations of The Wonderful Wizard of Oz by William Wallace Denslow",
+"k": "denslow",
+"r": 0,
+"i": 431
+},
+{
+"t": "File:The Wonderful Wizard of Oz Book - p41.jpg",
+"w": 3168,
+"h": 4472,
+"c": "Illustrations of The Wonderful Wizard of Oz by William Wallace Denslow",
+"k": "denslow",
+"r": 0,
+"i": 468
+},
+{
+"t": "File:Black sheep Denslow.jpg",
+"w": 2012,
+"h": 2515,
+"c": "William Wallace Denslow",
+"k": "denslow",
+"r": 1,
+"i": 441
+},
+{
+"t": "File:Queen of Hearts Mother Goose2.jpg",
+"w": 1558,
+"h": 2085,
+"c": "William Wallace Denslow",
+"k": "denslow",
+"r": 1,
+"i": 467
+},
+{
+"t": "File:The marvelous land of Oz; being an account of the further adventures of the Scarecrow and Tin Woodman a sequel to the Wizard of Oz (1904) (14752972562).jpg",
+"w": 2256,
+"h": 2902,
+"c": "The Marvelous Land of Oz",
+"k": "neill",
+"r": 1,
+"i": 492
+},
+{
+"t": "File:Ozma of Oz (1907) p136.jpg",
+"w": 1470,
+"h": 2065,
+"c": "Illustrations of Ozma of Oz (1907) by John R. Neill",
+"k": "neill",
+"r": 3,
+"i": 486
+},
+{
+"t": "File:PolychromeColor.JPG",
+"w": 1294,
+"h": 1846,
+"c": "The Tin Woodman of Oz",
+"k": "neill",
+"r": 6,
+"i": 505
+},
+{
+"t": "File:Frogman and Patchwork Girl Btwn Pg 224 and 225.jpg",
+"w": 1549,
+"h": 2178,
+"c": "The Lost Princess of Oz",
+"k": "neill",
+"r": 4,
+"i": 511
+},
+{
+"t": "File:Theodor Kittelsen - The Water Sprite - NG.K&H.B.03202 - National Museum of Art, Architecture and Design.jpg",
+"w": 10976,
+"h": 7836,
+"c": "Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 1,
+"i": 528
+},
+{
+"t": "File:Theodor Kittelsen - The Sea Monster - NG.M.01984 - National Museum of Art, Architecture and Design.jpg",
+"w": 3524,
+"h": 4000,
+"c": "Paintings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 0,
+"i": 548
+},
+{
+"t": "File:Theodor Kittelsen - Kvitebjørn kong Valemon - White Bear King Valemon - NMK.LAAN.2025.0150 - National Museum of Art, Architecture and Design.jpg",
+"w": 2958,
+"h": 4000,
+"c": "Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 1,
+"i": 589
+},
+{
+"t": "File:Theodor Kittelsen - Far, far away Soria Moria Palace shimmered like Gold - Google Art Project.jpg",
+"w": 7546,
+"h": 4955,
+"c": "Google Art Project works by Theodor Kittelsen",
+"k": "kittelsen",
+"r": 3,
+"i": 523
+},
+{
+"t": "File:Theodor Kittelsen - Pesta on the Stairs - NG.K&H.1982.0026 - National Museum of Art, Architecture and Design.jpg",
+"w": 6018,
+"h": 7184,
+"c": "Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 1,
+"i": 568
+},
+{
+"t": "File:Theodor Kittelsen - She covers the whole country - NG.K&H.B.00061 - National Museum of Art, Architecture and Design.jpg",
+"w": 7260,
+"h": 9254,
+"c": "Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 1,
+"i": 556
+},
+{
+"t": "File:Theodor Kittelsen - Stooks of Corn in Moon light - NG.K&H.B.00110 - National Museum of Art, Architecture and Design.jpg",
+"w": 12100,
+"h": 8522,
+"c": "Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 1,
+"i": 521
+},
+{
+"t": "File:Theodor Kittelsen - Skovtrold (1899).jpg",
+"w": 1181,
+"h": 1582,
+"c": "Paintings by Theodor Kittelsen",
+"k": "kittelsen",
+"r": 0,
+"i": 579
+},
+{
+"t": "File:Theodor Severin Kittelsen (Norwegian, 1857-1914) Da Huldra forsvant (1908), watercolor and pencil on paper.jpg",
+"w": 3543,
+"h": 2367,
+"c": "Works by Theodor Kittelsen",
+"k": "kittelsen",
+"r": 4,
+"i": 552
+},
+{
+"t": "File:Theodor Kittelsen - The twelve Wild Ducks - NG.M.00488 - National Museum of Art, Architecture and Design.jpg",
+"w": 4000,
+"h": 3003,
+"c": "Paintings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design",
+"k": "kittelsen",
+"r": 0,
+"i": 562
+},
+{
+"t": "File:Robinson W. Heath (1872-1944) Spring cleaning in Noah's Ark (poster 1974) originally published in The Bystander 1925-04-22 SLSA State Library South Australia clrci21152676.jpg",
+"w": 6806,
+"h": 9150,
+"c": "William Heath Robinson",
+"k": "whrobinson",
+"r": 2,
+"i": 592
+},
+{
+"t": "File:Heath Robinson WWI.png",
+"w": 2862,
+"h": 3937,
+"c": "William Heath Robinson",
+"k": "whrobinson",
+"r": 2,
+"i": 600
+},
+{
+"t": "File:Shakespeare's comedy of A midsummer-night's dream (1914) (14729840016).jpg",
+"w": 1826,
+"h": 2540,
+"c": "Shakespeare's comedy of A midsummer-night's dream (1914)",
+"k": "whrobinson",
+"r": 1,
+"i": 591
+},
+{
+"t": "File:Shakespeare's comedy of A midsummer-night's dream (1914) (14750493714).jpg",
+"w": 1770,
+"h": 2402,
+"c": "Shakespeare's comedy of A midsummer-night's dream (1914)",
+"k": "whrobinson",
+"r": 1,
+"i": 649
+},
+{
+"t": "File:Page facing 64 of Andersen's fairy tales (Robinson).jpg",
+"w": 2018,
+"h": 2644,
+"c": "Hans Andersen's fairy tales (Robinson)",
+"k": "whrobinson",
+"r": 4,
+"i": 642
+},
+{
+"t": "File:The Snow Queen.jpg",
+"w": 1969,
+"h": 2833,
+"c": "William Heath Robinson",
+"k": "whrobinson",
+"r": 2,
+"i": 647
+},
+{
+"t": "File:1910s ILLUSTRATION FAIRY TALE PRINCE AND DRAGON BY WARWICK GOBLE.jpg",
+"w": 2600,
+"h": 1822,
+"c": "Illustrations by Warwick Goble",
+"k": "goble",
+"r": 0,
+"i": 650
+},
+{
+"t": "File:Sita finds Rama among Lotus blooms.jpg",
+"w": 1692,
+"h": 2652,
+"c": "Illustrations by Warwick Goble",
+"k": "goble",
+"r": 0,
+"i": 655
+},
+{
+"t": "File:Indian myth and legend (1913) (14597490420).jpg",
+"w": 1666,
+"h": 2646,
+"c": "Illustrations by Warwick Goble",
+"k": "goble",
+"r": 0,
+"i": 659
+},
+{
+"t": "File:Shantanu Meets Goddess Ganga by Warivick Goble.jpg",
+"w": 1636,
+"h": 2604,
+"c": "Illustrations by Warwick Goble",
+"k": "goble",
+"r": 0,
+"i": 671
+},
+{
+"t": "File:Mors lilla Olle, illustration av Elsa Beskow, 1903.jpg",
+"w": 4896,
+"h": 6974,
+"c": "Postcards by Elsa Beskow",
+"k": "beskow",
+"r": 0,
+"i": 685
+},
+{
+"t": "File:Elsa Beskow - Tomtebobarnen, färgplansch till 3-e uppslaget - Google Art Project.jpg",
+"w": 3308,
+"h": 2484,
+"c": "Elsa Beskow",
+"k": "beskow",
+"r": 0,
+"i": 708
+},
+{
+"t": "File:Tomtebobarnen, Elsa Beskow.jpg",
+"w": 3487,
+"h": 2461,
+"c": "Postcards by Elsa Beskow",
+"k": "beskow",
+"r": 0,
+"i": 699
+},
+{
+"t": "File:Olles skidfärd s28.jpg",
+"w": 1446,
+"h": 1783,
+"c": "Olles skidfärd",
+"k": "beskow",
+"r": 1,
+"i": 703
+},
+{
+"t": "File:Olles skidfärd s32.jpg",
+"w": 1457,
+"h": 1787,
+"c": "Olles skidfärd",
+"k": "beskow",
+"r": 1,
+"i": 694
+},
+{
+"t": "File:Hey.diddle.diddle.jpeg",
+"w": 1359,
+"h": 1170,
+"c": "Hey diddle diddle and Baby bunting",
+"k": "caldecott",
+"r": 1,
+"i": 716
+},
+{
+"t": "File:Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).jpg",
+"w": 2222,
+"h": 2542,
+"c": "The Diverting History of John Gilpin",
+"k": "caldecott",
+"r": 4,
+"i": 734
+},
+{
+"t": "File:Sing A Song for Sixpence pg 23.jpg",
+"w": 2050,
+"h": 2381,
+"c": "Sing A Song for Sixpence",
+"k": "caldecott",
+"r": 3,
+"i": 729
+},
+{
+"t": "File:Walter Crane - Jugend Nr. 51, 1898.jpg",
+"w": 2762,
+"h": 3685,
+"c": "Illustrations by Walter Crane",
+"k": "crane",
+"r": 3,
+"i": 818
+},
+{
+"t": "File:Walter Crane, Baby's own Aesop p 29.jpg",
+"w": 2469,
+"h": 2541,
+"c": "Baby's Own Aesop",
+"k": "crane",
+"r": 1,
+"i": 809
+},
+{
+"t": "File:Walter Crane, Baby's own Aesop, p 19.jpg",
+"w": 2469,
+"h": 2574,
+"c": "Baby's Own Aesop",
+"k": "crane",
+"r": 1,
+"i": 802
+},
+{
+"t": "File:Imperial Federation, Map of the World Showing the Extent of the British Empire in 1886 (levelled).jpg",
+"w": 9876,
+"h": 7346,
+"c": "Illustrations by Walter Crane",
+"k": "crane",
+"r": 3,
+"i": 783
+},
+{
+"t": "File:Walter T. Crane - La belle Dame Sans Merci (1865).jpg",
+"w": 4000,
+"h": 3174,
+"c": "Paintings by Walter Crane",
+"k": "crane",
+"r": 0,
+"i": 801
+}
+]

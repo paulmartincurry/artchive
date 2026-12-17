@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |author             =Andreas Harvik{{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+ |source             =[https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.03202 National Museum of Art, Architecture and Design]
+ |other_versions     ={{Image extracted|1=Theodor Kittelsen - The Water Sprite - NG.K&H.B.03202 - National Museum of Art, Architecture and Design (cropped).jpg}}
+ |wikidata           =Q116250958
+}} 
+== {{int:license-header}} ==
+{{Licensed-PD-Art|PD-old-auto-expired|cc-by-4.0|deathyear=1914}}
+
+{{DEFAULTSORT:Kittelsen, Theodor; The Water Sprite NG.K&H.B.03202}}
+[[Category:Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Nixes]]
+[[Category:1887 drawings from Norway]]
+[[Category:1887 drawings in Norway]]

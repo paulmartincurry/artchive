@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration of Squirrel Nutkin with Mr. Brown, from ''[[:en:The Tale of Squirrel Nutkin|The Tale of Squirrel Nutkin]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin'']
+|Date=1903
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=<gallery>
+Taleofsquirrelnu00pottuoft24-tb.jpg|Taleofsquirrelnu00pottuoft24-tb.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Squirrel_Nutkin_Mr_Brown.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-05-29 09:04 || 1029×1176 (150620 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>{{Information |Description=Illustration of Squirrel Nutkin with Mr. Brown, from ''[[The Tale of Squirrel Nutkin]]'' |Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin''] |Date=1903 |Author=[[Beatrix Pott</nowiki>''
+|}
+
+[[Category:The Tale of Squirrel Nutkin]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+[[Category:Owls in art]]

@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=pg 23 of Sing A Song for Sixpence.}}
+|date={{other date|~|1890}}
+|source=https://archive.org/details/singsongforsixpe00cald
+|author=Frederick Warne
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-1923}}
+
+[[Category:Sing A Song for Sixpence]]

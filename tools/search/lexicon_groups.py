@@ -30,7 +30,8 @@ Rosalba Carriera, Marie Victoire Lemoine, Sarah Goodridge, Harriet Backer, Helen
 Jane Sutherland, Florence Fuller, Clara Southern, Sarah Purser, Grace Joel, Mina Arndt, Katsushika Ōi, Kiyohara Yukinobu,
 Guan Daosheng, Margaret Macdonald Mackintosh, Florine Stettheimer, María Blanchard, Berenice Abbott, Ellen Thesleff,
 Margareta Haverman, Charlotte Angus, Alice Cordelia Morse, Louise van Panhuys, Sarah Stone, Elizabeth Christie Austen Brown,
-Elizabeth Austen Brown, Mary Bradish Titcomb, Hannah Brown Skeele, Susan Torrey Merritt, Emily Jane Harding Andrews"""
+Elizabeth Austen Brown, Mary Bradish Titcomb, Hannah Brown Skeele, Susan Torrey Merritt, Emily Jane Harding Andrews,
+Beatrix Potter, Kate Greenaway, Jessie Willcox Smith, Elizabeth Shippen Green, Elsa Beskow"""
 women = '@a|' + ' '.join(WOMEN_ARTISTS.split())
 for k in ['women artists', 'female artists', 'women painters', 'female painters', 'art by women', 'paintings by women',
           'women in art history', 'woman artist']:

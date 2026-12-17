@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1="Snow White and Rose Red" <small>([https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=20 source])</small>. From ''[https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=1up&seq=1 A Child's Book of Stories]'' by Penrhyn W.  Coussens <small>([https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=180 link] to page)</small>, illustrated by Jessie Willcox Smith. New York: Duffield and Company, 1911.}}
+|date=1911
+|source=https://babel.hathitrust.org/cgi/pt?id=njp.32101063603847&view=2up&seq=180
+|author={{Creator:Jessie Willcox Smith}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:A Child's Book of Stories]]
+[[Category:Snow White and Rose Red]]

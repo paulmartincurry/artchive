@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=N. C. Wyeth - Captain Smollet Defies the Mutineers}}
+|date=1911
+|source=https://www.flickr.com/photos/22711505@N05/28096487992/in/album-72177720298467028
+|author={{Creator:N. C. Wyeth}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1945}}
+
+[[Category:Treasure Island (1911)]]

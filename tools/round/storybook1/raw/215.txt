@@ -1,0 +1,54 @@
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': mysteriousstrang1922twai ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fmysteriousstrang1922twai%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidmysteriousstrang1922twai The mysterious stranger]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1922 1922] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1920 1920s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorTwain__Mark__1835_1910 Twain, Mark, 1835-1910]<br>
+'''Subjects''': <br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherNew_York___Harper___Brothers New York : Harper &amp; Brothers]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorHarold_B__Lee_Library Harold B. Lee Library]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorBrigham_Young_University Brigham Young University]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/mysteriousstrang1922twai/mysteriousstrang1922twai#page/n46/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/mysteriousstrang1922twai Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidmysteriousstrang1922twai All Images From Book]<br>
+Click here to [https://archive.org/stream/mysteriousstrang1922twai/mysteriousstrang1922twai#page/n46/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''nfess. And at last we were so worried and harassedthat we tried to tell the whole thing, Satan and all—but no, it wouldnt come out. We were hoping andlonging all the time that Satan would come and helpus out of our trouble, but there was no sign of him.Within an hour after the astrologers talk with us,Father Peter was in prison and. the money sealed upand in the hands of the officers of the law. Themoney was in a bag, and Solomon Isaacs said hehad not touched it since he had counted it; his oathwas taken that it was the same money, and that theamount was eleven hundred and seven ducatsFather Peter claimed trial by the ecclesiastical court,but our other priest, Father Adolf, said an ecclesi-astical court hadnt jurisdiction over a suspendedpriest. The bishop upheld him. That settled it;the case would go to trial in the civil court. Thecourt would not sit for some time to come. WilhelmMeidling would be Father Peters lawyer and do thebest he could, of course, but he told us privately 38''<br>
+'''Text Appearing After Image:'''<br>
+''On the Fourth Day Comes the Astrologer fromHis Crumbling Old Tower THE MYSTERIOUS STRANGER that a weak case on his side and all the power andprejudice on the other made the outlook bad. So Margets new happiness died a quick death.No friends came to condole with her, and none wereexpected; an unsigned note withdrew her invitationto the party. There would be no scholars to takelessons. How could she support herself? She couldremain in the house, for the mortgage was paid off,though the government and not poor Solomon Isaacshad the mortgage-money in its grip for the present.Old Ursula, who was cook, chambermaid, house-keeper, laundress, and everything else for FatherPeter, and had been Margets nurse in earlier years,said God would provide. But she said that fromhabit, for she was a good Christian. She meant tohelp in the providing, to make sure, if she couldfind a way. We boys wanted to go and see Marget and showfriendliness for her, but our parents were afraid ofoffending the community''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1922
+|author=Twain, Mark, 1835-1910
+|source=https://www.flickr.com/photos/internetarchivebookimages/14784051035/
+* Source book page: https://archive.org/stream/mysteriousstrang1922twai/mysteriousstrang1922twai#page/n46/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:mysteriousstrang1922twai
+*bookyear:1922
+*bookdecade:1920
+*bookcentury:1900
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Twain__Mark__1835_1910%2F bookauthor:Twain__Mark__1835_1910]
+*bookpublisher:New_York___Harper___Brothers
+*bookcontributor:Harold_B__Lee_Library
+*booksponsor:Brigham_Young_University
+*bookleafnumber:46
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-30}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14784051035|2015-08-23 21:50:21|No known copyright restrictions|}}
+
+
+[[Category:The Mysterious Stranger (1922)]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]

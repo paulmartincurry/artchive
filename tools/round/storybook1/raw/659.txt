@@ -1,0 +1,63 @@
+== {{int:filedesc}} ==
+
+{{information
+|description={{en|1=<br>
+'''Identifier''': indianmythlegend00inmack ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Findianmythlegend00inmack%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidindianmythlegend00inmack Indian myth and legend]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1913 1913] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1910 1910s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorMackenzie__Donald_Alexander__1873_1936 Mackenzie, Donald Alexander, 1873-1936]<br>
+'''Subjects''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectHindu_mythology Hindu mythology]<br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherLondon__Gresham London, Gresham]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorIndiana_University Indiana University]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorIndiana_University Indiana University]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/indianmythlegend00inmack/indianmythlegend00inmack#page/n458/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/indianmythlegend00inmack Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidindianmythlegend00inmack All Images From Book]<br>
+Click here to [https://archive.org/stream/indianmythlegend00inmack/indianmythlegend00inmack#page/n458/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''long they began to pursue them amongthe trees. Then of a sudden the bird which Damayantifollowed spoke to her in human language and said: Damayanti, hear! The noble king Nala dwells inNishadha. Comely is he as a god, nor can his equal befound in the world. Thou art the pearl of women, andhe is the pride of men. If thou wert wed to him, thenwould perfect beauty and noble birth be united. Blessedindeed would be the union of the peerless with the peer-less. Wondering, the maiden listened while the bird con-versed thus strangely, and then she said: Speak alsounto Nala in this manner. The swan made answer: So be It, and thereupontook flight with the others to Nishadha, where it relatedunto Nala all that had taken place. Ever after that day Damayanti ceased to live for her-self alone; all her thoughts were given up to Nala. Shedesired most to sit apart in silent reverie; the bloomfaded from her cheeks, and she grew dejected and melan-choly. Indeed, the maiden yielded up her soul to sorrow,''<br>
+'''Text Appearing After Image:'''<br>
+''DAMAYANTI AND THE SWANFrom the painting hy Jtarivick Goble NALA AND DAMAYANTl 331 and much she sighed in secret, gazing upward and medi-tating, for love had taken possession of her heart; nordid she find pleasure in sleep, or in gentle converse, or inmerry banquets. In the midst of her broken slumbers shewas wont to weep and cry out: Oh, woe is me! The virgin handmaidens read her heart, and theywent before her sire and told that his gentle daughterwas pining for the monarch among men. When Bhimaheard this, he pondered deeply what should be done forDamayanti, and he perceived that her time for thesway am vara ^ had come. So he summoned all thehigh-born rajahs upon earth, saying: O heroes of theworld, come ye to the swayamvara. Then did the whole land resound with the tramplingof elephants and horses and the rumbling of chariots,for the stately princes, followed by their armies, swarmedtowards the court of Bhima. By the strong lord of Vid-arbha were they welcomed with honour, and they s''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1913
+|author=[https://www.flickr.com/people/126377022@N07 Internet Archive Book Images]
+|source=https://www.flickr.com/photos/internetarchivebookimages/14597490420/
+* Source book page: https://archive.org/stream/indianmythlegend00inmack/indianmythlegend00inmack#page/n458/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|
+*bookid:indianmythlegend00inmack
+*bookyear:1913
+*bookdecade:1910
+*bookcentury:1900
+*bookauthor:Mackenzie__Donald_Alexander__1873_1936
+*booksubject:Hindu_mythology
+*bookpublisher:London__Gresham
+*Warwick
+*Goble
+*WarwickGoble
+*bookcontributor:Indiana_University
+*booksponsor:Indiana_University
+*bookleafnumber:458
+*bookcollection:indianauniversitylibrary
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-30}}}}
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14597490420|2015-08-05 12:54:07|No known copyright restrictions|}}
+
+
+[[Category:Damayanti and the hamsa]]
+[[Category:Swans in art of India]]
+[[Category:Illustrations by Warwick Goble]]
+[[Category:Indian myth and legend (1913)]]
+[[Category:Swans in book illustrations]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]

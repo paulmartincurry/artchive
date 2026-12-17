@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Artwork
+|description        = {{en|1=Owned by a private art collctor, on loan in National Museum of Art, Architecture and Design since 2025. }}
+ |author             =Børre Høstland{{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+ |source             =[https://www.nasjonalmuseet.no/en/collection/object/NMK.LAAN.2025.0150 National Museum of Art, Architecture and Design]
+ |other_versions     ={{g|TheodorKittelsen-KvitebjørnKongValemon(1912).JPG}}
+{{g|Kvitebjorn.jpg}}
+ |wikidata           =Q116250415
+}}
+== {{int:license-header}} ==
+{{Licensed-PD-Art|PD-old-auto-expired|cc-by-4.0|deathyear=1914}}
+
+{{DEFAULTSORT:Kittelsen, Theodor; Kvitebjørn kong Valemon, NMK.LAAN.2025.0150}}
+[[Category:Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Bears in fables]]
+[[Category:Female people with animals in art]]
+[[Category:Female people with long hair in art]]
+[[Category:Animals in art of Norway]]
+[[Category:White-Bear-King-Valemon]]
+[[Category:Bear riding in art]]
+[[Category:1912 drawings from Norway]]
+[[Category:1912 drawings in Norway]]

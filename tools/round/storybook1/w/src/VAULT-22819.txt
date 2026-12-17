@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Squirrel_Nutkin_Mr_Brown.jpg):
+Commons file: Squirrel Nutkin Mr Brown.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration of Squirrel Nutkin with Mr. Brown, from ''[[:en:The Tale of Squirrel Nutkin|The Tale of Squirrel Nutkin]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin'']
+|Date=1903
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=<gallery>
+Taleofsquirrelnu00pottuoft24-tb.jpg|Taleofsquirrelnu00pottuoft24-tb.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Squirrel_Nutkin_Mr_Brown.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-05-29 09:04 || 1029×1176 (150620 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>{{Information |Description=Illustration of Squirrel Nutkin with Mr. Brown, from ''[[The Tale of Squirrel Nutkin]]'' |Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin''] |Date=1903 |Author=[[Beatrix Pott</nowiki>''
+|}
+
+[[Category:The Tale of Squirrel Nutkin]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+[[Category:Owls in art]]
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Squirrel_Nutkin (fetched 17 Dec 2026):
+uirrel Nutkin }} '''''The Tale of Squirrel Nutkin''''' is a children's book written and illustrated by [[Beatrix Potter]] and first published by [[Frederick Warne & Co.|Frederick Warne & Co]]. in August [[1903 in literature|1903]]. The story is about an impertinent [[red squirrel]] named Nutkin and his narrow escape from an owl called Old Brown. The book followed Potter's hugely successful ''[[The Tale of Peter Rabbit]]'', and was an instant hit. The now-familiar endpapers of the Peter Rabbit series were introduced in the book. '''''Squirrel Nutkin''''' had its origins in a story and picture letter Potter sent Norah Moore, the daughter of

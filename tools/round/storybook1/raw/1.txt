@@ -1,0 +1,24 @@
+{{Vector version available|Jabberwocky.svg}}
+== {{int:filedesc}} ==
+{{Information
+	| Description = {{en|1="The Jabberwocky". An illustration to the poem [[w:Jabberwocky|Jabberwocky]].<br />First published in Carroll, Lewis. 1871. ''Through the Looking-Glass, and What Alice Found There''.}}
+	| Date = 1871
+	| Author = {{Creator:John Tenniel}}
+	| Source = http://www.alice-in-wonderland.net/resources/analysis/poem-origins/jabberwocky/
+	| Permission =
+	| Other versions =
+<gallery>
+Jabberwocky.svg|Vectorized version (SVG, 4238 × 6362)
+Jabberwocky.png|Identical PNG (4238 × 6362)
+TheJabberwocky.png|Another PNG (4238 × 6362)
+</gallery>
+}}{{Assessments|enwiki=1|enwiki-nom=Jabberwocky}}
+
+== Original upload log from the English Wikipedia ==
+10:46, 1 March 2004 . . [[:en:User:Zanimum|Zanimum]] ([[:en:User talk:Zanimum|Talk]] | [[:en:Special:Contributions/Zanimum|contribs]]) . . 360×535 (80,510 bytes) (Jabberwocky, public domain, was in the original printing of Jabberwock)
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|deathyear=1914}}
+
+[[Category:John Tenniel's illustrations of Through the Looking-Glass and What Alice Found There]]
+[[Category:Jabberwocky]]

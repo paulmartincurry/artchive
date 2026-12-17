@@ -1,0 +1,22 @@
+{{vector version available|Humpty Dumpty Tenniel.svg|Humpty Dumpty Tenniel cropped.svg}}
+== {{int:filedesc}} ==
+{{Information
+	| Description = Illustration of Humpty Dumpty from Through the Looking Glass, by John Tenniel, 1871.
+	| Source = [[:File:Humpty Dumpty Tenniel.jpg|Humpty Dumpty Tenniel.jpg]]
+	| Date = 1871
+	| Author = {{creator:John Tenniel}}
+	| Permission = 
+	| other_versions =
+<gallery>
+Humpty Dumpty Tenniel.svg|SVG version
+Humpty Dumpty Tenniel cropped.svg|Cropped SVG version
+Humpty Dumpty Tenniel.jpg|Original JPEG
+Alice with Humpty Dumpty (Illustration by John Tenniel).png|Similar image, coloured
+</gallery>
+}}
+
+{{PD-old}}
+
+[[Category:John Tenniel's illustrations of Through the Looking-Glass and What Alice Found There]]
+[[Category:Alice (Alice in Wonderland)]]
+[[Category:Humpty Dumpty (Through the Looking-Glass)]]

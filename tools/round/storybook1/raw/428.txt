@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1="Permit me to introduce to you her Majesty, the Queen."}}
+|date=1900
+|source=https://en.wikisource.org/wiki/Page:Baum_-_The_Wonderful_Wizard_of_Oz.djvu/123
+|author=Author Lyman Frank Baum
+Illustrator William Wallace Denslow
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Illustrations of The Wonderful Wizard of Oz by William Wallace Denslow]]
