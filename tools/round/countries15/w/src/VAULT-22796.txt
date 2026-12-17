@@ -1,0 +1,51 @@
+Record (https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(24_of_37).jpg):
+Commons file: Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213 (24 of 37).jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Maindron, Maurice (1857-1911). Photographe
+ |title              = Ensemble de photographies de Tadjoura et Obock (Djibouti)
+ |description        = {{fr|1=Sujet : Tadjoura (Djibouti) -- 1870-1914
+Obock (Djibouti) -- 1870-1914
+Numérisé par le partenaire
+Photographie
+Récits de voyages
+Langue : français
+Éditeur : Maurice Maindron (Djibouti)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1893
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=23|height=27,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45774658r}}
+ |source             = {{fr|1=Bibliothèque Carré d'art / Nîmes, IP074}}
+{{ARK-BNF|ark:/12148/btv1b101044213}} (24/37)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213]]
+Caption read from the print: No. 46. Rue à Tadjourah.
+
+From https://en.wikipedia.org/wiki/Tadjoura (fetched 17 Dec 2026):
+_offset_DST = |coordinates = {{coord|11|47|N|42|53|E|region:DJ|display=inline}} |elevation_footnotes= |elevation_m = 4 |elevation_ft = |postal_code_type = |postal_code = |area_code = |website = |footnotes = }} '''Tadjoura''' ({{langx|aa|Tagórri}}; {{langx|ar|تاجوراء|Tajūrā’}}; {{langx|so|Tajuura}}) is one of the oldest towns in [[Djibouti]] and the capital of the [[Tadjourah Region]]. The town rose to prominence in the early 19th century as an alternative trading port to nearby [[Zeila]]. Lying on the [[Gulf of Tadjoura]], it is home to a population of around 19,000 inhabitants.<ref>{{Cite web |title=Tadjourah (City, Djibouti) - Popul
+
+From https://en.wikipedia.org/wiki/Tadjoura (fetched 17 Dec 2026):
+on_footnotes= |elevation_m = 4 |elevation_ft = |postal_code_type = |postal_code = |area_code = |website = |footnotes = }} '''Tadjoura''' ({{langx|aa|Tagórri}}; {{langx|ar|تاجوراء|Tajūrā’}}; {{langx|so|Tajuura}}) is one of the oldest towns in [[Djibouti]] and the capital of the [[Tadjourah Region]]. The town rose to prominence in the early 19th century as an alternative trading port to nearby [[Zeila]]. Lying on the [[Gulf of Tadjoura]], it is home to a population of around 19,000 inhabitants.<ref>{{Cite web |title=Tadjourah (City, Djibouti) - Population Statistics, Charts, Map and Location |url=https://www.citypopulation.de/en/djibouti/admin/tadjourah/41__tadjourah/ |access-d

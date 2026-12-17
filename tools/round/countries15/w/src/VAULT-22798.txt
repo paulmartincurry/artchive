@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(04_of_37).jpg):
+Commons file: Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213 (04 of 37).jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Maindron, Maurice (1857-1911). Photographe
+ |title              = Ensemble de photographies de Tadjoura et Obock (Djibouti)
+ |description        = {{fr|1=Sujet : Tadjoura (Djibouti) -- 1870-1914
+Obock (Djibouti) -- 1870-1914
+Numérisé par le partenaire
+Photographie
+Récits de voyages
+Langue : français
+Éditeur : Maurice Maindron (Djibouti)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1893
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=23|height=27,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45774658r}}
+ |source             = {{fr|1=Bibliothèque Carré d'art / Nîmes, IP074}}
+{{ARK-BNF|ark:/12148/btv1b101044213}} (4/37)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213]]
+Caption read from the print: No. 5. Donkali d'Obock.
+
+From https://en.wikipedia.org/wiki/Obock (fetched 17 Dec 2026):
+t|240px|The French traders settlement and the coal depot in the mid 1880s.]] The site was not the subject of any occupation, just visited by the ships of the [[naval]] divisions assigned to the [[Indian Ocean]], until the installation of trader Pierre Arnoux in 1881, followed by [[Paul Soleillet]]. Obock became a true colony in 1884 with the arrival in August of [[Léonce Lagarde]], who established an administration and extended French possession in the [[Gulf of Tadjoura]], forming the Territory of Obock and outbuildings, with Obock as its capital. By 1885, Obock had 800 inhabitants and a [[school]]. However, the anchorage was

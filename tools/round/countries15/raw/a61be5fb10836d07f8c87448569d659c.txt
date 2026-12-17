@@ -1,0 +1,42 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Maindron, Maurice (1857-1911). Photographe
+ |title              = Ensemble de photographies de Tadjoura et Obock (Djibouti)
+ |description        = {{fr|1=Sujet : Tadjoura (Djibouti) -- 1870-1914
+Obock (Djibouti) -- 1870-1914
+Numérisé par le partenaire
+Photographie
+Récits de voyages
+Langue : français
+Éditeur : Maurice Maindron (Djibouti)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1893
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=23|height=27,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45774658r}}
+ |source             = {{fr|1=Bibliothèque Carré d'art / Nîmes, IP074}}
+{{ARK-BNF|ark:/12148/btv1b101044213}} (16/37)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213]]

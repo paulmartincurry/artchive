@@ -1,0 +1,51 @@
+Record (https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(01_of_37).jpg):
+Commons file: Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213 (01 of 37).jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Maindron, Maurice (1857-1911). Photographe
+ |title              = Ensemble de photographies de Tadjoura et Obock (Djibouti)
+ |description        = {{fr|1=Sujet : Tadjoura (Djibouti) -- 1870-1914
+Obock (Djibouti) -- 1870-1914
+Numérisé par le partenaire
+Photographie
+Récits de voyages
+Langue : français
+Éditeur : Maurice Maindron (Djibouti)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1893
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=23|height=27,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45774658r}}
+ |source             = {{fr|1=Bibliothèque Carré d'art / Nîmes, IP074}}
+{{ARK-BNF|ark:/12148/btv1b101044213}} (1/37)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Ensemble de photographies de Tadjoura et Obock (Djibouti) - btv1b101044213]]
+Caption read from the print: No. 1. Chefs de Caravanes (Danakil de Tadjourah).
+
+From https://en.wikipedia.org/wiki/Afar_people (fetched 17 Dec 2026):
+>{{cite book|last=Joireman|first=Sandra F.|author-link=Sandra Joireman|title=Institutional Change in the Horn of Africa: The Allocation of Property Rights and Implications for Development|year=1997|publisher=Universal-Publishers|page=1|isbn=1581120001}}</ref> }} The '''Afar''' ({{langx|aa|Qafár}}), also known as the '''Danakil''', '''Adali''' and '''Odali''', are a [[Cushitic peoples|Cushitic]] [[ethnic group]] inhabiting the [[Horn of Africa]].<ref name="Elsevier">{{Cite book |date=2010 |title=Concise Encyclopedia of Languages of the World |publisher=Elsevier |isbn=9780080877754 |url=https://books.google.com/books?id=F2SRq
+
+From https://en.wikipedia.org/wiki/Tadjoura (fetched 17 Dec 2026):
+litical or commercial importance."<ref>Abir, ''Era of the Princes'', pp. 20f</ref> Tadjoura owed this success to possessing a major [[slavery|slave market]]; Pankhurst suggests that a rough estimate of 6,000 [[people]] a year left Ethiopia through Tadjoura and [[Zeila]].<ref>Pankhurst, p. 83.</ref> The other important commodity sold in Tadjoura in the 19th century was [[ivory]], brought by [[Caravan (travellers)|caravan]]s from [[Aliyu Amba]].<ref>Pankhurst, p. 249.</ref> Other goods exported included [[wheat]], [[durra]], [[honey]], [[gold]], [[ostrich]] feathers, [[senna (plant)|senna]], [[madder]], and [[civetone]]. The value of trade in 1880-1 was estimated at the time as 29,656 [[rupee]]s in exports and 18,513 r

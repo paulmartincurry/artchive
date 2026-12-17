@@ -1,0 +1,47 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Gallois, Eugène (1856-1916). Auteur de la conférence. Photographe de l'oeuvre reproduite
+Radiguet et Massiot. Photographe
+ |title              = Mutzamodou. Port d'Anjouan. [Moutsamoudou] / Cl[iché] Eug[ène] Gallois
+ |description        = {{fr|1=Sujet : Bateaux -- Comores
+Ports -- Comores
+Anjouan, Île d'
+Moutsamoudou
+Comores
+Paysages de mer
+Paysages de montagne
+Appartient à l’ensemble documentaire : PhoVerre3
+Couverture : Comores
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1902|1908}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=10|height=8,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb47234884f}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Société de Géographie, SG XEO-293}}
+{{ARK-BNF|ark:/12148/btv1b53279923m}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1916}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1900-1910)]]
