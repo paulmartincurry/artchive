@@ -2347,7 +2347,7 @@
     @media (max-width: 600px) { .pv-welcome-in { width: 100%; padding: 30px 26px 30px; } .pv-welcome h2 { font-size: 1.55rem; } .pv-welcome p { font-size: 0.92rem; } .pv-welcome p span { white-space: normal; text-wrap: balance; } .pv-welcome p span + span { margin-top: 6px; } }
     .pv-letters { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border); opacity: 0; transition: opacity 700ms ease 1020ms; }
     .pv-welcome.show .pv-letters { opacity: 1; }
-    .pv-letters label { display: block; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .pv-letters label { display: block; font-size: 0.92rem; line-height: 1.55; color: var(--text-muted); margin-bottom: 12px; }   /* plain sentence, not a caps label (Paul, 17 Dec 2026) */
     .pv-letters div { display: flex; gap: 10px; }
     .pv-letters input { flex: 1; min-width: 0; background: none; border: 0; border-bottom: 1px solid var(--border-rule); color: var(--text); font: inherit; font-size: 0.95rem; padding: 6px 0; outline: none; border-radius: 0; }
     .pv-letters input:focus { border-bottom-color: var(--border-active); }
@@ -9037,7 +9037,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const BD = (window.ARTCHIVE || {}).buttondown;
     if (BD) {
       const f = document.createElement('form'); f.className = 'pv-letters'; f.noValidate = true;
-      f.innerHTML = '<label for="pvLetterEmail">Letters, now and then</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p>';
+      f.innerHTML = '<label for="pvLetterEmail">Sign up for the Artchive newsletter for Color of the Week collections, regional highlights from all around the world, and more.</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p>';
       card.querySelector('.pv-welcome-in').appendChild(f);
       ['click', 'wheel', 'touchmove'].forEach(ev => f.addEventListener(ev, e => e.stopPropagation(), { passive: ev !== 'click' }));
       const msg = f.querySelector('.pv-letters-msg'), inp = f.querySelector('input');
@@ -9053,8 +9053,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       });
     }
     card.querySelector('.pv-mail').addEventListener('click', e => e.stopPropagation());
-    // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card.
-    const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Using what you find';
+    // Rights FAQ (11 Dec 2026, Paul's yes): one quiet link at the foot of the card. Reads "Questions?" since 17 Dec 2026.
+    const faq = document.createElement('a'); faq.className = 'pv-faq'; faq.href = 'rights.html'; faq.textContent = 'Questions?';
     card.querySelector('.pv-welcome-in').appendChild(faq);
     faq.addEventListener('click', e => { e.stopPropagation(); try { localStorage.setItem('pvWelcomeSeen', '1'); } catch (x) {} });
     let lastFocus = null;
