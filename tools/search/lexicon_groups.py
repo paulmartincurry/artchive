@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Maker groups and use-phrases in data/lexicon.json (17 Dec 2026).
+
+Two kinds of entry the search reads specially (index.html, "Search by meaning"):
+  "@Name, Name, ..."   a group of makers: works by those makers lead, and the words of the
+                       search itself ("women", "artists") no longer count as title matches.
+  "=words, words"      a use, not a subject ("album cover"): the search runs on these words
+                       instead, wherever the phrase sits in what was typed.
+Run after editing the lists below; it rewrites only the keys named here.
+"""
+import json, os
+P = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'lexicon.json')
+L = json.load(open(P, encoding='utf-8'))
+
+WOMEN_ARTISTS = """Artemisia Gentileschi, Mary Cassatt, Berthe Morisot, Käthe Kollwitz, Gertrude Käsebier, Helen Hyde,
+Mary Vaux Walcott, Maria Sibylla Merian, Helene Schjerfbeck, Dorothea Lange, Pamela Colman Smith, Julia Margaret Cameron,
+Rosa Bonheur, Emily Carr, Marianne North, Judith Leyster, Paula Modersohn-Becker, Gwen John, Anna Atkins, Frances Hodgkins,
+Vigée Le Brun, Camille Claudel, Georgia O'Keeffe, Virginia Frances Sterrett, Rachel Ruysch, Anna Ancher, Lilly Martin Spencer,
+Fanny Churberg, Eva Gonzalès, Lavinia Fontana, Angelica Kauffmann, Angelika Kauffmann, Marianne von Werefkin, Marie Bashkirtseff,
+Clara Peeters, Sofonisba Anguissola, Edmonia Lewis, Ida Lupino, Frances Benjamin Johnston, Thérèse Schwartze, Louise Moillon,
+Marguerite Gérard, Kate Elizabeth Bunce, Eva Bonnier, Anna Boberg, Margaret Jordan Patterson, Margaret J. Patterson, Marie Ellenrieder,
+Olga Boznańska, Wanda Gág, Cecilia Beaux, Elizabeth Forbes, Clarice Beckett, Ethel Carrick, Bertha Worms, Bessie MacNicol,
+Dorothy Kate Richmond, Margaret Stoddart, Adélaïde Labille-Guiard, Berthe Hoola van Nooten, Elizabeth Siddal, Natalia Goncharova,
+Suzanne Valadon, Lyubov Popova, Evelyn De Morgan, Harriet Hosmer, Harriet Goodhue Hosmer, Susan C. Waters, Marie Bracquemond,
+Fede Galizia, Anne Vallayer-Coster, Karin Bergöö Larsson, Anna Dorothea Therbusch, Hanna Pauli, Lucie Cousturier, Olga Wisinger-Florian,
+Frida Hansen, May Morris, Anne Goldthwaite, Alice Pike Barney, Elizabeth Nourse, Laura Wheeler Waring, Anna Elizabeth Klumpke,
+Giovanna Garzoni, Louise Catherine Breslau, Tina Modotti, Marguerite Zorach, Lilla Cabot Perry, Maria van Oosterwijck, Mary Ellen Best,
+Maria Slavona, Ida Rentoul Outhwaite, Clara Wolcott Driscoll, Jeanne Lanvin, Rose Adélaïde Ducreux, Marie Denise Villers,
+Rosalba Carriera, Marie Victoire Lemoine, Sarah Goodridge, Harriet Backer, Helen McNicoll, Violet Teague, Laura Muntz Lyall,
+Jane Sutherland, Florence Fuller, Clara Southern, Sarah Purser, Grace Joel, Mina Arndt, Katsushika Ōi, Kiyohara Yukinobu,
+Guan Daosheng, Margaret Macdonald Mackintosh, Florine Stettheimer, María Blanchard, Berenice Abbott, Ellen Thesleff,
+Margareta Haverman, Charlotte Angus, Alice Cordelia Morse, Louise van Panhuys, Sarah Stone, Elizabeth Christie Austen Brown,
+Elizabeth Austen Brown, Mary Bradish Titcomb, Hannah Brown Skeele, Susan Torrey Merritt, Emily Jane Harding Andrews"""
+women = '@' + ' '.join(WOMEN_ARTISTS.split())
+for k in ['women artists', 'female artists', 'women painters', 'female painters', 'art by women', 'paintings by women',
+          'women in art history', 'woman artist', 'women photographers']:
+    L[k] = women
+
+# groups that were already lists of names: mark them, drop the "label:" lead
+for k in ['women poets', 'female poets', 'poems by women', 'women writers', 'female writers', 'writing by women',
+          'black writers', 'black poets', 'african american writers', 'african american poets',
+          'indigenous writers', 'native american writers', 'native american voices', 'romantic poets']:
+    v = L.get(k)
+    if v and not v.startswith('@'):
+        L[k] = '@' + v.split(':', 1)[-1].strip()
+
+# uses: what someone is making, not what is in the picture
+USES = {
+    'metal album cover': 'demons, hell, skulls, apocalypse, death triumphant, monsters, dark engraving, damnation, storm and fire',
+    'album cover': 'bold, striking, graphic, iconic image, strange, dramatic',
+    'album art': 'bold, striking, graphic, iconic image, strange, dramatic',
+    'record sleeve': 'bold, striking, graphic, iconic image, strange, dramatic',
+    'band poster': 'bold poster, graphic, striking, lettering, dramatic figure',
+    'gig poster': 'bold poster, graphic, striking, lettering, dramatic figure',
+    'book cover': 'bold, graphic, striking single image, ornament, decorative border, dramatic figure',
+    'phone wallpaper': 'tall upright picture, landscape, sky, waves, pattern, calm, atmospheric',
+    'lock screen': 'tall upright picture, landscape, sky, waves, pattern, calm, atmospheric',
+    'desktop wallpaper': 'wide landscape, panorama, sky, sea, mountains, atmospheric',
+    'desktop background': 'wide landscape, panorama, sky, sea, mountains, atmospheric',
+    'profile picture': 'portrait, face, head, self-portrait, striking expression',
+    'tattoo idea': 'tattoo, flash, woodcut, engraving, dragon, koi, tiger, skull, dagger, snake, rose, swallow, line drawing',
+    'tattoo ideas': 'tattoo, flash, woodcut, engraving, dragon, koi, tiger, skull, dagger, snake, rose, swallow, line drawing',
+    'tattoo design': 'tattoo, flash, woodcut, engraving, dragon, koi, tiger, skull, dagger, snake, rose, swallow, line drawing',
+    'wedding invitation': 'flowers, garlands, botanical, ornament, decorative border, lovers, romantic, delicate',
+    't shirt design': 'bold graphic, woodcut, poster, skull, animal, strong outline',
+    'shirt design': 'bold graphic, woodcut, poster, skull, animal, strong outline',
+    'mood board': 'atmospheric, texture, colour, pattern, interior, light',
+    'moodboard': 'atmospheric, texture, colour, pattern, interior, light',
+    'nursery wall': 'gentle animals, storybook illustration, moon, birds, soft colour, childhood',
+    'kids room': 'gentle animals, storybook illustration, moon, birds, soft colour, childhood',
+    'living room wall': 'landscape, still life, flowers, calm, large painting, harmony',
+    'office wall': 'landscape, map, architecture, calm, botanical, bold abstract',
+    'birthday card': 'flowers, celebration, feast, dancing, cake, joyful, bright',
+    'christmas card': 'snow, winter landscape, nativity, angels, holly, skating, candlelight',
+}
+for k, v in USES.items():
+    L[k] = '=' + v
+
+json.dump(L, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(L), 'entries')

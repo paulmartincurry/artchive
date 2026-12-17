@@ -3679,7 +3679,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const v = ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
       detailPromise = window.__pvRestP.then(() => fetch('data/detail.json?' + v)).then(r => r.json()).then(j => {
         for (const w of SEED_WORKS) {
-          const d = j[w.id]; if (!d) continue;
+          const d = j[w.id]; if (!d || w._d) continue;   // _d: already filled from its small file (pvDetailFor)
           if (d.searchTags && w.searchTags) d.searchTags = d.searchTags + ' ' + w.searchTags;   // see.json may have landed first
           Object.assign(w, d);
           if (w.itemType === 'literature' && !w.highResUrl) w.highResUrl = w.sourceUrl || '';
@@ -3690,7 +3690,35 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       }).catch(() => { detailPromise = null; setTimeout(ensureDetail, 3000); });
       return detailPromise;
     }
-    setTimeout(ensureDetail, /#w\/|[?&]q=/.test(location.href) ? 0 : 400);
+    // Lighter first visit (17 Dec 2026): the whole file (about 5 MB) waits for the first sign that someone is here, a touch,
+    // a key, a scroll or the mouse moving, so a visit that ends at a glance does not pay for it. A link to a work or a search
+    // still starts it at once. A work opened before it lands gets its own small file (data/d/<n>.json, 64 of them, about
+    // 75 KB each; build_pages.py) and shows its note straight away.
+    if (/#w\/|#b=|#d=|#cut|[?&]q=/.test(location.href)) setTimeout(ensureDetail, 0);
+    else {
+      const EV = ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart', 'scroll'];
+      const go = () => { EV.forEach(e => removeEventListener(e, go, true)); setTimeout(ensureDetail, 400); };
+      EV.forEach(e => addEventListener(e, go, { capture: true, passive: true }));
+    }
+    window.pvEnsureDetail = ensureDetail;
+    const bucketP = {};
+    window.pvDetailFor = function (w) {
+      if (!w || !w.id || w._d || DETAIL_READY) return null;
+      const m = String(w.id).match(/(\d+)/), b = (m ? Number(m[1]) : 0) % 64;
+      const v = ((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || '';
+      return bucketP[b] || (bucketP[b] = fetch('data/d/' + b + '.json?' + v).then(r => r.json()).then(j => {
+        if (DETAIL_READY) return;
+        for (const x of SEED_WORKS) {
+          const d = j[x.id]; if (!d || x._d) continue;
+          if (d.searchTags && x.searchTags) d.searchTags = d.searchTags + ' ' + x.searchTags;
+          Object.assign(x, d); x._d = 1;
+          if (x.itemType === 'literature' && !x.highResUrl) x.highResUrl = x.sourceUrl || '';
+          x._searchIdx = null;
+        }
+        // the open work is drawn again with its note, links and credit
+        if (document.querySelector('.lightbox.open') && state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex] && j[state.currentList[state.activeWorkIndex].id]) openLightbox(state.activeWorkIndex);
+      }).catch(() => { delete bucketP[b]; }));
+    };
     document.addEventListener('artchive:detail', () => { if ((state.query || '').trim()) filterWorks(false); });
 
     // Public-domain swap (Paul, 12 Dec 2026): a line quoted from a translation still in copyright keeps the famous
@@ -3718,12 +3746,13 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       return w;
     });
     // put back what this browser chose once the detail and the texts have both arrived (they would overwrite a swap)
-    Promise.all([ensureDetail(), ensureTexts()]).then(() => {
+    // (waits for the detail file instead of asking for it, so it no longer starts the 5 MB download at load, 17 Dec 2026)
+    document.addEventListener('artchive:detail', () => ensureTexts().then(() => {
       const ids = pdSaved(); if (!ids.size) return;
       for (const w of SEED_WORKS) if (ids.has(w.id)) pdApply(w, true);
       const cur = state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex];
       if (cur && cur._pdOn && lightbox.classList.contains('open')) openLightbox(state.activeWorkIndex);
-    });
+    }), { once: true });
 
     function matchCanonicalVerse(subjectShort, emotionShort, macroRegion, seedIndex) {
       const exactMatches = LIT_CANON.filter(l => l.subjectShort === subjectShort && l.emotionShort === emotionShort);
@@ -8355,7 +8384,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const FORM_WORDS = new Set(('poem poems poetry sonnet sonnets haiku haikus ode odes elegy elegies ballad ballads limerick epigram epigrams ' +
     'aphorism aphorisms proverb proverbs maxim maxims quote quotes quotation quotations speech speeches sermon sermons essay essays ' +
     'epitaph epitaphs manifesto manifestos diary diaries journal journals psalm psalms verse verses lyric lyrics hymn hymns fable fables ' +
-    'riddle riddles slogan slogans headline headlines').split(' '));
+    'riddle riddles slogan slogans headline headlines poets writers authors').split(' '));   // poets, writers: "women poets", "black writers" (17 Dec 2026)
   let weaveFor = null;          // the query the last weave ran for (the tail line shows only under a woven search)
   let pairsJ = null, thinFor = '', byId = null;
   window.pvPulled = new Set();
@@ -9205,10 +9234,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (placardFor(state.query) && (!state.spatialView || state.spatialView === 'wall') && !document.querySelector('.lightbox.open')) filterWorks(false);
     }).catch(() => {});
   });
-  let SIM = null, simP = null;
+  let SIM = null, SIM_IDS = null, simP = null;
   function loadSim() {
     return simP || (simP = fetch(BASE + 'data/similar.json?' + ver).then(r => r.json()).then(j => {
-      const ids = j.ids; SIM = new Map(ids.map((id, i) => [id, j.nb[i].map(k => ids[k])])); return SIM;
+      const ids = j.ids; SIM_IDS = ids; SIM = new Map(ids.map((id, i) => [id, j.nb[i].map(k => ids[k])])); return SIM;
     }).catch(() => null));
   }
   // Hidden picture descriptions: searchable, never shown.
@@ -9366,7 +9395,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   })();
   if (typeof openLightbox === 'function') {
     const origOpenLb = openLightbox;
-    openLightbox = function (index) { const r = origOpenLb(index); placeCredit(state.currentList[index]); showLike(state.currentList[index]); return r; };
+    openLightbox = function (index) { const r = origOpenLb(index); placeCredit(state.currentList[index]); showLike(state.currentList[index]); if (window.pvDetailFor) window.pvDetailFor(state.currentList[index]); if (window.pvEnsureDetail) window.pvEnsureDetail(); return r; };
     // A work opened before data/detail.json arrived is drawn again with its note, links and credit.
     document.addEventListener('artchive:detail', () => {
       if (document.querySelector('.lightbox.open') && state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex]) openLightbox(state.activeWorkIndex);
@@ -9377,11 +9406,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // Search by meaning. Word matches still come first (names, titles, quotes); works that match the
   // meaning of the search follow. The small model loads on the first search and is cached by the browser.
   let VEC = null, VIDX = null, D = 384, vecP = null, ex = null, exP = null, HUB = null; const qVec = new Map();
+  const LEAN = !!(navigator.connection && navigator.connection.saveData);
+  let WARM = false; try { WARM = localStorage.getItem('pvSem') === '1'; } catch (e) {}
   function loadVec() {
+    if (LEAN) return vecP || (vecP = Promise.resolve(null));
     return vecP || (vecP = Promise.all([
       fetch(BASE + 'data/vec.bin?' + ver).then(r => r.arrayBuffer()),
       loadSim()
-    ]).then(([buf]) => fetch(BASE + 'data/similar.json?' + ver).then(r => r.json()).then(j => {
+    ]).then(([buf]) => Promise.resolve({ ids: SIM_IDS }).then(j => {   // the ids came with loadSim: one download, not two (17 Dec 2026)
       VEC = new Int8Array(buf); D = VEC.length / j.ids.length; VIDX = new Map(j.ids.map((id, i) => [id, i]));
       // works that sit close to almost any search (data/hub.json, tools/search/hubs.mjs) give back a share of that closeness
       return fetch(BASE + 'data/hub.json?' + ver).then(r => r.json()).then(h => {
@@ -9453,9 +9485,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     finally { if (box) box.classList.remove('pv-thinking'); }
   };
   function loadModel() {
+    // A browser set to save data (Android's Data Saver, Chrome Lite) searches by words only and skips the 40 MB (17 Dec 2026).
+    if (LEAN) return exP || (exP = Promise.resolve(null));
     return exP || (exP = import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1').then(async m => {
       m.env.allowLocalModels = false;
       ex = await m.pipeline('feature-extraction', 'Xenova/bge-small-en-v1.5', { dtype: 'q8' });
+      try { localStorage.setItem('pvSem', '1'); } catch (e) {}   // this browser now holds the model: the next first search can wait for it
       return ex;
     }).catch(() => null));
   }
@@ -9464,13 +9499,32 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // the collection uses. The search embeds the query with its widening and counts the wider words as weak matches.
   let LEX = null, lexP = null;
   function loadLex() { return lexP || (lexP = fetch(BASE + 'data/lexicon.json?' + ver).then(r => r.json()).then(j => (LEX = j)).catch(() => (LEX = {}))); }
+  // Three special kinds of entry (17 Dec 2026; tools/search/lexicon_groups.py, near.py):
+  //   "@Name, Name"  a group of makers ("women artists"): their works lead, and the typed words stop counting as title matches
+  //   "=words"       a use, not a subject ("album cover"): the search runs on these words, wherever the phrase sits
+  //   _near[maker]   under a Not in the Artchive placard: the search runs on what sits nearest to that maker's work
+  const FILLER = new Set('something anything for a an the i im need want looking look ideas idea inspiration inspo my me find show give art artwork image images picture pictures of to on some cool good like that would work as make making with and in'.split(' '));
+  let useKeys = null;
+  function rewrite(raw) {
+    if (!LEX) return null;
+    const k = normQ(raw);
+    const p = placardFor(raw);
+    if (p && LEX._near) { const h = LEX._near[pNorm(p.a)]; if (h) return { text: h, near: true }; }
+    const v = LEX[k];
+    if (typeof v === 'string' && v[0] === '@') { const names = v.slice(1).split(',').map(x => x.trim()).filter(Boolean); return { text: k + ' (' + names.slice(0, 24).join(', ') + ')', group: names.map(x => ' ' + pNorm(x) + ' '), lit: /poet|poem|writer|writing|author|voices/.test(k) }; }
+    if (!useKeys) useKeys = Object.keys(LEX).filter(x => typeof LEX[x] === 'string' && LEX[x][0] === '=').sort((a, b) => b.length - a.length);
+    const pk = ' ' + pNorm(raw) + ' ', u = useKeys.find(x => pk.includes(' ' + x + ' '));
+    if (u) { const rest = pk.replace(' ' + u + ' ', ' ').trim().split(' ').filter(t => t && !FILLER.has(t)); return { text: LEX[u].slice(1) + (rest.length ? ', ' + rest.join(' ') : ''), use: true }; }
+    return null;
+  }
   function widen(k) {
     if (!LEX) return '';
-    if (LEX[k]) return LEX[k];
+    if (typeof LEX[k] === 'string') return LEX[k].replace(/^[@=]/, '');
+    if (LEX[k]) return '';
     // word by word only for short searches; a long one is usually a remembered title or line
     const toks = k.split(' ').filter(t => t.length > 2 && !['the', 'and', 'with', 'for'].includes(t));
     if (toks.length > 2) return '';
-    return toks.map(t => LEX[t] || '').filter(Boolean).join(', ');
+    return toks.map(t => typeof LEX[t] === 'string' ? LEX[t].replace(/^[@=]/, '') : '').filter(Boolean).join(', ');
   }
   let semTimer = null;
   const inflight = new Map();
@@ -9482,8 +9536,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   async function embedCore(q, quiet) {
     const k = normQ(q);
     await Promise.all([loadModel(), loadVec(), loadLex()]); if (!ex || !VEC) return;
-    const wide = widen(k);
-    const out = await ex('Represent this sentence for searching relevant passages: ' + k + (wide ? ' (' + wide + ')' : ''), { pooling: 'cls', normalize: true });
+    const rw = rewrite(q), wide = rw ? '' : widen(k);
+    const out = await ex('Represent this sentence for searching relevant passages: ' + (rw ? rw.text : k + (wide ? ' (' + wide + ')' : '')), { pooling: 'cls', normalize: true });
     qVec.set(k, out.data);
     if (!quiet && normQ(state.query || '') === k) { const before = snap(); filterWorks(false); play(before); drawRead(); }
   }
@@ -9497,7 +9551,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (k.length >= 3 && !qVec.has(k)) {
       const p = embedQuery(val, true);
       const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
-      const ok = await Promise.race([p.then(() => true), new Promise(r => setTimeout(() => r(false), ex ? 1400 : 3500))]);
+      const ok = await Promise.race([p.then(() => true), new Promise(r => setTimeout(() => r(false), LEAN ? 0 : ex ? 1400 : WARM ? 3500 : 600))]);
       if (box) box.classList.remove('pv-thinking');
       if (seq !== settleSeq) return;
       if (!ok) late = p;
@@ -9509,7 +9563,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (seq !== settleSeq) return;
     }
     shownQ = k; syncQ(val); await refresh({ fade: true });
-    if (late) late.then(() => { if (seq === settleSeq && normQ(state.query || '') === k) refresh({ fade: true }); });
+    // The meaning order arrives later on a first visit (the model is about 40 MB). It replaces the word order only if the
+    // visitor has not started down the wall or opened a work; otherwise it waits for their next search.
+    if (late) { const y0 = scrollY; late.then(() => { if (seq === settleSeq && normQ(state.query || '') === k && Math.abs(scrollY - y0) < 400 && !document.querySelector('.lightbox.open')) refresh({ fade: true }); }); }
   }
   // A search is a link (23 Nov 2026): the address carries ?q=, so a search can be sent to someone, and opening one runs it.
   function syncQ(val) {
@@ -9541,7 +9597,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const toks = normalizeSearchStr(raw).split(' ').filter(t => t && !SEARCH_STOP_WORDS.has(t));
       const phrase = toks.join(' ');
       const rawN = normalizeSearchStr(raw || ''), rawLong = rawN.split(' ').length >= 3;
-      const wideToks = [...new Set(normalizeSearchStr(widen(normQ(raw || ''))).split(' ').filter(t => t.length > 3 && !SEARCH_STOP_WORDS.has(t) && !toks.includes(t)))];
+      const rw = rewrite(raw || ''), plac = placardFor(raw || '');
+      const wideToks = rw && rw.group ? [] : [...new Set(normalizeSearchStr(rw ? rw.text : widen(normQ(raw || ''))).split(' ').filter(t => t.length > 3 && !SEARCH_STOP_WORDS.has(t) && !toks.includes(t)))];
       const has = (set, t) => set.has(t) || set.has(t + 's') || set.has(t + 'es') || (t.endsWith('s') && set.has(t.slice(0, -1)));
       // A loose word or a misspelling that the word list maps to a movement or school ("surreal", "mediviel") counts
       // like the name itself for works carrying that tag (movements, 6 Dec 2026).
@@ -9594,6 +9651,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
             else if (toks.every(t => has(idx._hi, t) || has(idx._lo, t))) kw = 0.06;
           }
         }
+        if (rw && rw.group) { const an = w._an || (w._an = ' ' + pNorm(w.artist) + ' '); kw = (w.itemType === 'literature') === rw.lit && rw.group.some(n => an.includes(n)) ? 0.3 : Math.min(kw, 0.03); }
+        else if (rw && rw.use) kw = 0;                       // "album cover" is what it is for, not what it shows
+        else if ((rw || plac) && kw < 0.2) kw = 0;           // under a placard a shared first name is not a match (Frida Hansen for Frida Kahlo)
         // the search is the whole title, word for word: it leads over titles that only contain it ("the starry night", 11 Dec 2026)
         if (kw >= 0.3 && toks.length > 1) { const tn = normalizeSearchStr(w.title || '').replace(/^(the|a|an) /, ''); if (tn === rawN.replace(/^(the|a|an) /, '')) kw = 0.36; }
         // the whole search is a movement, school or ware by name ("school of paris", "kesi"): as strong as a phrase in the title (7 Dec 2026)
@@ -9625,7 +9685,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const items = keep.sort((a, b) => (b[1] + b[2] + tb(b)) - (a[1] + a[2] + tb(a))).slice(0, 400).map(x => x[0]);
       // Typos and odd names: if none of the words occur anywhere, the old search's typo matching leads,
       // and the meaning results follow it so there is always something to choose from.
-      if (r.items.length && !r.relaxed && !scored.some(x => x[2] > 0)) {
+      if (!rw && !plac && r.items.length && !r.relaxed && !scored.some(x => x[2] > 0)) {
         const seen = new Set(r.items.map(w => w.id));
         return { ...r, items: r.items.concat(items.filter(w => !seen.has(w.id))).slice(0, 400) };
       }
