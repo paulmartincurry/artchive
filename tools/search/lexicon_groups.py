@@ -2,7 +2,7 @@
 """Maker groups and use-phrases in data/lexicon.json (17 Dec 2026).
 
 Two kinds of entry the search reads specially (index.html, "Search by meaning"):
-  "@Name, Name, ..."   a group of makers: works by those makers lead, and the words of the
+  "@a|Name, Name, ..." (art) or "@l|Name, ..." (writing): a group of makers: works by those makers lead, and the words of the
                        search itself ("women", "artists") no longer count as title matches.
   "=words, words"      a use, not a subject ("album cover"): the search runs on these words
                        instead, wherever the phrase sits in what was typed.
@@ -31,9 +31,9 @@ Jane Sutherland, Florence Fuller, Clara Southern, Sarah Purser, Grace Joel, Mina
 Guan Daosheng, Margaret Macdonald Mackintosh, Florine Stettheimer, María Blanchard, Berenice Abbott, Ellen Thesleff,
 Margareta Haverman, Charlotte Angus, Alice Cordelia Morse, Louise van Panhuys, Sarah Stone, Elizabeth Christie Austen Brown,
 Elizabeth Austen Brown, Mary Bradish Titcomb, Hannah Brown Skeele, Susan Torrey Merritt, Emily Jane Harding Andrews"""
-women = '@' + ' '.join(WOMEN_ARTISTS.split())
+women = '@a|' + ' '.join(WOMEN_ARTISTS.split())
 for k in ['women artists', 'female artists', 'women painters', 'female painters', 'art by women', 'paintings by women',
-          'women in art history', 'woman artist', 'women photographers']:
+          'women in art history', 'woman artist']:
     L[k] = women
 
 # groups that were already lists of names: mark them, drop the "label:" lead
@@ -41,8 +41,22 @@ for k in ['women poets', 'female poets', 'poems by women', 'women writers', 'fem
           'black writers', 'black poets', 'african american writers', 'african american poets',
           'indigenous writers', 'native american writers', 'native american voices', 'romantic poets']:
     v = L.get(k)
-    if v and not v.startswith('@'):
-        L[k] = '@' + v.split(':', 1)[-1].strip()
+    if v:
+        L[k] = '@l|' + v.lstrip('@').split('|', 1)[-1].split(':', 1)[-1].strip()
+
+# more "who made it" groups (17 Dec 2026): tools/search/groups.txt, one per line: art|lit | keys | names.
+# Names not on the site are harmless; they start matching when the maker arrives.
+for line in open(os.path.join(os.path.dirname(__file__), 'groups.txt'), encoding='utf-8'):
+    if '|' not in line: continue
+    kind, keys, names = [x.strip() for x in line.split('|', 2)]
+    for k in keys.split(','):
+        L[k.strip()] = ('@a|' if kind == 'art' else '@l|') + names
+
+# "surrealists" means surrealism: the people of a movement point at the movement's entry
+for a, b in [('surrealists', 'surrealism'), ('surrealist', 'surrealism'), ('impressionists', 'impressionism'), ('expressionists', 'expressionism'),
+             ('symbolists', 'symbolism'), ('cubists', 'cubism'), ('futurists', 'futurism'), ('dadaists', 'dada'), ('modernists', 'modernism'),
+             ('romantics', 'romanticism'), ('realists', 'realism'), ('fauves', 'fauvism'), ('mannerists', 'mannerism'), ('pointillists', 'pointillism')]:
+    if a not in L and isinstance(L.get(b), str): L[a] = L[b]
 
 # uses: what someone is making, not what is in the picture
 USES = {
