@@ -12,6 +12,7 @@ def words(x): return [w for w in re.findall(r"[a-zà-ÿ']+", x.lower()) if len(w
 done = set()
 p = 'tools/notes/subject/done.json'
 if os.path.exists(p): done = set(json.load(open(p)))
+if os.path.exists('/tmp/subj/held.json') and not os.environ.get('WITH_HELD'): done |= set(json.load(open('/tmp/subj/held.json')))
 out = []
 for w in W:
     if w.get('itemType') != 'art' or not (w.get('note') or '').strip() or w['id'] in done: continue

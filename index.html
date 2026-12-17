@@ -3512,7 +3512,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=f302be7b19"></script>
+  <script src="data/wall.js?v=b3e66f836d"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -5862,7 +5862,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         lbMediumLine.style.display = (ml || mv) ? '' : 'none'; }
       const rightsLine = w.itemType === 'literature' ? ({ q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' }[w.wr] || 'Public domain')
         : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
-        : w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
+        : w.rightsTier === 'free' ? (w.euFree ? (w.photoCredit ? `Free to use in the US, with credit. Photo: ${w.photoCredit}. In Europe, free from ${w.euFree}` : `Free to use in the US. In Europe, free from ${w.euFree}`) : w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
       lbOrigin.textContent = [w.region, w.museum, w.audit === 'unconfirmed' ? 'details not yet verified' : '', rightsLine].filter(Boolean).join(' · ');
       lbNote.textContent = w.note || '';
 
@@ -6197,7 +6197,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
             ${w.note ? `<p class="note">${E(w.note)}</p>` : ''}<div class="lk">${page(w)}</div></div>`;
         }
         const lab = [w.artist, w.dateLabel, w.medium, firstSize(w.dimensions), w.museum].filter(Boolean).join(' · ');
-        const rights = w.rightsTier === 'free' ? (w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
+        const rights = w.rightsTier === 'free' ? (w.euFree ? `Free to use in the US${w.photoCredit ? ', with credit. Photo: ' + w.photoCredit : ''}. In Europe, free from ${w.euFree}` : w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
         const file = w.highResUrl ? ` · <a href="${E(w.highResUrl)}">Full-size file</a>` : '';
         return `<div class="card">${n}<img src="${E(w.imageUrl)}" alt="${E(w.title + (w.artist ? ', ' + w.artist : ''))}">
           <h2>${E(w.title)}</h2><div class="lab">${E(lab)}</div>${w.movement ? `<div class="lab mv">${E(w.movement)}</div>` : ''}
@@ -10552,7 +10552,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const im = new Image(); im.alt = [w.title, w.artist].filter(Boolean).join(', '); im.decoding = 'async';
       im.onerror = () => { if (im.src !== w.imageUrl) im.src = w.imageUrl; };
       im.src = src(w); stage.innerHTML = ''; stage.appendChild(im);
-      const credit = w.rightsTier === 'free' ? (w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use') : '';
+      const credit = w.rightsTier === 'free' ? (w.euFree ? 'Free to use in the US' + (w.photoCredit ? ', with credit. Photo: ' + w.photoCredit : '') + '. In Europe, free from ' + w.euFree : w.photoCredit ? 'Free to use with credit. Photo: ' + w.photoCredit : 'Free to use') : '';
       cap.innerHTML = `<b>${E(w.title)}</b><span>${E([w.artist, w.dateLabel, w.medium, w.museum].filter(Boolean).join(' · '))}</span><em>${E(credit)}</em>`;
     }
     num.textContent = `${at + 1} / ${items.length}`;
