@@ -1,0 +1,37 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |wikidata         = Q105298681
+ |artist           = {{Creator:Leonetto Cappiello}}
+ |title            = {{title|en=Thermogène warms you up.
+                            |fr=Le Thermogène engendre la chaleur.
+                            |pl=Thermogène rozgrzewa.}}
+ |description      = 
+ |date             = 1909
+ |medium           = {{Technique|lithography|paper}}
+ |dimensions       = {{size|cm|159.5|114.5}}
+ |institution      = {{Institution:Poster Museum}}
+ |location         = 
+ |accession number = Pl.O.741/1
+ |object history   = {{ProvenanceEvent|type=gift|newowner={{National Museum in Warsaw}}}}
+ |credit line      = 
+ |inscriptions     = {{inscription|L.Cappiello|type=signature|position=bottom left|lang=~}} {{inscription|Le Thermogène engendre la chaleur et guérit: toux, rhumatismes, points de côté, etc.|type=caption|position=bottom right|lang=fr|en=Thermogène warms you up and treats cough, rheumatism, and a stabbing pain in your side, among others|pl=Thermogène rozgrzewa i zwalcza kaszel, reumatyzm i kłucie w boku, itd.}}
+ |notes            = A fire-eater kindling fire in his lungs with the remedy ''Thermogène''. The advertised product – Thermogène – was supposed to warm up the body, treat cough, rheumatism and other similar discomforts. The poster strongly accentuates product trade name, completely eliminating the fashionable Art Nouveau ornamentation in favour of clear hierarchy of presentation.  
+ |references       = [http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=32450&show_nav=true cyfrowe.mnw.art.pl]
+ |source           = {{From Google Cultural Institute|2AEHPlgKjD7lUg}}
+ |permission       =
+ |other_versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art-two-auto|1942}}
+
+{{DEFAULTSORT:1909; Thermogène warms you up}}
+[[Category:Google Art Project works by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]
+[[Category:Collections of the Poster Museum at Wilanów]]
+[[Category:Google Art Project works in Poster Museum at Wilanów]]
+[[Category:1909 posters of France]]
+[[Category:People with fire in art]]
+[[Category:1909 advertisements]]
+[[Category:Fire eaters]]
+[[Category:Pharmaceutical advertising posters of France]]

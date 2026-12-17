@@ -1,0 +1,17 @@
+Record (https://www.metmuseum.org/art/collection/search/417972):
+title: Genius Surrounded by a Banderole Showing the Alphabet
+objectName: print ornament & architecture
+artistDisplayName: Sebald Beham
+artistDisplayBio: German, Nuremberg 1500–1550 Frankfurt
+artistRole: Artist
+objectDate: 1542
+medium: Engraving; third state of three (Pauli)
+dimensions: Sheet: 1 3/4 x 3 1/8 in. (4.4 x 7.9 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Rogers Fund, 1962
+accessionNumber: 62.656.7
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/417972
+constituents: Artist: Sebald Beham
+tags: 

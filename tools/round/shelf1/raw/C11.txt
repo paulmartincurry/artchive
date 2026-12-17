@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Map of Whitechapel from Charles Booth's ''[[:en:Life and Labour of the People in London|Labour and Life of the People]]. Volume 1: East London'' (London: Macmillan, 1889). The streets are coloured to represent the economic class of the residents: Yellow ("Upper-middle and Upper classes, Wealthy"), red ("Lower middle class - Well-to-do middle class"), pink ("Fairly comfortable good ordinary earnings"), blue ("Intermittent or casual earnings"), and black ("lowest class...occasional labourers, street sellers, loafers, criminals and semi-criminals")}}
+|Source=http://www.umich.edu/~risotto/maxzooms/ne/nej56.html (cropped). Original: Charles Booth's ''Labour and Life of the People. Volume 1: East London'' (London: Macmillan, 1889). 
+|Author={{Creator:Charles Booth}}
+|Date=1889
+|Permission=This image is in the public domain in the United States because it was first published outside of the United States before 1923
+|other_versions=
+}}
+
+[[Category:Jack the Ripper murder site maps]]
+[[Category:Whitechapel]]
+[[Category:Poverty in history]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+
+== {{int:license-header}} ==
+{{PD-old}}

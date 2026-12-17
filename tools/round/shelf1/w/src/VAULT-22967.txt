@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Hans_Rudi_Erdt_-_Manoli_-_1911.jpg):
+Commons file: Hans Rudi Erdt - Manoli - 1911.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Manoli advertisement poster for Manoli cigarettes}}
+|date=1911
+|source=Flickr
+|author={{Creator:Hans Rudi Erdt}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Hans Rudi Erdt]]
+[[Category:Manoli Zigaretten]]
+[[Category:Tobacco advertising posters of Germany]]
+[[Category:Hollerbaum & Schmidt]]
+[[Category:1911 posters of Germany]]
+[[Category:Cigarette advertisements]]

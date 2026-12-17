@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Title page of the book ''Dialogue de la vie et de la mort'' by Ringhieri, printed by Robert Granjon in a Civilité type of his own design. Printed in Lyon, 1558.}}
+|date=1558-01-01
+|source=https://www.google.com/books/edition/Dialogue_de_la_vie_et_de_la_Mort_Compos/FjNgAAAAcAAJ?hl=en&gbpv=0
+|author=Text: Ringhieri, Printing: Robert Granjon
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Robert Granjon]]
+[[Category:Caractères de civilité]]
+[[Category:1558 books from France]]
+[[Category:1558 title pages]]

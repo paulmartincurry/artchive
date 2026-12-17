@@ -1,0 +1,17 @@
+Record (https://www.metmuseum.org/art/collection/search/700316):
+title: Decorated Roman alphabet
+objectName: Print
+artistDisplayName: Jeremias Wachsmuth
+artistDisplayBio: German, 1712–1771
+artistRole: Artist
+objectDate: 18th century
+medium: Engraving
+dimensions: Sheet: 6 7/8 × 9 5/8 in. (17.5 × 24.5 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Purchase, Mrs. John D. Gordon Gift, in memory of William M. Ivins Jr., 1963
+accessionNumber: 63.513.2
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/700316
+constituents: Artist: Jeremias Wachsmuth; Publisher: Martin Engelbrecht
+tags: Men, Butterflies

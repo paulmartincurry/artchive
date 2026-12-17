@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Quosque tandem . . . The largest Bodoni font of all (in honor of Saluzzo).}}
+|date={{other date|<|1818}}
+|source={{private collection}}
+|author=42-line
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Bodoni]]

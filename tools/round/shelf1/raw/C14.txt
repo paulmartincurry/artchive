@@ -1,0 +1,34 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = Epichtonius Cosmopolites (pseudonym)
+ |author             =
+ |title              = {{Title|O caput elleboro dignum|lang=la|fr=O caput elleboro dignum (Monde dans une tête de fou)|it=O caput elleboro dignum (Il mondo nella testa di un folle)}}
+ |description        = {{en|1=''Fool’s Cap Map of the World'', “one of the biggest mysteries in the history of western cartography”. (see source)}}
+{{it|1=''Fool’s Cap Map of the World'' (Mappa del mondo «Cappello del Matto»), «uno dei più grandi misteri della storia della cartografia occidentale». (vedi fonte, in inglese)}}
+{{ru|1="Карта Мира помещенная в голову Дурака" ок. 1590 г. (Национальная библиотека Франции)}}{{uk|1=Карта світу, обрамлена одягом блазня, «одна з найбільших таємниць в історії західної картографії» (див. джерело).}}
+ |depicted people    =
+ |depicted place     =
+ |date               = {{Other date|ca|1580|1590}}
+ |medium             =
+ |dimensions         = {{Size|cm|36|48}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = Collection d'Anville, Cartes et plans, CPL GE DD-2987 (64 RES)
+ |accession number   = 00064 Res
+ |place of creation  =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         = https://gallica.bnf.fr/ark:/12148/btv1b7710391q
+ |source             = image: ''[http://cartanciennes.free.fr//maps/monde_fou.jpg Coin des cartes anciennes]''; info: [http://bigthink.com/strange-maps/480-the-fools-cap-map-of-the-world Frank Jacobs, ''Strange Maps''].
+ |permission         =
+ |other_versions     = {{F|Мапа світу, облямована одягом блазня, 1590 р.jpg}}, {{F|File:O caput elleboro dignum (Monde dans une tête de fou) - btv1b7710391q.jpg}} 
+ |wikidata           =
+}}
+
+=={{int:license-header}}==
+{{PD-Art-old-100-expired}}
+
+[[Category:O caput elleboro dignum (Oronce Fine)]]

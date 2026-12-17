@@ -1,0 +1,18 @@
+Record (https://commons.wikimedia.org/wiki/File:Franz_Stassen_-_Ex_libris_Wilhelm_Felsing.jpg):
+Commons file: Franz Stassen - Ex libris Wilhelm Felsing.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Franz Stassen}} - {{c|Ex libris}} {{c|Wilhelm Felsing}}. Radierung, 148 x 108 mm
+|Source= [https://www.ebay.it/itm/273981979787 ebay]
+|Date={{other date|~|1910}}
+|Author= {{Creator:Franz Stassen}} 
+|Permission=
+|other_versions=
+}}
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+[[Category:Franz Stassen]]
+[[Category:Wilhelm Felsing]]
+[[Category:Ex libris]]
+[[Category:1910 etchings]]

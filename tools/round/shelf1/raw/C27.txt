@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Old, historical map of the world.}}
+|Source=copy of framed gravure
+|Author=Guiljelmo Blaeuw (1606) and later editions
+|Date=copied on July of 2006
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Nova totius terrarum orbis (Blaeu)]]

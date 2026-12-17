@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Antique_map_of_Leo_Belgicus_by_Visscher_C.J._-_Gerritsz_1630.jpg}}
+|Source=http://www.sanderusmaps.com/antique-maps/europe/leo-belgicus_23712.cfm?lan=de
+|Author=Visscher C.J. - Gerritsz
+|Date=1630
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Leo Belgicus]]
+[[Category:Claes Jansz. Visscher (II)]]

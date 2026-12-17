@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Specimen of a fat face typeface by Robert Thorne in Ten Lines Pica size}}
+|date=1803
+|source=https://archive.org/details/20239_202207
+|author=Robert Thorne and his employees
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Fat face typefaces]]
+[[Category:1803 books from the United Kingdom]]
+[[Category:Pica (typography)]]

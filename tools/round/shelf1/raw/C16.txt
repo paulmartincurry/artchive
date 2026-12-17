@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=[[w:Edmond Halley|Edmond Halley]]'s ''New and Correct Chart Shewing the Variations of the Compass'' (1701), the first chart to show lines of equal [[w:magnetic declination|magnetic variation]].  <p>See also exhibit [http://www.nmm.ac.uk/collections/explore/object.cfm?ID=G201%3A1%2F1 G201:1/1] at the UK [[w:National Maritime Museum|National Maritime Museum]].  The NMM scan may however be protected by copyright in the UK.
+|Source= Plate 22 from Mount & Page's 1702 "Atlas Maritimus Novus, or the New Sea-Atlas."  <p>This image was found at [http://lsm.crt.state.la.us/lsmmaps/jpegs/1982.077.020.jpg], in the [http://lsm.crt.state.la.us/lsmmaps/default.htm online map database] of the [[w:Louisiana State Museum|Louisiana State Museum]], accession number 1982.077.020
+|Date=1702
+|Author=Edmond Halley
+|Permission=
+|other_versions=[[:Image:Halley compass variations 1720.jpg|Halley compass variations 1720.jpg]]
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Magnetic isogonals]]
+[[Category:Edmond Halley]]
+[[Category:18th-century maps of the Atlantic Ocean]]
+[[Category:Mount & Page]]
+[[Category:1701 maps]]

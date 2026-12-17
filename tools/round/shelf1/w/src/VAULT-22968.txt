@@ -1,0 +1,17 @@
+Record (https://commons.wikimedia.org/wiki/File:Behrens_kiss.jpg):
+Commons file: Behrens kiss.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Untitiled aka Der Kuss (The Kiss), circa 1898, by Peter Behrens.}}
+|date=2017-04-14
+|source={{own}}
+|author=[[User:Caterpillar84|Caterpillar84]]
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Peter Behrens]]
+
+From https://en.wikipedia.org/wiki/Peter_Behrens (fetched 17 Dec 2026):
+{{Short description|German architect and designer (1868–1940)}} {{other people|Peter Behrens}} {{More footnotes needed|date=November 2010}} {{Use dmy dates|date=October 2024}} {{Infobox architect | name = Peter Behrens | image = Peter Behrens by Rudolf Dührkoop - MKG (cropped).jpg | caption = Portrait of Peter Behrens in 1908 by [[Rudolf Dührkoop]] | birth_da

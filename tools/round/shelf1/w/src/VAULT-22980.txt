@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richard_Strauss-Woche,_festival_poster,_1910.jpg):
+Commons file: Flickr - …trialsanderrors - Richard Strauss-Woche, festival poster, 1910.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Richard Strauss-Woche. München 1910, 23&ndash;28 Juni. Poster by [[:de:Ludwig Hohlwein|Ludwig Hohlwein]] for a week-long festival of music by [[Richard Strauss]], showing a woman ([[:en:Salome (opera)|Salome]]?) holding a tall staff. Color lithograph printed in Munich, Germany, 1910.
+
+Needs to be seen [https://www.flickr.com/photos/trialsanderrors/4554391648/sizes/l large] or [https://www.flickr.com/photos/trialsanderrors/4554391648/sizes/o very large] for the peculiarities of her dress...
+
+From the [https://www.loc.gov/pictures/collection/pos/ Artist Posters Collection] at the [http://loc.gov/pictures/ Library of Congress]
+[https://www.flickr.com/search/?s=int&w=76204898@N00&q=germany+poster&m=tags More German posters] &#x7C; [https://www.flickr.com/search/?w=76204898@N00&q=artistposters&m=tags More artist posters]
+'''[PDUS]''' [http://loc.gov/pictures/resource/cph.3g12543/ This picture] is in the public domain in the United States}}
+|Source=[https://www.flickr.com/photos/trialsanderrors/4554391648/ Richard Strauss-Woche, festival poster, 1910] by [https://www.flickr.com/photos/76204898@N00 …trialsanderrors] {{LOC-image|id=cph.3g12543}}
+|Date=
+|Author={{Creator:Ludwig Hohlwein}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|deathyear=1949}}
+
+[[Category:1910s posters of Germany]]
+[[Category:1910 in Munich]]
+[[Category:Salome (opera)]]
+[[Category:Opera posters of Germany]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Salome in art]]
+[[Category:Richard Strauss]]
+[[Category:Red hair in art]]

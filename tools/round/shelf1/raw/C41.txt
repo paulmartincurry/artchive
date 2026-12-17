@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page from ''La operina di Ludouico Vicentino'', Rome: 1524, by Ludovico Vicentino degli Arrighi (1475-1527). [https://id.lib.harvard.edu/aleph/006721474/catalog TypW 525.24.162, Houghton Library, Harvard University]}}
+|date=1524
+|source=[https://id.lib.harvard.edu/aleph/006721474/catalog TypW 525.24.162, Houghton Library], Harvard University<br />
+{{institution:Houghton Library}}
+|author=Ludovico deglia Arrighi (author)
+|permission=This is a media file that Houghton Library believes to be in the public domain of the United States. This applies to a work published before January 1, 1923, or the unpublished work of an author who died more than 70 years ago. Houghton Library and Harvard University claim no rights in this photographic reproduction of the work, and the image is free to download and reproduce for any use, commercial or non-commercial, without any further permission required. We request that where these media files are used, the Houghton Library is credited as the source of the materials. '''Please include this citation''': "TypW 525.24.162, Houghton Library, Harvard University" as its source. In the event that any of the media files infringes your rights or the rights of any third parties, or file is not properly identified or acknowledged, we would like to hear from you so we may make any necessary alterations. In this event, please contact: Houghton_Library@harvard.edu.
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Media in the Houghton Library, Harvard University]]
+[[Category:Ludovico Vicentino degli Arrighi]]
+[[Category:Houghton TypW]]

@@ -1,0 +1,39 @@
+Record (https://commons.wikimedia.org/wiki/File:De_divina_proportione_-_Vigintisex_Basium_Planum_Vacuum.jpg):
+Commons file: De divina proportione - Vigintisex Basium Planum Vacuum.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonardo da Vinci}}
+ |title              = 
+ |description        = 
+[[File:De divina proportione - Illustration 05.jpg|thumb]]
+{{it|1=Illustrazioni di Leonardo da Vinci nel "De divina proportione" di Luca Pacioli, in un'edizione del 1509}}
+{{en|1=Illustrations by Leonardo da Vinci, from Luca Pacioli's "De divina proportione", 1509 edition.}}
+ |date               = 1509
+ |medium             = 
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = {{IA|divinaproportion00paci}}
+ |permission         = 
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       =  
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+{{Extracted from|De divina proportione - Illustration 05.jpg}}
+
+[[Category:De divina proportione; Archimedean solids]]
+[[Category:De divina proportione; polyhedra; skeletonic]]
+[[Category:Rhombicuboctahedron]]

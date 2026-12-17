@@ -1,0 +1,108 @@
+{{Assessments|POTY=5|POTYyear=2008|featured=1|enwiki=1|enwiki-nom=Minard chart of Napoleon's Russian Campaign|trwiki=1}}
+
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Charles Minard's 1869 chart showing the number of men in Napoleon’s 1812 Russian campaign army, their movements, as well as the temperature they encountered on the return path. Lithograph, 62 × 30 cm}}
+{{fr|Carte de Charles Minard de 1869 montrant le nombre d’hommes au sein de l’armée de Napoléon lors de la campagne de Russie de 1812, leurs mouvements, ainsi que les températures encontrées lors du retour. Lithographie, 62 × 30 cm}}
+{{de|Karte von Charles Minards aus dem Jahre 1869. Diese zeigt den Verlust an Soldaten, die Truppenbewegungen und die Temperaturen im Laufe von Napoleons Russlandfeldzug im Oktober (8bre) und November (9bre). Lithographie, 62 × 30 cm.}}
+{{es|Mapa de Charles Minard (1869) que muestra el movimiento, las pérdidas humanas y la temperatura ambiental durante la campaña de Napoleón contra Rusia en 1812. Litografía, 62 × 30 cm.}}
+{{ca|Gràfic de Charles Minard del 1869 sobre l'exèrcit de Napoleó en la campanya de Rússia. Mostra el nombre d'efectius, el seus moviments, i la temperatura en la retirada. Litografia, 62 × 30 cm. Litografia, 62 × 30 cm.}}
+{{tr|Charles Minard'ın 1869 tarihli haritası, Napolyon'un 1812 Rusya seferi sırasındaki asker kayıplarını, ordunun harketlerini, ve hava sıcaklıklarını gösteriyor. Litograf, 62 × 30 cm.}}
+{{pt|Mapa de Charles Minard de 1869, mostrando o número de homens ao longo da campanha de Napoleão contra a Rússia, em 1812, seus movimentos e a temperatura no caminho de volta. Litografia, 62 × 30 cm.}}
+{{hu|Charles Minard 1869-es grafikonja, amiről leolvasható az 1812-es orosz hadjáratán résztvevő katonáinak száma, az útvonaluk és leolvasható róla az a fagy, amit ki kellett bírniuk a visszavonulás során. Litográfia, 62 × 30 cm.}}
+{{ru|Диаграмма Шарля Минара 1869 года, показывающая количество людей в армии Наполеона, принимавших участие в «русской» кампании 1812 года, их передвижения, а также температуру, с которой они столкнулись на обратном пути. Литография, 62 × 30 см}}
+|Source=see upload log
+|Date=Published November 20, 1869
+|Author=[[:w:Charles Minard|Charles Minard]] (1781–1870)
+|Permission=
+|other_versions=
+}}
+
+==Legend==
+
+{{mld
+|en=
+The map's French caption reads:
+
+'''Figurative Map''' of the successive losses in men of the French Army in the Russian campaign 1812–1813.<br />
+Drawn up by M. Minard, Inspector General of Bridges and Roads in retirement. Paris, 20 November 1869.
+
+The numbers of men present are represented by the widths of the colored zones at a rate of one millimeter for every ten-thousand men; they are further written across the zones. The red [now brown] designates the men who enter into Russia, the black those who leave it. —— The information which has served to draw up the map has been extracted from the works of M. M. Thiers, of Segur, of Fezensac, of Chambray, and the unpublished diary of Jacob, pharmacist of the army since October 28th. In order to better judge with the eye the diminution of the army, I have assumed that the troops of prince Jerome and of Marshal Davoush who had been detached at Minsk and Moghilev and have rejoined around Orcha and Vitebsk, had always marched with the army.
+
+The scale is shown on the center-right, in "lieues communes de France" (common French league) which is 4444 m (2.75 miles). 
+
+The lower portion of the graph is to be read from right to left. It shows the temperature on the army's return from Russia, in degrees below freezing on the [[w:en:Réaumur scale|Réaumur scale]]. (Multiply Réaumur temperatures by 1¼ to get [[w:en:Celsius|Celsius]], e.g. &minus;30 °R = &minus;37.5&nbsp;°C) At Smolensk, the temperature was &minus;21° Réaumur on 14 November.
+----
+Placenames: Chjat = [[Gzhatsk]] (now named Gagarin).
+----
+|fr=
+Légende originale:
+
+'''Carte Figurative''' des pertes successives en hommes de l'armée française dans la campagne de Russie 1812-1813.<br />
+Dressée par M. Minard, Inspecteur Général des Ponts et Chaussées en retraite. Paris, le 20 Novembre 1869.
+
+Les nombres d'hommes présentés par les largeurs des zones colorées à raison d'un millimètre pour dix mille hommes ; ils sont de plus écrits en travers des zones. Le rouge désigne les hommes qui entrent en Russie, le noir ceux qui en sortent. —— Les renseignements qui ont servi à dresser la carte ont été puisés dans les ouvrages de MM. Thiers, de Ségur, de Fezensac, de Chambray et le journal inédit de Jacob, pharmacien de l'armée depuis le 28 octobre. Pour mieux faire juger à l'œil la diminution de l'armée, j'ai supposé que les corps du prince Jérôme et du Maréchal Davoust qui avaient été détachés sur Minsk et Mobilow et ont rejoint vers Orscha et Witebsk, avaient toujours marché avec l'armée.
+
+L'échelle est en lieues, une mesure valant 4,444 kilomètres, et les températures en [[w:fr:Échelle Réaumur|degrés Réaumur]], qui valent 1,25 degrés Celsius.
+----
+|de=
+Übersetzung der Legende:
+
+'''Bildhafte Karte''' der fortlaufenden Verluste an Männern der französischen Armee im Russlandfeldzug 1812-1813.<br />
+Ausgeführt von Herrn Minard, Generalinspektor der Ponts et Chaussées [die ehemals in Frankreich für Straßen- und Brückenbau zuständige Behörde] im Ruhestand. Paris, der 20. November 1869.
+
+Die Zahl der Männer wird durch die Breiten der farbigen Bereiche dargestellt, wobei ein Millimeter zehntausend Männern entspricht; sie sind zusätzlich im Verlauf der Bereiche beschriftet. Rot bezeichnet die Männer, die nach Russland einmarschieren, schwarz diejenigen, die es verlassen. —— Die Informationen, deren man sich zum Erzeugen der Karte bedient hat, wurden den Werken der Herren Thiers, de Ségur, de Fezensac, de Chambray und dem unveröffentlichten Tagebuch von Jacob (Apotheker der Armee seit dem 28. Oktober) entnommen. Um das Schrumpfen der Armee dem Auge besser vorzuführen, habe ich unterstellt, dass die Korps des Prinzen Jérôme und des Marschalls Davoust, die sich bei Minsk und Mobilow abgespalten haben und später bei Orscha und Witebsk wieder hinzugekommen sind, die ganze Zeit mit der Armee mitmarschiert sind.
+
+Der Massstab ist in "lieues communes de France", ein Maß, das 4,444 Kilometern entspricht, und die Temperaturen in [[w:de:Réaumur-Skala|Réaumur]], die jeweils 1,25 Grad Celsius entsprechen, angegeben.
+----
+|es=
+En el título del mapa se lee en francés:
+
+'''Mapa figurativo''' de las pérdidas humanas sucesivas del ejército francés durante la campaña rusa de 1812-1813.<br />
+Dibujado por M. Minard, Inspector General de Puentes y Caminos en retiro. París, 20 de noviembre, 1869.
+
+El número de hombres está representado por el ancho de las zonas coloreadas a razón de un milímetro por cada diez mil hombres; además están escritas en números en cada zona. El rojo [ahora marrón] designa los hombres que entran en Rusia, el negro, aquellos que la dejan. —— La información utilizada para la elaboración de este mapa ha sido extraída del trabajo de M. M. Thiers, de Segur, de Fezensac, de Chambray, y del diario inédito de Jacob, farmacéutico del ejército desde el 28 de octubre. Para facilitar la valoración visual de la disminución del ejército, he asumido que las tropas del príncipe Jérôme y del mariscal Davoust que se habían separado en Minsk y Moguilev y se han vuelto a juntar cerca de Orcha y Vitebsk, han marchado al mismo tiempo que el ejército.
+
+La escala se muestra a la derecha en «''lieues communes de France''» (leguas comunes francesas), que equivalen a 4444 metros.
+
+La porción inferior del gráfico se debe leer de derecha a izquierda. Muestra la temperatura ambiental durante el regreso del ejército desde Rusia, en grados bajo cero en la [[w:es:grado Réaumur|escala de Réaumur]] (para convertir a [[w:es:Grado Celsius|grados Celsius]], se debe multiplicar por 1,25 P.ej.: &minus;30°R = &minus;37.5&nbsp;°C). La temperatura en Smolensk era de &minus;21° Réaumur el 14 de noviembre.
+----
+|ru=
+Подпись к карте гласит:
+
+'''График''' потерь французской армии по ходу Русской кампании 1812–1813.<br />
+Изготовлена [[:w:ru:Минар, Шарль Жозеф|Жозефом Минаром]], генерал-ревизором мостов и дорог в отставке. Париж, 20 ноября 1869 года.
+
+Количество человек в армии представляется шириной цветной полосы. Одному миллиметру ширины полосы соответствует десять тысяч человек. Бежевая полоса соответствует количеству войск по ходу движения к Москве, черная - от Москвы (обратно). Информация, которая была использована для изготовления этой схемы, взята из работ М. Тьера, [[w:ru:Сегюр, Филипп Поль|Сегюра]], Амбруаз-Анатоля Монтескье-Фезензака, [[w:ru:Шамбре, Жорж|Шамбре]] и неопубликованного дневника Жакоба, фармацевта наполеоновской армии с 28 октября. Для того, чтобы можно было составить лучшее представление о убывании личного состава армии, я предположил, что войска [[w:ru:Жером Бонапарт|принца Жерома]] и [[w:ru:Даву, Луи Никола|маршала Даву]], которые отсоединились от основных сил под [[w:ru:Минск|Минском]] и [[w:ru:Могилев|Могилевым]], и, в дальнейшем, снова присоединились у [[w:ru:Орша|Орши]] и [[w:ru:Витебск|Витебска]], всё время находились с основными силами. 
+
+Шкала, показанная чуть правее центра, имеет единицу измерения [[:w:ru:Льё|льё]] (соответствует 4444 метрам). 
+Нижний график должен быть прочитан справа налево. На нём изображена температура во время отступления французской армии из России, в градусах ниже точки замерзания воды по [[w:ru:Градус_Реомюра|шкале Реомюра]] (1 °R = 1,25 [[w:ru:Градус Цельсия|°С]])
+----
+|tr=
+Haritanın Fransızca açıklaması söyledir:
+
+Rusya Seferi (1812-1813) sırasında Farnsız Ordusu'nun asker kayıplarını gösteren '''Temsili Harita'''.<br />
+Çizen: M. Minard, Köprü ve Yollar Emekli Başmüfettişi. Paris, 20 Kasım 1869.
+
+Asker sayısı renkli çizgilerin kalınlığı ile gösterilmiştir, on bin asker bir milimetre kalınlığa karşılık gelir; ayrıca her çiziginin kenarında da bu sayı belirtilmiştir. Kırmızı, Rusya'ya giren askerleri göstermektedir, siyah oradan geri gelenleri. —— Bu haritayı çizmek için kullanılan bilgi, Segur'lü bay Thiers, Chambray'li bay Fezensac ve 28 Ekimden beri ordu eczacısı olan bay Jacob'un yayımlanmamış güncesinden elde edilmiştir. Ordunun küçülmesini daha iyi görülebilmesi için, Minsk ve Moghilev'de ayrılıp sonra Orcha ve Vitbesk'te tekrar sefere katılan Prens Jerome ve Mareşal Davoush'un birliklerini hep orduyla beraber yürümüş varsaydım.
+
+Ölçek ortanın sağında, "lieues communes de France" (Fransız halk fersahı) olarak gösterilmiştir, bu uzunluk birimi 4444 metreye denktir.
+
+Haritanın alt kısmı sağdan sola okunmalıdır. Ordunun Rusya'dan geri dönüşündeki sıcaklıkları sıfırın altında Réaumur derecesi olarak gösterir. (Réaumur sıcaklığı 1¼ ile çarpılarak [[w:tr:Santigrad|Santigrad]] derece değeri elde edilir, örneğin &minus;30°R = &minus;37.5&nbsp;°C). Smolensk'te 14 Kasım'da sıcaklık &minus;21° Réaumur'dü.
+----
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+{{ImageNote|id=1|x=1049|y=744|w=20|h=20|dimx=2003|dimy=955|style=2}}
+Les températures sont indiquées en thermomètre de Réaumur : https://fr.wikipedia.org/wiki/%C3%89chelle_R%C3%A9aumur
+{{ImageNoteEnd|id=1}}
+
+[[Category:Figurative Map of the Russian campaign 1812 by Minard]]
+[[Category:Early flow diagrams|1869]]
+[[Category:File description pages with long original description]]
+[[Category:Featured diagrams]]
+[[Category:Featured pictures of history of France]]
+[[Category:Featured pictures of history of Russia]]
+[[Category:Featured pictures in the public domain]]

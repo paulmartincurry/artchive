@@ -1,0 +1,23 @@
+{{LargeImage}}
+=={{int:filedesc}}==
+{{Map
+|description={{en|1=The [[:en:Cantino planisphere|Cantino planisphere]], completed by an unknown Portuguese cartographer in 1502, is one of the most precious cartographic documents of all time. It depicts the world, as it became known to the Europeans after the great exploration voyages at the end of the fifteenth and beginning of the sixteenth century to the Americas, Africa and India. It is now kept in the Biblioteca Universitaria Estense, Modena, Italy}}{{de|1=Die [[:de:Cantino-Planisphäre|Cantino-Planisphäre]] zeigt die den Europäern zu Beginn des 16. Jh. bekannte Welt. Sie wird heute in der ''Biblioteca Universitaria Estense'' in Modena, Italien aufbewahrt.}}
+|date=1502
+|source=Biblioteca Estense Universitaria, Modena, Italy
+|author=anonymous Portuguese (1502)
+|permission=
+|other_versions={{DerivativeVersions|Guadeloupe su planisphère de Cantino 1502.jpg}}
+
+|other_fields=
+|warp_status=warped
+|latitude=-62.69346/80.463919
+|longitude=-108.8371524/180.8269283
+}}
+{{Assessments|fawiki=1|fawiki-nom=Cantino planisphere (1502).jpg|featured=1|enwiki=1|enwiki-nom=Cantino planisphere|eswiki=1}}
+
+=={{int:license-header}}==
+{{PD-Scan|PD-old-100}}
+
+[[Category:Cantino map]]
+[[Category:Featured pictures by Alvesgaspar]]
+[[Category:Featured pictures in the public domain]]

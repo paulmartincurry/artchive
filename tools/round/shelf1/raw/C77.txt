@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=An advertising poster depicting [[w:Harry Kellar|Harry Kellar]] performing [[w:levitation|levitation]].}}
+|Source=http://lcweb2.loc.gov/cgi-bin/query/i?pp/var:@field(NUMBER+@band(var+0258))
+|Author=Strobridge Lithographing Co.
+|Date=1894
+|Permission=
+|other_versions=
+}}
+{{LOC-image|id=var.0258}}
+
+== {{int:license-header}} ==
+{{PD-US}}
+
+== {{original upload log}} ==
+17:41, 5 March 2009	(78 KB)	Mtpascoe  (talk | contribs)	 ''(http://www.magicforall.com/kellar_1large.gif)''
+
+[[Category:Harry Kellar]]
+[[Category:1894 advertisements]]
+[[Category:Strobridge Lithographing Co.]]
+[[Category:Levitation (illusion)]]
+[[Category:Performance posters of the United States]]

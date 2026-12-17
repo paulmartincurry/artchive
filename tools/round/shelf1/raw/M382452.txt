@@ -1,0 +1,15 @@
+title: Bookplate of Hilprant Brandenburg
+objectName: Print
+artistDisplayName: Anonymous, German, 15th century
+artistRole: Artist
+objectDate: 15th century
+medium: Woodcut, hand-colored
+dimensions: Sheet: 2 13/16 × 2 11/16 in. (7.2 × 6.9 cm)
+classification: Prints
+department: Drawings and Prints
+creditLine: Bequest of James Clark McGuire, 1930
+accessionNumber: 31.54.148
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/382452
+constituents: Artist: Anonymous, German, 15th century
+tags: Animals

@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|Plakat für die illustrierte Wochenschrift "Simplicissimus".}}
+|Source=Paul Wember: "Die Jugend der Plakate". Scherpe Verlag Krefeld.
+|Date=1896
+|Author={{Creator:Thomas Theodor Heine}}
+|Permission=
+|other_versions= 
+}}
+
+== {{int:license-header}} ==
+{{PD-art|PD-old-auto-1923|deathyear=1948}}
+
+
+[[Category:Thomas Theodor Heine]]
+[[Category:Advertising posters of Germany]]
+[[Category:Newspaper posters]]
+[[Category:Simplicissimus]]

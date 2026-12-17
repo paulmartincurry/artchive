@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Considered one of the great medieval world maps. Probably a copy of the map that adorned King Henry III bed chamber}}
+|Source= British Library Add. MS 28681 (http://www.bl.uk/magnificentmaps/map1.html)
+|Author={{unknown|Author}}
+|Date=1265
+|Permission=
+|other_versions=[[Image:Psalter world map.jpg|150px|other version]], [[File:Psalter World Map, c.1265 dragons.jpg|150px|dragons]]
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Psalter world map London]]
+[[Category:Maps with a red Red Sea]]
+[[Category:Angels on maps]]
+[[Category:Monsters on maps]]
+[[Category:Maps with figures]]
+[[Category:T and O map]]

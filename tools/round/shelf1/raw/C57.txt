@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+| description = {{ru|1=Плакат гражданской войны в России}}
+| date = 1920
+| source = https://dlib.rsl.ru/viewer/01004880211?login=1#?page=1
+| author = {{Creator:Dmitry Moor}}
+| permission = 
+| other versions = {{Otherversion|Dmitry Moor 1920 Did you volunteer.jpg}}
+{{Otherversion|А ты, советский плакат, The Soviet Union 1968 CPA 3606 stamp ('Did You Volunteer' Poster (D.Moor, 1920) and Young Red Army) (cropped).png}}
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1946}}
+
+[[Category:Did You Volunteer?]]

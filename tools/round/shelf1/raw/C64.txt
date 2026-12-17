@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=ZOOLOGISCHER GARTEN MÜNCHEN
+Plakat von Ludwig Hohlwein
+Maße: 91 x 125,5 cm
+Farblithografie
+Druck von VEREINIGTE DRUCKEREIEN G.M.B.H. (G. SCHUH & CIE.) MÜNCHEN}}
+|date=2021-02-03 15:10:58
+|source=Sammlung Marc Wegner, Berlin
+|Author={{Creator:Ludwig Hohlwein}}
+|Permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto|deathyear=1949}}
+
+[[Category:History of Tierpark Hellabrunn]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Illustrations of flamingos]]
+[[Category:Birds in advertisement]]

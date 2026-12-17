@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Art Photo
+ |wikidata          = Q90002328
+ |artwork license   = {{PD-Old-70}}
+ |photo description = {{fr|1=Planche 4 du ''Les Maîtres de l'Affiche : publication mensuelle contenant la reproduction des plus belles affiches illustrées des grands artistes, français et étrangers'', éditée par L'Imprimerie Chaix, Premier Volume, Paris, 1896. 7e Salon des Cent. Au premier plan, Paul Verlaine, très fidèle portrait du poète. Au second plan, M. Jean Moréas.}}
+ |photo date        = 2020
+ |photographer      = {{creator:Benjamin Gavaudo}}
+ |source            = https://regards.monuments-nationaux.fr/fr/feature/873/les-maitres-de-l-affiche/page/1/nobc/1
+ |photo license     = {{Licence ouverte}}
+ |other_versions    =
+}} 
+
+[[Category:Les maîtres de l'affiche]]
+[[Category:Photographs by Benjamin Gavaudo]]
+[[Category:Base Regards]]
+[[Category:Dudley Hardy]]
+[[Category:A Gaiety Girl]]

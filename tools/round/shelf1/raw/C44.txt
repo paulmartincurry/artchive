@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Specimen of the Caslon type foundry's Canon No. 2 fat face typeface}}
+|date=1841
+|source=https://archive.org/details/bub_gb_LVsJAAAAQAAJ/page/n4/mode/1up
+|author=Caslon Type Foundry, 1841
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Caslon type foundry]]
+[[Category:Fat face typefaces]]
+[[Category:Typography of the 1840s]]

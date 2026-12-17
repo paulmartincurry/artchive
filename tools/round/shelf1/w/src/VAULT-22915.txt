@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:Playfair_TimeSeries.png):
+Commons file: Playfair TimeSeries.png
+== {{int:filedesc}} ==
+{{Information
+|Description=Time series graph of trade balances
+|Source=William Playfair (1786) ''The Commercial and Political Atlas: Representing, by Means of Stained Copper-Plate Charts, the Progress of the Commerce, Revenues, Expenditure and Debts of England during the Whole of the Eighteenth Century''.
+|Date=1786
+|Author=William Playfair (1759-1823)
+|Permission=copyright expired
+|other_versions= [[File:Playfair TimeSeries-1.png|120px]], [[File:Playfair TimeSeries-2.png|120px]], [[File:1786 Playfair - 12 Exports and imports to and from Denmark & Norway from 1700 to 1780.jpg|120px]]
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:18th-century diagrams]]
+[[Category:William Playfair]]
+[[Category:History of visualization]]
+
+From https://en.wikipedia.org/wiki/William_Playfair (fetched 17 Dec 2026):
+graphical methods of statistics]],<ref>Paul J. FitzPatrick (1960). "Leading British Statisticians of the Nineteenth Century". In: ''Journal of the American Statistical Association'', Vol. 55, No. 289 (Mar. 1960), pp. 38–70.</ref> Playfair invented several types of [[Information graphics|diagrams]]: in 1786 he introduced the [[line chart|line]], [[area chart|area]] and [[bar chart]] of economic data, and in 1801 he published what were likely the first [[pie chart]] and circle graph, used to show part-whole relations.<ref>[[Michael Friendly]] (2008). [http://www.math.yorku.ca/SCS/Gallery/milestone/milestone.pdf "Milestones in the history of thematic cartography, statistical graphics, and data v

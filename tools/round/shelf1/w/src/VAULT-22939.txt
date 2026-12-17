@@ -1,0 +1,18 @@
+Record (https://commons.wikimedia.org/wiki/File:De_Aetna_1495.jpg):
+Commons file: De Aetna 1495.jpg
+{{LargeImage}}
+{{Information
+|Description    ={{en|1=Page spread from Pietro Bembo's "De Aetna" printed by Aldus Manutius in 1495 according to the [[w:Venetian Calendar|Venetian Calendar]] and 1496 according to the [[w:Gregorian Calendar|Gregorian Calendar]]. Hereby note the Roman numeral "MVD" at the end of the book. Copy of the Bayerische Staatsbibliothek.}}
+{{ru|1=Разворот из книги "Об Этне" Пьетро Бембо, напечатанной Альдом Мануцием в 1495 году. Экземпляр Баварской государственной библиотеки.}}
+|Source         =https://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00048024-6
+|Author         =Aldus Manutius, Pietro Bembo
+|Date           =1496
+|Permission     ={{PD-Art|PD-old-100}}
+|other_versions ={{Image extracted|1=De Aetna 1495 (cropped).jpg}}
+}}
+
+[[Category:Aldine Press]]
+[[Category:1496 books]]
+[[Category:Pietro Bembo]]
+[[Category:Bembo]]
+OGRABME

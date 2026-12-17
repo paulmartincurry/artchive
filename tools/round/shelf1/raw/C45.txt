@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sample image of sans-serifs from the Figgins foundry of London.}}
+|date=1845-01-01
+|source=[https://archive.org/details/bub_gb_IkNPAAAAcAAJ Figgins Specimen Book]
+|author=Figgins Foundry of London
+|permission=
+|other versions={{Image extracted|1=Figgins sans-serif specimen (cropped).jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Typeface samples]]
+[[Category:Figgins foundry]]

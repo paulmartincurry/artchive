@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Hans_Rudi_Erdt_(1883-1918)_-_Opel.jpg):
+Commons file: Hans Rudi Erdt (1883-1918) - Opel.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Advertising poster related to German car manufacturer [[Opel]], designed around 1911 by [[Hans Rudi Erdt]]. Lithograph, 27 x 36½ in. (69 x 93 cm.) }}
+|date=1911
+|source= https://www.christies.com/lotfinder/Lot/hans-rudi-erdt-1883-1918-opel-6005103-details.aspx
+|author={{Creator:Hans Rudi Erdt}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1918}}
+
+[[Category:Hans Rudi Erdt]]
+[[Category:Opel]]
+[[Category:Hollerbaum & Schmidt]]
+[[Category:Advertising posters of Germany]]
+[[Category:Plakatstil]]
+[[Category:1911 automobile advertisements]]
+[[Category:1911 posters of Germany]]
+[[Category:1911 lithographs]]
+[[Category:Images from Christie's]]

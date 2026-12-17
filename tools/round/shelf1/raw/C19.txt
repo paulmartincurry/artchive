@@ -1,0 +1,38 @@
+{{Assessments|featured=1|enwiki=1|enwiki-nom=Fernão Vaz Dourado nautical chart|trwiki=1}}
+{{picture of the day|year=2008|month=07|day=18}}
+== {{int:filedesc}} ==
+{{Map
+|Description={{pt|Carta náutica de Fernão Vaz Dourado (c. 1520 - c. 1580), integrante de um atlas desenhado em 1571, atualmente no Arquivo Nacional da Torre do Tombo (ANTT) em Lisboa.}}
+{{de|Westafrika, hier genannt Aetiopiae Interior. Seekarte aus einem Atlas von 1571 des portugiesischen Kartographen Fernão Vaz Dourado (ca. 1520 - ca. 1580). Nationalarchiv Torre do Tombo (ANTT) in Lissabon.}}
+{{nl|West-Afrika, hier genoemd Aetiopiae Interior. Zeekaart uit een atlas van 1571 van de Portugese cartograaf Fernão Vaz Dourado (ca. 1520 - ca. 1580). Nationaal archief Torre do Tombo (ANTT) in Lissabon.}}
+{{en|Nautical chart of Portuguese cartographer Fernão Vaz Dourado (c. 1520 - c. 1580), part of a nautical atlas drawn in 1571 and now kept in the Portuguese National Archives of Torre do Tombo (ANTT), Lisbon.}}
+{{fr|Carte nautique de Fernão Vaz Dourado (c. 1520 - c. 1580), extraite d'un atlas nautique tracé en 1571 et conservé dans les Archives Nationales Portugaises de Torre do Tombo (ANTT), à Lisbone.}}
+|Source={{Own}}
+|Date=Original work of 1571. Photo taken in 2008
+|Author= [[User:Alvesgaspar|Alvesgaspar]]
+|Permission=
+|other_versions={{DerivativeVersions|Map of Arguin Bay, 1571 (detail).jpg}}
+|warp_status=warped
+|latitude=-7.0071157/42.6578096
+|longitude=-43.9223726/23.326233
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Photographs by Alvesgaspar]]
+[[Category:Featured pictures by Alvesgaspar]]
+[[Category:1570s maps of Africa|1571]]
+[[Category:1571 maps]]
+[[Category:POTD by Alvesgaspar]]
+[[Category:Taken with Nikon D80]]
+[[Category:Maps by Fernão Vaz Dourado]]
+[[Category:Featured pictures of Lisbon]]
+[[Category:Files from Arquivo Nacional da Torre do Tombo]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Portolan charts]]
+[[Category:Padrão Real]]
+[[Category:16th-century maps of West Africa]]
+[[Category:Featured pictures in the public domain]]
+[[Category:Portuguese colonization in Africa]]
+[[Category:Collections of the Torre do Tombo]]

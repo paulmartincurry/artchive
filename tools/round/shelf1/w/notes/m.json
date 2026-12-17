@@ -1,0 +1,737 @@
+{
+ "VAULT-22908": {
+  "note": "The width of the band is the size of Napoleon's army, at one millimetre for every ten thousand men. The pale band is the march into Russia in 1812 and the black band is the way back, with the temperature charted below. Minard had retired as an inspector general of bridges and roads in 1851. He published this in Paris on 20 November 1869.",
+  "ev": [
+   "at a rate of one millimeter for every ten thousand men",
+   "The red designates the men who enter Russia",
+   "He retired in 1851",
+   "Published November 20, 1869"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Charles_Joseph_Minard"
+ },
+ "VAULT-22909": {
+  "note": "Each black bar is a death from cholera in Soho in 1854, stacked at the house where it happened. The bars gather around the water pump on Broad Street. When the epidemic had passed, officials put the pump's handle back and rejected Snow's theory that the water carried the disease.",
+  "ev": [
+   "Cholera cases are highlighted in black, showing the clusters of cholera cases (indicated by stacked rectangles)",
+   "government officials replaced the Broad Street pump handle",
+   "afterwards they rejected Snow's theory"
+  ],
+  "src": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+ },
+ "VAULT-22910": {
+  "note": "The Low Countries are drawn as a lion. The first map of this kind was drawn by Michaël Eytzinger in 1583, while the Netherlands were fighting the Eighty Years' War. The lion came from the coats of arms of several of the provinces. This is Visscher's version, in a printing of 1630.",
+  "ev": [
+   "The earliest Leo Belgicus was drawn by the [[Austria]]n [[cartographer]] [[Michaël Eytzinger]] in 1583",
+   "The motif was inspired by the heraldic figure of the lion",
+   "Visscher C.J. - Gerritsz",
+   "1630"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Leo_Belgicus"
+ },
+ "VAULT-22911": {
+  "note": "This is a coloured Japanese copy of the world map that the Jesuit Matteo Ricci printed in Beijing in 1602 with Zhong Wentao and Li Zhizao. The Wanli Emperor had asked for it. The copy adds Japanese phonetic signs beside foreign place names, and two islands of gold and silver that Ricci's map does not have.",
+  "ev": [
+   "copy of the 1602 map",
+   "This digitalization of the map is of a Japanese export copy of the original Chinese version, with phonetic annotations",
+   "have been added to Ricci's original",
+   "upon request of [[Wanli Emperor]] in Beijing, 1602",
+   "Zhong Wentao"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Kunyu_Wanguo_Quantu"
+ },
+ "VAULT-22912": {
+  "note": "A Portuguese chart of the world as it was known in 1502, with the newly reached coast of Brazil at the left. It is named after Alberto Cantino, an agent of the Duke of Ferrara, who smuggled it out of Portugal to Italy that year. It is 220 centimetres wide and is kept in Modena.",
+  "ev": [
+   "who successfully smuggled it from [[Portugal]] to [[Italy]] in 1502",
+   "It measures {{cvt|220|x|105|cm}}",
+   "Biblioteca Estense Universitaria, Modena, Italy"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Cantino_planisphere"
+ },
+ "VAULT-22913": {
+  "note": "Nolli began surveying Rome in 1736 and published his plan in 1748 on twelve copper plates. This is the smaller version, on one sheet. The survey was commissioned by Pope Benedict XIV.",
+  "ev": [
+   "which he began surveying in 1736 and engraved in 1748",
+   "The map is composed of 12 copper plate engravings",
+   "the commission of [[Pope Benedict XIV]] to survey Rome",
+   "dalla maggiore in questa minor tavola"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Giambattista_Nolli"
+ },
+ "VAULT-22914": {
+  "note": "This is the first geological map of Britain, published by William Smith in 1815. Each colour is a layer of rock. Smith had learned the order of the layers from coal mines and from the cuttings dug for canals. He was later ruined and spent time in a debtors' prison.",
+  "ev": [
+   "The first geological map of Britain, published by William Smith in 1815",
+   "observations of the strata exposed by canal excavations",
+   "Financially ruined, Smith spent time in [[debtors' prison]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/William_Smith_%28geologist%29"
+ },
+ "VAULT-22915": {
+  "note": "One line is England's imports from Denmark and Norway and the other its exports to them, year by year. It comes from the atlas of 1786 in which Playfair introduced the line chart, the area chart and the bar chart for economic data.",
+  "ev": [
+   "William Playfair (1786)",
+   "Time series graph of trade balances",
+   "in 1786 he introduced the [[line chart|line]], [[area chart|area]] and [[bar chart]] of economic data"
+  ],
+  "src": "https://en.wikipedia.org/wiki/William_Playfair"
+ },
+ "VAULT-22916": {
+  "note": "Each coloured band is an empire, and its length is how long it lasted. Priestley published the chart in 1769, four years after his Chart of Biography, as an aid for students. The printed dedication is to Benjamin Franklin.",
+  "ev": [
+   "To Benjamin Franklin LLD. FRS. This Chart In Testimony",
+   "In 1769, 18th-century British",
+   "''[[A Chart of Biography|Chart of Biography]]'' (1765)",
+   "Priestley believed these charts would allow students"
+  ],
+  "src": "https://en.wikipedia.org/wiki/A_New_Chart_of_History"
+ },
+ "VAULT-22917": {
+  "note": "A world map centred on Jerusalem, with east at the top. The head of Christ is at the top, his hands at either side and his feet at the bottom. It was found in a convent at Ebstorf in northern Germany. The original was destroyed in 1943 in the bombing of Hanover, so it is known from copies and photographs.",
+  "ev": [
+   "centered on [[Jerusalem]] with east at the top",
+   "The head of Christ was depicted at the top of the map, with his hands on either side and his feet at the bottom",
+   "The map was found in a convent in [[Ebstorf]], northern Germany",
+   "The original was destroyed in 1943",
+   "Ziegenpergament"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Ebstorf_Map"
+ },
+ "VAULT-22918": {
+  "note": "A small world map painted in a book of psalms, now in the British Library. Jerusalem is at the centre and the Red Sea is coloured red at the upper right. Henry III had a large world map painted at Westminster Palace, and this may be a copy of one like it.",
+  "ev": [
+   "[[Jerusalem]] is at the centre of the map; the [[Red Sea]] can be seen coloured red at upper right",
+   "is a small [[mappa mundi]] from the 13th century, now in the [[British Library]]",
+   "commissioned by [[Henry III of England|Henry III]]",
+   "Probably a copy of the map that adorned King Henry III bed chamber"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Psalter_world_map"
+ },
+ "VAULT-22919": {
+  "note": "A jester's face has been replaced by a map of the world. Nobody knows who made it. It was engraved some time between 1580 and 1590 and carries only a made-up name.",
+  "ev": [
+   "created by an unknown artist sometime between 1580 and 1590",
+   "The engraving takes the form of a court jester with the face replac",
+   "Epichtonius Cosmopolites (pseudonym)"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Fool%27s_Cap_Map_of_the_World"
+ },
+ "VAULT-22920": {
+  "note": "A map of an invented country called Tendre, which lays out the way to love. Its towns have names such as Tendre-sur-Inclination and Tendre-sur-Estime. The engraving appeared in the first part of Madeleine de Scudéry's novel Clélie, which came out from 1654.",
+  "ev": [
+   "It appeared as an engraving (attributed to [[François Chauveau]]) in the first part of [[Madeleine de Scudéry]]'s 1654-61 novel ''Clélie''",
+   "The map represents the path towards love",
+   "''Tendre-sur-Inclination'', or ''Tendre-sur-Estime''"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Map_of_Tendre"
+ },
+ "VAULT-22921": {
+  "note": "The curved lines join the places where a compass needle is off true north by the same amount. Halley's chart of 1701 was the first to show such lines. This printing is from a sea atlas of 1702.",
+  "ev": [
+   "''New and Correct Chart Shewing the Variations of the Compass'' (1701), the first chart to show lines of equal",
+   "Plate 22 from Mount & Page's 1702 \"Atlas Maritimus Novus, or the New Sea-Atlas.\""
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Halley_compass_variations_1702.jpg"
+ },
+ "VAULT-22922": {
+  "note": "South is at the top. The geographer al-Idrisi finished his atlas of the known world in 1154 for Roger II, the Norman king of Sicily, who had commissioned it in 1138. This copy was made by hand in 1456.",
+  "ev": [
+   "is an atlas commissioned by the Norman King [[Roger II of Sicily|Roger II]] in 1138",
+   "[[Muhammad al-Idrisi]] in 1154",
+   "1456 A.D."
+  ],
+  "src": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+ },
+ "VAULT-22923": {
+  "note": "The road runs up each scroll in turn, from Cornhill in London towards Cornwall. It is from Britannia, the first road atlas of England and Wales to be based on survey and drawn to scale. The atlas has a hundred strip maps like this. Ogilby had earlier been a dancing master.",
+  "ev": [
+   "Comencing at the Standard in Cornhill and Extending to Senan in Cornwall",
+   "is the first [[road atlas]] of England and Wales to be based on surveys and measurements, and drawn to scal",
+   "The work contains 100 strip road maps",
+   "dancing master"
+  ],
+  "src": "https://en.wikipedia.org/wiki/John_Ogilby"
+ },
+ "VAULT-22924": {
+  "note": "A chart of the north-western coast of Africa from an atlas drawn in 1571, now in the Torre do Tombo national archive in Lisbon. Vaz Dourado was a Portuguese mapmaker born in Goa about 1520.",
+  "ev": [
+   "integrante de um atlas desenhado em 1571, atualmente no Arquivo Nacional da Torre do Tombo (ANTT) em Lisboa",
+   "depicting the northwestern coast of Africa",
+   "({{Circa|1520}} in [[Goa]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Fern%C3%A3o_Vaz_Dourado"
+ },
+ "VAULT-22925": {
+  "note": "A map of London's underground railways published in 1908 by the Underground Electric Railways Company together with four other companies. The lines follow their true routes over the streets. The first diagram of the system, by Harry Beck, was designed in 1931.",
+  "ev": [
+   "published in 1908 by the [[Underground Electric Railways Company of London]] (UERL) in conjunction with four other underground",
+   "The first schematic Tube map was designed by [[Harry Beck]] in 1931"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Tube_map"
+ },
+ "VAULT-22926": {
+  "note": "The proof of the Pythagorean theorem from Byrne's edition of Euclid, published in 1847. The squares on the sides of the triangle are printed in red, yellow, blue and black. The same colours replace the letters in the proof.",
+  "ev": [
+   "Oliver Byrne 1847 The First Six Books of The Elements of Euclid",
+   "Pythagoras"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Byrne_1847_Pythagoras_Querformat.jpg"
+ },
+ "VAULT-22927": {
+  "note": "Each wedge is a month of the Crimean War, and its area is the number of soldiers who died. Nightingale published it in 1858. This kind of chart, a polar area diagram, is also called the Nightingale rose.",
+  "ev": [
+   "This \"Diagram of the causes of mortality in the army in the East\" was published in",
+   "Example of polar area diagram by {{w|Florence Nightingale}} (1820–1910)",
+   "also called the Nightingale rose diagram"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Florence_Nightingale"
+ },
+ "VAULT-22928": {
+  "note": "Blaeu's map of the Americas on a single sheet, which went into his atlases from 1617 onward with few corrections. It was one of the first popular maps to show the bay where Henry Hudson was cast adrift in 1611.",
+  "ev": [
+   "it regularly appeared in Blaeu atlases from 1617 onward with few corrections",
+   "The map was one of the first popular maps to show the bay where Henry Hudson was cast adrift in 1611"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Blaeu_Americae_Nova_Tabula_1614_(1617)_UTA.jpg"
+ },
+ "VAULT-22929": {
+  "note": "A chart of the world made in 1500 on two sheets of parchment joined together. It is 96 centimetres high and 183 wide. The green coast at the narrow end is the Americas. It is in the Naval Museum in Madrid.",
+  "ev": [
+   "World map made in 1500",
+   "drawn on two joined sheets of [[parchment]]",
+   "It measures 96 cm high by 183 cm wide",
+   "[[Museo Naval de Madrid|Naval Museum]] in Madrid"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Map_of_Juan_de_la_Cosa"
+ },
+ "VAULT-22930": {
+  "note": "The world is drawn as two hearts, one for each hemisphere. Finé first published the map in 1531. It is the first to name the Strait of Magellan.",
+  "ev": [
+   "Doppelherzförmige Weltkarte zuerst 1531",
+   "und die Magellanstraße beschriftet"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Doppelherzf%C3%B6rmige_Weltkarte_1531.jpg"
+ },
+ "VAULT-22931": {
+  "note": "One of the solids that Leonardo da Vinci drew for Luca Pacioli's book De divina proportione, here from the edition printed in 1509. It has twenty-six faces and is drawn as an open frame so that the far side can be seen.",
+  "ev": [
+   "Illustrations by Leonardo da Vinci, from Luca Pacioli's \"De divina proportione\", 1509 edition",
+   "Vigintisex Basium Planum Vacuum"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:De_divina_proportione_-_Vigintisex_Basium_Planum_Vacuum.jpg"
+ },
+ "VAULT-22932": {
+  "note": "A page showing the largest of Bodoni's types. Bodoni worked in Parma as a type designer, compositor, printer and publisher. His Manuale tipografico of 1818 was published by his widow after his death.",
+  "ev": [
+   "The largest Bodoni font of all (in honor of Saluzzo)",
+   "compositor, [[Printing|printer]], and publisher in [[Parma]]",
+   "the \"Manuale tipografico\" of 1818, published posthumously by his widow"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Giambattista_Bodoni"
+ },
+ "VAULT-22933": {
+  "note": "The opening page of Genesis from the Doves Bible, which came out in five volumes. The Doves Press was a private press in Hammersmith, London, named after a riverside pub nearby. It ran for nearly seventeen years.",
+  "ev": [
+   "Opening page of Genesis from the Doves Bible",
+   "was a [[private press]] based in [[Hammersmith]], London",
+   "a nearby riverside pub",
+   "During nearly seventeen years of operation",
+   "the Doves Bible (5 vols"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Doves_Press"
+ },
+ "VAULT-22934": {
+  "note": "The title page of La Operina, the first book devoted to teaching the italic hand known as chancery cursive. Arrighi was a papal scribe. This copy is in the Houghton Library at Harvard.",
+  "ev": [
+   "''La Operina,'' which was the first book devoted to writing the [[italic type|italic]] script known as [[chancery hand|chancery curs",
+   "Papal scribe and type designer",
+   "TypW 525.24.162, Houghton Library, Harvard University"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Ludovico_Vicentino_degli_Arrighi"
+ },
+ "VAULT-22935": {
+  "note": "A page of The Universal Penman, which was first published about 1740 to 1741. Bickham engraved it, and it shows his black letter and English round hand.",
+  "ev": [
+   "Page 209 of The Universal Penman, first published c. 1740–1741. An example of George Bickham's blackletter and English roundhand lettering, ornamental penmanship and engraving skills"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Bickham-ABC.png"
+ },
+ "VAULT-22936": {
+  "note": "An early type in what became the fat face style, from Robert Thorne's specimen of 1803. Fat faces were made in very large sizes for posters. They changed display printing in the early nineteenth century.",
+  "ev": [
+   "Early typeface in what became the fat face style by Robert Thorne in his 1803 sp",
+   "their issue in very large [[poster]] sizes had an immediate impact on display typography in the early nineteenth century"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Fat_face"
+ },
+ "VAULT-22937": {
+  "note": "A fat face type from the Caslon foundry's specimen book of 1841.",
+  "ev": [
+   "Specimen of the Caslon type foundry's Canon No. 2 fat face typeface",
+   "Caslon Type Foundry, 1841"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Caslon_1841_specimen_Canon_No._2_fat_face_typeface.jpg"
+ },
+ "VAULT-22938": {
+  "note": "Sans-serif types from a specimen book of the Figgins foundry in London. Vincent Figgins brought in or made popular both the slab-serif and the sans-serif.",
+  "ev": [
+   "Sample image of sans-serifs from the Figgins foundry of London",
+   "Figgins introduced or popularised both [[slab-serif]] and [[sans-serif]] typefaces"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Vincent_Figgins"
+ },
+ "VAULT-22939": {
+  "note": "Two pages of Pietro Bembo's De Aetna, printed in Venice by Aldus Manutius. The book is dated 1495 by the Venetian calendar, which is 1496 by ours. This copy is in the Bayerische Staatsbibliothek in Munich.",
+  "ev": [
+   "printed by Aldus Manutius in 1495 according to the [[w:Venetian Calendar|Venetian Calendar]] and 1496 according to the [[w:Gregorian Calendar|Gregorian Calendar]]",
+   "Copy of the Bayerische Staatsbibliothek"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:De_Aetna_1495.jpg"
+ },
+ "VAULT-22940": {
+  "note": "The title page of the type specimen that Christophe Plantin printed in 1567. The border is built from small cast ornaments that fit together, and they are the work of Robert Granjon.",
+  "ev": [
+   "Crop of title page of Christophe Plantin's type specimen of 1567. The combinable fleuron design is the work of Robert Granjon"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Christophe_Plantin_type_specimen,_1567_spread_6_crop.jpg"
+ },
+ "VAULT-22941": {
+  "note": "The title page of a book that Robert Granjon printed in Lyon in a type of his own design, called Civilité. He based it on the French handwriting of his day. This was the first book he published in it.",
+  "ev": [
+   "printed by Robert Granjon in a Civilité type of his own design. Printed in Lyon, 1558",
+   "It was based on contemporary French handwriting",
+   "The first book he published using it was ''Dialogue de la vie et de la mort''"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Robert_Granjon"
+ },
+ "VAULT-22943": {
+  "note": "A winged child carries a ribbon lettered with the alphabet. The print is tiny: the sheet is 4.4 by 7.9 centimetres. Beham engraved it in 1542.",
+  "ev": [
+   "Sheet: 1 3/4 x 3 1/8 in. (4.4 x 7.9 cm)",
+   "objectDate: 1542"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/417972"
+ },
+ "VAULT-22945": {
+  "note": "A page from a writing book that Caspar Rutlinger published in 1604. He worked in Zurich. The plates are engraved.",
+  "ev": [
+   "Swiss, active Zurich, 1585–1605",
+   "objectDate: 1604",
+   "medium: Plates: engraving",
+   "artistRole: Artist and publisher"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/356574"
+ },
+ "VAULT-22946": {
+  "note": "A chart for phrenology, the study of the shape of the skull, which is now counted a pseudoscience. It was entered for copyright in January 1862.",
+  "ev": [
+   "c1862 Jan. 21.",
+   "Pseudoscientific study of human skull shape"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Phrenology"
+ },
+ "VAULT-22947": {
+  "note": "The words at the foot say that the book belongs to Willibald Pirckheimer. He was Dürer's closest friend.",
+  "ev": [
+   "he was the closest friend of the artist [[Albrecht Dürer]]",
+   "title: The Book Plate of Wilibald Pirckheimer"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Willibald_Pirckheimer"
+ },
+ "VAULT-22948": {
+  "note": "A hand-coloured woodcut bookplate of the fifteenth century. The sheet is about seven centimetres square.",
+  "ev": [
+   "medium: Woodcut, hand-colored",
+   "objectDate: 15th century",
+   "(7.2 × 6.9 cm)"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/382452"
+ },
+ "VAULT-22949": {
+  "note": "The arms of Konrad Peutinger, a German humanist who lived from 1465 to 1547. Burgkmair cut the bookplate in 1516. Both men were from Augsburg.",
+  "ev": [
+   "German humanist (1465–1547)",
+   "objectDate: 1516",
+   "German, Augsburg 1473–1531 Augsburg",
+   "Augsburg"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Konrad_Peutinger"
+ },
+ "VAULT-22950": {
+  "note": "George Washington's bookplate, with his family's arms of two bars and three stars. It was engraved in Britain in 1772. The plate is 9.4 centimetres high.",
+  "ev": [
+   "title: Bookplate of George Washington",
+   "Anonymous, British, 18th century",
+   "objectDate: 1772",
+   "(9.4 × 6.1 cm)"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/432480"
+ },
+ "VAULT-22951": {
+  "note": "Manet drew this raven in 1875 as an ex libris for an edition of Edgar Allan Poe's poem The Raven. It is a lithograph, printed on imitation parchment.",
+  "ev": [
+   "title: The Flying Raven, Ex Libris for \"The Raven\" by Edgar Allan Poe",
+   "objectDate: 1875",
+   "medium: Lithograph on simili-parchment"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/336392"
+ },
+ "VAULT-22952": {
+  "note": "A bookplate for the painter Édouard Manet, etched by Félix Bracquemond in 1875. The Latin words Manet et manebit mean he remains and will remain.",
+  "ev": [
+   "title: Ex-libris of Manet",
+   "objectDate: 1875",
+   "medium: Etching; third state of three",
+   "[[Édouard Manet]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/F%C3%A9lix_Bracquemond"
+ },
+ "VAULT-22953": {
+  "note": "A bookplate that Winslow Homer made in 1893 for H. W. Bryant of Portland, Maine. Homer lived at Prouts Neck on the Maine coast, where he died in 1910.",
+  "ev": [
+   "title: Bookplate for H. W. Bryant of Portland Maine",
+   "objectDate: 1893",
+   "1836–1910 Prouts Neck, Maine"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/392278"
+ },
+ "VAULT-22954": {
+  "note": "The bookplate of the Met's own library, engraved in 1895 by Edwin Davis French, an American who specialised in bookplates.",
+  "ev": [
+   "title: Library of the Metropolitan Museum of Art bookplate",
+   "objectDate: 1895",
+   "American bookplate engraver"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Edwin_Davis_French"
+ },
+ "VAULT-22955": {
+  "note": "A bookplate engraved in 1896 by Francis Scott King, an American who was born in Auburn, Maine. This is a trial proof.",
+  "ev": [
+   "title: Ex Libris of the Printer's Devil",
+   "objectDate: 1896",
+   "American, Auburn, Maine 1850–1913 Newark, New Jersey",
+   "medium: Engraving; trial proof"
+  ],
+  "src": "https://www.metmuseum.org/art/collection/search/908949"
+ },
+ "VAULT-22956": {
+  "note": "Phil May drew his own bookplate in 1895. The next year he joined the staff of Punch. He died in 1903.",
+  "ev": [
+   "Creator(s): May, Phil, 1864-1903",
+   "Date Created/Published: 1895",
+   "He became a regular member of the staff of ''[[Punch (magazine)|Punch]]'' in 1896"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Phil_May_%28caricaturist%29"
+ },
+ "VAULT-22957": {
+  "note": "A woman sleeps curled inside a form like a shell, under the words Let me dream. Elihu Vedder was an American painter who died in Rome in 1923.",
+  "ev": [
+   "Print shows the words \"Let me dream\" above the figure of a woman nestled in a shell like form",
+   "death_place = [[Rome]]",
+   "Vedder, Elihu, 1836-1923"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Elihu_Vedder"
+ },
+ "VAULT-22960": {
+  "note": "A recruiting poster from the Russian Civil War. The words ask: have you signed up as a volunteer? Moor made it in 1920.",
+  "ev": [
+   "Плакат гражданской войны в России",
+   "Ты записался добровольцем",
+   "date = 1920"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BE%D1%80._%D0%A2%D1%8B_%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%D1%81%D1%8F_%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%BC.jpg"
+ },
+ "VAULT-22961": {
+  "note": "The Ministry of Information designed the poster between 27 June and 6 July 1939, before the war began. It was only rarely put up in public. It was little known until a copy turned up in 2000 at Barter Books, a bookshop in Alnwick.",
+  "ev": [
+   "from 27 June to 6 July 1939",
+   "the poster was only rarely publicly displayed and was little-known until a copy was rediscovered in 2000 at [[Barter Books]], a bookshop in [[Alnwick]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On"
+ },
+ "VAULT-22962": {
+  "note": "An advertisement for Klaus chocolate. A woman in green rides a red horse across a black ground. Cappiello made it in 1903. This print is in the Salce collection in Treviso.",
+  "ev": [
+   "His 1903 poster for ''Chocolat Klaus''",
+   "Museo Collezione Salce Treviso"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Leonetto_Cappiello"
+ },
+ "VAULT-22963": {
+  "note": "An advertisement for Thermogène, a heat-giving wadding sold for coughs and rheumatism. The figure hugs a pad of it and breathes fire. The poster is a lithograph of 1909, about 160 centimetres high.",
+  "ev": [
+   "{{size|cm|159.5|114.5}}",
+   "{{Technique|lithography|paper}}",
+   "''Thermogène'' (remedy ad, 1909)"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Leonetto_Cappiello"
+ },
+ "VAULT-22964": {
+  "note": "An advertisement for the Italian drinks firm Cinzano, with a rider on a red zebra above bunches of grapes.",
+  "ev": [
+   "The painting is an advertisement for an Italian brand of vermouth"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Asti_Cinzano_poster,_by_Leonetto_Cappiello.jpg"
+ },
+ "VAULT-22965": {
+  "note": "A poster for the Munich zoo, printed in Munich as a colour lithograph 91 by 125.5 centimetres. Hohlwein trained and worked as an architect in Munich before he turned to posters.",
+  "ev": [
+   "Farblithografie",
+   "91 x 125,5 cm",
+   "He trained and practiced as an architect in Munich before he switched to poster design"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Ludwig_Hohlwein"
+ },
+ "VAULT-22966": {
+  "note": "An advertisement for the German car maker Opel, designed about 1911. It is a lithograph, 69 by 93 centimetres. Erdt died in 1918, at thirty-five.",
+  "ev": [
+   "designed around 1911 by [[Hans Rudi Erdt]]. Lithograph, 27 x 36½ in. (69 x 93 cm.)",
+   "Hans Rudi Erdt (1883-1918)"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Hans_Rudi_Erdt_(1883-1918)_-_Opel.jpg"
+ },
+ "VAULT-22967": {
+  "note": "An advertisement for Manoli cigarettes, made in 1911.",
+  "ev": [
+   "Manoli advertisement poster for Manoli cigarettes",
+   "|date=1911"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Hans_Rudi_Erdt_-_Manoli_-_1911.jpg"
+ },
+ "VAULT-22968": {
+  "note": "Two heads kiss inside a frame made of their own hair. Behrens made the print about 1898 and left it untitled. He is better known as an architect and designer.",
+  "ev": [
+   "Untitiled aka Der Kuss (The Kiss), circa 1898, by Peter Behrens",
+   "German architect and designer (1868–1940)"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Peter_Behrens"
+ },
+ "VAULT-22969": {
+  "note": "A fisherman skips along the sands at Skegness, on the Lincolnshire coast. Hassall drew the poster in 1908 for the Great Northern Railway. Between 1896 and 1899 alone he had designed more than 600 theatre posters.",
+  "ev": [
+   "the poster \"[[Skegness]] Is so Bracing\" (1908)",
+   "Between 1896 and 1899 alone, he produced over 600 theatre poster designs",
+   "Poster, GNR. 'Skegness is So Bracing' by John Hassall"
+  ],
+  "src": "https://en.wikipedia.org/wiki/John_Hassall_%28illustrator%29"
+ },
+ "VAULT-22970": {
+  "note": "A poster for the musical comedy A Gaiety Girl. This is the small reprint issued in Paris in 1896 as plate 4 of Les Maîtres de l'Affiche, a monthly series of the best posters.",
+  "ev": [
+   "musical comedy",
+   "Les Maîtres de l'Affiche : publication mensuelle contenant la reproduction des plus belles affiches illustrées",
+   "Premier Volume, Paris, 1896"
+  ],
+  "src": "https://en.wikipedia.org/wiki/A_Gaiety_Girl"
+ },
+ "VAULT-22971": {
+  "note": "A poster for the Munich satirical weekly Simplicissimus, which began in 1896. The price in the corner is ten pfennigs. Heine was one of the magazine's main artists.",
+  "ev": [
+   "Plakat für die illustrierte Wochenschrift \"Simplicissimus\"",
+   "for the [[satire|satirical]] Munich magazine ''[[Simplicissimus]]''",
+   "1896"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Thomas_Theodor_Heine"
+ },
+ "VAULT-22972": {
+  "note": "An advertisement for a salad oil made in Delft. Two women prepare a salad, and their hair fills the rest of the sheet. A print of it is in the Rijksmuseum.",
+  "ev": [
+   "Affiche. \"Delftsche Slaolie\"",
+   "''Delftsche Slaolie'' [Delft Salad Oil]",
+   "Rijksmuseum"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Jan_Toorop"
+ },
+ "VAULT-22973": {
+  "note": "An advertisement for a champagne firm, made in 1891. It was Bonnard's first commercial work, and it helped him convince his family that he could make a living as an artist.",
+  "ev": [
+   "Poster advertisement for Debray Champagne, 1891",
+   "a design for a poster for France-Champagne, which helped him convince his family that he could make a living as an artist"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Pierre_Bonnard"
+ },
+ "VAULT-22974": {
+  "note": "A railway company's poster for the Paris world's fair of 1889, offering cheap return tickets for the opening. The Eiffel Tower was built for the fair. The designer signed only with the letters M.S.",
+  "ev": [
+   "M.S. (monogramme), dessinateur",
+   "building = [[Eiffel Tower]]",
+   "musee-carnavalet"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Exposition_Universelle_%281889%29"
+ },
+ "VAULT-22975": {
+  "note": "The four panels ask whether you want to beat the cold, beat hunger, eat and drink. The last line says to hurry and join a shock brigade of model labour. ROSTA was the Russian Telegraph Agency, the state news agency, and its windows were propaganda posters.",
+  "ev": [
+   "AgitProp Plakat Majakowski",
+   "ROSTA being an acronym for the [[Russian Telegraph Agency]], the state news agency from 1918 to 1935) were a propagandistic medium"
+  ],
+  "src": "https://en.wikipedia.org/wiki/ROSTA_windows"
+ },
+ "VAULT-22976": {
+  "note": "An audience laughs at a film of a gardener soaked by his own hose. The film on the screen is L'Arroseur arrosé, by Louis Lumière.",
+  "ev": [
+   "illustrated by [[Marcellin Auzolle]], depicts an audience (in the foreground) laughing as the film (in the background) is projected",
+   "director = [[Auguste and Louis Lumière|Louis Lumière]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/L%27Arroseur_Arros%C3%A9"
+ },
+ "VAULT-22977": {
+  "note": "A poster for the London Underground from 1915, when Kauffer was twenty-four or twenty-five. He went on to make 140 posters for the Underground and London Transport. This print is in the Cooper Hewitt in New York.",
+  "ev": [
+   "offset lithograph on paper, lined",
+   "date = 1915",
+   "the 140 posters that he produced for [[London Underground]], and later [[London Passenger Transport Board|London Transport]]",
+   "(1890–1954)"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Edward_McKnight_Kauffer"
+ },
+ "VAULT-22978": {
+  "note": "An advertisement of 1919 for the winter sale at Derry & Toms, a London department store. Shoppers push through wind and rain.",
+  "ev": [
+   "Winter Sale at {{c|Derry & Toms}}. Poster by {{c|Edward McKnight Kauffer}}, 1919 (Derry & Toms, a now defunct London department store)"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Edward_McKnight_Kauffer_-_Winter_Sale_at_Derry_%26_Toms,_1919.jpg"
+ },
+ "VAULT-22979": {
+  "note": "A poster of 1921 for the Paris–Lyon–Méditerranée railway and its luxury train to Rome. The Colosseum is seen through an arch.",
+  "ev": [
+   "Travel poster advertising the Paris-Lyons-Mediterranean railway and the Rome Express lu",
+   "A 1921 poster highlighting the [[Colosseum]] of [[Rome]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Roger_Broders"
+ },
+ "VAULT-22980": {
+  "note": "A poster for a week-long festival of Richard Strauss's music, held in Munich from 23 to 28 June 1910.",
+  "ev": [
+   "Richard Strauss-Woche. München 1910, 23&ndash;28 Juni",
+   "for a week-long festival of music by [[Richard Strauss]]"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richard_Strauss-Woche,_festival_poster,_1910.jpg"
+ },
+ "VAULT-22981": {
+  "note": "The magician Harry Kellar floats a woman in mid-air. The levitation of a girl, billed as Princess Karnac, was one of his best-known stage illusions. The poster was printed by Strobridge of Cincinnati, a firm founded in 1847.",
+  "ev": [
+   "An advertising poster depicting [[w:Harry Kellar|Harry Kellar]] performing [[w:levitation|levitation]]",
+   "of a girl advertised as the \"Levitation of Princess Karnac\"",
+   "founded in 1847 in [[Cincinnati]]"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Harry_Kellar"
+ },
+ "VAULT-22982": {
+  "note": "Harry Kellar sits headless while his head hangs in the air above him. The poster advertises one of his illusions and was printed in 1897.",
+  "ev": [
+   "An advertising poster depicting [[w:Harry Kellar|Harry Kellar]] performing self [[w:decapitation|decapitation]]",
+   "1897"
+  ],
+  "src": "https://commons.wikimedia.org/wiki/File:Kellar_self_decapitation_poster.jpg"
+ },
+ "VAULT-22983": {
+  "note": "Two small devils whisper in the ears of the magician Howard Thurston. Harry Kellar had been his mentor and stage partner. The poster carries a copyright date of 1914.",
+  "ev": [
+   "Shows him with little devils on h",
+   "1914 (copyright date)",
+   "Kellar became a mentor to Thurston as well as his performing partner"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Howard_Thurston"
+ },
+ "VAULT-22984": {
+  "note": "An early poster of Harry Houdini from about 1895, when he was doing card tricks. He billed himself for a time as the King of Cards. It was printed in Chicago.",
+  "ev": [
+   "Date Created/Published: [1895]",
+   "Created by \"National Pr. & Eng. Co., Chicago.\"",
+   "he billed himself as the \"King of Cards\""
+  ],
+  "src": "https://en.wikipedia.org/wiki/Harry_Houdini"
+ },
+ "VAULT-22985": {
+  "note": "A clown puts geese, roosters and a donkey through their tricks. The poster was printed in 1900 for Barnum & Bailey, the circus billed as the Greatest Show on Earth.",
+  "ev": [
+   "Wonderful performing geese, roosters and musical donkey",
+   "|Date=1900",
+   "billed as '''The Greatest Show on Earth'''"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Ringling_Bros._and_Barnum_%26_Bailey_Circus"
+ },
+ "VAULT-22986": {
+  "note": "A poster for a troupe of trapeze artists, the Silbons. Its caption calls them the masterly monarchs of the air.",
+  "ev": [
+   "Caption: The world-famous Silbons, the masterly monarchs of the air",
+   "Circus poster showing trapeze artists",
+   "Copyright by The Strobridge Lith. Co."
+  ],
+  "src": "https://www.loc.gov/pictures/item/2002695273/"
+ },
+ "VAULT-22987": {
+  "note": "A horse and rider leap through a burning hoop.",
+  "ev": [
+   "Poster showing a horse leaping through a flaming hoop"
+  ],
+  "src": "https://www.loc.gov/pictures/item/2002735827/"
+ },
+ "VAULT-22988": {
+  "note": "The rider Rose Meers stands on a galloping white horse. The poster was printed in 1897.",
+  "ev": [
+   "Poster showing Miss Rose Meer and others riding horses with other acts",
+   "Date Created/Published: 1897"
+  ],
+  "src": "https://www.loc.gov/pictures/item/2019632408/"
+ },
+ "VAULT-22989": {
+  "note": "A car turns a somersault in mid-air between two ramps. The poster names the driver as Mademoiselle Mauricia de Tiers, of Paris.",
+  "ev": [
+   "M'lle Mauricia de Tiers, the fearless, young and fascinating Parisian, in a dreadful, headlong leap, loop and topsy turvy plunging somersault with an automobile",
+   "Copyright by the Strobridge Litho. Co."
+  ],
+  "src": "https://www.loc.gov/pictures/item/98500614/"
+ },
+ "VAULT-22990": {
+  "note": "A poster for the statewide library project in Illinois. A woman is caught in a March wind among flying books by Scott, Dumas, Dickens, Austen and others. It is stamped on the back with the date 25 March 1941.",
+  "ev": [
+   "Poster for statewide Library Project showing a windblown woman and books by authors such as Scott, Dumas, Thackeray, Dickens, Austen",
+   "Date stamped on verso: Mar 25 1941"
+  ],
+  "src": "https://www.loc.gov/pictures/item/98507722/"
+ },
+ "VAULT-22991": {
+  "note": "A poster for the WPA's statewide library project. A boy holds up a book. It is stamped on the back with the date 30 August 1940.",
+  "ev": [
+   "Poster for WPA Statewide Library Project, showing a boy holding a book in his raised hand",
+   "Date stamped on verso: Aug 30 1940"
+  ],
+  "src": "https://www.loc.gov/pictures/item/98509570/"
+ },
+ "VAULT-22992": {
+  "note": "A poster promoting Puerto Rico to tourists, with a view of a park with palm trees. It is stamped on the back with the date 19 July 1940.",
+  "ev": [
+   "Poster promoting Puerto Rico for tourism, showing view of park with palm trees",
+   "Date stamped on verso: Jul 19 1940"
+  ],
+  "src": "https://www.loc.gov/pictures/item/98518614/"
+ },
+ "VAULT-22993": {
+  "note": "A poster for the United States Travel Bureau, with tipis under a mountain. It is stamped on the back with the date 2 September 1938.",
+  "ev": [
+   "Poster for the U.S. Travel Bureau promoting tourism, showing cluster of tipis with mountains in the background",
+   "Date stamped on verso: Sep 2 1938"
+  ],
+  "src": "https://www.loc.gov/pictures/item/96503139/"
+ },
+ "VAULT-22994": {
+  "note": "A panda hugs a tree on a poster for the Brookfield Zoo, near Chicago. It is stamped on the back with the date 15 June 1938.",
+  "ev": [
+   "Poster showing a panda bear hugging a tree",
+   "Date stamped on verso: Jun 15 1938",
+   "Chicago"
+  ],
+  "src": "https://en.wikipedia.org/wiki/Brookfield_Zoo"
+ },
+ "VAULT-22995": {
+  "note": "A cliff at Zion National Park in Utah. The Library of Congress says the poster was possibly designed by C. Don Powell and printed by Dale Miller, early in 1939.",
+  "ev": [
+   "Poster shows view of a cliff at Zion National Park",
+   "Poster possibly designed by artist C. (Chester) Don Powell and printed by Dale Miller",
+   "[ca. between February and March 1939]"
+  ],
+  "src": "https://www.loc.gov/pictures/item/2007676134/"
+ }
+}

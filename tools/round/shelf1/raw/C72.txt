@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Poster, GNR. 'Skegness is So Bracing' by John Hassall}}
+|date=1908
+|source=Science Museum Group Collection
+https://collection.sciencemuseum.org.uk/objects/co228471/skegness-is-so-bracing-poster
+|author={{Creator:John Hassall}}
+|permission=
+|other versions={{Image extracted|1=Detail, GNR. 'Skegness is So Bracing' by John Hassall.jpg}}
+<gallery>
+Poster, GNR. 'Skegness is So Bracing' by John Hassall.png|png
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-scan|PD-old-70-1923}}
+
+[[Category:Skegness is So Bracing by John Hassall]]
+[[Category:Beaches in art]]

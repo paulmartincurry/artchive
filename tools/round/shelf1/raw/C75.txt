@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|Affiche. "Delftsche Slaolie".}}
+|Source=[https://www.rijksmuseum.nl/en/collection/RP-P-1912-2395 Rijksmuseum]
+|Date=1894
+|Author = {{creator:Jan Toorop}}
+|Permission={{PD-old-auto-1923|1928}}
+|other_versions=
+}}
+[[Category:Dutch 19th-century prints in the Rijksmuseum Amsterdam]]
+[[Category:Delftsche slaolie - Jan Toorop]]
+[[Category:Posters in the Rijksmuseum Amsterdam]]

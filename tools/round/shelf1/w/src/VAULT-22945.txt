@@ -1,0 +1,19 @@
+Record (https://www.metmuseum.org/art/collection/search/356574):
+title: Neuw Zugerichte Schreibkunst (New [book of] Calligraphy)
+objectName: Book Prints Ornament & Architecture
+artistDisplayName: Caspar Rutlinger
+artistDisplayBio: Swiss, active Zurich, 1585–1605
+artistRole: Artist and publisher
+objectDate: 1604
+medium: Plates: engraving
+dimensions: Overall: 7 5/8 x 10 5/16 x 13/16 in. (19.3 x 26.2 x 2 cm)
+classification: Books
+department: Drawings and Prints
+creditLine: Harris Brisbane Dick Fund, 1941
+accessionNumber: 41.115.2
+isPublicDomain: True
+objectURL: https://www.metmuseum.org/art/collection/search/356574
+country: Switzerland
+city: Zurich
+constituents: Artist and publisher: Caspar Rutlinger
+tags: 

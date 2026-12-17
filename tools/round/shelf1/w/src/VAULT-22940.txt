@@ -1,0 +1,18 @@
+Record (https://commons.wikimedia.org/wiki/File:Christophe_Plantin_type_specimen,_1567_spread_6_crop.jpg):
+Commons file: Christophe Plantin type specimen, 1567 spread 6 crop.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Crop of title page of Christophe Plantin's type specimen of 1567. The combinable fleuron design is the work of Robert Granjon. Attribution according to ''Type Specimen Facsimiles 2''.}}
+|date=2014-05-08 09:02:57
+|source=https://dams.antwerpen.be/asset/i2PXFjRsSNdoMEaqWWiz6ckv
+|author=Christophe Plantin, 1567
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Christophe Plantin type specimen, 1567]]
+[[Category:Robert Granjon]]
+[[Category:Latin-language title pages]]

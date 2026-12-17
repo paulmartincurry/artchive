@@ -1,0 +1,22 @@
+{{Assessments|POTY=c|POTYyear=2009|POTD=1|POTDyear=2013|POTDmonth=01|POTDday=21|featured=1|enwiki=1|enwiki-nom=Clowning around}}
+{{picture of the day|year=2013|month=01|day=21}}
+{{Information
+|Description={{en|"The Barnum & Bailey greatest show on earth Wonderful performing geese, roosters and musical donkey".  Chromolithograph.}}
+{{fr|Affiche [[:fr:Chromolithographie|chromolithographique]] du début du XX<sup>e</sup> siècle pour le [[:fr:Cirque|cirque]] américain [[:fr:Ringling Bros. and Barnum & Bailey Circus|Barnum & Bailey]], né de l'association des entrepreneurs de spectacles [[:fr:Phineas Taylor Barnum|Phineas Taylor Barnum]] et [[:fr:James Anthony Bailey|James Anthony Bailey]]. Traduction : « Barnum & Bailey, le plus grand spectacle sur terre. Ses merveilleux oies et coqs dressés, son âne musicien. »}} 
+{{it|Immagine del manifesto originale del [[:it:Ringling Bros. e Barnum & Bailey Circus|Circo Barnum]] del 1900 ottenuta per [[:it:cromolitografia|cromolitografia]].}}
+|Source=Library of Congress[http://hdl.loc.gov/loc.pnp/cph.3g09670]
+|Date=1900
+|Author=The Strobridge Litho. Co., Cincinnati & New York.
+|Permission=
+|other_versions=Fully restored version of [[:File:Barnum & Bailey clowns and geese.jpg]].  Rotated and cropped.  Dirt removed.  Discoloration and tears repaired. Selective brightness and contrast adjustments.  Edges sharpened.  Histogram adjusted and color balanced.  Compressed version of [[:File:Barnum & Bailey clowns and geese2.tif]].  See also partial restoration at [[:File:Barnum & Bailey clowns and geese1.tif]].
+}}
+{{PD-1923}}
+
+[[Category:Barnum & Bailey posters]]
+[[Category:Clowns in art]]
+[[Category:Illustrations of geese]]
+[[Category:1900 posters]]
+[[Category:Males with birds in art]]
+[[Category:Strobridge Lithographing Co.]]
+[[Category:Featured pictures of posters]]
+[[Category:Featured pictures in the public domain]]

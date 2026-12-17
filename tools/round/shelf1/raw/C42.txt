@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Page 209 of The Universal Penman, first published c. 1740–1741. An example of George Bickham's blackletter and English roundhand lettering, ornamental penmanship and engraving skills.}}
+|Source=The Universal Penman, published by Dover Publications, Inc., New York.
+|Author=George Bickham
+|Date={{other date|circa|1740}}–1741
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:1740s engravings]]
+[[Category:George Bickham the Elder]]
+[[Category:The universal penman]]

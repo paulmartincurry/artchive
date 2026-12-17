@@ -1,0 +1,42 @@
+Record (https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg):
+Commons file: Nightingale-mortality.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= Example of polar area diagram by {{w|Florence Nightingale}} (1820–1910). 
+
+This "Diagram of the causes of mortality in the army in the East" was published in ''Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British Army'' and sent to Queen Victoria in 1858.
+
+This graphic indicates the annual rate of mortality per 1,000 in each month that occurred from preventable diseases (in blue), those that were the results of wounds (in red), and those due to other causes (in black). 
+
+The legend reads:
+<blockquote>
+The Areas of the blue, red, & black wedges are each measured from the centre as the common vertex.
+
+The blue wedges measured from the centre of the circle represent area for area the deaths from Preventable or Mitigable Zymotic diseases, the red wedges measured from the centre the deaths from wounds, & the black wedges measured from the centre the deaths from all other causes.
+
+The black line across the red triangle in Nov. 1854 marks the boundary of the deaths from all other causes during the month.
+
+In October 1854, & April 1855, the black area coincides with the red, in January & February 1856, the blue coincides with the black.
+
+The entire areas may be compared by following the blue, the red, & the black lines enclosing them.
+</blockquote>
+
+
+|Source= https://www.davidrumsey.com/luna/servlet/s/h6xid2
+|Author= {{Creator:Florence Nightingale}}.
+|Date=1858
+|Permission= 
+|other_versions= <gallery>Coxcomb.jpg</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Coxcomb (Florence Nightingale)]]
+[[Category:English-language pie charts]]
+[[Category:Pie of pie charts]]
+[[Category:Polar area diagrams]]
+[[Category:Variable-radius pie charts]]
+
+From https://en.wikipedia.org/wiki/Florence_Nightingale (fetched 17 Dec 2026):
+htingale, volume 10 |date=2012 |publisher=Wilfrid Laurier University Press |volume=10}}</ref> Nightingale was an innovator in [[statistics]]; she represented her analysis in graphical forms to ease drawing conclusions and actionables from data. She is famous for usage of the [[polar area diagram]], also called the Nightingale rose diagram, which is equivalent to a modern circular [[histogram]] or [[pie chart]]. This diagram is still regularly used in [[data visualisation]].<ref name=":5" /><ref>{{cite web |title=Florence Nightingale: The Pioneer Statistician |url=https://www.sciencemuseum.org.uk/objects-and-stories/florence-nighting

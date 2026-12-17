@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Poster,_The_North_Downs,_London_Underground,_1915_(CH_18447297-2).jpg):
+Commons file: Poster, The North Downs, London Underground, 1915 (CH 18447297-2).jpg
+== {{int:filedesc}} ==
+{{Artwork
+| title = {{en|1=Poster, The North Downs, London Underground, 1915}}
+| description = {{en|1=<nowiki>A hilly landscape with fields in greens and browns. Lower margin, in green: THE / NORTH / DOWNS; with a line of small leaves.</nowiki>}}
+| artist = {{c|Edward McKnight Kauffer}}
+| medium = offset lithograph on paper, lined
+| dimensions = 76.2 x 51.2 cm (30 in. x 20 3/16 in.)
+| credit line = Gift of Mrs. E. McKnight Kauffer
+| date = 1915
+| source = [https://collection.cooperhewitt.org/objects/18447297 Catalog] [https://images.collection.cooperhewitt.org/221434_a5806b20aab4e9f6_x.jpg Photo]
+| accession number = 1963-39-15
+| institution = {{Institution:Cooper Hewitt, Smithsonian Design Museum}}
+| department = Drawings, Prints, and Graphic Design
+| notes = 
+* Type: poster
+* Inscribed: Printed in black ink, lower left: ELECTRIC RAILWAY HOUSE, BROADWAY, WESTMINSTER, S.W. No. 633-1500-1-16.; lower right: JOHNSON, RIDDLE & CO., LTD., LONDON, S.E.
+* Country: United Kingdom
+| other versions = <gallery>
+Poster, The North Downs, London Underground, 1915 (CH 18447297).jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1954}}
+
+[[Category:Posters in the Cooper Hewitt, Smithsonian Design Museum]]
+[[Category:Lithographs in the Cooper–Hewitt, Smithsonian Design Museum]]
+[[Category:Images uploaded by Fæ]]
+[[Category:1915 works]]
+[[Category:Artworks of the United Kingdom in the Cooper–Hewitt, Smithsonian Design Museum]]
+[[Category:Posters by Edward McKnight Kauffer]]
+[[Category:North Downs]]
+
+From https://en.wikipedia.org/wiki/Edward_McKnight_Kauffer (fetched 17 Dec 2026):
+cellulose]] coating".<ref name="Antram110">{{cite book|last1=Antram|first=Nicholas|last2=Morrice|first2=Richard|title=Brighton and Hove|series=Pevsner Architectural Guides|publisher=Yale University Press|location=London|year=2008|isbn=978-0-300-12661-7|page=110}}</ref> Kauffer may be best known for the 140 posters that he produced for [[London Underground]], and later [[London Passenger Transport Board|London Transport]]. The posters span many styles: many show [[abstract art|abstract]] influences, including [[futurism]], [[cubism]], and [[vorticism]]; others evoke [[impressionist]] influences such as Japanese [[woodcut]]s.<ref>Edward Leland McKnight Kauffer ''A Dictionary of Modern Design''. Oxford University Pres
+
+From https://en.wikipedia.org/wiki/Edward_McKnight_Kauffer (fetched 17 Dec 2026):
+{{Short description|American artist and graphic designer (1890–1954)}} {{Use American English|date=August 2026}} {{Use dmy dates|date=May 2017}} {{Infobox artist | image = File:Raymond McIntyre - Edward McKnight Kauffer - Google Art Project.jpg | image_size = | alt = | caption = Portrait of Edward McKnight Kauffer by [[Raymond McIntyre]], {{circa}} 1915 | birth_name
