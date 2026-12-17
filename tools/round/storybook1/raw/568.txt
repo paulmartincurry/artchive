@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |author             =Børre Høstland{{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+ |source             =[https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1982.0026 National Museum of Art, Architecture and Design]
+ |other_versions     ={{g|Pesta12.png
+Kittelsen - Die Pest auf der Treppe - 1896.jpeg
+Theodor Kittelsen - Pesta i trappen, 1896 (Pesta on the Stairs).jpg
+Theodor Kittelsen painting2.jpg
+Svartedauen - no-nb digibok 2011111612002-39.jpg
+}}
+ |wikidata           =Q116251663
+}} 
+== {{int:license-header}} ==
+{{Licensed-PD-Art|PD-old-auto-expired|cc-by-4.0|deathyear=1914}}
+
+{{DEFAULTSORT:Kittelsen, Theodor; Pesta on the Stairs}}
+[[Category:Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Black Death in art]]
+[[Category:1890s drawings from Norway]]
+[[Category:1890s drawings in Norway]]

@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Beatrix_Potter,_Benjamin_Bunny,_Mrs_Rabbits_shop.jpg):
+Commons file: Beatrix Potter, Benjamin Bunny, Mrs Rabbits shop.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Mrs. Rabbit at her shop with Flopsy, Mospy, and Cotton-tail, from ''[[:en:The Tale of Benjamin Bunny|The Tale of Benjamin Bunny]]''}}
+|Source=Project Gutenberg ebook of ''[http://www.gutenberg.org/ebooks/14407 The Tale of Benjamin Bunny]'', image taken from this [http://www.gutenberg.org/files/14407/14407-h/14407-h.htm HTML version], original text with this illustration is "Old Mrs. Rabbit was a widow; she earned her living by knitting rabbit-wool mittens and muffatees (I once bought a pair at a bazaar). She also sold herbs, and rosemary tea, and rabbit-tobacco (which is what we call lavender)."
+|Date=1904
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Beatrix_Potter%2C_Benjamin_Bunny%2C_Mrs_Rabbits_shop.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2011-01-11 03:23 || 1046×1200 (201230 bytes) || [[:en:User:Ruhrfisch|Ruhrfisch]] || ''<nowiki>== Summary == {{Information |Description=Mrs. Rabbit at her shop with Flopsy, Mospy, and Cotton-tail, from ''[[The Tale of Benjamin Bunny|Benjamin Bunny]]'' |Source=Project Gutenberg ebook of ''[http://www.gutenberg.org/ebooks/14407 The Tale of Benjamin B</nowiki>''
+|}
+
+[[Category:Josephine Rabbit]]
+[[Category:Cottontail Rabbit]]
+[[Category:Mopsy Rabbit]]
+[[Category:Flopsy Rabbit]]
+[[Category:The Tale of Benjamin Bunny]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Benjamin_Bunny (fetched 17 Dec 2026):
+receded_by=[[The Tailor of Gloucester]] |followed_by=[[The Tale of Two Bad Mice]] | wikisource = The Tale of Benjamin Bunny }} '''''The Tale of Benjamin Bunny''''' is a children's book written and illustrated by [[Beatrix Potter]], and first published by [[Frederick Warne & Co]]. in September 1904. The book is a sequel to ''[[The Tale of Peter Rabbit]]'' (1902), and tells of Peter's return to Mr. McGregor's garden with his cousin Benjamin to retrieve the clothes he lost there during his previous adventure. In ''Benjamin Bunny'', Potter deepened the rabbit universe she created in ''Peter Rabbit'', and, in doing so, suggested the rabbit world was parallel t

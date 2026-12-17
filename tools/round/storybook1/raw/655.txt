@@ -1,0 +1,28 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Author: Mackenzie, Donald Alexander, 1873-1936; Goble, Warwick
+Subject: Mythology, Hindu; Legends
+Publisher: London : Gresham
+Language: English
+Digitizing sponsor: Boston Library Consortium Member Libraries
+Book contributor: University of Connecticut Libraries
+Collection: uconn_libraries; blc; americana
+
+Full catalog record: MARCXML
+
+[Open Library icon]This book has an editable web page on Open Library.
+|Source=https://archive.org/details/indianmythlegend01mack
+|Date=1913
+|Author=Mackenzie, Donald Alexander, 1873-1936; Goble, Warwick
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+
+[[Category:Uploaded with Up!]]
+[[Category:Illustrations by Warwick Goble]]
+[[Category:Indian myth and legend (1913)]]
+[[Category:Rama and Sita]]

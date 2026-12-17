@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=ILLUSTRATION FAIRY TALE PRINCE AND DRAGON BY WARWICK GOBLE taken from The Fairy Book The Best Popular Fairy Stories by  Dinah Maria Mulock Craik}}
+|date=1913
+|source=https://www.google.dz/books/edition/The_Fairy_Book/g6wrvx-IuoQC?hl=fr&gbpv=1
+|author=Warwick Goble
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Illustrations by Warwick Goble]]
+[[Category:Dragons]]

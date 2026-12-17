@@ -1,0 +1,35 @@
+Record (https://commons.wikimedia.org/wiki/File:Bunker_Hill_by_Pyle.jpg):
+Commons file: Bunker Hill by Pyle.jpg
+== {{int:filedesc}} ==
+{{artwork
+|title = {{title|en=[[w:Battle of Bunker Hill|Battle of Bunker Hill]]}}
+|Description= published in [[w:Scribner's Magazine|Scribner's Magazine]] in February 1898. 
+|Source=[http://www.maineantiquedigest.com/buzz/buzz160.htm],[http://www.fbi.gov/hq/cid/arttheft/northamerica/us/paintprint/pyle/pyle.htm]
+|object type = painting
+|medium={{technique|painting}}
+|object history = 
+*The original was owned by the [[w:Delaware Art Museum|Delaware Art Museum]]
+*{{presumably|{{provenanceEvent|type=theft|time=2001}} }}
+|Date= {{otherdate|circa|1897}}
+|artist= {{Creator:Howard Pyle}}
+|Permission=
+|other_versions=
+|wikidata=Q135486899
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-1923}}
+
+[[Category:Paintings by Howard Pyle]]
+[[Category:Battle of Bunker Hill in art]]
+[[Category:19th-century paintings of battles]]
+[[Category:1890s paintings from the United States]]
+[[Category:Paintings in Delaware Art Museum]]
+[[Category:Scribner's Magazine, 1898]]
+[[Category:Paintings of battles of the American Revolutionary War]]
+[[Category:British military personnel of the American Revolutionary War]]
+[[Category:Paintings formerly in Delaware Art Museum]]
+[[Category:52nd (Oxfordshire) Regiment of Foot]]
+
+From https://en.wikipedia.org/wiki/Howard_Pyle (fetched 17 Dec 2026):
+ He died there in 1911 of a sudden [[kidney infection]] ([[Bright's disease]]). ==Life== [[File:Bunker Hill by Pyle.jpg|thumb|left|''[[The Battle of Bunker Hill (painting)|The Battle of Bunker Hill]]'', Howard Pyle, 1897, showing the second British advance up [[Battle of Bunker Hill|Breed's Hill]]. This painting's whereabouts are unknown as it was probably stolen from the [[Delaware Art Museum]] in 2001.<ref name="Fishman 2014">{{cite news |last=Fishman |first=Margie |title=First painting auctioned by museum could bring $13.4 million |location=Wilmington, DE, US|website=The News Journal |date=2014-05-18 |url=https://www.delawareonline.com/story/news/local/2014/05/17/first-painting-auctioned-museum

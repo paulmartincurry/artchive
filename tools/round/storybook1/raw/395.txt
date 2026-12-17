@@ -1,0 +1,37 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Elizabeth Shippen Green}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = "Life was made for love and cheer", painting on illustration board: watercolor and charcoal. Illustration depicts Elizabeth Shippen Green, her colleagues and housemates Jessie Willcox Smith and Violet Oakley, and other friends enjoying one another's company amid the blossoms on the grounds of the Red Rose Inn, one of the homes that the three artists shared. Children play with a dog in the foreground. Green took the title from Henry Van Dyke's poem ''Inscriptions for a Friend's House'', which celebrates the close friendship between the artists. Published in "The Red Rose," ''Harper's Magazine'', 109:501, September 1904.
+ |date               = 1904-09
+ |medium             =
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = {{LOC-image|id=ppmsc.04735}}
+*Restoration by [[User:trialsanderrors|trialsanderrors]]: [https://www.flickr.com/photos/trialsanderrors/3030205761/ Elizabeth Shippen Green: Life was made for love and cheer, 1904]
+ |permission         = 
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-US-1923}}
+
+[[Category:1904 paintings]]
+[[Category:Watercolor paintings of people]]
+[[Category:Elizabeth Shippen Green]]
+[[Category:Illustrations by Jessie Willcox Smith]]
+[[Category:Harper's Magazine, 1904]]
+[[Category:Violet Oakley]]

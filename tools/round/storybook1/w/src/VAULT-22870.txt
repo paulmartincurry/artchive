@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Queen_of_Hearts_Mother_Goose2.jpg):
+Commons file: Queen of Hearts Mother Goose2.jpg
+{{Assessments|enwiki=1|enwiki-nom=The Queen of Hearts}}
+=={{int:filedesc}}==
+{{Information
+|Description={{en|1=The Queen of Hearts, from a 1901 edition of ''Mother Goose'', New York: McClure, Phillips, 1901.}}
+|Source=[http://lcweb2.loc.gov/cgi-bin/ampage?collId=rbc3&fileName=rbc0001_2003goudy25765page.db&recNum=54 Library of Congress]
+|Date=[http://catalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&CNT=20&CMD=k010+01025765 1901]
+|Author={{Creator:William Wallace Denslow}}
+|Permission=
+|other_versions=<gallery>Queen of Hearts Mother Goose.jpg
+Queen of Hearts Mother Goose1.tif
+Queen of Hearts Mother Goose2.tif</gallery>
+Fully restored version of [[:File:Queen of Hearts Mother Goose.jpg]].  Cropped.  Dirt removed.  Depigmented areas repigmented.  Colors adjusted.  Curves adjusted.  See also [[:File:Queen of Hearts Mother Goose1.tif]] (partial restoration) and [[:File:Queen of Hearts Mother Goose2.tif]] (full restoration, uncompressed).
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-1923|deathyear=1915}}
+
+[[Category:The Queen of Hearts (poem)]]
+[[Category:William Wallace Denslow]]
+
+From https://en.wikipedia.org/wiki/W._W._Denslow (fetched 17 Dec 2026):
+or which Baum wrote the script and Denslow designed the sets and costumes, Baum determined not to work with him again. (As co-copyright-holder, Denslow demanded an equal share in royalties with Baum and composer [[Paul Tietjens]].) Denslow illustrated an edition of traditional nursery rhymes titled ''Denslow's Mother Goose'' (1901), along with ''Denslow's Night Before Christmas'' (1902) and the 18-volume ''Denslow's Picture Books'' series (1903–04).<ref>''The Annotated Wizard of Oz'', pp. lii-lvi.</ref> He also used his copyright to the art of the Baum books to create newspaper comic strips featuring Father Goose and the [[Sc

@@ -1,0 +1,35 @@
+Record (https://commons.wikimedia.org/wiki/File:TI-BlackDog.jpg):
+Commons file: TI-BlackDog.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator:N. C. Wyeth}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = {{en|1=Black Dog being chased from the Admiral Benbow Inn by Captain Billy Bones.  Artwork by N. C. Wyeth.}}
+ |date               = 1911
+ |medium             =
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = [https://archive.org/details/treasureisland00steviala Internet Archive] or http://www.openlibrary.org/details/treasureisland00steviala
+ |permission         = 
+ |other_versions     = 
+ |other_fields       =  
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+{{PD-pre-1923}}
+
+[[Category:1911 paintings]]
+[[Category:Treasure Island (1911)]]

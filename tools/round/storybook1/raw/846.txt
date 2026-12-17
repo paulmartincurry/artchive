@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Title: The Mermaid
+Date: 1910/1910
+Provenance: Mrs. Roberts Brokaw (Phoebe Pyle); Mrs. Willard G. Chrichton (Eleanor Pyle); Theodore Pyle; Howard Pyle Jr.; Godfrey Pyle, and Wilfrid Pyle, 1940, Gift of the children of Howard Pyle in memory of their mother, Anne Poole Pyle, 1940
+Physical Dimensions: w40.125 x h57.875 in (Complete)
+Illustrator: Howard Pyle
+Medium: Oil on canvas}}
+|date=1910
+|source=https://artsandculture.google.com/asset/the-mermaid/UAEurbp7_7dm2Q?hl=en
+|author={{Creator:Howard Pyle}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1911}}
+
+[[Category:Paintings by Howard Pyle]]
+[[Category:Paintings of mermaids]]
+[[Category:1910 paintings]]
+[[Category:People with water in art]]

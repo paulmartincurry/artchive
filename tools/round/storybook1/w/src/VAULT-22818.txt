@@ -1,0 +1,35 @@
+Record (https://commons.wikimedia.org/wiki/File:Squireel_Nutkin_2.jpeg):
+Commons file: Squireel Nutkin 2.jpeg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration from ''[[:en:The Tale of Squirrel Nutkin|The Tale of Squirrel Nutkin]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin'']
+|Date=1903
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=<gallery>
+Taleofsquirrelnu00pottuoft15-tb.jpg|Taleofsquirrelnu00pottuoft15-tb.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Squireel_Nutkin_2.jpeg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-08-15 13:46 || 1032×1194 (101068 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>clearer and larger version sourced from gutenberg</nowiki>''
+|-
+| 2009-08-14 00:21 || 463×651 (65192 bytes) || [[:en:User:Kathyrncelestewright|Kathyrncelestewright]] || ''<nowiki>== Summary == {{Information |Description=Illustration from ''[[The Tale of Squirrel Nutkin]]'' |Source=[http://www.archive.org/stream/taleofsquirrelnu00pottuoft#page/14/mode/2up] Internet Archive |Date=1903 |Author=[[Beatrix Potter]] |Permission=PD in US,</nowiki>''
+|}
+
+[[Category:The Tale of Squirrel Nutkin]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Squirrel_Nutkin (fetched 17 Dec 2026):
+ppeared as a segment in the 1971 ballet film, ''[[The Tales of Beatrix Potter]]''. == Plot == The story focuses on Nutkin, a [[red squirrel]], and his family of squirrels. In Autumn, preparing for winter, Nutkin, his brother Twinkleberry, and their many cousins plan on gathering nuts at Owl Island. They sail across the lake on little rafts they have constructed out of twigs. The island is owned by an [[Tawny owl|owl]] named Old Brown. In exchange for letting them gather nuts at his island, the squirrels present Old Brown with a gift of three dead mice. Nutkin, however, dances about impertinently singing a silly riddle. Old Brown pays no attention to Nutkin, but permit
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Squirrel_Nutkin (fetched 17 Dec 2026):
+ful ''[[The Tale of Peter Rabbit]]'', and was an instant hit. The now-familiar endpapers of the Peter Rabbit series were introduced in the book. '''''Squirrel Nutkin''''' had its origins in a story and picture letter Potter sent Norah Moore, the daughter of her former governess, Annie Carter Moore. The background illustrations were modelled on [[Derwentwater]] and St. Herbert's Island in the [[Lake District]]. One commentator has likened Squirrel Nutkin's impertinent behaviour to that of the rebellious working-class of Potter's own day, and another commentator has noted the tale's similarities to [[Pourquoi story|''pourquoi'' tale]]s and [[fairy tale|folk tales]] in its explanat

@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Uploaded with en.wp UW marker|year=2019|month=12|day=15}}
+{{Information
+|Description = {{en|[[:en:N. C. Wyeth|N. C. Wyeth]] illustration for the book Robin Hood (1917) by Paul Creswick. The illustration appears in the book's endpaper and depicts Robin Hood ([[:File:N._C._Wyeth_Robin_Hood_Nottingham_1917_illustration detail.jpg|detail]]) and his Merry Men traveling outside of Nottingham.}}
+|Source = '''Original publication''': Robin Hood (1917) by Paul Creswick<br/>
+'''Immediate source''': https://archive.org/details/robinhood00cresrich/page/n384
+|Date = 1917
+|Author = N. C. Wyeth<br/>
+(Life time: 1882-1945)
+}}
+
+
+{{PD-US-1923}}
+[[Category:Robin Hood and his Adventures (1902, Creswick)]]
+[[Category:1917 book illustrations]]

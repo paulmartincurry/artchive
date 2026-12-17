@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Jemima1.jpg):
+Commons file: Jemima1.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration from children's book ''[[:wikisource:en:The Tale of Jemima Puddle-Duck|The Tale of Jemima Puddle-Duck]]''}}
+{{ar|1=رسم توضيحي من كتاب الأطفال «حكاية جميما بطة البركة».}}
+|Source=[http://www.gutenberg.org/files/14814/14814-h/14814-h.htm The Gutenberg Project]
+|Date=1908
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikisource|Jemima1.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2008-02-11 00:18 || 337×400 (36619 bytes) || [[:wikisource:en:User:Cowardly Lion|Cowardly Lion]] || ''<nowiki>{{Information |Description=Illustration from children's book ''[[The Tale of Jemima Puddle-Duck]]''  |Source=[http://www.gutenberg.org/files/14814/14814-h/14814-h.htm The Gutenberg Project] |Date=1908 |Author= [[Author:Beatrix Potter|Beatrix Potter]] (tex</nowiki>''
+|}
+
+[[Category:Jemima Puddle-Duck]]
+[[Category:The Tale of Jemima Puddle-Duck]]
+[[Category:Illustrations of children's books by Beatrix Potter]]
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Jemima_Puddle-Duck (fetched 17 Dec 2026):
+ily, with a small herd of cows, thirty sheep, and some pigs, ducks, and chickens. Mrs Cannon was in the habit of getting her chicken "Henny Penny" to sit on duck eggs when the mother, as often happened, was a "bad sitter".{{sfn|Taylor|1987|pp=133–136}} == Plot == [[File:Jemima puddle-duck.jpg|thumb|Jemima Puddle-Duck with the gentleman fox]] Jemima Puddle-Duck is not allowed to keep the eggs she lays at the farm, so she seeks out a nesting place in the forest. A charming gentleman fox talks her into nesting at his house on a mysteriously ample supply of feathers. He sends the naive Jemima out to collect traditional herbs for stuffing
+
+From https://en.wikipedia.org/wiki/The_Tale_of_Jemima_Puddle-Duck (fetched 17 Dec 2026):
+] }} '''''The Tale of Jemima Puddle-Duck''''' is a [[children's book]] written and illustrated by [[Beatrix Potter]] and first published by [[Frederick Warne & Co.]] in 1908. The protagonist, Jemima Puddle-Duck, had already appeared the previous year in ''[[The Tale of Tom Kitten]]''. == Origins == The tale is set in Potter's [[Lake District]] farm, [[Hill Top, Cumbria|Hill Top]].{{sfn|Taylor|1987|p=26}} Her biographer Judy Taylor suggests that a drawing by Beatrix's father, Rupert Potter, of a flying duck wearing a bonnet, may have been a forerunner of Jemima Puddle-Duck,{{sfn|Taylor|1987|p=37}} and indeed there is a painting of Jemima flying in a bonnet in the book.{{sfn|

@@ -1,0 +1,91 @@
+Record (https://commons.wikimedia.org/wiki/File:Howard_Pyle_-_%E2%80%98My_hatred_of_him_seemed_suddenly_to_have_taken_to_itself_wings%E2%80%99_(A_Wounded_Enemy)_-_Google_Art_Project.jpg):
+Commons file: Howard Pyle - ‘My hatred of him seemed suddenly to have taken to itself wings’ (A Wounded Enemy) - Google Art Project.jpg
+== {{int:filedesc}} ==
+{{Google Art Project
+|wikidata=Q28803788
+|commons_artist={{Creator:Howard Pyle}}
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium={{Technique|oil|board}}
+|commons_dimensions={{size|in|11|16}}
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=Painting for Harold Frederic's "In the Valley," <I>Scribner's Magazine</I>, July 1890
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_date_display = b.1853
+|artist_birth_year = 1853
+|artist_death_date_display = d.1911
+|artist_first_name = Howard
+|artist_gender = Male
+|artist_id = 448238
+|artist_last_name = Pyle
+|artist_nationality = American
+|artist_pretty_display_date = (b.1853 - d.1911)
+|absolute_url = /collection/norman-rockwell-museum/artwork/my-hatred-of-him-seemed-suddenly-to-have-taken-to-itself-wings-a-wounded-enemy-howard-pyle/453101/
+|artist_display_name = Howard Pyle
+|artist_role = Ilustrator
+|canonical_artist_detail_url = /artist/howard-pyle/4128282/
+|canonical_artist_id = 4128282
+|collection_detail_url = /collection/norman-rockwell-museum/
+|collection_display_name = Norman Rockwell Museum
+|collection_id = 412051
+|collection_website = http://www.nrm.org/
+|created = 12/7/2011 1:31:26 PM
+|detail_url = /collection/norman-rockwell-museum/artwork/my-hatred-of-him-seemed-suddenly-to-have-taken-to-itself-wings-a-wounded-enemy-howard-pyle/453101/
+|earliest_date = 1890s
+|facet_medium = Oil on Board
+|height = 279.4
+|id = 453101
+|in_streetview = False
+|measurement_extent = Without frame
+|modified = 3/24/2012 2:33:41 AM
+|museum_internal_id = NRM.2000.04
+|object_rights = Norman Rockwell Museum
+|object_work_type = Painting
+|pivot_earliest_decade = 1850
+|pivot_latest_decade = 1860
+|pretty_dimensions = w406 x h279 mm
+|pretty_display_date = 1853
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.41046831955923
+|record_type = Object
+|slug = my-hatred-of-him-seemed-suddenly-to-have-taken-to-itself-wings-a-wounded-enemy-howard-pyle
+|title = ‘My hatred of him seemed suddenly to have taken to itself wings’ (A Wounded Enemy)
+|title_firstletter = zzz
+|width = 406.4
+|Credit_Line = <I>My hatred of him seemed suddenly to have taken to itself wings (Wounded Enemy)</I>, n.d, Howard Pyle<br>
+Norman Rockwell Museum Collection
+|Medium ={{Technique|oil|board}}
+|special:url_id = NwETxWr9T3b_3g
+}}
+
+== {{int:license-header}} ==
+{{PD-art|PD-old-100-1923}}
+
+[[Category:Google Art Project works by Howard Pyle]]
+[[Category:Paintings by Howard Pyle]]
+[[Category:19th-century oil on panel paintings]]
+[[Category:19th-century paintings of ships]]
+[[Category:1890s paintings from the United States]]
+[[Category:American paintings in the United States]]
+[[Category:Canoes in art]]
+[[Category:New York (state) in the American Revolution]]
+[[Category:American Revolution in art]]
+[[Category:Mohawk Valley (New York State)]]
+[[Category:Rivers of the United States in art]]
+[[Category:Mohawk River (New York)]]
+[[Category:Google Art Project works in Norman Rockwell Museum]]
+
+From https://en.wikipedia.org/wiki/Howard_Pyle (fetched 17 Dec 2026):
+nd video |access-date = November 18, 2011 |archive-url = https://web.archive.org/web/20151210103043/http://www.newsworks.org/index.php/delaware/item/30018-16pcpirate |archive-date = December 10, 2015 |url-status = dead }}</ref> He published his first novel, ''[[Otto of the Silver Hand]]'', in 1888. He also illustrated historical and adventure stories for periodicals such as ''[[Harper's Magazine]]'' and ''[[St. Nicholas Magazine]]''. His novel ''[[Men of Iron]]'' was adapted as the movie ''[[The Black Shield of Falworth]]'' (1954). Pyle traveled to [[Florence, Italy]], in 1910 to study mural painting. He died there in 1911 of a sudden [[kidney infection]] ([[Bright's disease]]). ==Life== [[Fil

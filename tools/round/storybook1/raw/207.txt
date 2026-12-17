@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 2, Harper's Magazine, 1907--Extract of illustration from scan of story "The rat-trap" by James Branch Cabell. Illus by Howard Pyle. [MEREGRETT, DAUGHTER OF PHILIPPE THE BOLD]}}
+|date=1907
+|source=https://archive.org/details/harpersnew0ll5various
+|author=Howard Pyle
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-1923}}
+
+[[Category:Illustrations by Howard Pyle]]
+[[Category:James Branch Cabell texts (English)]]
+[[Category:Harper's Magazine, 1907]]

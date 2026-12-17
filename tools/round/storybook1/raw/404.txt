@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 535, Harper's Magazine 1907: extract from scan  of illus accompanying the story "The Navarrese". Author: James Branch Cabell and illustrator: Elizabeth Shippen Green}}
+|date=1907
+|source=https://archive.org/details/harpersnew0ll5various
+|author=Elizabeth Shippen Green
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-1923}}
+
+[[Category:Elizabeth Shippen Green]]
+[[Category:Middle Ages in art]]
+[[Category:Harper's Magazine, 1907]]
+[[Category:James Branch Cabell texts (English)]]

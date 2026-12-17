@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Pyle_pirate_marooned.jpg):
+Commons file: Pyle pirate marooned.jpg
+{{Information
+|Description=''Marooned'': this was originally published in {{cite journal |last=Pyle |first=Howard |title=Buccaneers and Marooners of the Spanish Main |year=1887 |month=August&ndash;September |journal=Harper's Magazine |volume= |issue= |publisher= |location= }}
+|Source={{cite book
+ | last        = Pyle
+ | first       = Howard
+ | coauthors   = Johnson, Merle De Vore (ed)
+ | year        = 1921
+ | title       = Howard Pyle's Book of Pirates: Fiction, Fact & Fancy Concerning the Buccaneers & Marooners of the Spanish Main
+ | publisher   = Harper and Brothers
+ | location    = New York, United States, and London, United Kingdom
+ | pages       = Plate facing p. 26
+ | chapter     = Buccaneers and Marooners of the Spanish Main
+ | edition     = 
+}}
+|Date=1887
+|Author= {{Creator:Howard Pyle}}
+|Permission={{PD-US}}
+|other_versions=<gallery>
+File:Pg 026 - Marooned.jpg
+File:Pg 026 - Marooned (bw).jpg
+</gallery>
+}}
+
+[[Category:Howard Pyle's Book of Pirates]]
+[[Category:Harper's Magazine illustrations by Howard Pyle]]
+[[Category:People with water]]
+[[Category:Sitting men in art]]
+[[Category:Solitude]]
+[[Category:Harper's Magazine, 1887]]
+[[Category:Taken with Canon EOS 350D]]

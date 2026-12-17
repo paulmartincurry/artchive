@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Water_Babies(Restored,_Alternate_crop_2).jpg):
+Commons file: Water Babies(Restored, Alternate crop 2).jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|"Oh, don't hurt me! cried Tom. I only want to look at you; you are so handsome" A charcoal, watercolor, and oil painting by [[:en:Jessie Willcox Smith|Jessie Willcox Smith]].  Published in ''The Water Babies'' by [[:en:Charles Kingsley|Charles Kingsley]]. New York: Dodd, Mead & Co., 1916, p. 140. }}
+|Source=Library of Congress [http://lcweb2.loc.gov/cgi-bin/query/h?pp/PPALL:@field(NUMBER+@1(ppmsc+05895))] {{LOC-image|ppmsc.05895}}
+|Author=[[:en:Jessie Willcox Smith|Jessie Willcox Smith]]
+|Date={{other date|ca|1916}}
+|Permission=[[#Licensing information|See below]]
+|other_versions=
+}}
+
+==Recognition==
+{{Assessments|enwiki=1|enwiki-nom=Water Babies 2}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+==Other information==
+{{restored|rotated, cropped, dirt and other artifacts removed, histogram adjusted, and colors balanced|orig=Water Babies(Unrestored).jpg|editor=ErikTheBikeMan}}
+
+[[Category:The Water Babies (1916, Smith)]]
+
+From https://en.wikipedia.org/wiki/Jessie_Willcox_Smith (fetched 17 Dec 2026):
+er brother.{{sfn|Smith|Hastedt|Dyal|1998|p=342}}{{efn|Violet Oakley remained at Cogslea until the 1960s.{{sfn|Keels|Jarvis|2002|p=80}}}} [[File:The Jessie Willcox Smith Mother Goose.jpg|thumb|''The Jessie Willcox Smith Mother Goose,'' 1914]] [[File:Water Babies(Restored, Alternate crop 2).jpg|thumb|An illustration in ''[[The Water-Babies]]'' by [[Charles Kingsley]], {{circa|1916}}<ref name="The Water-Babies">{{cite web |title=The Water-Babies, illustrations by Jessie Willcox Smith |website=[[Library of Congress]] |date=June 10, 1999 |url=https://www.loc.gov/exhibits/waterbabies/ |archive-date=December 24, 2024 |archive-url=https://web.archive.org/web/20241224

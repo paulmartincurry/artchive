@@ -3507,7 +3507,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=bca6f6d66e"></script>
+  <script src="data/wall.js?v=bfba00b92f"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -9549,7 +9549,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function who(raw) {
     const t = pNorm(raw).split(' ').filter(Boolean); if (t.length < 1 || t.length > 5) return null;
     const rw = t[t.length - 1], r = ROLE[rw]; if (!r) return null;
-    const mod = t.slice(0, -1).filter(x => !WHO_FILL.has(x)).join(' '), ok = ROLE_OK[r], k = normQ(raw);
+    const mod = t.slice(0, -1).filter(x => !WHO_FILL.has(x)).join(' '), k = normQ(raw);
+    let ok = ROLE_OK[r];
+    if (r === 'il' && typeof LEX.illustrators === 'string' && LEX.illustrators[0] === '@') { const gi = grp(LEX.illustrators, ''); ok = w => !isL(w) && gi.inSet(w); }   // an illustrator is a maker on the illustrators list, not a medium
     if (!mod) return LOOSE_ROLE.has(rw) || r === 'a' || r === 'p' || r === 'l' ? null : { text: k, who: true, lit: false, test: ok };
     const d = DEMO[mod];
     if (d) { const cs = new Set(d.place || d), f = d.place ? 'place' : 'country'; return { text: k, who: true, lit: r === 'l', test: w => ok(w) && cs.has(w[f]) }; }

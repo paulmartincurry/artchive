@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Walter Crane, Baby's own Aesop, p 19, The fox and the crane}}{{fr|1=Walter Crane, Le renard et la grue, 1890.}}
+|date=1890-04-04
+|source=https://digitalcollections.lib.washington.edu/cdm/singleitem/collection/childrens/id/224/rec/4
+|author={{Creator:Walter Crane}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Baby's Own Aesop]]

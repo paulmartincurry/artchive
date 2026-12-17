@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Fifth illustration and second colour illustration [the book contains several small black and white illustrations] from Randolph Caldecott's illustrations to ''[[:en:The Diverting History of John Gilpin|The Diverting History of John Gilpin]]''. Page 7 in edition given. The poem is by [[:en:William Cowper|William Cowper]] (1731-1800). 
+|Source={{cite book|last=Caldecott|first=Randolph|coauthors=et al.|title=R. Caldecott's Picture Book No 1: John Gilpin, The Three Jovial Huntsmen, & The Mad Dog|publisher=Frederick Warne & Co. Ltd.|location=London & New York|date={{other date|circa|1917}} (all were originally published earlier)}}
+|Date=Original illustrations from  1878; this edition from around 1917.
+|Author={{Creator:Randolph Caldecott}} 
+Restored by 
+{{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).jpg]] - Restoration (JPEG)
+*[[:File:Randolph Caldecott - Picture Book No. 1 - page 7 - The Diverting History of John Gilpin, Illustration 5 (2nd colour).png]] - Restoration (PNG)
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+[[Category:The Diverting History of John Gilpin]]
+[[Category:Adam Cuerden's restorations]]

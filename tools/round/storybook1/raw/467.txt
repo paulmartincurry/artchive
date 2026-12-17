@@ -1,0 +1,19 @@
+{{Assessments|enwiki=1|enwiki-nom=The Queen of Hearts}}
+=={{int:filedesc}}==
+{{Information
+|Description={{en|1=The Queen of Hearts, from a 1901 edition of ''Mother Goose'', New York: McClure, Phillips, 1901.}}
+|Source=[http://lcweb2.loc.gov/cgi-bin/ampage?collId=rbc3&fileName=rbc0001_2003goudy25765page.db&recNum=54 Library of Congress]
+|Date=[http://catalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&CNT=20&CMD=k010+01025765 1901]
+|Author={{Creator:William Wallace Denslow}}
+|Permission=
+|other_versions=<gallery>Queen of Hearts Mother Goose.jpg
+Queen of Hearts Mother Goose1.tif
+Queen of Hearts Mother Goose2.tif</gallery>
+Fully restored version of [[:File:Queen of Hearts Mother Goose.jpg]].  Cropped.  Dirt removed.  Depigmented areas repigmented.  Colors adjusted.  Curves adjusted.  See also [[:File:Queen of Hearts Mother Goose1.tif]] (partial restoration) and [[:File:Queen of Hearts Mother Goose2.tif]] (full restoration, uncompressed).
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-1923|deathyear=1915}}
+
+[[Category:The Queen of Hearts (poem)]]
+[[Category:William Wallace Denslow]]

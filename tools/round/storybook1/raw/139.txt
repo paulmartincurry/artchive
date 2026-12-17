@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Beatrix Potter, The Tale of Mrs. Tiggy-Winkle : When they had finished tea, they tied up the clothes in bundles; and Lucie's pocket-handkerchiefs were folded up inside her clean pinny, and fastened with a silver safety-pin.
+
+And then they made up the fire with turf, and came out and locked the door, and hid the key under the door-sill.}}
+|date={{unknown|date}}
+|source=http://www.gutenberg.org/files/15137/15137-h/images/48.jpg
+|author={{Creator:Beatrix Potter}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|1943}}
+
+
+[[Category:Mrs Tiggy-Winkle]]
+[[Category:Illustrations of children's books by Beatrix Potter]]

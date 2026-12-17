@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''The Elf Ring'', watercolor drawing by Kate Greenaway}}
+|date={{before|1901}}
+|source={{cite book|title=Kate Greenaway|author=M. H. Spielmann and G. S. Layard|year=1905|location=London|publisher= Adam and Charles Black}}
+|author={{Creator:Kate Greenaway}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Scan|PD-old-100-expired}}
+
+[[Category:Kate Greenaway]]
+
+[[Category:Elves in art]]
+[[Category:Fairy rings in art]]
+[[Category:Kate Greenaway (Spielmann & Layard)]]

@@ -1,0 +1,73 @@
+=={{int:filedesc}}==
+{{Google Cultural Institute
+|wikidata=Q55421485
+|commons:artist={{Creator:Theodor Kittelsen}}
+|commons:title=
+|commons:description=
+|commons:date=
+|commons:medium=
+|commons:dimensions=
+|commons:institution={{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+|commons:location=
+|commons:references=
+|commons:object_history=
+|commons:exhibition_history=
+|commons:credit_line=
+|commons:inscriptions=
+|commons:notes=
+|commons:accession_number=
+|commons:source=
+|commons:permission=
+|commons:other_versions=
+<gallery>
+Theodor Kittelsen - Far, far away Soria Moria Palace shimmered like Gold - NG.M.00546 - National Museum of Art, Architecture and Design.jpg
+</gallery>
+|commons:zoom=
+
+|core:title = {{en|Far, far away Soria Moria Palace shimmered like Gold}}
+|core:creator = {{en|Theodor Kittelsen}}
+|core:date.dateCreated = 1900
+|core:format = {{en|w68.5 x h45 cm}}
+|core:type = {{en|Paintings}}
+|commons:object type=painting
+|core:relation = http://www.digitaltmuseum.no/things/nm/NMK-B/NG.M.00546
+|core:rights = {{en|The National Museum of Art, Architecture and Design}}
+|core:format.medium = {{no|Olje på lerret}}
+|art:artist_birth_place = {{en|Kragerø, Telemark (Norge)}}
+|art:artist_nationality = {{en|Norwegian}}
+|art:artist_death_place = {{en|Jeløya (Norge)}}
+|art:artist_date = 1857/1914
+|c-0d5f498b:customtext.translated_title = {{no|"Langt langt borte saa han noget lyse og glitre"}}
+|c-0d5f498b:customtext.technique = {{no|Olje}}
+|c-0d5f498b:customtext.latitude/longitude_artist_death_place = {{en|59.4587563, 10.637801699999954}}
+|c-0d5f498b:customtext.latitude/longitude_artist_birth_place = {{en|58.86930289999999, 9.414938699999993}}
+|google:display_date = 1900
+|google:is_artproject = TRUE
+|google:is_gigapixel = FALSE
+|google:is_secured = TRUE
+|google:street_view_asset/id = XgECH-vAf3qvUw
+|google:street_view_level/id = 4488346238719433535
+|google:street_view_location = 59.915866851806641,10.737388610839844,1.3899999856948853,2dk3MVptX5JK2ZpHyKQ_pA
+|google:partner/id = 000000000d5f498b
+|google:picasa_token = 3R3fb4d70oNXec9Q_kLoejhSV54
+|special:url_id = 8QF8WiI1uWc69Q
+|google:partner/name = The National Museum of Art, Architecture and Design, Norway
+|special:partner/name_no_lang = The National Museum of Art, Architecture and Design, Norway
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1914}}
+
+{{DEFAULTSORT:Kittelsen, Theodor; Far, far away Soria Moria Palace shimmered like Gold}}
+[[Category:Askeladden]]
+[[Category:20th-century landscape paintings in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Paintings of fairy tales]]
+[[Category:Paintings of mountains of Norway]]
+[[Category:1900 paintings from Norway]]
+[[Category:1900 oil on canvas paintings in Norway]]
+[[Category:20th-century landscape paintings from Norway]]
+[[Category:20th-century oil on canvas paintings of landscape in Norway]]
+[[Category:Art 3. Works from the collection 1814-1950]]
+[[Category:The Dance of Life – The collection from antiquity to 1950]]
+[[Category:Google Art Project works by Theodor Kittelsen]]
+[[Category:Soria Moria Castle (Kittelsen)]]

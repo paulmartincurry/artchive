@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration from ''[[:en:The Tale of Squirrel Nutkin|The Tale of Squirrel Nutkin]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14872 ''The Tale of Squirrel Nutkin'']
+|Date=1903
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=<gallery>
+Taleofsquirrelnu00pottuoft15-tb.jpg|Taleofsquirrelnu00pottuoft15-tb.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Squireel_Nutkin_2.jpeg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-08-15 13:46 || 1032×1194 (101068 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>clearer and larger version sourced from gutenberg</nowiki>''
+|-
+| 2009-08-14 00:21 || 463×651 (65192 bytes) || [[:en:User:Kathyrncelestewright|Kathyrncelestewright]] || ''<nowiki>== Summary == {{Information |Description=Illustration from ''[[The Tale of Squirrel Nutkin]]'' |Source=[http://www.archive.org/stream/taleofsquirrelnu00pottuoft#page/14/mode/2up] Internet Archive |Date=1903 |Author=[[Beatrix Potter]] |Permission=PD in US,</nowiki>''
+|}
+
+[[Category:The Tale of Squirrel Nutkin]]
+[[Category:Illustrations of children's books by Beatrix Potter]]

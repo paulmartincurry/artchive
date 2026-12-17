@@ -1,0 +1,43 @@
+Record (https://commons.wikimedia.org/wiki/File:Pyle_pirates_deckfight_edited.jpg):
+Commons file: Pyle pirates deckfight edited.jpg
+{{Information
+|Description=''The Combatants Cut and Slashed with Savage Fury'': Blackbeard and his gang engage in a savage fight on the deck of a ship. This was originally published in {{cite book
+ | last        = Pyle
+ | first       = Howard
+ | year        = 1894
+ | title       = Jack Ballister's Fortunes
+ | publisher   = The Century Company
+ | location    = 
+ | pages       = 
+ | edition     = 
+}}  The oil painting, which the illustration was of, was sold in 1895 under the title ''Blackbeard's Last Fight'', and is currently part of the Delaware Art Museum's collection.[http://www.artmasterworks.com/galleries/BrandyWine/Blackbeard%27s%20Last%20Fight-Pyle.htm][http://www.piratesoul.com/collection_pyle.aspx]
+|Source={{cite book
+ | last        = Pyle
+ | first       = Howard
+ | coauthors   = Johnson, Merle De Vore (ed)
+ | year        = 1921
+ | title       = Howard Pyle's Book of Pirates: Fiction, Fact & Fancy Concerning the Buccaneers & Marooners of the Spanish Main
+ | publisher   = Harper and Brothers
+ | location    = New York, United States, and London, United Kingdom
+ | pages       = Plate facing p. 146
+ | url         = https://archive.org/details/howardpylesbooko00pyle
+ | chapter     = Jack Ballister's Fortunes
+ | chapterurl  = https://archive.org/stream/howardpylesbooko00pyle#page/n210/mode/1up
+ | edition     = 
+ | accessdate  = 2010-04-14
+}}
+|Date=1894
+|Author= {{Creator:Howard Pyle}}
+|Permission={{PD-US}}
+|other_versions=<gallery>
+File:Pg 146 - The Combatants Cut and Slashed with Savage Fury.jpg
+File:Pg 146 - The Combatants Cut and Slashed with Savage Fury (bw).jpg
+File:Pyle pirates deckfight.jpg
+File:Pyle_Barbe_Noire.jpg
+</gallery>
+}}
+
+[[Category:Blackbeard]]
+[[Category:Fights in art]]
+[[Category:Howard Pyle's Book of Pirates]]
+[[Category:Taken with Canon EOS 350D]]

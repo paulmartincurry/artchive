@@ -1,0 +1,28 @@
+{{Information
+|Description=''Extorting Tribute from the Citizens'': illustration of pirates' taking over a city
+|Source={{cite book
+ | last        = Pyle
+ | first       = Howard
+ | coauthors   = Johnson, Merle De Vore (ed)
+ | year        = 1921
+ | title       = Howard Pyle's Book of Pirates: Fiction, Fact & Fancy Concerning the Buccaneers & Marooners of the Spanish Main
+ | publisher   = Harper and Brothers
+ | location    = New York, United States, and London, United Kingdom
+ | pages       = Plate facing p. 116
+ | url         = https://archive.org/details/howardpylesbooko00pyle
+ | chapter     = Tom Chist and the Trasure Box
+ | chapterurl  = https://archive.org/stream/howardpylesbooko00pyle#page/n170/mode/1up
+ | edition     = 
+ | accessdate  = 2010-04-14
+}}
+|Date={{other date|before|1911}}
+|Author= {{Creator:Howard Pyle}}
+|Permission={{PD-US}}
+|other_versions=<gallery>
+File:Pg 116 - Extorting Tribute from the Citizens.jpg
+File:Pg 116 - Extorting Tribute from the Citizens (color).jpg
+</gallery>
+}}
+
+[[Category:Howard Pyle's Book of Pirates]]
+[[Category:Taken with Canon EOS 350D]]

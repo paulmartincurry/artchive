@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration of Benjamin and Peter gathering onions, from ''[[:en:The Tale of Benjamin Bunny|The Tale of Benjamin Bunny]]''}}
+|Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14407 ''The Tale of Benjamin Bunny'']
+|Date=1904
+|author={{Creator:Beatrix Potter}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Benjamin+bunny+onions.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2009-05-29 07:51 || 1050×1200× (199879 bytes) || [[:en:User:Siawase|Siawase]] || ''<nowiki>{{Information |Description=Illustration of Benjamin and Peter gathering onions, from ''[[The Tale of Benjamin Bunny]]'' |Source=Project Gutenberg ebook of [http://www.gutenberg.org/etext/14407 ''The Tale of Benjamin Bunny''] |Date=1904 |Author=[[Beatrix P</nowiki>''
+|}
+
+[[Category:Benjamin Bunny]]
+[[Category:Peter Rabbit]]
+[[Category:The Tale of Benjamin Bunny]]
+[[Category:Illustrations of children's books by Beatrix Potter]]

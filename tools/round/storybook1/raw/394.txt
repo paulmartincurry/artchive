@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+     {{ Artwork
+        | Other fields 1 = {{ InFi | Creator | Smith, Jessie Willcox, 1863-1935 | id=fileinfotpl_aut}}
+        | title = Children's book week, November 15th to 20th 1920. More books in the home!
+        | description = Title from item.; Date from item.; Jessie Willcox Smith; A boy is reading and a girl is reaching for a book.
+        | date = 
+        | permission = {{NoC-US | Q894583}}
+        | source = {{ DPLA
+            | Q894583
+            | hub = Q72380652
+            | url = https://ark.digitalcommonwealth.org/ark:/50959/w0892p373
+            | dpla_id = 48cd3747e3dc7047bcc70d271e164c18
+            | local_id = Local accession: 2012.AAP.542; Local other: 12_04_000542
+        }}
+        | Institution = {{ Institution | wikidata = Q894583 }}
+     }}
+
+[[Category:Illustrations by Jessie Willcox Smith]]
+[[Category:Libraries in art]]
+[[Category:Children reading in art]]
+[[Category:1920 posters of the United States]]

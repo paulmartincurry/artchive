@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Illustration from page 38 of ''The Boy's King Arthur'': "I am Sir Launcelot du Lake, King Ban's son of Benwick, and knight of the Round Table."}}
+|Source=''The Boy's King Arthur: Sir Thomas Malory's History of King Arthur and His Knights of the Round Table, Edited for Boys by Sidney Lanier'' (New York, Charles Scribner's Sons, 1922).  Scanned by [[User:Davepape|Dave Pape]].
+|Date=1922
+|Author={{Creator:N. C. Wyeth}}
+|Permission=PD-US
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-1923}}
+
+[[Category:The Boy's King Arthur (1922)]]
+[[Category:Lancelot]]
+[[Category:Males with belts in art]]

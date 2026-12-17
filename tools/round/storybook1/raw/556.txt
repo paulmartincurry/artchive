@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |author             =Børre Høstland{{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+ |source             =[https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.00061 National Museum of Art, Architecture and Design]
+ |other_versions     ={{g|Mor der kommer en kjerring.jpg}}
+ |wikidata           =Q116247935
+}} 
+== {{int:license-header}} ==
+{{Licensed-PD-Art|PD-old-auto-expired|cc-by-4.0|deathyear=1914}}
+
+
+{{DEFAULTSORT:Kittelsen, Theodor; She covers the whole country}}
+[[Category:Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Black Death in art]]
+[[Category:Plague in art]]
+[[Category:Pandemics in art]]
+[[Category:Personifications of death]]
+[[Category:Personifications of disease]]
+[[Category:Fictional characters of Norway]]
+[[Category:1904 drawings from Norway]]
+[[Category:1904 drawings in Norway]]

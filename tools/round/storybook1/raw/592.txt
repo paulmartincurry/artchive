@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''Spring cleaning in Noah's Ark'''''
+* 1974 poster of artwork by [[:en:W. Heath Robinson|W. Heath Robinson]] (1872-1944) originally published in 'The Bystander', April 22nd, 1925
+* [https://digital.collections.slsa.sa.gov.au/nodes/view/654 State Library South Australia (SLSA)]: ''In this watercolour created by W. Heath Robinson, Noah despairs, head in hands, while the Ark is cleaned and painted by Mrs Noah and the crew. The animals stand out of the way, virtually on top of one another, on the roof of the ark. According to the British Museum, this illustration was originally published in 'The Bystander', a weekly tabloid, April 22nd, 1925.''
+* Copying and publication: Permission to use this item for any purpose, including publishing, is not required from the State Library South Australia (SLSA)}}
+|date=1925
+|source=https://digital.collections.slsa.sa.gov.au/nodes/view/654
+|author={{Creator:William Heath Robinson}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:William Heath Robinson]]
+[[Category:Files from the State Library of South Australia]]
+[[Category:Noah's Ark in cartoons]]

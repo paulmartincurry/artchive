@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |author             =Andreas Harvik{{Institution:Nasjonalmuseet for kunst, arkitektur og design}}
+ |source             =[https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.00110 National Museum of Art, Architecture and Design]
+ |other_versions     ={{g|Theodor Kittelsen - Kornstaur i måneskinn, ca 1900 (Stooks of Corn in Moonlight).jpg}}
+ |wikidata           =Q116126019
+}} 
+== {{int:license-header}} ==
+{{Licensed-PD-Art|PD-old-auto-expired|cc-by-4.0|deathyear=1914}}
+
+{{DEFAULTSORT:Kittelsen, Theodor; Stooks of Corn in Moon light}}
+[[Category:Drawings by Theodor Kittelsen in the Nasjonalmuseet for kunst, arkitektur og design]]
+[[Category:Trolls in art]]
+[[Category:Folklore of Norway]]
+[[Category:Harvest in art]]
+[[Category:Corn shocks]]
+[[Category:Haymaking in Norway]]
+[[Category:Wheat fields in art]]
+[[Category:Moonlight in art]]
+[[Category:Hay drying poles]]
+[[Category:Haystacks in art]]
+[[Category:1900 drawings from Norway]]
+[[Category:1900 drawings in Norway]]
+[[Category:Drawings with signatures]]

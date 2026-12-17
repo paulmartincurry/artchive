@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Robinson_W._Heath_(1872-1944)_Spring_cleaning_in_Noah's_Ark_(poster_1974)_originally_published_in_The_Bystander_1925-04-22_SLSA_State_Library_South_Australia_clrci21152676.jpg):
+Commons file: Robinson W. Heath (1872-1944) Spring cleaning in Noah's Ark (poster 1974) originally published in The Bystander 1925-04-22 SLSA State Library South Australia clrci21152676.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''Spring cleaning in Noah's Ark'''''
+* 1974 poster of artwork by [[:en:W. Heath Robinson|W. Heath Robinson]] (1872-1944) originally published in 'The Bystander', April 22nd, 1925
+* [https://digital.collections.slsa.sa.gov.au/nodes/view/654 State Library South Australia (SLSA)]: ''In this watercolour created by W. Heath Robinson, Noah despairs, head in hands, while the Ark is cleaned and painted by Mrs Noah and the crew. The animals stand out of the way, virtually on top of one another, on the roof of the ark. According to the British Museum, this illustration was originally published in 'The Bystander', a weekly tabloid, April 22nd, 1925.''
+* Copying and publication: Permission to use this item for any purpose, including publishing, is not required from the State Library South Australia (SLSA)}}
+|date=1925
+|source=https://digital.collections.slsa.sa.gov.au/nodes/view/654
+|author={{Creator:William Heath Robinson}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:William Heath Robinson]]
+[[Category:Files from the State Library of South Australia]]
+[[Category:Noah's Ark in cartoons]]
+
+From https://en.wikipedia.org/wiki/W._Heath_Robinson (fetched 17 Dec 2026):
+ame = W. Heath Robinson | image = W Heath Robinson.jpg | image_size = | caption = | birth_date = {{Birth date|df=y|1872|05|31}} | birth_place = [[Hornsey Rise]], [[Middlesex]], England | death_date = {{Death date and age|df=y|1944|09|13|1872|05|13}} | death_place = London, England | other_names = | known_for = Drawings of odd contraptions | occupation = Illustrator, cartoonist and artist }} '''William Heath Robinson''' (31 May 1872&nbsp;– 13 September 1944) was an English [[cartoonist]], illustrator and artist who drew whimsically elaborate machines to achieve simple objectives.<ref>{{cite book|last=Bryant |first=Mark |year=2006 |ti

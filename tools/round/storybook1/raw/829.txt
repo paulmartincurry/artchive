@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Illustration from children's book ''[[:wikisource:en:The Tale of Jemima Puddle-Duck|The Tale of Jemima Puddle-Duck]]''}}
+{{ar|1=رسم توضيحي من كتاب الأطفال «حكاية جميما بطة البركة».}}
+|Source=[http://www.gutenberg.org/files/14814/14814-h/14814-h.htm The Gutenberg Project]
+|Date=1908
+|Author={{creator:Beatrix Potter}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD/1923|1943}}
+
+== {{Original upload log}} ==
+{{original description|en.wikisource|Jemima1.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2008-02-11 00:18 || 337×400 (36619 bytes) || [[:wikisource:en:User:Cowardly Lion|Cowardly Lion]] || ''<nowiki>{{Information |Description=Illustration from children's book ''[[The Tale of Jemima Puddle-Duck]]''  |Source=[http://www.gutenberg.org/files/14814/14814-h/14814-h.htm The Gutenberg Project] |Date=1908 |Author= [[Author:Beatrix Potter|Beatrix Potter]] (tex</nowiki>''
+|}
+
+[[Category:Jemima Puddle-Duck]]
+[[Category:The Tale of Jemima Puddle-Duck]]
+[[Category:Illustrations of children's books by Beatrix Potter]]

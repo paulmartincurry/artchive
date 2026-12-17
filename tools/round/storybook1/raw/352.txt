@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|"Oh, don't hurt me! cried Tom. I only want to look at you; you are so handsome" A charcoal, watercolor, and oil painting by [[:en:Jessie Willcox Smith|Jessie Willcox Smith]].  Published in ''The Water Babies'' by [[:en:Charles Kingsley|Charles Kingsley]]. New York: Dodd, Mead & Co., 1916, p. 140. }}
+|Source=Library of Congress [http://lcweb2.loc.gov/cgi-bin/query/h?pp/PPALL:@field(NUMBER+@1(ppmsc+05895))] {{LOC-image|ppmsc.05895}}
+|Author=[[:en:Jessie Willcox Smith|Jessie Willcox Smith]]
+|Date={{other date|ca|1916}}
+|Permission=[[#Licensing information|See below]]
+|other_versions=
+}}
+
+==Recognition==
+{{Assessments|enwiki=1|enwiki-nom=Water Babies 2}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+==Other information==
+{{restored|rotated, cropped, dirt and other artifacts removed, histogram adjusted, and colors balanced|orig=Water Babies(Unrestored).jpg|editor=ErikTheBikeMan}}
+
+[[Category:The Water Babies (1916, Smith)]]

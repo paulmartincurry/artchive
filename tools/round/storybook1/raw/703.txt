@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{sv|1=Illustration från Olles skidfärd (1907) av Elsa Beskow}}
+|date=1907
+|source=Extraherad från [[:File:Elsa Beskow - Olles skidfärd.pdf]]
+|author={{Creator:Elsa Beskow}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-auto-expired|deathyear=1953}}
+
+[[Category:Olles skidfärd]]

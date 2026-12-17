@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Arthur-Pyle_How_Arthur_drew_forth_ye_sword.JPG):
+Commons file: Arthur-Pyle How Arthur drew forth ye sword.JPG
+=={{int:filedesc}}==
+{{Artwork
+|description={{en|1=Howard Pyle illustration from the 1903 edition of ''The Story of King Arthur and His Knights'' scanned and archived at [http://www.gallery.oldbookart.com/main.php?g2_itemId=2708 http://www.gallery.oldbookart.com/main.php?g2_itemId=2708] where it was marked as Public Domain.}}
+|date=1903
+|source=http://www.oldbookart.com/2008/08/25/howard-pyle-king-arthur-and-his-knights/
+|author={{creator:Howard Pyle}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Scan|PD-old-100-1923}}
+
+[[Category:The Story of King Arthur and His Knights]]
+[[Category:Swords in the stone]]
+[[Category:Excalibur]]

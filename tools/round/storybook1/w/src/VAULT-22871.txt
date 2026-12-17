@@ -1,0 +1,66 @@
+Record (https://commons.wikimedia.org/wiki/File:The_marvelous_land_of_Oz%3B_being_an_account_of_the_further_adventures_of_the_Scarecrow_and_Tin_Woodman_a_sequel_to_the_Wizard_of_Oz_(1904)_(14752972562).jpg):
+Commons file: The marvelous land of Oz; being an account of the further adventures of the Scarecrow and Tin Woodman a sequel to the Wizard of Oz (1904) (14752972562).jpg
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': marvelouslandofo00baum ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fmarvelouslandofo00baum%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidmarvelouslandofo00baum The marvelous land of Oz; being an account of the further adventures of the Scarecrow and Tin Woodman ... a sequel to the Wizard of Oz]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1904 1904] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1900 1900s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorBaum__L__Frank__Lyman_Frank___1856_1919 Baum, L. Frank (Lyman Frank), 1856-1919] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorNeill__John_R___John_Rea___ill Neill, John R. (John Rea), ill]<br>
+'''Subjects''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectFantasy Fantasy]<br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherChicago___The_Reilly___Britton_co_ Chicago : The Reilly &amp; Britton co.]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorNew_York_Public_Library New York Public Library]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorMSN MSN]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/marvelouslandofo00baum/marvelouslandofo00baum#page/n158/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/marvelouslandofo00baum Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidmarvelouslandofo00baum All Images From Book]<br>
+Click here to [https://archive.org/stream/marvelouslandofo00baum/marvelouslandofo00baum#page/n158/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''Good morning, one and all. I hope you are,as an aggregation, enjoying excellent health. Permitme to present my card. With this courteous speech it extended a cardtoward the Scarecrow, who accepted it, turned itover and over, and then handed it with a shake ofhis head to Tip. The boy read aloud: MR. H. M. WOGGLE-BUG, T. E. 142''<br>
+'''Text Appearing After Image:'''<br>
+''THE STRANGER REMOVED HIS HAT WITH A FLOURISH. Mr. H. M. Woggle-Bug, T. E. Dear me! ejaculated the Pumpkinhead, staringsomewhat intently. How very peculiar! said the Tin Woodman. Tips eyes were round and wondering, and theSaw-Horse uttered a sigh and turned away its head. Are you really a Woggle-Bug? enquired theScarecrow. Most certainly, my dear sir! answered thestranger, briskly. Is not my name upon the card? It is, said the Scarecrow. But may I ask what&lt;H. M. stands for? &lt;H. M. means Highly Magnified, returned theWoggle-Bug, proudly. Oh, I see. The Scarecrow viewed the strangercritically. And are you, in truth, highly magnified ? Sir, said the Woggle-Bug, I take you for agentleman of judgment and discernment. Does itnot occur to you that I am several thousand timesgreater than any Woggle-Bug you ever saw before?Therefore it is plainly evident that I am HighlyMagnified, and there is no good reason why youshould doubt the fact. Pardon me, returned the Scarecrow. Mybrains are sli''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1904
+|author=[https://www.flickr.com/people/126377022@N07 Internet Archive Book Images]
+|source=https://www.flickr.com/photos/internetarchivebookimages/14752972562/
+* Source book page: https://archive.org/stream/marvelouslandofo00baum/marvelouslandofo00baum#page/n158/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:marvelouslandofo00baum
+*bookyear:1904
+*bookdecade:1900
+*bookcentury:1900
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Baum__L__Frank__Lyman_Frank___1856_1919%2F bookauthor:Baum__L__Frank__Lyman_Frank___1856_1919]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Neill__John_R___John_Rea___ill%2F bookauthor:Neill__John_R___John_Rea___ill]
+*booksubject:Fantasy
+*bookpublisher:Chicago___The_Reilly___Britton_co_
+*bookcontributor:New_York_Public_Library
+*booksponsor:MSN
+*bookleafnumber:158
+*bookcollection:newyorkpubliclibrary
+*bookcollection:iacl
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-27}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14752972562|2015-10-11 18:13:20|No known copyright restrictions|}}
+
+
+[[Category:The Marvelous Land of Oz]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+
+From https://en.wikipedia.org/wiki/The_Marvelous_Land_of_Oz (fetched 17 Dec 2026):
+e Further Adventures of the Scarecrow and the Tin Woodman''''', commonly shortened to '''''The Land of Oz''''',<ref>The full title of the first edition was ''The Marvelous Land of Oz: Being an Account of the Further Adventures of the Scarecrow and Tin Woodman and Also the Strange Experiences of the Highly-Magnified Woggle-Bug, Jack Pumpkinhead, the Animated Saw-Horse and the Gump.''</ref> published in July 1904,<ref name="Baum1904p2">{{cite book |last1=Baum |first1=L. Frank |title=The Marvelous Land of Oz |date=1904 |publisher=Reilly & Britton |page=2 |url=https://archive.org/details/marvelouslandofo00baum/page/n9/mode/2up}}</ref> is the
+
+From https://en.wikipedia.org/wiki/The_Marvelous_Land_of_Oz (fetched 17 Dec 2026):
+he Land of Oz''''',<ref>The full title of the first edition was ''The Marvelous Land of Oz: Being an Account of the Further Adventures of the Scarecrow and Tin Woodman and Also the Strange Experiences of the Highly-Magnified Woggle-Bug, Jack Pumpkinhead, the Animated Saw-Horse and the Gump.''</ref> published in July 1904,<ref name="Baum1904p2">{{cite book |last1=Baum |first1=L. Frank |title=The Marvelous Land of Oz |date=1904 |publisher=Reilly & Britton |page=2 |url=https://archive.org/details/marvelouslandofo00baum/page/n9/mode/2up}}</ref> is the second book in [[L. Frank Baum]]'s [[Oz books|Oz series]], and the s

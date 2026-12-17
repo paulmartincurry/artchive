@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:P2,_Harper's_Magazine,_1907--The_Rat_Trap.jpg):
+Commons file: P2, Harper's Magazine, 1907--The Rat Trap.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 2, Harper's Magazine, 1907--Extract of illustration from scan of story "The rat-trap" by James Branch Cabell. Illus by Howard Pyle. [MEREGRETT, DAUGHTER OF PHILIPPE THE BOLD]}}
+|date=1907
+|source=https://archive.org/details/harpersnew0ll5various
+|author=Howard Pyle
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-1923}}
+
+[[Category:Illustrations by Howard Pyle]]
+[[Category:James Branch Cabell texts (English)]]
+[[Category:Harper's Magazine, 1907]]
+
+From https://en.wikipedia.org/wiki/Howard_Pyle (fetched 17 Dec 2026):
+ the last year of his life in [[Florence]], Italy. In 1894, he began teaching illustration at the Drexel Institute of Art, Science, and Industry (now [[Drexel University]]). Among his students there were [[Violet Oakley]], [[Maxfield Parrish]], and [[Jessie Willcox Smith]].<ref name="Abbott 1935"/> After 1900, he founded his own school of art and illustration named the Howard Pyle School of Illustration Art. Scholar Henry C. Pitz later used the term [[Brandywine School]] for the illustration artists and Wyeth family artists of the Brandywine region, several of whom had studied with Pyle.<ref>{{cite book|last=McDonald |first= Edward D. |author2=Edward M. Hinton |year=1942 |title=Drexel Institute of Tec

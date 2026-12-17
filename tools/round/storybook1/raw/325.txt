@@ -1,0 +1,29 @@
+=={{int:filedesc}}==
+{{artwork
+|title=Two Children with Staffs
+|description={{en|<br>
+:England, 1884
+:Drawings
+:Pencil and watercolor
+:Gift of Miss Bella Mabury for the Paul Rodman Mabury Collection (M.46.7.17)
+:[http://www.lacma.org/art/collection/prints-and-drawings Prints and Drawings]
+}}
+|accession number=M.46.7.17
+|artist=Kate Greenaway (England, London, 1846-1901)
+|date=1884
+|dimensions=Sheet- 4 1/4 x 3 15/16 in. (10.8 x 10 cm)
+|source=
+*Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31719652-O3.jpg
+*Gallery: http://collections.lacma.org/node/229238 {{Wayback|url=http%3A//collections.lacma.org%3A80/node/229238|date=20131009070137}}
+|institution={{Institution:Los Angeles County Museum of Art}}
+|permission=
+}}
+
+=={{int:license-header}}==
+{{PD-LACMA}}
+[[Category:Prints and Drawings in the Los Angeles County Museum of Art]]
+[[Category:Kate Greenaway]]
+[[Category:Images from LACMA uploaded by Fæ]]
+[[Category:Images from LACMA uploaded by Fæ (check needed)]]
+[[Category:Watercolor paintings in the Los Angeles County Museum of Art]]
+[[Category:Watercolor paintings of children]]

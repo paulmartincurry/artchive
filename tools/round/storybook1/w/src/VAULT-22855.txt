@@ -1,0 +1,65 @@
+Record (https://commons.wikimedia.org/wiki/File:At_the_back_of_the_North_Wind_(1919)_(14773111653).jpg):
+Commons file: At the back of the North Wind (1919) (14773111653).jpg
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': atbackofnorthwin00macd ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fatbackofnorthwin00macd%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidatbackofnorthwin00macd At the back of the North Wind]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1919 1919] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1910 1910s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorMacDonald__George__1824_1905 MacDonald, George, 1824-1905] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorSmith__Jessie_Willcox__1863_1935__ill Smith, Jessie Willcox, 1863-1935, ill]<br>
+'''Subjects''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectFairy_tales Fairy tales]<br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherPhiladelphia___D__McKay Philadelphia : D. McKay]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorNew_York_Public_Library New York Public Library]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorMSN MSN]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/atbackofnorthwin00macd/atbackofnorthwin00macd#page/n112/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/atbackofnorthwin00macd Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidatbackofnorthwin00macd All Images From Book]<br>
+Click here to [https://archive.org/stream/atbackofnorthwin00macd/atbackofnorthwin00macd#page/n112/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''up to a projecting rock.Diamond stepped on shore, and without looking behind himbegan to follow a natural path which led windingly towardsthe top of the precipice. When he reached it, he found himself on a broad table ofice, along which he could walk without much difficulty. Beforehim, at a considerable distance, rose a lofty ridge of ice, whichshot up into fantastic pinnacles and towers and battlements.The air was very cold, and seemed somehow dead, for therewas not the slightest breath of wind. In the centre of the ridge before him appeared a gap likethe opening of a valley. But as he walked towards it, gazing,and wondering whether that could be the way he had to take,he saw that what had appeared a gap was the form of a womanseated against the ice front of the ridge, leaning forward withher hands in her lap, and her hair hanging down to the ground. It is North Wind on her doorstep, said Diamond joy-fully, and hurried on. He soon came up to the place, and there the form sat,( 100 1''<br>
+'''Text Appearing After Image:'''<br>
+''©DM£K Are you ill, dear North Wind ? AT THE BACK OF THE NORTH WIND like one of the great figures at the door of an Egyptian temple,motionless, with drooping arms and head. Then Diamondgrew frightened, because she did not move nor speak. He wassure it was North Wind, but he thought she must be dead atlast. Her face was white as the snow, her eyes were blue asthe air in the ice-cave, and her hair hung down straight, likeicicles. She had on a greenish robe, like the color in thehollows of a glacier seen from far off. He stood up before her, and gazed fearfully into her facefor a few minutes before he ventured to speak. At length,with a great effort and a trembling voice, he faltered out— North Wind! Well, child.f^ said the form, without lifting its head. Are you ill, dear North Wind.^ No. I am waiting. WTiat for.?^ Till Im wanted. You dont care for me any more, said Diamond, almostcrying now\ Yes, I do. Only I cant show it. All my love is downat the bottom of my heart. But I feel it''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1919
+|author=[https://www.flickr.com/people/126377022@N07 Internet Archive Book Images]
+|source=https://www.flickr.com/photos/internetarchivebookimages/14773111653/
+* Source book page: https://archive.org/stream/atbackofnorthwin00macd/atbackofnorthwin00macd#page/n112/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:atbackofnorthwin00macd
+*bookyear:1919
+*bookdecade:1910
+*bookcentury:1900
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:MacDonald__George__1824_1905%2F bookauthor:MacDonald__George__1824_1905]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Smith__Jessie_Willcox__1863_1935__ill%2F bookauthor:Smith__Jessie_Willcox__1863_1935__ill]
+*booksubject:Fairy_tales
+*bookpublisher:Philadelphia___D__McKay
+*bookcontributor:New_York_Public_Library
+*booksponsor:MSN
+*bookleafnumber:112
+*bookcollection:newyorkpubliclibrary
+*bookcollection:iacl
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-27}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14773111653|2015-09-22 14:56:19|No known copyright restrictions|}}
+
+
+[[Category:At the back of the North Wind (1919)]]
+
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:Female people with long hair in art]]
+
+From https://en.wikipedia.org/wiki/At_the_Back_of_the_North_Wind (fetched 17 Dec 2026):
+{{Short description|1871 novel by George MacDonald}} {{one source|date=August 2017}} {{Use dmy dates|date=April 2022}} {{infobox book | <!-- See [[Wikipedia:WikiProject Novels]] or [[Wikipedia:WikiProject Books]] --> | name = At the Back of the North Wind | original_title = | translator = | image = At the back of the North Wind (1919) (14730239036)
