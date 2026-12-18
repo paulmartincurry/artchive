@@ -14,6 +14,8 @@ python3 build.py            check, write w/notes/m.json and w/src/<id>.txt (the 
 then from the repo root:    WAVE=lit2 python3 tools/notes/apply.py tools/notes/lit2/w [--apply]
 The raw articles are read from $WN (default /home/claude/wn/wk2, fetched with index.php?title=..&action=raw);
 articles/<name>.txt keeps the evidence paragraphs so the check can be rerun without them.
+From pools/c01.py on, evidence may be a number: sentence n of the pool's article as sents() cuts it (the digest
+that printed the numbers was a scratch script); pools/_frozen.json keeps the text of every numbered sentence used.
 """
 import glob, importlib.util, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(os.path.dirname(H)))
@@ -45,6 +47,23 @@ def paras(name, evs):
         else:
             if sq(e) in sq(t): i = sq(t).index(sq(e)); keep.append(sq(t)[max(0, i - 200): i + len(sq(e)) + 200])
     return '\n'.join(keep)
+_sent = {}
+FROZEN = os.path.join(H, 'pools', '_frozen.json')
+_frozen = json.load(open(FROZEN, encoding='utf-8')) if os.path.exists(FROZEN) else {}
+def sents(name):
+    """The article cut into sentences; a pool may give evidence as a sentence number (see d.py in the docstring)."""
+    if name not in _sent:
+        t, title, full = article(name)
+        if full:
+            t = re.sub(r'\n[|!{][^\n]*', '', t); q = sq(t)
+            _sent[name] = re.split(r'(?<=[a-z0-9\)"][.!?]) (?=[A-Z"])', q)
+        else: _sent[name] = None
+    return _sent[name]
+def ev_text(name, e):
+    if not isinstance(e, int): return e
+    S = sents(name)
+    if S is not None and e < len(S): _frozen.setdefault(name, {})[str(e)] = S[e]; return S[e]
+    return _frozen.get(name, {}).get(str(e), '<<no sentence %d>>' % e)
 base = lambda t: re.split(r' — |: | \(', t)[0].strip()
 auth = lambda a: re.split(r' \(|, trans| — ', a or '')[0].strip()
 def main():
@@ -56,6 +75,8 @@ def main():
             P[k] = v
         X.update(getattr(m, 'X', {}))
     bad = 0; used = {}
+    for k in list(P):
+        art, facts = P[k]; P[k] = (art, [(f[0], [ev_text(art, e) for e in f[1]]) + tuple(f[2:]) for f in facts])
     for k, (art, facts) in P.items():
         q = sq(article(art)[0])
         if not q: print('NO ARTICLE', k, art); bad += 1; continue
@@ -93,6 +114,7 @@ def main():
         open(f'{H}/w/src/{i}.txt', 'w', encoding='utf-8').write(paras(art, ev)); used.setdefault(art, set()).update(ev)
     for art, evs in used.items():
         if article(art)[2]: open(os.path.join(H, 'articles', art.replace('/', '_') + '.txt'), 'w', encoding='utf-8').write(article(art)[1] + '\n' + paras(art, sorted(evs)))
+    json.dump(_frozen, open(FROZEN, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     json.dump(out, open(H + '/w/notes/m.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(P), 'pools,', len(X), 'own notes;', len(out), 'of', len(todo), 'pieces get a note; problems', bad)
 if __name__ == '__main__': main()
