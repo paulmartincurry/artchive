@@ -51,6 +51,8 @@ Then, so drafts can go straight from the builder to Buttondown:
 
 Buttondown's free plan has a cap on subscribers (about 100 when this was written). If the list grows past it, they'll ask you to upgrade.
 
+**Dry run, 17 Dec 2026.** Both kinds of letter went to the real account as drafts, with test copies to Paul's inbox. What it showed: Buttondown's default template wraps the letter in its own heading (the subject and the newsletter's name), a white card and its own blue on every link, so drafts now go up with the **classic** template (the letter, then a short unsubscribe footer); the **naked** template, which drops even that, is a paid plan. Link colours are carried in spans, since Buttondown's blue is forced. Uploading the creation works, and signups from the welcome card arrive unconfirmed with the `artchive-site` tag until the person clicks the confirmation email. The newsletter's name in Buttondown shows in the footer of every letter, the confirmation email and the subscribe page: set it in Buttondown under Settings.
+
 ## Making a newsletter
 
 1. Open the back office and click **Letters**.

@@ -164,6 +164,8 @@ def main():
             rights = ' · '.join(x for x in [w.get('rights') or 'In copyright. Look and learn: shown for study, not for download.', pc] if x)
         elif w.get('rightsTier') == 'free':
             rights = f'Free to use with credit. {pc}' if pc else 'Free to use'
+            if w.get('euFree'):  # public domain in the US only (rights check, 17 Dec 2026)
+                rights = (f'Free to use in the US, with credit. {pc}' if pc else 'Free to use in the US') + f'. In Europe, free from {w["euFree"]}'
         else:
             rights = ''
         body = []
