@@ -25,6 +25,21 @@
   <meta name="twitter:description" content="An archive of public domain art, works, and words, actively sourced from international museums and institutions.">
   <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <script src="site-config.js"></script>
+  <script id="pvCorsScript">
+  /* Pictures the page redraws (rooms, palette, pile). Three holders send no CORS header, so on the live domain
+     their files come through paulmartincurry.com's pass-through (vercel.json in the homepage repo, 18 Dec 2026).
+     Wall tiles never use it. The Library of Congress serves the same file with CORS from tile.loc.gov. */
+  (function () {
+    const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng' };
+    const base = () => window.__pvImgProxy || (location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
+    window.pvCors = function (u) {
+      if (!u || typeof u !== 'string') return u;
+      if (u.startsWith('https://cdn.loc.gov/service/')) return 'https://tile.loc.gov/storage-services/' + u.slice(20);
+      const m = /^https:\/\/([^/]+)\//.exec(u), k = m && MAP[m[1]], b = k && base();
+      return b ? b + k + '/' + u.slice(m[0].length) : u;
+    };
+  })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- the image hosts most of the wall comes from, warmed before the first tiles ask (11 Dec 2026) -->
@@ -5842,7 +5857,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
             const probe = new Image();
             probe.crossOrigin = 'anonymous';
             probe.onload = () => sampleImagePalette(probe, w.palette || PALETTES_BY_MOOD['Resolve']);
-            probe.src = w.imageUrl;
+            probe.src = window.pvCors(w.imageUrl);
           }
         };
         lbImage.src = w.imageUrl; lbImage.alt = [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ');
@@ -6131,7 +6146,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
           let r = null;
           for (const u of tries) {
             try {
-              r = await fetch(u, { mode: 'cors' });
+              r = await fetch(window.pvCors(u), { mode: 'cors' });
               if (r.ok && Number(r.headers.get('content-length') || 0) > 80e6) { r = null; continue; }
               if (r.ok) break;
             } catch (err) { r = null; }
@@ -6676,7 +6691,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         downloadCropBtn.textContent = 'Exported Plate ✓';
         setTimeout(() => { downloadCropBtn.textContent = 'Export Crop ↓'; }, 1500);
       };
-      probe.src = w.imageUrl;
+      probe.src = window.pvCors(w.imageUrl);
     });
 
     document.getElementById('lightboxStage').addEventListener('click', (e) => {
@@ -6722,7 +6737,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           const pal = state.activePalette || ['#181818'];
           applySampledHex(pal[Math.floor((relX + relY) * 0.5 * pal.length) % pal.length]);
         };
-        probe.src = w.imageUrl;
+        probe.src = window.pvCors(w.imageUrl);
         return;
       }
       if (e.target.id === 'lightboxStage' || e.target.id === 'stageImageWrap') closeLightbox();
@@ -10318,7 +10333,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       }, 360);
     }
     function loadImg(u) {
-      return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 25000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = u; });
+      return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 25000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = window.pvCors(u); });
     }
     async function cutWall(w, c, sh) {
       sh = sh || shapeOf('phone');
@@ -10380,7 +10395,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         const tries = [...new Set([window.pvBigSrc && window.pvBigSrc(w, 1), w.imageUrl].filter(Boolean))];
         for (const u of tries) {
           try {
-            const im = await new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 20000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = u; });
+            const im = await new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => rej(0), 20000); i.onload = () => { clearTimeout(t); res(i); }; i.onerror = () => { clearTimeout(t); rej(0); }; i.src = window.pvCors(u); });
             const sx = c[0] * im.naturalWidth, sy = c[1] * im.naturalHeight, sw = (c[2] - c[0]) * im.naturalWidth, sh = (c[3] - c[1]) * im.naturalHeight;
             const k = Math.min(1, 900 / Math.max(sw, sh)), cv = document.createElement('canvas');
             cv.width = Math.max(1, Math.round(sw * k)); cv.height = Math.max(1, Math.round(sh * k));
@@ -10436,7 +10451,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="f30bfe7d3b">
+<script id="pvDoors" data-jsv="657da49f3d">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and

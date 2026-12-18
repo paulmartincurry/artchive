@@ -9,7 +9,7 @@
   const fname = (w, tag, ext) => (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 90) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;
   const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   const DRAWN_CDN = 'https://pub-ecd3ddd4547349ea9d59c8a3195c5701.r2.dev/drawn/';
-  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
+  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = window.pvCors ? window.pvCors(src) : src; }); }
   function getPic(w) { let big = null; try { big = window.pvBigSrc ? window.pvBigSrc(w, 1) : null; } catch (e) {}
     if (big && !/(\/1920px-|\/2400,\/|\/jpg\/2000\/)/.test(big)) big = null;
     const timed = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error('slow')), ms))]);
