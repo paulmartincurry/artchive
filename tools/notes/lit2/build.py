@@ -16,6 +16,8 @@ The raw articles are read from $WN (default /home/claude/wn/wk2, fetched with in
 articles/<name>.txt keeps the evidence paragraphs so the check can be rerun without them.
 From pools/c01.py on, evidence may be a number: sentence n of the pool's article as sents() cuts it (the digest
 that printed the numbers was a scratch script); pools/_frozen.json keeps the text of every numbered sentence used.
+From pools/d01.py on (wave five), a source may be the edition a piece was cut from instead of a Wikipedia article:
+a file whose first line is <!--SRC url--> (the Gutenberg text with its paragraphs joined), and the note's source is that url.
 """
 import glob, importlib.util, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(os.path.dirname(H)))
@@ -28,11 +30,14 @@ def strip(t):
     return re.sub(r"'{2,}",'',t)
 _art = {}
 def article(name):
+    if ' + ' in name and name not in _art:      # two sources for one note: the first is the one cited
+        A = [article(n) for n in name.split(' + ')]; _art[name] = ('\n'.join(a[0] for a in A), A[0][1], False)
     if name not in _art:
         p = os.path.join(WN, name.replace('/', '_') + '.txt'); k = os.path.join(H, 'articles', name.replace('/', '_') + '.txt')
         if os.path.exists(p):
             raw = open(p, encoding='utf-8').read(); m = re.match(r'<!--REDIRECTED ([^>]*)-->', raw)
-            _art[name] = (strip(raw), m.group(1) if m else name, True)
+            u = re.match(r'<!--SRC ([^>]*)-->', raw)
+            _art[name] = (raw[u.end():] if u else strip(raw), u.group(1) if u else m.group(1) if m else name, True)
         elif os.path.exists(k):
             d = open(k, encoding='utf-8').read(); t, body = d.split('\n', 1); _art[name] = (body, t, False)
         else: _art[name] = ('', name, False)
@@ -94,7 +99,7 @@ def main():
     for w in todo:
         i = w['id']
         if i in X:
-            art, note, ev = X[i]; q = sq(article(art)[0])
+            art, note, ev = X[i]; q = sq(article(art)[0]); ev = [ev_text(art, e) for e in ev]
             for e in ev:
                 if sq(e) not in q: print('MISS', i, '|', e[:70]); bad += 1
         else:
@@ -110,10 +115,19 @@ def main():
             f = pool[t % len(pool)]; note = f[0]; ev = list(f[1])
         if len(note.split()) > 64: print('LONG note', i, len(note.split()))
         title = article(art)[1]
-        out[i] = {'note': note, 'ev': ev, 'src': 'https://en.wikipedia.org/wiki/' + title.replace(' ', '_')}
+        out[i] = {'note': note, 'ev': ev, 'src': title if title.startswith('http') else 'https://en.wikipedia.org/wiki/' + title.replace(' ', '_')}
         open(f'{H}/w/src/{i}.txt', 'w', encoding='utf-8').write(paras(art, ev)); used.setdefault(art, set()).update(ev)
+    for k, (art, facts) in P.items():          # every pool's evidence, so the saved paragraphs cover earlier waves too
+        for f in facts: used.setdefault(art, set()).update(f[1])
+    for i, (art, note, ev) in X.items(): used.setdefault(art, set()).update(ev_text(art, e) for e in ev)
+    for art, evs in list(used.items()):
+        if ' + ' in art:
+            for n in art.split(' + '): used.setdefault(n, set()).update(e for e in evs if sq(e) in sq(article(n)[0]))
     for art, evs in used.items():
-        if article(art)[2]: open(os.path.join(H, 'articles', art.replace('/', '_') + '.txt'), 'w', encoding='utf-8').write(article(art)[1] + '\n' + paras(art, sorted(evs)))
+        if article(art)[2]:
+            k = os.path.join(H, 'articles', art.replace('/', '_') + '.txt'); new = paras(art, sorted(evs)).split('\n')
+            old = open(k, encoding='utf-8').read().split('\n')[1:] if os.path.exists(k) else []      # keep what earlier waves cited
+            open(k, 'w', encoding='utf-8').write(article(art)[1] + '\n' + '\n'.join(old + [x for x in new if x not in old]))
     json.dump(_frozen, open(FROZEN, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     json.dump(out, open(H + '/w/notes/m.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(P), 'pools,', len(X), 'own notes;', len(out), 'of', len(todo), 'pieces get a note; problems', bad)
