@@ -24,7 +24,7 @@ P = {
 ]),
 'F. Scott Fitzgerald': ('F. Scott Fitzgerald', [
  ("The Saturday Evening Post published the story with Fitzgerald's name on its cover in May 1920.", [93], {'t': 'Bernice'}),
- ("The Beautiful and Damned was Fitzgerald's second novel. He was at work on it in the winter of 1921, when his wife became pregnant.", [113], {'t': 'Beautiful and Damned'}),
+ ("This was Fitzgerald's second novel. He was at work on it in the winter of 1921, when his wife became pregnant.", [113], {'t': 'Beautiful and Damned'}),
 ]),
 'Gilbert White': ('Gilbert White', [
  ("White was a country parson. After his father died in 1758 he moved back into the family home, The Wakes, in Selborne.", [0, 14]),

@@ -145,6 +145,6 @@ P = {
  ("Swinburne was nominated for the Nobel Prize in Literature every year from 1903 to 1909.", [8], {'not': 'Atalanta'}),
 ]),
 'Gospel of Matthew': ('Gospel of Matthew', [
- ("The Gospel of Matthew is the first book of the New Testament. It was written anonymously in the last quarter of the first century.", [0, 6]),
+ ("The Gospel of Matthew is the first of the four canonical gospels. It was written anonymously in the last quarter of the first century.", [0, 6]),
 ]),
 }

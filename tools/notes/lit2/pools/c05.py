@@ -103,6 +103,6 @@ P = {
  ("In December 1836, just before her twenty-first birthday, Charlotte Brontë wrote to the Poet Laureate, Robert Southey, asking for encouragement as a poet. A short correspondence followed.", ["In December 1836, just before her twenty-first birthday, she wrote to the Poet Laureate, Robert Southey, asking for encouragement in her hoped-for career as a poet", "Charlotte entered into a short correspondence with Southey"]),
 ]),
 'Gospel of Luke': ('Gospel of Luke', [
- ("The Gospel of Luke shares an author with the Acts of the Apostles. Together they make up 27.5% of the New Testament.", ["Together with the Acts of the Apostles, it makes up a two-volume work called Luke–Acts, accounting for 27.5% of the New Testament", "The Gospel of Luke shares the same author as the Acts of the Apostles"]),
+ ("The Gospel of Luke shares an author with the Acts of the Apostles. Together they make a two-volume work known as Luke–Acts.", ["Together with the Acts of the Apostles, it makes up a two-volume work called Luke–Acts, accounting for 27.5% of the New Testament", "The Gospel of Luke shares the same author as the Acts of the Apostles"]),
 ]),
 }

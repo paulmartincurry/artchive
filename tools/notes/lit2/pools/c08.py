@@ -80,16 +80,16 @@ P = {
  ("The Book of Proverbs is the second book in the third section of the Hebrew Bible.", [0]),
 ]),
 'Book of Joshua': ('Book of Joshua', [
- ("The Book of Joshua is the sixth book in the Hebrew Bible and the Old Testament.", [0]),
+ ("The Book of Joshua is the sixth book in the Hebrew Bible.", [0]),
 ]),
 'Gospel of John': ('Gospel of John', [
- ("The Gospel of John is the fourth of the canonical gospels in the New Testament.", [0]),
+ ("The Gospel of John is the fourth of the canonical gospels.", [0]),
 ]),
 'Gospel of Mark': ('Gospel of Mark', [
  ("Since the 19th century most scholars have held that Mark was the first gospel written.", [26]),
 ]),
 'Book of Genesis': ('Book of Genesis', [
- ("Genesis is the first book of the Hebrew Bible and of the Christian Old Testament.", [0]),
+ ("Genesis is the first book of the Hebrew Bible.", [0]),
 ]),
 'Marie de France': ('Marie de France', [
  ("Marie de France was a poet, probably born in France, who lived in England in the late 12th century.", [0]),
