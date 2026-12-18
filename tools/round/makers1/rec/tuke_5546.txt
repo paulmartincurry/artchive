@@ -1,0 +1,81 @@
+Commons file: Henry Scott Tuke - The Promise - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q28796192
+|commons_artist={{Creator:Henry Scott Tuke}}
+|commons_title={{title|The Promise}}
+|commons_description=
+|commons_date=
+|commons_medium={{Oil on canvas}}
+|commons_dimensions={{size|cm|56.8|67.5}}
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=gift from George Audley, 1925
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_place = York, England
+|artist_birth_year = 1858
+|artist_death_place = Falmouth, England
+|artist_death_year = 1929
+|artist_first_name = Henry
+|artist_gender = Male
+|artist_id = 412246
+|artist_last_name = Scott Tuke
+|artist_nationality = British
+|artist_pretty_display_date = (1858 - 1929)
+|absolute_url = /collection/walker-art-gallery-liverpool/artwork/the-promise-henry-scott-tuke/424086/
+|artist_display_name = Henry Scott Tuke
+|canonical_artist_detail_url = /artist/henry-scott-tuke/4131031/
+|canonical_artist_id = 4131031
+|collection_detail_url = /collection/walker-art-gallery-liverpool/
+|collection_display_name = Walker Art Gallery, Liverpool
+|collection_id = 346008
+|created = 11/28/2011 4:29:12 PM
+|detail_url = /collection/walker-art-gallery-liverpool/artwork/the-promise-henry-scott-tuke/424086/
+|earliest_date = 1888
+|facet_cultural = Henry Scott Tuke; Plein air; promise; love; tree; blossom; boy; girl; outdoors; New English Art Club; young love
+|height = 568
+|id = 424086
+|in_streetview = False
+|latest_date = 1888
+|measurement_extent = Without frame
+|modified = 3/24/2012 1:08:25 AM
+|museum_internal_id = WAG 675
+|object_link = http://www.liverpoolmuseums.org.uk/walker/collections/19c/tuke.aspx
+|object_link_source = Walker Art Gallery, National Museums Liverpool
+|object_rights = Presented by George Audley in 1925
+|object_work_type = painting
+|pivot_earliest_decade = 1880
+|pivot_latest_decade = 1890
+|place_name = Penmere, near Falmouth
+|place_type = Where painted
+|pretty_dimensions = w675 x h568 cm
+|pretty_display_date = 1888
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.19347319347319
+|record_type = Object
+|slug = the-promise-henry-scott-tuke
+|title = The Promise
+|title_firstletter = p
+|width = 675
+|tag_/_style = Henry Scott Tuke; Plein air; promise; love; tree; blossom; boy; girl; outdoors; New English Art Club; young love
+|special:url_id = UgHo7eH3FbHv3w
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1929}}
+
+[[Category:Paintings by Henry Scott Tuke]]
+[[Category:Google Art Project works by Henry Scott Tuke]]
+[[Category:British paintings in the Walker Art Gallery, Liverpool]]
+[[Category:Paintings of couples]]
+[[Category:1888 paintings]]

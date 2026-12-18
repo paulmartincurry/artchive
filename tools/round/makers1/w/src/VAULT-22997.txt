@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Henry_Scott_Tuke_-_T._E._Lawrence_as_a_cadet_at_Newporth_Beach,_near_Falmouth.jpg):
+Commons file: Henry Scott Tuke - T. E. Lawrence as a cadet at Newporth Beach, near Falmouth.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|artist={{Creator:Henry Scott Tuke}}
+|title={{title|T. E. Lawrence as a cadet at Newporth Beach, near Falmouth}}
+|description= Lieutenant Colonel Thomas Edward Lawrence (1888–1935), British military officer renowned for his liaison role during the Arab Revolt of 1916–18;
+|date={{other date|between|1921|1922}}
+|object type = painting 
+|medium= {{Technique|oil|canvas}}
+|dimensions={{Size|cm|42.5|52.7}}
+|institution=Clouds Hill, Dorset, South West, National Trust
+|location=Clouds Hill, Dorset (Accredited Museum)
+|references=[http://www.nationaltrustcollections.org.uk/object/628439 National Trust]
+|object history=    presented (with the property) as a memorial to T. E. Lawrence by his brother, A. W. Lawrence, 1937
+|credit line=
+|inscriptions=
+|notes=
+|accession number= 628439
+|source= {{bridgemanart|361444}}
+|permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1929}}
+
+[[Category:Soldiers in art]]
+[[Category:1920 paintings]]
+[[Category:Thomas Edward Lawrence in art]]
+[[Category:Marine paintings by Henry Scott Tuke]]
+[[Category:Clouds Hill]]
+[[Category:Paintings in Dorset]]

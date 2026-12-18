@@ -1,0 +1,33 @@
+Commons file: Adolf Wölfli Skt-Adolf-Thron -Flühe-Blume.jpg
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Adolf Wölfli}}
+ |title              = 
+ |description        = ''Skt.-Adolf-Thron, -Flühe-Blume'', 1917. Bleistift und Farbstift auf Zeichenpapier, 28,9 x 21,8 cm; Adolf-Wölfli-Stiftung, Kunstmuseum Bern
+ |date               = 1917
+ |medium             = 
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = http://www.artnet.de/magazine/adolf-wolfli-im-kunstmuseum-bern/images/10/
+ |permission         = 
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       =  
+}}
+
+{{PD-Art|PD-old-auto-expired|deathyear=1930}}
+
+[[Category:1917 drawings]]
+[[Category:Adolf Wölfli]]
+[[Category:Paintings in Kunstmuseum Bern]]
+[[Category:Flowers in art]]

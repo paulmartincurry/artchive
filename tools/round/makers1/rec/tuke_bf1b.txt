@@ -1,0 +1,28 @@
+Commons file: Henry Scott Tuke - The Look Out.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|artist={{Creator:Henry Scott Tuke}}
+|title={{en|''The Look Out''}}
+|description=
+|date=1886
+|object type = painting
+|medium= {{Technique|oil|panel}}
+|dimensions={{Size|cm|23.5|33}}
+|institution=Royal Cornwall Polytechnic Society
+|location=Falmouth Arts Centre
+|references=
+|object history=
+|credit line=
+|inscriptions=
+|notes=
+|accession number=
+|source=[http://www.wikio.co.uk/info/henry-scott-tuke---243071904 www.wikio.co.uk]
+|permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1929}}
+
+[[Category:Marine paintings by Henry Scott Tuke]]
+[[Category:1886 paintings]]
+[[Category:19th-century portraits of men]]

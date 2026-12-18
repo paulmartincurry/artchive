@@ -1,0 +1,30 @@
+Commons file: Henry Scott Tuke - Ship Builders.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = 
+|artist={{Creator:Henry Scott Tuke}}
+|title={{title|''Ship Builders''}}
+|description=
+|date=1883
+|object type = painting 
+|medium= {{Technique|oil|canvas}}
+|dimensions={{Size|cm|73.7|66}}
+|institution={{private collection}}
+|location=
+|references=
+|object history={{Christie's online|ID=4524330|sale=7117|lot=40}} {{date|2005|06|16}}
+|credit line=
+|inscriptions={{inscription|H S TUKE 1883|type=signature/date|position=lower right}}
+|notes=
+|accession number=
+|source=[https://sites.google.com/site/artistgalleryt/home/tuke-henry-scott/ship-builders sites.google.com - ship-builders]
+|permission=
+|other_versions=[http://www.christies.com/lotfinderimages/d45243/d4524330x.jpg Image by Christie's]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art-two-auto|1929}}
+
+[[Category:Marine paintings by Henry Scott Tuke]]
+[[Category:1883 paintings]]
+[[Category:Models of ships]]

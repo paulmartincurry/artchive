@@ -1,0 +1,230 @@
+{
+ "LIT-5232": {
+  "note": "The three laws open the Principia, straight after its definitions. Newton wrote the book in Latin, and it was first published in 1687.",
+  "source": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
+  "evidence": [
+   "The Principia begin with \"Definitions\" and \"Axioms or Laws of Motion\", and continues in three books:",
+   "The Principia is written in Latin and comprises three volumes",
+   "first published in 1687"
+  ]
+ },
+ "LIT-5233": {
+  "note": "The passage comes from the opening pages of the Principia, before the laws of motion. Newton corrected his own copy of the first edition of 1687 and published two more, in 1713 and 1726.",
+  "source": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
+  "evidence": [
+   "The Principia begin with \"Definitions\" and \"Axioms or Laws of Motion\"",
+   "After annotating and correcting his personal copy of the first edition, Newton published two further editions, one of 1713 with errors in the 1687 version corrected, and another, improved one of 1726."
+  ]
+ },
+ "LIT-5234": {
+  "note": "Newton is answering why gravity works as it does, and admits he cannot say. The phrase comes from an essay he added to the second edition of the Principia in 1713.",
+  "source": "https://en.wikipedia.org/wiki/Hypotheses_non_fingo",
+  "evidence": [
+   "which was appended to the second edition of",
+   "in 1713."
+  ]
+ },
+ "LIT-5235": {
+  "note": "Newton published Opticks in English in 1704. It sets out his work with prisms and lenses. He had first reported the experiments on splitting light into colours to the Royal Society in 1672.",
+  "source": "https://en.wikipedia.org/wiki/Opticks",
+  "evidence": [
+   "published in English in 1704",
+   "The treatise analyses the fundamental nature of light by means of the refraction of light with prisms and lenses",
+   "first reported to the Royal Society of London in 1672, on dispersion, or the separation of light into a spectrum of its component colours."
+  ]
+ },
+ "LIT-5236": {
+  "note": "Galileo published the Sidereal Messenger on 13 March 1610. It was the first published scientific work based on observations through a telescope. He ground the lenses for one of his first telescopes himself.",
+  "source": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+  "evidence": [
+   "published in Neo-Latin by Galileo Galilei on 13 March 1610.",
+   "It was the first published scientific work based on observations made through a telescope",
+   "One of Galileo's first telescopes had 8x to 10x linear magnification and was made out of lenses that he had ground himself."
+  ]
+ },
+ "LIT-5237": {
+  "note": "Through the telescope the Milky Way broke up into stars too faint for the naked eye. The book holds more than seventy of Galileo's drawings and diagrams, of the Moon, Orion, the Pleiades and Taurus among them.",
+  "source": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+  "evidence": [
+   "hundreds of stars not visible to the naked eye in the Milky Way",
+   "Sidereus Nuncius contains more than seventy drawings and diagrams of the Moon, certain constellations such as Orion, the Pleiades, and Taurus, and the Medicean Stars of Jupiter."
+  ]
+ },
+ "LIT-5238": {
+  "note": "The three little stars are moons of Jupiter. Galileo called them the Medicean Stars. His telescope began at about eight to ten times magnification, and he later raised it to twenty.",
+  "source": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+  "evidence": [
+   "the Medicean Stars (Galilean moons) that appeared to be circling Jupiter",
+   "One of Galileo's first telescopes had 8x to 10x linear magnification",
+   "This was increased to 20x"
+  ]
+ },
+ "LIT-5239": {
+  "note": "The Curies had no laboratory of their own, and most of their research was done in a converted shed. It had been a medical school dissecting room, and it was poorly ventilated and not even waterproof. The Curies did not know what their unprotected work with radioactive substances was doing to them.",
+  "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+  "evidence": [
+   "most of their research was carried out in a converted shed next to ESPCI.",
+   "The shed, formerly a medical school dissecting room, was poorly ventilated and not even waterproof.",
+   "They were unaware of the deleterious effects of radiation exposure attendant on their continued unprotected work with radioactive substances.",
+   "The Curies did not have a dedicated laboratory"
+  ]
+ },
+ "LIT-5240": {
+  "note": "Marie Curie spoke these words at Vassar College on 14 May 1921. The college printed the address as a monograph. The printed address opens with her wish that some of the students would carry on this scientific work.",
+  "source": "https://www.gutenberg.org/ebooks/61622",
+  "evidence": [
+   "Published by Vassar College",
+   "at Vassar College",
+   "May 14, 1921",
+   "It is my earnest desire that some of you shall carry on this scientific"
+  ]
+ },
+ "LIT-5241": {
+  "note": "Ada Lovelace translated a paper by the Italian engineer Luigi Menabrea on Charles Babbage's Analytical Engine. She added seven notes, A to G, about three times longer than the paper itself.",
+  "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+  "evidence": [
+   "Luigi Menabrea, a young Italian engineer",
+   "Babbage's friend Charles Wheatstone commissioned Lovelace to translate Menabrea's paper into English.",
+   "She augmented the paper with seven notes, A to G, about three times longer than the translation."
+  ]
+ },
+ "LIT-5242": {
+  "note": "Lovelace was the first to point out that such a machine could handle things besides numbers, music among them. She wrote the notes over nine months in 1842 and 1843.",
+  "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+  "evidence": [
+   "Lovelace was the first to point out the possibility of encoding information besides mere arithmetical figures, such as music, and manipulating it with such a machine.",
+   "During a nine-month period in 1842–43, Lovelace translated Menabrea's article."
+  ]
+ },
+ "LIT-5243": {
+  "note": "These lines come from the notes Lovelace added to her translation. The last of them, Note G, set out a method for the engine to calculate Bernoulli numbers, often called the first published computer program. The engine itself was never built.",
+  "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+  "evidence": [
+   "the algorithm in Note G is often called the first published computer program.",
+   "Though Babbage's analytical engine was never constructed"
+  ]
+ },
+ "LIT-5244": {
+  "note": "Tesla gave this lecture before the Institution of Electrical Engineers in London. His first lecture on high-frequency currents, in May 1891, had brought him requests from English and French engineers to come and speak.",
+  "source": "https://www.gutenberg.org/ebooks/13476",
+  "evidence": [
+   "A Lecture Delivered before the Institution of Electrical Engineers, London",
+   "was delivered before the American Institute of",
+   "Electrical Engineers on May 20, 1891",
+   "publication excited such interest abroad that he received numerous requests from English and French electrical engineers and scientists"
+  ]
+ },
+ "LIT-5245": {
+  "note": "Sancho wrote this to the novelist Laurence Sterne in 1766, asking him to take up the cause against the slave trade. Sterne's reply of 27 July 1766 became part of the century's abolitionist literature. Sancho had been born on a slave ship.",
+  "source": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
+  "evidence": [
+   "In 1766, at the height of the debate about slavery, Sancho wrote to Anglo-Irish novelist Laurence Sterne, encouraging the famous writer to lobby for the abolition of the slave trade",
+   "Sterne's widely publicised 27 July 1766 response to Sancho's letter became an integral part of 18th-century abolitionist literature.",
+   "Born on a slave ship in the Atlantic Ocean"
+  ]
+ },
+ "LIT-5246": {
+  "note": "Sancho was brought to Britain at the age of two. As the owner of a property he could vote, and he did, in 1774 and 1780. His letters were published in two volumes in 1782, after his death, and more than 2,000 people subscribed.",
+  "source": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
+  "evidence": [
+   "Sancho, a British subject and voter in Westminster, noted that despite being in the country since the age of two he felt he was \"only a lodger, and hardly that\".",
+   "Sancho's status as a property-owner meant he was legally qualified to vote in a general election, a right he exercised in 1774 and 1780",
+   "In 1782 Frances Crewe, a correspondent of Sancho's, arranged for 160 of his letters to be published in the form of two volumes entitled The Letters of the Late Ignatius Sancho, an African. The book sold very well, with more than 2,000 subscribing to it.",
+   "14 December 1780)"
+  ]
+ },
+ "LIT-5247": {
+  "note": "Omar ibn Said wrote this in Arabic in 1831, in North Carolina, where he was enslaved. He was a scholar from Futa Toro in West Africa and had studied for 25 years before he was captured in 1807. He remained enslaved for the rest of his life.",
+  "source": "https://en.wikipedia.org/wiki/Omar_ibn_Said",
+  "evidence": [
+   "Fayetteville, N.C.",
+   "written in 1831",
+   "was a Fula Muslim scholar from Futa Toro in West Africa (present-day Senegal), who was enslaved and transported to the United States in 1807",
+   "spent 25 years of his life studying with prominent Muslim scholars",
+   "Remaining enslaved for the remainder of his life"
+  ]
+ },
+ "LIT-5248": {
+  "note": "Omar describes the Muslim life he led in Futa Toro before he was taken. He wrote fourteen manuscripts in Arabic. Some of his copies of short chapters of the Qur'an are kept at the University of North Carolina at Chapel Hill.",
+  "source": "https://en.wikipedia.org/wiki/Omar_ibn_Said",
+  "evidence": [
+   "Omar ibn Said authored fourteen manuscripts in Arabic.",
+   "including a handwritten copy of some short chapters (surat) from the Qur'an that are now part of the North Carolina Collection in the Wilson Library at University of North Carolina at Chapel Hill."
+  ]
+ },
+ "LIT-5249": {
+  "note": "A family evicted from their farm must bury their baby, who died on the road. The law behind the eviction was the Natives Land Act of 1913. Plaatje went to England with a deputation of the South African Native National Congress to protest against it. He was its first General Secretary.",
+  "source": "https://en.wikipedia.org/wiki/Sol_Plaatje",
+  "evidence": [
+   "He was a founder member and first General Secretary of the South African Native National Congress (SANNC)",
+   "As a member of an SANNC deputation, he traveled to England to protest against the Natives Land Act, 1913"
+  ]
+ },
+ "LIT-5250": {
+  "note": "Cugoano was born in the Gold Coast, now Ghana. He was kidnapped at thirteen and shipped to Grenada, and gained his freedom in England. In 1787 he published this book calling for the immediate end of slavery.",
+  "source": "https://en.wikipedia.org/wiki/Ottobah_Cugoano",
+  "evidence": [
+   "He was born Quobna Ottobah Cugoano in 1757 in Agimaque (Ajumako) in the Gold Coast (modern-day Ghana).",
+   "He was sold into slavery at the age of thirteen and shipped to Grenada in the West Indies.",
+   "where Cugoano was able to secure his freedom.",
+   "The work called for the abolition of slavery and immediate emancipation of all enslaved people.",
+   "In 1787, possibly with the help of his friend Olaudah Equiano, Cugoano published an abolitionist work"
+  ]
+ },
+ "LIT-5251": {
+  "note": "Cugoano is describing his own crossing. He was kidnapped with a group of children and shipped from Cape Coast to Grenada. His book argues that an enslaved person's duty is to escape.",
+  "source": "https://en.wikipedia.org/wiki/Ottobah_Cugoano",
+  "evidence": [
+   "At the age of 13, Cugoano was kidnapped with a group of children, sold into slavery and transported from Cape Coast on a slave ship to Grenada.",
+   "It argues that an enslaved person's duty is to escape from slavery"
+  ]
+ },
+ "LIT-5252": {
+  "note": "Blyden was refused by three American theological colleges because of his race, and went to Liberia instead. He became professor of Greek and Latin at Liberia College in 1861. He was its president from 1880 to 1884.",
+  "source": "https://en.wikipedia.org/wiki/Edward_Wilmot_Blyden",
+  "evidence": [
+   "In 1850, Blyden was refused admission to three Northern theological seminaries because of his race. Knox encouraged him to go to Liberia",
+   "In 1861, Blyden became professor of Greek and Latin at Liberia College. He was selected as president of the college, serving 1880–1884"
+  ]
+ },
+ "LIT-5253": {
+  "note": "Ethiopia Unbound came out in London in 1911. It is one of the first novels in English by an African writer. Blyden wrote to Casely Hayford that it had given him more joy than anything he had seen for many years.",
+  "source": "https://en.wikipedia.org/wiki/Ethiopia_Unbound",
+  "evidence": [
+   "is a 1911 book by J. E. Casely Hayford that is one of the first novels in English by an African writer",
+   "It was first published by C. M. Philips in London.",
+   "comments in a letter from pan-Africanist Edward Wilmot Blyden",
+   "It has given me more joy and encouragement than anything I have seen for many years"
+  ]
+ },
+ "LIT-5254": {
+  "note": "Leo Africanus reached Timbuktu as a young man, with his uncle on a diplomatic mission. He was born in Granada around 1494 and grew up in Fez. His book on Africa was published in Italian in 1550; this English version came out in 1600. At the time, Timbuktu was famous for its learning.",
+  "source": "https://en.wikipedia.org/wiki/Leo_Africanus",
+  "evidence": [
+   "As a young man he accompanied an uncle on a diplomatic mission, reaching as far as the city of Timbuktu",
+   "was born as al-Hasan, son of Muhammad in Granada around the year 1494.",
+   "His family moved to Fez soon after his birth.",
+   "The title page of the 1600 English edition",
+   "At the time Leo visited the city of Timbuktu, it was a thriving Islamic city famous for its learning.",
+   "Descrittione dell'Africa (Description of Africa) in 1550"
+  ]
+ },
+ "LIT-5255": {
+  "note": "The hymn was found carved in the rock tomb of the courtier Ay at Amarna, the city Akhenaten founded. It was composed in the middle of the 14th century BC. Breasted, whose translation this is, believed it inspired Psalm 104.",
+  "source": "https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten",
+  "evidence": [
+   "The long version discussed in this article was found in the tomb of the courtier (and later Pharaoh) Ay.",
+   "rock tombs at Amarna (ancient Akhet-Aten, the city Akhenaten founded)",
+   "Composed in the middle of the 14th century BC",
+   "James Henry Breasted noted the similarity to Psalm 104, which he believed was inspired by the Hymn."
+  ]
+ },
+ "LIT-5256": {
+  "note": "The idea was the rotating magnetic field that drives Tesla's alternating-current motor. Tesla said he conceived it in 1882. The motor was patented in May 1888.",
+  "source": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+  "evidence": [
+   "The motor used polyphase current, which generated a rotating magnetic field to turn the motor (a principle that Tesla claimed to have conceived in 1882).",
+   "patented in May 1888"
+  ]
+ }
+}

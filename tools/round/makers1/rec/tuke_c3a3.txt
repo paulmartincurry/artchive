@@ -1,0 +1,30 @@
+Commons file: Henry Scott Tuke - Looking out to sea.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|artist={{Creator:Henry Scott Tuke}}
+|title={{en|''Looking out to sea''}}
+|description=
+|date=1885
+|object type = painting
+|medium= {{Technique|oil|panel}}
+|dimensions={{Size|cm|22.5|14.0}}
+|institution=
+|location=
+|references=
+|object history=
+|credit line=
+|inscriptions= signed with initials and dated 'H.S.T. 85' (lower right); inscribed 'no.1' in pencil verso, also inscribed 'for E J Mercer' in pencil verso
+|notes=This is a rare early oil study by Henry Scott Tuke of his model Walter Shilling on the beach at Pennance, where Tuke lived in Falmouth. Tuke had come to settle in Falmouth in 1885 after living in Newlyn for a while. He had grown up in Falmouth as a child and felt that he was coming home, even though he was born in York.<br/>Walter Shilling was a professional model from London and posed for several of Tuke's early Falmouth paintings; they included, Two Falmouth Fisher Boys R53 and his first bathing boys painting The Bathers R56 as well as Basking R57. All were painted in the summer of 1885 in Falmouth. But it was for the painting Basking, that Walter is posed wearing exactly the same clothes and hat as in this painting of him looking out to sea, and it suggests that this is a study for the bigger painting, even though he is depicted reclining rather than standing in the larger work. (See illustration of Basking on p.39 of Catching the Light: The Art and Life of Henry Scott Tuke by Catherine Wallace).
+|accession number=
+|source=[http://www.bonhams.com/auctions/19571/lot/169/ Bonhams]
+|permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-70-1923}}
+[[Category:Paintings of men standing outdoors]]
+[[Category:Marine paintings by Henry Scott Tuke|1885]]
+[[Category:1885 paintings]]
+[[Category:Images from Bonhams]]
+[[Category:Looking out to sea in art]]

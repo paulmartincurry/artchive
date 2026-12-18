@@ -1,0 +1,17 @@
+Commons file: Adolf Wölfli General view of the island Neveranger, 1911.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|Title={{en|''General view of the island Neveranger,''}}
+|Source=Originally uploaded by [[:en:User:Wiccan Quagga|Wiccan Quagga]] to [http://en.wikipedia.org en.wikipedia]; description page is/was [http://en.wikipedia.org/w/index.php?title=Image%3AAdolf_W%C3%B6lfli_General_view_of_the_island_Neveranger%2C_1911.jpg here].
+|Date=1911
+|Author={{Creator:Adolf Wölfli}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1930}}
+
+[[Category:Adolf Wölfli]]
+[[Category:Outsider art]]
+[[Category:Horror vacui]]

@@ -1,0 +1,12 @@
+Commons file: Séraphine Louis - Tree of Paradise - MoMA.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata=Q19883986
+|source=[https://www.moma.org/collection/works/78591?artist_id=5345&page=1&sov_referrer=artist Museum of Modern Art]
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+[[Category:Séraphine de Senlis]]
+[[Category:French paintings in the Museum of Modern Art]]

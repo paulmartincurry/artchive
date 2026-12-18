@@ -1,0 +1,28 @@
+Record (https://clevelandart.org/art/2003.40):
+Cleveland Museum of Art record, https://openaccess-api.clevelandart.org/api/artworks/2003.40
+title: Gamin
+creation_date: c. 1929
+technique: hand-painted plaster
+measurements: Overall: 44.5 x 24.2 x 20.4 cm (17 1/2 x 9 1/2 x 8 1/16 in.)
+creditline: Purchase from the J. H. Wade Fund
+description: Augusta Savage was the most acclaimed sculptor working during the Harlem Renaissance of the 1920s and ‘30s, and Gamin is her most famous work. It was long thought that the image was a generic figure; however, recent research reveals that it depicts her nephew. The warm characterization likely arises from the close bond shared between artist and model. Although several small versions of the sculpture were produced, this life-size, hand-painted plaster is unique, and likely the oldest surviving example of the subject.
+did_you_know: A trailblazer, Savage was the first African American member of the National Association of Women Artists.
+share_license_status: CC0
+accession_number: 2003.40
+department: American Painting and Sculpture
+culture: United States
+creators: id: 44851
+creators: description: Augusta Savage (American, 1892–1962)
+creators: role: artist
+creators: use_in_caption: True
+creators: include_extent: False
+creators: weight: 1
+creators: name: Augusta Savage
+creators: origin: (American, 1892–1962)
+creators: birth_year: 1892
+creators: death_year: 1962
+creators: gender: female
+creators: last_updated_in_athena: 2022-09-21T17:17:08.167
+
+From https://en.wikipedia.org/wiki/Augusta_Savage (fetched 18 Dec 2026):
+last commissioned work was for Knaust and was that of the American journalist and author [[Poultney Bigelow]], whose father, [[John Bigelow]], was U.S. Minister to France during the Civil War. Her few neighbors said that she was always making something with her hands.<ref>AHOAAA, p.&nbsp;179.</ref> Much of her work is in clay or plaster, as she could not often afford bronze. One of her most famous [[Bust (sculpture)|busts]] is titled ''Gamin'' which is on permanent display at the [[Smithsonian American Art Museum]] in Washington, D.C.; a life-sized version is in the collection of the [[Cleveland Museum of Art]]. At the time of its creation, ''Gamin'', which is modeled
