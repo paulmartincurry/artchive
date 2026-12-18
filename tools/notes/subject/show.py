@@ -9,7 +9,7 @@ a, n = int(sys.argv[1]), int(sys.argv[2])
 B = Q[a:a + n]
 import time
 def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'artchive-notes/1.0 (research)'}), timeout=40)
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'artchive-notes/1.0 (research)'}), timeout=15)
     return Image.open(io.BytesIO(r.read())).convert('RGB')
 def small(u):
     m = re.match(r'(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/(?!thumb/)(\w/\w\w)/([^/?]+)$', u)
@@ -28,11 +28,11 @@ def thumb(u):
     if not u.startswith('http'):
         try: return Image.open(u).convert('RGB')
         except Exception: return None
-    for k in range(4):
+    for k in range(2):
         try: return get(u)
-        except Exception: time.sleep(3 + 4 * k)
+        except Exception: time.sleep(3)
     return None
-with cf.ThreadPoolExecutor(3) as ex:
+with cf.ThreadPoolExecutor(6) as ex:
     ims = list(ex.map(lambda q: thumb(D[q[0]].get('imageUrl', '')), B))
 C, S = 4, 360
 rows = (len(B) + C - 1) // C
