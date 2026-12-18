@@ -1,0 +1,92 @@
+Commons file: Henry Tuke - A sailor's yarn - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Google Art Project
+|wikidata=Q20488504
+|commons_artist={{Creator:Henry Scott Tuke}}
+|commons_title={{title|A Sailor's Yarn}}
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions={{Size|cm|87.6|63.5}}
+|commons_institution=
+|commons_location={{floor|0}}, {{room|19th c European art}} [http://www.google.com/culturalinstitute/collection/art-gallery-of-new-south-wales?projectId=art-project&hl=en <small>(Details of room on Google Art Project)</small>]
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=Purchased 1889
+|commons_inscriptions={{inscription|H S Tuke 1887|lang=~|position=lower left|type=signature and date}}
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_date_display = 1858
+|artist_birth_year = 1858
+|artist_death_date_display = 1929
+|artist_death_year = 1929
+|artist_first_name = Henry
+|artist_gender = Male
+|artist_id = 438471
+|artist_last_name = Tuke
+|artist_pretty_display_date = (1858 - 1929)
+|absolute_url = /collection/art-gallery-of-new-south-wales/artwork/a-sailors-yarn-henry-tuke/444170/
+|alternate_object_id = 4251
+|artist_display_name = Henry Tuke
+|artist_role = creator
+|canonical_artist_detail_url = /artist/henry-scott-tuke/4131031/
+|canonical_artist_id = 4131031
+|collection_detail_url = /collection/art-gallery-of-new-south-wales/
+|collection_display_name = Art Gallery of New South Wales
+|collection_id = 387002
+|collection_website = http://www.artgallery.nsw.gov.au/
+|created = 12/3/2011 5:48:22 AM
+|detail_url = /collection/art-gallery-of-new-south-wales/artwork/a-sailors-yarn-henry-tuke/444170/
+|earliest_date = 1887
+|earliest_date_display = 1887
+|facet_medium = oil on canvas
+|facet_place = England
+Royal Anglo-Australian Society of Artists (Australia), Purchased by the AGNSW from the Anglo-Australian Society of Artists 1889
+|has_streetview = True
+|height = 1158
+|id = 444170
+|in_streetview = True
+|latest_date = 1887
+|level_detail_url = /collection/art-gallery-of-new-south-wales/level/ground-level/6660469/
+|level_display_name = Ground level
+|measurement_extent = complete
+|modified = 3/24/2012 2:26:04 AM
+|museum_internal_id = 881
+|object_link = http://www.artgallery.nsw.gov.au/work/881
+|object_rights = Purchased 1889
+|object_work_type = Painting
+|pivot_earliest_decade = 1880
+|pivot_latest_decade = 1890
+|pretty_dimensions = w916 x h1158 x d90 cm
+|pretty_display_date = 1887
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 0.70703125
+|record_type = Object
+|room_detail_url = /collection/art-gallery-of-new-south-wales/level/ground-level/6660469/the-19th-c-european-art/6645987/
+|room_display_name = The 19th c European art
+|slug = a-sailors-yarn-henry-tuke
+|title = A sailor's yarn
+|title_firstletter = a
+|width = 916
+|Artist_Country = England
+|Medium = {{technique|oil|canvas}}
+|Provenance = Royal Anglo-Australian Society of Artists (Australia), Purchased by the AGNSW from the Anglo-Australian Society of Artists 1889
+|Signature_&_Date = Signed and dated l.l., black oil "H S Tuke 1887".
+|special:url_id = 9wFHjeLOqA56TA
+}}
+
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1929}}
+{{DEFAULTSORT:Tuke, Henry Scott; Sailors 1887; Art Gallery of New South Wales}}
+
+[[Category:Sailors by Henry Scott Tuke]]
+[[Category:British paintings in the Art Gallery of New South Wales]]
+[[Category:1887 paintings]]
+[[Category:Google Art Project works by Henry Scott Tuke]]

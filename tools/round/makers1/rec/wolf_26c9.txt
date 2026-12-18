@@ -1,0 +1,15 @@
+Commons file: Assiissen-des-Mit-tel-Landes.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The Assizes of the Middle-Land (As­si­isen=des=Mit­tel=Lan­des) 1904, Pen­cil on newsprint, 99.3 x 74.5 cm}}
+|date=1904
+|source=en.adolfwolfli.cz & http://www.adolfwoelfli.ch/index.php?c=e&level=17&sublevel=0
+|author={{Creator:Adolf Wölfli}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolf Wölfli]]

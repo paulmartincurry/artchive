@@ -1,0 +1,31 @@
+Commons file: Henry Scott Tuke - The Message (1890).jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = 
+|artist={{Creator:Henry Scott Tuke}}
+|title={{title|The Message}}
+|description=
+|date=1890
+|object type = painting 
+|medium= {{Technique|oil|canvas}}
+|dimensions={{Size|cm|100|89.5}}
+|institution={{Institution:Falmouth Art Gallery}}
+|location=
+|references=
+|object history=
+|credit line=gift from Alfred Aaron De Pass, 1923
+|inscriptions=
+|notes=
+|accession number=FAMAG:1923.7
+|source={{Art UK|the-message-14628}}
+|permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1929}}
+{{DEFAULTSORT:Tuke, Henry Scott; Family portrait 1890; Falmouth Art Gallery}}
+
+[[Category:Paintings by Henry Scott Tuke]]
+[[Category:Paintings in Falmouth Art Gallery]]
+[[Category:Group portrait paintings]]

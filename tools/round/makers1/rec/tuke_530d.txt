@@ -1,0 +1,36 @@
+Commons file: Henry Scott Tuke - All Hands to the Pumps - Google Art Project.jpg
+=={{int:filedesc}}==
+{{Artwork
+ | wikidata = Q17511117
+ |artist         = {{Creator:Henry Scott Tuke}}
+ |title          = {{title|en=All Hands to the Pumps}}
+ |description    =
+ |date           = 1888-89
+ |medium         = {{technique|Oil|Canvas}}
+ |dimensions     = {{size|cm|height=185.4|width=139.7}}
+ |gallery        = {{Institution:Tate Britain}}
+ |location       = {{Room|1840}}
+ |references     = [http://www.tate.org.uk/art/artworks/tuke-all-hands-to-the-pumps-n01618 Tate Britain]
+ |object history =
+ |credit line    = Presented by the Trustees of the Chantrey Bequest 1889
+ |inscriptions   =
+ |notes          = [http://www.tate-images.com/results.asp?image=N01618&wwwflag=3&imagepos=1 Tate Images], Photo:Tate,London,2011
+ |accession number= N01618
+ |source         = {{From Google Cultural Institute|pgGz_-EH7q_2gQ}}
+ |permission     = {{PD-Art|PD-old-auto-1923|deathyear=1929}}
+ |other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1929}}
+{{DEFAULTSORT:Tuke, Henry Scott; Sailors 1888; Tate}}
+
+[[Category:Sailors by Henry Scott Tuke]]
+[[Category:Paintings in Tate Britain]]
+[[Category:Google Art Project works in Tate Britain]]
+[[Category:Sea storms in art]]
+[[Category:Paintings of men at work]]
+[[Category:19th-century oil on canvas paintings in the United Kingdom]]
+[[Category:1888 paintings in the United Kingdom]]
+[[Category:Google Art Project works by Henry Scott Tuke]]
+[[Category:Pumps in art]]

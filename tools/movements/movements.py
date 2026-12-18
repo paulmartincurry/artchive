@@ -94,6 +94,9 @@ HAND = [
  ('Fauvism', r'Henri Matisse|André Derain|Maurice de Vlaminck|Raoul Dufy|Albert Marquet|Kees van Dongen|Georges Braque|Henri Manguin|Charles Camoin|Othon Friesz|Jean Puy|Louis Valtat', (1904, 1909)),
  ('Golden Age of Illustration', r'Arthur Rackham|Edmund Dulac|Kay Nielsen|Howard Pyle|N\. C\. Wyeth|Jessie Willcox Smith|Maxfield Parrish|Virginia Frances Sterrett|Harry Clarke|Warwick Goble|Ivan Bilibin|Elenore Abbott', (1880, 1930)),
  ('Danish Golden Age', r'Christen Købke|Christoffer Wilhelm Eckersberg|C\. W\. Eckersberg|Wilhelm Bendz|Constantin Hansen|Martinus Rørbye|Jørgen Roed|Johan Thomas Lundbye|P\. C\. Skovgaard|Wilhelm Marstrand|Dankvart Dreyer|Johan Christian Dahl', (1800, 1860)),
+ ('Harlem Renaissance', r'Aaron Douglas|Augusta Savage', (1918, 1940)),
+ ('Naïve art', r'Séraphine Louis|Horace Pippin', None),
+ ('Outsider art (Art Brut)', r'Adolf Wölfli', None),
  ('Biedermeier', r'Ferdinand Georg Waldmüller|Peter Krafft|Friedrich von Amerling|Carl Spitzweg|Peter Fendi|Johann Peter Krafft|Rudolf von Alt|Josef Danhauser|Friedrich Gauermann|Jakob Alt', (1815, 1860)),
 ]
 CULT = [

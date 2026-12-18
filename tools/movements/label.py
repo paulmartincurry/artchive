@@ -25,7 +25,7 @@ APPLY = '--apply' in sys.argv
 P = 'data/works.js'; s = open(P, encoding='utf8').read(); a0, b0 = s.index('['), s.rindex(']') + 1; d = json.loads(s[a0:b0])
 
 STYLE = ['Cubo-Futurism', 'Suprematism', 'Constructivism', 'Rayonism', 'Futurism', 'Dada', 'Surrealism', 'Orphism', 'Vorticism',
-  'Precisionism', 'Cubism', 'Fauvism', 'Magic realism', 'Art Deco', 'Naïve art', 'Neo-Impressionism',
+  'Precisionism', 'Cubism', 'Fauvism', 'Magic realism', 'Art Deco', 'Naïve art', 'Outsider art (Art Brut)', 'Neo-Impressionism',
   'Expressionism', 'Art Nouveau', 'Jugendstil', 'Catalan modernism', 'Post-Impressionism', 'Symbolism', 'Pointillism', 'Divisionism', 'Tonalism', 'Luminism',
   'American Impressionism', 'Amsterdam Impressionism', 'Impressionism', 'Pictorialism', 'Straight photography', 'Social realism',
   'American scene painting', 'Regionalism', 'American realism', 'Realism', 'Aestheticism', 'Academic art', 'Orientalism', 'Gothic Revival',

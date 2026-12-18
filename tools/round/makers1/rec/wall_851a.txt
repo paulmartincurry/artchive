@@ -1,0 +1,33 @@
+Commons file: Three Boats Off The Shore - Alfred Wallis - ABDAG003564.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator:Alfred Wallis}}
+ |author = 
+ |title = Three Boats Off The Shore
+ |description = artwork in AAAGM collection
+ |date = 
+ |medium = oil on cardboard
+ |dimensions = {{Size|unit=cm|width=47|height=35.1}}
+ |institution = {{Institution:Aberdeen Art Gallery}}
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = [https://emuseum.aberdeencity.gov.uk/objects/3060 ABDAG003564]
+ |place of creation = 
+ |source = Aberdeen City Council (Archives, Gallery and Museums Collection)
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = Q110683786
+}}
+
+=={{int:license-header}}==
+{{Licensed-PD-Art|PD-old-70|Cc-zero}}
+{{Images from Aberdeen City Council (Archives, Gallery and Museums Collection)}}
+[[Category:Uploaded with pattypan]]
+[[Category:Paintings in the Aberdeen Archives, Gallery and Museums]]
+[[Category:Alfred Wallis]]

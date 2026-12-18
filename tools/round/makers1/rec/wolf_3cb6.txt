@@ -1,0 +1,36 @@
+Commons file: Adolf Wölfli Die Skt-Wandanna-Kathedrale in Band-Wand.jpg
+{{Artwork
+ |object type        = painting
+ |artist             = {{Creator:Adolf Wölfli}}
+ |author             = 
+ |title              = {{title|lang=de|Die Skt.-Wandanna-Kathedrale in Band-Wand}}
+ |description        = ''Die Skt.-Wandanna-Kathedrale in Band-Wand'', 1910. Aus: Von der Wiege bis zum Graab, Heft 4, S. 205. Bleistift und Farbstift auf Zeitungspapier; Adolf-Wölfli-Stiftung, Kunstmuseum Bern
+ |date               = 1910
+ |medium             = {{technique|pencil|and=pencil|adjand=colored|newspaper}}
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  =    
+ |place of discovery =    
+ |object history     = 
+ |exhibition history =    
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = http://www.artnet.de/magazine/adolf-wolfli-im-kunstmuseum-bern/images/5/
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q124307517
+ |other_fields       =  
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1930}}
+
+[[Category:1910 paintings]]
+[[Category:Adolf Wölfli]]
+[[Category:Paintings in Kunstmuseum Bern]]
+[[Category:Churches in art]]
+[[Category:Horror vacui]]

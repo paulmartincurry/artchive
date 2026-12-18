@@ -1,0 +1,39 @@
+Record (https://commons.wikimedia.org/wiki/File:Senlis_(60),_mus%C3%A9e_d'art_et_d'arch%C3%A9ologie,_S%C3%A9raphine_Louis,_L'arbre_de_Paradis_(1928-30).jpg):
+Commons file: Senlis (60), musée d'art et d'archéologie, Séraphine Louis, L'arbre de Paradis (1928-30).jpg
+== {{int:filedesc}} ==
+{{Art Photo
+ |wikidata           = Q108583130     
+ |artist             = 
+ |title              = 
+ |description        = {{fr|1=Séraphine Louis, L'arbre de Pararadis, Ripolin sur toile, vers 1928-30.}}
+ |date               = 
+ |medium             = 
+ |object type        = 
+ |dimensions         = 
+ |institution        = 
+ |location           =
+ |references         =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |accession number   =
+ |artwork license    =
+ |place of creation  =
+ |photo description  =   
+ |photo date         = 2013-03-20
+ |photographer       = Painting by [[Creator:Séraphine de Senlis|Séraphine de Senlis]]
+ |source             = Musée d'art et d'archéologie de Senlis
+ |photo license      = 
+ |other_versions     = 
+}}
+
+[[Category:Paintings in the Musée d'art et d'archéologie de Senlis]]
+[[Category:Séraphine de Senlis]]
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto|deathyear=1942}}
+
+From https://en.wikipedia.org/wiki/S%C3%A9raphine_Louis (fetched 18 Dec 2026):
+s art, launching her into a period of financial success she had never known – and was ill-prepared to manage. Then, in 1930, with the effects of the [[Great Depression in France|Great Depression]] destroying the finances of her patrons, Uhde had no choice but to stop buying her paintings. ==Death== In 1932, Louis was admitted for [[psychosis|chronic psychosis]] at [[Clermont, Oise|Clermont]]'s [[History of psychiatric institutions|lunatic asylum]], where her artistry found no outlet. Although Uhde reported that she had died in 1934,<ref>See [https://www.flickr.com/photos/dalbera/3496879432/in/set-72157608175279314/ 1945 exhibition poster]</ref> some {{who|date=May 2020}} say that Louis actually lived until 1942 in a hospital annex at [[Erquery|Villers-sous-Erquery]], where she

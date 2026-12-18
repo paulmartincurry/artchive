@@ -1,0 +1,17 @@
+Commons file: Senlis (60), musée d'art et d'archéologie, Séraphine Louis, L'arbre de vie (1928).jpg
+== {{int:filedesc}} ==
+{{Artwork
+|Description    ={{fr|1=Séraphine Louis, L'arbre de vie, 1928, Ripolin sur toile.}}
+|Source         = Musée d'art et d'archéologie de Senlis
+|Artist         = {{Creator:Séraphine de Senlis}}
+|Permission     =
+|other_versions =
+}}
+
+[[Category:Séraphine de Senlis]]
+[[Category:Paintings in the Musée d'art et d'archéologie de Senlis]]
+[[Category:1928 paintings from France]]
+[[Category:1928 paintings in France]]
+[[Category:Tree of life in paintings]]
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto|deathyear=1942}}

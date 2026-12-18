@@ -238,7 +238,8 @@ HARD_BAD = re.compile(r'politic|monarch|emperor|empress|queen|president|chancell
 # Makers the occupation test gets wrong (an actor who is better known as a director, a novelist with a stray "musician").
 FORCE_MAKERS = {'Orson Welles', 'Harper Lee', 'Octavio Paz', 'Saul Bellow', 'C. S. Lewis', 'Arthur C. Clarke', 'Mario Vargas Llosa',
                 'Paulo Coelho', 'Svetlana Alexievich', 'Shel Silverstein', 'Clint Eastwood', 'Leonard Cohen', 'Patti Smith',
-                'George Orwell', 'Pablo Neruda', 'Jean-Paul Sartre', 'Simone de Beauvoir', 'Ezra Pound', 'Bob Dylan'}
+                'George Orwell', 'Pablo Neruda', 'Jean-Paul Sartre', 'Simone de Beauvoir', 'Ezra Pound', 'Bob Dylan',
+                'Lawrence Ferlinghetti', 'Léopold Sédar Senghor'}
 
 # Well-known writers the Wikidata pull missed: name, born, died. Each still goes through every test below
 # (on the site already, old enough to be free, and so on); the name must be the title of the English Wikipedia article.
@@ -253,7 +254,15 @@ EXTRA_MAKERS = [('Mary Oliver', 1935, 2019), ('Ocean Vuong', 1988, None), ('Anne
                 ('Zadie Smith', 1975, None), ('Sally Rooney', 1991, None), ('Donna Tartt', 1963, None), ('David Foster Wallace', 1962, 2008),
                 ('Thomas Pynchon', 1937, None), ('Don DeLillo', 1936, None), ('Philip Roth', 1933, 2018), ('Ursula K. Le Guin', 1929, 2018),
                 ('Octavia E. Butler', 1947, 2006), ('Flannery O\'Connor', 1925, 1964), ('Truman Capote', 1924, 1984),
-                ('Tennessee Williams', 1911, 1983), ('Arthur Miller', 1915, 2005), ('Ralph Ellison', 1913, 1994)]
+                ('Tennessee Williams', 1911, 1983), ('Arthur Miller', 1915, 2005), ('Ralph Ellison', 1913, 1994),
+                # missing makers and voices (18 Dec 2026): art makers whose work is still in copyright, the Beats, African writers.
+                # A fourth item is the Wikipedia title when it differs from the name.
+                ('Bill Traylor', 1853, 1949), ('James Van Der Zee', 1886, 1983), ('William H. Johnson', 1901, 1970, 'William H. Johnson (artist)'),
+                ('Romaine Brooks', 1874, 1970), ('Gregory Corso', 1930, 2001), ('Diane di Prima', 1934, 2020), ('Gary Snyder', 1930, None),
+                ('Bob Kaufman', 1925, 1986), ('Christopher Okigbo', 1932, 1967), ('Mariama Bâ', 1929, 1981), ('Ama Ata Aidoo', 1940, 2023),
+                ('Ben Okri', 1959, None), ('Tayeb Salih', 1929, 2009), ('Amos Tutuola', 1920, 1997), ('Bessie Head', 1937, 1986),
+                ('Nawal El Saadawi', 1931, 2021), ('Camara Laye', 1928, 1980), ('Thomas Mofolo', 1876, 1948), ('Kofi Awoonor', 1935, 2013),
+                ('Dambudzo Marechera', 1952, 1987)]
 
 # Makers who worked for the US government (FSA, OWI): much of their work is free, so no "not free" claim.
 GOV_MAKERS = {'gordon parks', 'jack delano', 'esther bubley', 'john vachon', 'marjory collins', 'arthur rothstein',
@@ -321,6 +330,8 @@ The Angry Birds Movie|Die Hard with a Vengeance|The Spy Who Loved Me|Solo: A Sta
 Oliver & Company|Ant-Man|Out of Africa'''.replace('\n', '').split('|'))
 
 # Makers the site has under a spelling the name test does not connect.
+# Makers the name test wrongly finds on the site (William Johnson Cory is not William H. Johnson; an alias 'Lawrence').
+NOT_ON_SITE = {'Lawrence Ferlinghetti', 'William H. Johnson'}
 SITE_HAS = {'Fyodor Dostoyevsky', 'Hafez', 'Saadi', 'Zhuang Zhou', 'Giovanni Antonio Canal', 'Fra Bartolomeo'}
 
 # Other things people type for an item (by the item's title, or the maker's name for a maker card).
@@ -593,8 +604,8 @@ def main():
     kept = []                               # makers that get a placard
     known_makers = []                       # every real maker in the pull, for linking sculptures to someone known
     have = {m['name'] for m in wide['makers']}
-    extra = [{'id': '', 'name': n, 'wiki': n, 'n': 60, 'born': b, 'died': d, 'occ': ['writer'], 'aka': [], 'lists': ['writer']}
-             for n, b, d in EXTRA_MAKERS if n not in have]
+    extra = [{'id': '', 'name': e[0], 'wiki': (e[3:] or e[:1])[0], 'n': 60, 'born': e[1], 'died': e[2], 'occ': ['writer'], 'aka': [], 'lists': ['writer']}
+             for e in EXTRA_MAKERS if e[0] not in have]
     for m in wide['makers'] + extra:
         if m['name'] in SKIP_WIDE or m.get('born') is None or not m.get('name'):
             continue
@@ -618,7 +629,7 @@ def main():
             count('maker', 'in the archive'); continue
         if m['name'] in SITE_HAS:
             count('maker', 'here'); continue
-        if on_site_maker(names):
+        if on_site_maker(names) and m['name'] not in NOT_ON_SITE:
             count('maker', 'here'); continue
         if m['born'] < 1850 or (m.get('died') and m['died'] <= PD_YEAR):      # everything they published is old enough to be free
             wanted['makers'].append({'name': m['name'], 'born': m['born'], 'died': m.get('died'), 'n': m['n']})

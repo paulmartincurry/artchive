@@ -3521,7 +3521,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=c52b0d3aed"></script>
+  <script src="data/wall.js?v=57dffc76af"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -9280,7 +9280,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   async function showLike(w) {
     more.innerHTML = '';
     if (!w) return;
-    const sim = await loadSim(); if (!sim) return;
+    const tok = showLike.tok = (showLike.tok || 0) + 1;   // a later call for the same work wins (18 Dec 2026: two calls racing doubled the folds)
+    const sim = await loadSim(); if (!sim || showLike.tok !== tok) return;
     const by = new Map(WORKS.map(x => [x.id, x]));
     const nb = (sim.get(w.id) || []).map(id => by.get(id)).filter(x => x && !x._broken);
     if (!nb.length || state.currentList[state.activeWorkIndex] !== w) return;
@@ -9293,7 +9294,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     pvFoldInit(more);
     more.querySelectorAll('img').forEach(im => im.addEventListener('error', () => { im.closest('button').remove(); }));
     // Pictures near these words / words near this picture: chosen by the meaning vectors, shown only when the match is strong
-    const pr = await loadPairs(); if (!pr || state.currentList[state.activeWorkIndex] !== w) return;
+    const pr = await loadPairs(); if (!pr || showLike.tok !== tok || state.currentList[state.activeWorkIndex] !== w) return;
     const near = (pr[w.id] || []).map(id => by.get(id)).filter(x => x && !x._broken);
     if (!near.length) return;
     const box = document.createElement('div'); box.className = 'pv-near pv-fold'; box.dataset.fold = 'near';

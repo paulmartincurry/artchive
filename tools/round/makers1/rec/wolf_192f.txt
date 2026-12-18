@@ -1,0 +1,36 @@
+Commons file: Adolf Wölfli Schähren-Hall und Schährer-Skt Adolf-Ring.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Adolf Wölfli}}
+ |author             = 
+ |title              = {{title|lang=de|<nowiki>Schähren=Hall und Schährer=Skt. Adolf=Ring</nowiki>}}
+ |description        = ''Schähren=Hall und Schährer=Skt. Adolf=Ring'',
+ |object type        = painting 
+ |date               = 1926
+ |medium             = {{technique|pencil|adj=color|Paper}}
+ |dimensions         = 50 x 66,4 cm
+ |institution        = {{Institution:Kunsthaus Aarau}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = http://www.kultur-online.net/?q=node/5243&nlb=1
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = Q124307530
+ |other_fields       = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1930}}
+
+[[Category:Adolf Wölfli]]
+[[Category:1926 drawings]]
+[[Category:Scissors in art]]
+[[Category:Paintings in Aargauer Kunsthaus]]

@@ -1,0 +1,18 @@
+Commons file: Bouquet de fruits Séraphine Louis 01.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=''Bouquet de fruits'', Séraphine Louis, 1920.}}
+|date=1920
+|source=Musée d'art naïf et d'arts singuliers de Laval, France.
+|author={{Creator:Séraphine de Senlis}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+[[Category:Collections of Musée d'Art naïf et d'Arts singuliers]]
+[[Category:1920 paintings in France]]
+[[Category:1920s paintings of fruits]]
+[[Category:Séraphine de Senlis]]

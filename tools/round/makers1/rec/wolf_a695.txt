@@ -1,0 +1,33 @@
+Commons file: Adolf Wölfli Die Meer und Insel-Ringe.jpg
+{{Art Photo
+ |wikidata           =      
+ |artist             = 
+ |title              = 
+ |description        = ''Die Meer und Insel-Ringe'', 1914. Aus: Geographische und Allgebräische Hefte. Bleistift und Farbstift auf Zeitungspapier, 107 x 72,4 cm; Adolf-Wölfli-Stiftung, Kunstmuseum Bern
+ |date               = 
+ |medium             = 
+ |object type        = 
+ |dimensions         = 
+ |institution        = 
+ |location           =
+ |references         =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |accession number   =
+ |artwork license    =
+ |place of creation  =
+ |photo description  =   
+ |photo date         = 1914
+ |photographer       = {{Creator:Adolf Wölfli}}
+ |source             = http://www.artnet.de/magazine/adolf-wolfli-im-kunstmuseum-bern/images/6/
+ |photo license      = 
+ |other_versions     = 
+}}
+{{PD-Art|PD-old-auto|deathyear=1930}}
+
+[[Category:1914 drawings]]
+[[Category:Adolf Wölfli]]
+[[Category:Paintings in Kunstmuseum Bern]]

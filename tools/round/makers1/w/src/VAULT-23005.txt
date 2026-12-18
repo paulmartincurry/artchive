@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Senlis_(60),_mus%C3%A9e_d'art_et_d'arch%C3%A9ologie,_S%C3%A9raphine_Louis,_L'arbre_de_vie_(1928).jpg):
+Commons file: Senlis (60), musée d'art et d'archéologie, Séraphine Louis, L'arbre de vie (1928).jpg
+== {{int:filedesc}} ==
+{{Artwork
+|Description    ={{fr|1=Séraphine Louis, L'arbre de vie, 1928, Ripolin sur toile.}}
+|Source         = Musée d'art et d'archéologie de Senlis
+|Artist         = {{Creator:Séraphine de Senlis}}
+|Permission     =
+|other_versions =
+}}
+
+[[Category:Séraphine de Senlis]]
+[[Category:Paintings in the Musée d'art et d'archéologie de Senlis]]
+[[Category:1928 paintings from France]]
+[[Category:1928 paintings in France]]
+[[Category:Tree of life in paintings]]
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto|deathyear=1942}}
+
+From https://en.wikipedia.org/wiki/S%C3%A9raphine_Louis (fetched 18 Dec 2026):
+fore she was seven; at which point, she came under the charge of her eldest sister. She first worked as a [[shepherdess]] but, by 1881, she was engaged as a [[domestic worker]] at the [[convent]] of the [[Sisters of Providence (Ruillé-sur-Loir, France)|Sisters of Providence]] in [[Clermont, Oise]]. Beginning in 1901, she was employed as a housekeeper for middle-class families in the town of [[Senlis, Oise|Senlis]]. ==Career== In addition to her arduous day jobs, Louis painted by candlelight, largely in secret isolation, until her considerable body of work was discovered in 1912 by German art collector [[Wilhelm Uhde]].<ref name=Hamilton>{{cite book | last = Hamilton | first = George Heard | title = Painting 
+
+From https://en.wikipedia.org/wiki/S%C3%A9raphine_Louis (fetched 18 Dec 2026):
+ worker]] at the [[convent]] of the [[Sisters of Providence (Ruillé-sur-Loir, France)|Sisters of Providence]] in [[Clermont, Oise]]. Beginning in 1901, she was employed as a housekeeper for middle-class families in the town of [[Senlis, Oise|Senlis]]. ==Career== In addition to her arduous day jobs, Louis painted by candlelight, largely in secret isolation, until her considerable body of work was discovered in 1912 by German art collector [[Wilhelm Uhde]].<ref name=Hamilton>{{cite book | last = Hamilton | first = George Heard | title = Painting and Sculpture in Europe 1880–1940 | url = https://archive.org/details/paintingsculptur0000hami | url-access = registration | year = 1993 | publisher = [[Yale University Press]] | isbn = 0-300-05649-4 | page =

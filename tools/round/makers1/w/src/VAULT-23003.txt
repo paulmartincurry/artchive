@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Henry_Scott_Tuke_-_Ship_Builders.jpg):
+Commons file: Henry Scott Tuke - Ship Builders.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata = 
+|artist={{Creator:Henry Scott Tuke}}
+|title={{title|''Ship Builders''}}
+|description=
+|date=1883
+|object type = painting 
+|medium= {{Technique|oil|canvas}}
+|dimensions={{Size|cm|73.7|66}}
+|institution={{private collection}}
+|location=
+|references=
+|object history={{Christie's online|ID=4524330|sale=7117|lot=40}} {{date|2005|06|16}}
+|credit line=
+|inscriptions={{inscription|H S TUKE 1883|type=signature/date|position=lower right}}
+|notes=
+|accession number=
+|source=[https://sites.google.com/site/artistgalleryt/home/tuke-henry-scott/ship-builders sites.google.com - ship-builders]
+|permission=
+|other_versions=[http://www.christies.com/lotfinderimages/d45243/d4524330x.jpg Image by Christie's]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art-two-auto|1929}}
+
+[[Category:Marine paintings by Henry Scott Tuke]]
+[[Category:1883 paintings]]
+[[Category:Models of ships]]
+
+From https://en.wikipedia.org/wiki/Henry_Scott_Tuke (fetched 18 Dec 2026):
+ also contributed an essay to ''[[The Studio (magazine)|The Studio]]''.<ref>Wallace; ''Catching the Light'' p. 68</ref> ==Newlyn School== [[File:Tuke, Henry Scott (1858–1929), "August Blue," 1893.jpg|thumb|left|350px|Henry Scott Tuke, ''[[August Blue]]'' (1893&ndash;94; [[Tate Britain]], London).]] In 1883, Tuke returned to Britain and moved to [[Newlyn, Cornwall|Newlyn]], Cornwall joining a small colony of artists including [[Walter Langley]], [[Albert Chevallier Tayler]] and [[Thomas Cooper Gotch]]. These painters, and others, became known as the [[Newlyn School]]. He worked from Rose Cottage at Tregadgwith Farm, Cornwall at the head of the [[Lamorna]] valley.<ref>Wallace; ''Catching the Light'' pp. 37–47</

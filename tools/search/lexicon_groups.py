@@ -31,7 +31,8 @@ Jane Sutherland, Florence Fuller, Clara Southern, Sarah Purser, Grace Joel, Mina
 Guan Daosheng, Margaret Macdonald Mackintosh, Florine Stettheimer, María Blanchard, Berenice Abbott, Ellen Thesleff,
 Margareta Haverman, Charlotte Angus, Alice Cordelia Morse, Louise van Panhuys, Sarah Stone, Elizabeth Christie Austen Brown,
 Elizabeth Austen Brown, Mary Bradish Titcomb, Hannah Brown Skeele, Susan Torrey Merritt, Emily Jane Harding Andrews,
-Beatrix Potter, Kate Greenaway, Jessie Willcox Smith, Elizabeth Shippen Green, Elsa Beskow"""
+Beatrix Potter, Kate Greenaway, Jessie Willcox Smith, Elizabeth Shippen Green, Elsa Beskow,
+Séraphine Louis, Augusta Savage, Romaine Brooks, Hannah Höch, Marie Laurencin"""
 women = '@a|' + ' '.join(WOMEN_ARTISTS.split())
 for k in ['women artists', 'female artists', 'women painters', 'female painters', 'art by women', 'paintings by women',
           'women in art history', 'woman artist']:
@@ -52,6 +53,14 @@ for line in open(os.path.join(os.path.dirname(__file__), 'groups.txt'), encoding
     kind, keys, names = [x.strip() for x in line.split('|', 2)]
     for k in keys.split(','):
         L[k.strip()] = ('@a|' if kind == 'art' else '@l|') + names
+
+# missing voices (18 Dec 2026): names added to lists that came from the lexicon itself
+for keys, names in [(('black writers',), ['Ignatius Sancho', 'Ottobah Cugoano', 'Omar ibn Said', 'Sol Plaatje', 'Edward Wilmot Blyden', 'Casely Hayford', 'Olaudah Equiano']),
+                    (('women writers', 'female writers', 'writing by women'), ['Marie Curie', 'Ada Lovelace'])]:
+    for k in keys:
+        v = L.get(k)
+        if isinstance(v, str) and v.startswith('@l|'):
+            L[k] = v + ''.join(', ' + n for n in names if n not in v)
 
 # "surrealists" means surrealism: the people of a movement point at the movement's entry
 for a, b in [('surrealists', 'surrealism'), ('surrealist', 'surrealism'), ('impressionists', 'impressionism'), ('expressionists', 'expressionism'),
