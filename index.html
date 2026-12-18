@@ -3733,7 +3733,22 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         if (document.querySelector('.lightbox.open') && state.activeWorkIndex >= 0 && state.currentList[state.activeWorkIndex] && j[state.currentList[state.activeWorkIndex].id]) openLightbox(state.activeWorkIndex);
       }).catch(() => { delete bucketP[b]; }));
     };
-    document.addEventListener('artchive:detail', () => { if ((state.query || '').trim()) filterWorks(false); });
+    // A search on screen is run again when more data lands (texts, picture descriptions, notes). With a work open that
+    // reshuffled the list under it, and Next and Prev, even the open work, changed (device test, 18 Dec 2026): it now waits
+    // for the work to close.
+    window.pvAfterClose = function (fn) {
+      const lb = document.getElementById('lightbox');
+      if (!lb || !lb.classList.contains('open')) { fn(); return; }
+      (window.__pvAfterClose = window.__pvAfterClose || []).push(fn);
+      if (window.__pvAfterCloseObs) return;
+      window.__pvAfterCloseObs = new MutationObserver(() => {
+        if (lb.classList.contains('open') || !(window.__pvAfterClose || []).length) return;
+        const fs = window.__pvAfterClose; window.__pvAfterClose = []; setTimeout(() => fs.forEach(f => f()), 0);
+      });
+      window.__pvAfterCloseObs.observe(lb, { attributes: true, attributeFilter: ['class'] });
+    };
+    window.pvRerunSearch = (keep) => { if ((state.query || '').trim()) window.pvAfterClose(() => { if ((state.query || '').trim()) filterWorks(keep); }); };
+    document.addEventListener('artchive:detail', () => window.pvRerunSearch(false));
 
     // Public-domain swap (Paul, 12 Dec 2026): a line quoted from a translation still in copyright keeps the famous
     // wording by default. Where the record holds a public-domain translation of the same passage (pdHook from its
@@ -7860,7 +7875,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     filterWorks(false);
 
     // When the full texts arrive, a search already on screen is run again so it can match inside them.
-    document.addEventListener('artchive:texts', () => { if ((state.query || '').trim()) filterWorks(false); });
+    document.addEventListener('artchive:texts', () => window.pvRerunSearch(false));
 
     // Links to single works. The address bar carries #w/<id> while a work is open,
     // so it can be copied or bookmarked; "Copy link" hands out the work's own page
@@ -8364,7 +8379,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (openId) drawPop();   // an open panel's counts now cover the whole library
     } else {
       if (shade) scoreShade();
-      refresh({ fade: true });
+      // An early search answer (settleNow, 18 Dec 2026) is redrawn from the whole library unless the visitor has gone 400 px
+      // down it (then it stays, and the same search run again gets the full answer); with a work open, once it closes.
+      const e0 = window.__pvEarly; window.__pvEarly = null;
+      if (e0 && Math.abs(scrollY - e0.y0) >= 400) { e0.undo(); drawRead(); if (openId) drawPop(); }
+      else window.pvAfterClose(() => refresh({ fade: true }));   // a work open from the early answer: redraw when it closes
     }
   });
 
@@ -9260,7 +9279,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     return window.__pvRestP.then(() => fetch(BASE + 'data/see.json?' + ver)).then(r => r.json()).then(j => {
       const by = new Map(WORKS.map(w => [w.id, w]));
       for (const id in j) { const w = by.get(id); if (w) { w.searchTags = ((w.searchTags || '') + ' ' + j[id]).trim(); w._searchIdx = null; } }
-      if ((state.query || '').trim()) filterWorks(true);
+      if ((state.query || '').trim()) window.pvRerunSearch(true);
     }).catch(() => {});
   }
   (window.requestIdleCallback || (f => setTimeout(f, 2500)))(() => { loadSee(); });
@@ -9424,6 +9443,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   let VEC = null, VIDX = null, D = 384, vecP = null, ex = null, exP = null, HUB = null; const qVec = new Map();
   const LEAN = !!(navigator.connection && navigator.connection.saveData);
   let WARM = false; try { WARM = localStorage.getItem('pvSem') === '1'; } catch (e) {}
+  // Weak phone lines (18 Dec 2026, Paul: speed up the first search). The meaning model and vec.bin (about 40 MB) used to start
+  // when the search box was touched, and on slow 4G they took the line from rest.js, which every answer waits for: a first search
+  // took 27 s. Now they wait for rest.js. And a phone that has never fetched the model searches its first time by words alone
+  // (the meaning order arrived too late to be used there anyway); the model starts with its second search, so a visit with one
+  // search never spends 40 MB of mobile data. Safari does not report Data Saver, so LEAN cannot do this on an iPhone.
+  const PHONE = !!(window.matchMedia && matchMedia('(pointer: coarse) and (max-width: 820px)').matches);
+  let searchesShown = 0;
+  const semOK = () => WARM || !PHONE || searchesShown >= 1;
   function loadVec() {
     if (LEAN) return vecP || (vecP = Promise.resolve(null));
     return vecP || (vecP = Promise.all([
@@ -9610,6 +9637,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   async function embedCore(q, quiet) {
     const k = normQ(q);
+    await window.__pvRestP; if (!semOK()) return;
     await Promise.all([loadModel(), loadVec(), loadLex()]); if (!ex || !VEC) return;
     const rw = rewrite(q), wide = rw ? '' : widen(k);
     const out = await ex('Represent this sentence for searching relevant passages: ' + (rw ? rw.text : k + (wide ? ' (' + wide + ')' : '')), { pooling: 'cls', normalize: true });
@@ -9623,6 +9651,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const seq = ++settleSeq, k = normQ(val || '');
     if (k === shownQ && !(k.length >= 3 && !qVec.has(k))) return;
     let late = null;
+    // The lexicon (45 KB) holds the group, use and placard-neighbour lists ("women artists", "album cover", Kahlo's neighbours):
+    // a search drawn before it lands answers on bare words. On a slow line it used to arrive late (18 Dec 2026), so wait for it.
+    if (!LEX && k.length >= 3) { await Promise.race([loadLex(), new Promise(r => setTimeout(r, 4000))]); if (seq !== settleSeq) return; }
     if (k.length >= 3 && !qVec.has(k)) {
       const p = embedQuery(val, true);
       const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
@@ -9633,11 +9664,24 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     if (!window.__pvRestReady) {   // wall first: a search waits for the whole library (3 Dec 2026)
       const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
+      // Early answer (18 Dec 2026): on a weak line rest.js (2 MB) takes ten seconds or more. The wall's own 1,700 works are the
+      // best known, so when they already hold a screenful for this search it shows now, with the thinking line still running;
+      // the rest listener redraws it from the whole library when that lands, unless the visitor has moved on (see there).
+      let early = false;
+      try { early = k.length >= 3 && runFiveStageArchiveSearch(window.SEED_WORKS || [], val).items.length >= 8; } catch (e) {}
+      if (early) {
+        shownQ = k; syncQ(val);
+        window.__pvEarly = { k, y0: scrollY, undo: () => { if (shownQ === k) shownQ = ''; } };
+        await refresh({ fade: true }); searchesShown++;
+        if (seq === settleSeq && !window.__pvRestReady && box) box.classList.add('pv-thinking');   // the fade may have redrawn the bar
+      }
       await window.__pvRestP;
       if (box) box.classList.remove('pv-thinking');
       if (seq !== settleSeq) return;
+      if (early) return;   // the rest listener has already drawn the whole library's answer
     }
     shownQ = k; syncQ(val); await refresh({ fade: true });
+    if (k) searchesShown++;
     // The meaning order arrives later on a first visit (the model is about 40 MB). It replaces the word order only if the
     // visitor has not started down the wall or opened a work; otherwise it waits for their next search.
     if (late) { const y0 = scrollY; late.then(() => { if (seq === settleSeq && normQ(state.query || '') === k && Math.abs(scrollY - y0) < 400 && !document.querySelector('.lightbox.open')) refresh({ fade: true }); }); }
@@ -9658,7 +9702,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   };
   const inp = document.querySelector('.header-search-input');
   if (inp) {
-    inp.addEventListener('focus', () => { loadModel(); loadVec(); loadLex(); }, { once: true });
+    inp.addEventListener('focus', () => { loadLex(); window.__pvRestP.then(() => { if (semOK()) { loadModel(); loadVec(); } }); }, { once: true });
     inp.addEventListener('input', () => { clearTimeout(semTimer); const q = inp.value; semTimer = setTimeout(() => embedQuery(q, true), 250); });   // start the meaning early, quietly
   }
   if (typeof runFiveStageArchiveSearch === 'function') {
@@ -9666,7 +9710,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     runFiveStageArchiveSearch = function (pool, raw) {
       const r = origSearch(pool, raw);
       const v = qVec.get(normQ(raw || ''));
-      if (!v || !VEC) return r;
+      // Words only (18 Dec 2026): without the meaning model (a phone's first search, Data Saver, a slow line) this used to return
+      // the plain word search, so "women artists", "album cover", "blue" or a placard maker answered on bare words (Frida Hansen
+      // for Frida Kahlo). The maker tests, uses, placards, colours, decades and movements below need no model, so they now run
+      // with the meaning score at zero. A search with none of them still takes the plain word search, typo matching and all.
+      const noSem = !v || !VEC || !VIDX;
       // One score: meaning, plus a boost when the words appear whole in the title, maker, mood or subject,
       // and a small one for whole words in the note, text or picture description. Word fragments don't count.
       const toks = normalizeSearchStr(raw).split(' ').filter(t => t && !SEARCH_STOP_WORDS.has(t));
@@ -9704,13 +9752,21 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       else if (/\b(jazz age|roaring twenties)\b/.test(rawLow)) { decSpan = [1918, 1932]; decToks = toks.filter(t => ['jazz', 'age', 'roaring', 'twenties'].includes(t)); }
       else { const t = toks.find(t => DEC_WORDS[t]); if (t) { decSpan = [DEC_WORDS[t], DEC_WORDS[t] + 9]; decToks = [t]; } }
       const onlyDecade = !!decSpan && decToks.length >= toks.length;
-      const floor = window.pvSemFloor || 0.56, band = window.pvSemBand || 0.12;
+      if (noSem && !(rw || plac || cNames.length || decSpan || mvSet.has(rawN) || wideMv.size)) return r;
+      // without the model a placard's neighbour list ("self-portrait with flowers, ex-voto, pain, Posada") is read as phrases: one of
+      // two words or more in a title or maker, or anywhere at a lower score; a single word only as a maker's name ("Posada"),
+      // since loose words like "pain" would find any title or note that says so
+      const nearPh = noSem && rw && rw.near ? rw.text.split(',').map(x => normalizeSearchStr(x)).filter(Boolean) : null;
+      const floor = noSem ? 0.001 : (window.pvSemFloor || 0.56), band = window.pvSemBand || 0.12;
       const scored = [];
       let top = 0;
       for (const w of pool) {
-        const i = VIDX.get(w.id); if (i === undefined) continue;
-        let sem = 0; const o = i * D; for (let d = 0; d < D; d++) sem += VEC[o + d] * v[d]; sem /= 127;
-        if (HUB) sem -= HUB[i];
+        let sem = 0;
+        if (!noSem) {
+          const i = VIDX.get(w.id); if (i === undefined) continue;
+          const o = i * D; for (let d = 0; d < D; d++) sem += VEC[o + d] * v[d]; sem /= 127;
+          if (HUB) sem -= HUB[i];
+        }
         const idx = getWorkSearchIndex(w);
         if (!idx._hi) { idx._hi = new Set(idx.highWords); idx._lo = new Set((idx.mid + ' ' + idx.low).split(' ')); }
         const kwOf = (toks) => {
@@ -9737,7 +9793,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         // and a named branch of it counts too ("romanticism" finds the German Romantics), with the best-known works first (persona test, 11 Dec 2026)
         if (kw < 0.3 && mvSet.has(rawN) && w.movements && w.movements.split(', ').some(x => { const n = normalizeSearchStr(x); return n === rawN || n.endsWith(' ' + rawN); })) { kw = 0.3; sem += 0.12 * ((w.taste ?? w.fame ?? 0) / 100); }
         if (kw < 0.2 && wideMv.size && w.movements && w.movements.split(', ').some(x => wideMv.has(normalizeSearchStr(x)))) kw = 0.2;
-        if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
+        if (nearPh) { if (!kw) { const hi = ' ' + idx.high + ' ', lo = ' ' + idx.mid + ' ' + idx.low + ' '; const mk = ' ' + normalizeSearchStr(w.artist || '') + ' '; if (nearPh.some(ph => ph.includes(' ') ? hi.includes(' ' + ph + ' ') : mk.includes(' ' + ph + ' '))) kw = 0.2; else if (nearPh.some(ph => ph.includes(' ') && lo.includes(' ' + ph + ' '))) kw = 0.06; } }
+        else if (!kw && wideToks.length) { if (wideToks.some(t => has(idx._hi, t))) kw = 0.05; else if (wideToks.some(t => has(idx._lo, t))) kw = 0.03; }
         if (onlyColour && w.itemType !== 'literature') kw = Math.min(kw, 0.06);   // a title that says "Blue" is not a blue picture
         const cb = cBonus(w); if (cb) { sem += cb; kw = Math.max(0, kw); }
         if (decSpan) { const y = w.yearNum; const inD = typeof y === 'number' && y >= decSpan[0] && y <= decSpan[1]; sem += inD ? (onlyDecade ? 0.4 : 0.15) : (onlyDecade ? -0.3 : -0.05); }
@@ -9747,7 +9804,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const cut = Math.max(floor, top - band);
       let keep = scored.filter(x => x[2] >= 0.2 || x[1] >= cut || (x[2] > 0 && x[1] + x[2] >= cut));
       // Enough to choose from: when the band is narrow, go on down the meaning ranking to at least 40, never below the floor.
-      if (keep.length < 40) {
+      if (keep.length < 40 && !noSem) {
         const have = new Set(keep.map(x => x[0].id));
         keep = keep.concat(scored.filter(x => !have.has(x[0].id) && x[1] + x[2] >= floor - 0.03).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2])).slice(0, 40 - keep.length));
       }
