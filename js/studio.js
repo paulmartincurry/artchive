@@ -27,7 +27,7 @@
   let W = null, M = 'colours', pal = [], pic = null, picErr = false, tok = 0;
 
   // ---- shared bits ----
-  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
+  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = window.pvCors ? window.pvCors(src) : src; }); }
   function getPic(w) {
     let big = null; try { big = window.pvBigSrc ? window.pvBigSrc(w, 1) : null; } catch (e) {}
     if (big && !/(\/1920px-|\/2400,\/|\/jpg\/2000\/)/.test(big)) big = null;

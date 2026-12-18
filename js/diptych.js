@@ -182,7 +182,7 @@
   const sheet = el.querySelector('.pv-dx'), pvc = sheet.querySelector('canvas'), msg = sheet.querySelector('.pv-dx-msg'), xnote = sheet.querySelector('.pv-dx-note');
   const canFiles = (f) => { try { return !!(navigator.canShare && navigator.share && navigator.canShare({ files: [f] })); } catch (e) { return false; } };
 
-  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
+  function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = window.pvCors ? window.pvCors(src) : src; }); }
   // a sharper file for the export where the holder serves a bounded larger size; the screen file otherwise
   const picCache = new Map();
   function getPic(w) {
