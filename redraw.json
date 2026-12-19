@@ -2,7 +2,7 @@
 "days":[
 {
 "date":"2026-12-19",
-"checked":951,
+"checked":976,
 "sample":25,
 "blind":false,
 "new":{},
@@ -36,7 +36,7 @@
 ],
 "widened":[],
 "stillKnown":119,
-"gone":30
+"gone":35
 }
 ]
 }
