@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Carte figurative et approximative du mouvement des combustibles minéraux sur les voies d’eau et de fer de l’Empire français pendant l’année 1856’, 1858}}
+{{en|1=Figurative map of mineral fuels movement on the waterways and iron of the French Empire in the year 1856 ', 1858}}
+|date=1858
+|source=1858 Lithograph (Found online and trimmed from The Fifty Maps of Minard, by Sandra Rendgen, 2015)
+|author=Charles Joseph Minard (1781-1870)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Charles Joseph Minard]]
+[[Category:Maps uploaded by User:Mdd]]

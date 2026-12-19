@@ -1,0 +1,79 @@
+Record (https://www.loc.gov/pictures/item/2013650444/), fetched 19 Dec 2026:
+source_created: 2014-01-30T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33886
+title: [The Georgia Negro] Value of farming tools.
+medium_brief: 1 drawing :
+service_medium: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+link: https://www.loc.gov/pictures/item/2013650444/
+other_control_numbers: 18024422
+notes.note: Title from LOT 11931, no. 1; part title from item.
+notes.note: Chart prepared by Du Bois for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+notes.note: Original materials filed in PR 12 under LOT 11931.
+modified: 2016-09-13T03:47:23Z
+summary: Bar graph shows value of farming tools between 1879 and 1898.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Graphs--1890-1900.
+formats.title: Graphs--1890-1900.
+marc: https://www.loc.gov/pictures/item/2013650444/marc/
+mediums.medium: 1 drawing : ink and wash ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+created_published: [ca. 1900]
+id: 2013650444
+raw_collections: anedub
+raw_collections: diof
+raw_collections: pp
+call_number: LOT 11931, no. 24 [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--1870-1900.
+subjects.title: African Americans--Economic & social conditions--1870-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Agricultural%20equipment--1870-1900.
+subjects.title: Agricultural equipment--1870-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1870-1900.
+subjects.title: Demography--1870-1900.
+source_modified: 2016-09-12T10:34:11Z
+reproduction_number: LC-DIG-ppmsca-33886 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886_150px.jpg
+date: [ca. 1900]
+created: 2016-09-13T03:47:22Z
+control_number: 2013650444
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963.
+creators.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963.
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886r.jpg
+resource.largest: https://cdn.loc.gov/master/pnp/ppmsca/33800/33886a.tif
+resource.largest_s: 43723112
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33886
+resource.medium_s: 25686
+resource.small_s: 11572
+resource.large: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886v.jpg
+resource.item: 33886
+resource.larger_s: 21878958
+resource.large_s: 142875
+resource.larger: https://cdn.loc.gov/master/pnp/ppmsca/33800/33886u.tif
+resource.aggregate: ppmsca
+resource.small: https://cdn.loc.gov/service/pnp/ppmsca/33800/33886_150px.jpg
+resource.id: ppmsca.33886
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33886/
+
+From https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes (fetched 19 Dec 2026):
+ (Fisk University, Howard University, Roger Williams University, Tuskegee Institute, Claflin University, Berea College, North Carolina A&T), an African-American bibliography by the Library of Congress containing 1,400 titles, and two social studies directed by W. E. B. Du Bois: "The Georgia Negro" (comprising 32 handmade graphs and charts), and a set of about 30 statistical graphics on the African-American population made by Du Bois's students at Atlanta University. Most memorably, the exhibit displayed some five hundred photographs of African-American men and women, homes, churches, businesses and landscapes including photographs f
+
+Evidence strings:
+Bar graph shows value of farming tools between 1879 and 1898.
+comprising 32 handmade graphs and charts

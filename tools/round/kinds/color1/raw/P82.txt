@@ -1,0 +1,134 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03944
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21420
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11420
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01420
+title: Evangel e ni a ni T S areven Monakhini Varsanof i. [Troit s k   monastyr , Aleksandrov]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680921/
+other_control_numbers: 20771124
+other_control_numbers: prk2000002188
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, between Yaroslavl, Vladimir, and Kostroma, Russian Empire, LOT 10341, no. 712.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:19:02Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680921/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: Gospel belonging to the nun Varsanofiia, the tsarevnas' governess. [Trinity Monastery, Aleksandrov]
+id: 2018680921
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6712 [P&P] LOT 10341,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Religious%20books.
+subjects.title: Religious books.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Aleksandrov.
+subjects.title: Russia (Federation)--Aleksandrov.
+source_modified: 2020-09-21T21:11:49Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03944 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21420 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11420 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01420 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944_150px.jpg
+date: 1911.
+created: 2020-10-06T08:18:55Z
+control_number: 2018680921
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Aleksandrov
+place.title: Russia (Federation)--Aleksandrov
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03944
+resource.medium_s: 112513
+resource.small_s: 11321
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944v.jpg
+resource.item: 03944
+resource.larger_s: 28285896
+resource.large_s: 266051
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03944u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03944_150px.jpg
+resource.id: ppmsc.03944
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03944/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21420r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21420
+resource.medium_s: 152804
+resource.small_s: 76733
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21420v.jpg
+resource.item: 21420
+resource.larger_s: 41960022
+resource.large_s: 748760
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21400/21420u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21420_150px.jpg
+resource.id: prokc.21420
+resource.link: https://www.loc.gov/pictures/resource/prokc.21420/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11420r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11420
+resource.medium_s: 70470
+resource.small_s: 5826
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11420v.jpg
+resource.item: 11420
+resource.larger_s: 11742390
+resource.large_s: 366737
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11400/11420u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11420_150px.jpg
+resource.id: prok.11420
+resource.link: https://www.loc.gov/pictures/resource/prok.11420/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01420r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01420a.tif
+resource.largest_s: 72834500
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01420
+resource.medium_s: 37755
+resource.small_s: 3187
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01420v.jpg
+resource.item: 01420
+resource.larger_s: 36451478
+resource.large_s: 186332
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01420u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01420_150px.jpg
+resource.id: prok.01420
+resource.link: https://www.loc.gov/pictures/resource/prok.01420/

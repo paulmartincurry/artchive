@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome: "France , Boulogne , Mr Rabindranath Tagore"}}
+|date=1920-08-10
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-rabindranth-tagore/617a7a44cf8b8968b33830f8?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=2583&pgn=171
+|author={{Creator:Auguste Léon}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-80}}
+
+[[Category:Rabindranath Tagore in 1920]]
+[[Category:Rabindranath Tagore with long beard]]
+[[Category:1920 portrait photographs of men]]
+[[Category:Autochromes by Auguste Léon]]

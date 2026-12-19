@@ -1,0 +1,57 @@
+{{Short description|Type of punishment restraint used in Asia}}
+{{More footnotes needed|date=July 2021}}
+{{Infobox Chinese
+|pic=THE CANGUE.jpg|picsize=250px|piccap=A man in a cangue in Shanghai, photographed by [[John Thomson (photographer)|John Thomson]] {{circa|lk=no|1870}}. The label reads "上海縣正堂，封," meaning "Sealed by the Shanghai County Magistrate." The offender had to rely on passersby for food.
+|altname=Classical Chinese
+|c2={{linktext|枷}}
+|p2=jiā
+|mi2={{IPAc-cmn|j|ia|1}}
+|j2=gaa<sup>1</sup>
+|y2=gāa
+|altname3=Modern Chinese
+|c3={{linktext|木枷}}
+|p3=mùjīa
+|l3=wooden cangue
+|altname4=
+|c4={{linktext|枷鎖}}
+|p4=jiāsuǒ
+|l4=cangue lock
+|vie=gông cùm
+}}
+[[File:Salle des Martyrs MEP.jpg|thumb|upright|''Salle des Martyrs'' at the [[Paris Foreign Missions Society]]. The ladder-like apparatus in the middle is the cangue that was worn by [[Pierre Borie]] in captivity.]]
+
+A '''cangue''' ({{IPAc-en|k|æ|ŋ}} {{respell|KANG}}), in Chinese referred to as a '''jia''' or '''tcha''' ({{zh|t=枷}}), is a device that was used for [[public humiliation]] and [[corporal punishment]] in [[East Asia]]<ref name="Jamyang Norbu">[[Jamyang Norbu]], [http://www.phayul.com/news/article.aspx?id=24749 From Darkness to Dawn] {{Webarchive|url=https://web.archive.org/web/20110609184732/http://www.phayul.com/news/article.aspx?id=24749 |date=2011-06-09 }}, site ''[[Phayul.com]]'', May 19, 2009.</ref> and some other parts of [[Southeast Asia]] until the early years of the twentieth century. It was also occasionally used for or during torture. Because it restricted a person's movements, it was common for people wearing cangues to starve to death as they were unable to feed themselves.<ref>{{cite EB1911|wstitle=Cangue|volume=5|page=182}}</ref>
+
+The word "cangue" is [[French language|French]], from the [[Portuguese language|Portuguese]] "canga," which means [[yoke]], the carrying tool has also been used to the same effect, with the hands tied to each arm of the yoke. Frequently translated as '''[[pillory]]''', it was similar to that European punishment except that the movement of the prisoner's hands was not as rigorously restricted and that the board of the cangue was not fixed to a base and had to be carried around by the prisoner.<ref name="Jamyang Norbu" />
+
+At times, the cangue was used as a general means of restraining prisoners along with manacles and leg chains; this was true particularly of those with grave sentences or low social standing.<ref>{{Cite book |title=The T'ang Code, Volume II: Specific Articles |publisher=Princeton University Press |year=1997 |isbn=0-691-02579-7 |pages=404 |language=en |translator-last=Johnson |translator-first=Wallace}}</ref>
+
+==Forms==
+Although there are many different forms, a typical cangue would consist of a large, heavy flat board with a hole in the center large enough for a person's neck.  The board consisted of two pieces.  These pieces were closed around a prisoner's neck, and then fastened shut along the edges by locks or hinges.  The opening in the center was large enough for the prisoner to breathe and eat, but not large enough for a head to slip through.  The prisoner was confined in the cangue for a period of time as a punishment. The size and especially weight were varied as a measure of severity of the punishment. The {{ill|Great Ming Legal Code|zh|大明律}} (大明律) published in 1397 specified that a cangue should be made from [[seasoned wood]] and weigh 25, 20 or 15 [[Catty|jīn]] (roughly 20–33&nbsp;lb or 9–15&nbsp;kg) depending on the nature of the crime involved. Often the cangue was large enough that the prisoner required assistance to eat or drink, as his hands could not reach his own mouth, or even lie down.
+
+By the 17th century, the typical cangue had become lighter and was used primarily for public humiliation.  Even so, it was intended to be worn continuously for periods as long as several months in severe cases, and a heavy cangue weighing as much as 160lbs (roughly 73&nbsp;kg) could be used.<ref>{{Cite book |last=Huang |first=Liuhong |url=http://archive.org/details/completebookconc0000huan |title=A complete book concerning happiness and benevolence : a manual for local magistrates in seventeenth-century China |date=1984 |publisher=Tucson, Ariz. : University of Arizona Press |others=Internet Archive |isbn=978-0-8165-0820-4 |pages=274}}</ref>
+
+===Cage===
+The cangue would be placed on top of a cage, such that the prisoner's feet could not quite touch the ground. Supports would be placed under the feet initially, so that they would stand without pressure on the neck. Gradually, the supports would be removed, forcing the cangue to slowly strangle him.
+
+===Ritual===
+Historically cangues were used in rituals of [[penance]] in [[Chinese folk religion]]. These cangues either resembled the traditional wooden ones or were made out of three swords tied together or paper. Similar to its use as a torture and public humiliation device the penitent writes their sins on the board and parades themselves through the city until coming to the temple (generally a temple to the [[City God (China)|City God]]) and having their sins absolved. Often the cangue was then burned, especially if made of paper. The selling of ritual cangues was a major source of income for Chinese temples and continues to be one in [[Taiwan]]. The selling of fake ritual cangue by commoners was criminalized during the Qing dynasty.<ref>{{cite web |last1=Cheung |first1=Han |title=Taiwan in Time: O City God, I have sinned |url=https://www.taipeitimes.com/News/feat/archives/2020/08/16/2003741751 |website=Taipei Times |access-date=3 June 2021 |date=16 August 2020}}</ref>
+
+<gallery widths="200" heights="200">
+File:Punishment of the canque, 1870 LCCN2011660126.jpg|Man with head in cangue, [[Shanghai]] {{Circa|1870–72}}
+File:Execution of Boxers after uprising 1900 China.png|Execution after the [[Boxer Rebellion]], China, 1900
+File:Otium Sine Dignitate, Korea.jpg|Cangue worn by prisoners in 19th century Korea
+File:Ourga-MongolieUncondamne(probablementunsoldat)alapeinedelacangueoucarcan A3972S.jpg|A convict (probably a soldier) serving the cangue in Ulan Baator, Mongolia, 1913. Photo by Stephane Passet for the [[Archives of the Planet]].
+</gallery>
+
+==References==
+{{Reflist|30em}}
+
+== External links ==
+* {{Commons category-inline|Cangue}}
+
+[[Category:Asian instruments of torture]]
+[[Category:Physical restraint]]
+[[Category:Practices in Chinese folk religion]]
+[[Category:Corporal punishments]]
+[[Category:Humiliation]]

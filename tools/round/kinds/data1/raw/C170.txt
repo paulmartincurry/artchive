@@ -1,0 +1,30 @@
+== {{int:filedesc}} ==
+{{Book
+|author = 
+:Thomas, Joseph, publisher
+:Fenner, Rest.
+|illustrator = 
+|title = A comparative view of the heights of the principal mountains and lengths of the principal rivers of the World. Fenner Sc., Paternoster Row. (London, Joseph Thomas, 1835)
+|volume = 
+|publisher = Joseph Thomas, London
+|source = 
+:{{Internet Archive link|dr_a-comparative-view-of-the-heights-of-the-principal-mountains-and-lengths-of-3362071}}
+:https://archive.org/download/dr_a-comparative-view-of-the-heights-of-the-principal-mountains-and-lengths-of-3362071/3362071.jpg
+|accession number = dr_a-comparative-view-of-the-heights-of-the-principal-mountains-and-lengths-of-3362071
+|series title = 
+|language = 
+|description = <p>Zoomable full resolution image available at [https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~29882~1140617 davidrumsey.com].</p><p>This image [//www.davidrumsey.com/luna/servlet/view/search?q=list_no=%223362.071%22 3362.071] is a part of image group [https://www.davidrumsey.com/luna/servlet/view/search?q=pub_list_no=%223362.000%22 3362.000].</p><p>Engraved map and illustration. Hand colored.</p><p>Tooley Aust/Ant. p 156; Baskes Collection, Newberry Library.</p>
+<br>Subjects: Mountains; Rivers; Data Visualization
+|permission = Images may be downloaded and used following Creative Commons CC BY-NC-SA 3.0 license. Image credit should be given to "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries."  Please contact the David Rumsey Map Collection for commercial use. [https://www.davidrumsey.com/about/copyright-and-permissions https://www.davidrumsey.com/about/copyright-and-permissions]
+|publication date = 1835
+|notes = 
+|department = IA Collections: david-rumsey-map-collection
+|noimage = 1
+}}
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+{{DEFAULTSORT:a-comparative-view-of-the-heights-of-the-principal-mountains-and-lengths-of-3362071}}
+[[Category:David Rumsey Historical Map Collection]]
+[[Category:Books uploaded by Fæ]]
+[[Category:Images dezoomed by Fæ]]

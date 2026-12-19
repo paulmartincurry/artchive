@@ -1,0 +1,17 @@
+{{BadJPEG}}
+{{Information
+|Description={{en|1=Drawing from A. Mozhaisky's Patent, 1881 (died 1890)}}
+|Source='Aviantion in Russia', Moscow: Machinostroyeniye, 1983
+|Author=Alexandr Mozhaisy
+|Date=1880-06-04
+|Permission=
+|other_versions=
+}}
+
+{{PD-old}}
+
+[[Category:Line drawings of aircraft]]
+[[Category:Aviation patent drawings]]
+[[Category:Mozhaysky airplane]]
+[[Category:3-view 3-axis orthographic projections of monoplanes]]
+[[Category:Media needing categorization by orientation (3 aircraft)]]

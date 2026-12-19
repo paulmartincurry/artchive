@@ -1,0 +1,107 @@
+Record (https://www.loc.gov/pictures/item/2018680766/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03986
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21243
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11243
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01243
+title: Freska na kolonki e  v t s erkvi Ioanna Zlatousta. I A roslavl
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680766/
+other_control_numbers: 20770960
+other_control_numbers: prk2000002032
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, between Yaroslavl, Vladimir, and Kostroma, Russian Empire, LOT 10341, no. 550.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:28:48Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680766/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: Fresco on a column in the Church of Saint John Chrysostom. Yaroslavl
+id: 2018680766
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6450 [P&P] LOT 10341,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Murals.
+subjects.title: Murals.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Metalwork.
+subjects.title: Metalwork.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Churches.
+subjects.title: Churches.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Icons.
+subjects.title: Icons.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Interiors.
+subjects.title: Interiors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--I%20A%20roslavl%20%20%28I%20A%20roslavskai%20a%20%20oblast%20%29
+subjects.title: Russia (Federation)--I A roslavl  (I A roslavskai a  oblast )
+source_modified: 2020-09-21T21:21:34Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03986 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21243 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11243 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01243 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986_150px.jpg
+date: 1911.
+created: 2020-10-06T07:28:41Z
+control_number: 2018680766
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--I%20A%20roslavl%20%20%28I%20A%20roslavskai%20a%20%20oblast%20%29
+place.title: Russia (Federation)--I A roslavl  (I A roslavskai a  oblast )
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03986
+resource.medium_s: 169071
+resource.small_s: 17408
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986v.jpg
+resource.item: 03986
+resource.larger_s: 24775198
+resource.large_s: 341799
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03986u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03986_150px.jpg
+resource.id: ppmsc.03986
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03986/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21200/21243r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://
+
+From https://en.wikipedia.org/wiki/Sergey_Prokudin-Gorsky (fetched 19 Dec 2026):
+aphic society, the photography section of the IRTS, presenting papers and lecturing on the science of photography. thumb|upright|left|Prokudin-Gorsky in 1906 In 1901, Prokudin-Gorsky established a photographic studio and laboratory in Saint Petersburg. The following year, he travelled to Berlin and spent 6 weeks studying colour sensitization and three-colour photography with photochemistry professor Adolf Miethe, the most advanced practitioner in Germany at that time. Throughout the years, Prokudin-Gorsky's photographic work, publications and slide shows to other scientists and photographers in Russia, Germany and France earned him praise, and in 1906 he was elected the president of the IRTS photography se
+
+Evidence strings:
+Fresco on a column in the Church of Saint John Chrysostom. Yaroslavl
+spent 6 weeks studying colour sensitization and three-colour photography with photochemistry professor Adolf Miethe

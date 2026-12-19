@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_a_Flying_Machine_-_NARA_-_594412.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for a Flying Machine
+ | Scope and content       = This is the printed patent drawing for a flying machine invented by W. F. Quimby.
+ | General notes           = 
+ | NAID                    = 594412
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1837}} &ndash; {{date|1911}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 08810<br/>Other Identifier: 95,513<br/>Search Identifier: siLearning Center<br/>Search Identifier: siNational History Standard Era 6
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Aviation patent drawings]]
+
+Evidence strings:
+Patent Drawing for a Flying Machine

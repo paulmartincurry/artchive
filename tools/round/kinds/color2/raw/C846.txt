@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Photograph
+|description={{en|1=Olive Edis. Portrait of John Galsworthy (1929). Whole-plate autochrome. London, National Portrait Gallery (inv. NPG x7178). Bequeathed by Olive Edis, 1956.}}
+{{fi|1=Olive Edis. John Galsworthyn muotokuva (1929). Kokolevyn autokromaattimaalaus. Lontoo, National Portrait Gallery (inv. NPG x7178). Olive Edisin testamenttilahjoitus, 1956.}}
+|date=1929-10-03
+|source={{sourceNPGLondon|x7178}}
+|photographer={{creator:Olive Edis}}
+|notes={{LangSwitch|en=Though originally dated 1922 by [https://www.npg.org.uk/collections/search/portrait/mw14464/John-Galsworthy London's National Portrait Gallery], it's more likely to be taken in October 1929, together with [https://www.npg.org.uk/collections/search/portrait/mw161690/John-Galsworthy inv. NPG x15167] and [https://www.npg.org.uk/collections/search/portrait/mw162137/John-Galsworthy inv. NPG x16355], as in both Galsworthy wears the same suit as the autochrome. A printed version of NPG x16355, published in 1930 is at the archives of Touring Club Italiano ([[:File:Photo Portrait of the British writer John Galsworthy correcting a manuscript 1930 - Touring Club Italiano 11 5336.jpg]]).|fi=Vaikka se on alun perin päivätty vuodelle 1922 [https://www.npg.org.uk/collections/search/portrait/mw14464/John-Galsworthy Lontoon National Portrait Gallery]n toimesta, on todennäköisempää, että se on otettu lokakuussa 1929 yhdessä viitenumeroiden [https://www.npg.org.uk/collections/search/portrait/mw161690/John-Galsworthy NPG x15167] ja [https://www.npg.org.uk/collections/search/portrait/mw162137/John-Galsworthy NPG x16355] kanssa, koska molemmissa Galsworthy käyttää samaa pukua kuin autokromi. Painettu versio kuvasta NPG x16355, joka julkaistiin vuonna 1930, on Touring Club Italianon arkistoissa ([[:File:Photo Portrait of the British writer John Galsworthy correcting a manuscript 1930 - Touring Club Italiano 11 5336.jpg]]).}}
+|other versions=<gallery>
+Portrait of John Galsworthy, autochrome, 1929 (by Olive Edis) – National Portrait Gallery, London.jpg
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|deathyear=1955}}
+
+[[Category:Autochromes by Olive Edis]]
+[[Category:John Galsworthy]]
+[[Category:20th-century portrait photographs in the National Portrait Gallery, London]]

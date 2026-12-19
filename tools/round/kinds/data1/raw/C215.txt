@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Pie chart from Playfair's "Statistical Breviary"
+|Source=Scanned from the book "The Commercial and Political Atlas and Statistical Breviary", Cambridge University Press 2005. {{ISBN|0-521-85554-3}}.
+|Date=1801
+|Author=William Playfair (1759–1823)
+|Permission=Public domain (author died in 1823)
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:18th-century diagrams]]
+[[Category:William Playfair]]
+[[Category:English-language pie charts]]

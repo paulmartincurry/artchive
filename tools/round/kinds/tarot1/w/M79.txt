@@ -1,0 +1,56 @@
+Record (https://www.metmuseum.org/art/collection/search/55109), fetched 19 Dec 2026:
+objectID: 55109
+isHighlight: False
+accessionNumber: JP2193
+accessionYear: 1929
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/as/original/DP138414.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/as/web-large/DP138414.jpg
+constituents.constituentID: 12689
+constituents.role: Artist
+constituents.name: Ryūryūkyo Shinsai
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500334455
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q11534045
+department: Asian Art
+objectName: Woodblock print
+title: Box with Cards for the Poem Card Game
+culture: Japan
+period: Edo period (1615–1868)
+artistRole: Artist
+artistDisplayName: Ryūryūkyo Shinsai
+artistDisplayBio: Japanese, active ca. 1799–1823
+artistAlphaSort: Ryūryūkyo Shinsai
+artistNationality: Japanese
+artistBeginDate: 1799
+artistEndDate: 1823
+artistWikidata_URL: https://www.wikidata.org/wiki/Q11534045
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500334455
+objectBeginDate: 1750
+objectEndDate: 1835
+medium: Woodblock print (surimono); ink and color on paper
+dimensions: 5 3/4 x 7 1/2 in. (14.6 x 19.1 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 14.6
+measurements.elementMeasurements.Width: 19.1
+creditLine: H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/55109
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Uta-garuta (fetched 19 Dec 2026):
+ = | players = | ages = | num_cards = 100 | deck = 2 | play = | card_rank = | origin = | related = | playing_time = | random_chance = | odds = | skills = | website = | footnotes = }} {{Nihongo|Uta-garuta|歌ガルタ||lit. "Poetry Karuta"}} is a type of a deck of karuta, Japanese traditional playing cards. A set of uta-garuta contains two sets of 100 cards, with a waka poem written on each. Uta-garuta is also the name of the game in which the deck is used. The standard collection of poems used is the Hyakunin Isshu, chosen by poet Fujiwara no Teika in the Kamakura period, which is often also used as the name of the game. Since early 20th century the game is played mostly on Japanese N
+
+From https://en.wikipedia.org/wiki/Uta-garuta (fetched 19 Dec 2026):
+ards, with a waka poem written on each. Uta-garuta is also the name of the game in which the deck is used. The standard collection of poems used is the Hyakunin Isshu, chosen by poet Fujiwara no Teika in the Kamakura period, which is often also used as the name of the game. Since early 20th century the game is played mostly on Japanese New Year holidays. ==How to play== ===Basic rules=== Source: The game uses two types of cards. * Yomifuda (lit. "Reading Cards"): One hundred cards with a figure of a person, their name, and a complete poem by them on each. * Torifuda (lit. "Grabbing Cards"): One hundred cards with only the finishing phrases of the 
+
+Evidence strings:
+A set of uta-garuta contains two sets of 100 cards, with a waka poem written on each.
+the game is played mostly on Japanese New Year holidays

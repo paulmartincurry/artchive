@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Emma Willard's Picture of Nations published 1835}}
+|date=1835
+|source=https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~29401~1130446#
+|author=Emma Hart Willard (February 23, 1787 – April 15, 1870)
+
+First published in the USA in 1846
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Chronographer]]
+[[Category:History timelines]]
+[[Category:Works by Emma Willard]]

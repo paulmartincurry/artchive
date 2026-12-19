@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=1857 patent drawing of Félix du Temple's steam-powered flying machine, the "Canot planeur".}}
+|date=1857
+|source=European Patent Office
+|author=Félix du Temple
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-auto-expired |deathyear=1890}}
+
+[[Category:Aviation patent drawings]]
+[[Category:Du Temple Monoplane]]
+[[Category:4-view orthographic projections of monoplanes]]
+[[Category:4-view 3-axis orthographic projections of aircraft]]

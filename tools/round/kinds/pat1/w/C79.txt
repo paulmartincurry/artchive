@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:J._E._Praul's_Merry-Go-Round_or_Carousel_-_NARA_-_109181733.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = J. E. Praul's Merry-Go-Round or Carousel
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 109181733
+ | Local identifier        = 791046
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1905-05-30
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Images from the National Archives and Records Administration to be categorised]]
+
+Evidence strings:
+Date = 1905-05-30

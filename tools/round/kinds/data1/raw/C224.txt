@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Carte d'après les publications de M. Alfred Maury.
+|Source={{gallica|btv1b530935500}}
+|Date=1867
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]

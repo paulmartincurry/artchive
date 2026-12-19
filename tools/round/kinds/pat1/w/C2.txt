@@ -1,0 +1,37 @@
+Record (https://commons.wikimedia.org/wiki/File:Artificial_Christmas_Tree_-_NARA_-_55302504.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Artificial Christmas Tree
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 55302504
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1911-07-06
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+[[Category:Artificial Christmas trees]]
+
+From https://en.wikipedia.org/wiki/Artificial_Christmas_tree (fetched 19 Dec 2026):
+e of polyvinyl chloride (PVC) but many other types of trees have been and are available, including aluminum Christmas trees and fiber-optic illuminated Christmas trees. ==History== The first artificial Christmas trees were developed in Germany during the 19th century, though earlier examples exist. These "trees" were made using goose feathers that were dyed green. The German feather trees were one response by Germans to continued deforestation in Germany. Developed in the 1880s, the feather trees became increasingly popular during the early part of the 20th century. The German feather trees eventually made their way to the United States where they became rat
+
+Evidence strings:
+Date = 1911-07-06
+These "trees" were made using goose feathers that were dyed green.

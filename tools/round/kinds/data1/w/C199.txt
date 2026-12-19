@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:1786_Playfair_-_19_Chart_Annual_Revenues_of_England_and_France_(from_3e_edition,_1801).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Chart Annual Revenues of England and France (from 3e edition, 1801)}}
+|date=1786
+|source=The Commercial and Political Atlas, 1786 (3th ed. edition 1801)
+|author=William Playfair
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+
+
+[[Category:The Commercial and Political Atlas, 1786]]
+[[Category:Charts uploaded by User:Mdd]]
+
+From https://en.wikipedia.org/wiki/William_Playfair (fetched 19 Dec 2026):
+m Henry Playfair (nephew) }} William Playfair (22 September 1759 – 11 February 1823) was a Scottish engineer and political economist. The founder of graphical methods of statistics, Playfair invented several types of diagrams: in 1786 he introduced the line, area and bar chart of economic data, and in 1801 he published what were likely the first pie chart and circle graph, used to show part-whole relations. Playfair has been reported to have been a secret agent for the British Government, although this has sometimes been a subject of controversy. ==Biography== William Playfair was born in 1759 in Scotland. He was the fourth son, named after his grandfather, of the R
+
+Evidence strings:
+Chart Annual Revenues of England and France (from 3e edition, 1801)
+in 1801 he published what were likely the first pie chart and circle graph

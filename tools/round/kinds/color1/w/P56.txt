@@ -1,0 +1,102 @@
+Record (https://www.loc.gov/pictures/item/2018680128/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04440
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21736
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11736
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01736
+title: Chast  minareta i kupola Shir-Dor s Tilli a -Kari. Samarkand
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680128/
+other_control_numbers: 20770300
+other_control_numbers: prk2000001392
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Portion of the Shir-Dar Madrasa.  The tiled columns, walls, and domes of the Shir-Dar ("Lions' House") madrasa in Samarkand show the elaborate abstract designs and use of calligraphy typical in much of Islamic and Central Asian architecture. This madrasa, constructed 1619-1636 and in essence a Muslim theological academy and school, is part of the complex of mosques and madrasas found in Registan, the most sacred precinct of old Samarkand.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 30.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:01:48Z
+summary: View of Shir-Dar madrasah.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680128/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Portion of Shir-Dar minaret and its dome from Tillia-Kari. Samarkand
+id: 2018680128
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+raw_collections: wdl
+raw_collections: wdl1
+call_number: LC-P87- 8006A [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Madrasahs.
+subjects.title: Madrasahs.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Architectural%20elements.
+subjects.title: Architectural elements.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Mosaics.
+subjects.title: Mosaics.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Minarets.
+subjects.title: Minarets.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Samarqand.
+subjects.title: Uzbekistan--Samarqand.
+source_modified: 2020-09-21T21:05:46Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04440 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21736 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11736 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01736 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:01:41Z
+control_number: 2018680128
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Samarqand
+place.title: Uzbekistan--Samarqand
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04440
+resource.medium_s: 149255
+resource.small_s: 11920
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440v.jpg
+resource.item: 04440
+resource.larger_s: 27065190
+resource.large_s: 361407
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04440u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04440_150px.jpg
+resource.id: ppmsc.04440
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04440/
+resourc
+
+Evidence strings:
+This madrasa, constructed 1619-1636

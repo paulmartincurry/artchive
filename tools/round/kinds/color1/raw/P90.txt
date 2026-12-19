@@ -1,0 +1,154 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04658
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20810
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10810
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00810
+resource_links: https://hdl.loc.gov/loc.pnp/cph.3c23999
+title: Uspensk   sobor v Dalmatskom monastyri e
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681035/
+other_control_numbers: 20771245
+other_control_numbers: prk2000002304
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains and Western Siberia, survey of waterways, Russian Empire, LOT 10342, no. 566.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:57:33Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681035/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1912.
+title_translation: Assumption Cathedral in the Dalmatov Monastery
+id: 2018681035
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4561 [P&P] LOT 10342,
+sort_date: 1912
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Cathedrals.
+subjects.title: Cathedrals.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Monasteries.
+subjects.title: Monasteries.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Siberia%2C%20Western.
+subjects.title: Russia (Federation)--Siberia, Western.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Dalmatovo%20%28Kurganskai%20a%20%20oblast%20%29
+subjects.title: Russia (Federation)--Dalmatovo (Kurganskai a  oblast )
+source_modified: 2020-09-21T21:41:45Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04658 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20810 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10810 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00810 (digital file from glass neg.)
+LC-USZ62-123999 (b&w film copy neg. of photographic print)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658_150px.jpg
+date: 1912.
+created: 2020-10-06T06:57:24Z
+control_number: 2018681035
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Siberia%2C%20Western
+place.title: Russia (Federation)--Siberia, Western
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Dalmatovo%20%28Kurganskai%20a%20%20oblast%20%29
+place.title: Russia (Federation)--Dalmatovo (Kurganskai a  oblast )
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1912.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04658
+resource.medium_s: 106485
+resource.small_s: 12570
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658v.jpg
+resource.item: 04658
+resource.larger_s: 29553876
+resource.large_s: 250694
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04600/04658u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04658_150px.jpg
+resource.id: ppmsc.04658
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04658/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20800/20810r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20810
+resource.medium_s: 151622
+resource.small_s: 77059
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20800/20810v.jpg
+resource.item: 20810
+resource.larger_s: 42996726
+resource.large_s: 746540
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20800/20810u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20800/20810_150px.jpg
+resource.id: prokc.20810
+resource.link: https://www.loc.gov/pictures/resource/prokc.20810/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10800/10810r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10810
+resource.medium_s: 80867
+resource.small_s: 6683
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10800/10810v.jpg
+resource.item: 10810
+resource.larger_s: 12207502
+resource.large_s: 417008
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10800/10810u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10800/10810_150px.jpg
+resource.id: prok.10810
+resource.link: https://www.loc.gov/pictures/resource/prok.10810/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00800/00810r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00800/00810a.tif
+resource.largest_s: 74681770
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00810
+resource.medium_s: 40591
+resource.small_s: 3730
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00800/00810v.jpg
+resource.item: 00810
+resource.larger_s: 37375476
+resource.large_s: 192378
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00800/00810u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00800/00810_150px.jpg
+resource.id: prok.00810
+resource.link: https://www.loc.gov/pictures/resource/prok.00810/
+resource.note: b&w film copy neg. of photographic print
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23900/3c23999r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/cph.3c23999
+resource.medium_s: 41558
+resource.small_s: 5327
+resource.large: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23900/3c23999v.jpg
+resource.item: 3c23999
+resource.larger_s: 13375372
+resource.large_s: 119078
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/cph/3c20000/3c23000/3c23900/3c23999u.tif
+resource.aggregate: cph
+resource.small: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c23000/3c23900/3c23999_150px.jpg
+resource.id: cph.3c23999
+resource.link: https://www.loc.gov/pictures/resource/cph.3c23999/

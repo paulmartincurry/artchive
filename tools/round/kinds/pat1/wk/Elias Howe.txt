@@ -1,0 +1,96 @@
+{{Short description|American inventor (1819–1867)}}
+{{About|the inventor of the sewing machine|the music publisher and his company|Elias Howe Company}}
+{{Use mdy dates|date=July 2020}}
+{{Infobox engineer
+|image                = Elias Howe portrait.jpg
+|image_width          =
+|caption              =
+|name                 = Elias Howe
+|birth_name           = Elias Howe Jr.
+|birth_date           = {{Birth date|1819|7|9}}
+|birth_place          = [[Spencer, Massachusetts|Spencer]], [[Massachusetts]]
+|death_date           = {{death date and age|1867|10|3|1819|7|9}}
+|death_place          = [[Brooklyn, New York]]
+|education            = apprenticed as mechanic and machinist
+|spouse               = Elizabeth Jennings Ames (m. 1841; d. 1850)<br />Rose Halladay (d. 1890)
+|parents              = Elias Howe and Polly (Bemis) Howe
+|children             = Jane Robinson Howe,<br />Simon Ames Howe,<br />Julia Maria Howe
+|discipline           = Mechanical Engineering
+|institutions         =
+|practice_name        = 
+|significant_projects = [[Sewing machine]]
+|significant_design   =
+|significant_advance  = [[Lockstitch|Lockstitch loop method]]
+|significant_awards   = Gold Medal, Paris Exposition of 1867,<br />[[Légion d'honneur]] (France)
+}}
+
+'''Elias Howe Jr.''' ({{IPAc-en|h|aʊ}}; July 9, 1819{{spnd}}October 3, 1867) was an American [[inventor]] best known for his creation of the modern [[lockstitch]] [[sewing machine]].
+
+==Early life==
+Elias Howe Jr. was born on July 9, 1819, to Dr. Elias Howe Sr (1792–1867) and Polly (Bemis) Howe (1791–1871) in [[Spencer, Massachusetts|Spencer]], [[Massachusetts]]. Howe spent his childhood and early adult years in Massachusetts, where he apprenticed in a textile factory in [[Lowell, Massachusetts|Lowell]] beginning in 1835. After mill closings due to the [[Panic of 1837]], he moved to [[Cambridge, Massachusetts]], to work as a mechanic with [[carding]] machinery, apprenticing along with his cousin [[Nathaniel P. Banks]]. In the beginning of 1838, he apprenticed in the shop of Ari Davis, a master mechanic in Cambridge who specialized in the manufacture and repair of chronometers and other precision instruments.<ref name=nihf>{{Cite web |url=https://www.invent.org/inductees/elias-howe|title=Elias Howe | publisher=National Inventors Hall of Fame |access-date=July 7, 2020}}</ref> It was in the employ of Davis that Howe seized upon the idea of the sewing machine.
+
+He married Elizabeth Jennings Ames, daughter of Simon Ames and Jane B. Ames, on March 3, 1841, in Cambridge.<ref name=ERA>Edmund Rice (1638) Association, 2009. Descendants of Edmund Rice: The First Nine Generations. (CD-ROM)</ref> They had three children: Jane Robinson Howe (1842–1912), Simon Ames Howe (1844–1883), and Julia Maria Howe (1846–1869). He then married Rose Halladay.
+
+
+==Invention of sewing machine and career==
+[[File:US4750A Sewing Machine.png|thumb|Howe's sewing machine]]
+Howe was not the first to conceive of the idea of a sewing machine. Many other people had formulated the idea of such a machine before him, one as early as 1790, and some had even patented their designs and produced working machines, in one case at least 80 of them.<ref>{{cite web | url=http://www.ismacs.net/sewing_machine_history.html | title= A Brief History of the Sewing Machine | publisher= ISMACS International | access-date = May 22, 2010}}</ref> However, Howe originated significant refinements to the design concepts of his predecessors, and on September 10, 1846, he was awarded the first United States [[patent]] ({{Ws2|United States patent 4750|U.S. patent 4750}}) for a sewing machine using a [[lockstitch]] design. His machine contained the three essential features common to most modern machines: a needle with the eye at the point, a shuttle operating beneath the cloth to form the lock stitch, and an automatic feed.
+
+Despite securing his patent, Howe had considerable difficulty finding investors in the United States to finance production of his invention, so his elder brother Amasa Bemis Howe traveled to England in October 1846 to seek financing. Amasa was able to sell his first machine for £250 to William Thomas of [[Cheapside]], [[London]], who owned a factory for the manufacture of corsets, umbrellas and valises. Elias and his family joined Amasa in London in 1848, but after business disputes with Thomas and failing health of his wife, Howe returned nearly penniless to the United States. His wife Elizabeth, who preceded Elias back to the United States, died in Cambridge, Massachusetts shortly after his return in 1849.<ref>{{cite news | url= https://www.nytimes.com/1867/10/05/archives/obituary-elias-howe-jr.html | title= Elias Howe Obituary | publisher= New York Times, October 5, 1867 | access-date= November 8, 2009 | date=October 5, 1867}}</ref>
+
+Despite his efforts to sell his machine, other entrepreneurs began manufacturing sewing machines. Howe was forced to defend his patent in a court case that lasted from 1849 to 1854 because he found that [[Isaac Singer]] with cooperation from [[Walter Hunt (inventor)|Walter Hunt]] had perfected a facsimile of his machine and was selling it with the same lockstitch that Howe had invented and patented. He won the dispute and earned considerable [[royalties]] from Singer and others for sales of his invention.<ref>{{cite news | url= https://www.sil.si.edu/DigitalCollections/hst/cooper/pdf/SIL10-08999-0055.pdf| title= The Sewing Machine }}</ref>
+
+Howe contributed much of the money he earned to providing equipment for the [[17th Connecticut Infantry Regiment|17th Connecticut Volunteer Infantry]] of the Union Army during the [[United States Civil War|Civil War]], in which Howe served as a private in Company D. Due to his faltering health he performed light duty, often seen walking with the aid of his [[Shillelagh (club)|shillelagh]], and took on the position of Regimental Postmaster, serving out his time riding to and from Baltimore with war news. He'd enlisted August 14, 1862, and then mustered out July 19, 1865.<ref>{{cite web|url=http://home.att.net/~DogSgt/CoD.html |title=Muster roll, Company D, 17th Connecticut Volunteer Infantry Regiment |publisher=Seventeenth Connecticut Volunteer Infantry homepage |access-date=November 9, 2009 |url-status=dead |archive-url=https://web.archive.org/web/20080720001601/http://home.att.net/~DogSgt/CoD.html |archive-date=July 20, 2008 }}</ref><ref>{{Cite web|url=http://www.chs.org/ransom/008.htm|archive-url=https://web.archive.org/web/20071016073256/http://www.chs.org/ransom/008.htm|url-status=dead|title=Pro Patria: Civil War monument of Connecticut|archive-date=October 16, 2007}}</ref>
+
+==Involvement in inventing the zipper==
+Howe received a [[patent]] in 1851 for an "Automatic, Continuous Clothing Closure". Perhaps because of the success of his sewing machine, he did not try to seriously market it, missing recognition he might otherwise have received.<ref>{{cite web|url= http://www.ansun.com/history.html|title= Zipper History|publisher= AnsunMultitech|access-date= June 22, 2012|url-status= dead|archive-url= https://web.archive.org/web/20120708072025/http://www.ansun.com/history.html|archive-date= July 8, 2012}}</ref>
+
+==Adult life and legacy==
+[[File:Elias Howe, commemorative stamp, 5c 1940 issue.jpg|thumb|Howe commemorative, 1940 issue]]
+Between 1854 and 1871/72, Elias's older brother, Amasa Bemis Howe (died in 1868), and later his son Benjamin Porter Howe, owned and operated a factory in New York City, producing sewing machines under the name of the ''Howe Sewing Machine Co''., which won a gold medal at the London Exhibition of 1862. Between 1865 and 1867, Elias himself established The ''Howe Machine Co''. in Bridgeport, Connecticut, that was operated by Elias's sons-in-law, the Stockwell Brothers, until about 1886. Elias Howe's sewing machine won a gold medal at the Paris Exhibition of 1867,<ref name="nihf"/> and that same year he was awarded the [[Légion d'honneur]] by [[Napoleon III]] for his invention.<ref>{{cite web | url=http://www.nndb.com/honors/139/000048992/ | title= French Legion of Honor Recipients | publisher= NNDB-Biographic Data Base | access-date= November 9, 2009}}</ref> In 1873, Benjamin P. Howe sold the Howe Sewing Machine Co. factory and name to the Howe Machine Co., which merged the two companies.
+
+Elias Howe died at age 48, on October 3, 1867, of gout and a massive blood clot. He was buried in [[Green-Wood Cemetery]] in [[Brooklyn, New York]]. His second wife, Rose Halladay, who died on October 10, 1890, is buried with him. Both Singer and Howe were multi-millionaires.<ref>[http://www.history.rochester.edu/scientific_American/mystery/howe.htm Elias Howe, 19th Century Scientific American Online] {{webarchive|url=https://web.archive.org/web/20070320213630/http://www.history.rochester.edu/Scientific_American/mystery/howe.htm |date=March 20, 2007 }}</ref>
+
+Howe's father died two months later on December 28, 1867, one day after his 75th birthday.
+
+Howe was commemorated with a 5-cent stamp in the Famous American Inventors series issued October 14, 1940.<ref>"[http://arago.si.edu/index.asp?con=1&cmd=1&mode=1&tid=2028641 5-cent Howe]", Arago: people, postage & the post, Smithsonian National Postal Museum, viewed September 28, 2014.</ref>
+
+The 1965 [[Beatles]] movie ''[[Help! (film)|Help!]]'' is dedicated to his memory.
+<ref>{{Cite web|url=https://www.newenglandhistoricalsociety.com/elias-howe-sewing-machine-inventor-gets-little-help-beatles/|title=Elias Howe, Sewing Machine Inventor, Gets a Little Help From the Beatles|date=July 10, 2017}}</ref>
+
+In 2004 he was inducted into the United States [[National Inventors Hall of Fame]].<ref name=nihf/> {{clear}}
+
+==Genealogy==
+Howe was a descendant of John Howe (1602–1680) who arrived in [[Massachusetts Bay Colony]] in 1630 from [[Brinklow]], Warwickshire, England, and settled in [[Sudbury, Massachusetts]].{{citation needed|date=July 2020}} Howe was also a descendant of [[Edmund Rice (1638)|Edmund Rice]], another early immigrant to Massachusetts Bay Colony.<ref name=ERA/><ref>{{cite web|title = Who was Edmund Rice?|publisher = The Edmund Rice (1638) Association, Inc.|url = http://www.edmund-rice.org/|access-date = November 8, 2009}}</ref>
+
+== See also ==
+{{Portal|Biography}}
+*[[Daniel Davis Jr.]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+{{Wikisource|United States patent 4750|has=the original patent for the lockstitch sewing machine}}
+* {{Find a Grave|515}}
+* {{Citation| last = Iles| first = George| year = 1912| title = Leading American Inventors| place =New York| publisher = Henry Holt and Company| url = https://archive.org/details/leadingamericani00ilesrich|pages=338–369}}
+* [http://www.sewalot.com/elias_howe.htm  Elias Howe Biography by Alex I. Askaroff]
+* {{Cite Appletons'|wstitle=Howe, Elias|year=1892 |short=x |notaref=x}}
+* {{Cite EB1911|wstitle=Howe, Elias |short=x}}
+{{Sewing}}
+{{Hall of Fame for Great Americans}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Howe, Elias}}
+[[Category:1819 births]]
+[[Category:1867 deaths]]
+[[Category:19th-century American inventors]]
+[[Category:People from Spencer, Massachusetts]]
+[[Category:People of Connecticut in the American Civil War]]
+[[Category:Burials at Green-Wood Cemetery]]
+[[Category:Hall of Fame for Great Americans inductees]]
+[[Category:Engineers from Bridgeport, Connecticut]]
+[[Category:Inventors from Connecticut]]
+[[Category:19th-century American mechanical engineers]]

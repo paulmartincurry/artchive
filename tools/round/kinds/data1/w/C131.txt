@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Edward_Hitchcock_Paleontological_Chart.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=This is the Paleontological Chart in the publication 'Elementary Geology'
+(1840) by Edward Hitchcock. It shows two trees: one for plants, one for animals.}}
+|Source=Edward Hitchcock 1840 'Elementary Geology'
+|Author=drawing from Edward Hitchcock (1763–1864) scanned by J. David Archibald.
+|Date=1840
+|Permission={{PD-old}} 
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-1923}}
+
+[[Category:1840 in paleontology]]
+[[Category:Classification charts]]
+[[Category:Edward Hitchcock]]
+
+From https://en.wikipedia.org/wiki/Edward_Hitchcock (fetched 19 Dec 2026):
+leontological and geological information. Hitchcock was an advocate of gap creationism. Hitchcock saw God as the agent of change. He explicitly rejected evolution and a religious six-day creation. He believed that new species were introduced by a deity at the right time in the history of the earth. The chart is present in all editions between 1840 and 1859. After Charles Darwin (1859) published his On the Origin of Species, a tree of life image was generally interpreted as an evolutionary tree. In the 1860 edition of Elementary Geology Hitchcock dropped the chart. In 1863 Hitchcock wrote an article in which he criticized Darwin’s theory of natural se
+
+From https://en.wikipedia.org/wiki/Edward_Hitchcock (fetched 19 Dec 2026):
+believed that new species were introduced by a deity at the right time in the history of the earth. The chart is present in all editions between 1840 and 1859. After Charles Darwin (1859) published his On the Origin of Species, a tree of life image was generally interpreted as an evolutionary tree. In the 1860 edition of Elementary Geology Hitchcock dropped the chart. In 1863 Hitchcock wrote an article in which he criticized Darwin’s theory of natural selection. After his death in 1864, his son Charles Henry Hitchcock (1836–1919) published a new edition (1870) also without a paleontological chart. Charles then published books and articles of his own. ==Writings
+
+Evidence strings:
+Edward Hitchcock 1840
+The chart is present in all editions between 1840 and 1859
+In the 1860 edition of Elementary Geology Hitchcock dropped the chart

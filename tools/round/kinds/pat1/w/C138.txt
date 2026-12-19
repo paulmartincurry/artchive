@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_J._G._Krichbaum's_Device_for_Indicating_Life_in_Buried_Persons_-_NARA_-_6277693.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for J. G. Krichbaum's Device for Indicating Life in Buried Persons
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6277693
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1882-12-05
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 268,693
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]
+
+From https://en.wikipedia.org/wiki/Safety_coffin (fetched 19 Dec 2026):
+ty coffin is a coffin fitted with a mechanism to prevent premature burial or allow the occupant to signal that they have been buried alive. A large number of designs for safety coffins were patented during the 18th and 19th centuries and variations on the idea are still available today. ==Origins== The fear of being buried alive peaked during the cholera epidemics of the 19th century, when fear of contagion led to quick burials without making a difference between the dead and the dying, but accounts of unintentional live burial have been recorded even earlier. thumb|The recovery of supposedly dead victims of cholera, as depicted in The Premature Burial by [[Antoine Wiertz, fuel
+
+From https://en.wikipedia.org/wiki/Safety_coffin (fetched 19 Dec 2026):
+pant of at least one of them is simply in a lethargic state and is buried alive”. ==Types== The general fear of premature burial led to the invention of many safety devices which could be incorporated into coffins. Most consisted of some type of device for communication to the outside world such as a cord attached to a bell that the interred person could ring should they revive after the burial. Robert Robinson died in Manchester in 1791. A movable glass pane was inserted in his coffin, and the mausoleum had a door for purposes of inspection by a watchman, who was to see if he breathed on the glass. He instructed his relatives to visit his grave periodi
+
+Evidence strings:
+Date = 1882-12-05
+The fear of being buried alive peaked during the cholera epidemics of the 19th century
+a cord attached to a bell that the interred person could ring

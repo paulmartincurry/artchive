@@ -1,0 +1,32 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Drawing of a Voting Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 5813569
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1910-08-10
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 16770<br/>Agency-Assigned Identifier: 966,505
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+Drawing of a Voting Machine - NARA - 5813569 (page 1).jpg|Page 1
+Drawing of a Voting Machine - NARA - 5813569 (page 2).jpg|Page 2
+Drawing of a Voting Machine - NARA - 5813569 (page 3).jpg|Page 3
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Technical drawings from the US National Archives and Records Administration]]

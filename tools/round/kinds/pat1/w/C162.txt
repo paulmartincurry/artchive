@@ -1,0 +1,44 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_Margaret_E._Knight's_Bag_Machine_-_NARA_-_12007669_(page_1).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for Margaret E. Knight's Bag Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 12007669
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1871-07-11
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 116,842
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 1).jpg|Page 1
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 2).jpg|Page 2
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 3).jpg|Page 3
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]
+
+From https://en.wikipedia.org/wiki/Margaret_E._Knight (fetched 19 Dec 2026):
+es occurred during the 1850s.{{Citation needed|date=September 2021}} For example, a patent was awarded to James Baldwin of Birmingham in 1853 for semi-mechanized apparatus to use in the making of flat-bottomed paper bags. However, thinking to more fully automate the process, in 1868 Knight invented a machine that cut, folded, and glued paper to form the flat-bottomed brown paper bag familiar to shoppers today. This machine enabled the mass manufacture of flat-bottomed bags, increasing the speed of production. Knight built a wooden prototype of the device, but needed a working iron model to apply for a patent. Charles Annan (or Anan), a machinist who visited the machine shop where Knight's iron model was
+
+From https://en.wikipedia.org/wiki/Margaret_E._Knight (fetched 19 Dec 2026):
+l instead of their given name, but Margaret E. Knight was identified in this patent. === Flat-bottomed paper bag machine === Knight moved to Springfield, Massachusetts in 1867 and was hired by the Columbia Paper Bag Company. She noticed that the envelope-shaped machine-made paper bags they produced were weak and narrow, and could not stand on their bases. They were also poorly suited to bulky items, such as groceries and hardware goods. Machines for producing these envelope-style bags were the subject of three patents issued to Francis Wolle in 1852, 1855, and 1858. Flat-bottomed paper bags, which were sturdier and more useful, were expensively mad
+
+Evidence strings:
+Date = 1871-07-11
+a machine that cut, folded, and glued paper to form the flat-bottomed brown paper bag familiar to shoppers today
+were weak and narrow, and could not stand on their bases

@@ -1,0 +1,50 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_et_approximative_des_grands_ports_du_globe_-_Minard._R%C3%A9gnier_et_Dourdet_-_btv1b525266204.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Minard, Charles-Joseph (1781-1870). Auteur du texte
+Regnier et Dourdet (Paris). Auteur du texte
+ |title              = Carte figurative et approximative des grands ports du globe / Minard. Régnier et Dourdet
+ |description        = {{fr|1=Sujet : Monde -- Ports
+Couverture : Monde
+Langue : français
+Éditeur : [s.n.] (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1863
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=54,3|height=76,5}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40651044d}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE DON-3977 (7)}}
+{{ARK-BNF|ark:/12148/btv1b525266204}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1870}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Maps from Gallica]]
+[[Category:Maps from Gallica needing categories]]
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+ early age. At age four he learned to read and write, and when he was six his father enrolled him in an elementary course in anatomy. He completed his fourth year of study at the secondary school at Dijon early, and then applied himself to studying Latin, literature, and physical and math sciences. At age fifteen, he was admitted to the prestigious École Polytechnique, where he studied from 1796 to 1800. He subsequently studied civil engineering at École nationale des ponts et chaussées (ca. 1800–1803).{{rp|11}} == Work == === Civil engineering === In September 1810 he was sent by the government to Antwerp and then almost immediately to the port of Flushing in Z
+
+Evidence strings:
+Monde -- Ports
+At age fifteen, he was admitted to the prestigious École Polytechnique

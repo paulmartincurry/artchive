@@ -1,0 +1,40 @@
+objectID: 816767
+isHighlight: False
+accessionNumber: 2018.865
+accessionYear: 2018
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP883824.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP883824.jpg
+constituents.constituentID: 187025
+constituents.role: Artist
+constituents.name: Master PW of Cologne
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500118609
+department: Drawings and Prints
+objectName: Print
+title: The Six of Parrots, from a series of round playing cards
+artistRole: Artist
+artistDisplayName: Master PW of Cologne
+artistDisplayBio: German, active Cologne, ca. 1490–1515
+artistAlphaSort: Master PW of Cologne
+artistNationality: German
+artistBeginDate: 1485
+artistEndDate: 1520
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500118609
+objectDate: ca. 1500
+objectBeginDate: 1495
+objectEndDate: 1505
+medium: Engraving
+dimensions: Sheet: 5 1/4 × 7 3/16 in. (13.3 × 18.3 cm)
+Plate: 2 3/4 × 2 3/4 in. (7 × 7 cm)
+measurements.elementName: Plate
+measurements.elementMeasurements.Height: 7
+measurements.elementMeasurements.Width: 7
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 13.3
+measurements.elementMeasurements.Width: 18.3
+creditLine: The Elisha Whittlesey Collection, The Elisha Whittelsey Fund, 2018
+classification: Prints
+metadataDate: 2025-08-19T04:50:07.47Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/816767
+isTimelineWork: False

@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Facade_of_Akbar's_Mausoleum_at_Sikandra.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Sikandara ( Sikandra ) , Indes Le grand Iwan central de la façade du Mausolée d' Akbar}}
+|date=29/12/1913
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/sikandara-sikandra-indes-le-grand-iwan-central-de-la-faade-du-mausole-d-akbar/617a7a3dcf8b8968b335554d
+|author=Passet, Stéphane
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Akbar's Tomb Complex — Gateways]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1913-1914 - Inde, Pakistan - Stéphane Passet - (16 décembre-29 janvier)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Personnalité]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habitat / Architecture]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Religion]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Art]]
+
+From https://en.wikipedia.org/wiki/Tomb_of_Akbar (fetched 19 Dec 2026):
+ave= |height_max=100 ft |dome_quantity= |dome_height_outer= |dome_height_inner= |dome_dia_outer= |dome_dia_inner= |minaret_quantity= |minaret_height= |spire_quantity= |spire_height= |materials=Red Sandstone <br/> White Marble }} The tomb of Akbar is the mausoleum of the third Mughal emperor, Akbar. The tomb was built in 1605–1613 by his son, Jahangir and is situated on 119 acres of grounds in Sikandra, a suburb of Agra, Uttar Pradesh, India. The buildings are constructed mainly from a deep red sandstone, enriched with features in white marble. ==Location== It is located at Sikandra, in the suburbs of Agra, on the Mathura road old NH-2 (NH-19), 
+
+Evidence strings:
+The tomb was built in 1605–1613 by his son, Jahangir

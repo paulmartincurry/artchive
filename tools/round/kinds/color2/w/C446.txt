@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:1926_Rabindranath_Tagore_and_Pratima_Tagore.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome: "France , Boulogne , Rabindranâth Tagore - Mme Tagore - Mme . . .". Cropped, color corrected.}}
+|date=1926-07-26
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-rabindranth-tagore-avec-pratim-tagore-et-madame/617a7a3dcf8b8968b3356b53?filtrerParSousthme%5B0%5D=Prix%20Nobel&pos=1&pgn=0
+|author={{Creator:Georges Chevalier}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:Pratima Tagore]]
+[[Category:Women of India]]
+[[Category:Rabindranath Tagore in 1926]]
+[[Category:Rabindranath Tagore with long beard]]
+[[Category:Autochromes by Georges Chevalier]]
+
+Evidence strings:
+Rabindranâth Tagore - Mme Tagore

@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description = Ace of Swords card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]

@@ -1,0 +1,39 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Gimpel, Léon (1873-1948). Photographe
+ |title              = Jeune femme en costume allégorique posant en atelier, 13 septembre 1908 : photographie / Léon Gimpel
+ |description        = {{fr|1=Sujet : Femmes
+Portraits -- 1914-1945}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1908
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=12|height=9}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb403052838
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb403052838}}
+ |source             = {{fr|1=Bibliothèque nationale de France, RESERVE EH9-11 (1)}}
+{{ARK-BNF|ark:/12148/btv1b69043056}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images of costumes from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1908)]]
+[[Category:Autochromes by Léon Gimpel]]
+[[Category:France photographs taken on 1908-09-13]]

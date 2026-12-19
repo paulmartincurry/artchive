@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:G._Eastman_Camera_-_NARA_-_50926052.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = G. Eastman Camera
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 50926052
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1888-09-04
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:1880s patents]]
+[[Category:Kodak No 1]]
+
+From https://en.wikipedia.org/wiki/George_Eastman (fetched 19 Dec 2026):
+ompany president and Eastman as treasurer, where he handled most executive functions. Around the same time, he began experiments to create a flexible film roll that could replace plates altogether. In 1885, he received a patent for a film roll and then focused on creating a camera to use the rolls. In 1888, he patented and released the Kodak camera ("Kodak" being a word Eastman created). It was sold loaded with enough roll film for 100 exposures. When all the frames had been exposed, the photographer mailed the camera back to the Eastman company in Rochester, along with $10. The company would process the film, make a print of each exposure, load another roll of film into the camera
+
+From https://en.wikipedia.org/wiki/George_Eastman (fetched 19 Dec 2026):
+tes = }} George Eastman (July 12, 1854 – March 14, 1932) was an American innovator and entrepreneur who founded the Eastman Kodak Company and helped to bring the photographic use of roll film into the mainstream. After a decade of experiments in photography, he patented and sold a roll film camera, making amateur photography accessible to the general public for the first time. Working as the treasurer and later president of Kodak, he oversaw the expansion of the company and the film industry. Eastman was a major philanthropist, establishing the Eastman School of Music, Rochester Philharmonic Orchestra, and schools of dentistry and medicine at the University of Rochester
+
+Evidence strings:
+Date = 1888-09-04
+In 1888, he patented and released the Kodak camera ("Kodak" being a word Eastman created).
+making amateur photography accessible to the general public for the first time

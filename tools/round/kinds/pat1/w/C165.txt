@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_Pierre_Lallement's_Improvement_in_Velocipedes_-_NARA_-_6277639.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for Pierre Lallement's Improvement in Velocipedes
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6277639
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1866||}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 25723<br/>Agency-Assigned Identifier: 59,915
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+[[Category:History of cycling in the Netherlands]]
+
+From https://en.wikipedia.org/wiki/Pierre_Lallement (fetched 19 Dec 2026):
+men and, in his thick French accent, exclaimed, "I was the Devil!". }} ==American career== Lallement left France in July 1865 for the United States, settling in Ansonia, Connecticut, where he built and demonstrated an improved version of his bicycle. With James Carroll of New Haven as his financer, he filed the earliest and only American patent application for the pedal-bicycle in April 1866, and the patent was awarded on November 20, 1866. His patent drawing shows a machine bearing a great resemblance to the style of dandy-horse built by Denis Johnson of London, with its serpentine frame, the only differences being, first, the addition of the pedals and cranks, and, second, a thin strip of iron above the frame acting as a spring upo
+
+From https://en.wikipedia.org/wiki/Pierre_Lallement (fetched 19 Dec 2026):
+allemant riding his own invention in Paris in 1870. right|thumb|US Patent No. 59,915, filed by Pierre Lallement, granted on November 20, 1866. Pierre Lallement ({{IPA|fr|lalmɑ̃|lang}}; October 25, 1843 – August 29, 1891) is considered by some to be the inventor of the pedal bicycle. ==Early years== Lallement was born on October 25, 1843, in Pont-à-Mousson near Nancy, France. In 1862 while Lallement was employed building baby carriages in Nancy he saw someone riding a dandy horse, a forerunner of the bicycle that required the rider to propel the vehicle by walking. Lallement modified what he had seen by adding a transmission comprising a rotary crank mechanism and pedal
+
+Evidence strings:
+he filed the earliest and only American patent application for the pedal-bicycle in April 1866, and the patent was awarded on November 20, 1866
+Lallement was born on October 25, 1843, in Pont-à-Mousson near Nancy, France.

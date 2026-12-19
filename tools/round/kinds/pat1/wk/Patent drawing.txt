@@ -1,0 +1,101 @@
+{{Short description|Drawings illustrating patents}}
+{{Patent law}}
+{{Technical drawings|expanded=Types}}
+A [[patent application]] or [[patent]] may contain [[technical drawing|drawings]], also called '''patent drawings''', illustrating the invention, some of its [[Claim (patent)#Basic types and categories|embodiment]]s (which are particular implementations or methods of carrying out the invention), or the [[prior art]]. The drawings may be required by the law to be in a particular form, and the requirements may vary depending on the jurisdiction.
+
+== Jurisdictions ==
+
+=== Europe ===
+Under the [[European Patent Convention]], {{EPC Article|78|1}} provides that a European patent application shall contain any drawings referred to in the description or the claims.<ref>{{EPC Article|78|1}}</ref> Drawings are therefore optional. {{EPC Rule|46}} specifies the form in which the drawings must be executed.<ref>{{EPC Rule|46}}. Examples of European patent applications and drawings in chemistry, electricity/physics, and mechanics are provided in [http://www.epo.org/applying/european/Guide-for-applicants/html/e/ga_aiii.htm ''How to get a European patent, Guide for Applicants, Part 1'', Annex III Examples of European patent applications] {{webarchive|url=https://web.archive.org/web/20110921050700/http://www.epo.org/applying/european/Guide-for-applicants/html/e/ga_aiii.htm |date=2011-09-21 }}.</ref>
+
+The [[Grant procedure before the European Patent Office#Search|European search report]] is drawn up in respect of a European patent application on the basis of the [[claims under the European Patent Convention|claim]]s, with due regard to the [[description under the European Patent Convention|description]] and any drawings.<ref>{{EPC Article|92}}</ref> In addition, the extent of the protection conferred by a European patent or a European patent application is determined by the claims, with the description and drawings being used to interpret the claims.<ref>{{EPC Article|69}}</ref>
+
+=== Patent Cooperation Treaty ===
+{{Off topic|date=November 2025}}
+The Patent Cooperation Treaty (PCT) is an international agreement administered by the World Intellectual Property Organization (WIPO) that simplifies the process of seeking patent protection across many countries. By filing a single "international" patent application, an inventor can achieve the same legal effect as filing separate national applications in all PCT member states. This unified procedure allows applicants up to 30 months from their initial filing date to decide in which specific national or regional offices to pursue a patent, thus providing valuable time to assess market potential and defer significant costs. The ultimate decision to grant a patent, however, remains with the individual national or regional patent offices during a later "national phase".
+
+=== United States ===
+[[File:TypewriterPatent1868.jpg|thumb|left|240px|1868 patent drawing for the Sholes, Glidden, and Soule [[typewriter]]<ref>{{Cite patent|country=US|number=79265|pubdate=1868-06-23|title=Improvement in type-writing machines|inventor1-last=Sholes|inventor1-first=C. Latham|inventor2-last=Glidden|inventor2-first=Carlos|inventor3-last=Soule|inventor3-first=Samuel W.}}</ref>]]
+
+In the [[United States]], the applicant for a patent is required by law to furnish a drawing of the invention whenever the nature of the case requires a drawing to understand the invention. This drawing must be filed with the application. This includes practically all inventions except compositions of matter or processes, but a drawing may also be useful in the case of many processes.<ref name="US PTO05">{{cite web |publisher=[[United States Patent and Trademark Office]] |year=2005 |url=http://www.uspto.gov/web/offices/pac/doc/general/#drawing |title=General Information Concerning Patents § 1.84 Standards for drawings (Revised January 2005) |access-date=February 13, 2009 |archive-url=https://web.archive.org/web/20110207075110/http://www.uspto.gov/web/offices/pac/doc/general/#drawing |archive-date=February 7, 2011 |url-status=dead }}</ref>
+
+The drawing must show every feature of the invention specified in the [[claim (patent)|claim]]s, and is required by the U.S. [[patent office]] rules to be in a particular form. The [[United States Patent and Trademark Office]] (USPTO) specifies the size of the sheet on which the drawing is made, the type of paper, the margins, and other details relating to the making of the drawing. The reason for specifying the standards in detail is that the drawings are printed and published in a uniform style when the patent issues, and the drawings must also be such that they can be readily understood by persons using the patent descriptions.<ref name="US PTO05"/>
+
+No names or other identification are permitted within the "sight" of the drawing, and applicants are expected to use the space above and between the hole locations to identify each sheet of drawings. This identification may consist of the attorney's name and docket number or the inventor's name and application number and may include the sheet number and the total number of sheets filed (for example, "sheet 2 of 4"). The following rule, reproduced from [[title 37 of the Code of Federal Regulations]], relates to the standards for drawings:<ref name="US PTO05"/> {{Clarify|date=February 2009}} <!-- Something missing here???-->
+
+==== History ====
+[[File:Patent model for loom.jpg|thumb|[[Patent model]] for [[loom]]]]
+From 1790 to 1880 in the US, [[patent model]]s were required. A patent model was a scratch-built [[scale model|miniature model]] no larger than 12" by 12" by 12", approximately 30&nbsp;cm by 30&nbsp;cm by 30&nbsp;cm, that showed how an invention works. Some inventors still willingly submitted models at the turn of the twentieth century. In some cases, an inventor may still want to present a "working model" as an evidence to prove [[reduction to practice|actual reduction to practice]] in an [[interference proceeding]]. In some jurisdictions patent models stayed an aid to demonstrate the operation of the invention.  In applications involving [[genetics]], samples of genetic material or DNA sequences may be required.
+
+The United States patent law was revised in 1793. It stated that the Commissioner of the USPTO could ask for additional information, drawings, or diagrams if the description is not clear. By then, the rate of patent grants had grown to about 20 per year and the time burden on the Secretary of State was considered to be too burdensome.  Patent applications were no longer examined. Patents were granted simply by submitting a written description of an invention, a model of the invention, if appropriate, and paying a fee of $30 then, and now $1000 in 2006 US dollars.
+
+==== Drawings and photographs ====
+[[File:Photographs in lieu of patent drawings.jpg|frameless|right|Examples of subject matter that should be filed as photographs]]
+[[File:Ascadex patent drawings beverage container invention.jpg|thumb|alt=black and white patent drawing|Black and white patent drawing with computer aided design CAD software]]
+
+In [[United States patent law|utility]] and [[design patent]] applications, drawings can be in [[ink|black ink]] or color. Black and white drawings are normally required. On rare occasions, color drawings may be necessary as the only practical medium by which to disclose the subject matter sought to be patented in a utility or design patent application or the subject matter of a statutory invention registration.<ref name="US PTO05"/>
+
+Black and white [[photograph]]s are not ordinarily permitted in utility and design patent applications, unless this is the only practicable medium for illustrating the claimed invention. For example, photographs of electrophoresis gels, blots, autoradiographs, cell cultures, histological tissue cross sections, animals, plants, in vivo imaging, etc. Color photographs can be accepted in utility and design patent applications if the conditions for accepting color drawings and black and white photographs have been satisfied.<ref name="US PTO05"/>
+
+Unlike utility patents, applications for design patents rely fully on the drawings. According to USPTO guidelines, "the drawing disclosure is the most important element of the application," and the drawings in design patent applications "constitute the entire visual disclosure of the claim." In well-executed drawings "nothing regarding the design sought to be patented is left to conjecture."<ref name="US PTO05"/>
+
+==== Features ====
+[[File:Gillette razor patent.png|thumb|right|280px|[[King Camp Gillette|Gillette]]'s patent drawing of the Razor, 1904<ref>{{Cite patent|country=US|number=775134|pubdate=1904-11-15|title=Razor|assign1=Federal Trust Co.|inventor1-last=Gillette|inventor1-first=King C.}}</ref>]]
+Patent drawing features can contain the following features:<ref name="US PTO05"/> 
+* [[Identification (information)|Identification]] of drawings: includes the title of the invention, inventor's name, and application number.. etc.
+* Graphic forms in drawings. Chemical or [[mathematical formulae]], [[Table (information)|table]]s, and [[waveform]]s may be submitted as drawings and are subject to the same requirements as drawings. Each chemical or mathematical formula must be labeled as a separate figure, using brackets when necessary, to show that information is properly integrated.
+* Type of [[paper]]: generally flexible, strong, white, smooth, matte (non-shiny), and durable.
+* [[Paper size|Size of paper]]: Must be the same size. In US, choose one of either: [[A4 paper|DIN size A4]] or (8{{fraction|1|2}} by 11&nbsp;inches).<ref name="US PTO05"/>
+* Some kind of [[Margin (typography)|Margin]] standard.
+* [[Graphical projection|View]]s. The drawing must contain as many views as necessary to show the invention. The views may be plan, elevation, section, or perspective views.
+* Arrangement of views: All views on the same sheet in the same direction.
+* Front page view
+* [[Scale (ratio)|Scale]]: large enough to show the mechanism
+* [[Shading]]:  aids in understanding the invention used to indicate the surface or shape of spherical, cylindrical, and conical elements of an object.
+* [[Symbol]]s: Graphical drawing symbols may be used for conventional elements when appropriate.
+* [[Legend]]s: should contain as few words as possible.
+* Numbers, letters, and reference characters.
+* Lead lines: between the reference characters and the details referred to.
+* [[Arrow]]s: at the ends of lines, provided that their meaning is cleared.
+
+Format requirements may differ by country where the patent is being filed.
+
+The patent drawing can further contain a numbering of sheets of drawings, numbering of views, [[copyright]] notice, security markings, corrections (durable and permanent), no holes, and a type of drawing indication.
+
+==== Views ====
+The views in the drawing may be plan, elevation, section, or perspective views:<ref name="US PTO05"/> 
+* [[Exploded view]]s: views with the separated parts embraced by a bracket, to show the relationship or order of assembly of various parts are permissible.
+* Partial views: a view of a large machine or device in its entirety may be broken into partial views on a single sheet, or extended over several sheets if there is no loss in facility of understanding the view.
+* Sectional views: The plane upon which a sectional view is taken should be indicated on the view from which the section is cut by a broken line.
+* Alternate position: A moved position may be shown by a broken line superimposed upon a suitable view if this can be done without crowding; otherwise, a separate view must be used for this purpose, and
+* Modified forms. Modified forms of construction must be shown in separate views.
+
+== See also ==
+* [[Glossary of patent law terms]]
+* [[Patent map]]
+* [[Patent model]]
+* [[Patent visualisation]]
+* [[Provisional application]]
+
+== References and notes ==
+{{Reflist|30em}}
+
+== Further reading ==
+* Norman Clarke (1998), ''Patent Drawing'', Noside, {{ISBN|0-9531557-3-0}}
+* {{cite book |publisher=Diane Publishing Company |year=1994 |url=https://books.google.com/books?id=9xNHXhl3MLMC |title=Guide for the Preparation of Patent Drawings: Selected Rules of Practice |isbn=9780788108204 }}
+* Jack Lo, David Pressman, Stephanie Harolde, Stephen Elias (1997). ''The Patent Drawing Book: How to Prepare Formal Drawings Required by the U. S. Patent and Trademark Office''.
+* Jack Lo, David Pressman (2007). ''How to Make Patent Drawings: A Patent It Yourself Companion''.
+* Harry Radzinsky (1945). ''Making Patent Drawings''.
+* Kendall J. Dood (1986). ''Patent drawings''. United States National Archives and Records Administration.
+* {{cite news |publisher=Wipo Magazine |year=2010 |url=https://www.wipo.int/wipo_magazine/en/2010/02/article_0008.html |title=Better Drawings Make a Better Patent }}
+
+== External links ==
+{{Commons category|Patent drawings}}
+* {{EPO Guidelines|a|ix}}: "Drawings"
+* {{cite web |title=US General Information Concerning Patents |website=[[United States Patent and Trademark Office]] (USPTO) |url=http://www.uspto.gov/web/offices/pac/doc/general/#drawing |url-status=dead |archive-url=https://web.archive.org/web/20110207075110/http://www.uspto.gov/web/offices/pac/doc/general/#drawing |archive-date=February 7, 2011 }}
+
+{{Visualization}}
+{{Authority control}}
+
+[[Category:Patent law]]
+[[Category:Technical drawing]]

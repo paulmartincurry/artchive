@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Stilleven<br>'''Objecttype:''' foto <br>'''Objectnummer:''' RP-F-2014-7-1-1<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' fotograaf: anoniem<br>'''Plaats vervaardiging:''' Nederland<br>'''Datering:''' ca. 1907 - ca. 1935<br>'''Fysieke kenmerken:''' autochrome<br>'''Materiaal:''' glas <br>'''Techniek:''' autochrome<br>'''Afmetingen:''' h 90 mm × b 120 mm<br><br><big>'''Onderwerp'''</big><br>'''Wat: '''stillevens van diverse voorwerpen'Vanitas' still life<br>'''Waar:''' Nederland<br><br><big>'''Verwerving en rechten'''</big><br>'''Verwerving:''' aankoop 28-mei-2014<br>'''Copyright:''' Publiek domein}}
+|Date= ca. 1907 - ca. 1935
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.614917
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Autochromes in the Rijksmuseum Amsterdam]]

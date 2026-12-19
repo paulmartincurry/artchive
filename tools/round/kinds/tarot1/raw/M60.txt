@@ -1,0 +1,94 @@
+objectID: 922591
+isHighlight: False
+accessionNumber: 2025.241.1–.52
+accessionYear: 2025
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/es/original/DP-44360-001.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/es/web-large/DP-44360-001.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-002.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-003.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-004.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-017.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-016.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-015.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-014.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-013.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-012.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-011.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-010.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-009.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-008.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-007.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-006.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-005.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-018.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-019.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-020.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-021.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-022.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-050.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-023.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-024.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-025.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-026.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-027.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-028.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-029.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-030.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-031.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-032.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-033.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-034.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-035.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-036.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-037.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-038.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-039.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-040.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-041.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-042.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-043.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-044.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-045.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-046.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-047.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-048.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-049.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-051.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-052.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-053.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-054.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-055.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/es/original/DP-44360-056.jpg
+constituents.constituentID: 231658
+constituents.role: Maker
+constituents.name: Michael Frömmer
+department: European Sculpture and Decorative Arts
+objectName: Playing Cards
+title: Playing Cards
+artistRole: Maker
+artistDisplayName: Michael Frömmer
+artistDisplayBio: German, born 1584, master 1612
+artistAlphaSort: Frömmer, Michael
+artistNationality: German
+artistBeginDate: 1584
+artistEndDate: 1650
+objectDate: 1616
+objectBeginDate: 1616
+objectEndDate: 1616
+medium: Parcel-gilt silver
+dimensions: each 3 3/8 - 3 7/16 × 1 7/8 - 1 15/16 in., 24.35oz. (8.6-8.8 × 4.8-5 cm, 690.4g)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 8.572517
+measurements.elementMeasurements.Weight: 0.6904
+measurements.elementMeasurements.Width: 4.8
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 8.8
+measurements.elementMeasurements.Width: 5
+creditLine: Pfeiffer Fund, 2025
+classification: Metalwork-Silver
+metadataDate: 2026-12-03T04:52:51.443Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/922591
+isTimelineWork: False
+GalleryNumber: 520

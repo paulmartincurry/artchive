@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:Album_de_statistique_graphique_du_service_vicinal_-_Service_de_la_carte_de_France_et_de_la_statistique_g%C3%A9ographique_-_btv1b10116999g_(021_of_136).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = France. Ministère des travaux publics (1869-1906). Direction des cartes, plans et archives et de la statistique graphique. Fonction indéterminée
+France. Ministère de l'intérieur (1879-1912). Fonction indéterminée
+ |title              = Album de statistique graphique du service vicinal / Service de la carte de France et de la statistique géographique
+ |description        = {{fr|1=Sujet : Statistiques
+France
+France -- Statistiques
+Numérisé par le partenaire
+Appartient à l’ensemble documentaire : BnSP000
+Couverture : France
+Langue : français
+Éditeur : Ministère de l'intérieur (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1883
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=33|height=45}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40570246n}}
+ |source             = {{fr|1=BNSP-Insee}}
+{{ARK-BNF|ark:/12148/btv1b10116999g}} (21/136)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Album de statistique graphique du service vicinal - Service de la carte de France et de la statistique géographique - btv1b10116999g]]
+
+Evidence strings:
+Album de statistique graphique du service vicinal
+|date = 1883

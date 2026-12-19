@@ -1,0 +1,46 @@
+Record (https://www.metmuseum.org/art/collection/search/475539), fetched 19 Dec 2026:
+objectID: 475539
+isHighlight: False
+accessionNumber: 1983.515.14
+accessionYear: 1983
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/cl/original/DP354508.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/cl/web-large/DP354508.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354560.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354608.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354611.jpg
+department: The Cloisters
+objectName: Playing card
+title: King of Tethers, from The Cloisters Playing Cards
+culture: South Netherlandish
+objectDate: ca. 1475–80
+objectBeginDate: 1475
+objectEndDate: 1480
+medium: Paper (four layers of pasteboard) with pen and ink, opaque paint, glazes, and applied silver and gold
+dimensions: 5 3/16 × 2 3/4 in. (13.2 × 7 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 13.2
+measurements.elementMeasurements.Width: 7
+creditLine: The Cloisters Collection, 1983
+geographyType: Made in
+state: Burgundian territories
+classification: Miscellaneous-Paper
+metadataDate: 2026-10-06T04:59:37.62Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/475539
+tags.term: Kings
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025481
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q12097
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Flemish_Hunting_Deck (fetched 19 Dec 2026):
+temporary technique for illuminated manuscripts. ==History== The set was most likely made in the Southern Netherlands, in Flanders specifically. Research was conducted into the cards by Sotheby's fashion experts, looking into the details of the fashion of the face cards. The research concluded that the type of jacket and haircut, worn above the ears, was popular for royalty between 1470 and 1480. A further test of the paper and paint concluded that the cards were made between 1465 and 1485. The set was likely made for a wealthy client. Little is known about the games played using cards in the 15th century, but a most likely use would have been gambling. The cards are in very good condition
+
+Evidence strings:
+the type of jacket and haircut, worn above the ears, was popular for royalty between 1470 and 1480

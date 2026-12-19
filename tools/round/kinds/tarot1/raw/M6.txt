@@ -1,0 +1,48 @@
+objectID: 475513
+isHighlight: True
+accessionNumber: 1983.515.1–.52
+accessionYear: 1983
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/cl/original/DP354611.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/cl/web-large/DP354611.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354607.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354608.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354609.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354610.jpg
+department: The Cloisters
+objectName: Playing card
+title: The Cloisters Playing Cards
+culture: South Netherlandish
+objectDate: ca. 1475–80
+objectBeginDate: 1475
+objectEndDate: 1480
+medium: Paper (four layers of pasteboard) with pen and ink, opaque paint, glazes, and applied silver and gold
+dimensions: Each: 5 3/16 × 2 3/4 in. (13.2 × 7 cm)
+measurements.elementName: Overall
+measurements.elementDescription: Each
+measurements.elementMeasurements.Height: 13.2
+measurements.elementMeasurements.Width: 6.985
+creditLine: The Cloisters Collection, 1983
+geographyType: Made in
+state: Burgundian territories
+classification: Miscellaneous-Paper
+metadataDate: 2025-12-20T04:50:39.43Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/475513
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Women
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025943
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q467
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Horns
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q1512054
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+objectWikidata_URL: https://www.wikidata.org/wiki/Q20011423
+isTimelineWork: True
+GalleryNumber: 013

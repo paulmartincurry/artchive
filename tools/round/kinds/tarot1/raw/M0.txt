@@ -1,0 +1,46 @@
+objectID: 739495
+isHighlight: False
+accessionNumber: 1992.1055.1
+accessionYear: 1992
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP869287.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP869287.jpg
+constituents.constituentID: 179145
+constituents.role: Artist
+constituents.name: Master of the E-Series Tarocchi
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500336262
+department: Drawings and Prints
+objectName: Print
+title: Geometry (Geometria XXIIII)
+artistRole: Artist
+artistDisplayName: Master of the E-Series Tarocchi
+artistDisplayBio: Italian, active Ferrara, 1460's
+artistAlphaSort: Master of the E-Series Tarocchi
+artistNationality: Italian
+artistBeginDate: 1460
+artistEndDate: 1475
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500336262
+objectDate: 1460–70
+objectBeginDate: 1460
+objectEndDate: 1470
+medium: Engraving
+dimensions: Sheet (Trimmed): 7 3/16 × 3 15/16 in. (18.2 × 10 cm)
+measurements.elementName: Sheet
+measurements.elementDescription: Trimmed
+measurements.elementMeasurements.Height: 18.2
+measurements.elementMeasurements.Width: 10
+creditLine: The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1992
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/739495
+tags.term: Profiles
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300123319
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q4382010
+tags.term: Women
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025943
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q467
+tags.term: Geometry
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300054529
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8087
+isTimelineWork: False

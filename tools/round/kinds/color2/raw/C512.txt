@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+ |Description={{de|Gesicht von [[:de:Béatrice de Rothschild|Charlotte-Béatrice Ephrussi, geb. Rothschild]], im Anwesen von [[:de:Albert Kahn|Albert Kahn]], [[:de:Arrondissement Boulogne-Billancourt|Boulogne]], (Frankreich), [[:de:Autochromverfahren|Autochrom]]}}
+ |Source=Sammlungen des [[:de:Albert Kahn#Les Archives de la Planète|Albert-Kahn-Museums]] in [[:de:Département Hauts-de-Seine|Département des Hauts-de-Seine]], Inventar-Nummer A38251 [https://collections.albert-kahn.hauts-de-seine.fr/document/propriete-d-albert-kahn-boulogne-france-madame-charlotte-beatrice-ephrussi-nee-de-rothschild/617a7a44cf8b8968b3385efb?q=B%C3%A9atrice%20Ephrussi&pos=11&pgn=0 Link 1], [https://www.gazette-drouot.com/en/article/beatrice-ephrussi-de-rothschild-a-fanciful-collector/54362 Link 2]
+ |Date=1923-06-27
+ |Author={{Creator:Georges Chevalier}}
+ |Permission=
+ |other_versions=[[File:Porträt von Charlotte-Béatrice Ephrussi (geborene Rothschild) im Anwesen von Albert Kahn - Boulogne.jpg|150px]]
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes by Georges Chevalier]]
+[[Category:Béatrice Ephrussi de Rothschild]]
+[[Category:Cropped images]]

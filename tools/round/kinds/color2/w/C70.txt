@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Kyoto-JaponCostumedetheatreNodeuxkosodeenkara-ori-presentesparKongoKinnosuke_A6597.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Kyoto, Japan Noh theater costume: two kosode in kara-ori, presented by Kongô Kinnosuke}}
+{{fr|1=Kyôto , Japon Costume de théâtre Nô : deux kosode en kara-ori , présentés par Kongô Kinnosuke}}
+|date=1912-10-30
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/kyoto-japon-costume-de-theatre-no-deux-kosode-en-kara-ori-presentes-par-kongo-kinnosuke/617a7a3ecf8b8968b335cfb7
+|author={{Creator:Stéphane Passet}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Nō costumes]]
+[[Category:Kongō (Nō school)]]
+[[Category:Stéphane Passet]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1912 - Japon - Stéphane Passet - (octobre)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habillement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme HD]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Divertissement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habitat / Architecture]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Art]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Etres humains]]
+
+From https://en.wikipedia.org/wiki/Noh (fetched 19 Dec 2026):
+3rd | List = Representative }} {{nihongo|Noh|能|Nō|{{IPA|ja|no(ꜜ)ː}}, Sino-Japanese for "ability"{{efn|Short for {{nihongo||芸能|geinō|{{ipa|ja|ɡeːnoː|}}, {{xlat|artistic ability; performing arts}}}}.}}}} is a major form of classical Japanese dance-drama that has been performed since the 14th century. It is Japan's oldest major theater art that is still regularly performed today. Noh is often based on tales from traditional literature featuring a supernatural being transformed into a human hero who narrates the story. Noh integrates masks, costumes and various props in a dance-based performance, requiring highly trained actors and musicians. Emotions are primarily conveyed 
+
+Evidence strings:
+two kosode in kara-ori, presented by Kongô Kinnosuke
+It is Japan's oldest major theater art that is still regularly performed today.

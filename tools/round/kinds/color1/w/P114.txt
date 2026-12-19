@@ -1,0 +1,102 @@
+Record (https://www.loc.gov/pictures/item/2018681200/), fetched 19 Dec 2026:
+source_created: 2000-09-11T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04414
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20033
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10033
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00033
+title: [Alternators made in Budapest, Hungary, in the power generating hall of a hydroelectric station in Iolotan on the Murghab River]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681200/
+other_control_numbers: 20771418
+other_control_numbers: prk2000002476
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Factory Interior with Electrical Generators. In his quest to record the development of the empire, Prokudin-Gorskii photographed this unidentified industrial factory interior with large electrical generators. The generators in this photograph have markings that indicate they were manufactured in Budapest, Hungary.
+notes.note: Title devised by library staff.
+notes.note: Identified by Paul Cooper (electrical engineer) and Martin Chadzynski (foreign area officer, 10/03/01.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:28:56Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681200/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018681200
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 43x [P&P]
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Hydroelectric%20generators.
+subjects.title: Hydroelectric generators.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Interiors.
+subjects.title: Interiors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Tile%20floors.
+subjects.title: Tile floors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Central%20Asia.
+subjects.title: Central Asia.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Turkmenistan--Iolotan
+subjects.title: Turkmenistan--Iolotan
+source_modified: 2020-09-21T21:09:17Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04414 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20033 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10033 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00033 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T07:28:49Z
+control_number: 2018681200
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Central%20Asia
+place.title: Central Asia
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Turkmenistan--Iolotan
+place.title: Turkmenistan--Iolotan
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04414
+resource.medium_s: 75934
+resource.small_s: 10789
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414v.jpg
+resource.item: 04414
+resource.larger_s: 26782660
+resource.large_s: 166325
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04414u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04414_150px.jpg
+resource.id: ppmsc.04414
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04414/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20033r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20033
+resource.medium_s: 126432
+resource
+
+Evidence strings:
+Alternators made in Budapest, Hungary, in the power generating hall of a hydroelectric station in Iolotan on the Murghab River

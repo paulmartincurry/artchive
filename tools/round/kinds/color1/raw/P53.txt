@@ -1,0 +1,136 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03963
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20402
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10402
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00402
+title: V Borodinskom muzei e . Borodino
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680009/
+other_control_numbers: 20770178
+other_control_numbers: prk2000001272
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views of the Napoleonic campaign area, Russian Empire, LOT 10337, no. 50.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:08:39Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680009/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: In the Borodino Museum. Borodino
+id: 2018680009
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 3050 [P&P] LOT 10337,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Galleries%20%26%20museums.
+subjects.title: Galleries & museums.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Interiors.
+subjects.title: Interiors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Paintings.
+subjects.title: Paintings.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Artillery%20%28Weaponry%29.
+subjects.title: Artillery (Weaponry).
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Borodino%20%28Mozha%20ski%20%20ra%20on%29
+subjects.title: Russia (Federation)--Borodino (Mozha ski  ra on)
+source_modified: 2020-09-21T21:41:30Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03963 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20402 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10402 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00402 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963_150px.jpg
+date: 1911.
+created: 2020-10-06T08:08:33Z
+control_number: 2018680009
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Borodino%20%28Mozha%20ski%20%20ra%20on%29
+place.title: Russia (Federation)--Borodino (Mozha ski  ra on)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03963
+resource.medium_s: 104211
+resource.small_s: 13079
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963v.jpg
+resource.item: 03963
+resource.larger_s: 29940188
+resource.large_s: 233388
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03963u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03963_150px.jpg
+resource.id: ppmsc.03963
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03963/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20400/20402r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20402
+resource.medium_s: 155873
+resource.small_s: 79858
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20400/20402v.jpg
+resource.item: 20402
+resource.larger_s: 42659846
+resource.large_s: 786780
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20400/20402u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20400/20402_150px.jpg
+resource.id: prokc.20402
+resource.link: https://www.loc.gov/pictures/resource/prokc.20402/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10400/10402r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10402
+resource.medium_s: 78237
+resource.small_s: 7484
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10400/10402v.jpg
+resource.item: 10402
+resource.larger_s: 12179246
+resource.large_s: 399028
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10400/10402u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10400/10402_150px.jpg
+resource.id: prok.10402
+resource.link: https://www.loc.gov/pictures/resource/prok.10402/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00400/00402r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00400/00402a.tif
+resource.largest_s: 73992622
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00402
+resource.medium_s: 41611
+resource.small_s: 3883
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00400/00402v.jpg
+resource.item: 00402
+resource.larger_s: 37030938
+resource.large_s: 194708
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00400/00402u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00400/00402_150px.jpg
+resource.id: prok.00402
+resource.link: https://www.loc.gov/pictures/resource/prok.00402/

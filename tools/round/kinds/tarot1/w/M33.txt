@@ -1,0 +1,51 @@
+Record (https://www.metmuseum.org/art/collection/search/475552), fetched 19 Dec 2026:
+objectID: 475552
+isHighlight: False
+accessionNumber: 1983.515.27
+accessionYear: 1983
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/cl/original/DP366851.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/cl/web-large/DP366851.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP368913.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354609.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354611.jpg
+department: The Cloisters
+objectName: Playing card
+title: King of Collars, from The Cloisters Playing Cards
+culture: South Netherlandish
+objectDate: ca. 1475–80
+objectBeginDate: 1475
+objectEndDate: 1480
+medium: Paper (four layers of pasteboard) with pen and ink, opaque paint, glazes, and applied silver and gold
+dimensions: 5 3/16 × 2 3/4 in. (13.2 × 7 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 13.2
+measurements.elementMeasurements.Width: 7
+creditLine: The Cloisters Collection, 1983
+geographyType: Made in
+state: Burgundian territories
+classification: Miscellaneous-Paper
+metadataDate: 2026-10-06T04:59:37.62Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/475552
+tags.term: Swords
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300037048
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q12791
+tags.term: Kings
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025481
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q12097
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+objectWikidata_URL: https://www.wikidata.org/wiki/Q116280932
+isTimelineWork: False
+GalleryNumber: 013
+
+From https://en.wikipedia.org/wiki/Flemish_Hunting_Deck (fetched 19 Dec 2026):
+ the auction catalogue it was mentioned as an incomplete set of tarot cards dating from the sixteenth century. This is incorrect as the deck is a complete set of playing cards. Harrie Kenter, a Dutch antiques dealer from Amsterdam paid 8,000 Dutch guilder for it, believing it to be an older object. Kenter kept the set for some years, even cycling with it in his coat pocket through Amsterdam, which his insurance company later prohibited him from doing. Kenter determined it was best to auction off the set after only being able to show the set to others at a secure location at a bank. On 6 December 1983, the set of cards was sold at Sotheby's in London for US$143,000. Kenter was transpor
+
+Evidence strings:
+Kenter kept the set for some years, even cycling with it in his coat pocket through Amsterdam

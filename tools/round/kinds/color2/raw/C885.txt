@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=“Hess-Ives direct color photograph” (autochrome) of the Fire Fountain at the Panama-Pacific International Exposition (1915).}}
+|date=1916
+|source=''Camera Craft,'' 1916 (https://archive.org/stream/cameracraft231916phot#page/n9/mode/1up)
+|author={{Creator:Arnold Genthe}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Panama-Pacific International Exposition]]
+[[Category:Autochromes by Arnold Genthe]]

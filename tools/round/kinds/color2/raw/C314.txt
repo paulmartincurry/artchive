@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Bey Hamam (Public Baths) of Thessaloniki, 1913. 
+The sign "Men's Bath" is written in both Greek and Bulgarian languages}}
+|Source         =https://parallaximag.gr/thessaloniki/chartis-tis-polis/architektonika-diamantia-vorios-tis
+|Author         =Auguste Léon (1857-1942)
+|Date           =1913
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Autochromes by Auguste Léon]]
+[[Category:1913 in Thessaloniki]]

@@ -1,0 +1,410 @@
+{
+"M0": {
+"src": "M",
+"id": 739495
+},
+"M1": {
+"src": "M",
+"id": 362029
+},
+"M2": {
+"src": "M",
+"id": 385140
+},
+"M3": {
+"src": "M",
+"id": 360015
+},
+"M4": {
+"src": "M",
+"id": 362030
+},
+"M6": {
+"src": "M",
+"id": 475513
+},
+"M7": {
+"src": "M",
+"id": 475526
+},
+"M8": {
+"src": "M",
+"id": 475527
+},
+"M9": {
+"src": "M",
+"id": 475528
+},
+"M20": {
+"src": "M",
+"id": 475539
+},
+"M21": {
+"src": "M",
+"id": 475540
+},
+"M22": {
+"src": "M",
+"id": 475541
+},
+"M33": {
+"src": "M",
+"id": 475552
+},
+"M34": {
+"src": "M",
+"id": 475553
+},
+"M35": {
+"src": "M",
+"id": 475554
+},
+"M46": {
+"src": "M",
+"id": 475565
+},
+"M47": {
+"src": "M",
+"id": 475566
+},
+"M48": {
+"src": "M",
+"id": 475567
+},
+"M10": {
+"src": "M",
+"id": 475529
+},
+"M19": {
+"src": "M",
+"id": 475538
+},
+"M45": {
+"src": "M",
+"id": 475564
+},
+"M59": {
+"src": "M",
+"id": 364585
+},
+"M60": {
+"src": "M",
+"id": 922591
+},
+"M61": {
+"src": "M",
+"id": 373616
+},
+"M64": {
+"src": "M",
+"id": 395665
+},
+"M65": {
+"src": "M",
+"id": 395664
+},
+"M66": {
+"src": "M",
+"id": 979792
+},
+"M71": {
+"src": "M",
+"id": 359079
+},
+"M79": {
+"src": "M",
+"id": 55109
+},
+"M94": {
+"src": "M",
+"id": 816767
+},
+"M67": {
+"src": "M",
+"id": 720483
+},
+"M68": {
+"src": "M",
+"id": 720453
+},
+"M69": {
+"src": "M",
+"id": 720456
+},
+"M70": {
+"src": "M",
+"id": 720455
+},
+"M76": {
+"src": "M",
+"id": 720537
+},
+"M77": {
+"src": "M",
+"id": 720516
+},
+"M78": {
+"src": "M",
+"id": 720520
+},
+"M196": {
+"src": "M",
+"id": 415961
+},
+"M208": {
+"src": "M",
+"id": 353655
+},
+"M210": {
+"src": "M",
+"id": 349560
+},
+"M226": {
+"src": "M",
+"id": 787875
+},
+"M374": {
+"src": "M",
+"id": 717085
+},
+"C0": {
+"src": "C",
+"f": "Sola Busca 01 - Panfilio.jpeg"
+},
+"C1": {
+"src": "C",
+"f": "Sola Busca 02 - Postumio.jpeg"
+},
+"C2": {
+"src": "C",
+"f": "Sola Busca 03 - Lenpio.jpeg"
+},
+"C3": {
+"src": "C",
+"f": "Sola Busca 04 - Mario.jpg"
+},
+"C4": {
+"src": "C",
+"f": "Sola Busca 05 - Catulo.jpeg"
+},
+"C5": {
+"src": "C",
+"f": "Sola Busca 06 - Sesto.jpeg"
+},
+"C6": {
+"src": "C",
+"f": "Sola Busca 07 - Deotauro.jpeg"
+},
+"C7": {
+"src": "C",
+"f": "Sola Busca 08 - Lentulo.jpeg"
+},
+"C8": {
+"src": "C",
+"f": "Sola Busca 09 - Falco.jpeg"
+},
+"C9": {
+"src": "C",
+"f": "Sola Busca 10 - Venturio.jpeg"
+},
+"C10": {
+"src": "C",
+"f": "Sola Busca 11 - Tulio.jpeg"
+},
+"C11": {
+"src": "C",
+"f": "Sola Busca 12 - Carbone.jpeg"
+},
+"C12": {
+"src": "C",
+"f": "Sola Busca 13 - Catone.jpg"
+},
+"C13": {
+"src": "C",
+"f": "Sola Busca 14 - Bocho.jpeg"
+},
+"C14": {
+"src": "C",
+"f": "Sola Busca 15 - Metelo.jpeg"
+},
+"C15": {
+"src": "C",
+"f": "Sola Busca 16 - Olivo.jpeg"
+},
+"C16": {
+"src": "C",
+"f": "Sola Busca 17 - Ipeo.jpg"
+},
+"C17": {
+"src": "C",
+"f": "Sola Busca 18 - Lentulo.jpeg"
+},
+"C18": {
+"src": "C",
+"f": "Sola Busca 19 - Sabino.jpeg"
+},
+"C19": {
+"src": "C",
+"f": "Sola Busca 20 - Nenbroto.jpeg"
+},
+"C20": {
+"src": "C",
+"f": "Sola Busca 48 - Queen of Coins.jpeg"
+},
+"C21": {
+"src": "C",
+"f": "Sola Busca 49 - King of Coins.jpeg"
+},
+"C22": {
+"src": "C",
+"f": "Sola Busca 74 - Page of Swords.jpeg"
+},
+"C36": {
+"src": "C",
+"f": "RWS1909 - 03 Empress.jpeg"
+},
+"C37": {
+"src": "C",
+"f": "RWS1909 - 04 Emperor.jpeg"
+},
+"C38": {
+"src": "C",
+"f": "RWS1909 - 05 Hierophant.jpeg"
+},
+"C39": {
+"src": "C",
+"f": "RWS1909 - 06 Lovers.jpeg"
+},
+"C40": {
+"src": "C",
+"f": "RWS1909 - 07 Chariot.jpeg"
+},
+"C41": {
+"src": "C",
+"f": "RWS1909 - 08 Strength.jpeg"
+},
+"C42": {
+"src": "C",
+"f": "RWS1909 - 09 Hermit.jpeg"
+},
+"C44": {
+"src": "C",
+"f": "RWS1909 - 11 Justice.jpeg"
+},
+"C47": {
+"src": "C",
+"f": "RWS1909 - 14 Temperance.jpeg"
+},
+"C52": {
+"src": "C",
+"f": "RWS1909 - 19 Sun.jpeg"
+},
+"C53": {
+"src": "C",
+"f": "RWS1909 - 20 Judgement.jpeg"
+},
+"C85": {
+"src": "C",
+"f": "RWS1909 - Swords 03.jpeg"
+},
+"C92": {
+"src": "C",
+"f": "RWS1909 - Swords 10.jpeg"
+},
+"C59": {
+"src": "C",
+"f": "RWS1909 - Cups 05.jpeg"
+},
+"C64": {
+"src": "C",
+"f": "RWS1909 - Cups 10.jpeg"
+},
+"C91": {
+"src": "C",
+"f": "RWS1909 - Swords 09.jpeg"
+},
+"C62": {
+"src": "C",
+"f": "RWS1909 - Cups 08.jpeg"
+},
+"C86": {
+"src": "C",
+"f": "RWS1909 - Swords 04.jpeg"
+},
+"C88": {
+"src": "C",
+"f": "RWS1909 - Swords 06.jpeg"
+},
+"C56": {
+"src": "C",
+"f": "RWS1909 - Cups 02.jpeg"
+},
+"C57": {
+"src": "C",
+"f": "RWS1909 - Cups 03.jpeg"
+},
+"C78": {
+"src": "C",
+"f": "RWS1909 - Pentacles 10.jpeg"
+},
+"C94": {
+"src": "C",
+"f": "RWS1909 - Swords 12.jpeg"
+},
+"C108": {
+"src": "C",
+"f": "RWS1909 - Wands 12.jpeg"
+},
+"C67": {
+"src": "C",
+"f": "RWS1909 - Cups 13.jpeg"
+},
+"C55": {
+"src": "C",
+"f": "RWS1909 - Cups 01.jpeg"
+},
+"C83": {
+"src": "C",
+"f": "RWS1909 - Swords 01.jpeg"
+},
+"C97": {
+"src": "C",
+"f": "RWS1909 - Wands 01.jpeg"
+},
+"C69": {
+"src": "C",
+"f": "RWS1909 - Pentacles 01.jpeg"
+},
+"C90": {
+"src": "C",
+"f": "RWS1909 - Swords 08.jpeg"
+},
+"C73": {
+"src": "C",
+"f": "RWS1909 - Pentacles 05.jpeg"
+},
+"C77": {
+"src": "C",
+"f": "RWS1909 - Pentacles 09.jpeg"
+},
+"C65": {
+"src": "C",
+"f": "RWS1909 - Cups 11.jpeg"
+},
+"C61": {
+"src": "C",
+"f": "RWS1909 - Cups 07.jpeg"
+},
+"C71": {
+"src": "C",
+"f": "RWS1909 - Pentacles 03.jpeg"
+},
+"C106": {
+"src": "C",
+"f": "RWS1909 - Wands 10.jpeg"
+},
+"C84": {
+"src": "C",
+"f": "RWS1909 - Swords 02.jpeg"
+}
+}

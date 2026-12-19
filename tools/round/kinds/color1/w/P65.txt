@@ -1,0 +1,108 @@
+Record (https://www.loc.gov/pictures/item/2018680241/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03949
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21728
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11728
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01728
+title: Torgovet s  dyni a mi. Samarkand
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680241/
+other_control_numbers: 20770416
+other_control_numbers: prk2000001505
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Melon Vendor. Dressed in traditional Central Asian attire, a vendor of locally grown melons poses at his stand in the marketplace of Samarkand in present-day Uzbekistan.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 144.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:41:18Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018680241/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Melon vendor. Samarkand
+id: 2018680241
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+raw_collections: wdl
+raw_collections: wdl1
+call_number: LC-P87- 8003 [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Melons.
+subjects.title: Melons.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Markets.
+subjects.title: Markets.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Food%20vendors.
+subjects.title: Food vendors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Samarqand.
+subjects.title: Uzbekistan--Samarqand.
+source_modified: 2020-09-21T21:44:18Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03949 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21728 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11728 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01728 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T05:41:11Z
+control_number: 2018680241
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Samarqand
+place.title: Uzbekistan--Samarqand
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03949
+resource.medium_s: 108802
+resource.small_s: 13122
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949v.jpg
+resource.item: 03949
+resource.larger_s: 28914162
+resource.large_s: 242262
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03949u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03949_150px.jpg
+resource.id: ppmsc.03949
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03949/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21728r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21728
+resource.medium_s: 152280
+resource.small_s: 78153
+resource.large: https://tile.loc.gov/storage-s
+
+Evidence strings:
+a vendor of locally grown melons poses at his stand in the marketplace of Samarkand

@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_05_Hierophant.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Hierophant card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+nique designs numbered from 0 (The Fool) to 21 (The World). While the images are simple, the details and backgrounds feature abundant symbolism. Some imagery remains similar to that found in earlier decks, but overall the Waite–Smith card designs are substantially different from their predecessors. Christian imagery was removed from some cards, and added to others. For example, The Papess became The High Priestess, and no longer features a Papal tiara. The Lovers, previously depicting a medieval scene of a clothed man and woman receiving a blessing from a noble or cleric, was changed to a depiction of the naked Adam and Eve in the Garden of Eden, and the ace 
+
+Evidence strings:
+Christian imagery was removed from some cards, and added to others.

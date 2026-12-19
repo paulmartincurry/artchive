@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:LeonGimpelGrandPalais.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Exhibition aeronautique dans le Grand Palais à PAris. Photo par Léon Gimpel}}
+|date=1909-01-02
+|source=http://www.yellowkorner.com/en/p/grand-palais/767.html
+|author=Léon Gimpel (1873-1948)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Paris Air Show 1909]]
+[[Category:Autochromes by Léon Gimpel]]
+[[Category:Paris photographs taken on 1909-01-02]]
+
+From https://en.wikipedia.org/wiki/L%C3%A9on_Gimpel (fetched 19 Dec 2026):
+y, documenting the 1900 World's Fair in Paris. By 1904 his work was being published regularly in the magazines La Vie au Grand Air, La Vie Illustrée and L'Illustration. A restless and innovative photographer, Gimpel experimented with perspective, produced self-portraits using distorting mirrors and experimented with night time photography. At an air show at Béthény in August 1909, Gimpel ascended in an air ballon to photograph the crowds below, pioneering aerial photography. However it is his pioneering work in colour photography that he is most notable for. In 1904, Gimpel met Auguste and Louis Lumière, who had just displayed their
+
+Evidence strings:
+Exhibition aeronautique dans le Grand Palais
+experimented with night time photography

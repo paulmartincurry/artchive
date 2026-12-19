@@ -1,0 +1,34 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             =
+ |author             = {{Creator:Charles Booth}}
+ |object type        = map
+ |description        = {{en|1=Maps Descriptive of London Poverty, Sheet 6: West Central District. Covering Westminster, Soho, Holborn, Covent Garden, Bloomsbury, St Pancras, Clerkenwell, Finsbury, Hoxton, and Haggerston.}}
+ |depicted people    =
+ |depicted place     = {{city|London}}
+ |date               = {{circa|1898–1899}}
+ |dimensions         =
+ |institution        = {{Institution:London School of Economics}}
+ |department         = [[:en:British Library of Political and Economic Science|LSE Library]]
+ |accession number   = [https://archives.lse.ac.uk/records/BOOTH/E/1/6 BOOTH/E/1/6]
+ |credit line        =
+ |inscriptions       =
+ |references         =
+ |source             = [https://www.flickr.com/photos/35128489@N07/22128356184/ Flickr Commons]
+ |other_versions     = {{extracted|File:Printed Map Descriptive of London Poverty 1898-1899. Sheet 6. West Central District (22128356184) (Except).jpg}}
+ |wikidata           =
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass
+ |LSE Library
+ |https://flickr.com/photos/35128489@N07/22128356184
+ |2016-10-02 14:50:55
+ |No known copyright restrictions
+}}
+
+[[Category:Poverty maps of the United Kingdom]]
+[[Category:Images from the LSE Library]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+[[Category:1890s maps of London]]

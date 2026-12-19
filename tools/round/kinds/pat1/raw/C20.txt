@@ -1,0 +1,28 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Drawing of a "Mask for Base Ball Catchers"
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 1593220
+ | Local identifier        = Utility 287,331
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1883-10-23
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Drawings]]

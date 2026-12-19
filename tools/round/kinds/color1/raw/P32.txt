@@ -1,0 +1,142 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03964
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20657
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10657
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00657
+title: Bashkirka v nat s  onal nom kosti u mi e
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679647/
+other_control_numbers: 20769802
+other_control_numbers: prk2000000909
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-B, no. 391.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:18:48Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679647/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Bashkir woman in a folk costume
+id: 2018679647
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4384 [P&P] LOT 10335-B,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Bashkir%20%28Turkic%20people%29--Women.
+subjects.title: Bashkir (Turkic people)--Women.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Women--Clothing%20%26%20dress.
+subjects.title: Women--Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Log%20buildings.
+subjects.title: Log buildings.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region.
+subjects.title: Russia (Federation)--Ural Mountains Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ekh%20ia.
+subjects.title: Russia (Federation)--Ekh ia.
+source_modified: 2020-09-21T21:08:19Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03964 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20657 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10657 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00657 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964_150px.jpg
+date: [1910]
+created: 2020-10-06T08:18:40Z
+control_number: 2018679647
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region
+place.title: Russia (Federation)--Ural Mountains Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ekh%20ia
+place.title: Russia (Federation)--Ekh ia
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03964
+resource.medium_s: 135573
+resource.small_s: 13844
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964v.jpg
+resource.item: 03964
+resource.larger_s: 29262060
+resource.large_s: 310669
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03964u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03964_150px.jpg
+resource.id: ppmsc.03964
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03964/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20657r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20657
+resource.medium_s: 171615
+resource.small_s: 78835
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20657v.jpg
+resource.item: 20657
+resource.larger_s: 41826806
+resource.large_s: 909270
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20600/20657u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20657_150px.jpg
+resource.id: prokc.20657
+resource.link: https://www.loc.gov/pictures/resource/prokc.20657/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10657r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10657
+resource.medium_s: 97970
+resource.small_s: 7354
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10657v.jpg
+resource.item: 10657
+resource.larger_s: 12221226
+resource.large_s: 490003
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10600/10657u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10657_150px.jpg
+resource.id: prok.10657
+resource.link: https://www.loc.gov/pictures/resource/prok.10657/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00657r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00600/00657a.tif
+resource.largest_s: 72490606
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00657
+resource.medium_s: 43817
+resource.small_s: 3531
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00657v.jpg
+resource.item: 00657
+resource.larger_s: 36279762
+resource.large_s: 215779
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00600/00657u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00657_150px.jpg
+resource.id: prok.00657
+resource.link: https://www.loc.gov/pictures/resource/prok.00657/

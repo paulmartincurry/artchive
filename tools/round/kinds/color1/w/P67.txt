@@ -1,0 +1,100 @@
+Record (https://www.loc.gov/pictures/item/2018680303/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03979
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21854
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11854
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01854
+title: Kochui u shch e kirgizy. Golodnai a  step
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03979r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680303/
+other_control_numbers: 20770481
+other_control_numbers: prk2000001567
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Ethnic Diversity: Nomadic Kazakhs on the Steppe. Many Central Asiatic peoples, for example the Kirghiz, Kazakhs, and Uzbeks, lived nomadic lives on the steppes, valleys, and deserts, migrating seasonally from one place to another as opportunities for obtaining food, water, and shelter changed. Shown here is a young Kazakh family in colorful traditional dress moving across the Golodnaia (or "Hungry") steppe in present-day Uzbekistan and Kazakhstan.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 208.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:47:48Z
+summary: Family of three, kneeling in a field.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018680303/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03979_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Nomadic Kirghiz. Golodnaia Steppe
+id: 2018680303
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 8062A [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Kyrgyz.
+subjects.title: Kyrgyz.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Nomads.
+subjects.title: Nomads.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Meadows.
+subjects.title: Meadows.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Clothing%20%26%20dress.
+subjects.title: Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Families.
+subjects.title: Families.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Kazakhstan--Betpak-Dala.
+subjects.title: Kazakhstan--Betpak-Dala.
+source_modified: 2020-09-21T21:17:20Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03979 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21854 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11854 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01854 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03979_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:47:42Z
+control_number: 2018680303
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Kazakhstan--Betpak-Dala
+place.title: Kazakhstan--Betpak-Dala
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03979r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03979
+resource.medium_s: 123250
+resource.small_s: 11110
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03979v.jpg
+resour
+
+Evidence strings:
+Shown here is a young Kazakh family in colorful traditional dress moving across the Golodnaia (or "Hungry") steppe

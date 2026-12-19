@@ -1,0 +1,46 @@
+Record (https://www.metmuseum.org/art/collection/search/475567), fetched 19 Dec 2026:
+objectID: 475567
+isHighlight: False
+accessionNumber: 1983.515.42
+accessionYear: 1983
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/cl/original/DP354544.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/cl/web-large/DP354544.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354596.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354610.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354611.jpg
+department: The Cloisters
+objectName: Playing card
+title: Knave of Nooses, from The Cloisters Playing Cards
+culture: South Netherlandish
+objectDate: ca. 1475–80
+objectBeginDate: 1475
+objectEndDate: 1480
+medium: Paper (four layers of pasteboard) with pen and ink, opaque paint, glazes, and applied silver and gold
+dimensions: 5 3/16 × 2 3/4 in. (13.2 × 7 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 13.2
+measurements.elementMeasurements.Width: 7
+creditLine: The Cloisters Collection, 1983
+geographyType: Made in
+state: Burgundian territories
+classification: Miscellaneous-Paper
+metadataDate: 2026-10-06T04:59:37.62Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/475567
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Flemish_Hunting_Deck (fetched 19 Dec 2026):
+ and haircut, worn above the ears, was popular for royalty between 1470 and 1480. A further test of the paper and paint concluded that the cards were made between 1465 and 1485. The set was likely made for a wealthy client. Little is known about the games played using cards in the 15th century, but a most likely use would have been gambling. The cards are in very good condition, indicating they were used very little or not at all. The cards may have been manufactured with an intent to never be used conventionally. The set of cards was up for auction at Hôtel Drouot in Paris, France, on 12 December 1978. In the auction catalogue it was
+
+Evidence strings:
+a most likely use would have been gambling

@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_et_approximative_du_mouvement_des_voyageurs_sur_les_principaux_chemins_de_fer_de_l'Europe_en_1862.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Carte.
+|Source={{gallica|btv1b53093063}}
+|Date=1865
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+transportation networks, were appreciated by public works officials during his lifetime. Eugène Rouher, the secretary of agriculture, commerce, and public works in the government of Napoleon III, subscribed to Minard's prints, allowing him to publish ten thousand copies of maps on various subjects. Rouher also presented Minard's maps to Napoleon III and included one of them in the background of his portrait, exhibited at the 1861 Paris Salon.{{rp|26}} Modern information scientists say the 1869 map of Napoleon's Russian campaign may be the best statistical graphic ever drawn. French scientist, physiologist and chronophotographer Étienne-Jules Marey praised "its brutal eloquence, which seems to defy the
+
+Evidence strings:
+Date=1865
+Rouher also presented Minard's maps to Napoleon III and included one of them in the background of his portrait

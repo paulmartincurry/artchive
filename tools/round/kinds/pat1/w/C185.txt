@@ -1,0 +1,43 @@
+Record (https://commons.wikimedia.org/wiki/File:R.J._Gatling_Battery_Gun_-_NARA_-_102278484_(page_1).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = R.J. Gatling Battery Gun
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 102278484
+ | Local identifier        = 241-PATENTUT-47631
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1865-05-09
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+R.J. Gatling Battery Gun - NARA - 102278484 (page 1).jpg|Page 1
+R.J. Gatling Battery Gun - NARA - 102278484 (page 2).jpg|Page 2
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Gatling guns]]
+
+From https://en.wikipedia.org/wiki/Gatling_gun (fetched 19 Dec 2026):
+ of industrialized nations, they were at risk, being vulnerable to artillery they could not reach and snipers they could not see. == History == thumb|[[Patent drawing for R. J. Gatling's "battery gun", 9 May 1865]] The Gatling gun was designed by the American inventor Richard J. Gatling in 1861 and patented on November 4, 1862. Gatling wrote that he created it to reduce the size of armies and so reduce the number of deaths by combat and disease. === United States and South America === The US Army adopted Gatling guns in several calibers, including .42 caliber, .45-70, .50 caliber, 1 inch, and (M1893 and later) .30 Army, 
+
+From https://en.wikipedia.org/wiki/Gatling_gun (fetched 19 Dec 2026):
+rca 1895, the American Ordnance Company acquired the rights to manufacture and distribute this weapon in the Americas. It was trialed by the US Navy in December 1895, and was said to be the only weapon to complete the trial out of five competing weapons, but was apparently not adopted by US forces. The Gatling gun was first used in warfare during the American Civil War. Twelve of the guns were purchased personally by Union commanders and used in the trenches during the Siege of Petersburg, Virginia (June 1864–April 1865). Eight other Gatling guns were fitted on gunboats. The gun was not accepted by the American Army until 1866 when a sales representative of the ma
+
+Evidence strings:
+Date = 1865-05-09
+patented on November 4, 1862
+The Gatling gun was first used in warfare during the American Civil War.

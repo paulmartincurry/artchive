@@ -1,0 +1,104 @@
+Record (https://www.loc.gov/pictures/item/2018681090/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04668
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20756
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10756
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00756
+resource_links: https://hdl.loc.gov/loc.pnp/cph.3c24080
+title: Sl i a n e Irtysha s Tobolom. [Tobol sk]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04668r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681090/
+other_control_numbers: 20771302
+other_control_numbers: prk2000002359
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains and Western Siberia, survey of waterways, Russian Empire, LOT 10342, no. 624.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:48:47Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681090/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04668_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1912.
+title_translation: Confluence of the Irtysh and Tobol rivers. [Tobolsk]
+id: 2018681090
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4508 [P&P] LOT 10342,
+sort_date: 1912
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Waterfronts.
+subjects.title: Waterfronts.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Piers%20%26%20wharves.
+subjects.title: Piers & wharves.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Log%20buildings.
+subjects.title: Log buildings.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rivers.
+subjects.title: Rivers.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Boats.
+subjects.title: Boats.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Irtysh%20River.
+subjects.title: Russia (Federation)--Irtysh River.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Siberia%2C%20Western.
+subjects.title: Russia (Federation)--Siberia, Western.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Tobol%20River.
+subjects.title: Russia (Federation)--Tobol River.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Tobol%20sk.
+subjects.title: Russia (Federation)--Tobol sk.
+source_modified: 2020-09-21T21:31:37Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04668 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20756 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10756 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00756 (digital file from glass neg.)
+LC-USZ62-124080 (b&w film copy neg. of photographic print)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04668_150px.jpg
+date: 1912.
+created: 2020-10-06T07:48:38Z
+control_number: 2018681090
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Irtysh%20River
+place.title: Russia (Federation)--Irtysh River
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Siberia%2C%20Western
+place.title: Russia (Federation)--Siberia, Western
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Tobol%20River
+place.title: Russia (Federation)--Tobol River
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Tobol%20sk
+place.title: Russia (Federation)--Tobol sk
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1912.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04668r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04668
+resource.medium_s: 81962
+resource.small_s: 9394
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04668v.jpg
+resource.item: 04668
+resource.larger_s: 22724078
+resource.large_s: 192678
+resource.larger: https:
+
+Evidence strings:
+Confluence of the Irtysh and Tobol rivers. [Tobolsk]

@@ -1,0 +1,37 @@
+Record (https://www.metmuseum.org/art/collection/search/979792), fetched 19 Dec 2026:
+objectID: 979792
+isHighlight: False
+accessionNumber: 53.538.9
+accessionYear: 1953
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP-47144-001.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP-47144-001.jpg
+constituents.constituentID: 94636
+constituents.role: Artist
+constituents.name: Anonymous, Italian, 16th century
+department: Drawings and Prints
+objectName: Print
+title: Sheet of uncut playing cards
+artistRole: Artist
+artistDisplayName: Anonymous, Italian, 16th century
+artistAlphaSort: Anonymous, Italian, 16th century
+artistNationality: Italian
+artistBeginDate: 1500
+artistEndDate: 1600
+objectDate: ca. 1550–1600
+objectBeginDate: 1550
+objectEndDate: 1600
+medium: Woodcut
+dimensions: Sheet: 17 1/2 × 11 7/16 in. (44.5 × 29 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 44.5
+measurements.elementMeasurements.Width: 29
+creditLine: The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1953
+classification: Prints
+metadataDate: 2026-10-05T04:52:53.963Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/979792
+isTimelineWork: False
+
+Evidence strings:
+17 1/2 × 11 7/16 in. (44.5 × 29 cm)

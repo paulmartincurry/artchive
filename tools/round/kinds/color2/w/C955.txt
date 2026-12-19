@@ -1,0 +1,51 @@
+Record (https://commons.wikimedia.org/wiki/File:Tekniske_pr%C3%B8ver_(autochrome)_(14764747655).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+
+{{information
+|description={{en|1='''Beskrivelse / Description:''' Illustrasjon av farget stivelseskorn i autochromeplate.<br>
+Autochrome is an early color photography process. Patented in 1903 by the Lumière brothers in France and first marketed in 1907, it was the principal color photography process in use before the advent of subtractive color film in the mid-1930s (wikipedia).<br>
+'''Dato / Date:''' ca. 1911<br>
+'''Fotograf / Photographer:''' Hanna Resvoll-Holmsen (1873-1943)<br>
+'''Digital kopi av original  / Digital copy of original:''' autochrom, 8x8 cm glass<br>
+'''Eier / Owner Institution:''' Nasjonalbiblioteket / National Library of Norway<br>
+'''Lenke / Link:''' [http://www.nb.no www.nb.no]<br>
+'''Bildesignatur / Image Number:''' bldsa_RH_00029
+}}
+|date=1911
+|author=[https://www.flickr.com/people/48220291@N04 National Library of Norway]
+|source=https://www.flickr.com/photos/national_library_of_norway/14764747655/
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr sets|value={{flatlist|
+*Autochromes
+}}}}{{Information field|name=Flickr tags|value={{flatlist|
+*Nasjonalbiblioteket
+*National Library of Norway
+*autochromer
+*Hanna Resvoll-Holmsen
+*autokromer
+*autochrome
+*autochromes
+*fargefotografi
+*color photography
+*national library of norway
+*hanna resvoll-holmsen
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-28}}}}
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|National Library of Norway|https://flickr.com/photos/48220291@N04/14764747655|2015-07-24 23:52:49|No known copyright restrictions|}}
+
+
+
+[[Category:Autochromes by Hanna Marie Resvoll-Holmsen]]
+[[Category:Images from Nasjonalbiblioteket]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+
+From https://en.wikipedia.org/wiki/Hanna_Resvoll-Holmsen (fetched 19 Dec 2026):
+niversity in Kristiania and graduated in botany in 1910. From 1921, she was docent in plant geography at the same university, a position she held until her retirement in 1938. Hanna Resvoll-Holmsen participated as a botanist in the Svalbard expedition in 1907 led by the oceanographer Prince Albert. The next year she went to Svalbard alone mainly to take photographs, partly in colour. These photographs constitute a unique early documentation of Svalbard’s nature. Her botanical observations were first published as Observations botaniques in Monaco, later in Norwegian as Svalbards Flora (1927) – the first flora of this archipelago. Using Christen C. Raunkiær’s quantitative methods
+
+Evidence strings:
+Illustrasjon av farget stivelseskorn i autochromeplate
+The next year she went to Svalbard alone mainly to take photographs, partly in colour.

@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Pedigree_of_man_(Haeckel_1874).jpg), fetched 19 Dec 2026:
+{{Information
+|Description= ''Stammbaum des Menschen'' (''Pedigree of man''), a [[:en:lithography|lithography]]
+|Source=Haeckel, E (1874) ''Anthropogenie oder Entwickelungsgeschichte des Menschen. Gemeinverständliche wissenschaftliche Vorträge über die Grundzüge der menschlichen Keimes- und Stammes-Geschichte''. Leipzig: Engelmann (scanned from ''Tafel XII'' by [[:no:Bruker:Hanno|Hanno]] in 2002)
+|Date=1874
+|Author={{Creator:Ernst Haeckel}}
+|Permission={{PD-old-70-1923}}
+|Other_versions=
+}}
+
+[[Category:Lithographs]]
+[[Category:Phylogenetic trees of humans]]
+[[Category:Phylogenetic tree of life by Ernst Haeckel]]
+[[Category:Pedigree charts]]
+[[Category:Books about human evolution]]
+
+From https://en.wikipedia.org/wiki/Ernst_Haeckel (fetched 19 Dec 2026):
+k|əl}}; {{IPA|de|ɛʁnst ˈhɛkl̩|lang}}; 16 February 1834 – 9 August 1919) was a German zoologist, naturalist, eugenicist, philosopher, physician, professor, marine biologist and artist. He discovered, described and named thousands of new species, mapped a genealogical tree relating all life forms and coined many terms in biology, including ecology, phylum, phylogeny, ontogeny, and Protista. Haeckel promoted and popularised Charles Darwin's work in Germany and developed the disproven but influential recapitulation theory (summed up by the dictum "ontogeny recapitulates phylogeny"), later generalizing it into the so called "Biogenetic Law". He wrongly
+
+Evidence strings:
+Haeckel, E (1874) ''Anthropogenie
+Tafel XII
+coined many terms in biology, including ecology, phylum

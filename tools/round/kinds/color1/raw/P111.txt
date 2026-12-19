@@ -1,0 +1,132 @@
+source_created: 2000-09-11T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03969
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20009
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10009
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00009
+title: [Two prisoners in shackles]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681178/
+other_control_numbers: 20771395
+other_control_numbers: prk2000002453
+notes.note: Title devised by Library staff.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:19:19Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018681178/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018681178
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 9x [P&P]
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Prisoners.
+subjects.title: Prisoners.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Shackles.
+subjects.title: Shackles.
+source_modified: 2020-09-21T21:41:58Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03969 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20009 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10009 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00009 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T08:19:12Z
+control_number: 2018681178
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03969
+resource.medium_s: 113619
+resource.small_s: 11919
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969v.jpg
+resource.item: 03969
+resource.larger_s: 27404742
+resource.large_s: 248282
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03969u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03969_150px.jpg
+resource.id: ppmsc.03969
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03969/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20009r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20009
+resource.medium_s: 152725
+resource.small_s: 77027
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20009v.jpg
+resource.item: 20009
+resource.larger_s: 40736134
+resource.large_s: 773444
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20000/20009u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20009_150px.jpg
+resource.id: prokc.20009
+resource.link: https://www.loc.gov/pictures/resource/prokc.20009/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10009r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10009
+resource.medium_s: 70507
+resource.small_s: 5730
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10009v.jpg
+resource.item: 10009
+resource.larger_s: 12237552
+resource.large_s: 391738
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10000/10009u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10009_150px.jpg
+resource.id: prok.10009
+resource.link: https://www.loc.gov/pictures/resource/prok.10009/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00009r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00009a.tif
+resource.largest_s: 70760404
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00009
+resource.medium_s: 38914
+resource.small_s: 3329
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00009v.jpg
+resource.item: 00009
+resource.larger_s: 35414018
+resource.large_s: 205490
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00009u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00009_150px.jpg
+resource.id: prok.00009
+resource.link: https://www.loc.gov/pictures/resource/prok.00009/

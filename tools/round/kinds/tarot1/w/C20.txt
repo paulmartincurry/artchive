@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Sola_Busca_48_-_Queen_of_Coins.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Card from the [[:en:Sola Busca tarot|Sola Busca tarot deck]], created in Italy during the late 15th century, housed at the Albertina Museum in Vienna
+|date = 1491
+|source = https://sammlungenonline.albertina.at/#/query/e3e27560-95e2-4051-99b0-347170d8af89
+|author = {{unknown|author}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sola-Busca tarot cards in the Albertina]]
+[[Category:Uploaded with VicuñaUploader]]
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+h in 1845. Four unpainted cards are also housed in Hamburg and Paris. ==Influence == The similarities between the artwork of the Minor Arcana of the Waite-Smith deck and Sola-Busca's plain suits has led some scholars to suggest that artist Pamela Colman Smith drew inspiration from the earlier work. Smith created the art for her deck two years after the acquisition of photographs of the Sola-Busca deck by the British Museum, and likely saw the cards on display there. Notable similarities include the Three of Swords and the Ten of Wands in the Rider deck, which is very similar to the Ten of Swords in the Sola-Busca deck. It also adopted the same idiosyncratic position for Strength, in its Major Arcana. ==Research== In 
+
+Evidence strings:
+Smith created the art for her deck two years after the acquisition of photographs of the Sola-Busca deck by the British Museum

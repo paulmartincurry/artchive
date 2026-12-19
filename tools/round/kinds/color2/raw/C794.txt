@@ -1,0 +1,90 @@
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Louis-Jean Lumière}}{{Creator:Auguste-Marie-Louis-Nicolas Lumière}}
+ |author             = 
+ |title              = [Peacock]
+ |description        = ; Autochrome; Transparencies
+ |object type        = 
+ |date               = {{other date|~|1907}}
+ |medium             = Autochrome
+ |dimensions         = 13.0 x 17.7 cm (5 1/8 x 7in.)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Photographs
+ |accession number   = 2005.100.1155
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Gilman Collection, Gift of The Howard Gilman Foundation, 2005
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/285665{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = -Peacock- MET DP170760
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/ph/original/DP170760.jpg
+}}
+
+<!-- <metadata_mapped_json>{"accession number":"2005.100.1155","artist":"Louis-Jean Lumi\u00e8re|Auguste-Marie-Louis-Nicolas Lumi\u00e8re","author":null,"credit line":"Gilman Collection, Gift of The Howard Gilman Foundation, 2005","date":"ca. 1907","demo":null,"department":"Photographs","description":"; Autochrome; Transparencies","dimensions":"13.0 x 17.7 cm (5 1\/8 x 7in.)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Autochrome","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/285665","strict":null,"title":"[Peacock]","wikidata":"","wikidata_cat":null,"gwtoolset-title":"-Peacock- MET DP170760","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/ph\/original\/DP170760.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;13.0 x 17.7 cm (5 1/8 x 7in.)&lt;/Dimensions&gt;
+    &lt;Title&gt;[Peacock]&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Artist&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;2005.100.1155&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1912&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Photographs&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Autochrome&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1902&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Autochrome&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Louis-Jean Lumière|Auguste-Marie-Louis-Nicolas Lumière&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;ca. 1907&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1948      |1954      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;French, Besançon 1864–1948 Bandol|French, Besançon 1862–1954 Lyon&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;French|French&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Lumière, Louis-Jean|Lumière, Auguste-Marie-Louis-Nicolas&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Gilman Collection, Gift of The Howard Gilman Foundation, 2005&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Transparencies&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/285665&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1864      |1862      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;285665&lt;/Object_ID&gt;
+    &lt;Artist_Suffix&gt;and&lt;/Artist_Suffix&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/ph/original/DP170760.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;-Peacock- MET DP170760&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+[[Category:Autochromes by Auguste and Louis Lumière]]
+[[Category:Gilman Collection]]
+[[Category:Gift of The Howard Gilman Foundation]]

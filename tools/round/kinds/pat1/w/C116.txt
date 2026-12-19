@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_G._J._Kinemann_and_J._De_Zamora's_Revolving_Trapeze_-_NARA_-_5928298.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for G. J. Kinemann and J. De Zamora's Revolving Trapeze
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 5928298
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1896-09-08
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 567,543_Sheet_1
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]
+
+Evidence strings:
+Date = 1896-09-08

@@ -1,0 +1,38 @@
+Record (https://commons.wikimedia.org/wiki/File:Samuel_Colt's_Improvement_in_fire_arms_-_NARA_-_102278478.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Samuel Colt's Improvement in fire arms
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 102278478
+ | Local identifier        = 241-PATENTUT-1304
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1837}} &ndash; {{date|1911}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+From https://en.wikipedia.org/wiki/Samuel_Colt (fetched 19 Dec 2026):
+till impressive. Sent to boarding school, he amused his classmates with pyrotechnics. In 1830, a July 4 accident caused a fire that ended his schooling, and his father sent him away to learn the seaman's trade. On a voyage to Calcutta aboard the brig Corvo, Colt had the idea for a type of revolver, inspired by capstans and windlasses, which have a ratchet-and-pawl mechanism he would later say gave him the idea for his revolver designs. On the Corvo, Colt made a wooden model of a pepperbox revolver out of scrap wood. It differed from other pepperbox revolvers at the time in that it allowed the shooter to rotate the cylinder by t
+
+From https://en.wikipedia.org/wiki/Samuel_Colt (fetched 19 Dec 2026):
+nd his father sent him away to learn the seaman's trade. On a voyage to Calcutta aboard the brig Corvo, Colt had the idea for a type of revolver, inspired by capstans and windlasses, which have a ratchet-and-pawl mechanism he would later say gave him the idea for his revolver designs. On the Corvo, Colt made a wooden model of a pepperbox revolver out of scrap wood. It differed from other pepperbox revolvers at the time in that it allowed the shooter to rotate the cylinder by the action of cocking the hammer, with an attached pawl turning the cylinder, which was then locked firmly in alignment with one of the barrels by a bolt, a great improvement over the ea
+
+Evidence strings:
+inspired by capstans and windlasses
+Colt made a wooden model of a pepperbox revolver out of scrap wood

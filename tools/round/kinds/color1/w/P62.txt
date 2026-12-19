@@ -1,0 +1,108 @@
+Record (https://www.loc.gov/pictures/item/2018680213/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03956
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21745
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11745
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01745
+title: Aist ( ti u d v Bukhari e )
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680213/
+other_control_numbers: 20770388
+other_control_numbers: prk2000001477
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Study of a Stork's Nest. A stork, traditionally a symbol of good luck among the Turkic peoples, sits in her nest at the top of a palace wall in Bukhara in Central Asia.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 116.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:08:47Z
+summary: A stork in its nest, atop a building.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680213/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Stork (scene in Bukhara)
+id: 2018680213
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 8011 [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Nests.
+subjects.title: Nests.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Storks.
+subjects.title: Storks.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Bukhoro.
+subjects.title: Uzbekistan--Bukhoro.
+source_modified: 2020-09-21T20:45:42Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03956 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21745 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11745 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01745 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T08:08:40Z
+control_number: 2018680213
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Bukhoro
+place.title: Uzbekistan--Bukhoro
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03956
+resource.medium_s: 66391
+resource.small_s: 8904
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956v.jpg
+resource.item: 03956
+resource.larger_s: 27760210
+resource.large_s: 139752
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03956u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03956_150px.jpg
+resource.id: ppmsc.03956
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03956/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21745r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21745
+resource.medium_s: 120514
+resource.small_s: 74166
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21745v.jpg
+resource.item: 21745
+resource.larger_s: 41112054
+resource.large_s: 566948
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21700/21745u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-servi
+
+Evidence strings:
+A stork, traditionally a symbol of good luck among the Turkic peoples, sits in her nest at the top of a palace wall in Bukhara

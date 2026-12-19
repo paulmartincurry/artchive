@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Katherine_Stieglitz_autochrome.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Katherine Stieglitz
+
+From: Alfred Stieglitz / Georgia O'Keeffe archive 	
+Autochrome attributed to Stieglitz, but may possibly be the work of Edward Steichen or Frank Eugene.}}
+|Source         =https://brbl-dl.library.yale.edu/vufind/Record/3520015
+|Author         ={{Creator:Alfred Stieglitz|attributed to}}
+|Date           ={{circa|1910}}
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+===== Photograph =====
+{{PD-old-auto-expired|deathyear=1946}}
+
+[[Category:Portrait photographs by Alfred Stieglitz]]
+[[Category:1910 portrait photographs]]
+[[Category:Files uploaded by PDTillman]]
+[[Category:Autochromes by Alfred Stieglitz]]
+[[Category:Portrait photographs of women at half length]]
+[[Category:Katherine Stieglitz]]
+
+From https://en.wikipedia.org/wiki/Alfred_Stieglitz (fetched 19 Dec 2026):
+ own work, Picturesque Bits of New York and Other Studies. He continued to exhibit in shows in Europe and the U.S., and by 1898 he had gained a solid reputation as a photographer. He was paid $75 ({{inflation|US|75|1898|fmt=eq}}) for his favorite print, Winter – Fifth Avenue. On September 27, 1898, Stieglitz's daughter, Katherine "Kitty", was born. Using Emmy's inheritance, the couple hired a governess, cook and a chambermaid. Stieglitz worked at the same pace as before the birth of his daughter, and as a result, the couple predominantly lived separate lives under the same roof. In May 1899, Stieglitz was given a one-man exhibition, consisti
+
+Evidence strings:
+Stieglitz's daughter, Katherine "Kitty", was born

@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=c. 1907 self-portrait autochrome by Alfred Stieglitz}}
+|date=1907
+|source=https://www.nga.gov/collection/art-object-page.35446.html
+|author={{Creator:Alfred Stieglitz}}
+|permission=
+|other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|1946}}
+
+[[Category:Autochromes by Alfred Stieglitz]]
+[[Category:Photographs in the National Gallery of Art (Washington, D.C.)]]
+[[Category:1900s self-portrait photographs]]
+[[Category:Photographs of Alfred Stieglitz]]
+[[Category:1907 portrait photographs of men]]

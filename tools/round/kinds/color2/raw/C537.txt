@@ -1,0 +1,38 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Photographie d'un autochrome 
+Prêtre en tenue d'officiant (dhoti orange, torse nu)
+dans le temple jaïn de Hathi Singh
+Ahmedabad, 20/12/1913
+inv. A 4 177
+Exposition "Infiniment Indes"
+Musée Albert-Khan, Boulogne-Billancourt, 92                             
+
+Portraits, scènes de vie, architecture… : les "Archives de la planète" représentent un témoignage photographique et cinématographique unique du quotidien des habitants du monde au début du XXe siècle.
+
+Les missions financées par Albert Kahn dans plus de 50 pays ont permis de réunir une collection exceptionnelle d’autochromes et de films en noir et blanc.
+| Source      = [https://www.flickr.com/photos/dalbera/2792133135/ "Infiniment Indes" (Musée Albert-Khan)]
+| Date        = Original photograph: {{Date|1913|12|20}}<br />Reproduction: {{Date|2008|08|24}} 14:01
+| Author      = Original photograph: Stéphane Passet (1875-1942)<br />Reproduction: [https://www.flickr.com/people/72746018@N00  Jean-Pierre Dalbéra] from Paris, France
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|48.841686|2.226855|source:Flickr}}
+
+=={{int:license-header}}==
+===Original photograph:===
+{{PD-1923}}{{PD-old-70}}
+===Reproduction:===
+{{cc-by-2.0}}
+{{flickrreview|File Upload Bot (Magnus Manske)|2013-02-15}}
+
+[[Category:Hutheesing Jain Temple]]
+[[Category:1913 in Gujarat]]
+[[Category:Autochromes by Stéphane Passet]]
+[[Category:Photographs by Jean-Pierre Dalbéra]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Taken with Sony DSC-H5]]
+[[Category:Religious buildings in India photographed in 1913]]
+[[Category:Ahmedabad in the 1910s]]
+[[Category:1913 in Jainism]]
+[[Category:Jain temples photographed in the 1910s]]

@@ -1,0 +1,37 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist     ={{Creator:Stéphane Passet}}
+|title      ={{title     |zh=1913年，库伦郊外的一位猎人。
+                         |fr=Chasseur mongol, environs d'Ourga, Mongolie, 20 juillet 1913. 
+                         |en=Hunter, near Urga, Mongolia.}}
+|description={{langswitch|zh=1913年，库伦郊外的一位猎人。
+                         |fr=Chasseur mongol, environs d'Ourga, Mongolie, 20 juillet 1913. Autochrome de Stéphane Passet
+                         |en=Hunter, near Urga, Mongolia. Autochrome.}}
+|date       =1913-07-20
+|object type=painting
+|medium     ={{Technique|painting}}
+|dimensions =
+|institution=
+|location=Département des Hauts-de-Seine. [http://albert-kahn.hauts-de-seine.fr/archives-de-la-planete/mappemonde/asie/mongolie/#Mongolie-en-autochromes/]
+|accession number=inv.A 3 948 S
+|source     =http://article.yeeyan.org/view/212040/286071
+|other versions=
+|wikidata   =Q123915024
+}}
+
+=={{int:license-header}}==
+{{PD-art-old-100-1923}}
+
+[[Category:Autochromes by Stéphane Passet]]
+[[Category:1913 in Mongolia]]
+[[Category:1913 in Asia]]
+[[Category:Conical hats]]
+[[Category:Horses of Mongolia]]
+[[Category:Hunters from Mongolia]]
+[[Category:Hunting in Mongolia]]
+[[Category:Male people with firearms]]
+[[Category:Mongolia in the 1910s]]
+[[Category:Pointed hats]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Saddled horses]]
+[[Category:Saddles in Mongolia]]

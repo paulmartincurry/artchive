@@ -1,0 +1,110 @@
+Record (https://www.loc.gov/pictures/item/2018679177/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04652
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20253
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10253
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00253
+title: ti u d u vodopada Kivach. [Ri e ka Suna]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679177/
+other_control_numbers: 20769319
+other_control_numbers: prk2000000438
+notes.note: Very similar view is in negative LC-P87-2031, which is broken.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Murmansk Railway, Russian Empire, LOT 10334, no. 32.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:51:29Z
+summary: Prokudin-Gorskii, reclined on boulders, near rapids.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Self-portraits.
+formats.title: Self-portraits.
+marc: https://www.loc.gov/pictures/item/2018679177/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1915]
+title_translation: Study near the Kivach waterfall. [Suna River]
+id: 2018679177
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 2032 [P&P] LOT 10334,
+sort_date: 1915
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C--1863-1944.
+subjects.title: Prokudin-Gorski , Serge  Mikha lovich,--1863-1944.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rapids.
+subjects.title: Rapids.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rivers.
+subjects.title: Rivers.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Karelia.
+subjects.title: Russia (Federation)--Karelia.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Suna%20River.
+subjects.title: Russia (Federation)--Suna River.
+source_modified: 2020-09-21T21:12:20Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04652 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20253 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10253 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00253 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652_150px.jpg
+date: [1915]
+created: 2020-10-06T05:51:22Z
+control_number: 2018679177
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Karelia
+place.title: Russia (Federation)--Karelia
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Suna%20River
+place.title: Russia (Federation)--Suna River
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04652
+resource.medium_s: 97170
+resource.small_s: 15453
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652v.jpg
+resource.item: 04652
+resource.larger_s: 25125454
+resource.large_s: 202984
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04600/04652u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04652_150px.jpg
+resource.id: ppmsc.04652
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04652/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20200/20253r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20253
+resource.medium_s: 147079
+resource.small_s: 78408
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20200/2025
+
+From https://en.wikipedia.org/wiki/Sergey_Prokudin-Gorsky (fetched 19 Dec 2026):
+ore powerful three-color projector for Miethe. It, too, was commercially available. ===Exposures=== The required exposure time depended on the lighting conditions, the sensitivity of the photographic plate, and the camera lens aperture used. In a letter to Leo Tolstoy requesting a portrait sitting, Prokudin-Gorsky described the exposure as taking one to three seconds, but later, when recollecting his time with Tolstoy, he described a six-second exposure on a sunny day. Blaise Agüera y Arcas studied one landscape view, photographed in broad daylight but showing a clear, well-defined moon, and used the moon's movement to estimate that the whole procedure of three
+
+Evidence strings:
+Study near the Kivach waterfall. [Suna River]
+Prokudin-Gorsky described the exposure as taking one to three seconds

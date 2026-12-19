@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Bey_Hamam_of_Thessaloniki.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Bey Hamam (Public Baths) of Thessaloniki, 1913. 
+The sign "Men's Bath" is written in both Greek and Bulgarian languages}}
+|Source         =https://parallaximag.gr/thessaloniki/chartis-tis-polis/architektonika-diamantia-vorios-tis
+|Author         =Auguste Léon (1857-1942)
+|Date           =1913
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Autochromes by Auguste Léon]]
+[[Category:1913 in Thessaloniki]]
+
+From https://en.wikipedia.org/wiki/Bey_Hamam (fetched 19 Dec 2026):
+circa 1913, shortly after the end of Ottoman rule. A sign on the main entrance reads "Men's Bath" in Greek and Bulgarian languages.]] Bey Hamam, alternatively known as the "Baths of Paradise", is a Turkish bathhouse located along Egnatia Street in Thessaloniki, east of Panagia Chalkeon. ==History== Built in 1444 by sultan Murad II, it was the first Ottoman bath in Thessaloniki and the most important one still standing throughout Greece. For this reason, it is a part of those few important vestiges of Ottoman culture remaining in Thessaloniki and Greece in general. It is a double bath, with two separate parts for men and women. The male quarters are the most spacious and 
+
+Evidence strings:
+Built in 1444 by sultan Murad II, it was the first Ottoman bath in Thessaloniki

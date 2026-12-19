@@ -1,0 +1,28 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description = {{en|1=Copy 3 has variant title on plate XVIIa. Phillips, 1330 Available also through the Library of Congress Web site as a raster image. AACR2 Copy 2 replaced with another copy 4/2000}}
+|date = 1874
+|author = United States. Census Office. 9Th Census; Walker, Francis Amasa
+|source = https://www.loc.gov/item/05019329/
+|permission = {{LOC-map|id=g3701gm.gct00008}}
+|other versions = <gallery>
+Statistical atlas of the United States based on the results of the ninth census 1870 with contributions from many eminent men of science and several departments of the government LOC 05019329-29.tif
+</gallery>
+|other fields 1 =
+ {{information field|name=Title|value=Statistical atlas of the United States based on the results of the ninth census 1870 with contributions from many eminent men of science and several departments of the government}}
+ {{information field|name=Shelf ID|value=G1201.G1 U53 1874 HA201 1870 .E}}
+ {{information field|name=Parent|value=https://www.loc.gov/resource/g3701gm.gct00297/}}
+ {{information field|name=Sheet title|value=Map Showing in Five Degrees of Density the Distribution of Woodland}}
+|other fields =
+ {{information field|name=Location|value=United States}}
+ {{information field|name=Part of|value=American Memory · Catalog · Geography And Map Division · Cultural Landscapes}}
+ {{information field|name=Subject|value=United States · Statistics · Census · Maps}}
+}}
+
+=={{int:License-header}}==
+{{PD-Art|PD-old-100-1923}}
+
+
+[[Category:Images uploaded by Fæ]]
+[[Category:1870 Statistical Atlas of the United States]]

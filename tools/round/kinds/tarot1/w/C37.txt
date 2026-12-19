@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_04_Emperor.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Emperor card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+ Smith circa 1912.jpg |alt2= |caption2= |footer=A. E. Waite and Pamela Colman Smith }} The Rider–Waite Tarot is a popular deck for tarot card reading, first published by William Rider & Son in 1909, based on the instructions of academic and mystic A. E. Waite and illustrated by Pamela Colman Smith, both members of the Hermetic Order of the Golden Dawn. Also known as the Waite–Smith, Rider–Waite–Smith (RWS), or Rider Tarot, the deck has been published in numerous editions and inspired a wide array of variants and imitations. Estimates suggest over 100 million copies of the deck circulate across over 20 countries. == Overview == The Rider–Waite ta
+
+Evidence strings:
+both members of the Hermetic Order of the Golden Dawn

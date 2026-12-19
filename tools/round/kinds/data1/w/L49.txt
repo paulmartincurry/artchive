@@ -1,0 +1,86 @@
+Record (https://www.loc.gov/pictures/item/2013650370/), fetched 19 Dec 2026:
+source_created: 2014-02-05T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33905
+title: [A series of statistical charts illustrating the condition of the descendants of former African slaves now in residence in the United States of America] Occupations in which American Negroes are engaged /
+medium_brief: 1 drawing :
+service_medium: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+stmt_of_responsibility: Done by Atlanta University.
+link: https://www.loc.gov/pictures/item/2013650370/
+other_control_numbers: 18031506
+notes.note: Title from LOT 11931, no. 37; part title from item.
+notes.note: Chart prepared by Atlanta University students for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: Text in English and French.
+notes.note: Drawn on opposite side of LOT 11931, no. 44.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+modified: 2016-09-13T03:35:12Z
+summary: Bar graph shows percentage of African Americans in various occupations by sex.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Maps--1890-1900.
+formats.title: Maps--1890-1900.
+marc: https://www.loc.gov/pictures/item/2013650370/marc/
+mediums.medium: 1 drawing : ink and watercolor ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Atlanta%20University.
+related_names.title: Atlanta University.
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963
+related_names.role: collector
+related_names.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963
+created_published: [ca. 1900]
+id: 2013650370
+raw_collections: anedub
+raw_collections: diof
+raw_collections: pp
+call_number: LOT 11931, no. 43 (M) [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--1800-1890.
+subjects.title: African Americans--Economic & social conditions--1800-1890.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Employment--1800-1890.
+subjects.title: African Americans--Employment--1800-1890.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Occupations--1800-1890.
+subjects.title: Occupations--1800-1890.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1800-1890.
+subjects.title: Demography--1800-1890.
+source_modified: 2016-09-12T10:42:33Z
+reproduction_number: LC-DIG-ppmsca-33905 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905_150px.jpg
+date: [ca. 1900]
+created: 2016-09-13T03:35:12Z
+control_number: 2013650370
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905r.jpg
+resource.largest: https://cdn.loc.gov/master/pnp/ppmsca/33900/33905a.tif
+resource.largest_s: 49169824
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33905
+resource.medium_s: 39009
+resource.small_s: 13805
+resource.large: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905v.jpg
+resource.item: 33905
+resource.larger_s: 24604548
+resource.large_s: 197962
+resource.larger: https://cdn.loc.gov/master/pnp/ppmsca/33900/33905u.tif
+resource.aggregate: ppmsca
+resource.small: https://cdn.loc.gov/service/pnp/ppmsca/33900/33905_150px.jpg
+resource.id: ppmsca.33905
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33905/
+
+From https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes (fetched 19 Dec 2026):
+sses and the interiors of homes. The exhibit was separate from United States national building, within the shared space of the Palace of Social Economy and Congresses with maps detailing U.S. resources, New York City tenement models, and information on labor unions, railroad pensions and libraries. It was displayed from April to November 1900 and over 50 million people passed through. Mainstream American newspapers generally ignored the existence of the Negro Exhibit, and the U.S. commissioner-general failed to mention the Negro Exhibit in his comprehensive article published in the North American Review. Still, the Negro Exhibit occupied one fourth of the total exhibition space
+
+Evidence strings:
+Bar graph shows percentage of African Americans in various occupations by sex.
+It was displayed from April to November 1900 and over 50 million people passed through

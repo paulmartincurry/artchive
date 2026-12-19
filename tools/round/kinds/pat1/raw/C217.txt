@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=French_patent_205155_of_19_April_1890 for Clement Ader Avion}}
+|Source={{own}}, photographed at Musee des Arts et Metiers
+|Author=[[User:PHGCOM|PHGCOM]]
+|Date=1890
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-3.0|GFDL}}
+
+[[Category:Aviation patents]]
+[[Category:Aviation patent drawings]]
+[[Category:Clément Ader]]
+[[Category:Ader Éole]]
+[[Category:Taken with Sony DSC-T10]]

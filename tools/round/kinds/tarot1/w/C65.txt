@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Cups_11.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Page of Cups card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+, U.S. Games Systems published a commemorative deck titled "The Smith–Waite Centennial Deck" as part of The Pamela Colman Smith Commemorative Set celebrating the hundredth anniversary of the 1909 deck. This deck notably places Smith's name first and omits the publisher's name (Rider). In this vein, some contemporary tarot readers call the original deck and its various iterations the "Smith–Waite deck" in order to give proper credit to Smith's contribution to the deck. == Copyright status == The original version of the Rider–Waite Tarot is in the public domain in all countries that have a copyright term of 70 years or fewer after the death of the last co-author. This includes the United Kingdom, 
+
+Evidence strings:
+some contemporary tarot readers call the original deck and its various iterations the "Smith–Waite deck"

@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Bloemstudie,_RP-F-2014-68.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Bloemstudie<br>'''Objecttype:''' foto <br>'''Objectnummer:''' RP-F-2014-68<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' fotograaf: anoniem<br>'''Plaats vervaardiging:''' Frankrijk (mogelijk)<br>'''Datering:''' 1907 - 1935<br>'''Fysieke kenmerken:''' autochrome<br>'''Techniek:''' autochrome<br>'''Afmetingen:''' h 161 mm × b 119 mm<br><br><big>'''Verwerving en rechten'''</big><br>'''Verwerving:''' aankoop 12-feb-2015<br>'''Copyright:''' Publiek domein}}
+|Date= {{between|1907|1935}}
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.575422
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Autochromes in the Rijksmuseum Amsterdam]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+de layer) and the mosaic chrominance filter (the colored potato starch grain layer) remained precisely aligned and were distributed together, so that light was filtered in situ. Each starch grain remained in alignment with the corresponding microscopic area of silver halide emulsion coated over it. When the finished image was viewed by transmitted light, each bit of the silver image acted as a micro-filter, allowing more or less light to pass through the corresponding colored starch grain, recreating the original proportions of the three colors. At normal viewing distances, the light coming through the individual grains blended together in the eye
+
+Evidence strings:
+Bloemstudie
+When the finished image was viewed by transmitted light

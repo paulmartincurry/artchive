@@ -1,0 +1,32 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for Margaret E. Knight's Bag Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 12007669
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1871-07-11
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 116,842
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 1).jpg|Page 1
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 2).jpg|Page 2
+Patent Drawing for Margaret E. Knight's Bag Machine - NARA - 12007669 (page 3).jpg|Page 3
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]

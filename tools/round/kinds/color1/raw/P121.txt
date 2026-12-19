@@ -1,0 +1,144 @@
+source_created: 2001-03-26T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03959
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21886
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11886
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01886
+title: mir Bukharsk  . Bukhara
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681340/
+other_control_numbers: 20771565
+other_control_numbers: prk2001000001
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Ethnic Diversity: The Emir of Bukhara, Alim Khan (1880-1944), poses solemnly for his portrait, taken in 1911 shortly after his accession. As ruler of an autonomous city-state in Islamic Central Asia, the Emir presided over the internal affairs of his emirate as absolute monarch, although since the mid-1800s Bukhara had been a vassal state of the Russian Empire. With the establishment of Soviet power in Bukhara in 1920, the Emir fled to Afghanistan where he died in 1944.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 232.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+notes.note: Published in: "The World and Its Cultures" chapter of the ebook Great Photographs from the Library of Congress, 2013.
+modified: 2020-10-06T08:09:20Z
+summary: Alim Khan, Emir of Bukhara, seated holding sword.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018681340/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1911]
+title_translation: Emir of Bukhara. Bukhara
+id: 2018681340
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+raw_collections: wdl
+raw_collections: wdl1
+call_number: LC-P87- 8086A-2 [P&P] LOT 10338,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rulers.
+subjects.title: Rulers.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Clothing%20%26%20dress.
+subjects.title: Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Bukhoro.
+subjects.title: Uzbekistan--Bukhoro.
+source_modified: 2020-09-21T21:12:46Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03959 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21886 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11886 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01886 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959_150px.jpg
+date: [1911]
+created: 2020-10-06T08:09:14Z
+control_number: 2018681340
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Bukhoro
+place.title: Uzbekistan--Bukhoro
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1911]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03959
+resource.medium_s: 110014
+resource.small_s: 10967
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959v.jpg
+resource.item: 03959
+resource.larger_s: 28369366
+resource.large_s: 259263
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03959u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03959_150px.jpg
+resource.id: ppmsc.03959
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03959/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21886r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21886
+resource.medium_s: 146416
+resource.small_s: 77749
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21886v.jpg
+resource.item: 21886
+resource.larger_s: 41024374
+resource.large_s: 755597
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21800/21886u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21886_150px.jpg
+resource.id: prokc.21886
+resource.link: https://www.loc.gov/pictures/resource/prokc.21886/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11886r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11886
+resource.medium_s: 69497
+resource.small_s: 5676
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11886v.jpg
+resource.item: 11886
+resource.larger_s: 12223424
+resource.large_s: 384635
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11800/11886u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11886_150px.jpg
+resource.id: prok.11886
+resource.link: https://www.loc.gov/pictures/resource/prok.11886/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01886r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01800/01886a.tif
+resource.largest_s: 71288266
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01886
+resource.medium_s: 35623
+resource.small_s: 3287
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01886v.jpg
+resource.item: 01886
+resource.larger_s: 35678116
+resource.large_s: 183699
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01800/01886u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01886_150px.jpg
+resource.id: prok.01886
+resource.link: https://www.loc.gov/pictures/resource/prok.01886/

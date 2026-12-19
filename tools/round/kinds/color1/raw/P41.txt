@@ -1,0 +1,138 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03946
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21541
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11541
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01541
+title: Monastyrsk e prudy. Novy  A on [monastyr ]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679782/
+other_control_numbers: 20769942
+other_control_numbers: prk2000001044
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Caucasus and Black Sea area, Russian Empire, LOT 10336, no. 144.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:28:18Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018679782/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Monastery ponds. Novyi Afon [monastery]
+id: 2018679782
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 7074 [P&P] LOT 10336,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Lakes%20%26%20ponds.
+subjects.title: Lakes & ponds.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Willows.
+subjects.title: Willows.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Wooden%20buildings.
+subjects.title: Wooden buildings.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Caucasus.
+subjects.title: Caucasus.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Georgia%20%28Republic%29--Novy%20%20Afon.
+subjects.title: Georgia (Republic)--Novy  Afon.
+source_modified: 2020-09-21T21:27:21Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03946 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21541 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11541 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01541 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T07:28:11Z
+control_number: 2018679782
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Caucasus
+place.title: Caucasus
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Georgia%20%28Republic%29--Novy%20%20Afon
+place.title: Georgia (Republic)--Novy  Afon
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03946
+resource.medium_s: 176141
+resource.small_s: 15810
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946v.jpg
+resource.item: 03946
+resource.larger_s: 22378786
+resource.large_s: 411941
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03946u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03946_150px.jpg
+resource.id: ppmsc.03946
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03946/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21541r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21541
+resource.medium_s: 182122
+resource.small_s: 79746
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21541v.jpg
+resource.item: 21541
+resource.larger_s: 42316758
+resource.large_s: 1028106
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21500/21541u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21541_150px.jpg
+resource.id: prokc.21541
+resource.link: https://www.loc.gov/pictures/resource/prokc.21541/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11541r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11541
+resource.medium_s: 105127
+resource.small_s: 7754
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11541v.jpg
+resource.item: 11541
+resource.larger_s: 12482350
+resource.large_s: 482316
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11500/11541u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11541_150px.jpg
+resource.id: prok.11541
+resource.link: https://www.loc.gov/pictures/resource/prok.11541/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01541r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01500/01541a.tif
+resource.largest_s: 73573938
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01541
+resource.medium_s: 48098
+resource.small_s: 3803
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01541v.jpg
+resource.item: 01541
+resource.larger_s: 36821224
+resource.large_s: 221088
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01500/01541u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01541_150px.jpg
+resource.id: prok.01541
+resource.link: https://www.loc.gov/pictures/resource/prok.01541/

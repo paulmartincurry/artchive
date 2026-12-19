@@ -1,0 +1,87 @@
+Record (https://www.loc.gov/pictures/item/2014645374/), fetched 19 Dec 2026:
+source_created: 2014-02-12T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33921
+title: [A series of statistical charts illustrating the condition of the descendants of former African slaves now in residence in the United States of America] Mortality of American Negroes.
+medium_brief: 1 drawing :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+link: https://www.loc.gov/pictures/item/2014645374/
+other_control_numbers: 18041155
+notes.note: Title from LOT 11931, no. 37; part title from item.
+notes.note: Chart prepared by Atlanta University students for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: Text in English and French.
+notes.note: Drawn on opposite side of LOT 11931, no. 59.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+notes.note: Exhibited: "Charting Modern Design at the 1900 Paris World's Fair" at the Cooper Hewitt, Smithsonian Design Museum (CHSDM), 2 E 91ST Street, New York, NY 10128, November 17, 2022 - May 29, 2023.
+modified: 2021-11-23T06:45:41Z
+summary: Bar graph shows mortality rates of African Americans in Philadelphia and the United States.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Graphs--1890-1900.
+formats.title: Graphs--1890-1900.
+marc: https://www.loc.gov/pictures/item/2014645374/marc/
+mediums.medium: 1 drawing : ink and watercolor ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963
+related_names.role: collector
+related_names.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Atlanta%20University.
+related_names.title: Atlanta University.
+created_published: [ca. 1900]
+id: 2014645374
+raw_collections: 9
+raw_collections: anedub
+raw_collections: diof
+raw_collections: exh
+raw_collections: l5260
+raw_collections: pp
+call_number: LOT 11931, no. 58 (M) [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--1890-1900.
+subjects.title: African Americans--Economic & social conditions--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Death--1890-1900.
+subjects.title: Death--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1890-1900.
+subjects.title: Demography--1890-1900.
+source_modified: 2021-11-22T11:19:36Z
+reproduction_number: LC-DIG-ppmsca-33921 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921_150px.jpg
+date: [ca. 1900]
+created: 2021-11-23T06:45:39Z
+control_number: 2014645374
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33900/33921a.tif
+resource.largest_s: 39070360
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33921
+resource.medium_s: 32297
+resource.small_s: 12715
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921v.jpg
+resource.item: 33921
+resource.larger_s: 19551252
+resource.large_s: 176836
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33900/33921u.tif
+resource.aggregate: ppmsca
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33921_150px.jpg
+resource.id: ppmsca.33921
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33921/
+
+From https://en.wikipedia.org/wiki/W._E._B._Du_Bois (fetched 19 Dec 2026):
+two years at Wilberforce, Du Bois accepted a one-year research job from the University of Pennsylvania as an "assistant in sociology" in the summer of 1896. He performed sociological field research in Philadelphia's African-American neighborhoods, which formed the foundation for his landmark study, The Philadelphia Negro, published in 1899 while he was teaching at Atlanta University. It was the first case study of a black community in the United States.{{sfn|Horne|2010|pp=23–24}}{{efn| Among his Philadelphia consultants on the project was William Henry Dorsey, an artist who collected documents, paintings and artifacts pertaining to B
+
+Evidence strings:
+Bar graph shows mortality rates of African Americans in Philadelphia and the United States.
+The Philadelphia Negro, published in 1899

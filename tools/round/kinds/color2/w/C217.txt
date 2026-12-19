@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:True-colour_photograph_-_Peshawar,_Punjab,_India._A_street_in_1914.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=True-colour photograph - Peshawar, Punjab, India. A street in 1914.}}
+|date={{other date|~|1914}}
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/peshawar-punjab-indes-une-rue/617a7a3ecf8b8968b3357b8a?page=accueil&q=punjab&pos=18&pgn=1
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:Punjab region]]
+[[Category:History of Lahore]]
+[[Category:Peshawar District]]
+[[Category:Peshawar]]
+[[Category:Culture of the Punjab region]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+ts of violet and blue light, parts of the spectrum to which the emulsion was overly sensitive. Because of the light loss due to all the filtering, Autochrome plates required much longer exposures than black-and-white plates and films, which meant that a tripod or other stand had to be used and that it was not practical to photograph moving subjects. The plate was reversal-processed into a positive transparency {{Ndash}}that is, the plate was first developed into a negative image but not "fixed", then the silver forming the negative image was chemically removed, then the remaining silver halide was exposed to light and developed, producing a p
+
+Evidence strings:
+Peshawar, Punjab, India. A street in 1914
+it was not practical to photograph moving subjects

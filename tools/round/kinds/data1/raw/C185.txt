@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Book
+|author = 
+:Bradford, Thomas G.
+:Tisdale, E.
+:Croome, W.
+:Andrews, J.
+:Boynton, G.W. & Co.
+|illustrator = 
+|title = Comparative lengths of rivers. (inset) Distribution of vegetables, and snow line. (to accompany) A Comprehensive Atlas, Geographical, Historical & Commercial. By T.G. Bradford. Boston: American Stationers' Company. Entered ... 1835, by Thos. G. Bradford ... Massachusetts.
+|volume = 
+|publisher = American Stationer's Co., Boston
+|source = 
+:{{Internet Archive link|dr_comparative-lengths-of-rivers-inset-distribution-of-vegetables-and-snow-2120015}}
+:https://archive.org/download/dr_comparative-lengths-of-rivers-inset-distribution-of-vegetables-and-snow-2120015/2120015.jpg
+|accession number = dr_comparative-lengths-of-rivers-inset-distribution-of-vegetables-and-snow-2120015
+|series title = 
+|language = 
+|description = <p>Zoomable full resolution image available at [https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~265924~90040565 davidrumsey.com].</p><p>This image [//www.davidrumsey.com/luna/servlet/view/search?q=list_no=%222120.015%22 2120.015] is a part of image group [https://www.davidrumsey.com/luna/servlet/view/search?q=pub_list_no=%222120.000%22 2120.000].</p><p>In full color. View showing the comparative Lengths of the Principal Rivers in North and South America, Europe, Asia and Africa. The rivers have been necessarily straightened to indicate the lengths of the rivers. Also showing comparative heights of mountains, snow level, and distribution of vegetation in each zone.</p><p>Has Texas as a republic; 3rd edition; full color in the maps. One page of text describes Texas. This edition has same extra maps as the second edition. Florida is enlarged. An additional map has been glued into this copy titled "The World On Mercator's Projection" published by Harper & Brothers, New York, and engraved by Charles Copley, New York. Bound in untitled half leather marbled paper covered boards.</p><p>Martin/Martin 31.</p>
+<br>Subjects: Rivers
+|permission = Images may be downloaded and used following Creative Commons CC BY-NC-SA 3.0 license. Image credit should be given to "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries."  Please contact the David Rumsey Map Collection for commercial use. [https://www.davidrumsey.com/about/copyright-and-permissions https://www.davidrumsey.com/about/copyright-and-permissions]
+|publication date = 1838
+|notes = 
+|department = IA Collections: david-rumsey-map-collection
+|noimage = 1
+}}
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+{{DEFAULTSORT:comparative-lengths-of-rivers-inset-distribution-of-vegetables-and-snow-2120015}}
+[[Category:David Rumsey Historical Map Collection]]
+[[Category:Books uploaded by Fæ]]
+[[Category:Images dezoomed by Fæ]]

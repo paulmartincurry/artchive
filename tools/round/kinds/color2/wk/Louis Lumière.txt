@@ -1,0 +1,42 @@
+{{Short description|French inventor (1864–1948)}}
+{{Expand French|topic=bio|Louis Lumière|date=February 2020}}
+{{Infobox engineer
+|image                = Louis Lumiere with microscope and test tubes.jpg
+|birth_name           = Louis Jean Lumière
+|birth_date           = {{birth-date|5 October 1864}}
+|birth_place          = [[Besançon]], France
+|death_date           = {{d-da|6 June 1948|5 October 1864}}
+|death_place          = [[Bandol]], France
+|relatives            = [[Auguste Lumière]] ([[Auguste and Louis Lumière|brother]])
+|significant_awards   = {{ubl|[[Grand Cross of the Legion of Honour]] (1939)|star on the [[Hollywood Walk of Fame]] (1960)}}
+|significant_projects = [[Cinematograph]]
+}}
+'''Louis Jean Lumière''' ({{IPA|fr|lwi ʒɑ̃ lymjɛʁ|lang}}; 5 October 1864 &ndash; 6 June 1948)<ref name="worldbio">{{Cite book |last=Benson |first=Alvin K. |url=https://books.google.com/books?id=AqVZAAAAYAAJ&pg=PA735 |title=Inventors and Inventions |publisher=[[Grey House Publishing|Salem Press]] |year=2010 |isbn=9781587655258 |location=Pasadena, Cal. |language=en |oclc=812159363}}</ref> was a French [[engineer]] and [[industrialist]] who played a key role in the development of [[photography]] and [[Cinematography|cinema]].
+
+==Early life and education==
+Lumière was one of four children of Claude-Antoine Lumière, a photographer and painter, and his wife Jeanne-Joséphine (née Costille). At the Martinière Technical School he gained highest marks in his class.<ref name=worldbio/>
+
+==Career==
+[[File:Louis_Lumière_(examining_film)_(cropped).jpg|left|thumb|Louis Lumière, examining film (1935)]]
+At age 17, Lumière invented a new process for film development using a dry plate. This process was significantly successful for the family business, permitting the opening of a new factory with an eventual production of 15 million plates per year.<ref>{{Cite web |last=Pruitt |first=Sarah |date=2018-08-22 |title=The Lumière Brothers, Pioneers of Cinema |url=https://www.history.com/news/the-lumiere-brothers-pioneers-of-cinema |url-status=live |archive-url=https://web.archive.org/web/20191219054848/http://www.history.com/news/the-lumiere-brothers-pioneers-of-cinema |archive-date=2019-12-19 |access-date=2019-12-16 |website=[[History (American TV network)|History]]}}</ref> [[Thomas Edison]]'s [[Kinetoscope]] inspired his and his brother's subsequent work on the [[cinematograph]].<ref>{{Cite web |last=Hutchinson |first=Pamela |date=2016-05-23 |title=A Window on Infinity: Rediscovering the Short Films of the Lumière Brothers |url=http://www.theguardian.com/film/2016/may/23/rediscovering-lumiere-brothers-early-cinema-pioneers |url-status=live |archive-url=https://web.archive.org/web/20211223180437/https://www.theguardian.com/film/2016/may/23/rediscovering-lumiere-brothers-early-cinema-pioneers |archive-date=2021-12-23 |access-date=2022-07-05 |website=[[The Guardian]]}}</ref>
+
+Louis Lumière is most often associated with his brother, [[Auguste Lumière]], under the name of the [[Lumière brothers]]. This comparison is a little excessive with regard to the invention of the [[cinematograph]], since in reality, Auguste failed in his attempt to manufacture the first machine and passed it to his brother who made the invention succeed. On the other hand, Louis was also the director of all the first animated photographic views of the Lumière Society, which Auguste sometimes attended only as an amateur actor (''[[Le Repas de bébé]]'', ''[[La Pêche aux poissons rouges]]'', ''[[Démolition d'un mur]]'', etc.). But the contract signed between the two brothers provided that they be systematically associated, both morally and financially, in all their work and discoveries.
+
+==References==
+{{reflist}}
+
+== External links ==
+{{Commons category}}
+
+* [https://www.imdb.com/name/nm0525910/?ref_=nm_ov_bio_lk Louis Lumière] at [[IMDb]]
+{{Auguste and Louis Lumière}}
+{{authority control}}
+
+{{DEFAULTSORT:Lumière, Louis}}
+[[Category:Auguste and Louis Lumière]]
+[[Category:1864 births]]
+[[Category:1948 deaths]]
+[[Category:French silent film directors]]
+
+
+{{France-photographer-stub}}

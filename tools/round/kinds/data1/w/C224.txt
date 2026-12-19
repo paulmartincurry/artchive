@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_des_mouvements_des_langues_anciennes_avant_l'%C3%A8re_moderne.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Carte d'après les publications de M. Alfred Maury.
+|Source={{gallica|btv1b530935500}}
+|Date=1867
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+= Carte figurative des pertes successives en hommes de l'Armée Française dans la campagne de Russie 1812–1813 | author_abbrev_bot = | author_abbrev_zoo = | awards = | religion = | footnotes = | signature = Minard-signature.png }} Charles Joseph Minard ({{IPAc-en|m|ɪ|ˈ|n|ɑr}}; {{IPA|fr|minaʁ|lang}}; 27 March 1781 – 24 October 1870) was a French civil engineer recognized for his significant contribution in the field of information graphics in civil engineering and statistics. Minard was, among other things, noted for his representation of numerical data on geographic maps, especially his flow maps. == Early life == Minard was
+
+Evidence strings:
+Carte d'après les publications de M. Alfred Maury
+Date=1867
+27 March 1781 – 24 October 1870

@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:True-colour_photograph_-_%E2%80%98Flower_sellers_for_the_faithful'_at_the_Golden_Temple_in_Amritsar,_15_January_1914.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Selling flowers to Sikh pilgrims at the Golden Temple,  Amritsar, India, January 15, 1914, by Stéphane Passet, via Archives of the Planet Collection – Albert Kahn Museum /Département des Hauts-de-Seine.}}
+|date={{other date|~|1914}}
+|source=1) https://enclosuretakerefuge.com/2017/12/08/the-flower-seller-amritsar/ (initial upload)
+
+2) https://collections.albert-kahn.hauts-de-seine.fr/document/amritsar-indes-marchands-de-fleurs-pour-les-fidles-prs-du-temple-d-or-des-sikhs/617a7a3dcf8b8968b3355b72?page=accueil&q=amritsar&pos=5&pgn=0 (re-upload)
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+
+
+
+[[Category:People at the Golden Temple complex]]
+[[Category:1914 in Amritsar]]
+[[Category:India photographs taken on 1914-01-15]]
+[[Category:Sikh men from India]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Street vendors in Punjab, India]]
+
+From https://en.wikipedia.org/wiki/Golden_Temple (fetched 19 Dec 2026):
+f Operation Blue Star, leading to the deaths of thousands of soldiers, militants and civilians, as well as causing significant damage to the gurdwara and the destruction of the nearby Akal Takht—the prime seat of authority for the Sikhs. The gurdwara complex was again rebuilt after the 1984 attack. The Golden Temple is an open house of worship for all people, from all walks of life and faiths. It has a square plan with four entrances, and a circumambulation path around the pool. The four entrances of the gurdwara symbolise the Sikh belief in equality and the Sikh view that people from all groups, castes and ethnicities are welcome at their holy place. ==Nomenclature== The Harmandir Sahib
+
+Evidence strings:
+Selling flowers to Sikh pilgrims at the Golden Temple
+January 15, 1914
+The Golden Temple is an open house of worship for all people, from all walks of life and faiths.

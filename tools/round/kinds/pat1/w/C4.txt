@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:C._L._Sholes_Type_Writing_Machine_-_NARA_-_84785533_(page_1).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = C. L. Sholes Type Writing Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 84785533
+ | Local identifier        = 559756
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1837}} &ndash; {{date|1911}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 1).jpg|Page 1
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 2).jpg|Page 2
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 3).jpg|Page 3
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 4).jpg|Page 4
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 5).jpg|Page 5
+C. L. Sholes Type Writing Machine - NARA - 84785533 (page 6).jpg|Page 6
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+[[Category:Typewriters]]
+
+From https://en.wikipedia.org/wiki/Christopher_Latham_Sholes (fetched 19 Dec 2026):
+es Sholes (brother) | father = Orrin Sholes | mother = Catherine (Cook) Sholes | signature = Signature of Christopher Latham Sholes.png }} Christopher Latham Sholes (February 14, 1819{{spaced ndash}}February 17, 1890) was an American inventor, newspaper publisher, politician, and Wisconsin pioneer. He was the inventor of the QWERTY keyboard, and&mdash;along with Samuel W. Soule, Carlos Glidden, and John Pratt&mdash;has been described as one of the inventors of the first typewriter in the United States.{{sfn|Larson|2004}}{{sfn|Hendrickson|1956}}{{sfn|Anonymous|2012}} In his time, he went by the names C. Latham Sholes, Latham Sholes, or
+
+From https://en.wikipedia.org/wiki/Christopher_Latham_Sholes (fetched 19 Dec 2026):
+or. Their father, Orrin Sholes, followed the sons to Wisconsin about 1843. On February 4, 1841, {{nowrap|C. Latham Sholes}} married Mary Jane McKinney at Green Bay, Wisconsin. They were married for 47 years before his wife's death in 1888; they had ten children together, all of which survived them. Sholes died on February 17, 1890, after battling tuberculosis for nine years. He is buried at Milwaukee's historic Forest Home Cemetery. == References== {{Reflist|30em}} == Citations== {{refbegin|35em|indent=yes}} * {{cite web|ref={{SfnRef|Anonymous|2012}}|url=http://www.aph.org/museum/braillewriters/1.html|title=Hall Braille Writ
+
+Evidence strings:
+He was the inventor of the QWERTY keyboard
+Sholes died on February 17, 1890

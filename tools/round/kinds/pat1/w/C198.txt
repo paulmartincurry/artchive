@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Thomas_L._Shaw's_Improvement_in_Aerostation_-_NARA_-_6858602.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Thomas L. Shaw's Improvement in Aerostation
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6858602
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1863-02-10
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 10761<br/>Agency-Assigned Identifier: 37,667
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+Evidence strings:
+Date = 1863-02-10

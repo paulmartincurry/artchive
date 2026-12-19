@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Bloemstuk,_RP-F-2014-7-1-2.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Bloemstuk<br>'''Objecttype:''' foto <br>'''Objectnummer:''' RP-F-2014-7-1-2<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' fotograaf: anoniem<br>'''Plaats vervaardiging:''' Nederland<br>'''Datering:''' ca. 1907 - ca. 1935<br>'''Fysieke kenmerken:''' autochrome<br>'''Materiaal:''' glas <br>'''Techniek:''' autochrome<br>'''Afmetingen:''' h 90 mm × b 120 mm<br><br><big>'''Onderwerp'''</big><br>'''Wat: '''cut flowers; nosegay, bunch of flowersflowers in a vase<br>'''Waar:''' Nederland<br><br><big>'''Verwerving en rechten'''</big><br>'''Verwerving:''' aankoop 28-mei-2014<br>'''Copyright:''' Publiek domein}}
+|Date= ca. 1907 - ca. 1935
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.614920
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Autochromes in the Rijksmuseum Amsterdam]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+reaching the emulsion. The use of an additional special orange-yellow filter in the camera was required to block ultraviolet light and restrain the effects of violet and blue light, parts of the spectrum to which the emulsion was overly sensitive. Because of the light loss due to all the filtering, Autochrome plates required much longer exposures than black-and-white plates and films, which meant that a tripod or other stand had to be used and that it was not practical to photograph moving subjects. The plate was reversal-processed into a positive transparency {{Ndash}}that is, the plate was first developed into a negative image but not "fixed", then the silver forming the nega
+
+Evidence strings:
+Bloemstuk
+Autochrome plates required much longer exposures than black-and-white plates and films

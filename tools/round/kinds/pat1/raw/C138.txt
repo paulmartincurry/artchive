@@ -1,0 +1,28 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for J. G. Krichbaum's Device for Indicating Life in Buried Persons
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6277693
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1882-12-05
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 268,693
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]

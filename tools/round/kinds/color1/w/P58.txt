@@ -1,0 +1,105 @@
+Record (https://www.loc.gov/pictures/item/2018680195/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04441
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21848
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11848
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01848
+title: Starik sart (Baba ka). Samarkand
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680195/
+other_control_numbers: 20770370
+other_control_numbers: prk2000001459
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Tajik Man. In a photograph taken near Samarkand, an old man, probably an ethnic Tajik, holds birds he has just caught. Samarkand and its region were noted for wide diversity in ethnic groups, including Uzbeks, Tajiks, Persians, and Arabs as well as the more recently arrived Russians.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 98.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:10:46Z
+summary: An old man, probably and ethnic Tajik, standing in the snow, holding a brace of dead birds.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018680195/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Elderly Sart man (Babaika), Samarkand
+id: 2018680195
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 8059A [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Sarts%20%28Asian%20people%29--Aged%20persons.
+subjects.title: Sarts (Asian people)--Aged persons.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Snow.
+subjects.title: Snow.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Dead%20animals.
+subjects.title: Dead animals.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Samarqand.
+subjects.title: Uzbekistan--Samarqand.
+source_modified: 2020-09-21T21:30:20Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04441 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21848 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11848 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01848 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:10:39Z
+control_number: 2018680195
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Samarqand
+place.title: Uzbekistan--Samarqand
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04441
+resource.medium_s: 100639
+resource.small_s: 12452
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441v.jpg
+resource.item: 04441
+resource.larger_s: 25325844
+resource.large_s: 214367
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04441u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04441_150px.jpg
+resource.id: ppmsc.04441
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04441/
+resource.note: digital color composite
+
+From https://en.wikipedia.org/wiki/Sergey_Prokudin-Gorsky (fetched 19 Dec 2026):
+6-second exposure was required when using a {{frac|1|4}}-inch-diameter aperture, an exposure of only 1 second would suffice with a 1-inch aperture. ===Other processes=== Prokudin-Gorsky was also acquainted with the use of Autochrome color plates, which did not require a special camera or projector. He was one of the favored few the Lumière Brothers introduced to their new product in 1906, the year before it went into commercial production. Autochrome plates were expensive and not sensitive enough for casual "snapshots" with a hand-held camera, but their use was simple and in expert hands they were capable of producing excellent results. They made color photography truly practical f
+
+Evidence strings:
+holds birds he has just caught
+He was one of the favored few the Lumière Brothers introduced to their new product in 1906

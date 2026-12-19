@@ -1,0 +1,109 @@
+Record (https://www.loc.gov/pictures/item/2018679994/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03962
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20388
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10388
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00388
+title: Ikonostas v Borodinsko  t s erkvi. Borodino
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679994/
+other_control_numbers: 20770161
+other_control_numbers: prk2000001257
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views of the Napoleonic campaign area, Russian Empire, LOT 10337, no. 35.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:51:51Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018679994/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: Iconostasis in Borodino's church. Borodino
+id: 2018679994
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 3035 [P&P] LOT 10337,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Iconostases.
+subjects.title: Iconostases.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Religious%20articles.
+subjects.title: Religious articles.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Metalwork.
+subjects.title: Metalwork.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Borodino%20%28Mozha%20ski%20%20ra%20on%29
+subjects.title: Russia (Federation)--Borodino (Mozha ski  ra on)
+source_modified: 2020-09-21T21:18:08Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03962 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20388 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10388 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00388 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962_150px.jpg
+date: 1911.
+created: 2020-10-06T05:51:44Z
+control_number: 2018679994
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Borodino%20%28Mozha%20ski%20%20ra%20on%29
+place.title: Russia (Federation)--Borodino (Mozha ski  ra on)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03962
+resource.medium_s: 114937
+resource.small_s: 12599
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962v.jpg
+resource.item: 03962
+resource.larger_s: 31935464
+resource.large_s: 249080
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03962u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03962_150px.jpg
+resource.id: ppmsc.03962
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03962/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20388r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20388
+resource.medium_s: 155663
+resource.small_s: 78030
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20388v.jpg
+resource.item: 20388
+resource.larger_s: 41732470
+resource.large_s: 766429
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20300/20388u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20388_150px.jpg
+resource.id: prokc.20388
+resource.link: https://www.loc.gov/pictures/resource/prokc.20388/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/stora
+
+Evidence strings:
+Iconostasis in Borodino's church
+Views of the Napoleonic campaign area

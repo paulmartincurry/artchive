@@ -1,0 +1,188 @@
+{{Short description|British polymath (1759–1823)}}
+{{other people||William Playfair (disambiguation)}}
+{{Use British English|date=August 2014}}
+{{Use dmy dates|date=August 2014}}
+{{Infobox person
+| name               = William Playfair
+| image              = 
+| image_upright      = 
+| alt                = 
+| caption            = 
+| birth_name         = <!-- only use if different from name above -->
+| birth_date         = {{Birth date|1759|9|22}}
+| birth_place        = [[Liff, Angus]], Scotland
+| baptised           = <!-- will not display if birth_date is entered -->
+| death_date         = {{Death date and age|1823|02|11|1759|09|22|df=y}}
+| death_place        = [[London]], England
+| death_cause        = 
+| body_discovered    = 
+| resting_place      = 
+| resting_place_coordinates = <!-- {{coord|LAT|LONG|type:landmark|display=inline}} -->
+| burial_place       = 
+| burial_coordinates = <!-- {{coord|LAT|LONG|type:landmark|display=inline}} -->
+| monuments          = 
+| other_names        = 
+| citizenship        = 
+| education          = 
+| alma_mater         = 
+| occupation         = 
+| years_active       = 
+| era                = 
+| employer           = 
+| organization       = 
+| agent              = <!-- Discouraged in most cases, specifically when promotional, and requiring a reliable source -->
+| known_for          = inventor of [[Statistical graphics|statistical graphs]], writer on [[political economy]], various reported [[Clandestine HUMINT and covert action|clandestine activities]] during the French Revolution
+| notable_works      = <!-- produces label "Notable work"; may be overridden by |credits=, which produces label "Notable credit(s)"; or by |works=, which produces label "Works"; or by |label_name=, which produces label "Label(s)" -->
+| spouse             = <!-- Use article title or common name -->
+| partner            = <!-- (unmarried long-term partner) -->
+| children           = 
+| parents            = <!-- overrides mother and father parameters -->
+| mother             = <!-- may be used (optionally with father parameter) in place of parents parameter (displays "Parent(s)" as label) -->
+| father             = 
+| relatives          = 
+| family             = [[John Playfair]] (brother)<br/>[[James Playfair (architect)|James Playfair]] (brother)<br/>[[William Henry Playfair]] (nephew)
+}}
+
+'''William Playfair''' (22 September 1759 – 11 February 1823) was a Scottish engineer and [[political economist]].<ref>{{Cite journal |last=Grossman |first=Henryk |date=1948 |title=W. Playfair, the Earliest Theorist of Capitalist Development |url=https://www.jstor.org/stable/2590263 |journal=The Economic History Review |volume=18 |issue=1/2 |pages=65–83 |doi=10.2307/2590263 |jstor=2590263 |issn=0013-0117|url-access=subscription }}</ref> The founder of [[statistical graphics|graphical methods of statistics]],<ref>Paul J. FitzPatrick (1960). "Leading British Statisticians of the Nineteenth Century". In: ''Journal of the American Statistical Association'', Vol. 55, No. 289 (Mar. 1960), pp. 38–70.</ref> Playfair invented several types of [[Information graphics|diagrams]]: in 1786 he introduced the [[line chart|line]], [[area chart|area]] and [[bar chart]] of economic data, and in 1801 he published what were likely the first [[pie chart]] and circle graph, used to show part-whole relations.<ref>[[Michael Friendly]] (2008). [http://www.math.yorku.ca/SCS/Gallery/milestone/milestone.pdf "Milestones in the history of thematic cartography, statistical graphics, and data visualization"] {{Webarchive|url=https://web.archive.org/web/20180926124138/http://www.math.yorku.ca/SCS/Gallery/milestone/milestone.pdf |date=26 September 2018 }}. pp 13–14. Retrieved 7 July 2008.</ref> Playfair has been reported<ref name=":0" /> to have been a secret agent for the British Government, although this has sometimes been a subject of [[controversy]].<ref>{{Cite book |last=Bellhouse |first=David R. |title=The Flawed Genius of William Playfair |date=July 2023 |publisher=University of Toronto Press |isbn=9781487545048}}</ref>
+
+==Biography==
+William Playfair was born in 1759 in Scotland. He was the fourth son, named after his grandfather, of the [[Reverend]] James Playfair of the parish of [[Liff and Benvie|Liff & Benvie]] near the city of [[Dundee]] in Scotland. His notable brothers were architect [[James Playfair (architect)|James Playfair]] and mathematician [[John Playfair]]. His father died in 1772 when he was 13, leaving the eldest brother John to care for the family and his education. After his [[apprenticeship]] with [[Andrew Meikle]], the inventor of the threshing machine, Playfair became an engine erector, draftsman and personal assistant to [[James Watt]] at the [[Boulton and Watt]] steam engine manufactory in [[Soho, West Midlands|Soho, Birmingham]].<ref name="SW 1997">[[Ian Spence (psychologist)|Ian Spence]] and [[Howard Wainer]] (1997). "[http://www.psych.utoronto.ca/users/spence/Spence_Wainer_1997b.pdf Who Was Playfair?] {{Webarchive|url=https://web.archive.org/web/20200922195304/http://www2.psych.utoronto.ca/users/spence/Spence_Wainer_1997b.pdf |date=22 September 2020 }}". In: ''Chance'' 10, p. 35–37.</ref><ref>H.W. Dickinson and R. Jenkins, ''James Watt and the Steam Engine'' The Memorial Volume Prepared for the Committee of the Watt Centenary Commemoration at Birmingham, 1919, reprint (London: Encore Editions, 1989), pp. 265-267, 284-285.</ref>
+
+Playfair had a variety of careers. He was, in turn, a millwright, engineer, draftsman, accountant, inventor, silversmith, merchant, investment broker, economist, statistician, pamphleteer, translator, publicist, land speculator, banker, ardent royalist, ''de facto'' intelligence officer, convict, editor, blackmailer and journalist. On leaving Watt's company in 1782, he set up a silversmithing business and shop in London, which failed. In 1787 he moved to [[Paris]], being present for the [[storming of the Bastille]] two years later. During the [[French Revolution]], as many Frenchmen were seeking safety and opportunity, Playfair played a role in the [[Scioto Company|Scioto Land]] sale to French settlers in the [[Ohio River]] Valley.<ref name=":0">{{cite book|last1=Berkowitz|first1=Bruce|title=Playfair: The True Story of the British Secret Agent Who Changed How We See the World|date=2018|publisher=George Mason University Press |isbn=978-1-942695-04-2}}</ref>
+
+In 1793, after earning the ire of Republican leaders, he escaped to London. In 1797 he opened "The Original Security Bank" with partners John Casper Hartsinck and Julius Hutchinson to provide small-denomination currency. The bank failed, and he thereafter worked as a writer and pamphleteer, and also did some engineering work.<ref name="SW 1997"/>
+
+After returning to England, Playfair secretly provided support to the British government throughout the [[French Revolutionary and Napoleonic Wars]]—specifically, Secretary of State for War [[Henry Dundas]],<ref name="archive.org">William Playfair, ''A Statement, Which Was Made in October, to Earl Bathhurst, One of His Majesty's Principal Secretaries of State, and in November, 1814, to the Comte de La Chatre, the French ambassador, of Buonaparte's Plot to Re-usurp the Crown of France'' p. 14 https://archive.org/details/statementwhichwa00playuoft/page/n3/mode/2up</ref><ref>Justin Pollard, "The Eccentric Engineer: William Playfair and his Many, Varied and Unappreciated Careers" ''Engineering and Technology''https://eandt.theiet.org/2020/03/22/eccentric-engineer-william-playfair-and-his-many-varied-and-unappreciated-careers</ref> Secretary at War [[William Windham]],<ref>Patricia Costigan-Eaves and Michael Macdonald-Ross, "William Playfair (1759-1823)" ''Statistical Science''
+Vol. 5, No. 3 (Aug., 1990), 318-326</ref><ref name="archive.org"/> and Permanent Undersecretary of State [[Evan Nepean]]<ref>Arthur Aspinall, ''Politics and the Press'' (London: Home & Van Thal Ltd, 1949) 153 https://archive.org/details/politicspressc170000aasp/page/152/mode/2up?q=playfair</ref><ref>Elizabeth Sparrow, "Secret Service Under Pitt's Administrations" ''History'' 83, 207 (April 1998) 280-294</ref> (the ''de facto'' chief of civilian intelligence)--pre-dating the formal establishment of the [[British intelligence agencies|modern British intelligence establishment]] that emerged in the 1900s. Playfair provided information on events in France and proposed various propaganda and clandestine operations aimed at undermining the French government.
+
+After the failure of the Original Security Bank, Playfair was imprisoned for debt in the [[Fleet Prison]], being released in 1802.<ref name=":0"/>
+
+==Work==
+[[Ian Spence (psychologist)|Ian Spence]] and [[Howard Wainer]] in 2001 describe Playfair as "engineer, political economist and scoundrel" while "Eminent Scotsmen" calls him an "ingenious mechanic and miscellaneous writer".<ref>[[Ian Spence (psychologist)|Ian Spence]] and [[Howard Wainer]] (2001). "William Playfair". In: ''Statisticians of the Centuries''. [[Chris Heyde|C.C. Heyde]] and [[Eugene Seneta|E. Seneta]] (eds.)  New York: Springer. pp. 105–110.</ref> It compares his career with the glorious one of his older brother [[John Playfair]], the distinguished Edinburgh mathematics professor, and draws a moral about the importance of "steadiness and consistency of plan" as well as of "genius". Bruce Berkowitz in 2018 provides a detailed portrait of Playfair as an "ambitious, audacious, and woefully imperfect British patriot" who undertook the "most complex covert operation anyone had ever conceived".<ref name=":0" />
+
+===Statistical graphics===
+Playfair, who argued that charts communicated better than tables of data, has been credited with inventing the [[line chart|line]], [[bar chart|bar]], [[area chart|area]], and [[pie chart]]s. His time-series plots are still presented as models of clarity.
+
+Playfair first published ''The Commercial and Political Atlas'' in London in 1786. It contained 43 time-series plots and one bar chart, a form apparently introduced in this work. It has been described by [[Ian Spence (psychologist)|Ian Spence]] and [[Howard Wainer]] as the first major work to contain statistical graphs.<ref>{{cite book
+ | last1 = Spence | first1 = Ian | author1-link = Ian Spence (psychologist)
+ | last2 = Wainer | first2 = Howard | author2-link = Howard Wainer
+ | editor-last = Black | editor-first = Alison
+ | contribution = William Playfair and the invention of statistical graphs
+ | contribution-url = https://www.taylorfrancis.com/chapters/edit/10.4324/9781315585680-10/william-playfair-invention-statistical-graphs-ian-spence-howard-wainer
+ | date = January 2017
+ | doi = 10.4324/9781315585680
+ | isbn = 9781315585680
+ | publisher = Routledge
+ | title = Information Design: Research and Practice}}</ref>
+
+====Line charts====
+In 1786 Playfair published what is thought to be the earliest statistical graphic—that is, a visual representation of the relationship of two or more variables)--in his ''Commercial and Political Atlas'' when he depicted in a line chart the balance of trade between England and other nations, using customs data.<ref>Edward R. Tufte, ''The Visual Display of Quantitative Data'' (Cheshire, Conn.: Graphics Press, 1983) 32</ref>
+
+[[Image:Playfair TimeSeries-2.png|520px|center|Playfair's trade-balance time-series chart, published in ''Commercial and Political Atlas'', 1786]]
+
+====Bar charts====
+Two decades before Playfair published the ''Atlas'', in 1765 [[Joseph Priestley]] had created the innovation of the first timeline charts, in which individual bars were used to visualise the life span of a person, and the whole can be used to compare the life spans of multiple persons. According to [[James R. Beniger]] and [[Dorothy L. Robyn]], "Priestley's timelines proved a commercial success and a popular sensation, and went through dozens of editions".<ref name="JRB78">[[James R. Beniger]] and [[Dorothy L. Robyn]] (1978). "Quantitative graphics in statistics: A brief history". In: ''The American Statistician''. 32: pp. 1–11.</ref>
+
+[[Image:PriestleyChart.gif|center|500px]]
+
+These timelines likely inspired Playfair's invention of the [[bar chart]], which first appeared in his ''Commercial and Political Atlas'', published in 1786. According to Beniger and Robyn, Playfair was driven to this invention by a lack of data. In his Atlas he had collected a series of 34 plates about the import and export from different countries over the years, which he presented as [[line graph]]s or surface charts: line graphs shaded or tinted between abscissa and function. Because Playfair lacked the necessary series data for Scotland, he graphed its trade data for a single year as a series of 34 bars, one for each of 17 trading partners.<ref name="JRB78"/>
+
+[[File:1786 Playfair - Exports and Imports of Scotland to and from different parts for one Year from Christmas 1780 to Christmas 1781.jpg|center|500px]]
+
+In Playfair's bar chart Scotland's imports and exports from and to 17 countries in 1781 are represented. "This bar chart was the first quantitative graphical form that did not locate data either in space, as had coordinates and tables, or time, as had Priestley's timelines. It constitutes a pure solution to the problem of discrete quantitative comparison".<ref name="JRB78"/>
+
+The idea of representing data as a series of bars had earlier (14th century) been published by Jacobus de Sancto Martino and attributed to [[Nicole Oresme]].  Oresme used the bars to generate a graph of velocity against continuously varying time.  Playfair's use of bars was to generate a chart of discrete measurements.<ref>{{cite book | last1 = Der | first1 = Geoff | last2 = Everitt | first2 = Brian S. | title = A Handbook of Statistical Graphics Using SAS ODS | publisher = Chapman and Hall - CRC | year = 2014 | isbn = 978-1-584-88784-3 | url = https://books.google.com/books?id=kB8bBAAAQBAJ|page=4|quote=William Playfair, for example, is often credited with inventing the ''bar chart'' (see Chapter 3) in the last part of the 18th century, although a Frenchman, Nicole Oresme, used a bar chart in a 14th century publication, ''The Latitude of Forms'' to plot the velocity of a constantly accelerating object against time. But it was Playfair who popularized the idea of graphic depiction of quantitative information.}}</ref>
+
+====Pie charts====
+Playfair introduced the pie chart as a means to show proportion in ''The Statistical Breviary.'' At the time Playfair sought a means to represent the relative numbers of European, African, and Asian peoples within the Ottoman Empire. Playfair also used a pie chart in a graphic he provided for D. Donnant's ''Statistical Account of the United States of America'' to show the relative distribution of land among the states.
+
+[[Image:Playfair-piechart.jpg|center|thumb|340px|[[Pie chart]] from Playfair's ''Statistical Breviary'' (1801), showing the proportions of the [[Ottoman Empire|Turkish Empire]] located in Asia, Europe and Africa before 1789]]
+
+===Tables of national statistics===
+Playfair's 1801 ''The Statistical Breviary''<ref>William Playfair,  ''The Statistical Breviary: Shewing the Resources of Every State and Kingdom in Europe'' https://archive.org/details/statisticalbrev00playgoog/page/n8/mode/2up</ref> was likely the first nation-by-nation compilation of national statistics on area, population, and military capabilities.<ref>[[Ian Spence (psychologist)|Ian Spence]] (2005). [http://www.psych.utoronto.ca/~spence/Spence%202005.pdf "No Humble Pie: The Origins and Usage of a statistical Chart"] {{Webarchive|url=https://web.archive.org/web/20070320232857/http://www.psych.utoronto.ca/~spence/Spence%202005.pdf |date=20 March 2007 }}. ''Journal of Educational and Behavioral Statistics''. Winter 2005, 30 (4), 353–368.</ref><ref>{{cite book|last1=Playfair|first1=William|author-link1=William Playfair|last2=Wainer|first2=Howard|author-link2=Howard Wainer|last3=Spence|first3=Ian|author-link3=Ian Spence (psychologist)|title=Playfair's Commercial and Political Atlas and Statistical Breviary|year=2005|publisher=Cambridge University Press|isbn=9780521855549}}</ref> Its users included [[Thomas Jefferson]], a proponent of a national system of statistics, and [[Alexander von Humboldt]], often cited as a pioneer of modern geography.<ref>Sandra Rebok ''Humboldt and Jefferson A Transatlantic Friendship of the Enlightenment''
+https://www.upress.virginia.edu/title/4332/</ref><ref>[[James R. Beniger]] and [[Dorothy L. Robyn]] "The History and Future of Graphics in Statistics  http://www.asasrms.org/Proceedings/y1976/The%20History%20And%20Future%20Of%20Graphics%20In%20Statistics.pdf</ref><ref>“Alexander von Humboldt to Thomas Jefferson, 12 June 1809,” ''Founders Online'', National Archives, https://founders.archives.gov/documents/Jefferson/03-01-02-0215.</ref> The ''Breviary'' anticipated modern publications such as the ''[[Statesman's Yearbook]]''<ref>{{cite book | title=The Statesman's Yearbook 2023: The Politics, Cultures and Economies of the World | date=4 January 2023 | publisher=Springer | isbn=978-1-349-96056-9 | url=https://books.google.com/books?id=9M6lEAAAQBAJ&q=statesman%27s+yearbook }}</ref> and the CIA's ''[[The World Factbook|World FactBook.]]''<ref>{{cite web | title=The World Factbook - the World Factbook | url=https://www.cia.gov/the-world-factbook/ | archive-url=https://web.archive.org/web/20260116040301/https://www.cia.gov/the-world-factbook/ | url-status=dead | archive-date=16 January 2026 }}</ref>
+
+===Other works===
+From 1809 until 1811, Playfair published the massive ''British Family Antiquity, Illustrative of the Origin and Progress of the Rank, Honours and Personal Merit of the Nobility of the United Kingdom. Accompanied with an Elegant Set of Chronological Charts.'' The work was nine large volumes in eleven parts; Volume Six contained a suite of twelve plates of which ten are in two states, coloured and uncoloured, and 9 large folding tables, partly hand coloured.
+
+This was an important work on genealogy published in a very limited edition. In it, Playfair sought to show the true character and heroism of the British nobility and that the Monarchy, particularly the British Monarchy, is the true defender of liberty. The volumes are separated into the peerage and baronetage of England, Scotland and Ireland.
+
+===Clandestine activities===
+In 1793, during the [[War of the First Coalition]], Playfair devised a plan for a [[covert operation]] that he most probably presented to [[Henry Dundas]], who was home secretary and soon to become Britain's secretary of state for war. Playfair proposed to "fabricate one hundred millions of [[assignat]]s (the French currency) and spread them in France by every means in my power."<ref>Samuel Wilson (blog) ''Historic Environment Scotland'' "The Scottish Engineer Who Devised a Secret Plan to Destabilise the French Economy" https://blog.historicenvironment.scot/2018/09/adventure-scotland-europe/</ref>
+
+Playfair saw the counterfeiting plan as the lesser of two evils: "That there are two ways of combatting the French nation the forces of which are measured by men and money. Their assignats are their money and it is better to destroy this paper founded upon an iniquitous extortion and a villainous deception than to shed the blood of men."  He arranged for the production of paper for the assignats at [[Haughton Castle]] in [[Northumberland]] and other sites, and distributed them according to an elaborate plan. The plan apparently worked: by 1795 the French assignat had become worthless and the ensuing chaos undermined the French government. Some contemporary accounts even at the time linked Playfair to the clandestine activity.<ref>John Phillipson, "A Case of Economic Warfare in the Late 18th Century;" and Peter Isaac, "Sir John Swinburne and the Forged Assignats from Haughton Mill" ''Archaeologia Aeliana'' Series 5. Vol 18, pp. 151-163 {{doi|10.5284/1060865}}</ref> Though Playfair never told anyone about the operation, he alluded to it in a private letter to former foreign secretary and prime minister [[William Wyndham Grenville, 1st Baron Grenville|William Wyndham Grenville]] in 1811.<ref name=":0" /><ref>Letter from William Playfair to former foreign secretary and prime minister [[William Grenville, 1st Baron Grenville]], 10 July 1811, reprinted in ''The Manuscripts of J.B. Fortscue, Preserved at Dropmore'' (London: Her Majesty's Printing Office, 1927) 10, 155-157</ref>
+
+The counterfeiting effort was part of a pattern of activities that Playfair undertook that would today be considered intelligence operations. Playfair also provided a model of France's semaphore telegraph system in 1794 to the staff of the Duke of York, then commander of British forces in Flanders<ref>William Playfair, ''Political Portraits in This New Æra'', Vol. II . (London: Chapple, 1814),</ref> and offered a Dutch-crewed ship to assist in quashing the foreign-inspired [[Spithead and Nore mutinies|Nore mutiny]] against the Royal Navy in 1797.<ref>Conrad Gill, ''The Naval Mutinies of 1797'' (Manchester: Manchester University Press, 1913) p. 203. https://archive.org/details/navalmutiniesof100gill/page/203/mode/2up</ref>
+
+At the time Britain had not yet established a formal intelligence organization. According to the historian of the [[Secret Intelligence Service]], [[Christopher Andrew (historian)|Christopher Andrew]], this did not occur until the early Twentieth Century.<ref>Christopher Andrew, ''Defend the Realm'' (New York: Knopf, 2009)  https://www.google.com/books/edition/Defend_the_Realm/M84O5pYh3rcC?hl=en&gbpv=0</ref> Rather, British diplomats, senior officials, and military commanders (like those in other countries) obtained information using their own budgets and personal relationships.<ref>{{Cite book |last=Andrew |first=Christopher |url=https://www.google.com/books/edition/The_Secret_World/AxttDwAAQBAJ?hl=en&gbpv=1&dq=The+Secret+World:+A+History+of+Intelligence+(The+Henry+L.+Stimson+Lectures+Series)+Kindle+Edition++by+Christopher+Andrew&printsec=frontcover |title=The Secret World: A History of Intelligence |date=2018-09-04 |publisher=Yale University Press |isbn=978-0-300-24052-8 |language=en}}</ref><ref>{{Cite web |title=George Washington, Spymaster {{!}} George Washington's Mount Vernon |url=https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/george-washington-spymaster |access-date=2026-07-08 |website=www.mountvernon.org |language=en}}</ref>
+
+According to historian Jennifer Mori, Playfair began receiving funding from Windham as early as 1793.<ref>Jennifer Mori, "Languages of Loyalism: Patriotism, Nationhood and the State," ''English Historical Review'' Vol. 118, No. 475 (Feb., 2003) 48-49.</ref> While in France, Playfair, according to his memoirs, worked with the British ambassador, [[Earl Gower|George Leveson-Gower, 1st Duke of Sutherland]], to facilitate the escape of British nationals as the coup that displaced [[Louis XVI]] was mounting.<ref name="auto">{{Cite book |last=Bruce Berkowitz |url=http://archive.org/details/william-playfair-memoirs_202301 |title=William Playfair Memoirs |date=1823}}</ref> It may be notable that, when arriving in France, Playfair became a close friend and business partner of [[Jean, Baron de Batz]], who maintained a clandestine network supporting the Royalists.<ref name="auto"/><ref> Playfair, William (1809). A fair and candid address to the nobility and baronets of the United Kingdom; accompanied with illustrations and proofs of the advantage of hereditary rank and title in a free country. London: Printed by W. Lewis, pub. for the proprietors of Family Antiquity.</ref><ref>Minnigerode, Meade (1936). Marie Antoinette's Henchman: The Career of Jean, baron de Batz, in the French Revolution. Internet Archive. New York; Toronto : Farrar & Rinehart, Inc.</ref>
+
+While historians,<ref>{{Cite news |last=Davenport-Hines |first=Richard |date=2018-01-12 |title=Review: ‘Playfair’ Plotted for England |url=https://www.wsj.com/articles/review-playfair-plotted-for-england-1515790469 |access-date=2026-07-08 |work=Wall Street Journal |language=en-US |issn=0099-9660}}</ref> economists,<ref>{{Cite web |title=Playfair: The True Story of the British Secret Agent Who Changed How We See the World – EH.net |url=https://eh.net/book_reviews/playfair-the-true-story-of-the-british-secret-agent-who-changed-how-we-see-the-world/ |access-date=2026-07-08 |language=en-US}}</ref> and scholars of the intelligence profession<ref>{{Cite journal |last=Schwab |first=Stephen Irving Max |date=2019-07-03 |title=Discovering William Playfair: The Most Influential Spy You Never Heard Of |url=https://doi.org/10.1080/08850607.2019.1565881 |journal=International Journal of Intelligence and CounterIntelligence |volume=32 |issue=3 |pages=641–646 |doi=10.1080/08850607.2019.1565881 |issn=0885-0607|url-access=subscription }}</ref><ref>Hayden Peake ''Studies in Intelligence'' "Intelligence Officer's Bookshelf" https://www.cia.gov/resources/csi/static/Intel-Officers-Bookshelf-62.3.pdf (September 2018)</ref> have acknowledged Playfair as a pioneer of intelligence, at least one statistician has contested whether he was a secret agent.<ref>{{Cite book |url=https://www.jstor.org/stable/10.3138/jj.6167271 |title=The Flawed Genius of William Playfair: The Story of the Father of Statistical Graphics |last=Bellhouse |first=David R. |year=2023|publisher=University of Toronto Press |jstor=10.3138/jj.6167271 |isbn=978-1-4875-4503-1 }}</ref>
+
+===Playfair cycle===
+The following quotation, known as the "Playfair cycle," has achieved notoriety as it pertains to the "[[Tytler cycle]]":
+{{blockquote|:...wealth and power have never been long permanent in any place.
+: ...they travel over the face of the earth,
+: something like a caravan of merchants.
+: On their arrival, every thing is found green and fresh;
+: while they remain all is bustle and abundance,
+: and, when gone, all is left trampled down, barren, and bare.<ref>William Playfair (1807). [http://www.gutenberg.org/catalog/world/readfile?pageno=78&fk_files=195753 ''An Inquiry into the Permanent Causes of the Decline and Fall of Powerful and Wealthy Nations''], p. 102.</ref>}}
+
+==Publications==
+* 1785.  ''[https://openlibrary.org/works/OL37246020W/The_increase_of_manufactures_commerce_and_finance_with_the_extension_of_civil_liberty?edition=key%3A/books/OL50208487M&mode=all|The Increase of Manufactures, Commerce, and Finance, with the Extension of Civil Liberty, Proposed in Regulations for the Interest of Money]''. London: G.J. & J. Robinson.
+* 1786.  ''[https://archive.org/details/PLAYFAIRWilliam1801TheCommercialandPoliticalAtlas The Commercial and Political Atlas: Representing, by Means of Stained Copper-Plate Charts, the Progress of the Commerce, Revenues, Expenditure and Debts of England during the Whole of the Eighteenth Century ]'' London: J. Wallis.
+* 1787.  ''[https://archive.org/details/bim_eighteenth-century_joseph-and-benjamin-a-c_playfair-william_1787 Joseph and Benjamin, a Conversation Translated from a French Manuscript]''.  London: J. Murray.
+* 1793.  ''[https://archive.org/details/thoughtsonprese00lloygoog Thoughts on the Present State of French Politics, and the Necessity and Policy of Diminishing France, for Her Internal Peace, and to Secure the Tranquillity of Europe]''. London: J. Stockdale.
+* 1793. '' [https://archive.org/details/generalviewofact00playiala A general view of the actual force and resources of France, in January, M. DCC. XCIII: to which is added, a table, shewing the depreciation of assignats, arising from their increase in quantity]''.  London: J. Stockdale.
+* 1796.  ''[https://archive.org/details/historyofjacobin01play/page/n7/mode/2up?ref=ol&view=theaterThe History of Jacobinism, Its Crimes, Cruelties and Perfidies: Comprising an Inquiry into the Manner of Disseminating, under the Appearance of Philosophy and Virtue, Principles which are Equally Subversive of Order, Virtue, Religion, Liberty and Happiness. Vol. I.]''. Philadelphia: W. Cobbett.
+* 1796.  ''[https://archive.org/details/foruseofenemieso05play For the Use of the Enemies of England, a Real Statement of the Finances and Resources of Great Britain]'' London: J. Stockdale.
+* 1798.  ''[https://books.google.com/books?id=7fBZAAAAcAAJ Lineal arithmetic, Applied to Shew the Progress of the Commerce and Revenue of England During the Present Century]''.  London: A. Paris.
+* 1799.  ''[https://archive.org/details/dli.ministry.06535 Strictures on the Asiatic Establishments of Great Britain, With a View to an Enquiry into the True Interests of the East India Company on the Asiatic Establishments of Great Britain, With a View to an Enquiry into the True Interests of the East India Company]''.  London: Bunney & Gold.
+* 1801.  ''[https://archive.org/details/statisticalbrev00playgoog/page/n6/mode/2up Statistical Breviary; Shewing, on a Principle Entirely New, the Resources of Every State and Kingdom in Europe]''. London: Wallis.
+* 1805.  ''[http://www.gutenberg.org/ebooks/16575 An Inquiry into the Permanent Causes of the Decline and Fall of Powerful and Wealthy Nations]''. London: Greenland & Norris.
+* 1805. ''[https://archive.org/details/europeancommerc00playgoog European commerce, shewing new and secure channels of trade with the continent of Europe...]'' London: W.J. and J. Richardson.
+* 1805.  ''[https://babel.hathitrust.org/cgi/pt?id=hvd.32044058215369&seq=10 Statistical Account of the United States of America by D. F. Donnant ]''. London: J. Whiting. William Playfair, Trans.
+* 1807.  ''European Commerce, Shewing New and Secure Channels of Trade with the Continent of Europe. Vol. I.''. Philadelphia: J. Humphreys.
+* 1808.  ''Inevitable Consequences of a Reform in Parliament''
+* 1809.  ''[https://archive.org/details/faircandidaddres00playiala A Fair and Candid Address to the Nobility and Baronets of the United Kingdom; Accompanied with Illustrations and Proofs of the Advantage of Hereditary Rank and Title in a Free Country]'' London: Proprietors of Family Antiquity
+* 1811.  ''British Family Antiquity: Index to the 9 Volumes of William Playfair's Family Antiquity of the British Nobility''
+* 1813. ''[https://www.google.com/books/edition/Political_Portraits_in_this_new_%C3%A6ra_wit/Jh8QxbTJpCwC?hl=en&gbpv=0   Political Portraits in this New Æra, Vol I] ''  London: C. Chapple
+* 1813.  ''Outlines of a Plan for a New and Solid Balance of Power in Europe''.  J. Stockdale.
+* 1814.  ''[https://archive.org/details/politicalportrai01play Political Portraits in This New Æra, Vol. II] ''.  London: C. Chapple.
+* 1816.  [https://books.google.com/books?id=KF4UAAAAQAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false ''Supplementary Volume to Political Portraits, in This New Æra''].  London: C. Chapple.
+* 1818.  ''The History of England, from the Revolution in 1688 to the Death of George II. Vol. II''. R. Scholey.
+* 1819.  [https://archive.org/details/franceasitisnot00playgoog ''France as it Is, Not Lady Morgan's France, Vol. I.''] London: C. Chapple.
+* 1820.  ''France as it Is, Not Lady Morgan's France, Vol. II.'' London: C. Chapple.
+
+==References==
+{{Reflist|2}}
+
+==External links==
+{{commons}}
+* [http://www.oxforddnb.com/view/printable/22370 Playfair, William (1759–1823)] at oxforddnb.com
+* [https://web.archive.org/web/20150111094739/http://statprob.com/encyclopedia/WilliamPLAYFAIR.html William PLAYFAIR b. 22 September 1759 - d. 11 February 1823] at statprob.com
+* [http://www.electricscotland.com/history/other/playfair_william.htm "Biographical Dictionary of Eminent Scotsmen"]
+* {{Gutenberg author | id=6802}}
+* {{Internet Archive author |sname=William Playfair |sopt=t}}
+
+{{Visualization}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Playfair, William}}
+[[Category:1759 births]]
+[[Category:1823 deaths]]
+[[Category:Information graphic designers]]
+[[Category:Data and information visualization experts]]
+[[Category:18th-century Scottish engineers]]
+[[Category:Scottish statisticians]]
+[[Category:Scottish economists]]
+[[Category:Scottish silversmiths]]
+
+[[Category:Millwrights]]
+[[Category:British spies]]
+[[Category:People imprisoned for debt]]
+[[Category:People from Birmingham, West Midlands]]
+[[Category:19th-century Scottish engineers]]
+[[Category:19th-century statisticians]]

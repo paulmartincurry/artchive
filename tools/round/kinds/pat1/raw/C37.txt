@@ -1,0 +1,28 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Drawing of Flying Comet Toy
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 594920
+ | Local identifier        = Patent 85,874
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1837}} &ndash; {{date|1911}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 08803<br/>Search Identifier: siLearning Center<br/>Search Identifier: siNational History Standard Era 6
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Aviation patents]]

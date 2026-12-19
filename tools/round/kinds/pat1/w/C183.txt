@@ -1,0 +1,43 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_of_Telegraphy_by_Alexander_Graham_Bell_-_NARA_-_6120306_(page_1).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing of Telegraphy by Alexander Graham Bell
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6120306
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1876-03-07
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 174,465
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+Patent Drawing of Telegraphy by Alexander Graham Bell - NARA - 6120306 (page 1).jpg|Page 1
+Patent Drawing of Telegraphy by Alexander Graham Bell - NARA - 6120306 (page 2).jpg|Page 2
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Alexander Graham Bell patents]]
+
+From https://en.wikipedia.org/wiki/Alexander_Graham_Bell (fetched 19 Dec 2026):
+ same morning, Bell's lawyer filed Bell's application with the patent office. There is considerable debate about who arrived first and Gray later challenged the primacy of Bell's patent. Bell was in Boston on February 14 and did not arrive in Washington until February 26. On March 7, 1876, the U.S. Patent Office issued Bell patent 174,465. It covered "the method of, and apparatus for, transmitting vocal or other sounds telegraphically ... by causing electrical undulations, similar in form to the vibrations of the air accompanying the said vocal or other sound"{{Sfn|MacLeod|1999|pp=12–13}}{{refn|A copy of a draft of the patent applica
+
+From https://en.wikipedia.org/wiki/Alexander_Graham_Bell (fetched 19 Dec 2026):
+vit that he ever gave Wilber any money. ===Later developments=== thumb|An actor playing Bell in a 1926 film holds Bell's first [[microphone|telephone transmitter]] On March 10, 1876, Bell used "the instrument" in Boston to call Thomas Watson who was in another room but out of earshot. He said, "Mr. Watson, come here – I want to see you" and Watson soon appeared at his side. Continuing his experiments in Brantford, Bell brought home a working model of his telephone. On August 3, 1876, from the telegraph office in Brantford, Bell sent a telegram to the village of Mount Pleasant {{convert|4|mi|0|abbr=off|spell=on
+
+Evidence strings:
+Date = 1876-03-07
+Patent Office issued Bell patent 174,465.
+Watson, come here

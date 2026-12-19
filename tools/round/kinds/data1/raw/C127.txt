@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Willards chronographer of american history.  Published as a classroom poster in the US in 1845}}
+|date=1845
+|source=https://publicdomainreview.org/essay/emma-willard-maps-of-time
+|author=Emma Willard (February 23, 1787 – April 15, 1870)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:History timelines]]
+[[Category:History of the United States]]

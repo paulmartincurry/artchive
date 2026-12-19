@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Pentacles_10.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Ten of Pentacles card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+12.jpg|Knight of Pentacles File:Pents13.jpg|Queen of Pentacles File:Pents14.jpg|King of Pentacles </gallery> == Publication == thumb|right|upright=0.7|The original 1909 roses and lilies card back design The cards were first published in December 1909, by the publisher William Rider & Son of London. The first printing was extremely limited and featured card backs with a roses and lilies pattern. In March 1910, a much larger printing featured better quality card stock and a "cracked mud" card back design. This edition, often referred to as the "A" deck, was published from 1910 to 1920. Rider continued publishing the deck in various editions until 1939, then again from 1971 to 1977.{{cn|date
+
+Evidence strings:
+The first printing was extremely limited and featured card backs with a roses and lilies pattern.

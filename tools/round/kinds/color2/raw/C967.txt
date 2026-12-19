@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Katherine Stieglitz
+
+From: Alfred Stieglitz / Georgia O'Keeffe archive 	
+Autochrome attributed to Stieglitz, but may possibly be the work of Edward Steichen or Frank Eugene.}}
+|Source         =https://brbl-dl.library.yale.edu/vufind/Record/3520015
+|Author         ={{Creator:Alfred Stieglitz|attributed to}}
+|Date           ={{circa|1910}}
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+===== Photograph =====
+{{PD-old-auto-expired|deathyear=1946}}
+
+[[Category:Portrait photographs by Alfred Stieglitz]]
+[[Category:1910 portrait photographs]]
+[[Category:Files uploaded by PDTillman]]
+[[Category:Autochromes by Alfred Stieglitz]]
+[[Category:Portrait photographs of women at half length]]
+[[Category:Katherine Stieglitz]]

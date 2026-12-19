@@ -1,0 +1,44 @@
+Record (https://www.metmuseum.org/art/collection/search/385140), fetched 19 Dec 2026:
+objectID: 385140
+isHighlight: False
+accessionNumber: 26.101.5
+accessionYear: 1926
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DT222405.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DT222405.jpg
+constituents.constituentID: 74965
+constituents.role: Artist
+constituents.name: Anonymous, Italian, 15th to 16th century
+department: Drawings and Prints
+objectName: Print
+title: Tarocchi Cards
+artistRole: Artist
+artistDisplayName: Anonymous, Italian, 15th to 16th century
+artistAlphaSort: Anonymous, Italian, 15th–16th century
+artistNationality: Italian
+artistBeginDate: 1400
+artistEndDate: 1700
+objectDate: ca. 1500
+objectBeginDate: 1495
+objectEndDate: 1505
+medium: Woodcut with pochoir in red, blue and brown
+dimensions: sheet: 12 3/16 x 9 5/8 in. (31 x 24.4 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 31
+measurements.elementMeasurements.Width: 24.4
+creditLine: Harris Brisbane Dick Fund, 1926
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/385140
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+isTimelineWork: False
+
+Evidence strings:
+Woodcut with pochoir in red, blue and brown
+Harris Brisbane Dick Fund, 1926

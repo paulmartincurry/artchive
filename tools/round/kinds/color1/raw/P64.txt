@@ -1,0 +1,147 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03948
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21725
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11725
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01725
+title: Torgovet s  mater i a mi. Samarkand
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680238/
+other_control_numbers: 20770413
+other_control_numbers: prk2000001502
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Fabric Merchant. A merchant at the Samarkand market displays colorful silk, cotton, and wool fabrics as well as a few traditional carpets. A framed page of the Koran hangs at the top of the stall.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 141.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:58:56Z
+summary: Merchant's display includes silk, cotton, and wool fabrics as well as a few carpets. A framed page of the Koran hangs at the top of the stall.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018680238/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Fabric merchant. Samarkand
+id: 2018680238
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+raw_collections: wdl
+raw_collections: wdl1
+call_number: LC-P87- 8001A [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Muslims--Men.
+subjects.title: Muslims--Men.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Fabric%20shops.
+subjects.title: Fabric shops.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Merchants.
+subjects.title: Merchants.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Textiles.
+subjects.title: Textiles.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbekistan--Samarqand.
+subjects.title: Uzbekistan--Samarqand.
+source_modified: 2020-09-21T21:44:06Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03948 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21725 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11725 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01725 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T07:58:49Z
+control_number: 2018680238
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Uzbekistan--Samarqand
+place.title: Uzbekistan--Samarqand
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03948
+resource.medium_s: 118702
+resource.small_s: 12324
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948v.jpg
+resource.item: 03948
+resource.larger_s: 28007950
+resource.large_s: 277621
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03948u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03948_150px.jpg
+resource.id: ppmsc.03948
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03948/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21725r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21725
+resource.medium_s: 152674
+resource.small_s: 78400
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21725v.jpg
+resource.item: 21725
+resource.larger_s: 41692470
+resource.large_s: 838596
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21700/21725u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21725_150px.jpg
+resource.id: prokc.21725
+resource.link: https://www.loc.gov/pictures/resource/prokc.21725/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11700/11725r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11725
+resource.medium_s: 78162
+resource.small_s: 6552
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11700/11725v.jpg
+resource.item: 11725
+resource.larger_s: 11995778
+resource.large_s: 403508
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11700/11725u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11700/11725_150px.jpg
+resource.id: prok.11725
+resource.link: https://www.loc.gov/pictures/resource/prok.11725/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01700/01725r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01700/01725a.tif
+resource.largest_s: 72354112
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01725
+resource.medium_s: 34651
+resource.small_s: 3393
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01700/01725v.jpg
+resource.item: 01725
+resource.larger_s: 36211280
+resource.large_s: 185093
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01700/01725u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01700/01725_150px.jpg
+resource.id: prok.01725
+resource.link: https://www.loc.gov/pictures/resource/prok.01725/

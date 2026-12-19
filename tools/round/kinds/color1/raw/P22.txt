@@ -1,0 +1,140 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03940
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20313
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10313
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00313
+title: Gruppa. (I A  s dvumi a , Murman)
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679241/
+other_control_numbers: 20769385
+other_control_numbers: prk2000000502
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Murmansk Railway, Russian Empire, LOT 10334, no. 106.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:56:47Z
+summary: Serge  Mikha lovich Prokudin-Gorski  and two men in Cossak dress(?) seated on the ground.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Self-portraits.
+formats.title: Self-portraits.
+marc: https://www.loc.gov/pictures/item/2018679241/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1915]
+title_translation: Group. (Myself with two others, Murman)
+id: 2018679241
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 2106 [P&P] LOT 10334,
+sort_date: 1915
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C--1863-1944.
+subjects.title: Prokudin-Gorski , Serge  Mikha lovich,--1863-1944.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Military%20personnel.
+subjects.title: Military personnel.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Karelia.
+subjects.title: Russia (Federation)--Karelia.
+source_modified: 2020-09-21T21:19:07Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03940 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20313 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10313 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00313 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940_150px.jpg
+date: [1915]
+created: 2020-10-06T06:56:40Z
+control_number: 2018679241
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Karelia
+place.title: Russia (Federation)--Karelia
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03940
+resource.medium_s: 139076
+resource.small_s: 14064
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940v.jpg
+resource.item: 03940
+resource.larger_s: 28136572
+resource.large_s: 307274
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03940u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03940_150px.jpg
+resource.id: ppmsc.03940
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03940/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20313r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20313
+resource.medium_s: 174905
+resource.small_s: 80196
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20313v.jpg
+resource.item: 20313
+resource.larger_s: 42545654
+resource.large_s: 920744
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20300/20313u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20313_150px.jpg
+resource.id: prokc.20313
+resource.link: https://www.loc.gov/pictures/resource/prokc.20313/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10313r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10313
+resource.medium_s: 100179
+resource.small_s: 7651
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10313v.jpg
+resource.item: 10313
+resource.larger_s: 11849616
+resource.large_s: 457008
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10300/10313u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10313_150px.jpg
+resource.id: prok.10313
+resource.link: https://www.loc.gov/pictures/resource/prok.10313/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00313r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00300/00313a.tif
+resource.largest_s: 73981594
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00313
+resource.medium_s: 44852
+resource.small_s: 3655
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00313v.jpg
+resource.item: 00313
+resource.larger_s: 37025320
+resource.large_s: 215302
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00300/00313u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00313_150px.jpg
+resource.id: prok.00313
+resource.link: https://www.loc.gov/pictures/resource/prok.00313/

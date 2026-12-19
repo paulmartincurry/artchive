@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Export & Import to and from the East Indies from the year 1700 to 1780}}
+|date=1786
+|source=The Commercial and Political Atlas, 1786 (3th ed. edition 1801)
+|author=William Playfair
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+
+
+[[Category:The Commercial and Political Atlas, 1786]]
+[[Category:Charts uploaded by User:Mdd]]

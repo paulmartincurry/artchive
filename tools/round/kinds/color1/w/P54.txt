@@ -1,0 +1,101 @@
+Record (https://www.loc.gov/pictures/item/2018680022/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03982
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20415
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10415
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00415
+title: Chudotvornai a  ikona Bozh e  Materi-Odigitr i v Bogomaterinskom khrami e . [Smolensk]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680022/
+other_control_numbers: 20770191
+other_control_numbers: prk2000001285
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Iconostasis and Miraculous Icon. This photograph of the interior of the Church of the Nativity of the Virgin Mary in Smolensk shows the icon screen that in an Orthodox church separates the altar area from the congregation. At the right is a special shrine for the miracle-working icon known as "Odigitria," traditionally associated with the city of Smolensk.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views of the Napoleonic campaign area, Russian Empire, LOT 10337, no. 65.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:39:15Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680022/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1912.
+title_translation: Miraculous icon of Mother of God-Odigitria in the Church of the Assumption of the Virgin. [Smolensk]
+id: 2018680022
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 3065 [P&P] LOT 10337,
+sort_date: 1912
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Iconostases.
+subjects.title: Iconostases.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Metalwork.
+subjects.title: Metalwork.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Smolensk.
+subjects.title: Russia (Federation)--Smolensk.
+source_modified: 2020-09-21T21:05:25Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03982 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20415 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10415 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00415 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982_150px.jpg
+date: 1912.
+created: 2020-10-06T07:39:09Z
+control_number: 2018680022
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Smolensk
+place.title: Russia (Federation)--Smolensk
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1912.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03982
+resource.medium_s: 154139
+resource.small_s: 15174
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982v.jpg
+resource.item: 03982
+resource.larger_s: 28548518
+resource.large_s: 347458
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03982u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03982_150px.jpg
+resource.id: ppmsc.03982
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03982/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20400/20415r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20415
+resource.medium_s: 175309
+resource.small_s: 80034
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20400/20415v.jpg
+resource.item: 20415
+resource.larger_s: 41894054
+resource.large_s: 912000
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/2040
+
+Evidence strings:
+At the right is a special shrine for the miracle-working icon known as "Odigitria," traditionally associated with the city of Smolensk

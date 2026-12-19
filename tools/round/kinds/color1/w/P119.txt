@@ -1,0 +1,101 @@
+Record (https://www.loc.gov/pictures/item/2018681336/), fetched 19 Dec 2026:
+source_created: 2000-09-21T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04427
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20016
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10016
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00016
+title: Stri e lochnik bashkir
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681336/
+other_control_numbers: 20771560
+other_control_numbers: prk2000002616
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Transportation: Bashkir Switchman on the Trans-Siberian. A Bashkir switch operator poses by the mainline of the railroad, near the town of Ust' Katav on the Yuryuzan River between Ufa and Cheliabinsk in the Ural Mountain region of European Russia.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-B, no. 345
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:05:59Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018681336/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Bashkir switchman
+id: 2018681336
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 23x [P&P] LOT 10335-B,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Bashkir%20%28Turkic%20people%29--Employment.
+subjects.title: Bashkir (Turkic people)--Employment.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Railroad%20tracks.
+subjects.title: Railroad tracks.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Railroad%20employees.
+subjects.title: Railroad employees.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region%20%28Russia%29
+subjects.title: Russia (Federation)--Ural Mountains Region (Russia)
+source_modified: 2020-09-21T21:29:52Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04427 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20016 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10016 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00016 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427_150px.jpg
+date: [1910]
+created: 2020-10-06T07:05:52Z
+control_number: 2018681336
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region%20%28Russia%29
+place.title: Russia (Federation)--Ural Mountains Region (Russia)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04427
+resource.medium_s: 130815
+resource.small_s: 13414
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427v.jpg
+resource.item: 04427
+resource.larger_s: 25643966
+resource.large_s: 280443
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04427u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04427_150px.jpg
+resource.id: ppmsc.04427
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04427/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20016r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20016
+resource.medium_s: 162621
+resource.small_s: 77798
+resource.large: https://tile.loc.gov/storage-services/service/p
+
+Evidence strings:
+A Bashkir switch operator poses by the mainline of the railroad, near the town of Ust' Katav

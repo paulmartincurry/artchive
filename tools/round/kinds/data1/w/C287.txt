@@ -1,0 +1,42 @@
+Record (https://commons.wikimedia.org/wiki/File:Printed_Map_Descriptive_of_London_Poverty_1898-1899._Sheet_6._West_Central_District_(22128356184).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             =
+ |author             = {{Creator:Charles Booth}}
+ |object type        = map
+ |description        = {{en|1=Maps Descriptive of London Poverty, Sheet 6: West Central District. Covering Westminster, Soho, Holborn, Covent Garden, Bloomsbury, St Pancras, Clerkenwell, Finsbury, Hoxton, and Haggerston.}}
+ |depicted people    =
+ |depicted place     = {{city|London}}
+ |date               = {{circa|1898–1899}}
+ |dimensions         =
+ |institution        = {{Institution:London School of Economics}}
+ |department         = [[:en:British Library of Political and Economic Science|LSE Library]]
+ |accession number   = [https://archives.lse.ac.uk/records/BOOTH/E/1/6 BOOTH/E/1/6]
+ |credit line        =
+ |inscriptions       =
+ |references         =
+ |source             = [https://www.flickr.com/photos/35128489@N07/22128356184/ Flickr Commons]
+ |other_versions     = {{extracted|File:Printed Map Descriptive of London Poverty 1898-1899. Sheet 6. West Central District (22128356184) (Except).jpg}}
+ |wikidata           =
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass
+ |LSE Library
+ |https://flickr.com/photos/35128489@N07/22128356184
+ |2016-10-02 14:50:55
+ |No known copyright restrictions
+}}
+
+[[Category:Poverty maps of the United Kingdom]]
+[[Category:Images from the LSE Library]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+[[Category:1890s maps of London]]
+
+From https://en.wikipedia.org/wiki/Charles_Booth_%28social_reformer%29 (fetched 19 Dec 2026):
+ labour.{{sfn|Scott|2007|p=15}} The survey of life and labour began with a pilot study in Tower Hamlets. Booth then hired numerous researchers to assist with the full study of the whole of London, which investigated the three main topics of poverty, occupations, and religion.{{sfn|Scott|2007|p=15}} Among his researchers were his cousin Beatrice Potter (Beatrice Webb) and the chapter on women's work was conducted by the budding economist Clara Collet. This research, which looked at the incidence of pauperism in the East End of London{{snd}}which he defined in 1889 as the County of London between the City of London and the River Lea (present day London Borough of
+
+Evidence strings:
+Sheet 6: West Central District
+Among his researchers were his cousin Beatrice Potter (Beatrice Webb)

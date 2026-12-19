@@ -1,0 +1,132 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04651
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20190
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10190
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00190
+title: [Locomotive and coal car at a railroad yard]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679065/
+other_control_numbers: 20769206
+other_control_numbers: prk2000000322
+notes.note: Title devised by Library staff.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Various views and studies, Russian Empire and Europe, LOT 10333, no. 51.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:01:33Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018679065/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018679065
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 1051 [P&P] LOT 10333,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Railroad%20locomotives.
+subjects.title: Railroad locomotives.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Railroad%20facilities.
+subjects.title: Railroad facilities.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29
+subjects.title: Russia (Federation)
+source_modified: 2020-09-21T21:28:09Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04651 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20190 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10190 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00190 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:01:27Z
+control_number: 2018679065
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29
+place.title: Russia (Federation)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04651
+resource.medium_s: 104903
+resource.small_s: 14990
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651v.jpg
+resource.item: 04651
+resource.larger_s: 27556812
+resource.large_s: 240655
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04600/04651u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04600/04651_150px.jpg
+resource.id: ppmsc.04651
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04651/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20190r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20190
+resource.medium_s: 151115
+resource.small_s: 80565
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20190v.jpg
+resource.item: 20190
+resource.larger_s: 42609446
+resource.large_s: 903594
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20100/20190u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20190_150px.jpg
+resource.id: prokc.20190
+resource.link: https://www.loc.gov/pictures/resource/prokc.20190/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10190r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10190
+resource.medium_s: 75106
+resource.small_s: 6298
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10190v.jpg
+resource.item: 10190
+resource.larger_s: 11719004
+resource.large_s: 383902
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10100/10190u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10190_150px.jpg
+resource.id: prok.10190
+resource.link: https://www.loc.gov/pictures/resource/prok.10190/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00190r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00100/00190a.tif
+resource.largest_s: 73912454
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00190
+resource.medium_s: 37160
+resource.small_s: 3507
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00190v.jpg
+resource.item: 00190
+resource.larger_s: 36990546
+resource.large_s: 184163
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00100/00190u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00190_150px.jpg
+resource.id: prok.00190
+resource.link: https://www.loc.gov/pictures/resource/prok.00190/

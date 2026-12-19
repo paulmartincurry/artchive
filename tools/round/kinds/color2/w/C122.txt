@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Ourga-MongolieUncondamne(probablementunsoldat)alapeinedelacangueoucarcan_A3972S.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Ourga, Mongolia A convict (probably a soldier) serving the cangue or pillory}}
+{{fr|1=Ourga , Mongolie Un condamné ( probablement un soldat ) à la peine de la cangue ou carcan}}
+|date=1913-07-24
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/ourga-mongolie-un-condamne-probablement-un-soldat-a-la-peine-de-la-cangue-ou-carcan/617a7a3ecf8b8968b3359f08
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Stéphane Passet]]
+[[Category:Mongols]]
+[[Category:Cangue]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1913 - Mongolie - Stéphane Passet  - (6-25 juillet)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habillement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Société]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme HD]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Etres humains]]
+[[Category:Photographs taken on 1913-07-24]]
+
+From https://en.wikipedia.org/wiki/Cangue (fetched 19 Dec 2026):
+of punishment restraint used in Asia}} {{More footnotes needed|date=July 2021}} {{Infobox Chinese |pic=THE CANGUE.jpg|picsize=250px|piccap=A man in a cangue in Shanghai, photographed by John Thomson {{circa|lk=no|1870}}. The label reads "上海縣正堂，封," meaning "Sealed by the Shanghai County Magistrate." The offender had to rely on passersby for food. |altname=Classical Chinese |c2={{linktext|枷}} |p2=jiā |mi2={{IPAc-cmn|j|ia|1}} |j2=gaa<sup>1</sup> |y2=gāa |altname3=Modern Chinese |c3={{linktext|木枷}} |p3=mùjīa |l3=wooden cangue |altname4= |c4={{linktext|枷鎖}} |p4=jiāsuǒ |l4=cangue lock |vie=gông cùm }} thumb|upright|Salle des Martyrs at the [[Par
+
+Evidence strings:
+A convict (probably a soldier) serving the cangue or pillory
+The offender had to rely on passersby for food.

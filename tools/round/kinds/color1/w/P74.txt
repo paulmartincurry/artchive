@@ -1,0 +1,94 @@
+Record (https://www.loc.gov/pictures/item/2018680634/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03975
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21251
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11251
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01251
+title: T S erkov  Voskresen i a  na debri a kh (s drugo  storony). [Kostroma]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03975r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680634/
+other_control_numbers: 20770824
+other_control_numbers: prk2000001900
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Church of the Resurrection. Russian churches featured exterior and interior decoration in the forms of mosaics, frescoes, and carvings, often in brilliant colors. The Church of the Resurrection in Kostroma in the northern part of European Russia was built in the 1650s and demonstrates the exuberant decoration of the exterior characteristic of its period. However, in spite of the dramatic exterior, the church is noted primarily for its interior wall paintings.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, from Kashin to Makarev, Russian Empire, LOT 10340, no. 412.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:18:55Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680634/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03975_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Church of the Resurrection in the Grove (from the other side). [Kostroma]
+id: 2018680634
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6458 [P&P] LOT 10340,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Churches.
+subjects.title: Churches.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Onion%20domes.
+subjects.title: Onion domes.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Architectural%20decorations%20%26%20ornaments.
+subjects.title: Architectural decorations & ornaments.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Kostroma%20%28Kostromskai%20a%20%20oblast%20%29
+subjects.title: Russia (Federation)--Kostroma (Kostromskai a  oblast )
+source_modified: 2020-09-21T21:42:27Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03975 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21251 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11251 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01251 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03975_150px.jpg
+date: [1910]
+created: 2020-10-06T08:18:48Z
+control_number: 2018680634
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Kostroma%20%28Kostromskai%20a%20%20oblast%20%29
+place.title: Russia (Federation)--Kostroma (Kostromskai a  oblast )
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03975r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03975
+resource.medium_s: 115773
+resource.small_s: 11219
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03975v.jpg
+resource.item: 03975
+resource.larger_s: 27725656
+resource.large_s: 276249
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03975u.tif
+resource.aggregate: ppmsc
+resource.small: https:
+
+Evidence strings:
+was built in the 1650s

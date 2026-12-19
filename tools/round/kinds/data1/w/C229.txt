@@ -1,0 +1,56 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_et_approximative_repr%C3%A9sentant_pour_l'ann%C3%A9e_1858_les_%C3%A9migrants_du_globe_-_Minard._R%C3%A9gnier_et_Dourdet_-_btv1b52504202c.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Minard, Charles-Joseph (1781-1870). Auteur du texte
+Regnier et Dourdet (Paris). Auteur du texte
+ |title              = Carte figurative et approximative représentant pour l'année 1858 les émigrants du globe / Minard. Régnier et Dourdet
+ |description        = {{fr|1=Sujet : Monde -- Émigration
+Couverture : Monde
+Langue : français
+Éditeur : [s.n.] (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1862
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=50,5|height=68,7}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40651042q}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE DON-3977 (5)}}
+{{ARK-BNF|ark:/12148/btv1b52504202c}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Maps from Gallica]]
+[[Category:Maps from Gallica needing categories]]
+[[Category:Old transport maps]]
+[[Category:1862 maps of the world]]
+[[Category:World maps of human migration|1858]]
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+epicts road traffic between Dijon and Mulhouse. | width2 = 180 | image2 = Minard-carte-viande-1858.png | caption2 = Minard's map using pie charts to represent the cattle sent from all around France for consumption in Paris (1858) }} Minard created his "revolutionary"{{rp|40}} first flow map in 1845 to inform the discussion about routing the rail line in the area between Dijon and Mulhouse. The map shows traffic on the pre-existing roads in the area. Two hundred copies of it were distributed to various stakeholders, and it dominated the debate among the deputies and engineers.{{rp|19}} In subsequent decades Minard created tens of flow maps, illustrating subjects such as French wine e
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+ flow map, from 1845, depicts road traffic between Dijon and Mulhouse. | width2 = 180 | image2 = Minard-carte-viande-1858.png | caption2 = Minard's map using pie charts to represent the cattle sent from all around France for consumption in Paris (1858) }} Minard created his "revolutionary"{{rp|40}} first flow map in 1845 to inform the discussion about routing the rail line in the area between Dijon and Mulhouse. The map shows traffic on the pre-existing roads in the area. Two hundred copies of it were distributed to various stakeholders, and it dominated the debate among the deputies and engineers.{{rp|19}} In subsequent decades Minard created tens of flow maps, illu
+
+Evidence strings:
+Monde -- Émigration
+to inform the discussion about routing the rail line in the area between Dijon and Mulhouse
+first flow map in 1845 to inform the discussion about routing the rail line

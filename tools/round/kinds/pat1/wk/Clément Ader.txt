@@ -1,0 +1,110 @@
+{{Short description|French inventor and engineer (1841–1925)}}
+{{Use dmy dates|date=April 2018}}
+{{Infobox engineer
+| image = Clement ader, 1891.jpg
+| image_upright = 0.85
+| caption = Clément Ader in 1891
+| name = Clément Ader
+| birth_date = {{Birth date|df=yes|1841|4|2}}
+| birth_place = [[Muret]], [[Haute-Garonne]], France
+| death_date = {{Death date and age|df=yes|1925|5|3|1841|4|2}}
+| death_place = [[Toulouse]], [[Haute Garonne]], [[Occitania (administrative region)|Occitanie]], France
+| education = 
+| spouse = 
+| parents = 
+| children = 
+| discipline = {{Plainlist|
+* [[Electrical engineering]]
+* [[mechanical engineering]]
+* [[aircraft]] design}}
+| institutions = 
+| practice_name = 
+| significant_projects = {{Plainlist|
+* [[Théâtrophone]]
+* [[L'Aviation Militaire]]}}
+| significant_design = {{Plainlist|
+* [[Éole]]
+* [[Avion III]]}}
+| significant_advance = First self-propelled flight (1890)
+| significant_awards = 
+}}
+
+'''Clément Ader''' ({{IPA|fr|klemɑ̃ adɛʁ}}; 2 April 1841 – 3 May 1925)<ref name="Zahm1950">{{cite book|last=Zahm|first=Albert Francis|title=Aeronautical Papers, 1885-1945|url=https://books.google.com/books?id=UA9FAAAAMAAJ|accessdate=2 April 2018|year=1950|publisher=University of Notre Dame|page=994}}</ref><ref name= obit>{{cite journal|journal=[[l'Aérophile]]|url=http://gallica.bnf.fr/ark:/12148/bpt6k6553816b/f136.image|title=Les Obsèques de Clément Ader|date=1 May 1925|page=301}}</ref> was a French inventor and engineer who was born near [[Toulouse]] in [[Muret]], [[Haute-Garonne]], and died in Toulouse. He is remembered primarily for his pioneering work in [[aviation]]. In 1870 he was also one of the pioneers in the sport of cycling in France.<ref>{{Cite book|last1=Hadland|first1=Tony|url=https://books.google.com/books?id=CuoxAwAAQBAJ|title=Bicycle Design: An Illustrated History|last2=Lessing|first2=Hans-Erhard|date=2014-03-28|publisher=MIT Press|isbn=978-0-262-32222-5|pages=106, 118, 140|language=en}}</ref>
+
+== Electrical and mechanical inventions ==
+Ader was an innovator in electrical and [[mechanical engineering]]. He originally studied [[electrical engineering]], and in 1878 improved on the [[telephone]] invented by [[Alexander Graham Bell]]. After this he established the telephone network in [[Paris]] in 1880. In 1881, he invented the [[théâtrophone]], a system of telephonic transmission where listeners received a separate channel for each ear, enabling stereophonic perception of the actors on a set; it was this invention which gave the first [[stereophonic sound|stereo]] transmission of opera performances, over a distance of 2 miles (3&nbsp;km) in 1881.<ref>{{cite book|pages=15–16|url=https://books.google.com/books?id=6AxqhT2f1lYC&pg=PA15|title=Radio drama: Theory and practice|isbn=978-0-415-21603-6|last1=Crook|first1=Tim|date=2 November 1999| publisher=Psychology Press }}</ref>  In 1903, he devised a [[V8 engine]] for the [[Paris–Madrid race]], but although three or four were produced, none was sold.<ref>[[G. N. Georgano]] ''Cars: Early and Vintage, 1886–1930''. (London: Grange-Universal, 1985).</ref>
+
+== Aircraft prototypes ==
+[[Image:EolePatent.jpg|thumb|left|[[Patent drawing]]s of Clement Ader's ''[[Éole]]'']]
+[[Image:AderAvion3(1897).jpg|thumb|left|Clement Ader ''[[Ader Avion III|Avion III]]'' (1897 photograph)]]
+Following his work with V8 engines, Ader turned to the problem of mechanical flight and until the end of his life gave much time and money to this. Using the studies of [[Louis Pierre Mouillard]] (1834–1897) on the flight of birds, he constructed his first flying machine in 1886, the ''[[Ader Éole]]''. It was a bat-like design run by a lightweight [[steam engine]] of his own invention, with 4 cylinders with a [[Power (physics)|power rating]] of {{convert|20|hp|kW|0|abbr=on}}, driving a four-blade [[propeller]].  The engine weighed {{convert|51|kg|lb|abbr=on}}.<ref>{{cite web |last1=Crouch |first1=Tom D. |title=Ader Éole |url=https://www.britannica.com/topic/Ader-Eole |website=Encyclopædia Britannica |accessdate=6 March 2019}}</ref>   The wings had a span of {{convert|14|m|ft|abbr=on}}. All-up weight was {{convert|300|kg|lb|abbr=on}}. On 9 October 1890 Ader attempted to fly the ''Éole''. Aviation historians give credit to this effort as a powered take-off and uncontrolled flight in [[Ground effect (aerodynamics)|ground effect]] of approximately {{convert|50|m|ft|abbr=on}} at a height of approximately {{convert|20|cm|in|0}}.<ref>{{cite journal |last1=Gibbs-Smith |first1=Charles H. |date=3 April 1959|title= Hops and Flights: A roll call of early powered take-offs |journal=[[Flight International|Flight]] |volume=75 |issue=2619 |page=468|url= http://www.flightglobal.com/pdfarchive/view/1959/1959%20-%200937.html|accessdate=24 August 2013}}</ref><ref name=b>[http://www.britannica.com/EBchecked/topic/5780/Clement-Ader Encyclopædia Britannica: Clément Ader]</ref><ref>[http://www.flyingmachines.org/ader.html Carroll Gray, "Clement Ader 1841–1925"]</ref><ref>{{cite web |url=http://www.eads.com/1024/en/eads/history/airhist/1890_1899/ader.html |title=European Aeronautic Defence and Space Company EADS N.V.: Eole/Clément Ader |accessdate=20 October 2007 |url-status=bot: unknown |archive-url=https://web.archive.org/web/20071020082858/http://www.eads.com/1024/en/eads/history/airhist/1890_1899/ader.html |archive-date=20 October 2007 }}</ref> Ader also claimed credit for getting off the ground in the Éole.<ref>[http://cnum.cnam.fr/CGI/fpage.cgi?A890/8/130/72/0/0 ''La première étape de l'aviation militaire en France''] Bibliothèque numérique en histoire des sciences et des techniques. Retrieved 29 March 2016.</ref>
+
+Ader began construction of a second aircraft he called the ''[[Avion II]]'', also referred to as the ''Zephyr'' or ''Éole II''.  Most sources agree that work on this aircraft was never completed, and it was abandoned in favour of the ''Avion III''. Ader's later claim that he flew the ''Avion II'' in August 1892 for a distance of {{convert|100|m|ft|abbr=on}} in [[Satory]] near Paris,<ref>Gibbs-Smith2003 p.75</ref> was never widely accepted.<ref name=b/> [[File:Clement Ader Avion French patent 205155 of 19 April 1890.jpg|thumb|Clement Ader's ''Eole'' French patent 205155, 19 April 1890]]
+
+Ader's progress attracted the interest of the minister of war, [[Charles de Freycinet]]. With the backing of the French War Office, Ader developed and constructed the ''[[Avion III]]''. It resembled an enormous bat made of linen and wood, with a {{convert|48|ft|m|abbr=on|disp=flip}} wingspan, equipped with two four-bladed [[tractor configuration|tractor]] propellers, each powered by a steam engine of {{convert|30|hp|kW|abbr=on}}. Using a circular track at Satory, Ader carried out taxiing trials on 12 October 1897 and two days later attempted a flight. After a short run the machine was caught by a gust of wind, slewed off the track, and came to a stop. After this the French army withdrew its funding, but kept the results secret. The commission released in November 1910 the official reports on Ader's attempted flights, stating that they were unsuccessful.<ref>Gibbs-Smith 2003, p. 75.</ref>
+
+== Book on aviation ==
+Clément Ader remained an active proponent of the development of aviation. In 1909 he published ''[[L'Aviation Militaire]]'', a very popular book which went through 10 editions in the five years before the [[First World War]]. It is notable for its vision of aerial warfare and for its foreseeing the form of the modern [[aircraft carrier]], with a flat flight deck, an island superstructure, deck elevators and a hangar bay. His  idea for an aircraft carrier was relayed by the US [[naval attaché]] in Paris<ref>
+
+{{cite web
+|url=http://www.sandcastlevi.com/sea/carriers/cvchap1b.htm
+|title=Sandcastle V.I. - Carriers: Airpower at Sea - The Early Years / Part 2
+|publisher=www.sandcastlevi.com
+|accessdate=17 September 2008
+}}
+
+</ref> and was followed by the [[Eugene Ely#Naval aviation firsts|first trials]] in the United States in November 1910.
+
+{{Blockquote|An airplane-carrying vessel is indispensable. These vessels will be constructed on a plan very different from what is currently used. First of all the deck will be cleared of all obstacles. It will be flat, as wide as possible without jeopardizing the nautical lines of the hull, and it will look like a landing field.|Clément Ader|''[[L'Aviation Militaire]]'', 1909}}
+
+== Influence ==
+[[File:Avion III Art et Metiers.jpg|225px|thumb|Clément Ader's [[Avion III]] is still displayed at the [[Musée des Arts et Métiers]] in Paris.]]
+[[Image:Avion III 20050711.jpg|225px|thumb|right|[[Ader Avion III|Avion III]].]]
+
+Ader is still admired for his early powered flight efforts, and his aircraft gave the French language the word ''[[wikt:avion|avion]]'' for a heavier-than-air aircraft. In 1938, France issued a [[postage stamp]] honoring him. [[Airbus]] named one of its aircraft assembly sites in [[Toulouse]] after him. Clément Ader has been referred to as "the father of aviation".<ref>{{cite journal |date=22 May 1925|title= Clement Ader and the Aeroplane |journal=Science |volume=61 |issue=1586 |page=533|publisher=American Association for the Advancement of Science |jstor=1648968|doi=10.1126/science.61.1586.533}}</ref><ref>{{cite journal |last1=Zahm |first1=Albert F. |year=1944 |title= Conspectus of Early Powerplane Development |journal=Records of the Columbia Historical Society |volume=46/47 |pages=325–358|jstor=40067638}}</ref>
+
+== See also ==
+* [[Early flying machines]]
+
+== Notes ==
+{{Reflist}}
+
+== Further reading ==
+* Lissarague, Pierre, ''Ader, Inventor of Aeroplanes''. Toulouse, France: Editions Privat, 1990
+*  Lissarague, Pierre, ''Pegasus, the magazine of Musee de l'Air'', Nos. 52, 56, 58, . (Articles on restoration of Ader's Aeroplane 3 and on the testing of engines and propellers.)
+* Pierre Lissarague and J. Forestier, ''Icarus''  an article on restoration of Ader's Avion 3, No. 134 (October 1990).
+* {{cite book
+ | last = Gibbs-Smith
+ | first = Charles Harvard
+ | author-link = Charles Harvard Gibbs-Smith
+ | title = A inventor: His Flight-Claims and His Place in History
+ | publisher = Her Majesty's Stationery Office
+ | series = Aeronautical engineers
+ | date = 1968
+ | location = London
+ | pages = 214}}
+* Gibbs-Smith C.H., ''Aviation: An Historical Survey''. London, NMSI, 2008. {{ISBN|1-900747-52-9}}
+
+== External links ==
+{{Commons category-inline|bullet=none|Clément Ader}}
+* {{Internet Archive author |sname=Clément Ader}}
+* [http://www.flyingmachines.org/ader.html Clement Ader]
+* [http://www.ctie.monash.edu.au/hargrave/ader.html Clement Ader's flying machines]
+* [https://web.archive.org/web/20140408212858/http://www.clementader-lefilm.com/ Clement Ader's first flight in 1879 ?]
+
+<!-- interwiki links to this article in other languages, below, in alphabetical order -->
+
+{{Authority control}}
+
+{{DEFAULTSORT:Ader, Clement}}
+[[Category:1841 births]]
+[[Category:1925 deaths]]
+[[Category:People from Muret]]
+[[Category:French aviation pioneers]]
+[[Category:French aircraft designers]]
+[[Category:French aerospace engineers]]
+[[Category:Aerial warfare pioneers]]
+[[Category:Commanders of the Legion of Honour]]
+[[Category:French recipients of the Legion of Honour]]
+[[Category:19th-century French inventors]]
+[[Category:20th-century French inventors]]

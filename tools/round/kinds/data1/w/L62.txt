@@ -1,0 +1,85 @@
+Record (https://www.loc.gov/pictures/item/2014645375/), fetched 19 Dec 2026:
+source_created: 2014-02-12T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33920
+title: [A series of statistical charts illustrating the condition of the descendants of former African slaves now in residence in the United States of America] Pauperism among American Negroes.
+medium_brief: 1 drawing :
+service_medium: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+link: https://www.loc.gov/pictures/item/2014645375/
+other_control_numbers: 18041462
+notes.note: Title from LOT 11931, no. 37; part title from item.
+notes.note: Chart prepared by Atlanta University students for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: Text in English and French.
+notes.note: Drawn on opposite side of LOT 11931, no. 58.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+modified: 2019-12-10T06:11:19Z
+summary: Diagram shows number of African American almshouse residents.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Graphs--1890-1900.
+formats.title: Graphs--1890-1900.
+marc: https://www.loc.gov/pictures/item/2014645375/marc/
+mediums.medium: 1 drawing : ink and watercolor ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Atlanta%20University.
+related_names.title: Atlanta University.
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963
+related_names.role: collector
+related_names.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963
+created_published: [ca. 1900]
+id: 2014645375
+raw_collections: anedub
+raw_collections: diof
+raw_collections: pp
+call_number: LOT 11931, no. 59 (M) [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--1890-1900.
+subjects.title: African Americans--Economic & social conditions--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Poor%20persons--1890-1900.
+subjects.title: Poor persons--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Almshouses--1890-1900.
+subjects.title: Almshouses--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1890-1900.
+subjects.title: Demography--1890-1900.
+source_modified: 2019-12-05T10:49:24Z
+reproduction_number: LC-DIG-ppmsca-33920 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920_150px.jpg
+date: [ca. 1900]
+created: 2019-12-10T06:11:18Z
+control_number: 2014645375
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920r.jpg
+resource.largest: https://cdn.loc.gov/master/pnp/ppmsca/33900/33920a.tif
+resource.largest_s: 34474156
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33920
+resource.medium_s: 48765
+resource.small_s: 15350
+resource.large: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920v.jpg
+resource.item: 33920
+resource.larger_s: 17251188
+resource.large_s: 285226
+resource.larger: https://cdn.loc.gov/master/pnp/ppmsca/33900/33920u.tif
+resource.aggregate: ppmsca
+resource.small: https://cdn.loc.gov/service/pnp/ppmsca/33900/33920_150px.jpg
+resource.id: ppmsca.33920
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33920/
+
+From https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes (fetched 19 Dec 2026):
+sses and the interiors of homes. The exhibit was separate from United States national building, within the shared space of the Palace of Social Economy and Congresses with maps detailing U.S. resources, New York City tenement models, and information on labor unions, railroad pensions and libraries. It was displayed from April to November 1900 and over 50 million people passed through. Mainstream American newspapers generally ignored the existence of the Negro Exhibit, and the U.S. commissioner-general failed to mention the Negro Exhibit in his comprehensive article published in the North American Review. Still, the Negro Exhibit occupied one fourth of the total exhibition space
+
+Evidence strings:
+Diagram shows number of African American almshouse residents.
+It was displayed from April to November 1900 and over 50 million people passed through

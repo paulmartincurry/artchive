@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Figurative and approximate map of the quantities of butcher's meat sent by departments and consumers in Paris}}
+|date=1858
+|source=https://gallica.bnf.fr/ark:/12148/btv1b52510176m
+|author={{Agent|role=author|creator=Charles Joseph Minard}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-auto-expired |deathyear= 1870}}
+
+[[Category:Carte figurative et approximative des quantités de viandes de boucherie envoyées sur pied par les départements et consommées à Paris]]

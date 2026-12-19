@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Fire_Fountain,_San_Francisco_Exposition.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=“Hess-Ives direct color photograph” (autochrome) of the Fire Fountain at the Panama-Pacific International Exposition (1915).}}
+|date=1916
+|source=''Camera Craft,'' 1916 (https://archive.org/stream/cameracraft231916phot#page/n9/mode/1up)
+|author={{Creator:Arnold Genthe}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Panama-Pacific International Exposition]]
+[[Category:Autochromes by Arnold Genthe]]
+
+From https://en.wikipedia.org/wiki/Panama%E2%80%93Pacific_International_Exposition (fetched 19 Dec 2026):
+a–California Exposition | website = }} The Panama–Pacific International Exposition was a world's fair held in San Francisco, California, United States, from February 20 to December 4, 1915. Its stated purpose was to celebrate the completion of the Panama Canal, but it was widely seen in the city as an opportunity to showcase its recovery from the 1906 earthquake. The fair was constructed on a {{convert|636|acre|ha|adj=on|abbr=off}} site along the northern shore, between the Presidio and Fort Mason, now known as the Marina District. ==Planning== thumb|100px|left|Promotional material from [[New Orleans's unsuccessful bid to hold the exposition]] Discussion o
+
+Evidence strings:
+Fire Fountain at the Panama-Pacific International Exposition
+an opportunity to showcase its recovery from the 1906 earthquake

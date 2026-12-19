@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_John_Deere's_Improvement_in_Plows_-_NARA_-_12007668.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for John Deere's Improvement in Plows
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 12007668
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1865-07-21
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 46,454
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]
+
+From https://en.wikipedia.org/wiki/John_Deere_%28inventor%29 (fetched 19 Dec 2026):
+te = }} John Deere (February 7, 1804 – May 17, 1886) was an American blacksmith, businessman, inventor and politician. He founded Deere & Company, one of the largest and leading agricultural and construction-equipment manufacturers in the world. Born in Rutland, Vermont, Deere moved to Illinois and invented the first commercially successful steel plow in 1837. ==Early life== John Deere was born on February 7, 1804, in Rutland, Vermont. His father, William, was an immigrant from England while his mother Sarah was from Connecticut. At age 4, his father received news that he left an inheritance in England and set out for Boston to sail to England. He never
+
+From https://en.wikipedia.org/wiki/John_Deere_%28inventor%29 (fetched 19 Dec 2026):
+ 1837, Deere developed and manufactured the first commercially successful cast-steel plow. The wrought iron framed plow had a polished steel share. This made it ideal for the tough soils of the Midwest, where it worked better than other plows. By early 1838, Deere completed his first steel plow and sold it to a local farmer, Lewis Crandall, who quickly spread word of his success with Deere's plow. Subsequently, two neighbors soon placed orders with Deere. By 1841, Deere was manufacturing 75–100 plows per year. In 1843, Deere partnered with Leonard Andrus to produce more plows to keep up with demand, but the partnership became straine
+
+Evidence strings:
+Date = 1865-07-21
+invented the first commercially successful steel plow in 1837
+sold it to a local farmer, Lewis Crandall

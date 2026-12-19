@@ -1,0 +1,37 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist             =
+|author             =
+|title              = Descriptive map of London poverty, 1889
+|description        = Descriptive map of London poverty, 1889 (showing degrees of poverty in London).
+Charles Booth, Life and labour of the people in London.
+<p>General Collections</p>
+Keywords: Social Conditions; Charles Booth; LABOUR; Poverty; Population Characteristics
+|date               =
+|medium             =
+|dimensions         =
+|institution        =
+|department         =
+|references         = 
+* Photo number: L0074435
+* Full Bibliographic Record: http://catalogue.wellcomelibrary.org/record=b1285789
+|object history     =
+|exhibition history =
+|credit line        = {{Wellcome Images}}
+|other_versions     =[[File:Charles Booth, Life and labour of the people Wellcome L0027741.jpg|300px]][[File:Charles Booth, Life and labour of the people in London Wellcome L0027742.jpg|300px]][[File:Charles Booth, Life and labour in the people of London Wellcome L0027749.jpg|300px]][[File:Charles Booth, Life and labour of the people in London Wellcome L0027750.jpg|300px]][[File:Descriptive map of London poverty, 1889 Wellcome L0027751.jpg|300px]]
+|source             = https://wellcomeimages.org/indexplus/obf_images/9e/25/d0a28d0b41c4ef8127462038ef6d.jpg
+* Gallery: https://wellcomeimages.org/indexplus/image/L0074435.html
+* Wellcome Collection gallery (2018-03-29): https://wellcomecollection.org/works/hmnd6tpy [https://creativecommons.org/licenses/by/4.0/ CC-BY-4.0]
+|inscriptions       =
+|notes              =
+|permission         =
+|accession number   =
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:Images uploaded by Fæ|Wellcome L0074435.jpg]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+[[Category:Life and Labour of the People in London]]
+[[Category:Maps in the Wellcome Collection]]

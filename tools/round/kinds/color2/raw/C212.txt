@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=True-colour photograph -  Lahore, India (now Pakistan) Hanuman, the General of the Monkey Army in the Ramayana, photo taken in 1914.}}
+|date={{other date|~|1914}}
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/n-c/617a7a3dcf8b8968b3355b81?page=accueil&q=lahore&pos=12
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:Punjab region]]
+[[Category:1914 in Lahore]]
+[[Category:Hindu temples in Pakistan]]
+[[Category:Hanuman in art]]
+[[Category:Hindu sculptures in India]]
+[[Category:Culture of the Punjab region]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]

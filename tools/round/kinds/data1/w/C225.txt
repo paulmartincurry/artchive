@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_et_approximative_de_la_houille_anglaise_export%C3%A9e_en_1864.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Planche de ''La Houille et l'exportation de la houille anglaise''.
+|Source={{gallica|btv1b53074833c/f14}}
+|Date=1866
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]
+
+Evidence strings:
+Planche de ''La Houille et l'exportation de la houille anglaise
+Date=1866

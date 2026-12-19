@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Exhibition aeronautique dans le Grand Palais à PAris. Photo par Léon Gimpel}}
+|date=1909-01-02
+|source=http://www.yellowkorner.com/en/p/grand-palais/767.html
+|author=Léon Gimpel (1873-1948)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Paris Air Show 1909]]
+[[Category:Autochromes by Léon Gimpel]]
+[[Category:Paris photographs taken on 1909-01-02]]

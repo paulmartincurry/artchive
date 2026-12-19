@@ -1,0 +1,14 @@
+{{Information
+|Description= ''Stammbaum des Menschen'' (''Pedigree of man''), a [[:en:lithography|lithography]]
+|Source=Haeckel, E (1874) ''Anthropogenie oder Entwickelungsgeschichte des Menschen. Gemeinverständliche wissenschaftliche Vorträge über die Grundzüge der menschlichen Keimes- und Stammes-Geschichte''. Leipzig: Engelmann (scanned from ''Tafel XII'' by [[:no:Bruker:Hanno|Hanno]] in 2002)
+|Date=1874
+|Author={{Creator:Ernst Haeckel}}
+|Permission={{PD-old-70-1923}}
+|Other_versions=
+}}
+
+[[Category:Lithographs]]
+[[Category:Phylogenetic trees of humans]]
+[[Category:Phylogenetic tree of life by Ernst Haeckel]]
+[[Category:Pedigree charts]]
+[[Category:Books about human evolution]]

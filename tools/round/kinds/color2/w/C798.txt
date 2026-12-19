@@ -1,0 +1,102 @@
+Record (https://commons.wikimedia.org/wiki/File:-Tulips-_MET_DP170761.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Auguste-Marie-Louis-Nicolas Lumière}}{{Creator:Louis-Jean Lumière}}
+ |author             = 
+ |title              = [Tulips]
+ |description        = ; Stereograph; Autochrome; Transparencies
+ |object type        = 
+ |date               =  {{other date|between|1896|1903}}
+ |medium             = Trichromie
+ |dimensions         = 8.5 x 17.8cm
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Photographs
+ |accession number   = 2005.100.1156
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Gilman Collection, Gift of The Howard Gilman Foundation, 2005
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/285664{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = -Tulips- MET DP170761
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/ph/original/DP170761.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"2005.100.1156","artist":"Auguste-Marie-Louis-Nicolas Lumi\u00e8re|Louis-Jean Lumi\u00e8re","author":null,"credit line":"Gilman Collection, Gift of The Howard Gilman Foundation, 2005","date":"1896\u20131903","demo":null,"department":"Photographs","description":"; Stereograph; Autochrome; Transparencies","dimensions":"8.5 x 17.8cm","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Trichromie","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/285664","strict":null,"title":"[Tulips]","wikidata":"","wikidata_cat":null,"gwtoolset-title":"-Tulips- MET DP170761","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/ph\/original\/DP170761.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;8.5 x 17.8cm&lt;/Dimensions&gt;
+    &lt;Title&gt;[Tulips]&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Artist&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;2005.100.1156&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1903&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Photographs&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Trichromie&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1896&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Stereograph; Autochrome&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Auguste-Marie-Louis-Nicolas Lumière|Louis-Jean Lumière&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1896–1903&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1954      |1948      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;French, Besançon 1862–1954 Lyon|French, Besançon 1864–1948 Bandol&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;French|French&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Lumière, Auguste-Marie-Louis-Nicolas|Lumière, Louis-Jean&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Gilman Collection, Gift of The Howard Gilman Foundation, 2005&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Transparencies&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/285664&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1862      |1864      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;285664&lt;/Object_ID&gt;
+    &lt;Artist_Suffix&gt;and&lt;/Artist_Suffix&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/ph/original/DP170761.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;-Tulips- MET DP170761&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+[[Category:Autochromes by Auguste and Louis Lumière]]
+[[Category:Stereo cards in the Metropolitan Museum of Art]]
+[[Category:Gilman Collection]]
+[[Category:Gift of The Howard Gilman Foundation]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+d, as Kodak and Agfa soon began to produce multi-layer subtractive color films (Kodachrome and Agfacolor Neu respectively). Nevertheless, the Lumière products had a devoted following, above all in France, and their use persisted long after modern color films had become available. The final version, Alticolor, was introduced in 1952 and discontinued in 1955, marking the end of the nearly fifty-year-long public life of the Autochrome. == Important autochrome collections == Between 1909 and 1931, a collection of 72,000 autochrome photographs, documenting life at the time in 50 countries around the world, was created by French banker Albert Kahn. The col
+
+Evidence strings:
+Trichromie
+Alticolor, was introduced in 1952 and discontinued in 1955

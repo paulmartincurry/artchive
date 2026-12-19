@@ -1,0 +1,28 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = A Lincoln's Im'd Manner of Buoying Vessels
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 102278487
+ | Local identifier        = 241-PATENTUT-6469
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1849-05-22
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Abraham Lincoln's patent]]

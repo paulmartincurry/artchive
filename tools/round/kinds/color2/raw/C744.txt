@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s):''' Tuin van het huis Kersbergen, Zeist, met onder andere zonnebloemen<br>'''Objecttype:''' foto <br>'''Objectnummer:''' RP-F-2009-82<br>'''Opschriften / Merken:''' etiket, geschreven met pen: ‘…10’ <br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' fotograaf: Lambertus Hendrik van Berk <br>'''Plaats vervaardiging:''' Zeist<br>'''Datering:''' ca. 1914<br><br><big>'''Materiaal en Techniek'''</big><br>'''Fysieke kenmerken:''' autochrome<br>'''Materiaal:''' glas <br>'''Techniek:''' Autochrome<br>'''Afmetingen:''' hoogte 12 cm.  × breedte 9 cm. <br><br><big>'''Onderwerp'''</big><br>'''Wat:''' flowers, flower-bed <br>'''Waar:''' Zeist, Kasteel Kersbergen <br><br><big>'''Verwerving en rechten:'''</big><br>'''Credit line:''' Schenking van de erven van de heer L.H. van Berk, Wychen <br>'''Verwerving:''' schenking 2-apr-2009<br>'''Copyright:''' Publiek domein }}
+|Date= {{other date|~|1914}}
+|Source=http://hdl.handle.net/10934/RM0001.collect.469926
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Lambertus Hendrik van Berk]]
+[[Category:20th-century photographs in the Rijksmuseum Amsterdam]]
+[[Category:Photographs of the Netherlands in the Rijksmuseum Amsterdam]]
+[[Category:Zeist in the 1910s]]
+[[Category:Autochromes in the Rijksmuseum Amsterdam]]
+[[Category:Sunflowers in the Netherlands]]
+[[Category:Photographs of flowers in the Rijksmuseum Amsterdam]]

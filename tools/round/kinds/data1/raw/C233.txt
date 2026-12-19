@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Map of the Civil War-era cotton trade.
+|Source=[https://bostonraremaps.com/inventory/1862-charles-joseph-minard-cotton-trade/ Boston Rare Maps]
+|Date=1862-07-26
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]

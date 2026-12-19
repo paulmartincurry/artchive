@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{artwork
+|description = {{en|The Eiffel Tower and the Trocadero, Paris. The Lumiere Autochrome.}}
+|date = 1914-07-09
+|source = {{cite book|url = https://books.google.com/books?id=30gkBAAAQBAJ&pg=PA184&dq=Paul+Castelnau&hl=en&sa=X&ved=0CCYQ6AEwAWoVChMI35OW_a2JyAIViY8NCh1GNQy-#v=onepage&q&f=true |title = The Lumiere Autochrome: History, Technology, and Preservation|authors = Bertrand Lavédrine, Jean-Paul Gandolfo| publisher =Getty Publications|date = 2013|isbn = 9781606061251}}
+|author = {{creator:Auguste Léon}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+[[Category:Autochromes by Auguste Léon]]
+[[Category:Uploaded with VicuñaUploader]]
+[[Category:First floor of the Eiffel Tower|1914]]
+[[Category:1914 in Paris]]

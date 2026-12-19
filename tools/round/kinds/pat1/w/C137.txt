@@ -1,0 +1,49 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_J._G._Cochran's_Dish_Washing_Machine_-_NARA_-_12007675_(page_1).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for J. G. Cochran's Dish Washing Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 12007675
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1886-12-28
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 355,139
+ | Other versions          =
+ | Other pages             = <gallery caption="Other pages in this document">
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 1).jpg|Page 1
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 2).jpg|Page 2
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 3).jpg|Page 3
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 4).jpg|Page 4
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 5).jpg|Page 5
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 6).jpg|Page 6
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 7).jpg|Page 7
+Patent Drawing for J. G. Cochran's Dish Washing Machine - NARA - 12007675 (page 8).jpg|Page 8
+</gallery>
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Patent drawings in the National Archives and Records Administration]]
+
+From https://en.wikipedia.org/wiki/Josephine_Cochrane (fetched 19 Dec 2026):
+o become a prosperous dry goods merchant and Democratic Party politician. She took her husband's name but spelt it with an e on the end. Josephine and William had 2 children: Hallie and Katharine. In 1870, the family moved into a mansion, and Cochrane joined Chicago society. After one dinner party, some of the heirloom dishes were chipped while being washed, prompting her to search for a better alternative to handwashing. She also wanted to relieve tired housewives from the duty of washing dishes after a meal. === Cochrane’s dishwasher === Other attempts had been made to produce a commercially viable dishwasher. In 1850 Joel Houghton designed a hand-c
+
+From https://en.wikipedia.org/wiki/Josephine_Cochrane (fetched 19 Dec 2026):
+ grew through a focus on hotels and other commercial customers and was renamed as Cochran's Crescent Washing Machine Company in 1897. Cochran's Crescent Washing Machine Company became part of KitchenAid through acquisition by Hobart Manufacturing Company several years after Cochran's death in 1913. Cochran was posthumously inducted into the National Inventors Hall of Fame in 2006 for patent 355,139 issued on December 28, 1886, for her invention of the dishwasher. == Biography == thumb|Portrait of Josephine Garis Cochrane as a young woman.|right She was born Josephine Garis in Ashtabula County, Ohio, on March 8, 1839, and raised in Valparaiso, Indiana. She was the daughter of John Garis, a civ
+
+Evidence strings:
+Date = 1886-12-28
+some of the heirloom dishes were chipped while being washed
+Cochran was posthumously inducted into the National Inventors Hall of Fame in 2006 for patent 355,139

@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Pentacles_05.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Five of Pentacles card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Pamela_Colman_Smith (fetched 19 Dec 2026):
+1911, and Ellen Terry's book on Diaghilev's Ballets Russes, The Russian Ballet in 1913. Smith supported the struggle for the right to vote, and through the Suffrage Atelier, a collective of professional illustrators, she contributed artwork to further the cause of women's suffrage in Great Britain. Smith also donated her services for poster designs and toys to the Red Cross during World War I. In 1903, Smith launched her own magazine under the title The Green Sheaf, with contributions by Yeats, Christopher St John (Christabel Marshall), Cecil French, A. E. (George William Russell), Gordon Craig (Ellen Terry's son), John Todhunter, and others. The Green Sheaf survived for a little over a 
+
+Evidence strings:
+Smith also donated her services for poster designs and toys to the Red Cross during World War I.

@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Kyoto-JaponTheatrenocombatentreBenkeietMinamotoYoshitsunedelapieceHashi-Benkei_A6592.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Kyoto, Japan Noh theater: fight between Benkei and Minamoto Yoshitsune from the play Hashi-Benkei}}
+{{fr|1=Kyôto , Japon Théâtre nô : combat entre Benkei et Minamoto Yoshitsune de la pièce Hashi-Benkei}}
+|date=1912-10-30
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/kyoto-japon-theatre-no-combat-entre-benkei-et-minamoto-yoshitsune-de-la-piece-hashi-benkei/617a7a3ecf8b8968b335cfb2
+|author={{Creator:Stéphane Passet}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Nō actors]]
+[[Category:Nō performances]]
+[[Category:Hashi Benkei (Nō play)]]
+[[Category:Stéphane Passet]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1912 - Japon - Stéphane Passet - (octobre)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Religion]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habillement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Personnalité]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme HD]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Etres humains]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Divertissement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Art]]
+
+From https://en.wikipedia.org/wiki/Benkei (fetched 19 Dec 2026):
+e}} beꜜŋ.kei, -keː}} 1155–1189}}, popularly known by the mononym Benkei ({{IPA|ja|beꜜŋ.kei, -keː|}}), was a Japanese warrior monk (sōhei) who lived in the latter years of the Heian Period (794–1185). Benkei led a varied life, first becoming a monk, then a mountain ascetic, and then a rogue warrior. He later came to respect and serve the famous warrior Minamoto no Yoshitsune, also known as Ushiwakamaru. He is commonly depicted as a man of great strength and loyalty, and a popular subject of Japanese folklore showcased in many ancient and modern literature and productions. The earliest records of Benkei are in the Azuma Kagami, The Tale of the Heike, and the Genpei Jōsu
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+reaching the emulsion. The use of an additional special orange-yellow filter in the camera was required to block ultraviolet light and restrain the effects of violet and blue light, parts of the spectrum to which the emulsion was overly sensitive. Because of the light loss due to all the filtering, Autochrome plates required much longer exposures than black-and-white plates and films, which meant that a tripod or other stand had to be used and that it was not practical to photograph moving subjects. The plate was reversal-processed into a positive transparency {{Ndash}}that is, the plate was first developed into a negative image but not "fixed", then the silver forming the nega
+
+Evidence strings:
+fight between Benkei and Minamoto Yoshitsune from the play Hashi-Benkei
+He later came to respect and serve the famous warrior Minamoto no Yoshitsune
+Autochrome plates required much longer exposures than black-and-white plates and films
