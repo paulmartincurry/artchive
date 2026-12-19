@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Plan de la presse}}
+|date=1769-01-01
+|source=https://gallica.bnf.fr/ark:/12148/bpt6k323141z/f63.item#
+|author=Encyclopédie de Diderot et D'Alembert
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Gallica]]
+[[Category:Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers]]

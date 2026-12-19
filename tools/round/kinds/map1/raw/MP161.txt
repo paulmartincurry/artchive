@@ -1,0 +1,42 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator|wikidata=Q520327}}{{Information field|name={{LangSwitch|en=Contributors|he=יוצרים נוספים|ar=مساهم|default=Contributors}}|value=Ende, Josua van den, approximately 1584-approximately 1634|style=html}} 
+ |author = 
+ |title = NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA
+ |description = NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA. auct. Guiljelmo Blaeuw. Ja. vanden Ende sculpsit.
+ |language = {{Label|1=Q397}}
+ |date = 
+ |publication date = {{other date|ca|1635}}
+ |medium = 1 sheet : col ;
+ |dimensions = {{size|cm|45|55}}
+ |institution = {{Institution:Eran Laor Cartographic Collection}}
+ |department = {{Institution:National Library of Israel}}
+ |place of publication = {{Label|1=Q727}} {{National Library of Israel/Merhav search|Q727}}
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |publisher = Guilj. Blaeuw
+ |notes = {{Information field|name= IE PID|value=IE184529061|style=html}}{{Information field|name=[[:EN:Ex Libris Group|{{LangSwitch |en = Rosetta |he = רוזטה |default = Rosetta}}]] {{Label|1=Q1144928}}|value=FL184529063|style=html}}{{Information field|name={{P|3959}}|value=990025810420205171|style=html}}{{National Library of Israel/Merhav search|Q397|Q520327}}{{National Library of Israel/Merhav search1|World maps|Guilj. Blaeuw}}
+ |accession number = 
+ |place of creation = 
+ |source = {{Eran Laor Cartographic Collection map link|id=990025810420205171|name=NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA}}
+ |permission = 
+ |other_versions = {{Information field|name= Jpg / Tif version|value=
+{{G|
+File:Willem Blaeu, NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA (FL184529063 2581042).jpg|jpg version
+File:Willem Blaeu, NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA (FL184529063 2581042).tif|tif version
+}} |style=html}}
+ |references = 
+ |wikidata = 
+}}
+{{National Library of Israel/Eran Laor Cartographic Collection}}
+
+=={{int:license-header}}==
+{{PD-old-assumed}}
+
+[[Category:Eran Laor Cartographic Collection maps/2023 batch|FL184529063]]
+[[Category:Nova totius terrarum orbis (Blaeu)]]
+[[Category:Eran Laor Cartographic Collection maps/2023 batch/Latin-language maps]]
+
+[[Category:Uploaded with pattypan]]

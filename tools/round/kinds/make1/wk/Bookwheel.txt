@@ -1,0 +1,65 @@
+{{Short description|Rotating bookcase for reading multiple books at once}}
+{{Use dmy dates|date=February 2021}}
+[[File:Le diverse et artificiose machine del Capitano Agostino Ramelli Figure CLXXXVIII.jpg|thumb|right|Bookwheel, from Agostino Ramelli's ''Le diverse et artificiose machine'', 1588]]
+The '''bookwheel''' (also written '''book wheel''' and sometimes called a '''reading wheel''') is a type of rotating [[bookcase]] that allows one person to read multiple books in one location with ease. The books are rotated vertically similar to the motion of a [[water wheel]], as opposed to rotating on a flat table surface. The design for the bookwheel originally appeared in a 16th-century illustration by [[Agostino Ramelli]] at a time when large books posed practical problems for readers. Ramelli's design influenced other engineers and, though now [[obsolescence|obsolete]], inspires modern artists and historians.
+
+==History and design==
+[[File:Agostino Ramelli from Diverse et artificiose machine cropped.jpg|thumb|left|[[Agostino Ramelli]], 1588]]The bookwheel, in its most commonly seen form, was invented in 1588 by [[Italy|Italian]] [[military engineering|military engineer]] [[Agostino Ramelli]], presented as one of the 195 designs in ''Le diverse et artificiose machine del Capitano Agostino Ramelli'' (''The various and ingenious machines of Captain Agostino Ramelli'').<ref name="Brashear">Brashear, Ronald. [http://www.sil.si.edu/ondisplay/ramelli/intro.htm "Ramelli's Machines: Original drawings of the 16th century machines"]. Smithsonian Libraries.</ref>
+
+To ensure the books remained at a consistent angle, Ramelli incorporated an [[epicyclic gearing]] arrangement, a complex device that had only previously been used in [[astronomical clock]]s. As the large wheel rotates, each shelf counter-rotates at the same rate, remaining level.<ref name="hall">{{cite journal |last1=Hall |first1=Bert |title=A Revolving Bookcase by Agostino Ramelli |journal=Technology and Culture |year=1970 |volume=11 |issue=3 |pages=389–400 |doi=10.2307/3102199 |jstor=3102199 |url=https://www.jstor.org/stable/3102199 |access-date=27 February 2023|url-access=subscription }}</ref>
+[[File:Bookwheel (Roue à livres).jpg|thumb|18th-century bookwheel at the [[Bibliothèque de l'Arsenal]], Paris.]]
+Ramelli's design is unnecessarily elaborate, as he likely understood that [[Gravitation|gravity]] would also have been effective (as it is with a [[Ferris wheel]], invented centuries later); but the gearing system allowed Ramelli to display his mathematical prowess.<ref name="Rybczynski">Rybczynski, Witold. ''One Good Turn: A Natural History of the Screwdriver and the Screw''. Scribner, 2000.</ref> While other people would go on to build bookwheels based on Ramelli's design, Ramelli did not in fact ever construct his own.<ref name="garber">Garber, Megan. [https://www.theatlantic.com/technology/archive/2013/02/behold-the-kindle-of-the-16th-century/273577/ "Behold, the Kindle of the 16th Century"]. ''The Atlantic''. Published 27 February 2013.</ref>
+
+To what extent bookwheels were appreciated for their convenience versus their [[aesthetic]] qualities remains a matter of speculation according to American engineer [[Henry Petroski]].<ref name="Petroski">Petroski, Henry. ''The Book on the Book Shelf''. Knopf, 1999.</ref> Ramelli himself described the bookwheel as a "beautiful and ingenious machine, very useful and convenient for anybody who takes pleasure in study, especially for those who are indisposed and tormented by [[gout]]."<ref name="ramelli">Ramelli, Agostino. ''Le diverse et artificiose machine.'' 1588. Quoted in Rybczynski, Witold. ''One Good Turn: A Natural History of the Screwdriver and the Screw''. Scribner, 2000.</ref> Ramelli's reference to gout, a condition that impairs mobility, demonstrates the appeal of a device that allows access to several books while the reader is seated. However, Petroski notes that Ramelli's illustration lacks space for writing and other scholarly work, and that the "fanciful wheel" may not have been appropriate for any activity beyond reading.<ref name="Petroski"/>
+
+While the design of the bookwheel is commonly credited to Ramelli, some historians dispute that he was the first to invent such a device. [[Joseph Needham]], a historian of [[History of science and technology in China|Chinese technology]], stated that revolving bookcases (''[[zhuanlunzang]]''; {{zh|t=轉輪藏|p=zhuàn lún zàng}}), though not vertically oriented, originated in China "perhaps a thousand years before Ramelli's design was taken there."<ref name="Petroski" /><ref>{{cite book | last = Needham | first = Joseph | author-link= Joseph Needham | title = Science and Civilisation in China: Volume 4, Physics and Physical Technology, Part 2, Mechanical Engineering | date = 1965 | publisher = Cambridge University Press | isbn = 978-0-521-05803-2 | page=554 }}</ref>
+
+==Legacy==
+[[File:BookwheelThysianaLeiden1.jpg|thumb|Bookwheel in [[Bibliotheca Thysiana|Leiden]] (c.1650)]]
+The bookwheel was an early attempt to solve the problem of managing [[Global spread of the printing press|increasingly numerous printed works]], which were typically large and heavy in Ramelli's time.<ref name="garber" /> It has been called one of the earliest "information retrieval" devices and has been considered a precursor to modern technologies, such as [[hypertext]] and [[e-reader]]s, that allow readers to store and cross-reference large amounts of information.<ref name="garber" /> Other inventors, such as [[List of French inventions and discoveries|French inventor]] [[Nicolas Grollier de Servière]] (1596–1689), proposed their own variations on Ramelli's design.
+
+Of the dozens of bookwheels built in the 17th and 18th centuries, 14 are known to survive: in [[Ghent University Library|Ghent]], [[Hamburg]], [[Klosterneuburg Monastery|Klosterneuburg]], [[Jagiellonian University|Cracow]], [[Lambach Abbey|Lambach]], [[Bibliotheca Thysiana|Leiden]], [[Naples]] (2), [[Bibliothèque de l'Arsenal|Paris]], [[Prague]] (2), [[Biblioteca Palafoxiana|Puebla City]], [[Wernigerode]] and in [[Herzog August Library|Wolfenbüttel]].<ref>John Considine: 'The Ramellian Bookwheel'. In: [http://booksandjournals.brillonline.com/content/journals/10.1163/24055069-00104001 ''Erudition and the Republic of Letters'', 2016, 1: 4, 408-409]</ref>
+
+In contemporary times, the bookwheel is valued for its historical importance, decorative appeal, and symbolic significance. Ramelli's design has been recreated by artists such as [[Daniel Libeskind]],<ref name="allen">Allen, Greg. [http://greg.org/archive/2010/09/20/on_the_making_of_the_lost_biennale_machines_of_daniel_libeskind.html "On The Making Of The Lost Biennale Machines Of Daniel Libeskind"]. Greg.org.</ref> and it inspired the name of the [[Smithsonian Library]]'s blog "Turning the Book Wheel".<ref name="smithsonian">[http://smithsonianlibraries.tumblr.com/post/54913999165/did-we-ever-mention-that-we-actually-constructed-a Blog post]. Smithsonian Library.</ref>
+
+== Modern reproductions ==
+A group of undergraduate engineering students at the [[Rochester Institute of Technology]] (RIT) constructed two bookwheels in 2018 based on Ramelli's design, but using modern tools and processes.<ref name=":0">{{Cite web|last=Voon|first=Claire|date=2020-07-01|title=How Students Built a 16th-Century Engineer's Book-Reading Machine|url=http://www.atlasobscura.com/articles/behold-the-renaissance-bookwheel|access-date=2021-02-09|website=Atlas Obscura|language=en}}</ref> Built from historically accurate materials such as European beech and white oak wood, each bookwheel weighs 600 pounds and can hold eight books.<ref name=":0" /> The bookwheels are on display at two libraries in [[Rochester, New York]]: the [[Cary Graphic Arts Collection]] at RIT and Rossell Hope Robbins Library at the [[University of Rochester]].<ref name=":0" /> 
+
+Another modern reproduction was built by the [[Bibliothèque de l'Arsenal]] in Paris, based on their model, to allow people to see how the mechanism is working without causing damage to the original.<ref>{{Cite book|last=Coron|first=Sabine|url=https://catalogue.bnf.fr/ark:/12148/cb44316278p|title=La roue à livres de l'Arsenal|date=1993|publisher=l'Estampille|location=Dijon}}</ref>
+<gallery mode="packed" widths="180" caption="Bookwheels">
+File:BookwheelGhent2018.jpg|Ghent
+File:Bookwheel in Jagiellonian University Museum Krakow.jpg|Krakow
+File:LambachBookwheel.jpg|Lambach
+File:Kompilační kolo (Teologický sál Strahovské knihovny).jpg|Prague
+File:Bücherrad der Biblioteca Palafoxiana in Puebla.jpg|Puebla
+File:HAB 2022-09-07r.jpg|Wolfenbüttel
+</gallery>
+
+== Publications (selection) ==
+* John Considine: 'The Ramellian Bookwheel'. In: [http://booksandjournals.brillonline.com/content/journals/10.1163/24055069-00104001 ''Erudition and the Republic of Letters'', 2016, 1: 4, 381–411]
+* E. Hanebutt-Benz: ''Die Kunst des Lesens. Lesemöbel und Leseverhalten vom Mittelalter bis zur Gegenwart''.  Frankfurt a. M., Museum für Kunsthandwerk, 1985. {{ISBN|3-88270-026-2}}
+* M. Boghardt: 'Das Wolfenbuetteler Bücherrad'. In: ''Museum'', April 1978, 58–60.
+* Martha Teach Gnudi & Eugene S. Ferguson:  ''Ramelli's ingenious machines. The various and ingenious machines of Agostino Ramelli (1588)''. Baltimore, Johns Hopkins University Press, 1976. {{ISBN|0-85967-247-6}} (Repr. 1987 & 1994)
+* Bert S. Hall: 'A revolving bookcase by Agostino Ramelli'. In: ''Technology and culture'', 11 (1970), 389–400.
+* M. von Katte: 'Herzog August und die Kataloge seiner Bibliothek In: ''Wolfenbuetteler Beiträge'', 1 (1972), 174–182.
+* A.G. Keller: ''A theatre of machines''. London, Chapman and Hall, 1964.
+* John Willis Clark: ''The care of books. An essay on the development of libraries and their fittings, from the earliest times to the end of the eighteenth century''. Cambridge, Cambridge University Press, 1901. [Repr. Cambridge 2009: {{ISBN|9781108005081}}]
+* Agostino Ramelli: ''Le diverse et artificiose machine''. Composte in lingua Italiana et Francese. Paris, 1588 (Repr.: Franborough, Hants, 1970) [https://books.google.com/books?id=mV7F5oalH9cC&dq=ramelli+diverse&pg=RA2-PA34 Google Books]
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category|Bookwheel}}
+*[http://www.in-the-fields.org/?ha_exhibit=drifts-through-debris ''drifts through debris''], an art installation inspired by Ramelli's design
+*[http://cultureandcommunication.org/deadmedia/index.php/Ramelli%27s_Bookwheel "Ramelli's Bookwheel"] {{Webarchive|url=https://web.archive.org/web/20211212102117/http://cultureandcommunication.org/deadmedia/index.php/Ramelli%27s_Bookwheel |date=12 December 2021 }}, history and commentary from New York University's Department of Media, Culture, and Communication
+*[http://edge.rit.edu/edge/P18510/public/Home Ramelli's Rotating Reader] {{Webarchive|url=https://web.archive.org/web/20211212102123/http://edge.rit.edu/edge/P18510/public/Home |date=12 December 2021 }}, engineering schematics from Rochester Institute of Technology used to create modern reproductions of the bookwheel
+*[https://blogs.loc.gov/law/2026/01/a-tour-of-the-national-library-of-naples-picture-of-the-week/  "A Tour of the National Library of Naples – Picture of the Week January 20, 2026"], a machine created for Queen Caroline of Austria
+
+{{Good article}}
+
+[[Category:Reading (process)]]
+[[Category:Furniture]]
+[[Category:Epicyclical gearing]]
+[[Category:Rotating machines]]
+[[Category:16th-century inventions]]

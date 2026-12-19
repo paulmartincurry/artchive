@@ -1,0 +1,61 @@
+Record (https://commons.wikimedia.org/wiki/File:An_anciente_mappe_of_Fairyland_newly_discovered_and_set_forth_-_designed_by_Bernard_Sleigh_-_btv1b52511770j.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Sleigh, Bernard (1872-1954). Dessinateur
+ |title              = An anciente mappe of Fairyland newly discovered and set forth / designed by Bernard Sleigh
+ |description        = {{fr|1=Sujet : Cartographie et art
+Cartes illustrées
+Fairyland (lieu imaginaire)
+Échelle(s) : [Échelle indéterminable]
+Couverture : Lieux imaginaires
+Langue : anglais
+Éditeur : Sidgwick & Jackson (London WC1)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1925
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=45|height=149}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb450604951}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE A-1897}}
+{{ARK-BNF|ark:/12148/btv1b52511770j}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1954}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Maps from Gallica]]
+[[Category:Maps from Gallica needing categories]]
+
+From https://en.wikipedia.org/wiki/Bernard_Sleigh (fetched 19 Dec 2026):
+nglish|date=June 2019}} Bernard Sleigh (1872 – 7 December 1954) was an English painter, stained-glass artist, illustrator and wood engraver, best known for his print An Anciente Mappe of Fairyland, Newly Discovered and Set Forth (1917), which depicts numerous characters from legends and fairytales. This was a large (475 x 1800mm.) map-style print published by Sidgwick & Jackson. He was a member of the Royal Birmingham Society of Artists between 1923 and 1928. As a young man, Sleigh was greatly inspired by the work of George MacDonald and William Morris. ==Education and work== Born and raised in Kings Norton in the semi-rural south of the industrial city of Birmingham, Slei
+
+From https://en.wikipedia.org/wiki/Bernard_Sleigh (fetched 19 Dec 2026):
+er stained-glass windows. His advertising after 1918 says he could do wall paintings (i.e. large decorative murals), memorial windows (i.e. stained-glass windows) and inscriptions in metal. At exhibitions of the Royal Birmingham Society of Artists, he offered to create furniture inlays for clients. Shortly after success with The Anciente Mappe, Sleigh undertook commercial cartography with a large series of black and white picture-maps of his home city of Birmingham. These were produced in pen and ink for the Birmingham Civic Society, appearing during the 1920s and 30s. They were highly attractive and were widely used to promote a new localist vision of what the city, and its ma
+
+From https://en.wikipedia.org/wiki/Bernard_Sleigh (fetched 19 Dec 2026):
+ a member of the Royal Birmingham Society of Artists between 1923 and 1928. As a young man, Sleigh was greatly inspired by the work of George MacDonald and William Morris. ==Education and work== Born and raised in Kings Norton in the semi-rural south of the industrial city of Birmingham, Sleigh was apprenticed to a wood engraver at the age of 14. He attended the Birmingham School of Art in the city-centre and became a student of Arthur Gaskin (1862–1928), who had worked with Edward Burne-Jones. While at the School, he came under the influence of the Birmingham Group. He joined the Society of Mural Decorators and Painters in Tempera. After 
+
+Evidence strings:
+An anciente mappe of Fairyland
+Sleigh, Bernard
+1925
+This was a large (475 x 1800mm.) map-style print published by Sidgwick & Jackson.
+Shortly after success with The Anciente Mappe, Sleigh undertook commercial cartography
+apprenticed to a wood engraver at the age of 14

@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description='''The Four, the Three, the Two, and the One''', engraved pictured ex libris ''[[Amphitheatrum sapientiae aeternae]]'' written by Heinrich Khunrath
+|Source=http://www.library.wisc.edu/libraries/SpecialCollections/khunrath/4321fig.html
+|Date=1595
+|Author=Hans Vredman de Vries?
+|Permission=
+|other_versions=
+}}
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Amphitheatrum sapientiae aeternae]]
+
+[[Category:Round pictures]]
+[[Category:Uploads by Mattes from external sources]]
+[[Category:File uploads by User:Mattes (flat)]]
+[[Category:Template:artwork possible]]

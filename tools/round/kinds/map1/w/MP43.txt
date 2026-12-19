@@ -1,0 +1,89 @@
+Record (https://commons.wikimedia.org/wiki/File:Joannes_van_Deutecum_-_Leo_Belgicus_1650_-_published_by_Claes_Jansz_Visscher_Amsterdam.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+|wikidata=Q116458583
+|description={{en|1=Leo Belgicus, 440 X 545 mm, H.A.M. van der Heijden, 3.3; Schilder VI, Map 50.3}} {{it|1=Leo Belgicus, 440 X 545 mm, H.A.M. van der Heijden, 3.3; Schilder VI, Mappa 50.3}}
+|date=1650
+|source=http://www.sothebys.com/en/auctions/ecatalogue/2012/travel-atlases-maps-natural-history-l12401/lot.47.html
+|author=Joannes van Deutecum, Claes Jansz Visscher
+|permission=
+|other versions=[[File:Leo Belgicus - C.J. Visscher (1650), 6 - BL.jpg|100px]]
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Joannes van Doetecum (I)]]
+[[Category:Claes Jansz. Visscher (I)]]
+[[Category:Leo Belgicus]]
+[[Category:1650 maps]]
+[[Category:1650s maps of the Netherlands|1658]]
+[[Category:Images from Sotheby's]]
+[[Category:Files uploaded by Jane023]]
+{{ImageNote|id=1|x=2639|y=2198|w=390|h=352|dimx=4004|dimy=3249|style=2}}
+Palace of Coudenberg
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=3040|y=2204|w=385|h=352|dimx=4004|dimy=3249|style=2}}
+Binnenhof
+{{ImageNoteEnd|id=2}}
+{{ImageNote|id=3|x=135|y=179|w=396|h=504|dimx=4004|dimy=3249|style=2}}
+Philip II of Spain
+{{ImageNoteEnd|id=3}}
+{{ImageNote|id=4|x=130|y=774|w=401|h=504|dimx=4004|dimy=3249|style=2}}
+Fernando Álvarez de Toledo, 3rd Duke of Alba
+{{ImageNoteEnd|id=4}}
+{{ImageNote|id=5|x=130|y=1359|w=401|h=520|dimx=4004|dimy=3249|style=2}}
+John of Austria
+{{ImageNoteEnd|id=5}}
+{{ImageNote|id=6|x=125|y=1955|w=406|h=509|dimx=4004|dimy=3249|style=2}}
+Archduke Ernest of Austria
+{{ImageNoteEnd|id=6}}
+{{ImageNote|id=7|x=694|y=190|w=358|h=439|dimx=4004|dimy=3249|style=2}}
+Cardinal-Infante Ferdinand of Austria
+{{ImageNoteEnd|id=7}}
+{{ImageNote|id=8|x=1040|y=195|w=374|h=428|dimx=4004|dimy=3249|style=2}}
+Frederick Henry, Prince of Orange
+{{ImageNoteEnd|id=8}}
+{{ImageNote|id=9|x=3462|y=190|w=406|h=504|dimx=4004|dimy=3249|style=2}}
+Margaret of Parma
+{{ImageNoteEnd|id=9}}
+{{ImageNote|id=10|x=3473|y=791|w=401|h=504|dimx=4004|dimy=3249|style=2}}
+Luis de Requesens y Zúñiga
+{{ImageNoteEnd|id=10}}
+{{ImageNote|id=11|x=3468|y=1375|w=406|h=514|dimx=4004|dimy=3249|style=2}}
+Alexander Farnese, Duke of Parma
+{{ImageNoteEnd|id=11}}
+{{ImageNote|id=12|x=3473|y=1960|w=401|h=514|dimx=4004|dimy=3249|style=2}}
+Albert VII, Archduke of Austria
+{{ImageNoteEnd|id=12}}
+{{ImageNote|id=13|x=1002|y=2605|w=347|h=422|dimx=4004|dimy=3249|style=2}}
+William the Silent
+{{ImageNoteEnd|id=13}}
+{{ImageNote|id=14|x=1403|y=2605|w=341|h=422|dimx=4004|dimy=3249|style=2}}
+Matthias, Holy Roman Emperor
+{{ImageNoteEnd|id=14}}
+{{ImageNote|id=15|x=1826|y=2615|w=352|h=412|dimx=4004|dimy=3249|style=2}}
+Francis, Duke of Anjou
+{{ImageNoteEnd|id=15}}
+{{ImageNote|id=16|x=2238|y=2615|w=352|h=417|dimx=4004|dimy=3249|style=2}}
+Robert Dudley, 1st Earl of Leicester
+{{ImageNoteEnd|id=16}}
+{{ImageNote|id=17|x=2649|y=2605|w=358|h=422|dimx=4004|dimy=3249|style=2}}
+Maurice, Prince of Orange
+{{ImageNoteEnd|id=17}}
+{{ImageNote|id=18|x=3175|y=2691|w=569|h=298|dimx=4004|dimy=3249|style=2}}
+Ami Lecteur, Nous te presentons ici de nouuaeu Le tres-renommé Lion des Pays bas, comprenant en soÿ La figure des XVII Provinces, corrigé en Lieux infinis. Tu vois ici un paÿs, qui au regard de son petit encLos, en richesses puissance, fertilité, traffique, grand nombre de villes, bourgades, et villages, abondance du peuple, et quantite innombrable de bateux, ports maritimes, surmonte plusieurs des plus renommez Roÿaumes de L'Europe. En oultre peut on veoir dans ceste carte Les pour-traitures de sa Maiesté d'Espagne et de La Gouvernante de Parma & d'aultres Gouverneurs suiuans, contrefaits au vif, tant de ceux qui au nom dudit Roÿ comme aussi sous L'autorité de Mes Seigneurs Les Estats des Provinces vnies ont gouverné ces Pays bas, iusques au Tres illustre Ferdinand Hisp. Infant. & Le tres-noble, & plus que Martial F. Henric. Lesquels pour Le present en tiennent Le gouvernement.
+{{ImageNoteEnd|id=18}}
+
+From https://en.wikipedia.org/wiki/Leo_Belgicus (fetched 19 Dec 2026):
+to a southern and a northern half in the 16th century, it was a common name for the entire Low Countries, and was the usual Latin translation of the Netherlands (which at that point covered the current territory of Belgium, Luxembourg, and a part of The Netherlands and northern France). ==History== The earliest Leo Belgicus was drawn by the Austrian cartographer Michaël Eytzinger in 1583, when the Netherlands were fighting the Eighty Years' War for independence. The motif was inspired by the heraldic figure of the lion, occurring in the coats of arms of several of the Netherlands, namely: Brabant, Flanders, Frisia, Guelders, Hainaut, Holland, Limburg, Luxembourg, Namur and Zeeland, as well as in those of William of Orange. Eytzinger's map was the first of 
+
+From https://en.wikipedia.org/wiki/Leo_Belgicus (fetched 19 Dec 2026):
+ at that point covered the current territory of Belgium, Luxembourg, and a part of The Netherlands and northern France). ==History== The earliest Leo Belgicus was drawn by the Austrian cartographer Michaël Eytzinger in 1583, when the Netherlands were fighting the Eighty Years' War for independence. The motif was inspired by the heraldic figure of the lion, occurring in the coats of arms of several of the Netherlands, namely: Brabant, Flanders, Frisia, Guelders, Hainaut, Holland, Limburg, Luxembourg, Namur and Zeeland, as well as in those of William of Orange. Eytzinger's map was the first of many. There were three different designs. In the most comm
+
+Evidence strings:
+Leo Belgicus
+1650
+Visscher
+The earliest Leo Belgicus was drawn by the Austrian cartographer Michaël Eytzinger in 1583, when the Netherlands were fighting the Eighty Years' War for independence.
+The motif was inspired by the heraldic figure of the lion

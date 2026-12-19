@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Treatise: a dragon with three heads—one white, one black, one red— is contained within a glass vessel. Scene blow silver heavenly chariot turning gold, driven by a king bearing the sign for Leo on its wheel. The borders are adorned with birds and flowers, while outside the niche, a king is shown with his courtiers, and men engage in combat sports.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

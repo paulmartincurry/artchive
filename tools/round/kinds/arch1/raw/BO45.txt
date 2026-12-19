@@ -1,0 +1,39 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = 
+ |title              = Monument funéraire caractérisant le genre d'une architecture ensevelie : [élévation géométrale] : [dessin] / Boullée
+ |description        = 
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1793}}
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402991275<br />
+Notice (numérisation 2017)Monument funéraire caractérisant le genre d'une architecture ensevelie, .}}
+ |source             = {{fr|1=Bibliothèque nationale de France, EST HA-55}}
+{{ARK-BNF|ark:/12148/btv1b77010249}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+{{PD-old-assumed}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1780-1800)]]
+[[Category:Étienne-Louis Boullée]]

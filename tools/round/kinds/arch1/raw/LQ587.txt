@@ -1,0 +1,42 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 74.Porte du Parisis qu'on peut appeler l'arc du peuple ; Moitié du plan géométral ; Tuyaux de cheminées de la maison de plaisance : [figures 174*, 174°* et 175*] : [dessin] / Jn Jques Le Queu inv. et delin.
+{{Alternate titles|Porte du Parisis}}
+ |description        = {{fr|1=Sujet : Vues d'architecture -- 1789-1799
+Référence bibliographique : Paris, Petit Palais, 114}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1794
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,7|height=35,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = [[File:74.Porte du Parisis qu'on peut appeler l'arc du peuple ; Moitié du plan géométral ; Tuyaux de cheminées de la maison de plaisance - figures 174*, 174°* et 175* - dessin - Jn Jques Le Queu inv. et... - btv1b53165923n (2 of 2).jpg|thumb|left]]
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 74<br />
+Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40290944s}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165923n}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+{{PD-old-assumed}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Drawings of buildings from Gallica]]
+[[Category:Jean-Jacques Lequeu]]

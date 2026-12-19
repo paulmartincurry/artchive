@@ -1,0 +1,70 @@
+== {{int:filedesc}} ==
+
+{{Information
+|Description=<!-- {{fr| -->
+
+{{{!}} class="wikitable unsortable" 
+{{!}}-
+! Auteur(s):
+{{!!}}Bernard, Pierre-Joseph (26–08–1708 - 01–11–1775), graveur
+Goussier, dessinateur
+{{!}}-
+! Autre titre:
+{{!!}}Papeteries (Titre de la série)
+{{!}}-
+! Type(s) d'objet(s):
+{{!!}}Estampe, Arts graphiques
+{{!}}-
+! Dénomination(s):
+{{!!}}Estampe
+{{!}}-
+! Matériaux et techniques:
+{{!!}}Eau-forte
+{{!}}-
+! Dimensions - Oeuvre:
+{{!!}}
+    Hauteur : 42 cm
+    Largeur : 27.2 cm
+
+Dimensions - Montage:
+
+    Hauteur : 49.9 cm
+    Largeur : 32.5 cm
+
+{{!}}-
+! Description:
+{{!!}}
+Estampe fixée sur un montage.
+{{!}}-
+! Description iconographique:
+{{!!}}
+Scène de rue avec une laitière et sa charrettelaitière ; charrette ; âne ; fichu ; bonnet ; tablier ; châle ; panier ; chien ; Gamin ; jatte ; pain de sucre
+{{!}}-
+! Mode d'acquisition:
+{{!!}}Mode d'acquisition inconnu
+{{!}}-
+! Institution:
+{{!!}}Musée Carnavalet, Histoire de Paris
+{{!}}-
+! Numéro d’inventaire:
+{{!!}}G.38067
+{{!}}-
+! IIIF Manifest:
+{{!!}}https://apicollections.parismusees.paris.fr/iiif/320211089/manifest
+
+{{!}}}
+
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/papetterie-sic-formaire-pl-ix-de-l-encyclopedie#infos-principales
+|Date=Unknown
+|Author=Bernard, Pierre-Joseph (26–08–1708 - 01–11–1775), graveur
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{CC-0}}
+
+[[Category:Images from Paris Musées]]
+[[Category:Prints in Musée Carnavalet]]
+[[Category:Workshops in art]]
+[[Category:Paper making in art]]

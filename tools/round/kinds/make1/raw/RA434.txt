@@ -1,0 +1,30 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Folding bridge - two views, top extended across moat, bottom folded prior to release; used by infantry during assault on fortress
+''Abstract/medium:'' 1 print : engraving.}}
+|date=1588
+|author=Ramelli, Agostino, 1531-approximately 1600.
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2006690456
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3c10000/3c10000/3c10300/3c10353v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2006690456/
+|permission=No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see "Copyright and Other Restrictions ...," https://www.loc.gov/rr/print/195_copr.html{{LOC-image|id=cph.3c10353}}
+|other_versions=<gallery>
+Folding bridge - two views, top extended across moat, bottom folded prior to release; used by infantry during assault on fortress LCCN2006690456.tif|<div style="text-align:center">tif<br>4,096 × 3,277</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Miscellaneous Items in High Demand, PPOC, Library of Congress}}
+{{Information field|name=Notes|value=
+*Title devised by Library staff.
+*Illus. in: Le diverse et artificiose machine del capitano Agostino Ramelli. Parigi : 1588.
+*Published in: The tradition of technology : Landmarks of Western technology ... / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1995, p. 126.}}
+{{Information field|name=Part of|value=rare book and special collections division · prints and photographs division}}
+{{Information field|name=Subject|value=bridges · war · book illustrations · engravings}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Agostino Ramelli]]

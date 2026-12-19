@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{cs|1=Wenzel August Hablik, Světélkující řasy. Akvárium v Neapoli (1911), barevné tuše, papír 490 x 635 mm, sbírka kresby Národní galerie v Praze, Inv. č. K 17 439}}
+|date=2018-01-05
+|source=Národní galerie v Praze, http://sbirky.ngprague.cz/dielo/CZE:NG.K_17439
+|author=Wenzel August Hablik
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Featured drawings in the National Gallery in Prague]]
+[[Category:Drawings in the Národní galerie v Praze]]
+[[Category:Wenzel Hablik]]
+[[Category:1911 drawings]]

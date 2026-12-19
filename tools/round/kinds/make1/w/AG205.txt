@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-092.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+es the tools and machinery associated with mining. Handtools and different sorts of buckets, wheelbarrows and trucks on wooded plankways are described. Packs for horses and sledges are used to carry loads above ground. Agricola then provides details of various kinds of machines for lifting weights. Some of these are man-powered and some powered by up to four horses or by waterwheels. Horizontal drive shafts along tunnels allow lifting in shafts not directly connected to the surface. If this is not possible, treadmills will be installed underground. Instead of lifting weights, similar machines use chains of buckets to lift water. Agricola also describes several designs of piston
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ art of mining, refining, and smelting metals, published a year posthumously in 1556 due to a delay in preparing woodcuts for the text. The author was Georg Bauer, whose pen name was the Latinized Georgius Agricola ("Bauer" and "Agricola" being respectively the German and Latin words for "farmer"). The book remained the authoritative text on mining for 180 years after its publication. It was also an important chemistry text for the period and is significant in the history of chemistry. Mining was typically left to professionals, craftsmen and experts who were not eager to share the experiential knowledge they had accumulated over centuries; this knowledge was passed down orally 
+
+Evidence strings:
+De re metallica
+1556
+Some of these are man-powered and some powered by up to four horses or by waterwheels.
+The book remained the authoritative text on mining for 180 years after its publication.

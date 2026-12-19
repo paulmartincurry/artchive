@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Treatise: a small naked man within a glass vessel pours liquid down the throat of a dragon. Scene below a heavenly silver chariot driven by Mercury and drawn by dragons bearing the signs for Aries and Aquarius on its wheels. Outside the niche are scenes of a funeral procession and rural life.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

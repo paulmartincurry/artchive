@@ -1,0 +1,47 @@
+{{Short description|German pastor and cartographer (1545–1606)}}
+{{Use dmy dates|date=March 2024}}
+
+[[File:1581 Bunting clover leaf map.jpg|thumb|[[Bünting Clover Leaf Map|Bünting's world map. Made to look like a clover leaf. The coat of arms of his hometown of Hannover]]]]
+[[File:Europa Prima Pars Terrae in Forma Virginis.jpg|thumb|Bünting's map of Europe]]
+[[File:Bünting Africa Tertia Pars Terrae 1580 UTA.jpg|thumb|Bünting's map of Africa]]
+
+'''Heinrich Bünting''' (1545 &ndash; 30&nbsp;December 1606) was a German [[Protestant]] pastor and theologian. He is best known for his book of woodcut maps titled {{Lang|la|Itinerarium Sacrae Scripturae}} (Travel book through Holy Scripture) first published in 1581.
+
+==Life==
+Bünting was born in [[Hannover, Germany]], in 1545. He studied theology at the [[University of Wittenberg]] graduating in 1569 and became a Protestant pastor in [[Lemgo]]. He was dismissed in 1575 and moved to [[Gronau an der Leine]]. In 1591 he was appointed [[Superintendent (ecclesiastical)|superintendent]] in [[Goslar]]. When a dispute arose over his teachings in 1600 he was dismissed and retired from the ministry. He spent the rest of his life as a private citizen in Hannover.<ref name=wdl>{{cite web|title=Description of the Holy Land|year=1585|url=http://www.wdl.org/en/item/2891/|publisher=World Digital Library}}</ref><ref name=yu>{{cite web|title=Real Places, Fanciful Visions|url=http://www.library.yale.edu/MapColl/oldsite/map/curious.html|publisher=Yale University|access-date=3 August 2011|archive-date=9 August 2016|archive-url=https://web.archive.org/web/20160809104410/http://www.library.yale.edu/MapColl/oldsite/map/curious.html|url-status=dead}}</ref>
+
+Bünting died on 30&nbsp;December 1606.{{Sfn|Grotefend|1876}}{{Sfn|Klinge|1955}}
+
+=={{Lang|la|Itinerarium Sacrae Scripturae}}==
+His collection of woodcut maps, {{Lang|la|Itinerarium Sacrae Scripturae}}, first published in [[Magdeburg]] in 1581, was a very popular book in its day.{{Sfn|Barber|Barnes|Erskine|p=87|2013}} It was reprinted and translated several times. The book provided the most complete summary of biblical geography available and described the [[Holy Land]] by following the travels of various notable people from the Old and New Testaments. In addition to conventional maps, the book also contained three figurative maps; [[Bünting Clover Leaf Map|the world depicted using a cloverleaf design]] in honor of Bünting's home city of [[Hanover]],<ref>{{harvnb|Hiatt|page=184|2008}}: "The pattern of the old world, redolent with civic heraldry, since the clover leaf represented the arms of Hanover..." and {{harvnb|van der Heijden|2001|p=10}}: "Über die Bedeutung dieses Symbols ist man sich nicht ganz im Klaren. [...] Aber wie es auch sei, es ist klar, dass das Kleeblatt seit jeher und auch jetzt noch – wenn auch in moderner Form – im Wappen von Hannover vorkommt, was Bünting inspiriert hat, es für seine Weltkarte zu benutzen."</ref> Europe in the form of a crowned and robed woman, and Asia as the winged horse [[Pegasus]].<ref name=wdl/><ref name=yu/>{{Sfn|Jacob|2006|pp=141, 401}}
+
+==References==
+=== Citations ===
+{{Reflist}}
+
+=== Sources ===
+* {{Cite book |last1=Barber |last2=Barnes |first2=Katherine |last3=Erskine |first3=Nigel |title=Mapping Our World: Terra Incognita To Australia |first1=Peter |url=https://books.google.com/books?id=uZ_sAQAAQBAJ&pg=PA87 |year=2013 |publisher=National Library of Australia |isbn=978-0-642-27809-8 |page=}}
+* {{Cite ADB|3|552||Bünting, Heinrich|[[Carl Ludwig Grotefend|Grotefend, Carl Ludwig]]|ADB:Bünting, Heinrich|ref={{Harvid|Grotefend|1876}}}}
+* {{cite journal|last=van der Heijden|first=Henk A.M.|date=2001|title=Heinrich Büntings Itinerarium Sacrae Scripturae, 1581. Ein Kapitel der biblischen Geographie|journal=Cartographia Helvetica|volume=23|pages=5-14}}
+* {{Cite book|last=Hiatt|first=Alfred|title=Terra Incognita: Mapping the Antipodes Before 1600|date=2008|publisher=University of Chicago Press|url=https://books.google.com/books?id=s34YAQAAMAAJ}}
+* {{Cite book |last=Jacob |first=Christian |title=The Sovereign Map: Theoretical Approaches in Cartography throughout History |date=15 October 2006 |publisher=University Of Chicago Press |isbn=978-0-226-38953-0 |translator-last=Conley |translator-first=Tom}}
+* {{Cite NDB|2|741|741|Bünting, Heinrich|Klinge, Hans|120888289|ref={{Harvid|Klinge|1955}}}}
+
+==External links==
+* [https://web.archive.org/web/20110927104014/http://jnul.huji.ac.il/dl/maps/pal/html/eng/MapsByPersons_A-B.html Bünting, Heinrich, 1545-1606] - Jewish National & University Library, The Eran Laor Cartographic Collection
+* [http://digitalna.kniznica.info/s/iyiE4MhLL1 ''Itinerarivm sacrae scriptvrae : To gest : Putowání Swatých : Na wssecku Swatau Bibli obogiho Zákona, rozdělené na dwě knihy. Prwní kniha zawíra w sobě ...''] (in Czech translation). [s.n.] : Daniel Adam z Weleslawina, 1592. 831 p. - available online at [[University Library in Bratislava Digital Library]]
+
+{{Commons category}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Bunting, Heinrich}}
+[[Category:1545 births]]
+[[Category:1606 deaths]]
+[[Category:Clergy from Hanover]]
+[[Category:16th-century German cartographers]]
+[[Category:German cartographers]]
+[[Category:16th-century Protestant religious leaders]]
+[[Category:Holy Land travellers]]
+[[Category:16th-century German writers]]
+[[Category:16th-century German male writers]]

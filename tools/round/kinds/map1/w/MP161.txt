@@ -1,0 +1,56 @@
+Record (https://commons.wikimedia.org/wiki/File:Willem_Blaeu,_NOVA_TOTIUS_TERRARUM_ORBIS_GEOGRAPHICA_AC_HYDROGRAPHICA_TABULA_(FL184529063_2581042).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator|wikidata=Q520327}}{{Information field|name={{LangSwitch|en=Contributors|he=יוצרים נוספים|ar=مساهم|default=Contributors}}|value=Ende, Josua van den, approximately 1584-approximately 1634|style=html}} 
+ |author = 
+ |title = NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA
+ |description = NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA. auct. Guiljelmo Blaeuw. Ja. vanden Ende sculpsit.
+ |language = {{Label|1=Q397}}
+ |date = 
+ |publication date = {{other date|ca|1635}}
+ |medium = 1 sheet : col ;
+ |dimensions = {{size|cm|45|55}}
+ |institution = {{Institution:Eran Laor Cartographic Collection}}
+ |department = {{Institution:National Library of Israel}}
+ |place of publication = {{Label|1=Q727}} {{National Library of Israel/Merhav search|Q727}}
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |publisher = Guilj. Blaeuw
+ |notes = {{Information field|name= IE PID|value=IE184529061|style=html}}{{Information field|name=[[:EN:Ex Libris Group|{{LangSwitch |en = Rosetta |he = רוזטה |default = Rosetta}}]] {{Label|1=Q1144928}}|value=FL184529063|style=html}}{{Information field|name={{P|3959}}|value=990025810420205171|style=html}}{{National Library of Israel/Merhav search|Q397|Q520327}}{{National Library of Israel/Merhav search1|World maps|Guilj. Blaeuw}}
+ |accession number = 
+ |place of creation = 
+ |source = {{Eran Laor Cartographic Collection map link|id=990025810420205171|name=NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA}}
+ |permission = 
+ |other_versions = {{Information field|name= Jpg / Tif version|value=
+{{G|
+File:Willem Blaeu, NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA (FL184529063 2581042).jpg|jpg version
+File:Willem Blaeu, NOVA TOTIUS TERRARUM ORBIS GEOGRAPHICA AC HYDROGRAPHICA TABULA (FL184529063 2581042).tif|tif version
+}} |style=html}}
+ |references = 
+ |wikidata = 
+}}
+{{National Library of Israel/Eran Laor Cartographic Collection}}
+
+=={{int:license-header}}==
+{{PD-old-assumed}}
+
+[[Category:Eran Laor Cartographic Collection maps/2023 batch|FL184529063]]
+[[Category:Nova totius terrarum orbis (Blaeu)]]
+[[Category:Eran Laor Cartographic Collection maps/2023 batch/Latin-language maps]]
+
+[[Category:Uploaded with pattypan]]
+
+From https://en.wikipedia.org/wiki/Willem_Blaeu (fetched 19 Dec 2026):
+rained in astronomy under Tycho Brahe between 1594 and 1596, Blaeu established a workshop in Amsterdam where he produced globes, nautical charts, and maps. These works formed the basis of a series of atlases, including the Atlas Novus (1635), and were widely used in navigation and geographic study. In 1633 he was appointed mapmaker to the Dutch East India Company. After his death in 1638, his business was continued by his sons, including Joan Blaeu, who later published the multi-volume Atlas Maior, one of the most extensive atlases of the seventeenth century. ==Biography== === Early life === Willem Janszoon Blaeu was born in 1571 at Alkmaar or Uitgeest, in t
+
+From https://en.wikipedia.org/wiki/Willem_Blaeu (fetched 19 Dec 2026):
+(1571 – 21 October 1638), also known as Willem Jansz. Blaeu ({{IPA|nl|ˈʋɪləm ˈjɑnszoːn ˈblʌu}}{{efn|Janszoon in isolation: {{IPA|nl|ˈjɑnsoːn|}}.}}), was a Dutch cartographer, globe maker, and publisher. He was one of the leading figures of the Dutch school of cartography in the seventeenth century. Trained in astronomy under Tycho Brahe between 1594 and 1596, Blaeu established a workshop in Amsterdam where he produced globes, nautical charts, and maps. These works formed the basis of a series of atlases, including the Atlas Novus (1635), and were widely used in navigation and geographic study. In 1633 he was appointed mapmaker to 
+
+Evidence strings:
+NOVA TOTIUS TERRARUM ORBIS
+Guiljelmo Blaeuw
+Ja. vanden Ende sculpsit
+In 1633 he was appointed mapmaker to the Dutch East India Company.
+Trained in astronomy under Tycho Brahe

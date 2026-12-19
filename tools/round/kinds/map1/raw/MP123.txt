@@ -1,0 +1,30 @@
+== {{int:filedesc}} ==
+{{Book
+|author = 
+:Lancaster (Tennant), Lilian, 1852-1939
+:Harvey, William (pseudonym "Aleph") 1796-1873
+|illustrator = 
+|title = 4. Ireland.
+|volume = 
+|publisher = Hodder and Stoughton, London
+|source = 
+:{{Internet Archive link|dr_4-ireland-12069010}}
+:https://archive.org/download/dr_4-ireland-12069010/12069010.jpg
+|accession number = dr_4-ireland-12069010
+|series title = 
+|language = 
+|description = <p>Zoomable full resolution image available at [https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290657~90062293 davidrumsey.com].</p><p>This image [//www.davidrumsey.com/luna/servlet/view/search?q=list_no=%2212069.010%22 12069.010] is a part of image group [https://www.davidrumsey.com/luna/servlet/view/search?q=pub_list_no=%2212069.000%22 12069.000].</p><p>The plates in this volume are based on pictures drawn by Lilian Lancaster in her fifteenth year to amuse and entertain her sick brother. Lilian had a very successful stage career but eventually returned to illustration under her married name, L. Tennant. She illustrated the 1912 volume "Stories of Old" by E.L. Hoskyn, see Pub List No. 12068.000.</p><p>Slowther, Catherine. 1981, September. Compass Points, in The Map Collector, Issue No. 16:48-50.</p>
+<br>Subjects: Pictorial map; Satirical
+|permission = Images may be downloaded and used following Creative Commons CC BY-NC-SA 3.0 license. Image credit should be given to "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries."  Please contact the David Rumsey Map Collection for commercial use. [https://www.davidrumsey.com/about/copyright-and-permissions https://www.davidrumsey.com/about/copyright-and-permissions]
+|publication date = 1868
+|notes = 
+|department = IA Collections: david-rumsey-map-collection
+|noimage = 1
+}}
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+{{DEFAULTSORT:4-ireland-12069010}}
+[[Category:David Rumsey Historical Map Collection]]
+[[Category:Books uploaded by Fæ]]
+[[Category:Images dezoomed by Fæ]]

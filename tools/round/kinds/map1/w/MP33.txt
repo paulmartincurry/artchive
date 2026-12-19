@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Europa_Prima_Pars_Terrae_in_Forma_Virginis_-_B%C3%BCnting_H._1582.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+|Description=Europa Prima Pars Terrae in Forma Virginis - Bünting H., 1582.
+|Source= http://www.sanderusmaps.com/antique-maps/europe/europa-virgo_22639.cfm
+|Date=1582
+|Author= {{Creator:Heinrich Bünting}}
+|Permission=
+|other_versions= 
+<gallery>
+File:Europa als Reichskoenigin - Heinrich Buenting, Initerarium Sacrae Scripture, 1588 448x295.jpg
+File:Europa Prima Pars Terrae in Forma Virginis.jpg
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1606}}
+
+[[Category:Europa Prima Pars Terrae in Forma Virginis]]
+
+From https://en.wikipedia.org/wiki/Europa_regina (fetched 19 Dec 2026):
+ate=June 2026}} thumb|200px|Europa regina in [[Sebastian Münster's "Cosmographia"]] Europa regina, Latin for 'Queen Europe', is the map-like depiction of the European continent as a queen. Made popular in the 16th century, the map shows Europe as a young and graceful woman wearing imperial regalia. The Iberian Peninsula (Hispania) is the head, wearing a hoop crown. The Pyrenees, forming the neck, separate the Iberian peninsula from France (Gallia), which makes up the upper chest. The Holy Roman Empire (Germania and other territories) is the centre of the torso, with Bohemia (sometimes Austria in early depictions) being the heart of the woman (alternatively de
+
+From https://en.wikipedia.org/wiki/Europa_regina (fetched 19 Dec 2026):
+n 1587, Jan Bußemaker published a copper engraving by Matthias Quad, showing an adaptation of Putsch's Europa regina, as "Europae descriptio". Since 1588, another adaption was included in all subsequent editions of Sebastian Münster's "Cosmographia", earlier editions had it only sometimes included. Heinrich Bünting's "Itenerarium sacrae scripturae", which had a map of Europe with female features included in its 1582 edition, switched to Europa regina in its 1589 edition. Based on these and other examples, the year 1587 marks the point when many publications began adopting the imagery of Europa regina. ==Symbolism== {{multiple image|direction=vertical|width=300|image1=Europe as a queen map.JPG|image2=Habsburg Map 1547.
+
+Evidence strings:
+Europa Prima Pars Terrae in Forma Virginis
+1582
+The Iberian Peninsula (Hispania) is the head, wearing a hoop crown.
+Heinrich Bünting's "Itenerarium sacrae scripturae", which had a map of Europe with female features included in its 1582 edition

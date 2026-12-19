@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Sixteenth_Century_Cannon_(cropped).jpg), fetched 19 Dec 2026:
+{{Information
+|Description=Depiction of sixteenth century cannon placements from ''Le diverse et artificiose machine del capitano Agostino Ramelli'', page 708 of 720
+|Source=Library of Congress[http://lcweb2.loc.gov/cgi-bin/ampage?collId=rbc3&fileName=rbc0001_2008rosen1086page.db&recNum=707]
+|Date=1588
+|Author=Ramelli, Agostino, 1531-ca. 1600
+|Permission=
+|other_versions={{Extracted from|1=Sixteenth Century Cannon.jpg}}Unestored version of [[:File:Sixteenth Century Cannon2.jpg]].
+}}
+{{PD-old-100}}
+
+[[Category:Cannons in book illustrations]]
+[[Category:Siege equipment]]
+[[Category:Agostino Ramelli]]
+
+From https://en.wikipedia.org/wiki/Agostino_Ramelli (fetched 19 Dec 2026):
+ illustrating the book of engineering designs Le diverse et artificiose machine del Capitano Agostino Ramelli, which contains, among others, his design for the bookwheel. == Biography == Ramelli was born in Ponte Tresa or Mesanzena, today in Switzerland. During the Siege of La Rochelle (1572–1573), he successfully engineered a mine under a bastion and breached the fortification, making him popular with his commander, Henri d'Anjou, who later became King Henri III of France. In 1588, Ramelli published Le diverse et artificiose machine del Capitano Agostino Ramelli, or The various and ingenious machines of Captain Agostino Ramelli. Belonging to the popular Renaissance genre
+
+Evidence strings:
+cannon
+Le diverse et artificiose machine
+he successfully engineered a mine under a bastion and breached the fortification

@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-123.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ater. Agricola also describes several designs of piston force pumps, which are either man or animal-powered, or powered by water wheels. Because these pumps can only lift water about 24 feet, batteries of pumps are required for the deepest mines. Water pipe designs are also covered in this section. Designs of wind scoop for ventilating shafts or forced air using fans or bellows are also described. Finally, ladders and lifts using wicker cages are used to get miners up and down shafts. ===Book VII: On the assaying of ore=== thumb|left|upright|Underground [[chain pump, in a hand-colored woodcut illustration from Book VI of the German edition of 1557]] This book deals with assaying techniques. 
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+92 superb woodcut illustrations and the detailed descriptions of machinery made it a practical reference for those wishing to replicate the latest in mining technology. The drawings from which the woodcuts were made were done by an artist in Joachimsthal named Blasius Weffring, or Basilius Wefring. The woodcuts were then prepared in the Froben publishing house by Hans Rudolf Manuel Deutsch and Zacharias Specklin. In 1912, the first English translation of De Re Metallica was privately published in London by subscription. The translators were married couple Herbert Hoover, a mining engineer (and later President of the United States), and Lou Henry Hoover, a geologist, Latinist and future First Lady of the Uni
+
+Evidence strings:
+De re metallica
+1556
+Designs of wind scoop for ventilating shafts or forced air using fans or bellows are also described.
+The woodcuts were then prepared in the Froben publishing house by Hans Rudolf Manuel Deutsch and Zacharias Specklin.

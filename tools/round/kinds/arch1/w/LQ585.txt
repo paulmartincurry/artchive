@@ -1,0 +1,49 @@
+Record (https://commons.wikimedia.org/wiki/File:73.L'%C3%AEle_d'amour_et_repos_de_p%C3%AAche_en_largeur,_est_situ%C3%A9e_entre_la_place_de_Mars_de_la_ville_royale,_et_le_camp_fortifi%C3%A9_de_l'%C3%A9lite-gardes_-_figure_175_-_dessin_-_Jn_Jque_Lequeu_inv._et_delin._-_btv1b53165927f_(1_of_2).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 73.L'île d'amour et repos de pêche en largeur, est située entre la place de Mars de la ville royale, et le camp fortifié de l'élite-gardes : [figure 175] : [dessin] / Jn Jque Lequeu inv. et delin.
+{{Alternate titles|L'île d'amour et repos de pêche}}
+ |description        = {{fr|1=Sujet : Vues d'architecture
+Référence bibliographique : Paris, Petit-Palais, 65
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1777|1825}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=44,1|height=30,4}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 73<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402909276}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165927f}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Drawings of buildings from Gallica]]
+[[Category:Jean-Jacques Lequeu]]
+
+From https://en.wikipedia.org/wiki/Jean-Jacques_Lequeu (fetched 19 Dec 2026):
+sumptions that Duchamp contributed to the possible manipulation of Lequeu's legacy at the National Library now appear to be chimerical”. American art historian and art critic James Elkins considers that this is a deliberate hoax. There is ambiguity surrounding the relations of Lequeu to Surrealism. A kind of retrospective illusion could lead us to see several of Lequeu's drawings through the prism of the paintings by De Chirico, Magritte or Delvaux. But if we refer to the writings of André Breton and his friends, and even to those of Marcel Duchamp, it is very difficult to find any trace of admiration for Lequeu, who is not mentioned either by the first historians of this artistic movement. == See also == * Architecture parlante * Claude Nicol
+
+Evidence strings:
+L'île d'amour
+A kind of retrospective illusion could lead us to see several of Lequeu's drawings through the prism of the paintings by De Chirico, Magritte or Delvaux.

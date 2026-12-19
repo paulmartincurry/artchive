@@ -1,0 +1,40 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 67.Ce porche ou vestibule, qui sert d'entrée aux lieux souterreins, et a la demeure de Pluton, donne sur le côté droit de la face latérale du temple de la Sagesse ; Portail du temple de la sagesse, côté de l'entrée principale : [figures 164 et 165] : [dessin] / Jn Jques Le Queu inv. et delin.
+{{Alternate titles|Vestibule et façade principale du temple de la Sagesse}}
+ |description        = {{fr|1=Sujet : Vues d'architecture
+Référence bibliographique : Paris, Petit-Palais, 72
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1777|1825}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,5|height=34,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 67<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40290844h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b531658935}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Jean-Jacques Lequeu]]

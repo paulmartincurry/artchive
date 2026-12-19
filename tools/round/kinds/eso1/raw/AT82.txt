@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 14
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/64/mode/2up
+
+p.65 text: Emblema XIV. De secretis Natura
+
+Hic est Draco caudam suam devorans.
+
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 14]]
+[[Category:Ouroboros]]

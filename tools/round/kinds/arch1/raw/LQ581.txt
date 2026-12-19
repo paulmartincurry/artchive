@@ -1,0 +1,43 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 72.Elévation géométrale du temple de la Terre ; Section de la ligne côté de l'entrée ; Dernière résolution de l'ordre extérieur : [figures 172, 172° et 172°°] : [dessin] / Jn Jques Le Queu inv. et delin.
+{{Alternate titles|Projet de temple de la Terre}}
+ |description        = {{fr|1=Sujet : Paris (France) -- Cimetière du Père-Lachaise
+Paris (France) -- Jardin Beaujon
+Vues d'architecture -- 1789-1799
+Référence bibliographique : Paris, Petit-Palais, 41
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1794
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,5|height=35,1}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 72
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40290901h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165909h}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Files from Gallica needing categories (images of 1794)]]
+[[Category:Jean-Jacques Lequeu]]

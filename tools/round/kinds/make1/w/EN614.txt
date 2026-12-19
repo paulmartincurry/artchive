@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Boutonnier,_Passementier._(titel_op_object)_Encyclop%C3%A9die_de_Diderot_et_d'Alembert_1751-1772,_RP-P-2009-2091-6.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Boutonnier, Passementier. (titel op object). Encyclopédie de Diderot et d'Alembert 1751-1772<br>'''Objecttype:''' prent boekillustratie <br>'''Objectnummer:''' RP-P-2009-2091-6<br>'''Omschrijving:''' Over het maken van knopen en passementen: verschillende soorten knopen en passementen. Uit Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers door Denis Diderot en Jean Le Rond d'Alembert, Parijs, 1751-1772.<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' prentmaker: A.J. Defehrt (vermeld op object), naar tekening van: Goussier (vermeld op object)<br>'''Datering:''' 1751 - 1772<br>'''Fysieke kenmerken:''' gravure en tekst in boekdruk<br>'''Materiaal:''' papier <br>'''Techniek:''' graveren (drukprocedé) / boekdruk<br>'''Afmetingen:''' plaatrand: h 357 mm × b 228 mm<br><br><big>'''Onderwerp'''</big><br>'''Wat: '''fashion plates<br>'''Wanneer:''' 1775 - 1799<br><br><big>'''Verwerving en rechten'''</big><br>'''Credit line:''' Aankoop uit het F.G. Waller-Fonds<br>'''Verwerving:''' aankoop 2009<br>'''Copyright:''' Publiek domein}}
+|Date= {{between|1751|1772}}
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.499955
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Prints about fashion in the Rijksmuseum Amsterdam]]
+
+From https://en.wikipedia.org/wiki/Encyclop%C3%A9die (fetched 19 Dec 2026):
+n and Philosophy, are tearing the veil from Truth.]] The work consisted of 28 volumes, with approximately 71,818 articles and 2,784 plates of illustrations (the exact numbers depend on one's definition of an "article" and a "plate"). The first seventeen volumes were published between 1751 and 1765; eleven volumes of plates were finished by 1772. The first edition had a pressrun of 4,225 copies, well above the average pressrun for French books at the time (around 2000 copies); it earned the four publishers profits of more than two million livres. Because of its sometimes radical contents, the Encyclopédie stirred up controversy in conserva
+
+Evidence strings:
+verschillende soorten knopen en passementen
+Defehrt
+eleven volumes of plates were finished by 1772

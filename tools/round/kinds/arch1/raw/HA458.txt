@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1= Wenzel Hablik, ''Crystal Castle in the Sea'', 1914, National Gallery in Prague}}
+{{cs|1=Wenzel Hablik, Křišťálový zámek v moři, 1914, Národní galerie v Praze}}
+|date=2018-11-11 17:07:30
+|source=foto Jindřich Nosek
+|author=Wenzel Hablik
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Wenzel Hablik]]
+[[Category:1910s paintings from the Czech Republic]]
+[[Category:1914 paintings]]
+[[Category:1910s paintings in the Czech Republic]]
+[[Category:20th-century paintings in the National Gallery, Prague]]
+[[Category:Czech paintings in the National Gallery, Prague]]

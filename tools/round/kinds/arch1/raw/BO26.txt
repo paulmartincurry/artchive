@@ -1,0 +1,51 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Boullée, Etienne-Louis (1728-1799). Dessinateur
+ |title              = Cénotaphe en forme de pyramide tronquée : élévation géométrale : dessin / Boullée
+ |description        = {{fr|1=Sujet : Architecture fantastique
+Monuments commémoratifs militaires
+Monuments commémoratifs
+Pyramides
+Architecture révolutionnaire
+Dessins et plans -- 1789-1799
+[Cénotaphe en forme de pyramide tronquée]
+Appartient à l’ensemble documentaire : Des18Boull
+Élévation}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1793}}
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb40299122f<br />
+Notice d’oeuvre : http://catalogue.bnf.fr/ark:/12148/cb17101971j<br />
+Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb40349104n<br />
+Appartient à : [Recueil. Oeuvre d'Étienne-Louis Boullée. Oeuvre de Réserve. Pièce(s) de grand format]<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40299122f}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE BOITE FT 4-HA-57}}
+{{ARK-BNF|ark:/12148/btv1b53164579j}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1799}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1780-1800)]]
+[[Category:Étienne-Louis Boullée]]

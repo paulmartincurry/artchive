@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 17
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/76/mode/2up
+
+p.77 text: Emblema XVII. De secretis Natura
+
+Orbita quadruplex hoc regit ignis opus.
+
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 17]]
+[[Category:Spheres in art]]
+[[Category:4 objects]]

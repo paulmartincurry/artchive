@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Opicinus de Canistris World Map, 1296-1300}}
+|date={{between|1296|1300}}
+|source=Opicinus de Canistris World Map, 1296-1300 (from Codex Palatinus latinus 1993, Fol. 4v (Salomon Tafel 7). Found online at [http://goran.baarnhielm.net/Opicinus/index.html goran.baarnhielm.net])
+|author={{Creator:Opicinus de Canistris}}
+|permission=
+|other versions= [[File:Opicinus de Canistris world map, 1296 – 1300.png|80px]]
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1353}}
+
+[[Category:Opicinus de Canistris]]
+[[Category:Maps uploaded by User:Mdd]]
+[[Category:13th-century maps of the Mediterranean Sea]]

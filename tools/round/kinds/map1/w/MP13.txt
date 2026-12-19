@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Die_gantze_Welt_in_ein_Kleberblat,_welches_in_der_Stadt_Hannover,_meines_lieben_Vaterlandes_Wapen_-_Norman_B._Leventhal_Map_Center_at_the_BPL.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=Zoom into [http://maps.bpl.org/id/M8795/ this map] at [http://maps.bpl.org maps.bpl.org].
+'''Author:''' Bèunting, Heinrich
+'''Publisher:''' [s.n.]
+'''Date:''' 1581.
+
+
+'''Scale:''' Scale not given.
+'''Call Number:''' G3200 1581.B8
+
+Depicting the world as a cloverleaf, this cartographic curiosity reflects the traditional Medieval world view of three continents. Since it was published in the late-16th century long after the New World discoveries had gained wide acceptance, its primary appeal would have been to readers who cherished the past. It was one of several whimsical diagrams included in a book, which was essentially the Bible rewritten as an illustrated travel book. The author, a professor of theology in Hannover, used the trefoil or cloverleaf arms of his native city to represent the world, making this map more a statement of civic pride than a serious attempt at cartography. Each of the three leaves represents one of the continents -- Asia, Europe, and Africa. At the intersection of the leaves, Jerusalem is clearly marked. In recognition of the New World discoveries, America is shown almost as an afterthought in the lower left hand corner.
+|Source=[https://www.flickr.com/photos/normanbleventhalmapcenter/2709979633/ Die gantze Welt in ein Kleberblat, welches in der Stadt Hannover, meines lieben Vaterlandes Wapen]
+|Date=2007-11-06 12:12
+|Author=[https://www.flickr.com/people/24528911@N05 http://maps.bpl.org]
+|Permission=
+|other_versions=
+<gallery>
+File:Die gantze Welt in ein Kleberblat, welches in der Stadt Hannover, meines lieben Vaterlandes Wapen - Norman B. Leventhal Map Center at the BPL.jpg
+File:OldWorldMapNearJerusalemCityCouncil.JPG
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{User:FlickreviewR/reviewed-pass|Norman B. Leventhal Map Center at the BPL|https://www.flickr.com/photos/24528911@N05/2709979633|2012-07-02 02:54:47|cc-by-2.0|}}
+
+[[Category:Old maps of the world from the Norman B. Leventhal Map Center]]
+[[Category:Bünting Clover Leaf Map|1581 maps]]
+[[Category:BPL-LMC maps with invalid call number]]
+
+From https://en.wikipedia.org/wiki/Heinrich_B%C3%BCnting (fetched 19 Dec 2026):
+map of Europe thumb|Bünting's map of Africa Heinrich Bünting (1545 – 30 December 1606) was a German Protestant pastor and theologian. He is best known for his book of woodcut maps titled {{Lang|la|Itinerarium Sacrae Scripturae}} (Travel book through Holy Scripture) first published in 1581. ==Life== Bünting was born in Hannover, Germany, in 1545. He studied theology at the University of Wittenberg graduating in 1569 and became a Protestant pastor in Lemgo. He was dismissed in 1575 and moved to Gronau an der Leine. In 1591 he was appointed superintendent in Goslar. When a dispute arose over his teachings in 1600 he was dismissed and retired 
+
+Evidence strings:
+Kleberblat
+1581
+three continents
+Bünting was born in Hannover, Germany, in 1545.

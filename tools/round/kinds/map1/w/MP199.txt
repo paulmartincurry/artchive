@@ -1,0 +1,44 @@
+Record (https://commons.wikimedia.org/wiki/File:Homann_Schlarraffenlandes_1694_Cornell_CUL_PJM_1015_01.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             ={{Creator:Johann Baptist Homann}}
+ |author             =
+ |title              ='''Schlarraffenlandes'''
+ |description        =(Full Title): Accurata Utopiae Tabula Das ist Der Neu entdeckten Schalck Welt, oder des so offtbenannten, und doch nie erkanten Schlarraffenlandes Neu erfundene lächerliche Land tabell Worinnen alle und jede laster in besondere Königreich, Provintzen und Herrschafften ab getheilet Beyneben auch die negst angrentzende Länder der Frommen, des zeitlichen Auff und Untergangs auch ewigen Verderbens Regionen, samt einer erklerung anmuthig und nutzlich vorgestellt werden. 
+ |date               =1694
+ |medium             =
+ |dimensions         =(cm, H x W) 47 x 56  
+ |institution        ={{Institution:Cornell University Library}}
+ |department         = Division of Rare & Manuscript Collections:[https://persuasivemaps.library.cornell.edu/ Persuasive Cartography: The PJ Mode Collection]
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              = [https://digital.library.cornell.edu/catalog/ss:3293788 See the Collector's Notes]
+ |accession number   =1015.01 
+ |place of creation  =
+ |source             =[https://persuasivemaps.library.cornell.edu/ Cornell University: Persuasive Cartography, The PJ Mode Collection] <br> <br>  
+                      
+ |permission         =
+ |other_versions     =
+ |references         =For full details, see PJ. Mode, [https://persuasivemaps.library.cornell.edu/content/references "References"]
+ |wikidata           =
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Cornell: Persuasive Cartography: The PJ Mode Collection]]
+[[Category:Old maps of Cockaigne|1694 maps]]
+[[Category:Maps by Johann Baptist Homann]]
+
+From https://en.wikipedia.org/wiki/Cockaigne (fetched 19 Dec 2026):
+rd for a small sweet cake sold to children at a fair. In Ireland, it was mentioned in the Kildare Poems, composed c. 1350. In Italian, the same place is called Paese della Cuccagna; the Dutch equivalent is Luilekkerland ("lazy, delicious land"), translated from the Middle Dutch word Cockaengen, and the German equivalent is Schlaraffenland. In Spanish, an equivalent place is named Jauja, after a rich mining region of the Andes, and País de Cucaña ("fools' paradise") may also signify such a place. From Swedish dialect lubber ("fat lazy fellow") comes Lubberland, popularized in the ballad An Invitation to Lubberland. In the 1820s, the 
+
+Evidence strings:
+Schlarraffenlandes
+1694
+Johann Baptist Homann
+the German equivalent is Schlaraffenland
+laster in besondere Königrei

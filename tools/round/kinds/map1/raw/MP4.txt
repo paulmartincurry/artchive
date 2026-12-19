@@ -1,0 +1,103 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator:Fred W. Rose}}
+ |author = 
+ |title = Satirical map of Europe in 1899
+ |description = An elaborate satirical map reflecting the European situation following the Franco-Prussian war. France had suffered a crushing defeat: the loss of Alsace and much of Lorraine; {{ru|Фредерик Уильям Роуз. Сатирическая карта Европы 1899г. Ловля рыбы в неспокойной воде. Карта изображает Европу после поражения Франции в войне с Пруссией с потерей Эльзаса и большой части Лотарингии. 1899г.}}
+ |medium = 
+ |dimensions = 50 x 71
+ |institution = {{Institution:Cornell University Library}}
+ |department = Division of Rare & Manuscript Collections:[https://persuasivemaps.library.cornell.edu/ Persuasive Cartography: The PJ Mode Collection]
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = [https://digital.library.cornell.edu/catalog/ss:3293834 See the Collector's Notes]
+ |accession number = 1135.01
+ |place of creation = 
+ |source = [https://persuasivemaps.library.cornell.edu/ Cornell University: Persuasive Cartography: The PJ Mode Collection]
+ |permission = 
+ |other_versions = {{Other3|Fred W Rose Angling in troubled waters.jpg|Angling in troubled waters {{=}} der fischfang im truben {{=}} la peche en eau trouble {{=}} la pesca nelle acque turbes - a serio-comic map of Europe (14028135563).jpg|Angling in troubled waters – a serio-comic map of Europe - Kungliga Biblioteket - 2818247-thumb.png|Angling in troubled waters – a serio-comic map of Europe - Kungliga Biblioteket - 2818247.tif|1889 satirical map of Europe - Angling in troubled waters - by Fred W. Rose.tif|Angling in troubled waters- a serio-comic map of Europe. (IA bp 14539).pdf}}
+ |references = For full details, see PJ. Mode, [http://persuasivemaps.library.cornell.edu/content/references "References"]
+ |wikidata = 
+}}
+
+=={{Assessment}}==
+{{Assessments|featured=1|POTY=f|POTYyear=2021}}
+{{POTD viwiki|2023-05-17}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Cornell: Persuasive Cartography: The PJ Mode Collection]]
+[[Category:19th-century satirical maps]]
+[[Category:1899 maps of Europe]]
+[[Category:1899 political cartoons]]
+[[Category:Political maps of Europe]]
+[[Category:English-language maps of Europe]]
+[[Category:Multilingual maps]]
+[[Category:Quadrilingual English-French-German-Italian signs]]
+[[Category:Fred. W. Rose]]
+[[Category:Figurative maps]]
+[[Category:Personifications of nations]]
+[[Category:Caricatures of Abdül Hamid II]]
+[[Category:Caricatures of Alfonso XIII of Spain]]
+[[Category:Caricatures of Carlos de Borbón]]
+[[Category:Caricatures of Carlos I of Portugal]]
+[[Category:Caricatures of Franz Joseph I of Austria]]
+[[Category:Danish Royal Family in 1899]]
+[[Category:Caricatures of George I of Greece]]
+[[Category:John Bull]]
+[[Category:Caricatures of Leopold II of Belgium]]
+[[Category:Caricatures of Nicholas II of Russia]]
+[[Category:Caricatures of Umberto I of Italy]]
+[[Category:Caricatures of Pierre Waldeck-Rousseau]]
+[[Category:Caricatures of Wilhelm II of Germany]]
+[[Category:Wilhelmina of the Netherlands in art]]
+[[Category:Featured pictures of Europe]]
+[[Category:Featured pictures in the public domain]]
+[[Category:Signs in Hawaii (island)]]
+[[Category:Maps in political cartoons]]
+{{ImageNote|id=1|x=1738|y=2003|w=538|h=964|dimx=7557|dimy=5452|style=2}}
+[[w:John Bull|John Bull]]
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=4232|y=359|w=2078|h=3553|dimx=7557|dimy=5452|style=2}}
+[[w:Nicholas II|Nicholas II]]
+{{ImageNoteEnd|id=2}}
+{{ImageNote|id=3|x=2541|y=3666|w=680|h=756|dimx=7557|dimy=5452|style=2}}
+[[w:Umberto I of Italy|Umberto I]]
+{{ImageNoteEnd|id=3}}
+{{ImageNote|id=4|x=2352|y=2702|w=350|h=246|dimx=7557|dimy=5452|style=2}}
+[[w:Wilhelmina of the Netherlands|Wilhelmina]]
+{{ImageNoteEnd|id=4}}
+{{ImageNote|id=5|x=3259|y=3279|w=227|h=255|dimx=7557|dimy=5452|style=2}}
+[[w:Franz Joseph I of Austria|Franz Joseph I]]
+{{ImageNoteEnd|id=5}}
+{{ImageNote|id=6|x=2843|y=3430|w=387|h=236|dimx=7557|dimy=5452|style=2}}
+[[w:Empress Elisabeth of Austria|Elisabeth of Austria]]
+{{ImageNoteEnd|id=6}}
+{{ImageNote|id=7|x=3108|y=2513|w=652|h=406|dimx=7557|dimy=5452|style=2}}
+[[w:Wilhelm II|Wilhelm II]]
+{{ImageNoteEnd|id=7}}
+{{ImageNote|id=8|x=964|y=3751|w=217|h=302|dimx=7557|dimy=5452|style=2}}
+[[w:Carlos I of Portugal|Carlos I]]
+{{ImageNoteEnd|id=8}}
+{{ImageNote|id=9|x=2494|y=4006|w=236|h=321|dimx=7557|dimy=5452|style=2}}
+[[w:Napoleon|Napoleon]]
+{{ImageNoteEnd|id=9}}
+{{ImageNote|id=10|x=3505|y=4139|w=548|h=312|dimx=7557|dimy=5452|style=2}}
+[[w:Abdul Hamid II|Abdul Hamid II]]
+{{ImageNoteEnd|id=10}}
+{{ImageNote|id=11|x=1748|y=3609|w=217|h=161|dimx=7557|dimy=5452|style=2}}
+[[w:Panama scandals|Panama scandals]]
+{{ImageNoteEnd|id=11}}
+{{ImageNote|id=12|x=2144|y=3099|w=255|h=123|dimx=7557|dimy=5452|style=2}}
+[[w:Dreyfus affair|Dreyfus affair]]
+{{ImageNoteEnd|id=12}}
+{{ImageNote|id=13|x=1152|y=3591|w=312|h=350|dimx=7557|dimy=5452|style=2}}
+[[w:Alfonso XIII|Alfonso XIII]]
+{{ImageNoteEnd|id=13}}
+{{ImageNote|id=14|x=5536|y=3978|w=264|h=265|dimx=7557|dimy=5452|style=2}}
+[[w:Hamidian massacres|Hamidian massacres]]
+{{ImageNoteEnd|id=14}}

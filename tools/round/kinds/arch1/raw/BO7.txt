@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Vue intérieure de la nouvelle salle projetée pour l'agrandissement de la bibliothèque du Roi. Project for a library. (Mémoire sur les moyens de procurer à la bibliothèque du Roi les avantages que ce monument exige] : [dessin] / [Boullée], Boullée, Etienne-Louis (1728-1799). Dessinateur,1785)
+|Source=<span class="plainlinks">[http://gallica.bnf.fr/ark:/12148/btv1b7701038b.zoom.r=Boull%C3%A9e.f1.langFR BnF]</span>
+|Date=1785
+|Author=Boullée
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Drawings of building interiors in Paris]]
+[[Category:Bibliothèque nationale de France|1785]]
+[[Category:18th-century architecture]]
+[[Category:Étienne-Louis Boullée]]
+[[Category:Images from Gallica to be checked]]

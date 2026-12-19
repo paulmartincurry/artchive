@@ -1,0 +1,28 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' 3 people working in a composing room, various pieces of loose type and a composing stick with letters inserted in it and three justified lines of type including both roman and italic letters
+''Abstract/medium:'' 1 print : engraving.}}
+|date=1769
+|author=Miscellaneous Items in High Demand, PPOC, Library of Congress
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2002716213
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3b30000/3b34000/3b34200/3b34224r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002716213/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b34224}}
+|other_versions=<gallery>
+3 people working in a composing room, various pieces of loose type and a composing stick with letters inserted in it and three justified lines of type including both roman and italic letters LCCN2002716213.tif|<div style="text-align:center">tif<br>1,066 × 1,536</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Notes|value=
+*Illus. in: Encyclopedie plate volumes, Recueil de planches, sur les sciences, les arts ..., "Imprimerie en caracteres," vol. 7, 1769, plate 1.
+*Ref. copy may be in LCQJ, Winter 1982, p. 37.
+*This record contains unverified data from caption card.}}
+{{Information field|name=Part of|value=prints and photographs division}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Hand typesetting]]

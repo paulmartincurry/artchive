@@ -1,0 +1,50 @@
+Record (https://commons.wikimedia.org/wiki/File:C%C3%A9notaphe_de_Newton_-_dessin_-_Boull%C3%A9e_-_btv1b7701015b_(5_of_6).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Boullée, Etienne-Louis (1728-1799). Dessinateur
+ |title              = Cénotaphe de Newton : dessin / Boullée
+ |description        = 
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1784
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb402991186<br />
+Ensemble dépouillé (numérisation 2017)Cénotaphe de Newton,}}
+ |source             = {{fr|1=Bibliothèque nationale de France}}
+{{ARK-BNF|ark:/12148/btv1b7701015b}} (5/6)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1799}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Cénotaphe à Newton]]
+
+From https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e (fetched 19 Dec 2026):
+en placed at the lower pole of the sphere. The design of the memorial was intended to create the effect of day and night. The night effect would have occurred when the sarcophagus is illuminated by the sunlight coming through the holes in the vaulting, giving the illusion of stars in the night sky. The day effect would have been provided via an armillary sphere hanging in the center that gives off a mysterious glow. Thus, the use of light in the building's design would have caused the building's interior to change its appearance. <gallery mode=packed> File:Boullée - Cénotaphe à Newton - élévation.jpg|Project for the Cénotaphe à Newton, 1784 File:Boullée - Cénotaphe à Newton - Coupe.jpg|Cross-section with day e
+
+From https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e (fetched 19 Dec 2026):
+ructure was never built, Boullée had many ink and wash drawings engraved and circulated widely within professional circles in 1784. The small sarcophagus for Newton would have been placed at the lower pole of the sphere. The design of the memorial was intended to create the effect of day and night. The night effect would have occurred when the sarcophagus is illuminated by the sunlight coming through the holes in the vaulting, giving the illusion of stars in the night sky. The day effect would have been provided via an armillary sphere hanging in the center that gives off a mysterious glow. Thus, the use of light in the building's design would have caused the building's interior to change its appearance. <gallery mode=packed> File:Boullée - Cénotaphe à Newton - éléva
+
+Evidence strings:
+Cénotaphe de Newton
+1784
+The day effect would have been provided via an armillary sphere hanging in the center that gives off a mysterious glow.
+The night effect would have occurred when the sarcophagus is illuminated by the sunlight coming through the holes in the vaulting, giving the illusion of stars in the night sky.

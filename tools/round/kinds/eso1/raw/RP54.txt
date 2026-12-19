@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Woodcut of a lion devouring the sun from ''[[:en:Rosary of the Philosophers|Rosary of the Philosophers]]'' (Frankfurt, 1550)}}
+|date=1550
+|source=https://www.flickr.com/photos/52243770@N06/9089717078
+|author={{unknown|Author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Rosarium philosophorum]]
+[[Category:Alchemical symbols]]

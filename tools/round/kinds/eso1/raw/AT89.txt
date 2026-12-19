@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 9
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/44/mode/2up
+
+p.45 text: Emblema IX. De secretis Natura
+
+Arborem cum sene conclude in rorida domo, & comedens de fructu ejus siet juvenis.
+
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 9]]
+[[Category:Eating in art]]

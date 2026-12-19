@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Parable: a queen offers a robe to a man with a jet black body except for his bright red head and right arm, as well as his white left arm. The man is rising from a dirty pond, his head partially enclosed by a glass globe. The borders are decorated with stags, monkeys, birds, and flowers.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

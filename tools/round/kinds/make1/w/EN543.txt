@@ -1,0 +1,74 @@
+Record (https://commons.wikimedia.org/wiki/File:Papetterie_sic,_Etendage._pl._XII_de_l%E2%80%99Encyclop%C3%A9die,_G.38070.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+
+{{Information
+|Description=<!-- {{fr| -->
+
+{{{!}} class="wikitable unsortable" 
+{{!}}-
+! Auteur(s):
+{{!!}}Bernard, Pierre-Joseph (26–08–1708 - 01–11–1775), graveur
+Goussier, dessinateur
+{{!}}-
+! Autre titre:
+{{!!}}Papeteries (Titre de la série)
+{{!}}-
+! Type(s) d'objet(s):
+{{!!}}Estampe, Arts graphiques
+{{!}}-
+! Dénomination(s):
+{{!!}}Estampe
+{{!}}-
+! Matériaux et techniques:
+{{!!}}Eau-forte
+{{!}}-
+! Dimensions - Oeuvre:
+{{!!}}
+    Hauteur : 42 cm
+    Largeur : 27 cm
+
+Dimensions - Montage:
+
+    Hauteur : 50 cm
+    Largeur : 32.5 cm
+
+{{!}}-
+! Description:
+{{!!}}
+Estampe fixée sur un montage.
+{{!}}-
+! Mode d'acquisition:
+{{!!}}Mode d'acquisition inconnu
+{{!}}-
+! Institution:
+{{!!}}Musée Carnavalet, Histoire de Paris
+{{!}}-
+! Numéro d’inventaire:
+{{!!}}G.38070
+{{!}}-
+! IIIF Manifest:
+{{!!}}https://apicollections.parismusees.paris.fr/iiif/320211106/manifest
+
+{{!}}}
+
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/papetterie-sic-etendage-pl-xii-de-l-encyclopedie#infos-principales
+|Date=Unknown
+|Author=Bernard, Pierre-Joseph (26–08–1708 - 01–11–1775), graveur
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{CC-0}}
+
+[[Category:Images from Paris Musées]]
+[[Category:Prints in Musée Carnavalet]]
+
+From https://en.wikipedia.org/wiki/Encyclop%C3%A9die (fetched 19 Dec 2026):
+rles-Nicolas Cochin and engraved by Bonaventure-Louis Prévost. The work is laden with symbolism: The figure in the center represents Truth, surrounded by bright light (the central symbol of the Enlightenment). Two other figures on the right, Reason and Philosophy, are tearing the veil from Truth.]] The work consisted of 28 volumes, with approximately 71,818 articles and 2,784 plates of illustrations (the exact numbers depend on one's definition of an "article" and a "plate"). The first seventeen volumes were published between 1751 and 1765; eleven volumes of plates were finished by 1772. The first edition had a pressrun of 4,225 copies, well above the average pressrun for French books at the t
+
+Evidence strings:
+G.38070
+Papeteries
+Goussier
+The work consisted of 28 volumes, with approximately 71,818 articles and 2,784 plates of illustrations

@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:1872_satirical_map_-_L'Europe_en_Ce_Moment_-_Fantaise_Politico-G%C3%A9ographique.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description='''Title''': {{fr|''L'Europe en ce moment – fantaisie politico-géographique'' (1872)}}
+{{en|{{space|2}}''Europe at the Moment – A Politico-Geographical Fantasy''}}
+<div style="margin-left:6em">
+{{fr|{{flagicon|France}} La carte satirique offre une vision critique de la situation politique en Europe à l'époque. En utilisant des représentations exagérées et des caricatures, la carte se moque des tensions politiques et des rivalités entre les nations européennes post-[[:fr:Guerre franco-allemande de 1870|guerre franco-prussienne]]. Chaque pays est dessiné sous forme de figures anthropomorphiques ou d'animaux symbolisant leurs caractéristiques nationales, leurs ambitions ou leurs faiblesses. Cette carte joue sur les stéréotypes et les préjugés pour refléter les alliances, les conflits, et l'instabilité de l'Europe, tout en soulignant l'absurdité des querelles géopolitiques de l'époque.}}
+
+{{en|{{space|3}}{{flagicon|UK}}The satirical map offers a critical view of the political situation in Europe at the time. Using exaggerated depictions and caricatures, the map pokes fun at the political tensions and rivalries between European nations after the [[:en:Franco-Prussian War|Franco-Prussian War]]. Each country is drawn as anthropomorphic figures or animals symbolizing their national characteristics, ambitions, or weaknesses. The map plays on stereotypes and prejudices to reflect Europe's alliances, conflicts, and instability, while highlighting the absurdity of the geopolitical quarrels of the time.}}</div>
+----
+'''Transcription:'''<br>
+<div style="margin-left:6em">
+{{fr|'''L'Europe''' — Cinquième partie du monde à laquelle les équilibristes font toujours perdre son équilibre. Très-menace en ce moment cet équilibre ! Comme toujours.}}
+
+{{en|{{space|2}}'''Europe''' — The fifth part of the world, whose balance is constantly upset by tightrope walkers. This balance is very threatened at the moment! As always.
+
+:::(''This passage satirically critiques the fragile state of political equilibrium in Europe, suggesting that those in charge of maintaining stability (the "tightrope walkers") are continuously destabilizing it. The remark, "the balance is always threatened", reflects the recurring state of tension and instability in European politics during that era.'')}}
+----
+{{fr|'''La Grèce''' — Pays de Périclès, de Socrate, de Platon, de Xénophon, de Sophocle et de Thémistocle {{nowrap| ... }} Ils ont un roi venu du Danemark à cause de la conformité du langage et des mœurs ! C'est le troisième successeur de Codrus ; second nœud de la question d'Orient ! Ils recommencent leur histoire par Hercule et Thésée, qui purgèrent le pays de brigands. Dieu veuille qu'ils reviennent à Périclès {{nowrap| ... }} nous en avons grand besoin.}}
+
+{{en|{{space|2}}'''Greece''' — The country of [[:en:Pericles|Pericles]], [[:en:Socrates|Socrates]], [[:en:Plato|Plato]], [[:en:Xenophon|Xenophon]], [[:en:Sophocles|Sophocles]], and [[:en:Themistocles|Themistocles]] {{nowrap| ... }} They have a king from Denmark, due to the similarity in language and customs! He is the third successor of [[:en:Codrus|Codrus]]; the second knot in the Eastern Question! They are restarting their history with [[:en:Hercules|Hercules]] and [[:en:Theseus|Theseus]], who rid the land of bandits. God willing, they will return to Pericles {{nowrap| ... }} we are in great need of him.
+
+:::(''This passage mixes satire and historical reference, highlighting Greece’s ancient cultural and philosophical legacy while satirizing the contemporary monarchy ([[:en:George I of Greece|King George I]], originally from Denmark). It reflects on the Eastern Question, which involved the decline of the Ottoman Empire and the strategic interests of European powers in the region. The wish to "return to Pericles" invokes a desire for a return to the golden age of leadership and democracy.'')}}
+----
+{{fr|'''Le Danemark''' — Mur mitoyen avec la Prusse qui l'accuse d'empiétement {{nowrap| ... }} et de troubler son eau.}}
+
+{{en|{{space|2}}'''Denmark''' — A shared wall with Prussia, which accuses it of encroachment {{nowrap| ... }} and of muddying its waters.
+
+:::(''This passage seems to satirically reference the tensions between Denmark and Prussia, possibly alluding to territorial disputes such as the Schleswig wars, where Prussia accused Denmark of overstepping its boundaries.'')
+----
+{{fr|'''La Prusse''' {{nowrap| ... }} — C'est l'Allemagne maintenant — L'Allemagne – C'est la Prusse {{nowrap| ... }} un peu la Bavière… tant soit peu le Wurtemberg {{nowrap| ... }} la Saxe à demi {{nowrap| ... }} Bade et les provinces rhénanes tout à fait {{nowrap| ... }} et ce qui viendra… L'Allemagne c'est toute la terre, elle met 365 jours à faire sa révolution autour du soleil qui est allemand, elle a une lune qui est allemande ; M. Bismark lui en promet une autre. On y mange du civet de lièvre à la compote de fraises, ses vinaigres sont très estimés et remplacent avantageusement le vin.}} }}
+
+{{en|{{space|2}}'''Prussia''' {{nowrap| ... }} — It is now Germany — Germany is [[:en:Prussia|Prussia]] {{nowrap| ... }} a little bit of [[:en:Bavaria|Bavaria]] {{nowrap| ... }} somewhat [[:en:Württemberg|Württemberg]] {{nowrap| ... }} half of [[:en:Saxony|Saxony]] {{nowrap| ... }} [[:en:Baden|Baden]] and the [[:en:Rhineland|Rhineland]] provinces entirely {{nowrap| ... }} and whatever else may come. Germany is the whole world; it takes 365 days to make its revolution around the sun, which is German, and it has a moon that is German; [[:en:Otto von Bismarck|Bismark]] (1815–1898) promises it another. They eat hare stew with strawberry compote there, and their vinegars are highly esteemed, making an excellent substitute for wine.
+
+:::(''This passage satirizes the dominance of Prussia within the newly unified Germany, underlining how the identity of "Germany" was largely subsumed by Prussian influence. It satirically exaggerates Germany's growing power under Bism
+
+Evidence strings:
+L'Europe en ce moment
+Louis Ernest Lesage
+Yves & Barret
+onion-domed

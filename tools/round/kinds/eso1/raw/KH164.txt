@@ -1,0 +1,23 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The cosmic rose
+
+Engraving pictured in the book Amphitheatrum sapientiae aeternae written by Heinrich Khunrath.
+The triangle near the top contains a tetractys of the Tetragrammaton (Hebrew name of God). The five large Hebrew letters near the red jagged outline form the "Pentagrammaton".}}
+|date=2013-02-14 17:57:54
+|source=commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_The_cosmic_rose.jpg
+|author=Hans Vredman de Vries?
+|permission=
+|other_versions=
+|other_fields=
+}}
+{{Retouched picture|1=background made transparent|editor=|orig= Amphitheatrum_sapientiae_aeternae_-_The_cosmic_rose.jpg|origoff=}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Amphitheatrum sapientiae aeternae]]
+[[Category:Pentagrammaton]]
+[[Category:Template:artwork possible]]
+[[Category:Book illustrations]]
+[[Category:Round pictures]]

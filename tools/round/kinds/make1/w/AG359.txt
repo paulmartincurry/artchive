@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-246.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+a describes precautions for ensuring the amount of lead is correct and also describes the amalgamation of gold with mercury. Assay techniques for base metals such as tin are described as well as techniques for alloys such as silver tin. The use of a touchstone to assay gold and silver is discussed. Finally detailed arithmetical examples show the calculations needed to give the yield from the assay. ===Book VIII: Roasting, crushing and washing ore=== In this book Agricola provides a detailed account of beneficiation of different ores. He describes the processes involved in ore sorting, roasting and crushing. The use of water for washing ores is discussed in great detail, e.g. the use of launde
+
+Evidence strings:
+De re metallica
+1556
+Finally detailed arithmetical examples show the calculations needed to give the yield from the assay.

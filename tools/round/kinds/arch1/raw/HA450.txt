@@ -1,0 +1,33 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Wenzel Hablik}}
+ |author             =
+ |title              =
+ |wikidata           = 
+ |description        = "Da wohnen Menschen auf kristall´nen Bäumen", Radierung auf Bütten, Abdruck von 1979, Pattenrandmaße: 19 cm x 25 cm
+ |date               = {{other date|by|1941}}
+ |medium             = 
+ |dimensions         =
+ |institution        =
+ |department         =
+ |place of discovery =
+ |place of creation  =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |accession number   =
+ |source             = [http://www.auktionshaus-aldag.de/ Auktionshaus Aldag]
+ |permission         = 
+ |other_versions     = <gallery>File:Wenzel Hablik Da wohnen Menschen auf kristallnen Bäumen.jpg</gallery>
+ |other_fields       =  
+}}
+== {{int:license-header}} ==
+{{PD-art|PD-old-70}}
+
+[[Category:Images from Auktionshaus Aldag]]
+[[Category:Wenzel Hablik]]
+[[Category:Etchings]]
+[[Category:Architecture in art]]

@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = La composition, extraite de l’encyclopédie Diderot et D’Alembert.
+
+Gravure de Goussier Del et Bénard Fecit
+
+La vignette représente l’intérieur d’une chambre dans laquelle sont les casses, et plusieurs compositeurs occupés à composer. Cette chambre communique à une seconde pièce dans laquelle sont les presses ; elle sera représentée dans une des planches suivantes. On voit dans le fond du tableau la porte qui communique à cet atelier et différentes tablettes sur lesquelles sont placés les casseaux des différents caractères dont une imprimerie doit être assortie. Au-dessous de ces tablettes sont des armoires qui contiennent des paquets de lettres, vignettes et les différentes garnitures et ustensiles dont l’imprimerie doit être fournie. On voit aussi près le plancher les différentes cordes sur lesquelles on étend le papier imprimé pour le faire sécher.
+
+Fig 1. Compositeur qui place dans le composteur qu’il tient de la main gauche, une lettre qu’il a levée de la main droite ; il paraît fixer la vue sur la copie qui est tenue sur le visorion par le mordant qui l’embrasse
+
+Fig 2. Autre compositeur qui transporte la ligne justifiée de son composteur dans la galée, qui est placée sur les petites capitales de la casse.
+
+Fig 3. Autre ouvrier, qui après avoir imposé deux pages in-folio dans le chassis, les taque avec le taquoir qu’il tient de la main gauche, pour abaisser toutes les lettres également. Il frappe sur le taquoir, qui est un carré de bois, avec l’extrêmité du manche du marteau qu’il tient de la main droite. Le marbre ou pierre très unie sur laquelle il impose, est porté par une espèce de table (pié du marbre) dans laquelle sont pratiqués différents tiroirs qui contiennent les choses qui sont à son usage. Près d’un des angles de cette espèce d’armoire on voit un chassis in-folio et de l’autre côté un chassis sans traverse (barre), que l’on nomme Ramette, dans lequel on impose les affiches et autres ouvrages qui ne sont point divisés en pages.
+| Source      = [https://www.flickr.com/photos/zigazou76/14097757394/ La composition]
+| Date        = 2014-05-03 18:46
+| Author      = [https://www.flickr.com/people/38712296@N07 Frédéric BISSON] from Rouen, France
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=zigazou76|sourceurl=https://flickr.com/photos/38712296@N07/14097757394|archive=|reviewdate=2023-12-16 22:10:10|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers]]
+[[Category:Typographers]]

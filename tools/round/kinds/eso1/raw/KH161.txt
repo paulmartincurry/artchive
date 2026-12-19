@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|1=Smaragdtafel in [[Heinrich Khunrath]]s Buch ''[[Amphitheatrum sapientiae aeternae]]''.}}
+|Source={{en|Own book scan of Alexander Roob: ''Alchemie & Mystik'', Taschen, 2007, Köln u.a.: TASCHEN, {{ISBN|978-3-8228-5035-0}}, p. 9}} 
+|Date=1606 or earlier
+|Author=scanned by [[User:Mattes]]
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-art|PD-old-100}}
+
+[[Category:Tabula Smaragdina]]
+[[Category:Amphitheatrum sapientiae aeternae]]
+[[Category:Scans by Mattes]]
+[[Category:Scanned with HP PhotoSmart C5280]]
+[[Category:Location not applicable]]
+[[Category:Work by Mattes 2008]]
+[[Category:File uploads by User:Mattes (flat)]]
+[[Category:Mercurius in Pimandro]]

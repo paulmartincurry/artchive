@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-277.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ different techniques for different metals and different regions are described. thumb|left|Smelting ore, a woodcut from the book ===Book IX: Methods of smelting ores=== This book describes smelting, which Agricola describes as perfecting the metal by fire. The design of furnaces is first explained. These are very similar for smelting different metals, constructed of brick or soft stone with a brick front and mechanically driven bellows at the rear. At the front is a pit called the fore-hearth to receive the metal. The furnace is charged with beneficiated ore and crushed charcoal and lit. In some gold and silver smelting a lot of slag is produced because of the relative poverty of the ore and the tap hole has to be opened at various times to r
+
+Evidence strings:
+De re metallica
+1556
+These are very similar for smelting different metals, constructed of brick or soft stone with a brick front and mechanically driven bellows at the rear.

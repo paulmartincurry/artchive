@@ -1,0 +1,29 @@
+{{short description|Italian engineer}}
+[[File:Portret van Agostino Ramelli, RP-P-1944-1453 (cropped) (cropped).jpg|thumb|Agostino Ramelli]]
+[[File:Le diverse et artificiose machine del capitano Agostino Ramelli - DPLA - f72dca1da89b6190a6eb63e11b9ab8ae (page 602) (cropped).jpg|thumb|Description of a [[windlass]] well by Agostino Ramelli, 1588]]
+[[File:Le diverse et artificiose machine del capitano Agostino Ramelli - DPLA - f72dca1da89b6190a6eb63e11b9ab8ae (page 562) (cropped).jpg|thumb|Description of a [[fountain]] by Agostino Ramelli, 1588]]
+'''Agostino Ramelli''' (1531–ca. 1610) was an Italian [[engineer]] best known for writing and illustrating the book of engineering designs ''Le diverse et artificiose machine del Capitano Agostino Ramelli'', which contains, among others, his design for the [[bookwheel]].
+
+== Biography ==
+Ramelli was born in [[Ponte Tresa]] or Mesanzena, today in [[Switzerland]]. During the [[Siege of La Rochelle]] (1572–1573), he successfully engineered a mine under a bastion and breached the fortification,<ref>"One Good Turn: A Natural History of the Screwdriver and Screw" Witold Rybczynski p.47</ref> making him popular with his commander, Henri d'Anjou, who later became King [[Henri III of France]].
+In 1588, Ramelli published ''Le diverse et artificiose machine del Capitano Agostino Ramelli'', or ''The various and ingenious machines of Captain Agostino Ramelli''. Belonging to the popular [[Renaissance]] genre [[theatre of machines]],<ref>{{cite web |last=Brashear |first=Ronald |title=Jacques Besson and his Theater of Instruments and Machines |url=https://www.sil.si.edu/DigitalCollections/hst/besson/besson-introduction.htm |website=Smithsonian Institution Libraries |date=September 1999 |access-date=23 November 2026}}</ref> the book contains 195 designs, over 100 of which are water-raising machines, such as [[water pumps]] or [[water well|wells]].<ref name="smithsonian">Brashear, Ronald. [http://www.sil.si.edu/ondisplay/ramelli/intro.htm Ramelli's Machines]. Smithsonian Libraries.</ref> Other designs include [[bridges]], [[mill (grinding)|mills]], and a possible forerunner to the [[Wankel engine]]. Some of his pump mechanisms feature early rotary and multi-piston concepts that conceptually resemble modern axial piston pumps (for example, those used today in car air conditioning compressors).<ref>https://www.youtube.com/watch?v=KnpSHo6iip4</ref> The bookwheel is one of the most famous designs from this book. ''Le diverse et artificiose machine'' is still printed and sold.
+
+== References ==
+{{reflist}}
+== External links ==
+
+{{Commonscatinline}}
+*Complete high-resolution scan of a 1588 printing of ''[https://digital.sciencehistory.org/works/4b29b614k Le diverse et artificiose machine del Capitano Agostino Ramelli]'' (all pages freely available for download in variety of formats from [[Science History Institute]] Digital Collections at [https://digital.sciencehistory.org/works/4b29b614k digital.sciencehistory.org]).
+*[http://hdl.loc.gov/loc.rbc/rosenwald.1313.1 ''Diverse et artificiose machine''] From the [https://www.loc.gov/rr/rarebook/ Rare Book and Special Collections Division] at the [[Library of Congress]]
+*[http://hdl.loc.gov/loc.rbc/rosenwald.1313.1 Schatzkammer mechanischer Künste, des Capitains Herrn Augustini de Ramellis.] Leipzig Durch Henning Grossen den Jüngern, 1620. From the [https://www.loc.gov/rr/rarebook/ Rare Book and Special Collections Division] at the [[Library of Congress]]
+Agostino Ramelli (1588) [https://web.archive.org/web/20150530072928/http://lhldigital.lindahall.org/cdm/ref/collection/eng_tech/id/1963 ''Le diverse et artificiose machine del Capitano Agostino Ramelli''] - digital facsimile from the [[Linda Hall Library]]
+[https://www.youtube.com/watch?v=KnpSHo6iip4 "How an ingenious 400 year old drawing predicted the future"] – Video explanation of one of Ramelli's water-pumping machines (Plate 57) and its conceptual similarity to modern axial piston pumps used in car air conditioning
+{{Authority control}}
+{{DEFAULTSORT:Ramelli, Agostino}}
+[[Category:1531 births]]
+[[Category:1610 deaths]]
+{{Italy-engineer-stub}}
+[[Category:Italian engineers]]
+[[Category:Italian military engineers]]
+[[Category:People from Lugano District]]
+[[Category:People of the French Wars of Religion]]

@@ -1,0 +1,49 @@
+Record (https://commons.wikimedia.org/wiki/File:Basilique_-_dessin_-_Boull%C3%A9e_-_btv1b7701002q_(2_of_9).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Boullée, Etienne-Louis (1728-1799). Dessinateur
+ |title              = Basilique : dessin / Boullée
+ |description        = 
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1782}}
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb402926940<br />
+Ensemble dépouillé (numérisation 2017)Basilique, .}}
+ |source             = {{fr|1=Bibliothèque nationale de France}}
+{{ARK-BNF|ark:/12148/btv1b7701002q}} (2/9)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1799}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Basilique - dessin - Boullée - btv1b7701002q]]
+
+From https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e (fetched 19 Dec 2026):
+ most influential figures of French neoclassical architecture. == Design philosophy == Boullée made his biggest impact as a teacher and theorist at the École Nationale des Ponts et Chaussées between 1778 and 1788, when he developed a distinctive abstract geometric style inspired by Classical forms. His work was characterised by the removal of all unnecessary ornamentation, the inflation of geometric forms to a huge scale, and the repetition of elements such as columns in huge ranges. For Boullée, regularity, symmetry and variety were the golden rules of architecture. == Projects == === Cenotaph for Sir Isaac Newton === thumb|Boullée, Cénotaphe à Newton (1784)|alt= Boullée promoted the idea of making architecture expressive of its purpose, a doctrine that his detractors termed a
+
+From https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e (fetched 19 Dec 2026):
+mainstream French Classical architecture in the 17th and 18th century and the Neoclassicism that evolved after the mid century. His early designs included a lighthouse with a cryptic "saturation chamber" (possibly a ventilation room). He was elected to the Académie Royale d'Architecture in 1762 and became chief architect to Frederick II of Prussia, a largely honorary title. He designed a number of private houses from 1762 to 1778, though most of these no longer exist; notable survivors into the modern era include the Hôtel de Brunoy (demolished in 1930) and the Hôtel Alexandre, both in Paris. His work for François Racine de Monville has apparently also vanished but h
+
+Evidence strings:
+Basilique
+His work was characterised by the removal of all unnecessary ornamentation, the inflation of geometric forms to a huge scale, and the repetition of elements such as columns in huge ranges.
+became chief architect to Frederick II of Prussia, a largely honorary title
