@@ -2452,6 +2452,16 @@
     #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--text); font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
     #pvBoot.gone { opacity: 0; }
     @keyframes pvBootIn { from { opacity: 0; } to { opacity: .85; } }
+    /* Touch screens (polish pass, 19 Dec 2026): no gray tap flash; a quiet dim while a finger is down instead. Hover-only
+       effects (the title over a picture, the slight zoom, the lifted card) stay off, because a tap left them stuck on. */
+    html { -webkit-tap-highlight-color: transparent; }
+    @media (hover: none) {
+      button:active, a:active, [role="button"]:active, .art-piece:active .art-frame, .art-piece:active .pocket-poet-cover { opacity: .62; transition: opacity 0s; }
+      .art-piece:hover .art-frame img, .art-piece:hover .art-frame img.img-loaded { transform: none; }
+      .art-piece:hover .pocket-poet-cover { transform: none; border-color: var(--border); }
+      .gallery-grid.pure-wall .art-piece:has(> .art-frame):hover .art-caption { opacity: 0; }
+      .art-piece .art-frame, .art-piece .pocket-poet-cover { transition: opacity .28s ease; }
+    }
     .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)):not(.pv-icrow) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
     .pv-like { margin: 22px 0 6px; }
     .pv-near { margin-top: 22px; }
@@ -4883,8 +4893,17 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const level = () => { const j = bestPair(); return Math.abs(H[j] - H[j + 1]) <= colW * 0.3; };
       let wait = [];   // [card index, places waited]
       const tryWaiting = (force) => { wait = wait.filter(([k, n]) => { if (force || n >= 3 || level()) { placeTwo(k); return false; } return true; }); };
+      // A card already on the wall keeps its column (19 Dec 2026): a font arriving or a picture failing moves cards up or down
+      // in their own column instead of dealing them into new ones, which read as tiles jumping across the screen.
+      const kept = k => { const m = cards[k].dataset.mc; if (!m) return -1; const [n, c] = m.split(':').map(Number); return n === cols && c >= 0 && c + spans[k] <= cols ? c : -1; };
       for (let k = 0; k < cards.length; k++) {
         if (!hs[k]) { pos[k] = [0, 0]; continue; }   // a hidden card (its picture failed) takes no room
+        const c0 = cards[k].classList.contains('pv-wordsline') ? -1 : kept(k);
+        if (c0 >= 0) {
+          if (spans[k] === 2) { const t = Math.max(H[c0], H[c0 + 1]); pos[k] = [c0, t]; H[c0] = H[c0 + 1] = t + hs[k] + rowGap; }
+          else { pos[k] = [c0, H[c0]]; H[c0] += hs[k] + rowGap; }
+          continue;
+        }
         if (cards[k].classList.contains('pv-wordsline')) {   // the words-only line runs the full width under everything above it
           tryWaiting(true); const t = Math.max(...H); pos[k] = [0, t]; H.fill(t + hs[k] + rowGap); continue;
         }
@@ -4893,7 +4912,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         wait.forEach(x => x[1]++); tryWaiting(false);
       }
       tryWaiting(true);
-      cards.forEach((el, k) => { const [c, t] = pos[k]; el.style.left = (c * (colW + colGap)) + 'px'; el.style.top = t + 'px'; });
+      cards.forEach((el, k) => { const [c, t] = pos[k]; el.style.left = (c * (colW + colGap)) + 'px'; el.style.top = t + 'px'; if (hs[k]) el.dataset.mc = cols + ':' + c; });
       galleryGrid.style.height = Math.max(0, Math.max(...H) - rowGap) + 'px';
     }
     window.pvMasonLayout = masonLayout;
