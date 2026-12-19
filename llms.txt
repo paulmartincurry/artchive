@@ -2,9 +2,264 @@
 
 > An archive of public domain art, works, and words, actively sourced from international museums and institutions.
 
+Iconic art and short, powerful writing for creative people.
+
+- 23,234 artworks held by 740 museums, libraries, archives and collections, from 208 countries and territories, and 5,060 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 18,965 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://www.paulmartincurry.com/artchive/?q=<words> opens the collection with that search.
-- Every work has its own page (title, maker, date, medium, holder, and for most a note written from a cited source): https://www.paulmartincurry.com/artchive/w/<name>.html, all listed in https://www.paulmartincurry.com/artchive/sitemap.xml
+- Every work has its own page: https://www.paulmartincurry.com/artchive/w/<name>.html, all listed in https://www.paulmartincurry.com/artchive/sitemap.xml
 - What you may do with the pictures and the words: https://www.paulmartincurry.com/artchive/rights.html
+
+## Popular searches
+
+Each opens the collection searched for those words.
+
+### For designers
+
+- [album cover idea](https://www.paulmartincurry.com/artchive/?q=album%20cover%20idea)
+- [tattoo flash](https://www.paulmartincurry.com/artchive/?q=tattoo%20flash)
+- [jazz poster](https://www.paulmartincurry.com/artchive/?q=jazz%20poster)
+- [wine label](https://www.paulmartincurry.com/artchive/?q=wine%20label)
+- [tarot](https://www.paulmartincurry.com/artchive/?q=tarot)
+- [Rider-Waite-Smith Tarot](https://www.paulmartincurry.com/artchive/?q=Rider-Waite-Smith%20Tarot)
+- [band merch](https://www.paulmartincurry.com/artchive/?q=band%20merch)
+- [font inspiration](https://www.paulmartincurry.com/artchive/?q=font%20inspiration)
+- [typography](https://www.paulmartincurry.com/artchive/?q=typography)
+- [patterns](https://www.paulmartincurry.com/artchive/?q=patterns)
+- [bookplates](https://www.paulmartincurry.com/artchive/?q=bookplates)
+- [maps](https://www.paulmartincurry.com/artchive/?q=maps)
+- [botanical illustration](https://www.paulmartincurry.com/artchive/?q=botanical%20illustration)
+- [scientific plates](https://www.paulmartincurry.com/artchive/?q=scientific%20plates)
+- [Art Nouveau](https://www.paulmartincurry.com/artchive/?q=Art%20Nouveau)
+- [WPA Federal Art Project](https://www.paulmartincurry.com/artchive/?q=WPA%20Federal%20Art%20Project)
+- [propaganda posters](https://www.paulmartincurry.com/artchive/?q=propaganda%20posters)
+- [film stills](https://www.paulmartincurry.com/artchive/?q=film%20stills)
+
+### For painters, illustrators and photographers
+
+- [skull](https://www.paulmartincurry.com/artchive/?q=skull)
+- [memento mori](https://www.paulmartincurry.com/artchive/?q=memento%20mori)
+- [chiaroscuro](https://www.paulmartincurry.com/artchive/?q=chiaroscuro)
+- [self-portrait](https://www.paulmartincurry.com/artchive/?q=self-portrait)
+- [nudes](https://www.paulmartincurry.com/artchive/?q=nudes)
+- [hands](https://www.paulmartincurry.com/artchive/?q=hands)
+- [anatomy](https://www.paulmartincurry.com/artchive/?q=anatomy)
+- [horses](https://www.paulmartincurry.com/artchive/?q=horses)
+- [cats](https://www.paulmartincurry.com/artchive/?q=cats)
+- [birds](https://www.paulmartincurry.com/artchive/?q=birds)
+- [insects](https://www.paulmartincurry.com/artchive/?q=insects)
+- [snakes](https://www.paulmartincurry.com/artchive/?q=snakes)
+- [dragons](https://www.paulmartincurry.com/artchive/?q=dragons)
+- [storms](https://www.paulmartincurry.com/artchive/?q=storms)
+- [fog](https://www.paulmartincurry.com/artchive/?q=fog)
+- [the sea](https://www.paulmartincurry.com/artchive/?q=the%20sea)
+- [the moon](https://www.paulmartincurry.com/artchive/?q=the%20moon)
+- [stars and space](https://www.paulmartincurry.com/artchive/?q=stars%20and%20space)
+- [night](https://www.paulmartincurry.com/artchive/?q=night)
+- [mountains](https://www.paulmartincurry.com/artchive/?q=mountains)
+- [flowers](https://www.paulmartincurry.com/artchive/?q=flowers)
+- [butterflies](https://www.paulmartincurry.com/artchive/?q=butterflies)
+- [lovers](https://www.paulmartincurry.com/artchive/?q=lovers)
+
+### Dark and strange
+
+- [witches](https://www.paulmartincurry.com/artchive/?q=witches)
+- [ghosts](https://www.paulmartincurry.com/artchive/?q=ghosts)
+- [monsters](https://www.paulmartincurry.com/artchive/?q=monsters)
+- [the devil](https://www.paulmartincurry.com/artchive/?q=the%20devil)
+- [spooky](https://www.paulmartincurry.com/artchive/?q=spooky)
+- [death](https://www.paulmartincurry.com/artchive/?q=death)
+
+### For writers and speakers
+
+- [grief](https://www.paulmartincurry.com/artchive/?q=grief)
+- [love poems](https://www.paulmartincurry.com/artchive/?q=love%20poems)
+- [eulogy](https://www.paulmartincurry.com/artchive/?q=eulogy)
+- [speech about courage](https://www.paulmartincurry.com/artchive/?q=speech%20about%20courage)
+- [words for a protest sign](https://www.paulmartincurry.com/artchive/?q=words%20for%20a%20protest%20sign)
+- [hope](https://www.paulmartincurry.com/artchive/?q=hope)
+- [melancholy](https://www.paulmartincurry.com/artchive/?q=melancholy)
+- [poems about death](https://www.paulmartincurry.com/artchive/?q=poems%20about%20death)
+- [quotes about art](https://www.paulmartincurry.com/artchive/?q=quotes%20about%20art)
+- [protest](https://www.paulmartincurry.com/artchive/?q=protest)
+- [war](https://www.paulmartincurry.com/artchive/?q=war)
+
+### Movements, places and makers people look for
+
+- [Renaissance](https://www.paulmartincurry.com/artchive/?q=Renaissance)
+- [Baroque](https://www.paulmartincurry.com/artchive/?q=Baroque)
+- [Dutch Golden Age](https://www.paulmartincurry.com/artchive/?q=Dutch%20Golden%20Age)
+- [Romanticism](https://www.paulmartincurry.com/artchive/?q=Romanticism)
+- [Pre-Raphaelites](https://www.paulmartincurry.com/artchive/?q=Pre-Raphaelites)
+- [Impressionism](https://www.paulmartincurry.com/artchive/?q=Impressionism)
+- [Symbolism](https://www.paulmartincurry.com/artchive/?q=Symbolism)
+- [ukiyo-e](https://www.paulmartincurry.com/artchive/?q=ukiyo-e)
+- [Japanese woodblock prints](https://www.paulmartincurry.com/artchive/?q=Japanese%20woodblock%20prints)
+- [Ancient Egyptian art](https://www.paulmartincurry.com/artchive/?q=Ancient%20Egyptian%20art)
+- [African art](https://www.paulmartincurry.com/artchive/?q=African%20art)
+- [women artists](https://www.paulmartincurry.com/artchive/?q=women%20artists)
+- [mexican artists](https://www.paulmartincurry.com/artchive/?q=mexican%20artists)
+- [Van Gogh](https://www.paulmartincurry.com/artchive/?q=Van%20Gogh)
+- [Hokusai](https://www.paulmartincurry.com/artchive/?q=Hokusai)
+- [Klimt](https://www.paulmartincurry.com/artchive/?q=Klimt)
+- [Goya](https://www.paulmartincurry.com/artchive/?q=Goya)
+- [Monet](https://www.paulmartincurry.com/artchive/?q=Monet)
+- [Rembrandt](https://www.paulmartincurry.com/artchive/?q=Rembrandt)
+- [Vermeer](https://www.paulmartincurry.com/artchive/?q=Vermeer)
+- [Bosch](https://www.paulmartincurry.com/artchive/?q=Bosch)
+- [Caravaggio](https://www.paulmartincurry.com/artchive/?q=Caravaggio)
+- [Edvard Munch](https://www.paulmartincurry.com/artchive/?q=Edvard%20Munch)
+- [William Blake](https://www.paulmartincurry.com/artchive/?q=William%20Blake)
+- [Mucha](https://www.paulmartincurry.com/artchive/?q=Mucha)
+- [Shakespeare](https://www.paulmartincurry.com/artchive/?q=Shakespeare)
+- [Emily Dickinson](https://www.paulmartincurry.com/artchive/?q=Emily%20Dickinson)
+- [Rumi](https://www.paulmartincurry.com/artchive/?q=Rumi)
+
+## Best-known artworks
+
+- [Saturn Devouring His Son](https://www.paulmartincurry.com/artchive/w/saturn-devouring-his-son.html): Francisco de Goya, 1819–1823, Museo del Prado
+- [Mona Lisa](https://www.paulmartincurry.com/artchive/w/mona-lisa.html): Leonardo da Vinci, ca. 1503–1506, Louvre Museum, Paris
+- [The Third of May 1808](https://www.paulmartincurry.com/artchive/w/the-third-of-may-1808.html): Francisco de Goya, 1814, Museo del Prado
+- [Liberty Leading the People](https://www.paulmartincurry.com/artchive/w/liberty-leading-the-people.html): Eugène Delacroix, 1830, Louvre
+- [The Night Café (Le café de nuit)](https://www.paulmartincurry.com/artchive/w/the-night-cafe.html): Vincent van Gogh, September 1888, Yale University Art Gallery
+- [The Birth of Venus](https://www.paulmartincurry.com/artchive/w/the-birth-of-venus.html): Sandro Botticelli, mid-1480s, Uffizi Gallery, Florence
+- [Impression, Sunrise](https://www.paulmartincurry.com/artchive/w/impression-sunrise.html): Claude Monet, 1872, Musée Marmottan Monet, Paris
+- [The Raft of the Medusa](https://www.paulmartincurry.com/artchive/w/the-raft-of-the-medusa.html): Théodore Géricault, 1818–1819, Louvre
+- [Wheatfield with Crows](https://www.paulmartincurry.com/artchive/w/wheatfield-with-crows.html): Vincent van Gogh, 1890, Van Gogh Museum
+- [Girl with a Pearl Earring](https://www.paulmartincurry.com/artchive/w/girl-with-a-pearl-earring.html): Johannes Vermeer, ca. 1665, Mauritshuis, The Hague
+- [The Kiss (Der Kuss)](https://www.paulmartincurry.com/artchive/w/the-kiss.html): Gustav Klimt, 1907–1908, Belvedere
+- [Primavera](https://www.paulmartincurry.com/artchive/w/primavera.html): Sandro Botticelli, 1480, Uffizi Gallery
+- [The Garden of Earthly Delights](https://www.paulmartincurry.com/artchive/w/the-garden-of-earthly-delights.html): Hieronymus Bosch, ca. 1495–1505, Museo del Prado
+- [Las Meninas](https://www.paulmartincurry.com/artchive/w/las-meninas.html): Diego Velázquez, 1656, Museo del Prado
+- [A Bar at the Folies-Bergère](https://www.paulmartincurry.com/artchive/w/a-bar-at-the-folies-bergere.html): Édouard Manet, 1882, Courtauld Gallery, London
+- [Judith Slaying Holofernes (Uffizi Version)](https://www.paulmartincurry.com/artchive/w/judith-slaying-holofernes.html): Artemisia Gentileschi, ca. 1620, Uffizi, Florence
+- [Nighthawks](https://www.paulmartincurry.com/artchive/w/nighthawks.html): Edward Hopper, 1942, Art Institute of Chicago
+- [Sorrowing Old Man ('At Eternity's Gate')](https://www.paulmartincurry.com/artchive/w/sorrowing-old-man.html): Vincent van Gogh, May 1890, Kröller-Müller Museum, Otterlo
+- [The Rape of Proserpina](https://www.paulmartincurry.com/artchive/w/the-rape-of-proserpina.html): Gian Lorenzo Bernini, 1621–22, Galleria Borghese, Rome
+- [View of Toledo](https://www.paulmartincurry.com/artchive/w/view-of-toledo.html): El Greco, ca. 1599–1600, The Met
+- [The Milkmaid](https://www.paulmartincurry.com/artchive/w/the-milkmaid.html): Johannes Vermeer, 1660, Rijksmuseum
+- [The Ninth Wave](https://www.paulmartincurry.com/artchive/w/the-ninth-wave.html): Ivan Aivazovsky, 1850, Russian Museum
+- [The Slave Ship](https://www.paulmartincurry.com/artchive/w/the-slave-ship.html): J. M. W. Turner, 1840, Museum of Fine Arts Boston
+- [The Great He-Goat (Witches' Sabbath)](https://www.paulmartincurry.com/artchive/w/the-great-he-goat.html): Francisco de Goya, 1820–1823, Museo del Prado
+- [The Nightmare](https://www.paulmartincurry.com/artchive/w/the-nightmare.html): Henry Fuseli (Johann Heinrich Füssli), 1781, Detroit Institute of Arts
+- [The Death of Marat](https://www.paulmartincurry.com/artchive/w/the-death-of-marat.html): Jacques-Louis David, 1793, Royal Museums of Fine Arts of Belgium
+- [The Fighting Temeraire](https://www.paulmartincurry.com/artchive/w/the-fighting-temeraire.html): J. M. W. Turner, 1839, National Gallery
+- [David with the Head of Goliath](https://www.paulmartincurry.com/artchive/w/david-with-the-head-of-goliath.html): Caravaggio, ca. 1605–10, Galleria Borghese, Rome
+- [Ophelia](https://www.paulmartincurry.com/artchive/w/ophelia.html): John Everett Millais, 1851–1852, Tate
+- [Olympia](https://www.paulmartincurry.com/artchive/w/olympia.html): Édouard Manet, 1863, Musée d'Orsay
+- [The Death of Socrates](https://www.paulmartincurry.com/artchive/w/the-death-of-socrates.html): Jacques-Louis David, 1787, The Met
+- [The Arnolfini Portrait](https://www.paulmartincurry.com/artchive/w/the-arnolfini-portrait.html): Jan van Eyck, 1434, National Gallery, London
+- [American Gothic](https://www.paulmartincurry.com/artchive/w/american-gothic.html): Grant Wood, 1930, Art Institute of Chicago
+- [Saint Jerome in His Study](https://www.paulmartincurry.com/artchive/w/saint-jerome-in-his-study.html): Albrecht Dürer, 1514, The Met
+- [The Musicians](https://www.paulmartincurry.com/artchive/w/the-musicians.html): Caravaggio, 1597, The Met
+- [Judith Beheading Holofernes](https://www.paulmartincurry.com/artchive/w/judith-beheading-holofernes-caravaggio.html): Caravaggio, ca. 1599–1602, Galleria Nazionale d'Arte Antica, Palazzo Barberini, Rome
+- [Woman Holding a Balance](https://www.paulmartincurry.com/artchive/w/woman-holding-a-balance.html): Johannes Vermeer, ca. 1664, National Gallery of Art
+- [Pietà](https://www.paulmartincurry.com/artchive/w/pieta.html): Michelangelo, 1499, St. Peter's Basilica
+- [Knight, Death, and the Devil](https://www.paulmartincurry.com/artchive/w/knight-death-and-the-devil.html): Albrecht Dürer, 1513, The Met
+- [Ghent Altarpiece](https://www.paulmartincurry.com/artchive/w/ghent-altarpiece.html): Hubert and Jan van Eyck, 1432, Saint Bavo's Cathedral, Ghent
+- [Luncheon of the Boating Party](https://www.paulmartincurry.com/artchive/w/luncheon-of-the-boating-party.html): Auguste Renoir, 1880, The Phillips Collection
+- [Beata Beatrix](https://www.paulmartincurry.com/artchive/w/beata-beatrix.html): Dante Gabriel Rossetti, 1871–72, Art Institute of Chicago
+- [The Horse Fair](https://www.paulmartincurry.com/artchive/w/the-horse-fair.html): Rosa Bonheur, 1852–55, The Met
+- [Madame X (Virginie Amélie Avegno Gautreau)](https://www.paulmartincurry.com/artchive/w/madame-x.html): John Singer Sargent, 1883–84, The Met
+- [Ia Orana Maria (Hail Mary)](https://www.paulmartincurry.com/artchive/w/ia-orana-maria.html): Paul Gauguin, 1891, The Met
+- [Portrait of Adele Bloch-Bauer I](https://www.paulmartincurry.com/artchive/w/portrait-of-adele-bloch-bauer-i.html): Gustav Klimt, 1907, Neue Galerie, New York
+- [Le Déjeuner sur l'herbe](https://www.paulmartincurry.com/artchive/w/le-dejeuner-sur-l-herbe.html): Édouard Manet, 1862–1863, Musée d'Orsay
+- [Ecstasy of Saint Teresa](https://www.paulmartincurry.com/artchive/w/ecstasy-of-saint-teresa.html): Gian Lorenzo Bernini, 1647–1652, Santa Maria della Vittoria, Rome
+- [Les Demoiselles d'Avignon](https://www.paulmartincurry.com/artchive/w/les-demoiselles-d-avignon.html): Pablo Picasso, 1907, MoMA
+- [Cardinal Fernando Niño de Guevara](https://www.paulmartincurry.com/artchive/w/cardinal-fernando-nino-de-guevara.html): El Greco, ca. 1600, The Met
+- [Woman with a Parasol – Madame Monet and Her Son](https://www.paulmartincurry.com/artchive/w/woman-with-a-parasol-madame-monet-and-her-son.html): Claude Monet, 1875, National Gallery of Art
+- [Pyramid of Skulls](https://www.paulmartincurry.com/artchive/w/pyramid-of-skulls.html): Paul Cézanne, ca. 1898–1901, Private collection
+- [The Seven Deadly Sins and the Four Last Things](https://www.paulmartincurry.com/artchive/w/the-seven-deadly-sins-and-the-four-last-things.html): Hieronymus Bosch, ca. 1500, Museo del Prado
+- [Paris Street; Rainy Day](https://www.paulmartincurry.com/artchive/w/paris-street-rainy-day.html): Gustave Caillebotte, 1877, Art Institute of Chicago
+- [Boyarina Morozova](https://www.paulmartincurry.com/artchive/w/boyarina-morozova.html): Vasily Surikov, 1884–1887, Tretyakov Gallery
+- [Reply of the Zaporozhian Cossacks](https://www.paulmartincurry.com/artchive/w/reply-of-the-zaporozhian-cossacks.html): Ilya Repin, 1880–91, State Russian Museum
+- [Holy Family (Doni Tondo)](https://www.paulmartincurry.com/artchive/w/holy-family.html): Michelangelo, 1506, Uffizi, Florence
+- [The Coronation of Napoleon](https://www.paulmartincurry.com/artchive/w/the-coronation-of-napoleon.html): Jacques-Louis David, 1805–1807, Louvre
+- [Moonlit Night on the Dnieper (Dnipro)](https://www.paulmartincurry.com/artchive/w/moonlit-night-on-the-dnieper.html): Arkhip Kuindzhi, 1880, Russian Museum, St Petersburg
+- [Juan de Pareja](https://www.paulmartincurry.com/artchive/w/juan-de-pareja.html): Diego Velázquez, 1650, The Met
+- [The Assumption of the Virgin](https://www.paulmartincurry.com/artchive/w/the-assumption-of-the-virgin.html): El Greco, 1577–79, Art Institute of Chicago
+- [Lady with an Ermine](https://www.paulmartincurry.com/artchive/w/lady-with-an-ermine.html): Leonardo da Vinci, 1490, Czartoryski Museum
+- [Sistine Madonna](https://www.paulmartincurry.com/artchive/w/sistine-madonna.html): Raphael, 1512, Staatliche Kunstsammlungen Dresden
+- [The Turkish Bath](https://www.paulmartincurry.com/artchive/w/the-turkish-bath.html): Jean-Auguste-Dominique Ingres, 1852–62, Louvre
+- [Water Lilies (Agapanthus)](https://www.paulmartincurry.com/artchive/w/water-lilies.html): Claude Monet, ca. 1915–26, Cleveland Museum of Art
+- [The Repast of the Lion](https://www.paulmartincurry.com/artchive/w/the-repast-of-the-lion.html): Henri Rousseau, ca. 1907, The Met
+- [At the Moulin Rouge](https://www.paulmartincurry.com/artchive/w/at-the-moulin-rouge.html): Henri de Toulouse-Lautrec, 1892–1895, Art Institute of Chicago
+- [The Hay Wain](https://www.paulmartincurry.com/artchive/w/the-hay-wain.html): John Constable, 1821, National Gallery, London
+- [Fountain (photograph by Alfred Stieglitz)](https://www.paulmartincurry.com/artchive/w/fountain.html): Marcel Duchamp, 1917
+- [Two Sisters (On the Terrace)](https://www.paulmartincurry.com/artchive/w/two-sisters.html): Auguste Renoir, 1881, Art Institute of Chicago
+- [The Death of Sardanapalus](https://www.paulmartincurry.com/artchive/w/the-death-of-sardanapalus.html): Eugène Delacroix, 1827, Department of Paintings of the Louvre
+- [Where Do We Come From? What Are We? Where Are We Going?](https://www.paulmartincurry.com/artchive/w/where-do-we-come-from-what-are-we-where-are.html): Paul Gauguin, 1897–1898, Museum of Fine Arts, Boston
+- [Judith Beheading Holofernes (Capodimonte)](https://www.paulmartincurry.com/artchive/w/judith-beheading-holofernes.html): Artemisia Gentileschi, ca. 1612–1613, Museo di Capodimonte, Naples
+- [The Crucifixion](https://www.paulmartincurry.com/artchive/w/the-crucifixion.html): Francisco de Zurbarán, 1627, Art Institute of Chicago
+- [Lucifer](https://www.paulmartincurry.com/artchive/w/lucifer.html): Franz von Stuck, 1890, National Gallery for Foreign Art, Sofia
+- [The Child's Bath](https://www.paulmartincurry.com/artchive/w/the-child-s-bath.html): Mary Cassatt, 1893, Art Institute of Chicago
+- [Lady Lilith](https://www.paulmartincurry.com/artchive/w/lady-lilith.html): Dante Gabriel Rossetti, 1867, The Met
+- [Woman with a Parrot](https://www.paulmartincurry.com/artchive/w/woman-with-a-parrot.html): Gustave Courbet, 1866, The Met
+- [Judith I (Judith and the Head of Holofernes)](https://www.paulmartincurry.com/artchive/w/judith-i.html): Gustav Klimt, 1901, Belvedere
+- [The Annunciation](https://www.paulmartincurry.com/artchive/w/the-annunciation.html): Sandro Botticelli, ca. 1490, The Met
+- [Two Men Contemplating the Moon](https://www.paulmartincurry.com/artchive/w/two-men-contemplating-the-moon.html): Caspar David Friedrich, ca. 1825–30, The Met
+- [Ginevra de' Benci](https://www.paulmartincurry.com/artchive/w/ginevra-de-benci.html): Leonardo da Vinci, 1476, National Gallery of Art
+- [L'Absinthe](https://www.paulmartincurry.com/artchive/w/l-absinthe.html): Edgar Degas, 1876, Musée d'Orsay
+- [Le Désespéré (The Desperate Man)](https://www.paulmartincurry.com/artchive/w/le-desespere.html): Gustave Courbet, 1843–1845
+- [Rokeby Venus](https://www.paulmartincurry.com/artchive/w/rokeby-venus.html): Diego Velázquez, ca. 1647–1651, National Gallery
+- [The Transfiguration](https://www.paulmartincurry.com/artchive/w/the-transfiguration.html): Raphael, 1516–1520, Pinacoteca Vaticana
+- [Vision After the Sermon (Jacob Wrestling with the Angel)](https://www.paulmartincurry.com/artchive/w/vision-after-the-sermon.html): Paul Gauguin, 1888, National Galleries Scotland
+- [The Kiss](https://www.paulmartincurry.com/artchive/w/the-kiss-auguste-rodin.html): Auguste Rodin, modelled 1882; marble ordered 1888, first shown 1898, Musée Rodin, Paris
+- [Anxiety](https://www.paulmartincurry.com/artchive/w/anxiety.html): Edvard Munch, 1896, Art Institute of Chicago
+- [The Massacre at Chios](https://www.paulmartincurry.com/artchive/w/the-massacre-at-chios.html): Eugène Delacroix, 1824, Louvre
+- [Saint Serapion](https://www.paulmartincurry.com/artchive/w/saint-serapion.html): Francisco de Zurbarán, 1628, Wadsworth Atheneum, Hartford
+- [Death and the Maiden](https://www.paulmartincurry.com/artchive/w/death-and-the-maiden-egon-schiele.html): Egon Schiele, 1915, Belvedere
+- [Rondanini Pietà](https://www.paulmartincurry.com/artchive/w/rondanini-pieta.html): Michelangelo, 1552–64, Museo della Pietà Rondanini, Castello Sforzesco, Milan
+- [Susanna and the Elders](https://www.paulmartincurry.com/artchive/w/susanna-and-the-elders.html): Artemisia Gentileschi, 1610, Schloss Weißenstein, Pommersfelden
+- [The Origin of the World (L'Origine du monde)](https://www.paulmartincurry.com/artchive/w/the-origin-of-the-world.html): Gustave Courbet, 1866, Musée d'Orsay
+- [Pollice Verso](https://www.paulmartincurry.com/artchive/w/pollice-verso.html): Jean-Léon Gérôme, 1872, Phoenix Art Museum
+- [Napoleon I on His Imperial Throne](https://www.paulmartincurry.com/artchive/w/napoleon-i-on-his-imperial-throne.html): Jean-Auguste-Dominique Ingres, 1806, Musée de l'Armée, Paris
+- [Madonna of Chancellor Rolin](https://www.paulmartincurry.com/artchive/w/madonna-of-chancellor-rolin.html): Jan van Eyck, ca. 1435, Louvre
+- [Madonna and Child Enthroned with Saints](https://www.paulmartincurry.com/artchive/w/madonna-and-child-enthroned-with-saints.html): Raphael, ca. 1504, The Met
+- [The Rocky Mountains, Lander's Peak](https://www.paulmartincurry.com/artchive/w/the-rocky-mountains-lander-s-peak.html): Albert Bierstadt, 1863, The Met
+
+## Best-known writing
+
+- [The Tempest — Ariel's Song (Act I, Scene II)](https://www.paulmartincurry.com/artchive/w/the-tempest-ariel-s-song.html): William Shakespeare, 1611
+- [Hamlet — Alas, Poor Yorick (Act V, Scene I)](https://www.paulmartincurry.com/artchive/w/hamlet-alas-poor-yorick.html): William Shakespeare, 1601
+- [Macbeth — Tomorrow, and Tomorrow, and Tomorrow (Act V, Scene V)](https://www.paulmartincurry.com/artchive/w/macbeth-tomorrow-and-tomorrow-and-tomorrow.html): William Shakespeare, 1606
+- [Ruth 1:16–17](https://www.paulmartincurry.com/artchive/w/ruth-1-1617.html): Book of Ruth (Hebrew Bible / KJV), ca. 550–330 BCE; KJV 1611
+- [Job 38:31–35](https://www.paulmartincurry.com/artchive/w/job-38-3135.html): Book of Job (King James Version), ca. 6th-4th century BCE; KJV 1611
+- [Psalm 90:1–12](https://www.paulmartincurry.com/artchive/w/psalm-90-112.html): Book of Psalms (Hebrew Bible / KJV), Date uncertain (trans. 1611)
+- [Jabberwocky](https://www.paulmartincurry.com/artchive/w/jabberwocky.html): Lewis Carroll, 1871
+- [Paradise Lost — What Though the Field Be Lost (Book I)](https://www.paulmartincurry.com/artchive/w/paradise-lost-what-though-the-field-be-lost.html): John Milton, 1667
+- [When I Consider How My Light Is Spent (On His Blindness)](https://www.paulmartincurry.com/artchive/w/when-i-consider-how-my-light-is-spent.html): John Milton, 1673
+- [Samson Agonistes — O dark, dark, dark](https://www.paulmartincurry.com/artchive/w/samson-agonistes-o-dark-dark-dark.html): John Milton, 1671
+- [Isaiah 2:2–4](https://www.paulmartincurry.com/artchive/w/isaiah-2-24.html): Book of Isaiah (Hebrew Bible / KJV), ca. 740 BCE (trans. 1611)
+- [Childe Harold's Pilgrimage — Roll On, Thou Deep and Dark Blue Ocean (Canto IV)](https://www.paulmartincurry.com/artchive/w/childe-harold-s-pilgrimage-roll-on-thou-deep-and-dark.html): Lord Byron, 1818
+- [Letter to Lord Chesterfield (7 February 1755)](https://www.paulmartincurry.com/artchive/w/letter-to-lord-chesterfield.html): Samuel Johnson, February 7, 1755
+- [Psalm 23](https://www.paulmartincurry.com/artchive/w/psalm-23.html): Book of Psalms (Hebrew Bible / KJV), Date uncertain (trans. 1611)
+- [Matthew 6:9–13 (The Lord's Prayer)](https://www.paulmartincurry.com/artchive/w/matthew-6-913.html): Gospel of Matthew (New Testament / KJV), Date uncertain (trans. 1611)
+- [John 3:16](https://www.paulmartincurry.com/artchive/w/john-3-16.html): Gospel of John (New Testament / KJV), Date uncertain (trans. 1611)
+- [The Charge of the Light Brigade](https://www.paulmartincurry.com/artchive/w/the-charge-of-the-light-brigade.html): Alfred, Lord Tennyson, 1854
+- [The World Is Too Much with Us](https://www.paulmartincurry.com/artchive/w/the-world-is-too-much-with-us.html): William Wordsworth, 1807
+- [In Memoriam A.H.H. (section XXVII)](https://www.paulmartincurry.com/artchive/w/in-memoriam-a-h-h.html): Alfred, Lord Tennyson, 1850
+- [Auld Lang Syne](https://www.paulmartincurry.com/artchive/w/auld-lang-syne.html): Robert Burns, 1788
+- [Song: To Celia](https://www.paulmartincurry.com/artchive/w/song-to-celia.html): Ben Jonson, 1616
+- [Ae Fond Kiss](https://www.paulmartincurry.com/artchive/w/ae-fond-kiss.html): Robert Burns, 1791
+- [Tears, Idle Tears](https://www.paulmartincurry.com/artchive/w/tears-idle-tears.html): Alfred, Lord Tennyson, 1847
+- [Kubla Khan](https://www.paulmartincurry.com/artchive/w/kubla-khan.html): Samuel Taylor Coleridge, 1797 (pub. 1816)
+- [Speech on the Excise Bill](https://www.paulmartincurry.com/artchive/w/speech-on-the-excise-bill.html): William Pitt the Elder (1st Earl of Chatham), March 1763
+- [Dover Beach](https://www.paulmartincurry.com/artchive/w/dover-beach.html): Matthew Arnold, 1867
+- [Circles (closing paragraph)](https://www.paulmartincurry.com/artchive/w/circles.html): Ralph Waldo Emerson, 1841
+- [Loveliest of Trees](https://www.paulmartincurry.com/artchive/w/loveliest-of-trees.html): A. E. Housman, 1896
+- [To a Skylark (closing stanzas)](https://www.paulmartincurry.com/artchive/w/to-a-skylark.html): Percy Bysshe Shelley, 1820
+- [A Defence of Poetry (closing)](https://www.paulmartincurry.com/artchive/w/a-defence-of-poetry.html): Percy Bysshe Shelley, 1821
+- [The Declaration of Independence (opening)](https://www.paulmartincurry.com/artchive/w/the-declaration-of-independence.html): Thomas Jefferson, 1776
+- [The Passionate Shepherd to His Love](https://www.paulmartincurry.com/artchive/w/the-passionate-shepherd-to-his-love.html): Christopher Marlowe, 1599
+- [Music, when soft voices die](https://www.paulmartincurry.com/artchive/w/music-when-soft-voices-die.html): Percy Bysshe Shelley, 1821 (published 1824)
+- [Rubáiyát (Ah Love! could thou and I)](https://www.paulmartincurry.com/artchive/w/rubaiyat.html): Omar Khayyam (Trans. Edward FitzGerald), 11th–12th Century CE (1859 First Edition)
+- [Rubáiyát — The Moving Finger](https://www.paulmartincurry.com/artchive/w/rubaiyat-the-moving-finger.html): Omar Khayyam (trans. Edward FitzGerald), ca. 1100 CE (trans. 1859)
+- [A Dream Within a Dream](https://www.paulmartincurry.com/artchive/w/a-dream-within-a-dream.html): Edgar Allan Poe, 1849
+- [Second Inaugural Address](https://www.paulmartincurry.com/artchive/w/second-inaugural-address.html): Abraham Lincoln, March 4, 1865
+- [Second Inaugural Address — With malice toward none (closing)](https://www.paulmartincurry.com/artchive/w/second-inaugural-address-with-malice-toward-none.html): Abraham Lincoln, 1865
+- [Letter to Mrs. Bixby](https://www.paulmartincurry.com/artchive/w/letter-to-mrs-bixby.html): Abraham Lincoln, November 21, 1864
+- [Elegy Written in a Country Church-Yard](https://www.paulmartincurry.com/artchive/w/elegy-written-in-a-country-church-yard.html): Thomas Gray, 1751
 
 ## Movements and styles
 
