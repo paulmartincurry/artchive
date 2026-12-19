@@ -216,7 +216,7 @@ html.locked #gate{display:flex}
     <div class="stat" id="cVisitors"><span class="cap">Visitors · 7 days</span><div class="big" id="vBig">–</div><div id="vSpark"></div><p id="vText"></p><div class="links" id="vLinks"></div></div>
     <div class="stat" id="cLetters"><a class="cap" href="#letters">Letters</a><div class="big" id="lBig">–</div><p id="lText"></p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
     <div class="stat"><span class="cap">The site</span><div class="big" id="sBig">…</div><p id="sWords"></p><p id="sText"></p>
-      <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
+      <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fopenartchive.com%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
     <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
   </div>
   <div class="desk" id="desk" hidden></div>
@@ -322,7 +322,7 @@ html.locked #gate{display:flex}
 
 <script>
 (function () {
-  const C = window.ARTCHIVE || {}, SITE = 'https://www.paulmartincurry.com/artchive/';
+  const C = window.ARTCHIVE || {}, SITE = 'https://openartchive.com/';
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },

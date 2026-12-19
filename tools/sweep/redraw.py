@@ -1,10 +1,10 @@
 # Weekly redraw check (19 Dec 2026). The rooms (Studio, Print, Pair, Details, the cut, the palette, the
 # Download pile) redraw a picture on a canvas, which only works when the file comes with a CORS header or
-# through paulmartincurry.com's pass-through. A picture can show fine on the wall and still be blank in every
+# through the site's pass-through (openartchive.com/img/). A picture can show fine on the wall and still be blank in every
 # room (18 Dec 2026: 31 Minneapolis files cached by one of the museum's servers without the header).
 #
 # For every artwork it asks for the address the page would use (window.pvCors, read live from index.html and
-# run in node, so this stays in step with the page) the way a browser on www.paulmartincurry.com would, and
+# run in node, so this stays in step with the page) the way a browser on openartchive.com would, and
 # checks for an image with the header (or, for a pass-through, just an image). Commons is sampled (it always
 # sends the header and throttles the sandbox).
 #
@@ -29,7 +29,7 @@
 import json, os, sys, re, random, hashlib, subprocess, collections, datetime, concurrent.futures as cf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ORIGIN = 'https://www.paulmartincurry.com'
+ORIGIN = 'https://openartchive.com'
 SITE = ORIGIN + '/'
 BASE = os.path.join(ROOT, 'tools/sweep/redraw_baseline.json')
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -64,12 +64,12 @@ art = [w for w in W if w.get('itemType') != 'literature' and (w.get('imageUrl') 
 html = open(os.path.join(ROOT, 'index.html'), encoding='utf8').read()
 js = re.search(r'<script id="pvCorsScript">(.*?)</script>', html, re.S).group(1)
 urls = [w['imageUrl'] for w in art]
-node = ("const window={}; const location={hostname:'www.paulmartincurry.com'};" + js +
+node = ("const window={}; const location={hostname:'openartchive.com'};" + js +
         ";const u=JSON.parse(require('fs').readFileSync(0,'utf8'));process.stdout.write(JSON.stringify(u.map(window.pvCors)));")
 cors = json.loads(subprocess.run(['node', '-e', node], input=json.dumps(urls), capture_output=True, text=True, check=True).stdout)
 def page_url(u):   # what the page asks for; relative paths resolve against the live site
     if u.startswith('http'): return u
-    return ORIGIN + u if u.startswith('/') else ORIGIN + '/artchive/' + u.lstrip('./')
+    return ORIGIN + u if u.startswith('/') else ORIGIN + '/' + u.lstrip('./')
 def pv(u):
     return json.loads(subprocess.run(['node', '-e', node], input=json.dumps([u]), capture_output=True, text=True, check=True).stdout)[0]
 

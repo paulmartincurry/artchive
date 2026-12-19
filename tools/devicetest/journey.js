@@ -1,6 +1,6 @@
 const pw=require('/opt/node-tools/node_modules/playwright');
 const [,, eng, dev] = process.argv;
-const URL=process.env.BASE||'https://www.paulmartincurry.com/artchive/';
+const URL=process.env.BASE||'https://openartchive.com/';
 const tag=(eng+'-'+dev).replace(/\W+/g,'_');
 const log=(...a)=>console.log('['+tag+']',...a);
 (async()=>{

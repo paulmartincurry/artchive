@@ -20,9 +20,9 @@ import html, json, os, re, unicodedata
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://www.paulmartincurry.com/artchive/'
-# GitHub Pages still serves the files (paulmartincurry.com/artchive is a Vercel rewrite of it); a visitor who lands on github.io is sent on.
-MOVE = '<script>if(location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>'
+SITE = 'https://openartchive.com/'
+# GitHub Pages still serves the files (openartchive.com is a Vercel project that rewrites to it, 19 Dec 2026); a visitor who lands on github.io is sent on.
+MOVE = '<script>if(location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\\/artchive/,"")+location.search+location.hash)</script>'
 DATA = os.path.join(ROOT, 'data', 'works.js')
 # data/works.js is not in git (too big for one file): it is joined from data/works/*.jsonl after a clone
 # and split back into them at the end of every build, so the parts are what gets committed.
