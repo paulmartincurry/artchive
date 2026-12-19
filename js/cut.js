@@ -17,7 +17,7 @@
   function tracked(x, t, X0, y, tr, align) {
     const w = [...t].reduce((s, ch) => s + x.measureText(ch).width + tr, -tr); let cx = align === 'right' ? X0 - w : align === 'center' ? X0 - w / 2 : X0;
     [...t].forEach(ch => { x.fillText(ch, cx, y); cx += x.measureText(ch).width + tr; }); return w; }
-  async function fonts() { try { await Promise.all([document.fonts.load('400 22px Inter'), document.fonts.load('500 20px Inter')]); } catch (e) {} }
+  async function fonts() { try { await Promise.all([document.fonts.load('400 22px Inter'), document.fonts.load('500 20px Inter'), document.fonts.load('500 20px "Cormorant Garamond"')]); } catch (e) {} }
   const rnd = (a, b) => a + Math.random() * (b - a);
 
   const FMT = { '45': ['4:5', 2400, 3000], 'sq': ['Square', 3000, 3000], '916': ['9:16', 1688, 3000], 'wide': ['16:10', 3000, 1875] };
@@ -181,7 +181,7 @@
         x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8); x.restore();
       }
     }
-    if (opt && opt.mark) { x.save(); x.fillStyle = fg; x.globalAlpha = .5; x.font = '500 ' + Math.round(short * .011) + 'px Inter, sans-serif'; x.textBaseline = 'alphabetic'; tracked(x, 'THE ARTCHIVE', W - short * .03, H - short * .028, short * .003, 'right'); x.restore(); }
+    if (opt && opt.mark && (!window.pvMark || window.pvMark())) { x.save(); x.fillStyle = fg; x.globalAlpha = .5; x.font = '500 ' + Math.round(short * .015) + 'px "Cormorant Garamond", Georgia, serif'; x.textBaseline = 'alphabetic'; tracked(x, 'THE ARTCHIVE', W - short * .03, H - short * .028, short * .0045, 'right'); x.restore(); }
   }
   function lum(h) { const c = hexRgb(h) || [0, 0, 0]; return (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255; }
   function shade(h) { const c = hexRgb(h) || [120, 120, 120]; const l = lum(h); const k = l > .6 ? .82 : l < .18 ? 1.6 : 1; const m = c.map(v => clamp(Math.round(v * k * .9 + 128 * .1), 0, 255)); return '#' + m.map(v => v.toString(16).padStart(2, '0')).join(''); }
@@ -230,7 +230,7 @@
       `<div class="pv-dx-h">Arrange</div><div class="pv-dx-g">${g('layout', LAYOUTS)}</div>` +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
-      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colors</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div></details>`;
+      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colors</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};
@@ -271,7 +271,7 @@
 
   /* the Cut room */
   async function credits() { return K.pieces.map((p, i) => { const w = byId().get(p.id); if (!w) return ''; const l = window.pvCreditLine ? window.pvCreditLine(w) : [w.title, w.artist, w.date, w.museum].filter(Boolean).join(', '); return (i + 1) + '. ' + l; }).filter(Boolean).join('\n'); }
-  function fname(ext) { return 'Artchive collage - ' + (clean(boardName()).slice(0, 40) || 'board') + '.' + ext; }
+  function fname(ext) { return (clean(boardName()).slice(0, 40) || 'Saved') + ' board (collage).' + ext; }   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
   async function exportCanvas() { await fonts(); const [, W, H] = FMT[K.fmt]; const c = document.createElement('canvas'); c.width = W; c.height = H; await render(c.getContext('2d'), W, H, { mark: 1 }); return c; }
   async function room(a, b) {
     if (!K.pieces.length) { flash(b, 'Add pieces first'); return; }
@@ -283,7 +283,7 @@
         for (let i = 0; i < K.pieces.length; i++) { const p = K.pieces[i], sp = await spr(p); if (!sp) continue; const bl = await toBlob(sp.c, 'image/png');
           files.push({ name: String(i + 1).padStart(2, '0') + ' ' + clean((sp.w.artist ? sp.w.artist + ' - ' : '') + sp.w.title).slice(0, 80) + '.png', data: new Uint8Array(await bl.arrayBuffer()) }); }
         files.push({ name: 'credits.txt', data: enc.encode('Pieces from The Artchive, board: ' + boardName() + '. Every picture is free to use.\n\n' + await credits() + '\n') });
-        download(makeZip(files), fname('zip').replace('.zip', ' - pieces.zip')); flash(b, 'Saved');
+        download(makeZip(files), fname('zip').replace('(collage).zip', '(pieces).zip')); flash(b, 'Saved');
       }
       else if (a === 'pdf') { flash(b, 'Laying out…'); const c = await cutSheet(); const bl = await toBlob(c, 'image/jpeg', .9); await window.pvLoad('studio'); download(await window.pvStudio.pdfOf(new Uint8Array(await bl.arrayBuffer()), 595.28, 841.89, c.width, c.height, 'Cut sheet - The Artchive'), fname('pdf').replace('.pdf', ' - cut sheet.pdf')); flash(b, 'Saved'); }
     } catch (e) { flash(b, 'Couldn’t'); console.warn(e); }
@@ -303,7 +303,7 @@
       else x.strokeRect(x0, y0, dw, dh);
       x.restore(); x.fillStyle = '#161514'; x.font = '500 34px Inter, sans-serif'; x.fillText(String(i + 1), x0 - 10, y0 - 14);
     }
-    let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'THE ARTCHIVE  ·  CUT SHEET', M, y, 4, 'left'); y += 60;
+    let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'CUT SHEET', M, y, 4, 'left'); if (!window.pvMark || window.pvMark()) { x.font = '500 34px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', W - M, y, 34 * .3, 'right'); } y += 60;
     x.font = '400 27px Inter, sans-serif'; const lines = (await credits()).split('\n'); lines.forEach(l => { x.fillText(ellipsize(x, l, W - 2 * M), M, y); y += 46; });
     return c;
   }

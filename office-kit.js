@@ -172,6 +172,16 @@
     $('pk-colour').hidden = b.dataset.pk !== 'colour'; $('pk-look').hidden = b.dataset.pk !== 'look'; if (b.dataset.pk === 'look') drawStage(); });
   document.querySelector('[data-pk="colour"]').classList.add('on');
 
+  // The end card (Paul, 19 Dec 2026, design explore pick 11): the last frame of every set and reel is the arch, then the wordmark.
+  let archP = null;
+  async function endCard(Wd, Ht) {
+    await fontsReady(); try { await document.fonts.load('500 40px "Cormorant Garamond"'); } catch (e) {}
+    const cv = document.createElement('canvas'), ctx = cv.getContext('2d'); cv.width = Wd; cv.height = Ht; ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, 0, Wd, Ht);
+    const a = Math.round(Wd * 0.13), im = await (archP || (archP = loadImg('favicon.svg').catch(() => null)));
+    if (im) ctx.drawImage(im, (Wd - a) / 2, Ht / 2 - a, a, a);
+    ctx.fillStyle = '#eceae4'; ctx.textBaseline = 'alphabetic'; const fs = Math.round(Wd * 0.03); ctx.font = `500 ${fs}px "Cormorant Garamond"`; track(ctx, 'THE ARTCHIVE', Wd / 2, Ht / 2 + Math.round(Wd * 0.085), fs * 0.3, 'center');
+    return cv;
+  }
   // ---------- Colour of the Week ----------
   const lin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
   function oklab(hex) { const [r, g, b] = O.rgb(hex).map(lin);
@@ -219,7 +229,7 @@
     const sw = Math.round(Wd * 0.11); ctx.fillStyle = cw.hex; ctx.fillRect(m, m, sw, sw);
     ctx.fillStyle = L.ink; ctx.textBaseline = 'alphabetic'; ctx.font = `400 ${Math.round(Wd * 0.058)}px "Cormorant Garamond"`;
     const name = $('cwName').value.trim() || 'Color of the Week'; ctx.fillText(name, m + sw + Math.round(Wd * 0.03), m + sw * 0.58);
-    ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.018)}px Inter`; track(ctx, cw.hex.toUpperCase() + (($('cwName').value.trim()) ? '  ·  COLOUR OF THE WEEK' : ''), m + sw + Math.round(Wd * 0.03), m + sw * 0.92, 3);
+    ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.018)}px Inter`; track(ctx, cw.hex.toUpperCase() + (($('cwName').value.trim()) ? '  ·  COLOR OF THE WEEK' : ''), m + sw + Math.round(Wd * 0.03), m + sw * 0.92, 3);
     let top = m + sw + Math.round(Wd * 0.05);
     const cap = $('cwCap').value.trim(); let capLines = [];
     ctx.font = `italic 400 ${Math.round(Wd * 0.032)}px "Cormorant Garamond"`; if (cap) capLines = wrap(ctx, cap, Wd - 2 * m).slice(0, 3);
@@ -241,7 +251,7 @@
     $('cwOut').textContent = works.length ? good.length + ' on the card.' + (miss ? ' ' + miss + ' left off: their holder won\'t let the browser use the file. Pick others.' : '') : '';
     cw.good = good;
   }
-  $('cwDl').onclick = async () => { await drawCw(); try { save(await blobOf($('cwCanvas'), 'image/png'), 'colour-of-the-week-' + cw.hex.slice(1) + '-' + cw.fmt + '.png'); }
+  $('cwDl').onclick = async () => { await drawCw(); try { save(await blobOf($('cwCanvas'), 'image/png'), 'color-of-the-week-' + cw.hex.slice(1) + '-' + cw.fmt + '.png'); }
     catch (e) { $('cwOut').textContent = 'The card could not be saved: a picture blocked it. Drop the last one added.'; } };
   $('cwLink').onclick = () => { const u = O.SITE + '#c=' + cw.hex.slice(1); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { $('cwOut').textContent = 'Copied: ' + u; }, () => { $('cwOut').textContent = u; }); };
   $('cwZip').onclick = async () => {
@@ -255,7 +265,7 @@
       ctx.fillStyle = cw.hex; ctx.fillRect(0, 0, Wd, Ht);
       const lum = (() => { const [r, g, b] = O.rgb(cw.hex); return (0.299 * r + 0.587 * g + 0.114 * b) / 255; })(), ink = lum > 0.55 ? '#161514' : '#f1ece3';
       ctx.fillStyle = ink; ctx.font = `400 ${Math.round(Wd * 0.085)}px "Cormorant Garamond"`; wrap(ctx, $('cwName').value.trim() || 'Color of the Week', Wd - 2 * m).forEach((l, i) => ctx.fillText(l, m, Ht * 0.62 + i * Wd * 0.095));
-      ctx.font = `400 ${Math.round(Wd * 0.02)}px Inter`; track(ctx, cw.hex.toUpperCase() + '  ·  COLOUR OF THE WEEK', m, Ht * 0.62 - Wd * 0.1, 4);
+      ctx.font = `400 ${Math.round(Wd * 0.02)}px Inter`; track(ctx, cw.hex.toUpperCase() + '  ·  COLOR OF THE WEEK', m, Ht * 0.62 - Wd * 0.1, 4);
       ctx.font = `400 ${Math.round(Wd * 0.026)}px "Cormorant Garamond"`; track(ctx, 'THE ARTCHIVE', m, Ht - m, 5);
       files.push({ name: '01-cover.jpg', data: await bytes(await blobOf(cv)) });
       for (let i = 0; i < good.length; i++) { const [w, im] = good[i];
@@ -266,11 +276,13 @@
         const tl = wrap(ctx, w.title, Wd - tx - m).slice(0, 2); tl.forEach((l, j) => ctx.fillText(l, tx, Ht - m - textH + Math.round(Wd * 0.075) + j * Wd * 0.042));
         ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.018)}px Inter`;
         ctx.fillText([w.artist, w.dateLabel].filter(Boolean).join(' · '), tx, Ht - m - textH + Math.round(Wd * 0.085) + tl.length * Wd * 0.042);
-        ctx.font = `400 ${Math.round(Wd * 0.022)}px "Cormorant Garamond"`; track(ctx, 'THE ARTCHIVE', Wd - m, Ht - m, 4, 'right');
+        if (w.museum && tl.length < 2) ctx.fillText(w.museum, tx, Ht - m - textH + Math.round(Wd * 0.085) + tl.length * Wd * 0.042 + Math.round(Wd * 0.028));   // the holder, as on the wall label (19 Dec 2026)
+        ctx.fillStyle = L.ink; ctx.font = `400 ${Math.round(Wd * 0.022)}px "Cormorant Garamond"`; track(ctx, 'THE ARTCHIVE', Wd - m, Ht - m, 4, 'right');
         files.push({ name: pad(i + 2) + '-' + ascii(w.title) + '.jpg', data: await bytes(await blobOf(cv)) });
         const d = O.det(w); cred.push(pad(i + 2) + '. ' + w.title + ' — ' + (w.artist || '') + (w.dateLabel ? ', ' + w.dateLabel : '') + (w.museum ? '. ' + w.museum : '') + (d.photoCredit ? '. Photo: ' + d.photoCredit : '') + '. ' + O.page(w)); }
+      files.push({ name: pad(good.length + 2) + '-end.jpg', data: await bytes(await blobOf(await endCard(Wd, Ht))) });
       files.push({ name: 'credits.txt', data: new TextEncoder().encode(cred.join('\n') + '\n') });
-      save(zip(files), 'colour-of-the-week-' + cw.hex.slice(1) + '.zip'); $('cwOut').textContent = files.length - 2 + ' slides and the collage, with credits.txt.';
+      save(zip(files), 'color-of-the-week-' + cw.hex.slice(1) + '.zip'); $('cwOut').textContent = files.length - 2 + ' slides and the collage, with credits.txt.';
     } catch (e) { $('cwOut').textContent = 'The slides could not be made: a picture blocked it.'; }
   };
 
@@ -324,10 +336,13 @@
       // 1: the whole picture on the slide
       cv.width = SW; cv.height = SH; ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, 0, SW, SH); contain(ctx, lc.im, 50, 50, SW - 100, SH - 170);
       ctx.fillStyle = '#eceae4'; ctx.font = '400 34px "Cormorant Garamond"'; ctx.fillText(wrap(ctx, w.title, SW - 100)[0], 50, SH - 70);
-      ctx.fillStyle = '#86827a'; ctx.font = '400 18px Inter'; ctx.fillText([w.artist, w.dateLabel].filter(Boolean).join(' · '), 50, SH - 40);
+      ctx.fillStyle = '#86827a'; ctx.font = '400 18px Inter'; ctx.fillText([w.artist, w.dateLabel, w.museum].filter(Boolean).join(' · '), 50, SH - 40);
+      ctx.fillStyle = '#eceae4'; ctx.font = '400 24px "Cormorant Garamond"'; track(ctx, 'THE ARTCHIVE', SW - 50, SH - 40, 5, 'right');   // credit and wordmark on every frame (Paul, 19 Dec 2026)
       files.push({ name: '01-the-whole.jpg', data: await bytes(await blobOf(cv)) });
       // the crops, full bleed
       for (let i = 0; i < lc.boxes.length; i++) { const b = lc.boxes[i]; ctx.drawImage(lc.im, b.x, b.y, b.w, b.h, 0, 0, SW, SH);
+        ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, SH - 64, SW, 64); ctx.fillStyle = '#9e9a92'; ctx.font = '400 18px Inter'; ctx.fillText(wrap(ctx, (i + 1) + ' of ' + lc.boxes.length + '  ·  ' + w.title, SW - 420)[0], 50, SH - 24);
+        ctx.fillStyle = '#eceae4'; ctx.font = '400 24px "Cormorant Garamond"'; track(ctx, 'THE ARTCHIVE', SW - 50, SH - 22, 5, 'right');
         files.push({ name: pad(i + 2) + '-detail.jpg', data: await bytes(await blobOf(cv)) }); }
       // the card: note and link
       ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, 0, SW, SH); let y = 140;
@@ -339,6 +354,7 @@
       ctx.fillStyle = '#86827a'; ctx.font = '400 18px Inter'; ctx.fillText(O.page(w).replace(/^https:\/\/(www\.)?/, ''), 80, SH - 70);
       ctx.fillStyle = '#eceae4'; ctx.font = '400 24px "Cormorant Garamond"'; track(ctx, 'THE ARTCHIVE', SW - 80, SH - 70, 5, 'right');
       files.push({ name: pad(lc.boxes.length + 2) + '-card.jpg', data: await bytes(await blobOf(cv)) });
+      files.push({ name: pad(lc.boxes.length + 3) + '-end.jpg', data: await bytes(await blobOf(await endCard(SW, SH))) });
       files.push({ name: 'credits.txt', data: new TextEncoder().encode([w.title, w.artist, w.dateLabel, w.museum, d.photoCredit ? 'Photo: ' + d.photoCredit : '', O.page(w)].filter(Boolean).join('\n') + '\n') });
       save(zip(files), 'look-closer-' + ascii(w.title) + '.zip'); $('lcOut').textContent = (files.length - 1) + ' slides, with credits.txt.' + (lc.boxes.some(b => b.w < 540) ? ' Some details are small in the file and will look soft.' : '');
     } catch (e) { $('lcOut').textContent = 'The slides could not be made: the holder blocked the file.'; }
