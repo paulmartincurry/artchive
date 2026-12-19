@@ -210,8 +210,10 @@ if APPLY and fixes and not blind:
         w['auditNote'] = (w.get('auditNote', '').rstrip() + ' ' + note).strip()
     open(P, 'w', encoding='utf8').write(raw[:a] + json.dumps(W, ensure_ascii=False, separators=(',', ':')) + raw[b:])
     print('applied', len(fixes), 'fixes to data/works.js; run tools/build_pages.py')
-if SAVE and not blind and not ONLY:
+if SAVE and not blind and not SAMPLE:
     keep = {i: fails[i] for i in fails if i not in fixes}
+    if ONLY:   # a run on some holders: keep the baseline for the others
+        keep.update({i: r for i, r in old.items() if i in byid and host(byid[i]['imageUrl']) not in ONLY and i not in fixes})
     json.dump({'date': today, 'note': 'Works whose picture the rooms cannot redraw, as of the date. Written by tools/sweep/redraw.py --save-baseline.',
                'failing': dict(sorted(keep.items()))}, open(BASE, 'w'), indent=0)
     print('baseline saved:', len(keep))
