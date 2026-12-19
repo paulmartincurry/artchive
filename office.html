@@ -55,6 +55,12 @@ h2 { font-family:var(--serif); font-weight:400; font-size:1.6rem; margin:80px 0 
 #vSpark svg { display:block; width:100%; height:38px; margin:0 0 10px; }
 .tops { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:96px; font-size:.86rem; color:var(--text-muted); } .tops:empty { display:none; }
 @media (max-width:640px) { .tops { grid-template-columns:1fr; } }
+.desk { margin-top:72px; border-top:1px solid var(--border-rule); padding-top:18px; }
+.desk h3 { font-family:var(--serif); font-weight:400; font-size:1.5rem; margin:14px 0 4px; }
+.desk .dk { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:28px; margin-top:18px; }
+.desk .dk > div { min-width:0; } .desk p { margin:0 0 6px; font-size:.84rem; line-height:1.55; color:var(--text-muted); }
+.desk ul { margin:8px 0 0; padding:0; list-style:none; font-size:.84rem; color:var(--text-muted); } .desk li { padding:5px 0; border-top:1px solid var(--border); }
+.desk button { margin-top:10px; }
 .tops ol { margin:16px 0 0; padding:0; list-style:none; counter-reset:t; }
 .tops li { counter-increment:t; display:flex; gap:14px; align-items:baseline; padding:10px 0; border-top:1px solid var(--border); line-height:1.4; }
 .tops li:before { content:counter(t); font-family:var(--serif); color:var(--text-faint); width:1em; }
@@ -213,6 +219,7 @@ html.locked #gate{display:flex}
       <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
     <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
   </div>
+  <div class="desk" id="desk" hidden></div>
   <div class="tops" id="vTop"></div>
 </section>
 
@@ -823,13 +830,26 @@ ${endMark()}
   render();
 
   // ---- for office-kit.js ----
-  window.OFF = { issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add,
+  // The Saturday desk (19 Dec 2026, launch plan): load one of this week's suggested letters. Nothing is added:
+  // the candidates show in the results and Paul clicks what goes in (his rule since 13 Dec 2026).
+  function deskLoad(L) {
+    freshKind(L.kind);
+    if (L.kind === 'colour') { state.hex = L.hex || state.hex; state.cname = L.name || ''; }
+    else if (L.kind === 'nation') { state.country = L.subject; state.theme = L.subject; }
+    else if (L.kind === 'year' && L.span) { state.span = L.span; state.theme = spanLbl(L.span); }
+    else state.theme = L.subject || '';
+    autoSubject(); drawKind(); drawLook(); draw(); save();
+    show((L.ids || []).map(i => byId[i]).filter(Boolean), "This week's desk. " + (L.why ? L.why + ' ' : ''));
+    location.hash = 'letters';
+  }
+  window.OFF = { issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad,
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();
 })();
 </script>
 <script src="office-kit.js"></script>
+<script src="office-desk.js"></script>
 <script>
 // Places (13 Dec 2026, Paul: see the weak spots so we know where to look for more)
 (function () {
