@@ -1,0 +1,26 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Illustration_from_L%E2%80%99ornement_Polychrome_by_Albert_Racinet_from_rawpixel%E2%80%99s_own_original_1888_publication_00142.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Moresque pattern from L’ornement Polychrome (1888) by Albert Racinet (1825-1893). Digitally enhanced from our own original 1888 edition.}}
+|date=2017-09-17 21:27:59
+|source={{own}}
+|author=[[User:Rawpixel|Rawpixel]]
+|permission=
+|other versions=
+}}
+
+We have spent time retouching the image to create the highest quality digital example of this work. A higher resolution with no attribution required can be downloaded: rawpixel.com/category/public_domain
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Lʹ Ornement polychrome]]
+[[Category:Islamic ornaments]]
+[[Category:Images from Rawpixel]]
+
+From https://fr.wikipedia.org/wiki/Albert_Racinet (fetched 19 Dec 2026):
+ue de 1869 à 1888, et ses deux œuvres majeures sont L'Ornement polychrome et Le costume historique. Albert Racinet a reçu la Légion d'honneur le {{date|5|août|1878}}. == Œuvres == thumb|Exemples de coiffes et costumes [[Pays Bigouden|bigoudens, sablais et de Batz-sur-Mer]] * L'Ornement polychrome : 100 planches en couleurs or et argent contenant environ 2000 motifs de tous les styles art ancien et asiatique, Moyen Âge, Renaissance, {{s2-|XVII|XVIII}}. Firmin-Didot, Paris [1869-1873]. * L'Ornement polychrome. Deuxième Série. Cent vingt planches en couleur or et argent. Art ancien et asiatique, Moyen Âge, Renaissance, {{s mini-|XVII}}, {{s2-|XVIII|XIX}}. Recueil historique et pra
+
+Evidence strings:
+1888
+100 planches en couleurs or et argent contenant environ 2000 motifs de tous les styles

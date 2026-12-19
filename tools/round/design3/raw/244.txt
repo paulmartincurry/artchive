@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Roman-Byzantine pattern from L’ornement Polychrome (1888) by Albert Racinet (1825-1893). Digitally enhanced from our own original 1888 edition.}}
+|date=2017-07-13 21:27:06
+|source={{own}}
+|author=[[User:Rawpixel|Rawpixel]]
+|permission=
+|other versions=
+}}
+
+We have spent time retouching the image to create the highest quality digital example of this work. A higher resolution with no attribution required can be downloaded: rawpixel.com/category/public_domain
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Lʹ Ornement polychrome]]
+[[Category:Ornaments of Middle Ages]]
+[[Category:Images from Rawpixel]]

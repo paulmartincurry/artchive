@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = BmN : cote 690 124-3
+| Source      = [https://www.flickr.com/photos/bmnstanislas/15175533416/ L'Animal. Maurice Pillard-Verneuil]
+| Date        = 2014-09-10 09:40
+| Author      = [https://www.flickr.com/people/67764147@N06 Bibliothèques de Nancy]
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=Bibliothèques de Nancy- Patrimoine|sourceurl=https://flickr.com/photos/67764147@N06/15175533416|archive=https://web.archive.org/web/20200520211504/https://www.flickr.com/photos/67764147@N06/15175533416|reviewdate=2018-09-23 18:11:44|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+[[Category:Bibliothèque de Nancy Art nouveau collection]]
+[[Category:Art Nouveau illustrations of plants]]
+[[Category:L'animal dans la décoration]]
+[[Category:Peacocks in Art Nouveau]]

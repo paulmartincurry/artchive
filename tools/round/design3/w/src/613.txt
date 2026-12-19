@@ -1,0 +1,31 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Das_Thier_in_der_decorativen_Kunst_-_No.21.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration no. 21 of ''Das Thier in der decorativen Kunst'' of large birds of prey}}
+|date=1896
+|source={{Extracted from|Das Thier in der decorativen Kunst.pdf}}
+|author=Anton Seder
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-70-expired}}
+
+[[Category:Das Thier in der decorativen Kunst]]
+[[Category:Uploads by User:ReneeWrites]]
+[[Category:Eagles in art of Germany]]
+[[Category:Birds in Art Nouveau]]
+
+From https://en.wikipedia.org/wiki/Anton_Seder (fetched 19 Dec 2026):
+{{Short description|German professor (1850–1916)}} <!-- Please don't place an "Expand" template here. The original article in German is a complete mess --> {{no footnotes|date=November 2020}} thumb|225px|Façade of the École supérieure Anton Johann Nepomuk Seder (11 January 1850, Munich - 1 December 1916, Strasbourg) was an Art Nouveau designer, art professor and Director of the Kunstgewerbeschule (Arts and Crafts School) in Strasbourg. == Biography == His father, Christian Seder, was an inspector of army equipment. At the age of nineteen, he enrolled at the Academy of Fine Arts, Munich. His career began in 187
+
+From https://en.wikipedia.org/wiki/Anton_Seder (fetched 19 Dec 2026):
+le supérieure Anton Johann Nepomuk Seder (11 January 1850, Munich - 1 December 1916, Strasbourg) was an Art Nouveau designer, art professor and Director of the Kunstgewerbeschule (Arts and Crafts School) in Strasbourg. == Biography == His father, Christian Seder, was an inspector of army equipment. At the age of nineteen, he enrolled at the Academy of Fine Arts, Munich. His career began in 1878, teaching architecture at the Technikum in Winterthur, Switzerland. In 1882. he returned to Munich, where he worked as a sculptor at the Academy. He also made several brief study trips to Italy. In 1889, he was appointed Director of the new École supérieure des arts décorat
+
+Evidence strings:
+date=1896
+large birds of prey
+(11 January 1850, Munich - 1 December 1916, Strasbourg)
+At the age of nineteen, he enrolled at the Academy of Fine Arts, Munich.

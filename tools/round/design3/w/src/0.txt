@@ -1,0 +1,87 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:The_grammar_of_ornament_(1868)_(14587325160).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': gri_c00033125008700094 ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fgri_c00033125008700094%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidgri_c00033125008700094 The grammar of ornament]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1868 1868] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1860 1860s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorJones__Owen__1809_1874 Jones, Owen, 1809-1874] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorWaring__J__B___John_Burley___1823_1875 Waring, J. B. (John Burley), 1823-1875] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorWestwood__J__O___John_Obadiah___1805_1893 Westwood, J. O. (John Obadiah), 1805-1893] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorWyatt__M__Digby__Matthew_Digby___Sir__1820_1877 Wyatt, M. Digby (Matthew Digby), Sir, 1820-1877] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorBernard_Quaritch__Firm___publisher Bernard Quaritch (Firm), publisher]<br>
+'''Subjects''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectDecoration_and_ornament Decoration and ornament] [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectDecoration_and_ornament Decoration and ornament] [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectDecorative_arts Decorative arts]<br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherLondon___Bernard_Quaritch__15_Piccadilly London : Bernard Quaritch, 15 Piccadilly]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorGetty_Research_Institute Getty Research Institute]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorGetty_Research_Institute Getty Research Institute]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/gri_c00033125008700094/gri_c00033125008700094#page/n36/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/gri_c00033125008700094 Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidgri_c00033125008700094 All Images From Book]<br>
+Click here to [https://archive.org/stream/gri_c00033125008700094/gri_c00033125008700094#page/n36/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''-J*?l^*r&gt; ?PPPPI»P r% ■^■^MBHM AEGYPTISCH TAFELY. EGYPTIAN N°2 EGYPTIENS PJU.V''<br>
+'''Text Appearing After Image:'''<br>
+''.vi ■ I •: 1 : . \ A. \''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1868
+|author=Jones, Owen, 1809-1874;
+Waring, J. B. (John Burley), 1823-1875;
+Westwood, J. O. (John Obadiah), 1805-1893;
+Wyatt, M. Digby (Matthew Digby), Sir, 1820-1877;
+Bernard Quaritch (Firm), publisher
+|source=https://www.flickr.com/photos/internetarchivebookimages/14587325160/
+* Source book page: https://archive.org/stream/gri_c00033125008700094/gri_c00033125008700094#page/n36/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+
+<gallery mode=nolines>
+
+The grammar of ornament (1868) (14587325160).jpg
+
+File:Vintage illustration from the grammar of ornament5.jpg
+</gallery>
+
+|other_fields={{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:gri_c00033125008700094
+*bookyear:1868
+*bookdecade:1860
+*bookcentury:1800
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Jones__Owen__1809_1874%2F bookauthor:Jones__Owen__1809_1874]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Waring__J__B___John_Burley___1823_1875%2F bookauthor:Waring__J__B___John_Burley___1823_1875]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Westwood__J__O___John_Obadiah___1805_1893%2F bookauthor:Westwood__J__O___John_Obadiah___1805_1893]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Wyatt__M__Digby__Matthew_Digby___Sir__1820_1877%2F bookauthor:Wyatt__M__Digby__Matthew_Digby___Sir__1820_1877]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Bernard_Quaritch__Firm___publisher%2F bookauthor:Bernard_Quaritch__Firm___publisher]
+*booksubject:Decoration_and_ornament
+*booksubject:Decorative_arts
+*bookpublisher:London___Bernard_Quaritch__15_Piccadilly
+*bookcontributor:Getty_Research_Institute
+*booksponsor:Getty_Research_Institute
+*bookleafnumber:36
+*bookcollection:getty
+*bookcollection:americana
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-29}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14587325160|2015-09-24 13:17:00|No known copyright restrictions|}}
+
+
+
+[[Category:The grammar of ornament (1868)]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:The Grammar of Ornament plate 5]]
+[[Category:Illustrations of ancient Egyptian art in 1868]]
+[[Category:
+
+From https://en.wikipedia.org/wiki/Owen_Jones_%28architect%29 (fetched 19 Dec 2026):
+ thus gaining experience as a surveyor.{{sfn|Flores|1996}} He travelled first to Italy and then to Greece where he met the young French architect {{ill|Jules Goury|fr}} (1803–1834), who was assisting Gottfried Semper (1803–1879) with his radical studies of the polychromy of Ancient Greek buildings. Jones and Goury travelled together to Egypt to study the Islamic architecture of Cairo and the ancient sites, and continued on to Constantinople before finally arriving at Granada in southern Spain where they embarked on their studies of the Islamic decoration at the Alhambra. ==The Alhambra== {{multiple image | image1 = Alhambra 1,2.jpeg | width1 = 110 | image2 = Psalms of David, Owen Jones.png | width2 
+
+Evidence strings:
+bookyear1868
+The Grammar of Ornament plate 5
+EGYPTIAN N°2
+Jones and Goury travelled together to Egypt to study the Islamic architecture of Cairo and the ancient sites
