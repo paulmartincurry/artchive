@@ -8,7 +8,11 @@ pictures' measured palettes, and "Around the same time" lists movements in the s
 written description: nothing here is authored, so nothing can be a wrong fact.
 
 build_pages calls pick() before it writes the work pages (so a work's movement line can link to its page) and
-write() after. data/movements.json carries the same facts for the in-app header on a movement search."""
+write() after. data/movements.json carries the same facts for the in-app header on a movement search.
+
+People never see these pages (Paul, 19 Dec 2026: "a weird fake version of the wall"): a script at the top sends a
+browser to the wall with the movement searched. The HTML stays whole for crawlers that read without running scripts
+(most AI search crawlers); Google runs the script and will likely treat the page as a redirect to the wall."""
 import json, os, re, unicodedata
 from collections import Counter
 
@@ -135,12 +139,13 @@ var c=document.querySelector('[data-css]');if(c)c.addEventListener('click',funct
 document.querySelectorAll('img').forEach(function(i){function h(){i.parentNode.style.display='none'}i.addEventListener('error',h);if(i.complete&&!i.naturalWidth&&i.currentSrc)h()});})()</script>'''
 
 
-def head(title, desc, url, img, site, move, esc, ld=None):
+def head(title, desc, url, img, site, move, esc, ld=None, go=''):
     og = (f'<meta property="og:image" content="{esc(img)}">' if img else
           f'<meta property="og:image" content="{site}images/og-artchive.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {move}
+{f'<script>location.replace({json.dumps(go)})</script>' if go else ''}
 {f'<script type="application/ld+json">{ld}</script>' if ld else ''}
 <link rel="icon" href="{site}favicon.svg" type="image/svg+xml"><link rel="icon" href="{site}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{site}apple-touch-icon.png">
 <title>{esc(title)} · The Artchive</title>
@@ -185,7 +190,7 @@ def write(info, root, site, move, thumb, esc):
         ld = json.dumps({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': i['show'], 'url': url, 'description': desc,
                          'isPartOf': {'@type': 'WebSite', 'name': 'The Artchive', 'url': site}}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         img = thumb(pics[0]).replace('../', site) if pics else ''
-        page = head(f"{i['show']} — {gname[i['group']]}", desc, url, img if img.startswith('http') else '', site, move, esc, ld) + bar('../') + '<main>' + \
+        page = head(f"{i['show']} — {gname[i['group']]}", desc, url, img if img.startswith('http') else '', site, move, esc, ld, go='../index.html?q=' + quote(i['name'])) + bar('../') + '<main>' + \
             f'<div class="top"><div><p class="eb">Movement</p><h1>{esc(i["show"])}</h1><p class="facts">{esc(" · ".join(facts))}</p>' + \
             f'<p class="go"><a class="btn" href="../index.html?q={quote(i["name"])}">Open {esc(i["show"])} on the wall</a></p></div>{sw}</div>' + \
             '<div class="wall">' + ''.join(f'<a href="../index.html#w/{o["id"]}" title="{esc(o.get("title") or "")}{", " + esc(o["artist"]) if o.get("artist") else ""}"><img loading="lazy" decoding="async" src="{esc(thumb(o))}" alt="{esc(o.get("title") or "")}"></a>' for o in pics) + '</div>' + \
@@ -215,13 +220,25 @@ def write(info, root, site, move, thumb, esc):
     tabs = '<nav class="tabs">' + ''.join(f'<a href="#{g}">{esc(l)}</a>' for g, l in GROUPS if any(i['group'] == g for i in info.values())) + '<a href="#az">A–Z</a></nav>'
     az = '<section id="az"><h2>A–Z</h2><div class="az">' + ''.join(f'<a href="m/{i["slug"]}.html">{esc(i["show"])}</a>' for i in sorted(info.values(), key=lambda i: i['show'].lower())) + '</div></section>'
     desc = f'{len(info)} art movements and styles, from Art Nouveau and the Vienna Secession to Ukiyo-e and the Pre-Raphaelites, every work free to use.'
-    page = head('Movements and styles', desc, f'{site}movements.html', '', site, move, esc) + bar('') + \
+    page = head('Movements and styles', desc, f'{site}movements.html', '', site, move, esc, go='index.html') + bar('') + \
         '<main><p class="eb">The Artchive</p><h1>Movements and styles</h1>' + tabs + ''.join(secs) + az + '</main>' + foot('') + \
         '<script>document.querySelectorAll(".th span").forEach(function(s){var u=s.style.backgroundImage.slice(5,-2),i=new Image();i.onerror=function(){s.remove()};i.src=u})</script>' + \
         '<script src="site-config.js" defer></script></body></html>\n'
     p = os.path.join(root, 'movements.html')
     if not os.path.exists(p) or open(p, encoding='utf-8').read() != page:
         open(p, 'w', encoding='utf-8').write(page)
+
+    # llms.txt (19 Dec 2026, Paul: be smart for AI search too): what the site is and where its pages are, facts only
+    llms = ('# The Artchive\n\n> An archive of public domain art, works, and words, actively sourced from international museums and institutions.\n\n'
+            f'- Search: {site}?q=<words> opens the collection with that search.\n'
+            f'- Every work has its own page (title, maker, date, medium, holder, and for most a note written from a cited source): {site}w/<name>.html, all listed in {site}sitemap.xml\n'
+            f'- What you may do with the pictures and the words: {site}rights.html\n\n'
+            '## Movements and styles\n\n' +
+            ''.join(f'- [{i["show"]}]({site}m/{i["slug"]}.html): {span(i) + ", " if span(i) else ""}{i["n"]:,} works\n'
+                    for i in sorted(info.values(), key=lambda i: i['show'].lower())))
+    p = os.path.join(root, 'llms.txt')
+    if not os.path.exists(p) or open(p, encoding='utf-8').read() != llms:
+        open(p, 'w', encoding='utf-8').write(llms)
 
     # the in-app header reads the same facts (index.html, movement header)
     mj = json.dumps({i['name']: [i['slug'], i['show'], i['y0'], i['y1'], i['n'], i['makers'], i['pal']] for i in info.values()},
