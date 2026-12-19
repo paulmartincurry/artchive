@@ -1,0 +1,199 @@
+{
+ "week": "2026-12-20",
+ "made": "2026-12-19T20:46:47Z",
+ "letters": [
+  {
+   "kind": "colour",
+   "name": "Midnight blue",
+   "hex": "#1d2d50",
+   "ids": [
+    "VAULT-507",
+    "VAULT-898",
+    "VAULT-535",
+    "VAULT-3316",
+    "VAULT-426",
+    "VAULT-381",
+    "VAULT-20654",
+    "VAULT-20802",
+    "VAULT-554",
+    "VAULT-20904",
+    "VAULT-1711",
+    "VAULT-6751",
+    "VAULT-135",
+    "VAULT-074",
+    "VAULT-1683",
+    "VAULT-2389",
+    "VAULT-3078",
+    "VAULT-4675",
+    "VAULT-2024",
+    "VAULT-2178",
+    "VAULT-2986"
+   ],
+   "why": "The longest night is Monday, 21 December."
+  },
+  {
+   "kind": "theme",
+   "subject": "Snow",
+   "ids": [
+    "VAULT-7253",
+    "VAULT-2226",
+    "VAULT-2763",
+    "VAULT-1175",
+    "VAULT-7285",
+    "VAULT-2986",
+    "LIT-489",
+    "LIT-333",
+    "LIT-2603",
+    "VAULT-7227",
+    "VAULT-7222",
+    "VAULT-7182",
+    "VAULT-15330",
+    "VAULT-20732"
+   ],
+   "why": "Solstice week, and most of the country has its first real snow by now."
+  },
+  {
+   "kind": "nation",
+   "subject": "Norway",
+   "ids": [
+    "VAULT-2096",
+    "VAULT-389",
+    "LIT-2446",
+    "LIT-4641",
+    "VAULT-2817",
+    "VAULT-20732",
+    "VAULT-20744",
+    "VAULT-20738",
+    "VAULT-20740",
+    "VAULT-20748",
+    "VAULT-6628",
+    "VAULT-9516",
+    "VAULT-20741",
+    "VAULT-9573",
+    "VAULT-2754",
+    "VAULT-6751"
+   ],
+   "why": "Winter light: Munch, Dahl, Balke, Nansen's Farthest North."
+  },
+  {
+   "kind": "year",
+   "span": [
+    1893,
+    1893
+   ],
+   "ids": [
+    "VAULT-262",
+    "VAULT-108",
+    "VAULT-386",
+    "VAULT-6751",
+    "VAULT-422",
+    "VAULT-349",
+    "VAULT-896",
+    "LIT-4445",
+    "VAULT-404",
+    "VAULT-424",
+    "VAULT-058",
+    "VAULT-1839",
+    "VAULT-3883",
+    "VAULT-401",
+    "VAULT-5840"
+   ],
+   "why": "The year of The Scream, The Banjo Lesson and the Rouen Cathedrals."
+  }
+ ],
+ "posts": {
+  "colour": {
+   "name": "Midnight blue",
+   "hex": "#1d2d50",
+   "ids": [
+    "VAULT-507",
+    "VAULT-898",
+    "VAULT-535",
+    "VAULT-3316",
+    "VAULT-426",
+    "VAULT-381",
+    "VAULT-20654",
+    "VAULT-20802",
+    "VAULT-554",
+    "VAULT-20904",
+    "VAULT-1711",
+    "VAULT-6751",
+    "VAULT-135",
+    "VAULT-074",
+    "VAULT-1683",
+    "VAULT-2389",
+    "VAULT-3078",
+    "VAULT-4675",
+    "VAULT-2024",
+    "VAULT-2178",
+    "VAULT-2986"
+   ]
+  },
+  "lookcloser": {
+   "id": "VAULT-257",
+   "why": "Hundreds of small scenes in one panel; the series exists for this."
+  },
+  "deepcut": [
+   "VAULT-2226",
+   "VAULT-20738"
+  ],
+  "pair": [
+   [
+    "VAULT-7222",
+    "LIT-2603"
+   ],
+   [
+    "VAULT-7268",
+    "LIT-333"
+   ]
+  ]
+ },
+ "pins": {
+  "count": 39,
+  "boards": [
+   "Art Nouveau",
+   "Art by color",
+   "Botanical and natural history illustration",
+   "Dark and dramatic art",
+   "Japanese woodblock prints",
+   "Landscape and sea paintings",
+   "Myths, saints and monsters",
+   "Old maps and charts",
+   "Pattern and ornament",
+   "Portraits in art",
+   "Public domain art to print",
+   "Storybook illustration",
+   "Vintage posters"
+  ]
+ },
+ "plan": {
+  "month": "2027-01",
+  "file": "plan-2027-01.md"
+ },
+ "report": [
+  {
+   "h": "Searches that came up short",
+   "items": [
+    "Only three searches were counted this month (William Blake, Virgil, cat), and all three came back strong. Nothing to fix yet."
+   ]
+  },
+  {
+   "h": "Curator inbox",
+   "items": [
+    "Mail to curator.theartchive@gmail.com isn't forwarded to your Gmail yet, so I can't see it. Turn on forwarding in that account and I'll watch it every Saturday."
+   ]
+  },
+  {
+   "h": "Public Domain calendar",
+   "items": [
+    "Class of 2027 (died 1956): Emil Nolde, Lyonel Feininger, Alexander Rodchenko, Marie Laurencin and Josef Hoffmann for art; A. A. Milne, Walter de la Mare, Robert Walser, Bertolt Brecht, Gottfried Benn and P\u00edo Baroja for writing, plus Park Hon-young, Muhammad Husayn Haykal and K\u014dtar\u014d Takamura from outside Europe. The round lands 1 January."
+   ]
+  },
+  {
+   "h": "The guard",
+   "items": [
+    "Live on every pull request since today. First run on main passed."
+   ]
+  }
+ ]
+}

@@ -5,17 +5,20 @@ morning. Nothing stacks up: each Saturday replaces the last, so an unused week j
 "Artchive Saturday desk", runs this every Saturday at 5:47 am Chicago time. The back office's Today page draws it
 (`office-desk.js`), and Paul clicks what goes in, as he always has.
 
-Everything lands on the `desk` branch (never main, so no weekly commit or rebuild): `desk.json`, `pins.csv`,
-`pinned.json` (every work ever put in a pins file, so none repeats) and `plan-YYYY-MM.md` (the month's content plan).
+Everything lands in the `desk/` folder on main, through one pull request a week (the guard runs, then merge):
+`desk.json`, `pins.csv`, `pinned.json` (every work ever put in a pins file, so none repeats) and `plan-YYYY-MM.md`
+(the month's content plan). The API can't make a side branch from a session, so the folder is the way. **The folder
+is public** (GitHub Pages serves it): nothing from the curator inbox beyond a count goes in desk.json; who wrote and
+what they want go only in the message to Paul.
 
 ## Each Saturday
 
 0. **Set up.** Clone, `python3 tools/works_join.py`. Write `goatcounter_token` and `buttondown_key` from the project
    memory's keys file to `~/.config/artchive/` (never the repo). Read CLAUDE.md, BRAND.md (newsletter and social),
-   and this month's plan from the desk branch (`git fetch origin desk && git show FETCH_HEAD:plan-YYYY-MM.md`).
+   and this month's plan (`desk/plan-YYYY-MM.md`).
 1. **What's been used.** Buttondown's sent emails (`GET https://api.buttondown.com/v1/emails?status=sent`, header
    `Authorization: Token <key>`): collect every `w/<slug>.html` and `#w/<id>` in their bodies. Last weeks' desks:
-   `git log -p origin/desk -- desk.json` for the colors and subjects already suggested. Don't repeat either within
+   `git log -p -- desk/desk.json` for the colors and subjects already suggested. Don't repeat either within
    about two months.
 2. **Letters.** Follow the month's plan, adjusting if something better or more timely turns up.
    - Color of the Week: a color the collection is deep in (reds, golds, blues, teal, earths; true violet is thin),
@@ -30,13 +33,13 @@ Everything lands on the `desk` branch (never main, so no weekly commit or rebuil
    `why`; two Deep cuts (strange or overlooked, still at the bar); two Pairs (an artwork and a line that answer each
    other; `data/pairs.json` has the site's own pairings).
 4. **Pins.** About 35 artworks for the coming week, by eye: strong at phone size, vertical or square first, a spread
-   of boards from `boards.json`, none in `pinned.json`. `python3 tools/desk/pins.py picks.json pins.csv`. The words are
-   the label only. Append the ids to `pinned.json`.
+   of boards from `boards.json`, none in `desk/pinned.json` (its keys are slugs: `python3 -c "import json;print(*json.load(open('desk/pinned.json')))" > used.txt`, then `candidates.py pins --used used.txt`). `python3 tools/desk/pins.py picks.json pins.csv`. The words are
+   the label only. publish.py adds them to `desk/pinned.json`.
 5. **Searches that came up short.** `python3 tools/desk/misses.py /tmp/desk`. Read the results and keep only real gaps.
    Each item names the search, what came up, and the small round that would answer it at the bar, or "nothing free
    exists" when that's the truth. A gap is never filled with weaker work.
 6. **Curator inbox.** With the Gmail connector: mail to curator.theartchive@gmail.com in the last eight days (Paul
-   forwards that address to his Gmail). One line each: who, what, and whether it needs him. Takedown requests and
+   forwards that address to his Gmail). One line each: who, what, and whether it needs him, in the message to Paul only (desk.json gets a count). Takedown requests and
    anything about rights go first. Draft replies in Gmail Drafts in his plain voice when one is needed; never send.
    If nothing forwarded has ever arrived, say once that forwarding isn't set up yet.
 7. **Public Domain calendar** (first Saturday of the month only). `python3 tools/desk/pdcal.py`. Decide the top makers:
@@ -48,8 +51,9 @@ Everything lands on the `desk` branch (never main, so no weekly commit or rebuil
    plan's calendar, the month's own dates, worldwide, never forced). Then each Saturday follows it and adjusts.
 9. **The guard.** `gh api repos/paulmartincurry/artchive/actions/workflows/guard.yml/runs?branch=main&per_page=5`:
    say if the last run on main failed and what.
-10. **Publish.** Write `desk.json` (shape below), `python3 tools/desk/publish.py desk.json pins.csv`, and put
-    `pinned.json` and any plan with the same script's `put`. Then post one short message for Paul: the desk is ready,
+10. **Publish.** Write `desk.json` (shape below), then `python3 tools/desk/publish.py desk.json [pins.csv]
+    [plan-YYYY-MM.md]`, which copies them into `desk/` and adds this week's pins to `desk/pinned.json`. Commit on the
+    session's branch, open a pull request, wait for the guard, merge. Then post one short message for Paul: the desk is ready,
     the week's color and subjects, anything from the inbox that needs him, and any new break. No file paths.
 
 ## desk.json

@@ -6,7 +6,7 @@
 (function () {
   const O = window.OFF; if (!O) return;
   const $ = id => document.getElementById(id), esc = O.esc;
-  const RAW = 'https://raw.githubusercontent.com/paulmartincurry/artchive/desk/';
+  const RAW = 'desk/';
   const KIND = { colour: 'Color of the Week', theme: 'Theme', nation: 'Nation', year: 'Year' };
   const t = (w) => w ? `${esc(w.title)}, ${esc(w.artist)}` : '';
   const page = id => O.byId[id] ? O.page(O.byId[id]) : '#';
@@ -24,7 +24,7 @@
     (P.pair || []).forEach(([a, l]) => parts.push(`<li>Pair: <a href="${esc(page(a))}" target="_blank" rel="noopener">${t(O.byId[a])}</a> with ${t(O.byId[l])}</li>`));
     const pins = D.pins && D.pins.count ? `<div><p class="cap">Pinterest</p><h3>${D.pins.count} pins</h3><p>Scheduled across the coming week, on ${(D.pins.boards || []).length} boards. Upload under Settings, Bulk create Pins.</p><button class="quiet" id="dkPins">Download pins.csv</button></div>` : '';
     const R = (D.report || []).map(r => `<div><p class="cap">${esc(r.h)}</p><ul>${(r.items || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>Nothing this week.</li>'}</ul></div>`).join('');
-    el.innerHTML = `<span class="cap">This week's desk · made ${new Date(D.made).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</span>${D.plan && D.plan.file ? ` <a class="cap" href="https://github.com/paulmartincurry/artchive/blob/desk/${esc(D.plan.file)}" target="_blank" rel="noopener">This month's plan</a>` : ''}
+    el.innerHTML = `<span class="cap">This week's desk · made ${new Date(D.made).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</span>${D.plan && D.plan.file ? ` <a class="cap" href="https://github.com/paulmartincurry/artchive/blob/main/desk/${esc(D.plan.file)}" target="_blank" rel="noopener">This month's plan</a>` : ''}
       <div class="dk">${L}<div><p class="cap">Posts</p><ul>${parts.join('') || '<li>None this week.</li>'}</ul></div>${pins}</div><div class="dk">${R}</div>`;
     el.hidden = false;
     el.querySelectorAll('[data-dl]').forEach(b => b.onclick = () => O.deskLoad(D.letters[+b.dataset.dl]));

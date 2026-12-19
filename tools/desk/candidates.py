@@ -5,7 +5,7 @@
   python3 tools/desk/candidates.py nation Japan
   python3 tools/desk/candidates.py year 1889 1889
   python3 tools/desk/candidates.py pins [--n 200]          strong, unpinned artworks for Pinterest
-Prints id | title | maker | date | taste. --used ids.txt leaves those out (sent in a letter, or pinned).
+Prints id | title | maker | date | taste. --used ids.txt leaves those out (sent in a letter, or pinned; slugs work too, so the keys of desk/pinned.json can go straight in).
 Themes go through the app's own search instead: tools/desk/search.js.
 """
 import glob, json, math, os, sys
@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(HERE +
 a = sys.argv[1:]; n = int(a[a.index('--n') + 1]) if '--n' in a else 60
 used = set(open(a[a.index('--used') + 1]).read().split()) if '--used' in a else set()
 W = [w for f in sorted(glob.glob(ROOT + '/data/works/*.jsonl')) for w in map(json.loads, open(f, encoding='utf8'))]
-art = [w for w in W if w.get('itemType') != 'literature' and not w.get('isDetail') and w.get('imageUrl') and w['id'] not in used]
+art = [w for w in W if w.get('itemType') != 'literature' and not w.get('isDetail') and w.get('imageUrl') and w['id'] not in used and w.get('slug') not in used]
 t = lambda w: w.get('taste') or w.get('fame') or 0
 def rgb(h): h = h.lstrip('#'); return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
 def out(ws):
