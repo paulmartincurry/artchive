@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+
+{{LargeImage}}
+{{Information
+|Description={{fr|1=<br>'''Title :'''  Absinthe Ducros fils... : [affiche] / [Leonetto Cappiello]<br>'''Author :'''  Cappiello, Leonetto (1875-1942). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publisher :'''  [impr. Vercasson] ([Paris])<br>'''Publication date :'''  1901<br>'''Subject :'''  Boissons  <br>'''Set notice :'''  http://catalogue.bnf.fr/ark:/12148/cb39835742p<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  french<br>'''Format :''' 1 est. : lithogr. en coul. ; 142 x 102 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b9014982s<br>'''Source :'''  Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/2)-ROUL<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  30/04/2011
+}}
+|Date=1901
+|Source={{Gallica|btv1b9014982s}}
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1901 posters of France]]
+[[Category:Alcohol advertising posters of France]]
+[[Category:Établissements Vercasson]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Absinthe advertisements]]
+[[Category:Alcohol in Art Nouveau]]

@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+
+{{LargeImage}}
+{{Information
+|Description={{fr|1=<br>'''Title :'''  Coñac del Caballo verde. Bodegas franco-españolas. Logroño (Rioja)... : [affiche] / [Leonetto] Cappiello<br>'''Author :'''  Cappiello, Leonetto (1875-1942). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publisher :'''  [impr. Vercasson, 43 rue de Lancry] ([Paris])<br>'''Publication date :'''  1905<br>'''Subject :'''  Boissons  <br>'''Relationship :'''  http://catalogue.bnf.fr/ark:/12148/cb398357749<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  spanish<br>'''Format :''' 1 est. : lithogr. en coul. ; 140 x 102 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b9015008f<br>'''Source :'''  Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/4)-ROUL<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  30/04/2011
+}}
+|Date=1905
+|Source={{Gallica|btv1b9015008f}}
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1905 posters of France]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]

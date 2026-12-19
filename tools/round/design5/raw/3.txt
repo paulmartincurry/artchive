@@ -1,0 +1,48 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=<br>
+:''Nippon Shuzō Kabushiki Kaisha [Women in blue kimono]
+:A woman in blude kimono holding a sake bottle, Kimi banzai 君萬歳.
+
+:'''Geographic Subject (Continent)''': Asia
+:'''Filename''': rbm-coll3020-05-08.TIF
+:'''Access Conditions''': Send requests to address given. Or contact us via http://www.usc.edu/libraries/archives/arc/libraries/eastasian/japan/index.php Phone (213) 740-1772.
+:'''Coverage date''': 1915/1923
+:'''Part of collection''': Rare Books and Manuscripts Collection
+:'''Type''': images
+:'''Part of subcollection''': Fine Arts
+:'''Subject (Corporate Name)''': Nippon Shuzō Kabushiki Kaisha 日本酒造株式会社
+:'''Publisher (of the Digital Version)''': University of Southern California. Libraries
+:'''Format (imt)''': image/tiff
+:'''Printer''': Osaka and Tokyo, Japan: Ichida Ofusetto Insatsu Kabushiki Kaisha = Ichida Offset Printing Co., Ltd. 市田オフセット印刷株式會社
+:'''Archival file''': rbm_Volume135/rbm-coll3020-05-08.TIF
+:'''Date issued''': [between 1915-1917]
+:'''Identifying Number''': Asian poster collection (coll. 3020). Posters of commercial products and companies, no. 5
+:'''Publisher (of the Original Version)''': Nippon Shuzō Kabushiki Kaisha 日本酒造株式會社
+:'''Title (Alternate)''': 日本酒造株式會社
+:'''Repository Name''': USC Libraries. East Asian Library
+:'''Language''': Japanese
+:'''Repository Address''': Doheny Memorial Library, Los Angeles, CA 90089-1825
+:'''Contributing entity''': University of Southern California
+:'''Format (aat)''': posters
+:'''Series''': USC Japanese poster collection: Posters of commercial products and companies
+:'''Place of Publication (of the Origianal Version)''': [Yonezawa, Japan]
+:'''References''': http://www.lib.kobe-u.ac.jp/das/jsp/ja/ContentViewM.jsp?METAID=00834191&TYPE;=HTML_FILE&POS;=1 [Article about the brewing company] "Yonezawa Taika to kigyō" in Kahoku Shinpō (May 29, 1917) "米沢大火と機業" in 河北新報 ❧ http://www.lib.kobe-u.ac.jp/das/jsp/ja/ContentViewM.jsp?METAID=00482011&TYPE;=HTML_FILE&POS;=1 [Article about the brewing company] "Risaigo no Yonezawa" in Jiji Shinpō (June 19-July 3, 1917) "罹災後の米沢" in 時事新報 ❧ http://sml.co.jp/documents/toppan-ichida.html?page=1 [Website about the printing company] Ōsaka no Meiji, Taishō, Shōwa no karā insatsu: Ichida Kōshirō to sono jidai, 1885-1927 大阪の明治・大正・昭和初期のカラー印刷: 市田幸四郎とその時代, 1885-1927
+:'''Subject (lcsh)''': Rice wines
+:'''Repository Email''': http://www.usc.edu/libraries/archives/arc/libraries/eastasian/japan/index.php
+:'''Geographic Subject (Country)''': Japan
+:'''Subject''': Sake; Sake brewery}}
+|date=1915/1923
+|author={{unknown|1=author}}
+|source=http://digitallibrary.usc.edu/cdm/ref/collection/p15799coll58/id/31484
+}}
+
+== {{int:license-header}} ==
+{{PD-art-two|PD-Japan-organization|PD-1923}}
+
+[[Category:Rare books and manuscripts in the USC digital library]]
+[[Category:Images from USC Digital Library uploaded by Fæ]]
+[[Category:Sake advertisements]]
+[[Category:Kimono in art]]
+[[Category:1910s posters of Japan]]
+[[Category:Alcohol advertising illustrated posters of Japan]]

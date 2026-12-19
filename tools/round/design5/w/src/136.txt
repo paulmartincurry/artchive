@@ -1,0 +1,51 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Vinhos_do_Porto_de_J._H._Andresen_Succes(ores),_Porto_-_affiche_-_(Leonetto)_Cappiello_-_btv1b90151118.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Vinhos do Porto de J. H. Andresen Succes[ores], Porto : [affiche] / [Leonetto] Cappiello
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[Vercasson] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1911
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=140|height=99}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb398358094}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/14)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90151118}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+rn advertising", Cappiello revolutionized commercial graphic design at the turn of the 20th century. Unlike his Belle Époque predecessors—such as Jules Chéret and Alphonse Mucha, whose posters relied on intricate, painterly detail and elaborate backgrounds—Cappiello introduced a new visual formula. He isolated brightly coloured, often surreal figures against flat, dark backgrounds to create brand images designed to capture the attention of fast-moving urban viewers. == Biography == === Early life and caricatures === Cappiello was born in Livorno, Tuscany. He had no formal academic art training. His first exhibition took place in 1892, when a painting was displayed at the mun
+
+Evidence strings:
+date = 1911
+Vercasson
+He isolated brightly coloured, often surreal figures against flat, dark backgrounds

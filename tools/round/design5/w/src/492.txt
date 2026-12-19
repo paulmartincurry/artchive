@@ -1,0 +1,29 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Matsya_Raja_Ravi_Varma_Press.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Matsya avatar by Raja Ravi Varma}}
+|date={{other date|s|1910}}-1920s
+|source=
+*http://spiralupward.com/?cat=44&paged=6
+*http://blog.visionaire.org/category/karma/
+|author= Raja Ravi Varma
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-India|PD-art}}
+
+[[Category:Matsya]]
+[[Category:Lithograph or Oleograph prints by Raja Ravi Varma Press]]
+[[Category:Anant Shivaji Desai]]
+
+From https://en.wikipedia.org/wiki/Raja_Ravi_Varma (fetched 19 Dec 2026):
+ Varma Press== thumb|Mrs. Ramanadha Rao and son Apparently on the advice of the then Dewan (Prime Minister) of Travancore, T. Madhava Rao, Ravi Varma started a lithographic printing press in Ghatkopar, Mumbai in 1894 and later shifted it to Malavli near Lonavala, Maharashtra in 1899. The oleographs produced by the press were mostly of Hindu gods and goddesses in scenes adapted mainly from the Mahabharata, the Ramayana and the Puranas. The Ravi Varma press was managed by Varma's brother, Raja Varma, but under their management, it was a commercial failure. By 1899 the press was deeply in debt and in 1901, the press was sold to his printing technician from Germany, Fritz Schleicher. Schleicher continued to print Ravi Varma's prints
+
+Evidence strings:
+Matsya avatar by Raja Ravi Varma
+{{other date|s|1910}}-1920s
+Lithograph or Oleograph prints by Raja Ravi Varma Press
+produced by the press were mostly of Hindu gods and goddesses in scenes adapted mainly from the Mahabharata, the Ramayana and the Puranas.

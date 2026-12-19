@@ -1,0 +1,32 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Absinthe_Ducros_fils._affiche,_Leonetto_Cappiello.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+
+{{LargeImage}}
+{{Information
+|Description={{fr|1=<br>'''Title :'''  Absinthe Ducros fils... : [affiche] / [Leonetto Cappiello]<br>'''Author :'''  Cappiello, Leonetto (1875-1942). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publisher :'''  [impr. Vercasson] ([Paris])<br>'''Publication date :'''  1901<br>'''Subject :'''  Boissons  <br>'''Set notice :'''  http://catalogue.bnf.fr/ark:/12148/cb39835742p<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  french<br>'''Format :''' 1 est. : lithogr. en coul. ; 142 x 102 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b9014982s<br>'''Source :'''  Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/2)-ROUL<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  30/04/2011
+}}
+|Date=1901
+|Source={{Gallica|btv1b9014982s}}
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1901 posters of France]]
+[[Category:Alcohol advertising posters of France]]
+[[Category:Établissements Vercasson]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Absinthe advertisements]]
+[[Category:Alcohol in Art Nouveau]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+His brother Oreste married Camille Müller, sister of the painter Alfredo Müller. === Career in poster design === ==== The Vercasson period (1900–1914) ==== thumb|upright|Le Frou-frou, 1899. Cappiello's transition to poster art began in earnest in 1899 with a commission for the journal Le Frou-Frou. In 1900, he signed an exclusive contract with the French printer and publisher Pierre Vercasson. Vercasson sought to bring dynamic color to French street advertising and recognized that Cappiello's simplified visual style could offer advertisers unprecedented visual impact. Under Vercasson, Cappiello abandoned the complex narrative backgrounds typical of late 19th-century posters. Instead, he 
+
+Evidence strings:
+Date=1901
+impr. Vercasson
+In 1900, he signed an exclusive contract with the French printer and publisher Pierre Vercasson.

@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|"Contratto"; an advertisement for liquor.}}
+|Source=[http://www.art.com/products/p10022558-sb-i783234/leonetto-cappiello-contratto.htm]
+|Date=1922
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-1923|deathyear=1942}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Cappiello+Contratto.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2007-02-27 01:42 || 236×350× (14561 bytes) || [[:en:User:NickElstrott|NickElstrott]] || ''<nowiki></nowiki>''
+|}
+
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]

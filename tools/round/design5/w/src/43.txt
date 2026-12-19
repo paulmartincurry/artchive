@@ -1,0 +1,52 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Bourdou_grand_quinquina_ap%C3%A9ritif_contre_les_fi%C3%A8vres_-_affiche_-_Leonetto_Cappiello_-_btv1b52510715z.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Bourdou grand quinquina apéritif contre les fièvres : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[impr. Devambez] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1926
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=160|height=120}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb39835759d<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb39835759d}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, ENT DN-1 (CAPPIELLO, Leonetto /15)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b52510715z}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+ work for brands such as Pirelli, Chocolat Klaus, and Kub bouillon, as well as promotional posters for entertainer Mistinguett at the Casino de Paris. He remained under contract with Devambez until 1936. == Death and legacy == Cappiello died in Cannes on the French Riviera in 1942 at the age of 66. Over a career spanning more than four decades, Cappiello designed over 530 commercial and theatrical posters. His emphasis on psychological association, visual economy, and iconic brand characters laid the foundation for modern commercial marketing and heavily influenced the Art Deco style of poster design in the 1920s and 1930s. Original prints of his work are held in major international museums, includin
+
+Evidence strings:
+date = 1926
+impr. Devambez
+Over a career spanning more than four decades, Cappiello designed over 530 commercial and theatrical posters.

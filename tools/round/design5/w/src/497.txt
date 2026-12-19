@@ -1,0 +1,49 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ma%C3%AEtres_de_l'affiche_V_2_-_Pl_72_-_Giovanni_Mataloni_(cropped).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Photograph
+ |photographer = Giovanni Maria Mataloni
+ |title = {{fr|1=Pl 72 - Giovanni Mataloni }}
+ |description = {{fr|1=Pl 72 - Giovanni Mataloni }}
+ |depicted people = 
+ |depicted place = 
+ |date = 1895
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |references = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |source = [https://gallica.bnf.fr/ark:/12148/bpt6k1521550v/f1.item Les Maîtres de l'Affiche vol 2] sur Gallica
+ |permission = 
+ |other_versions = {{Extracted from|1=Maîtres de l'affiche V 2 - Pl 72 - Giovanni Mataloni.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Maîtres de l'affiche - vol. 2]]
+[[Category:Posters by Giovanni Maria Mataloni]]
+
+[[Category:Uploaded with pattypan]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Sunflowers in Art Nouveau]]
+
+From https://it.wikipedia.org/wiki/Giovanni_Maria_Mataloni (fetched 19 Dec 2026):
+sistono discordanze: alcune fonti riportano Giovanni Mario Mataloni, altre (famiglia inclusa) Giovanni Maria Mataloni. Negli ultimi anni si dedicò al ritratto, in particolare di bambini e di donne, utilizzando pastelli dai toni più delicati, con felice e minuto tratteggio. ==Principali manifesti== *1895 - Società Anonima per l'Incandescenza a Gas - Brevetto Auer *1897 - La Tribuna *1898 - Pillole Ricostituenti Formula Grocco - Società Anonima Prodotti Chimici Cesare Pegna & Figli, Firenze *1902 - Associazione Artistica Internazionale - Natale di Roma *1904 - Associazione Artistica Internazionale - Festa di Cervara *1905 - IX Centenario della Badia Greca di
+
+From https://en.wikipedia.org/wiki/Les_Ma%C3%AEtres_de_l%27Affiche (fetched 19 Dec 2026):
+hon (1895) | editor = Chaix | category = Poster Art | frequency = monthly | format = 40×29cm | founder = Jules Chéret | first_issue = December 1895 | final_issue = November 1900 | country = Paris, France | total_circulation = 256 plates in 5 volumes }} Maîtres de l'Affiche ('Masters of the Poster') refers to a series of 256 colour lithographic plates from an art publication (1895-1900) during the Belle Époque in Paris, France. The collection contained reproductions from the original works of ninety-seven artists in a smaller {{cvt|40x29|cm}} format, and was bundled and edited by Jules Chéret, the father of poster art. ==Publication== The varied selection of prints were sold in pa
+
+From https://en.wikipedia.org/wiki/Les_Ma%C3%AEtres_de_l%27Affiche (fetched 19 Dec 2026):
+ = December 1895 | final_issue = November 1900 | country = Paris, France | total_circulation = 256 plates in 5 volumes }} Maîtres de l'Affiche ('Masters of the Poster') refers to a series of 256 colour lithographic plates from an art publication (1895-1900) during the Belle Époque in Paris, France. The collection contained reproductions from the original works of ninety-seven artists in a smaller {{cvt|40x29|cm}} format, and was bundled and edited by Jules Chéret, the father of poster art. ==Publication== The varied selection of prints were sold in packages of four and delivered monthly to subscribers. On sixteen occasions during the selling period between December 1895 through November 190
+
+Evidence strings:
+Pl 72 - Giovanni Mataloni
+1895 - Società Anonima per l'Incandescenza a Gas - Brevetto Auer
+refers to a series of 256 colour lithographic plates from an art publication (1895-1900)
+The collection contained reproductions from the original works of ninety-seven artists in a smaller

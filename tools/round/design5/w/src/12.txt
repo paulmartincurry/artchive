@@ -1,0 +1,52 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Agua_de_los_Carmelitas_Boyer_Es_la_Salud_-_affiche_-_(Leonetto)_Cappiello_-_btv1b9003887x.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Agua de los Carmelitas Boyer Es la Salud : [affiche] / [Leonetto] Cappiello
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[Vercasson] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1911
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=110|height=75}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb39835744c}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto)-FT6}}
+{{ARK-BNF|ark:/12148/btv1b9003887x}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+ps, dancers, or whimsical characters—set against dark, solid backdrops. His 1903 poster for Chocolat Klaus and is 1906 design for the green absinthe aperitif Maurin Quina (featuring a mischievous green devil sneaking a cork out of the bottle) exemplified this approach and solidified his reputation. Between 1901 and 1914, Cappiello produced hundreds of posters for Vercasson, establishing a new visual paradigm for 20th-century graphic advertising. During World War I, Cappiello temporarily suspended his commercial work to serve as an interpreter for the Italian military. ==== The Devambez period (1921–1936) ==== After the war, Cappiello resumed his poster production, si
+
+Evidence strings:
+date = 1911
+Vercasson
+Between 1901 and 1914, Cappiello produced hundreds of posters for Vercasson

@@ -1,0 +1,51 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Citronnades_%C3%A0_l'ananas_liqueurs_Briottet_-_affiche_-_Leonetto_Cappiello_-_btv1b90150145.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Citronnades à l'ananas liqueurs Briottet : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[impr. Vercasson] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1904
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=142|height=103}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb39835769q}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/4)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90150145}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+his career as a satirical caricaturist, gaining recognition for his published drawings in prominent Parisian and Italian journals, including Le Rire, Le Cri de Paris, Le Sourire, L'Assiette au Beurre, La Baïonnette, and Femina. His first album of caricatures, Lanterna Magica, was published in 1896. In 1898, he moved permanently to Paris, where his theatrical and society caricatures quickly made him a popular figure in artistic circles. In 1902, a 24-page album of his caricatures was published under the title Gens du Monde ("Society People") for L'Assiette au Beurre. The following year, he published Le Théâtre de Cappiello, a speci
+
+Evidence strings:
+date = 1904
+impr. Vercasson
+In 1898, he moved permanently to Paris

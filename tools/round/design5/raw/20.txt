@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+
+{{Information
+|Description={{fr|1=<br>'''Title :'''  Angelus liqueur des Salésiens de dom Bosco... : [affiche] ([Variante de format : 162 x 122 cm]) / [Leonetto] Cappiello<br>'''Author :'''  Cappiello, Leonetto (1875-1942). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publisher :'''  impr. P. Vercasson, 43, r. de Lancry (Paris)<br>'''Publication date :'''  1907<br>'''Subject :'''  Boissons  <br>'''Relationship :'''  http://catalogue.bnf.fr/ark:/12148/cb398357462<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  french<br>'''Format :''' 1 est. : lithogr. en coul. ; 162 x 122 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b90059444<br>'''Source :'''  Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/3)-GRAND ROUL<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  18/04/2011
+}}
+|Date=1907
+|Source={{Gallica|btv1b90059444}}
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1907 posters of France]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]

@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Shin-bijutsukai_vol1_0141.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Image from the Japanese periodical Shin-Bijutsukai (New Oceans of Art), that was published between 1901 and 1906. The magazine was edited by Furuya Kōrin (1875–1910) and Kamisaka Sekka (1866–1942), and was published by Unsōdō. The title page of the magazines contained this description in English: “New Monthly Magazine of Various Designs by the Famous Artists of To-Day”.}}
+{{fr|1=Image provenant du périodique mensuel japonais Shin-Bijutsukai, qui fut pulié entre 1901 et 1906 par la maison d'édition Unsōdō. Les éditeurs du magazine étaient Furuya Kōrin (1875–1910) et Kamisaka Sekka (1866–1942). La page de titre des magazines comportait cette description en anglais: “Nouveau magazine mensuel de designs variés par les célèbres artistes d'aujourd'hui”.}}
+|date=1902
+|source=Smithsonian Museum https://library.si.edu/digital-library/book/shinbijutsukai1 via Public Domain Review - https://publicdomainreview.org/collection/japanese-designs-1902/
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Shin-Bijutsukai]]
+
+From https://en.wikipedia.org/wiki/Shin-Bijutsukai (fetched 19 Dec 2026):
+s, has been described as: captivatingly abstract and layered, dislocating the imagination from place or period: pastel blobs beneath a translucent surface crackled with leaf shapes; oozing, cellular frames encasing beautiful plant matter; a forest whose canopy dissolves into a wash of spilled wine. The magazine was published in double-leafed format in the yamatotoji style. Shin-Bijutsukai was considered a long-running periodical, having published over 36 volumes that included work by numerous artists whose work was popular at the time. Copies of the publication are held in the permanent collection of the Smithsonian Institution, the Metropolitan Museum of Art and the
+
+Evidence strings:
+|date=1902
+published between 1901 and 1906
+The magazine was published in double-leafed format in the yamatotoji style.
