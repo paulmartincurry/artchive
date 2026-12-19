@@ -1,0 +1,49 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes,_a_sketch_(by)_Lily_Lewis_Rood_-_Ethel_Reed._LCCN2002721215.jpg), fetched 19 Dec 2026:
+File name: Pierre Puvis de Chavannes, a sketch (by) Lily Lewis Rood - Ethel Reed. LCCN2002721215.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Pierre Puvis de Chavannes, a sketch [by] Lily Lewis Rood / Ethel Reed.
+''Abstract/medium:'' 1 print : chromolithograph ; sheet 53.4 x 37.4 cm (poster format)}}
+|date=1895
+|author=Reed, Ethel, 1874-, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002721215
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/38200/38277v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002721215/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.38277}}
+|other_versions=<gallery>
+Pierre Puvis de Chavannes, a sketch (by) Lily Lewis Rood - Ethel Reed. LCCN2002721215.tif|<div style="text-align:center">tif<br>6,223 × 8,699</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Promotional goal: U.S. D41. 1895.
+*Inscribed on bottom center: "For Frances Benjamin Johnston, From Ethel Reed, hoping that there may be more!"
+*Exhibited: American Art Nouveau posters, Smithsonian Institution Traveling Exhibit, Dec. 1960 - Aug. 1965.
+*Exhibited: "Craft and Modernity : Professional Women Artists in Boston" at the Boston University Art Gallery, Boston, Massachusetts, Nov. - Jan. 2015.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=flowers · advertisements · book & magazine posters · chromolithographs · color}}
+{{Information field|name=Genre|value=Advertisements--1890-1900 · Book & magazine posters--1890-1900 · Chromolithographs--Color--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Drawings by Pierre Puvis de Chavannes]]
+[[Category:Chrysanthemums in Art Nouveau]]
+[[Category:Louis Prang & Company]]
+[[Category:Posters by Ethel Reed]]
+[[Category:1895 posters of the United States]]
+[[Category:Book posters of the United States]]
+
+From https://en.wikipedia.org/wiki/Ethel_Reed (fetched 19 Dec 2026):
+death. == Recognition after death == In March 2022, Poster House opened Ethel Reed: I Am My Own Person, a show featuring poster and magazine cover illustrations Reed designed in the late 19th and early 20th centuries. ==Works illustrated== * Boston Sunday Herald (1895) * Boston Illustrated (1895) * Lily Lewis Rood, Pierre Puvis de Chavannes: A Sketch (Boston: L. Prang & Co., 1895) * Albert Morris Bagby, Miss Träumerei: A Weimar Idyl (Boston: Lamson, Wolffe & Co., 1895) * Gertrude Smith, The Arabella and Araminta Stories (Boston: Copeland & Day, 1895) * Julia Ward Howe, Is Polite Society Polite? (Boston: Lamson, Wolffe & Co., 1895) * Charles Knowles Bolton,
+
+Evidence strings:
+Pierre Puvis de Chavannes, a sketch
+date=1895
+sheet 53.4 x 37.4 cm
+Lily Lewis Rood, Pierre Puvis de Chavannes: A Sketch (Boston: L.

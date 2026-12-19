@@ -1,0 +1,28 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Paul_Scheurich_-_Stop,_c._1910.jpg), fetched 19 Dec 2026:
+File name: Paul Scheurich - Stop, c. 1910.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{de|1= Werbeplakat von Paul Scheurich: "Stop" DRGM unentbehrlich für jeden Hämorrhoïdalleidenden}}
+|Source         = https://twitter.com/thomasragon/status/1037719171461730305
+|Author         = [[:Category:Paul Scheurich|Paul Scheurich]] (1883-1945)
+|Date           = {{other date|~|1910}}
+|Permission     =
+|other_versions =
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1945}}
+
+[[Category:Hollerbaum & Schmidt]]
+[[Category:Paul Scheurich]]
+[[Category:Advertising posters of Germany]]
+[[Category:1910 advertisements in Germany]]
+[[Category:1910 lithographs]]
+[[Category:Plakatstil]]
+
+From https://en.wikipedia.org/wiki/Paul_Scheurich (fetched 19 Dec 2026):
+== Scheurich began designing porcelain around 1910–1912 at the Schwarzburger Werkstätten.<sup>&#91;de&#93;</sup> He later worked with the Nymphenburg Porcelain Manufactory, KPM (Royal Porcelain Factory) Berlin, Hutschenreuther, and Staatliche Majolika Manufaktur<sup>&#91;de&#93;</sup> in Karlsruhe, before establishing his reputation at the Meissen Porcelain Manufactory. Between 1918 and 1936, Scheurich held an exclusive contract and a professorship at Meissen, where he produced figurative models influenced by Rococo traditions. His work reinterpreted 18th-century porcelain motifs while introducing modern thematic elements, often drawing from theater and ballet. M
+
+Evidence strings:
+Werbeplakat von Paul Scheurich: "Stop" DRGM unentbehrlich für jeden Hämorrhoïdalleidenden
+before establishing his reputation at the Meissen Porcelain Manufactory

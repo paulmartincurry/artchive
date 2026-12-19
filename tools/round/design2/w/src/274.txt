@@ -1,0 +1,41 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:%22Every_Girl_Pulling_For_Victory._Victory_Girls._United_War_Work_Campaign.%22_-_NARA_-_512614.jpg), fetched 19 Dec 2026:
+File name: "Every Girl Pulling For Victory. Victory Girls. United War Work Campaign." - NARA - 512614.jpg
+
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = "Every Girl Pulling For Victory. Victory Girls. United War Work Campaign."
+ | Scope and content       = 
+ | General notes           = 
+ | ARC                     = 512614
+ | Local identifier        = 4-P-176
+ | Creator                 = U.S. Food Administration. Educational Division. Advertising Section.	 (01/15/1918 - 01/1919)
+ | Author                  = 
+ | Place                   = 
+ | Location                = Still Picture Records Section, Special Media Archives Services Division (NWCS-S), National Archives at College Park, 8601 Adelphi Road, College Park, MD, 20740-6001.
+ | Date                    = {{other date|circa|1918|1918}}
+ | Record group            = Record Group 4: Records of the U.S. Food Administration, 1917 - 1920
+ | Record group ARC        = 333
+ | Series                  = World War I Posters, compiled 1917 - 1919
+ | Series ARC              = 512439
+ | File unit               = 
+ | File unit ARC           = 
+ | Variant control numbers = NAIL Control Number: NWDNS-4-P-176
+ | TIFF                    =
+ | Other versions          = <gallery>
+File:"Every_Girl_Pulling_For_Victory._Victory_Girls._United_War_Work_Campaign."_-_NARA_-_512614.tif|.tif
+File:"Every_Girl_Pulling_For_Victory._Victory_Girls._United_War_Work_Campaign."_-_NARA_-_512614.jpg|.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{NARA-cooperation}}
+{{PD-US-expired}}
+
+[[Category:Boats in art]]
+[[Category:United War Work Campaign posters]]
+[[Category:Posters by Edward Penfield]]
+
+Evidence strings:
+Every Girl Pulling For Victory. Victory Girls. United War Work Campaign
+U.S. Food Administration
+Posters by Edward Penfield

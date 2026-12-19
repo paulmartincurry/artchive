@@ -1,0 +1,32 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Plakat_f%C3%BCr_%E2%80%9EFrommes_Kalender%E2%80%9C_-_1899.jpeg), fetched 19 Dec 2026:
+File name: Kolo Moser - Plakat für „Frommes Kalender“ - 1899.jpeg
+=={{int:filedesc}}==
+{{Artwork
+|Title={{title|lang=de|Plakat für „Frommes Kalender“}} 
+|Technique={{technique|lithograph|color=color}} 
+|Dimensions=94,7 x 62,2 cm
+|Location=
+|institution = {{Institution:Austrian National Library}}
+|Notes=Druck: Albert Berger, Wien
+|ID= 
+|Source=repro from artbook
+|Year=1899
+|Artist={{Creator:Koloman Moser}}
+|Permission={{PD-old}}
+|Other versions=
+}}
+
+[[Category:Posters by Koloman Moser]]
+[[Category:Carl Fromme]]
+[[Category:Works of Koloman Moser in the Austrian National Library (Vienna)]]
+[[Category:Hans Sachs collection]]
+[[Category:1899 posters]]
+[[Category:Art Nouveau women]]
+[[Category:Art Nouveau typography]]
+[[Category:Hourglasses in art]]
+[[Category:Albert Berger (printing company)]]
+
+Evidence strings:
+|Title={{title|lang=de|Plakat für „Frommes Kalender“}}
+|Notes=Druck: Albert Berger, Wien
+|Dimensions=94,7 x 62,2 cm

@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Georges_de_Feure_-_Affiche_Jane_Derval.jpg), fetched 19 Dec 2026:
+File name: Georges de Feure - Affiche Jane Derval.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist = Georges de Feure
+ |author = 
+ |title = {{fr=Georges de Feure - Affiche Jane Derval }}
+ |description = {{fr=Georges de Feure - Affiche Jane Derval }}
+ |date = 1900
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |place of creation = 
+ |source = [https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22Georges%20de%20Feure%22%29&lang=fr&suggest=0 Georges de Feure] sur Gallica
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Posters by Georges de Feure]]
+[[Category:Uploaded with pattypan]]
+
+From https://en.wikipedia.org/wiki/Georges_de_Feure (fetched 19 Dec 2026):
+sakademie van beeldende kunsten in Amsterdam, which he did however leave very quickly for Paris in 1889, since he felt that formal academic training had nothing to offer him. Being of very independent nature, de Feure never again took up formal artistic studies, and forged his own independent path. He was however influenced by Jules Chéret in his posters for the café concert but most likely was never his pupil and became the key designer of Siegfried Bing for L'Art Nouveau. He showed work in the Exposition Universelle de Paris exhibition in 1900. He designed furniture, worked for newspapers, created theatre designs for Le Chat Noir cabaret and posters. In August 1901, 
+
+Evidence strings:
+Affiche Jane Derval
+date = 1900
+He was however influenced by Jules Chéret in his posters for the café concert

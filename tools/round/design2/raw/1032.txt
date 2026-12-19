@@ -1,0 +1,53 @@
+File name: Folies Bergère. Liane de Pougy - affiche - Paul Berthon - btv1b53254636w.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul (1872-1934). Illustrateur
+ |title              = Folies Bergère. Liane de Pougy : [affiche] / Paul Berthon
+ |description        = {{fr|1=Sujet : Spectacles et divertissements divers
+Danse
+Référence bibliographique : Victor Arwas, Berthon &amp; Grasset, Academy Editions, 1978
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Société des Imp[rime]ries Lemercier (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1892
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=160|height=62}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb47015474h<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb47015474h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, ENT DO-1 (BERTHON, Paul)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b53254636w}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1934}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1892)]]
+[[Category:Liane de Pougy]]
+[[Category:Posters of Folies Bergère]]
+[[Category:1892 posters of France]]
+[[Category:Posters of Liane de Pougy]]
+[[Category:Posters by Paul Berthon]]
+[[Category:Spider webs in art]]
+[[Category:Irises in Art Nouveau]]

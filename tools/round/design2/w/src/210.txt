@@ -1,0 +1,29 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:1920._%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5_%D0%BC%D0%B0%D1%8F_-_%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA_%D1%82%D1%80%D1%83%D0%B4%D0%B0._%D0%94%D0%B0_%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5_%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B0%D1%82%D0%B0!.jpg), fetched 19 Dec 2026:
+File name: 1920. Первое мая - праздник труда. Да здравствует международное единение пролетариата!.jpg
+== {{int:filedesc}} ==
+{{Information
+| Description = 
+{{en|Soviet Poster}}
+{{ru|Первое мая - праздник труда. Да здравствует международное единение пролетариата!}}
+| Source      = 
+* https://search.rsl.ru/ru/record/01006686120
+* http://www.russianposter.ru/archive.php?sid=Yv13y0tudVBvNa&rid=31110290600014
+| Date        = 1920
+| Author      = {{Creator:Dmitry Moor}}
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Military posters of the Soviet Union]]
+[[Category:Military in Soviet art and propaganda]]
+[[Category:Budenovkas in art]]
+[[Category:1920 posters of Russia]]
+[[Category:Soviet posters of the Civil war of Russia]]
+
+Evidence strings:
+Первое мая - праздник труда. Да здравствует международное единение пролетариата!
+| Date = 1920

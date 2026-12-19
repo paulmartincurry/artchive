@@ -1,0 +1,20 @@
+File name: HOHLWEIN, Ludwig. Spaten Bräu, Munich.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Spaten-Bräu München.''<br>
+Poster by [[:en:Ludwig Hohlwein|Ludwig Hohlwein]] circa 1933. <br>
+'''[[:en:Spatenbräu|Spatenbräu]]''' is a brewery in Munich, Germany, with a history going back to 1397. Since 1922, the brewery has been part of Spaten-Franziskaner-Bräu GmbH, which has itself been part of the Spaten-Franziskaner-Bräu group since 1997. It is now owned by the Anheuser-Busch-InBev brewery group. }}
+|date=1933
+|source=https://www.flickr.com/photos/72185053@N00/49788549568/
+|author={{creator:Ludwig Hohlwein}} Halloween HJB 2016
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}{{FlickreviewR|status=passed|author=Halloween HJB|sourceurl=https://flickr.com/photos/72185053@N00/49788549568|archive=|reviewdate=2024-12-27 00:32:19|reviewlicense=cc-zero|reviewer=FlickreviewR 2}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Spatenbräu]]
+[[Category:Beer in art]]
+[[Category:Beer steins of Germany]]

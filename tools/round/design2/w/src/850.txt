@@ -1,0 +1,109 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_by_Alfred_Tennyson_MET_DP824532.jpg), fetched 19 Dec 2026:
+File name: Idylls of the King by Alfred Tennyson MET DP824532.jpg
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Louis John Rhead|R. H. Russell}}
+ |author             = 
+ |title              = Idylls of the King by Alfred Tennyson
+ |description        = ; Print; Prints
+ |object type        = 
+ |date               = 1898
+ |medium             = Commercial relief process and letterpress
+ |dimensions         = Sheet: 14 9/16 × 12 1/2 in. (37 × 31.8 cm)
+Image: 12 5/16 × 9 7/16 in. (31.2 × 24 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 1989.1032.9
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Purchase, The Lauder Foundation, Evelyn H. and Leonard A. Lauder Fund Gift, 1989
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/362658{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Idylls of the King by Alfred Tennyson MET DP824532
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/DP824532.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"1989.1032.9","artist":"Louis John Rhead|R. H. Russell","author":null,"credit line":"Purchase, The Lauder Foundation, Evelyn H. and Leonard A. Lauder Fund Gift, 1989","date":"1898","demo":null,"department":"Drawings and Prints","description":"; Print; Prints","dimensions":"Sheet: 14 9\/16 \u00d7 12 1\/2 in. (37 \u00d7 31.8 cm)\nImage: 12 5\/16 \u00d7 9 7\/16 in. (31.2 \u00d7 24 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Commercial relief process and letterpress","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/362658","strict":null,"title":"Idylls of the King by Alfred Tennyson","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Idylls of the King by Alfred Tennyson MET DP824532","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/DP824532.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;Sheet: 14 9/16 × 12 1/2 in. (37 × 31.8 cm)
+Image: 12 5/16 × 9 7/16 in. (31.2 × 24 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Idylls of the King by Alfred Tennyson&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Publisher&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;1989.1032.9&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1898&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Commercial relief process and letterpress&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1898&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Print&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Louis John Rhead|R. H. Russell&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1898&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1926      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;American, born England, 1857–1926|American, New York&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;American&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Rhead, Louis John|Russell, R. H.&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Purchase, The Lauder Foundation, Evelyn H. and Leonard A. Lauder Fund Gift, 1989&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Prints&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/362658&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1857      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;362658&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/DP824532.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Idylls of the King by Alfred Tennyson MET DP824532&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+
+[[Category:Idylls of the King]]
+[[Category:Poetry books by Alfred, Lord Tennyson]]
+[[Category:Illustrations to Alfred Lord Tennyson's works]]
+[[Category:Posters by Louis Rhead|R. H. Russell]]
+[[Category:1898 posters of the United States]]
+[[Category:Prints in the Metropolitan Museum of Art]]
+
+From https://en.wikipedia.org/wiki/Louis_Rhead (fetched 19 Dec 2026):
+gazine, Ladies Home Journal and Scribner's Magazine. An exhibition of his work was organized by the Salon des Cent in Paris. Three of his posters were published in Les Maîtres de l'Affiche. In 1895 he won a Gold Medal for Best American Poster Design at the first International Poster Show in Boston. By the late 1890s, the popularity of poster art declined, and Rhead turned his skills to book illustration. Between 1902 and his death in 1926, Rhead illustrated numerous children's books published by Harpers and others. Most notable among these were editions of: Robin Hood, The Swiss Family Robinson, Robinson Crusoe, The Deerslayer, Treasure Island, Kidnapped and Heidi. ==Angling== Rhead was an avid fly
+
+Evidence strings:
+date = 1898
+37 × 31.8 cm
+By the late 1890s, the popularity of poster art declined, and Rhead turned his skills to book illustration.

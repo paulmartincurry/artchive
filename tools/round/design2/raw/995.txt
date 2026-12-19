@@ -1,0 +1,28 @@
+File name: Poster, Herrsching Keramische Werkstätten, 1910 (CH 18702039).jpg
+== {{int:filedesc}} ==
+{{Artwork
+| title = {{en|1=Poster, Herrsching Keramische Werkstätten, 1910}}
+| description = {{en|1=<nowiki>In upper half, still-life of three vases sitting before a tiled wall with apparatus of a potter's wheel in the upper left corner.  Lower half, filled with text.</nowiki>}}
+| artist = {{Unknown|1=Artist}}
+| medium = lithograph on paper, lined
+| dimensions = Overall: 123 x 85 cm (48 7/16 x 33 7/16 in.)
+| credit line = Gift of the Eric Kellenberger Collection, Switzerland and museum purchase from General Acquisitions Endowment
+| date = 1910
+| source = [https://collection.cooperhewitt.org/objects/18702039 Catalog] [https://images.collection.cooperhewitt.org/20739_354322c2a11b970a_x.jpg Photo]
+| accession number = 2005-12-1
+| institution = {{Institution:Cooper Hewitt, Smithsonian Design Museum}}
+| department = Drawings, Prints, and Graphic Design
+| notes = 
+* Type: poster
+* Inscribed: Inscribed on stone in blue above image:  HERRSCHING; below image, KERAMISCHE/WERKSTATTEN/MUENCHEN/HERRSCHING/VERKAUFSSTELLE/IN MUENCHEN//MAFFEISTR.NO 9; in red rectangle to lower left of image:  LUDWIG HOHLWEIN/MUNCHEN; in lower center:
+* Period: Jugendstil
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-70-1923}}
+
+[[Category:Posters in the Cooper Hewitt, Smithsonian Design Museum]]
+[[Category:Lithographs in the Cooper–Hewitt, Smithsonian Design Museum]]
+[[Category:Images uploaded by Fæ]]
+[[Category:1910 posters of Germany]]
+[[Category:Posters by Ludwig Hohlwein]]

@@ -1,0 +1,22 @@
+File name: Alfons Mucha - The Arts Painting, 1898.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=The Arts: Painting}}
+|Description = 
+|Date = 1898
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|60|38}}
+|gallery = 
+|Source = [https://rueroyalefinearts.com/shop/art-nouveau/alphonse-mucha/the-arts-painting-by-alphonse-mucha/][https://www.muchafoundation.org/en/gallery/themes/theme/art-posters/object/91]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+[[Category:The Arts - Alfons Mucha (1898)]]

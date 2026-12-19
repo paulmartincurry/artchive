@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Edward_Penfield,_Harper's_August,_1897.jpg), fetched 19 Dec 2026:
+File name: Edward Penfield, Harper's August, 1897.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description=Woman with Harper’s Magazine walking by covered beach chair, houses on boardwalk in background. Four-color lithograph: yellow, red, blue and green. 
+|Source={{LOC-image|id=cph.3b48364}}
+*Restoration by [[User:trialsanderrors|trialsanderrors]]: [https://www.flickr.com/photos/trialsanderrors/3038263766/ Edward Penfield: Harper's August, 1897]
+|Date=1897-08
+|Author={{Creator:Edward Penfield}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-US-1923}}
+
+[[Category:Harper's Magazine posters, 1897|08]]
+[[Category:Posters by Edward Penfield]]
+[[Category:August 1897]]
+[[Category:1897 lithographs]]
+
+Evidence strings:
+Woman with Harper’s Magazine walking by covered beach chair
+Four-color lithograph: yellow, red, blue and green

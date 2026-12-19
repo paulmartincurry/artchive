@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Poster_for_the_10th_Anniversary_of_the_Independence_of_the_Republic_of_Czechoslovakia,_1928.jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - Poster for the 10th Anniversary of the Independence of the Republic of Czechoslovakia, 1928.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=Poster for the 10th Anniversary of the Independence of the Republic of Czechoslovakia}}
+|Description = 
+|Date = 1928
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|121|83.5}}
+|gallery = 
+|Source = [https://museoteca.com/r/fr/work/25718/mucha_alphonse/1918_1928_poster_for_the_10th_anniversary_of_the_independence_of_the_republic_of_czechoslovakia/!/][https://www.muchafoundation.org/en/gallery/browse-works/object/173]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+anvas hard to obtain. He continued his work after the war ended, when the new Czechoslovak Republic was created. The cycle was completed in 1928 in time for the tenth anniversary of the proclamation of the Czechoslovak Republic.{{citation needed|date=July 2019}} Under the conditions of his contract he donated his work to the city of Prague in 1928. The Slav Epic was shown in Prague twice in his lifetime, in 1919 and 1928. After 1928 it was rolled up and put into storage.{{Sfn|Sato|2015|page=78}} From 1963 until 2012 the series was on display in the chateau in Moravský Krumlov in the South Moravian Region in the Czech Republic. In 2012 the se
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+{{Short description|Czech painter, illustrator and graphic artist (1860–1939)}} {{Use dmy dates|date=December 2025}} {{Use British English|date=June 2026}} {{Infobox artist | name = Alphonse Mucha | image = Photographic selfportrait of Alfons Mucha, 1928 (2).jpg | caption = Mucha in 1928 | birth_name = Alfons Maria Mucha | birth_date = {{Birth date|1860|07|24|df=y}} | 
+
+Evidence strings:
+|Title = {{title|en=Poster for the 10th Anniversary of the Independence of the Republic of Czechoslovakia}}
+|Date = 1928
+he donated his work to the city of Prague in 1928
+1860

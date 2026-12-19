@@ -1,0 +1,15 @@
+File name: La Passion 1904.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{az|1=Muxanın 1904-cü ildə "La Passion" dini tamaşası üçün çəkdiyi plakat. Bu, rəssamın dini mövzuda işlədiyi ilk plakat olub. Onu çəkdikdən sonra ABŞ-a köçmüşdür.}}
+|date=2025.05.07
+|source={{own}}
+|author=[[User:Qrup133|Qrup133]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Posters by Alfons Mucha]]

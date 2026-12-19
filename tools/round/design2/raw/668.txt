@@ -1,0 +1,39 @@
+File name: Fairy tales, Mabel F. Blodgett - 10871801484.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Local Accession Number: 2012.AAP.431
+Title: Fairy tales, Mabel F. Blodgett
+Creator/Contributor: Reed, Ethel, b. 1874 (artist)
+Created/Published: Boston ; New York : Lamson, Wolffe & Co. 
+Date issued: 1895 (inferred)
+Physical description: 1 print (poster) : lithograph, color ; 68 x 49 cm. 
+Summary: A girl sits with her head in her hands. 
+Genre: Book & magazine posters; Lithographs
+Subjects: Girls
+Notes: Title from item.; Copyright, 1895 by Lamson, Wolffe & Co.
+Date note: Date from: American Art Posters of the 1890s in the Metropolitan Museum of Art, Including the Leonard A. Lauder Collection.
+Statement of responsibility: Ethel Reed
+Collection: American Art Posters 1890-1920
+Location: Boston Public Library, Print Department
+Rights: No known restrictions.}}
+|date=2013-09-03 10:03:44
+|source=https://www.flickr.com/photos/24029425@N06/10871801484/
+|author=Boston Public Library
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10871801484|archive=|reviewdate=2021-04-28 08:10:50|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Blodgett (surname)]]
+[[Category:Lamson, Wolffe and Company]]
+[[Category:Fairy tale illustrations]]
+[[Category:Mabel (given name)]]
+[[Category:1895 posters of the United States]]
+[[Category:Posters by Ethel Reed]]
+[[Category:American art posters 1890-1920 in Boston Public Library]]
+[[Category:Book posters of the United States]]
+{{ImageNote|id=1|x=1172|y=1830|w=27|h=27|dimx=1453|dimy=2000|style=2}}
+1895
+{{ImageNoteEnd|id=1}}

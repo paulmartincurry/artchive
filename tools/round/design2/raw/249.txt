@@ -1,0 +1,33 @@
+File name: Podarok panu.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description    = {{en|1=''A Red Present for a White Lord'' (1920), a Soviet propaganda poster by Dmitry Moor (1883-1946).}}
+{{ru|Красный подарок белому пану. Двинь-ка этим чемоданчиком пана в лоб.}}
+|Source         = * http://www.russianavantgard.com/Artists/moor/moor_krasnyi_podarok_belomu_panu.html
+* http://digitalgallery.nypl.org/nypldigital/dgkeysearchdetail.cfm?trg=1&strucID=1028482&imageID=1569237
+* http://www.artvalue.com/auctionresult--moor-dmitri-stakhievich-1883-1-krasniy-podarok-belomu-panu-2802070.htm
+|Date           = 1920
+|Author         = {{Creator:Dmitry Moor}}
+|Permission     = 
+|Other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-Russia-expired}}
+
+== {{Original upload log}} ==
+
+{{transferred from|en.wikipedia||ftcg}} {{original description page|en.wikipedia|Podarok_panu.jpg}}
+
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 12:56, 27 November 2006 || 400 × 558 (93,718 bytes) || {{uv|Ghirlandajo|w:en:}} || <nowiki>''A Red Present for a White Pan'' (1920), a Soviet propaganda poster by Dmitry Moor (1883-1946). {{PD-Russia}}</nowiki>
+|}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Military industry]]
+[[Category:1920 posters of Russia]]
+[[Category:Soviet posters of the Civil war of Russia]]
+[[Category:Propaganda posters of the Soviet Union]]
+[[Category:Soviet posters of the Polish-Soviet War]]

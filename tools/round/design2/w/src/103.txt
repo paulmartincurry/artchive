@@ -1,0 +1,37 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Cycles_Waverley_affiche_Mucha_1898.jpg), fetched 19 Dec 2026:
+File name: Cycles Waverley affiche Mucha 1898.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata=Q125091786
+|Source={{repro from art book}} - Jack Rennert, ''100 ans d'affiches de cycles'' 1973, Darien House Inc. New York. Édition française : 1974, Henri Veydier, Paris. Isbn:2851990144
+|other_versions=[[File:Poster Waverley Cycles.jpg|180 px]]
+}}
+
+{{Information
+|Description=
+{{fr|1=Affiche publicitaire française pour Waverley Cycles, entreprise américaine de fabrication de [[:fr:Vélo|vélos]], par {{wf|Alfons Mucha}} (1898).}}
+|Source=Jack Rennert, 100 ans d'affiches de cycles 1973, Darien House Inc. New York. Édition française : 1974, Henri Veydier, Paris. Isbn:2851990144.
+|Author=Alfons Mucha (1860-1939)
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:QI images by Siren-Com]]
+[[Category:Posters by Alfons Mucha]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+[[Category:1898 posters of France]]
+[[Category:Art Nouveau women with hair flowers]]
+[[Category:Bicycle advertisement posters in France]]
+[[Category:1898 advertisements]]
+[[Category:Bicycles in Art Nouveau]]
+{{QualityImage}}
+[[Category:Quality images of posters]]
+[[Category:Indiana Bicycle Company]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+ois (1897) The success of the Bernhardt posters brought Mucha commissions for advertising posters. He designed posters for JOB cigarette papers, Ruinart Champagne, Lefèvre-Utile biscuits, Nestlé baby food, Idéal Chocolate, the Beers of the Meuse, Moët & Chandon champagne, La Trappistine brandy, and Waverly and Perfect bicycles.{{Sfn|Sato|2015|pages=26–36}} His posters focused almost entirely on beautiful women in lavish settings with their hair usually curling in arabesque forms and filling the frame. His poster for the railway line between Paris and Monaco-Monte Carlo (1897) did not show a train or any identifiable scen
+
+Evidence strings:
+Affiche publicitaire française pour Waverley Cycles, entreprise américaine de fabrication de
+Waverly and Perfect bicycles

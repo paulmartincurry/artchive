@@ -1,0 +1,37 @@
+File name: William Caxton made his own ink, but you can have yours made by The Ault & Wiborg Co. LCCN91483115.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' William Caxton made his own ink, but you can have yours made by The Ault & Wiborg Co.
+''Abstract/medium:'' 1 print : color ; sheet 52 x 35 cm (poster format)}}
+|date=1896
+|author=Rhead, Louis, 1857-1926, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/91483115
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/43200/43211v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/91483115/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.43211}}
+|other_versions=<gallery>
+William Caxton made his own ink, but you can have yours made by The Ault & Wiborg Co. LCCN91483115.tif|<div style="text-align:center">tif<br>3,970 × 5,220</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*18805H(?) U.S. Copyright Office
+*"The Caxton Press."
+*Title from item.
+*Forms part of the Artist poster filing series (Library of Congress)
+*Promotional goal: U.S. C29. 1896}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=caxton, william · approximately 492 · ault & wiborg company · products & displays · ohio · cincinnati · printing industry · printing presses · posters · prints · color}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Louis Rhead]]
+[[Category:Ault & Wiborg Company]]
+[[Category:Printing presses in art]]
+[[Category:1896 posters of the United States]]
+[[Category:William Caxton]]

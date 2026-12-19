@@ -1,0 +1,35 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Maison_moderne_advertisement.jpg), fetched 19 Dec 2026:
+File name: Maison moderne advertisement.jpg
+== {{int:filedesc}} ==
+{{artwork
+|Description={{en|1=An advertisement for the Art Nouveau gallery "La Maison Moderne".}} {{fr|1=Publicité de Manuel Orazi pour « La Maison moderne », vers 1902.}}
+|Source=https://www.flickr.com/photos/lineae/5352216130/in/set-72157625689072371
+|Date=1902
+|Author= {{creator:Manuel Orazi}}
+|Permission=
+|other_versions=[[file:Manuel Orazi - La Maison moderne.jpg|100px]]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1934}}
+
+[[Category:Art Nouveau posters|Manuel Orazi]]
+[[Category:1902 advertisements|Manuel Orazi]]
+[[Category:Julius Meier-Graefe]]
+[[Category:Art Nouveau women]]
+[[Category:Art Nouveau typography]]
+[[Category:La (text)]]
+[[Category:Lunaria annua in Art Nouveau]]
+[[Category:Posters by Manuel Orazi]]
+
+From https://en.wikipedia.org/wiki/Manuel_Orazi (fetched 19 Dec 2026):
+ an early Art Deco French edition of the 1891 one-act play by Oscar Wilde, Salome. He made jewelry designs that were displayed at Maison de l'Art Nouveau in 1896. In 1899 he designed some of the first pieces of jewelry for the Maison Arnould. His jewelry designs were also sold at La Maison Moderne. Orazi designed one of the best known posters for La Maison Moderne as well as the cover of one of La Maison Moderne's catalogs which features Cleo de Merode in profile, perhaps wearing a design by Henri Van de Velde. For her theater at the Universal Exposition in Paris in 1900, Loie Fuller commissioned Orazi to create the poster, which was printed in three edition
+
+From https://en.wikipedia.org/wiki/Manuel_Orazi (fetched 19 Dec 2026):
+ Les Fleurs du mal (1934) by Baudelaire Orazi illustrated an early Art Deco French edition of the 1891 one-act play by Oscar Wilde, Salome. He made jewelry designs that were displayed at Maison de l'Art Nouveau in 1896. In 1899 he designed some of the first pieces of jewelry for the Maison Arnould. His jewelry designs were also sold at La Maison Moderne. Orazi designed one of the best known posters for La Maison Moderne as well as the cover of one of La Maison Moderne's catalogs which features Cleo de Merode in profile, perhaps wearing a design by Henri Van de Velde. For her theater at the Universal Exposition in Paris in 1900, Loie Fuller commissi
+
+Evidence strings:
+La Maison Moderne
+Date=1902
+Orazi designed one of the best known posters for La Maison Moderne
+His jewelry designs were also sold at La Maison Moderne.

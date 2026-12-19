@@ -1,0 +1,19 @@
+File name: Hippodromeorazi.jpg
+=={{int:filedesc}}==
+{{artwork
+|description={{title|1=''L'Hippodrome'' by Manuel Orazi, 1905. Paris: Société d'impressions d'art industriel. Color lithograph poster advertising the theatrical venue on the Boulevard de Clichy.}}
+|date=1905
+|source=https://www.invaluable.com/auction-lot/orazi-manuel-1860-1934-lhippodrome-1905-paris-soc-663-c-66346388c7
+|author= {{creator:Manuel Orazi}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1934}}
+
+[[Category:Crescents in jewellery]]
+[[Category:Art Nouveau women]]
+[[Category:Mammals in Art Nouveau]]
+[[Category:Posters by Manuel Orazi]]

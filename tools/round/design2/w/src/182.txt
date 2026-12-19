@@ -1,0 +1,25 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:1919._1-%D0%BE%D0%B5_%D0%9C%D0%B0%D1%8F._%D0%92%D1%81%D0%B5%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA.jpg), fetched 19 Dec 2026:
+File name: 1919. 1-ое Мая. Всероссийский субботник.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description = {{ru|Плакат. 1919. 1-ое Мая. Всероссийский субботник.jpg}}
+|Source      = http://redavantgarde.com/collection/show-collection/757-1-st-of-may-international-labour-day-.html?authorId=1
+|Date        = 1919
+|Author      = {{Creator:Dmitry Moor}}
+|Permission  =
+|other_versions = 
+}}
+== {{int:license-header}} ==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:1919 posters of Russia]]
+[[Category:Anvils in art]]
+[[Category:1 May]]
+
+From https://en.wikipedia.org/wiki/Dmitry_Moor (fetched 19 Dec 2026):
+{{Short description|Russian painter (1883–1946)}} {{Use dmy dates|date=December 2018}} thumb|D. Moor in 1933 D. Moor (Д. Моор) was the professional name of Dmitry Stakhievich Orlov (Дмитрий Стахиевич Орлов; 3 November 1883 in Novocherkassk – 24 October 1946 in Moscow), a Russian artist noted for his propaganda posters. The pseudonym "Moor" was taken from the name of the protagonists in Friedrich Schiller's play The Robbers. thumb|Be on Guard! propaganda poster, depicting a re
+
+Evidence strings:
+1919. 1-ое Мая. Всероссийский субботник
+was the professional name of Dmitry Stakhievich Orlov

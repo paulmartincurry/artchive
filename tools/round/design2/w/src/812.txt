@@ -1,0 +1,25 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Mocca,_March_1930,_by_Julius_Klinger.jpeg), fetched 19 Dec 2026:
+File name: Mocca, March 1930, by Julius Klinger.jpeg
+== {{int:filedesc}} ==
+{{Information
+|description={{de|1=Titelseite der Wiener Zeitschrift ''Mocca''}}{{en|1=Cover of of the Viennese magazine ''Mocca''}}
+|date=1930-03
+|source=[http://anno.onb.ac.at/cgi-content/anno-plus?aid=moc&datum=1930&page=149 Austrian magazine ''Mocca'', March 1930, p. 1 (Österreichische Nationalbibliothek/Austrian National Library)]
+|author={{Creator:Julius Klinger}}
+|permission={{PD-old-auto|deathyear=1942}}
+|other versions=
+}}
+[[Category:Mocca covers]]
+[[Category:Posters by Julius Klinger]]
+[[Category:House maids in art]]
+[[Category:Files uploaded by Papergirl]]
+[[Category:Mocca (magazine), 1930]]
+[[Category:1930 magazine covers]]
+
+From https://en.wikipedia.org/wiki/Julius_Klinger (fetched 19 Dec 2026):
+oards and painted firewalls – construction site fences and winterized fountain paneling were used as advertising space, too. == Nazi persecution == {{unreferenced section|date=March 2024}} Klinger was persecuted by the National Socialists because he was Jewish. According to Viennese police records, he and his wife Emilie were registered as "Moved to Minsk" on 2 June 1942. thumb|upright=0.65|right|Street sign, Vienna In 1982, Klingerstraße in Vienna-Liesing was named after him. == Literature == * Anita Kühnel: Julius Klinger – Bilderheft der Staatlichen Museen zu Berlin (Catalogue of the Berlin State Museums), Gebr. Mann, Berlin, 1999 == Gallery == <gallery mode=pac
+
+Evidence strings:
+Cover of of the Viennese magazine
+date=1930-03
+he and his wife Emilie were registered as "Moved to Minsk" on 2 June 1942

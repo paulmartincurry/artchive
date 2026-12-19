@@ -1,0 +1,37 @@
+File name: The Boston Sunday Hearld - Easter - E. Reed. LCCN2014645307.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' The Boston Sunday Hearld - Easter / E. Reed.
+''Abstract/medium:'' 1 print : color halftone ; sheet 46.4 x 28.8 cm (poster format)}}
+|date={{other date|between|1890|1900}}
+|author=Reed, Ethel, 1874-, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2014645307
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/38200/38275v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2014645307/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.38275}}
+|other_versions=<gallery>
+The Boston Sunday Hearld - Easter - E. Reed. LCCN2014645307.tif|<div style="text-align:center">tif<br>4,793 × 7,532</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Exhibited: "Craft and Modernity : Professional Women Artists in Boston" at the Boston University Art Gallery, Boston, Massachusetts, Nov. - Dec. 2014.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=women · clothing & dress · easter · book & magazine posters · halftone photomechanical prints · color · periodical illustrations}}
+{{Information field|name=Genre|value=Book & magazine posters--1890-1900 · Periodical illustrations--1890-1900 · Halftone photomechanical prints--Color--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Ethel Reed]]
+[[Category:The Boston Sunday Herald posters]]
+[[Category:1890s posters of the United States]]
+[[Category:Easter in art]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Lilies in Art Nouveau]]
+[[Category:Easter in Massachusetts]]

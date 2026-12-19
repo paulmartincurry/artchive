@@ -1,0 +1,40 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:About_Paris_by_Richard_Harding_Davis_-_10559682996.jpg), fetched 19 Dec 2026:
+File name: About Paris by Richard Harding Davis - 10559682996.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Local Accession Number: 2012.AAP.73
+Title: About Paris by Richard Harding Davis
+Creator/Contributor: Penfield, Edward, 1866-1925 (artist)
+Date issued: 1890-1920 (approximate)
+Physical description: 1 print (poster) : lithograph, color ; 38 x 25 cm. 
+Summary: Two cats sit beneath a red windmill. 
+Genre: Book & magazine posters; Lithographs
+Subjects: Cats; Windmills
+Notes: Title from item.
+Date note: Date supplied by cataloger.
+Statement of responsibility: Edward Penfield
+Collection: American Art Posters 1890-1920
+Location: Boston Public Library, Print Department
+Rights: No known restrictions.}}
+|date=2013-09-03 09:41:22
+|source=https://www.flickr.com/photos/24029425@N06/10559682996/
+|author=Boston Public Library
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10559682996|archive=|reviewdate=2021-04-28 07:21:40|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Moulin Rouge in art]]
+[[Category:Paris in art]]
+[[Category:About Paris]]
+[[Category:2 cats in art]]
+[[Category:Posters by Edward Penfield]]
+[[Category:1895 posters of the United States]]
+[[Category:Black cats in art]]
+[[Category:American art posters 1890-1920 in Boston Public Library]]
+
+Evidence strings:
+Two cats sit beneath a red windmill
+lithograph, color ; 38 x 25 cm

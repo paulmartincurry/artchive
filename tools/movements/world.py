@@ -192,7 +192,7 @@ CULTURE = [
     ('American folk art', r'(?i)quilt|sampler|fraktur|weathervane|scrimshaw|hooked rug|coverlet|mourning (picture|embroidery)|theorem|limner|decoy|\bfolk|fire (company|hat|bucket)|hose company|parade (hat|cape)|whirligig|tinsel picture|sand picture|silhouette', both(NA, lambda w, b: not INDIG_NA(w, b))),
     ('Amish quilt', r'Amish', NA), ('Pennsylvania German folk art', r'[Ff]raktur|Pennsylvania German', NA),
     ('American art pottery', r'Rookwood|Grueby|Newcomb|Teco\b|Van Briggle|Marblehead|Fulper|Cowan|Pewabic|Dedham|Overbeck Pottery|Overbeck sisters|Paul Revere Pottery|Saturday Evening Girls', anyw),
-    ('Shaker', r'\bShaker\b', NA), ('Photochrom', r'[Pp]hotochrom', anyw),
+    ('Shaker', r'\bShaker\b', NA), ('Photochrom', r'[Pp]hotochrom(?!e [Ee]ngraving)', anyw),
     ('WPA Federal Art Project', r'Federal Art Project|Federal Theatre|Works Progress|\bWPA\b', both(NA, between(1935, 1944))),
     ('Index of American Design', r'Index of American Design', anyw),
 ]

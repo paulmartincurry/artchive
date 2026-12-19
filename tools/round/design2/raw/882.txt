@@ -1,0 +1,53 @@
+File name: Poster calendar by L. Prang & Co. (2015646912).jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             ={{Creator:Louis Rhead}}
+ |author             =
+ |title              = Poster calendar by L. Prang & Co.
+ |description        =
+{{en|    Poster calendar by L. Prang & Co.}}
+ |date               =1897
+ |medium             ={{Technique|Lithograph}}
+ |dimensions         ={{Size|unit=cm|width=27|height=39}}
+ |institution        ={{institution:Library of Congress}}
+ |department         =
+ |place of discovery ={{city|Boston}}
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+* Title from item. 
+* Forms part of the Artist poster filing series (Library of Congress) 
+ |accession number   =
+'''Call Number/Physical Location''': POS - US .R54, no. 11 (B size) [P&P]
+
+'''Repository''': Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+
+'''Digital Id''': ppmsca 43206 //hdl.loc.gov/loc.pnp/ppmsca.43206 
+
+'''Control Number''': 2015646912
+
+'''Reproduction Number''': LC-DIG-ppmsca-43206 (digital file from original item)
+ |place of creation  ={{City|Boston}}
+ |source             =
+'''LCCN Permalink''': https://lccn.loc.gov/2015646912
+{{LOC-image|id=ppmsca.43206|division=pnp}}
+ |permission         =
+'''Rights Advisory''': No known restrictions on publication.
+{{PD-old-100}}
+{{PD-US}}
+ |other_versions     =
+ |references         =
+ |wikidata           =
+}}
+
+[[Category:Posters by Louis Rhead]]
+[[Category:Images from the Library of Congress uploaded by Moheen]]
+[[Category:1897 posters of the United States]]
+[[Category:English-language posters]]
+[[Category:Advertising posters]]
+[[Category:Advertising posters of the United States]]
+[[Category:Scanned with Metis DRS 2000 DCS]]
+[[Category:Louis Prang & Company]]
+[[Category:Art Nouveau women]]

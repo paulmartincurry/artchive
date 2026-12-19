@@ -1,0 +1,46 @@
+File name: Chiméres et grimaces - chansons de Xavier Privas, dix chansons avec couverture et dix lithographies de G. de Feure - affiche - De Feure - btv1b9012787j.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Feure, Georges de (1868-1943). Illustrateur
+ |title              = Chiméres et grimaces : chansons de Xavier Privas, dix chansons avec couverture et dix lithographies de G. de Feure : [affiche] / De Feure
+ |description        = {{fr|1=Sujet : Musique
+Edition
+Chansons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Imp. Bourgerie &amp; Cie, 83 Faubg St Denis (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1897
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=80|height=60}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40565048s}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (FEURE,Georgesde)-FT6}}
+{{ARK-BNF|ark:/12148/btv1b9012787j}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1943}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1897)]]
+[[Category:Posters by Georges de Feure]]

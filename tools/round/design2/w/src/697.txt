@@ -1,0 +1,106 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Time_and_the_Hour_MET_DP866792_1.jpg), fetched 19 Dec 2026:
+File name: Time and the Hour MET DP866792 1.jpg
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Ethel Reed}}
+ |author             = 
+ |title              = Time and the Hour
+ |description        = ; Print; Poster; Prints
+ |object type        = 
+ |date               = 1896
+ |medium             = Commercial relief process
+ |dimensions         = Sheet: 18 3/8 × 13 7/16 in. (46.6 × 34.2 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 1984.1202.138
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/339249{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Time and the Hour MET DP866792 1
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/DP866792_1.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"1984.1202.138","artist":"Ethel Reed|Time and The Hour","author":null,"credit line":"Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984","date":"1896","demo":null,"department":"Drawings and Prints","description":"; Print; Poster; Prints|Posters","dimensions":"Sheet: 18 3\/8 \u00d7 13 7\/16 in. (46.6 \u00d7 34.2 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Commercial relief process","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/339249","strict":null,"title":"Time and the Hour","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Time and the Hour MET DP866792 1","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/DP866792_1.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;Sheet: 18 3/8 × 13 7/16 in. (46.6 × 34.2 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Time and the Hour&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Publisher&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;1984.1202.138&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1896&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Commercial relief process&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1896&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Print; Poster&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Ethel Reed|Time and The Hour&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1896&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1900      |1900      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;American, 1874–after 1900&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;American&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Reed, Ethel|Time and The Hour&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Prints|Posters&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/339249&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1874      |1896      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;339249&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/DP866792_1.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Time and the Hour MET DP866792 1&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+
+
+[[Category:Posters by Ethel Reed]]
+[[Category:Time and The Hour]]
+[[Category:Department of Drawings and Prints, Metropolitan Museum of Art]]
+[[Category:Art Nouveau women]]
+
+From https://en.wikipedia.org/wiki/Ethel_Reed (fetched 19 Dec 2026):
+f her time. == Later life and death == Reed was unable to find work after moving to Europe; she turned to drugs and alcohol after years of disappointment. Her circumstances in England are difficult to trace, and certain records of her final years have yet to surface. However, according to research, she died in her sleep in 1912. Her biographer has asserted that alcoholism and the use of sleeping medications contributed to her death. == Recognition after death == In March 2022, Poster House opened Ethel Reed: I Am My Own Person, a show featuring poster and magazine cover illustrations Reed designed in the late 19th and ear
+
+Evidence strings:
+date = 1896
+46.6 × 34.2 cm
+she died in her sleep in 1912

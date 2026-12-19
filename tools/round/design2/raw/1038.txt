@@ -1,0 +1,48 @@
+File name: La carrière d'un navigateur - Albert Prince de Monaco - estampe - Paul Berthon - btv1b52506490n (1 of 2).jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul (1872-1934). Lithographe
+ |title              = La carrière d'un navigateur - Albert Prince de Monaco : [estampe] / [Paul Berthon]
+ |description        = {{fr|1=Sujet : Albert Ier (1848-1922 ; prince de Monaco)
+Paysages -- 1870-1913
+Comprend : [Paysage arctique] ; [Entrée du port de New-York]
+Récits personnels
+Panneau décoratif
+Langue : français
+Éditeur : [s.n.]
+[Imp. Chaix] (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1900
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=35|height=52}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb403865621<br />
+Appartient à : [Recueil. Oeuvre de Paul Berthon]<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb41356331q}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, AA-3 (BERTHON, Paul)}}
+{{ARK-BNF|ark:/12148/btv1b52506490n}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1934}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1900)]]
+[[Category:Posters by Paul Berthon]]

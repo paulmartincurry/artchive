@@ -1,0 +1,21 @@
+File name: Darlington, James Henry, 1856-1930 - DPLA - 31e3a8e227f509a561b7abd275569e6a.jpg
+== {{int:filedesc}} ==
+ {{ Artwork
+   | Other fields 1 = {{ InFi | Creator | Rhead, Louis, 1857-1926 }}
+   | title = Darlington, James Henry, 1856-1930
+   | description = Pictorial; Ownership; PSYCHOLOGY; GEOLOGY; CHEMISTRY; ETHNOLOGY; HOLY BIBLE; COMMON PRAYER; HYMNS & PSALMS; APOSTOLIC FATHERS; IN SPIRITU <nowiki>|</nowiki> DUM SPIRO <nowiki>|</nowiki> SPERO; Pastor & Presbyter; James Henry Darlington; Ex Libris; Theologia <nowiki>|</nowiki> Scientia; Spiritus Sanctus; Two women (Theology and Science) shake hands under symbol of the Holy Spirit
+   | date = 
+   | permission = {{PD-US}}
+   | source = {{ DPLA
+       | Q22096046
+       | hub = Q83878467
+       | url = https://digital.library.illinois.edu/items/53e20d30-3fcc-0134-1da0-0050569601ca-d
+       | dpla_id = 31e3a8e227f509a561b7abd275569e6a
+       | local_id = 
+   }}
+   | Institution = {{ Institution | wikidata = Q22096046 }}
+   | Other fields = {{ InFi | Standardized rights statement | {{ rights statement | http://rightsstatements.org/vocab/NoC-US/1.0/ }} }}
+ }}
+
+[[Category:Posters by Louis Rhead]]
+[[Category:Ex libris from the University of Illinois Urbana-Champaign University Library]]

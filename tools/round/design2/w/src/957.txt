@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Bergstadt_Verlag_Breslau.jpg), fetched 19 Dec 2026:
+File name: Ludwig Hohlwein - Bergstadt Verlag Breslau.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Ludwig Hohlwein}}: Bergstadt Verlag Breslau. Plakat, 23 cm x 31 cm
+|Source= [https://www.ebay.de/itm/Original-Werbeplakat-BERGSTADTVERLAG-Breslau-Schlesien-LUDWIG-HOHLWEIN-20er-RAR/303547000327 ebay]
+|Date= {{other date|~|1920}}
+|Author= {{Creator:Ludwig Hohlwein}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+[[Category:Bergstadtverlag Wilhelm Gottlieb Korn]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:1920s posters of Germany]]
+[[Category:1920s lithographs of people]]
+[[Category:1920s advertisements in Germany]]
+[[Category:Die Bergstadt]]
+
+Evidence strings:
+Bergstadt Verlag Breslau. Plakat, 23 cm x 31 cm
+other date|~|1920

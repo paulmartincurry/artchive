@@ -1,0 +1,30 @@
+File name: Privat-Livemont-Cercle Artistique de Schaerbeek-1900.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           = {{Creator:T. Privat-Livemont}}
+ |title            = Cercle Artistique de Schaerbeek
+ |description      = 
+ |date             = 1900
+ |medium           = {{technique|lithograph}}
+ |dimensions       = 
+ |institution      = 
+ |location         = 
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = [http://www.yaneff.com/index.html Yaneff.com gallery], [http://www.yaneff.com/html/plates/pl212.html Plate 212]
+ |permission       = Public domain.
+ |other_versions   = 
+}}
+
+{{Creator:T. Privat-Livemont}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1936}}
+
+[[Category:1900 posters of Belgium]]
+[[Category:Exhibition posters of Belgium]]
+[[Category:Posters by Henri Privat-Livemont]]

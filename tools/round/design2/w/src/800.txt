@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Julius_Klinger_(Austrian_graphic_artist_1876%E2%80%931942)_-_TABU_Antinicotin_Cigarettenh%C3%BClsen_Papier_(Cigarette_paper_and_filter_company_advertising_poster_1919,_image_from_%22Poster_Art_in_Vienna%22,_c._1923_archive.org)_0047_Public_domain.jpg), fetched 19 Dec 2026:
+File name: Julius Klinger (Austrian graphic artist 1876–1942) - TABU Antinicotin Cigarettenhülsen Papier (Cigarette paper and filter company advertising poster 1919, image from "Poster Art in Vienna", c. 1923 archive.org) 0047 Public domain.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''TABU Antinicotin Cigarettenhülsen Cigarettenpapier''''' (cigarette paper and filter company)
+* Commerical advertising poster by Austrian graphic artist [[:en:Julius Klinger|Julius Klinger]] (1876–1942) 1919
+* Brightened image file copied from scanned book ''Poster art in Vienna'' by Julius Klinger, published by Julius Wisotzki, Chicago, c. 1923, found at Internet Archive:   https://archive.org/details/posterartinvienn0000unse/mode/2up
+* [[:en:Public domain|Public domain]] (no known copyright restrictions)}}
+|date=1919
+|source=Brightened image file copied from scanned book ''Poster art in Vienna'' by Julius Klinger, published by Julius Wisotzki, Chicago, c. 1923, found at Internet Archive:   https://archive.org/details/posterartinvienn0000unse/mode/2up
+|author={{Creator:Julius Klinger}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Files from Archive.org]]
+[[Category:Tabu Antinicotin]]
+[[Category:Rolling paper advertising]]
+[[Category:Tobacco advertising]]
+[[Category:Advertising in Austria]]
+[[Category:1919 advertisements]]
+[[Category:1919 works in Austria]]
+
+From https://en.wikipedia.org/wiki/Julius_Klinger (fetched 19 Dec 2026):
+ for the "Tabu" company === thumb|upright=0.65|right|Julius Klinger: firewall, ca. 1920 <!-- Deleted image removed: thumb|upright=0.65|left|J. Klinger: Poster, ca. 1919 --> Beginning in 1918, Klinger designed a comprehensive and noted campaign promoting the "Tabu" company's cigarette rolling paper, that was advertised all over Vienna in 1918/19. Klinger devised a promotional strategy, spanning from small-sized newspaper advertisements to billboards and painted firewalls – construction site fences and winterized fountain paneling were used as advertising space, too. == Nazi persecution == {{unreferenced section|date=March 2024}} Klinger wa
+
+Evidence strings:
+TABU Antinicotin Cigarettenhülsen Cigarettenpapier
+1919
+that was advertised all over Vienna in 1918/19

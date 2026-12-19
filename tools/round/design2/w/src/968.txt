@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Poster_Bad_Kreuznach_Heilung_und_Kraft.jpg), fetched 19 Dec 2026:
+File name: Ludwig Hohlwein - Poster Bad Kreuznach Heilung und Kraft.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Hohlwein, Ludwig, Hermann Sonntag & Co., Bad Kreuznach Rheinland - Heilung und Kraft, vor 1927, Museum for Kunst and Gewerbe Hamburg}}
+|date={{other date|<|1927}}
+|source=https://www.mkg-hamburg.de/en/object/mkg-e00163113
+|author={{Creator:Ludwig Hohlwein}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Bad Kreuznach]]
+[[Category:Tourism advertising posters of Germany]]
+[[Category:Museum für Kunst und Gewerbe Sammlung Online]]
+[[Category:Hermann Sonntag & Co.]]
+
+Evidence strings:
+Bad Kreuznach Rheinland - Heilung und Kraft, vor 1927
+other date|<|1927

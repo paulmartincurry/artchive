@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Paul_Haase_Apollo-Theater_Otto_Reutter_c1912.jpg), fetched 19 Dec 2026:
+File name: Paul Haase Apollo-Theater Otto Reutter c1912.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description=Apollo-Theater (Friedrichstraße 218, Kreuzberg). Otto Reutter und das phänomenale Mai-Programm. Plakat/Poster. Farblithographie. 71,5 x 94,5 cm. Berlin, Kunst-Anstalt Weylandt, um 1912. 
+|Source=[http://www.bassenge.com Galerie Bassenge]
+|Date={{other date|~|1912}}
+|Author={{Creator:Paul Haase}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1925}}
+
+[[Category:Images from Galerie Bassenge]]
+[[Category:Paul Haase (1873-1925)]]
+[[Category:Otto Reutter]]
+[[Category:1910s posters]]
+[[Category:Theatre posters of Germany]]
+[[Category:1912 in Berlin]]
+[[Category:Apollo-Theater (Berlin)]]
+[[Category:Plakatstil]]
+
+From https://en.wikipedia.org/wiki/Otto_Reutter (fetched 19 Dec 2026):
+{{primary sources|date=May 2009}} thumb|right|Otto Reutter Otto Reutter (born Otto Pfützenreuter: April 24, 1870 in Gardelegen, Germany &ndash; March 3, 1931 in Düsseldorf, Germany) was a German comedian, coupletist, and singer. Born into a poor Catholic family, Reutter attended the Catholic school in Gardelegen and was then trained as a salesman's assistant. After completing his apprenticeship, he moved to Berlin where he became active in theater and as a comedian. Afterwards he moved to Karlsruhe and became part of a tr
+
+From https://en.wikipedia.org/wiki/Otto_Reutter (fetched 19 Dec 2026):
+idered in the following decades as one of the leading artists of the stage in Germany. thumb|left| 150px |Still image of an Otto Reutter movie from 1912 In the 1920s, Reutter wrote many of the songs for which he is still well known today, songs that have been sung by many well-known German artists. He wrote over a thousand Couplets, a German form of amusing cabaret song. thumb|Berlin memorial plaque in [[Berlin-Wilmersdorf]] Overstressed and having suffered some personal setbacks, Reutter intended to retire as a millionaire in 1919, after a successful thirty-year career. He had invested his fortune in his house (known as Waldschnibbe) in Gardelegen, as well as in w
+
+Evidence strings:
+Apollo-Theater (Friedrichstraße 218, Kreuzberg). Otto Reutter und das phänomenale Mai-Programm.
+Berlin, Kunst-Anstalt Weylandt, um 1912
+was a German comedian, coupletist, and singer
+He wrote over a thousand Couplets, a German form of amusing cabaret song.

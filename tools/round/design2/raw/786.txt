@@ -1,0 +1,21 @@
+File name: Julius Klinger (Austrian graphic artist 1876–1942) - CHWALA DRUCK, Wien (Printing company advertising poster 1923, image from "Poster Art in Vienna", c. 1923 archive.org) 0029 Public domain.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''Chwala Druck Buch- und Kunstdruckerei, Wien VII. Zieglergasse 61''''' (book printing company in Vienna)
+* Commerical advertising poster by Austrian graphic artist [[:en:Julius Klinger|Julius Klinger]] (1876–1942) 1923
+* Brightened image file copied from scanned book ''Poster art in Vienna'' by Julius Klinger, published by Julius Wisotzki, Chicago, c. 1923, found at Internet Archive:   https://archive.org/details/posterartinvienn0000unse/mode/2up
+* [[:en:Public domain|Public domain]] (no known copyright restrictions)}}
+|date=1923
+|source=Brightened image file copied from scanned book ''Poster art in Vienna'' by Julius Klinger, published by Julius Wisotzki, Chicago, c. 1923, found at Internet Archive:   https://archive.org/details/posterartinvienn0000unse/mode/2up
+|author={{Creator:Julius Klinger}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Printing companies of Austria]]
+[[Category:Files from Archive.org]]
+[[Category:1923 in Vienna]]

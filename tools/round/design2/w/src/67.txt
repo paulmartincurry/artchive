@@ -1,0 +1,30 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_The_Arts_Painting,_1898.jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - The Arts Painting, 1898.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=The Arts: Painting}}
+|Description = 
+|Date = 1898
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|60|38}}
+|gallery = 
+|Source = [https://rueroyalefinearts.com/shop/art-nouveau/alphonse-mucha/the-arts-painting-by-alphonse-mucha/][https://www.muchafoundation.org/en/gallery/themes/theme/art-posters/object/91]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+[[Category:The Arts - Alfons Mucha (1898)]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+ Léon Deschamps, the editor of the arts review La Plume, who brought it out with great success in 1897. The Seasons (1896) series was followed by The Flowers (1898), The Arts (1898), The Times of Day (1899), Precious Stones (1900), and The Moon and the Stars (1902).{{Sfn|Thiébaut|2018|pages=74–77}} Between 1896 and 1904 Mucha created over one hundred poster designs for Champenois. These were sold in various formats, ranging from expensive versions printed on Japanese paper or vellum, to less expensive versions which combined multiple images, to calendars and postcards.{{Sfn|Sato|2015|page=43}} The fame of his posters led to success in the art world; he was invited by Descham
+
+Evidence strings:
+|Title = {{title|en=The Arts: Painting}}
+Between 1896 and 1904 Mucha created over one hundred poster designs for Champenois.

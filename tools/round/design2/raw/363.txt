@@ -1,0 +1,38 @@
+File name: Harper's (for) October LCCN2015646444.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] October
+''Abstract/medium:'' 1 print : color ; sheet 45 x 34 cm (poster format)}}
+|date=1894
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2015646444
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/43000/43088v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2015646444/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.43088}}
+|other_versions=<gallery>
+Harper's (for) October LCCN2015646444.tif|<div style="text-align:center">tif<br>5,520 × 7,240</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Forms part of the Artist poster filing series (Library of Congress)
+*Promotional goal: U.S. D42. 1894}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Harper's Magazine posters, 1894|10]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Cycling in the 1890s]]
+[[Category:Cyclists in art]]
+[[Category:Men smoking pipe in art]]
+[[Category:Yellow coats]]
+[[Category:October 1894]]

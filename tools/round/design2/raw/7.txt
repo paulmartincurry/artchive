@@ -1,0 +1,20 @@
+File name: Marya Delvard - Plakat von Paul Haase.jpeg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Marya Delvard}} - Plakat von {{c|Paul Haase}}. Farblithographie, 1265 mm x 950 mm, Meisenbach Riffarth & Co., Berlin-Schöneberg
+|Source= https://www.europeana.eu/portal/de/record/15508/DG2003_1967.html Albertina, Wien, Österreich
+|Date={{other date|~|1900s}}
+|Author={{c|Paul Haase}} (1873-1925)
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1925}}
+
+
+[[Category:Paul Haase (1873-1925)]]
+[[Category:Marya Delvard]]
+[[Category:1900s posters]]
+[[Category:Posters of Germany]]
+[[Category:Plakatstil]]
+[[Category:Meisenbach, Riffarth & Co.]]

@@ -1,0 +1,26 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Poster_for_'Hommage_Respectueux_de_Nestl%C3%A9'_(the_Nestl%C3%A9_Company's_tribute_to_Queen_Victoria's_60th_Jubilee)_(1897).jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - Poster for 'Hommage Respectueux de Nestlé' (the Nestlé Company's tribute to Queen Victoria's 60th Jubilee) (1897).jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=Poster for 'Hommage Respectueux de Nestlé' (the Nestlé Company's tribute to Queen Victoria's 60th Jubilee)}}
+|Description = 
+|Date = 1897
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|300|200}}
+|gallery = 
+|Source = [https://museoteca.com/r/fr/work/25660/mucha_alphonse/poster_for_hommage_respectueux_de_nestle_the_nestle_company_s_tribute_to_queen_victoria_s_60th_jubilee_/!/][https://www.muchafoundation.org/en/gallery/browse-works/object/50]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+
+Evidence strings:
+Poster for 'Hommage Respectueux de Nestlé' (the Nestlé Company's tribute to Queen Victoria's 60th Jubilee)
+{{size|cm|300|200}}

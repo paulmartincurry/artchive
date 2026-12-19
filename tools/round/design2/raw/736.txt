@@ -1,0 +1,18 @@
+File name: "Project for a poster of the Socialist Plan with Lenin and Stalin" (84.XP.458.17 @ Getty Museum).jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Project for a Poster with Lenin and Stalin (Alternate Title)}}
+|date=1920–1930
+|source=https://media.getty.edu/iiif/image/33e4470b-6244-40aa-b162-ace22e20d8bb/full/max/0/default.jpg; hosted on https://www.getty.edu/art/collection/object/106GCF
+|author={{Creator:Gustav Klutsis}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:Vladimir Lenin on posters of the Soviet Union]]
+[[Category:Joseph Stalin on posters of the Soviet Union]]
+[[Category:1920s posters of the Soviet Union]]

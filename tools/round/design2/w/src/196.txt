@@ -1,0 +1,32 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:1920._%D0%92%D1%80%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C_%D0%B5%D1%89%D0%B5_%D0%B6%D0%B8%D0%B2,_%D0%B4%D0%BE%D0%B1%D0%B5%D0%B9_%D0%B5%D0%B3%D0%BE_%D0%B1%D0%B5%D0%B7_%D0%BF%D0%BE%D1%89%D0%B0%D0%B4%D1%8B!.jpg), fetched 19 Dec 2026:
+File name: 1920. Врангель еще жив, добей его без пощады!.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description = {{ru|Плакат. 1920. Врангель еще жив, добей его без пощады!.jpg}}
+|Source      = http://redavantgarde.com/collection/show-collection/812-vrangel-is-still-live-finish-him-off-without-mercy-.html?authorId=1
+|Date        = 1920
+|Author      = {{Creator:Dmitry Moor}}
+|Permission  = 
+|other_versions = 
+}}
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Caricature posters of Russia]]
+[[Category:Military posters of the Soviet Union]]
+[[Category:Military in Soviet art and propaganda]]
+[[Category:Budenovkas in art]]
+[[Category:1920 posters of Russia]]
+[[Category:Donbass on posters]]
+
+From https://en.wikipedia.org/wiki/Pyotr_Wrangel (fetched 19 Dec 2026):
+, he captured the strategic city of Tsaritsyn but soon clashed with his superior, Anton Denikin, over the latter's Moscow Directive, a plan Wrangel considered strategically flawed. The growing rivalry led to his dismissal from command in December 1919. Following Denikin's resignation in April 1920, Wrangel was elected commander-in-chief of the shattered White forces in Crimea. He established the Government of South Russia and attempted to win popular support with a wide-ranging series of reforms, including a radical land reform. After initial military successes against the Red Army, his forces were defeated, and he organized a mass evacuation from Crimea in November 192
+
+From https://en.wikipedia.org/wiki/Pyotr_Wrangel (fetched 19 Dec 2026):
+commander-in-chief of the shattered White forces in Crimea. He established the Government of South Russia and attempted to win popular support with a wide-ranging series of reforms, including a radical land reform. After initial military successes against the Red Army, his forces were defeated, and he organized a mass evacuation from Crimea in November 1920, successfully evacuating over 145,000 people. In exile, he remained a leader of the White movement and founded the Russian All-Military Union (ROVS) in 1924. He is remembered as the last commander of the White Army, a more able administrator and strategist than his predecessors, who took command wh
+
+Evidence strings:
+1920. Врангель еще жив, добей его без пощады!
+Wrangel was elected commander-in-chief of the shattered White forces in Crimea
+he organized a mass evacuation from Crimea in November 1920

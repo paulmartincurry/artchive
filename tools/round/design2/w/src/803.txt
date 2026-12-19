@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Julius_Klinger_(Austrian_graphic_artist_1876%E2%80%931942)_-_Tabu_Antinicotin._Poster_1919_129,5_x_97,2_cm_Cigarette_paper_advertising_offset_color_litograph_Wolfsonian-FIU_WOLF028537_XX1990.4064_000_Public_domain.jpg), fetched 19 Dec 2026:
+File name: Julius Klinger (Austrian graphic artist 1876–1942) - Tabu Antinicotin. Poster 1919 129,5 x 97,2 cm Cigarette paper advertising offset color litograph Wolfsonian-FIU WOLF028537 XX1990.4064 000 Public domain.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''TABU''' (Tabu Antinicotin Cigarettenhülsen Cigarettenpapier'', cigarette papers and filters company)
+* Format: Commerical advertising poster, 129,5 x 97,2 cm
+* Artist: [[:en:Julius Klinger|Julius Klinger]], Austrian graphic artist 1876–1942
+* Published: 1919
+* Image copied from the online collections of [[:en:Wolfsonian-FIU|The Wolfsonian–Florida International University]], Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection: https://digital.wolfsonian.org/WOLF028538
+: [https://wolfsonian.org/research/image-rights-reproductions/ Wolfsonian-FIU]: ''We encourage use of our images, but please help us respect artists' rights by following a few basic guidelines: when you use an image (on or offline), it's your responsibility to ensure that the use does not violate any third-party's rights.''
+:  [[:en:Public domain|Public domain]] (no known copyright restrictions)
+* Read more: [https://posterhouse.org/wp-content/uploads/2019/12/PH_Exh_Klinger_Archive_interactive_Final.pdf Posterhouse.org: ''Julius Klinger – Posters for a Modern Age – March 4–August 15, 2021'']:
+:''Like the woman in the poster Like the woman in the other Tabu poster, this liberated female embodies the modern audacity suggested by the smoking of Tabu cigarettes. Images of smoking women during this period were still considered daring, and were often associated with the concept of the New Woman.
+:''Wearing a revealing, strapless dress, the woman reclines in a sedan chair carried by extravagantly clothed Black men. This over-the-top scene stands in distinct contrast to the austerity of the Neoclassical Austrian Parliament Building in the background.
+:''While the Austro-Hungarian Empire never colonized Africa, this poster underscores a colonialist mindset in its depiction of exoticized Black servants. The distinctive livery worn by the men as well
+as their subservient position in the composition emphasize the inferior status Black people had in Austrian society.
+}}
+|date=1919
+|source=https://digital.wolfsonian.org/WOLF028538
+(The Wolfsonian–Florida International University, The Mitchell Wolfson, Jr. Collection)
+|author={{Creator:Julius Klinger}}
+|permission=
+|other versions=
+<gallery mode=nolines>
+File:Julius Klinger (Austrian graphic artist 1876–1942) - Tabu Antinicotin. Poster 1919 129,5 x 97,2 cm Cigarette paper advertising offset color litograph Wolfsonian-FIU WOLF028537 XX1990.4064 000 Public domain.tif
+
+ File:Julius Klinger (Austrian graphic artist 1876–1942) - Tabu Antinicotin. Poster 1919 129,5 x 97,2 cm Cigarette paper advertising offset color litograph Wolfsonian-FIU WOLF028537 XX1990.4064 000 Public domain.jpg
+</gallery>}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Images from The Wolfsonian-FIU]]
+[[Category:Tabu Antinicotin]]
+[[Category:Rolling paper advertising]]
+[[Category:Advertising in Austria]]
+[[Category:1919 posters]]
+
+Evidence strings:
+Commerical advertising poster, 129,5 x 97,2 cm
+Published: 1919

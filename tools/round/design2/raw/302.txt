@@ -1,0 +1,35 @@
+File name: Collier's automobile number, New York, January 17th, 1903.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Local Accession Number: 2012.AAP.245
+Title: Collier's automobile number, New York, January 17th, 1903
+Creator/Contributor: Penfield, Edward, 1866-1925 (artist)
+Date issued: 1903
+Physical description: 1 print : color ; 38 x 27 cm.
+Summary: A woman stands in front of an automobile.
+Genre: Magazine covers; Prints
+Subjects: Women; Automobiles
+Notes: Title from item.
+Date note: Date from item.
+Statement of responsibility: Edward Penfield
+Collection: American Art Posters 1890-1920
+Location: Boston Public Library, Print Department
+Rights: No known restrictions.}}
+|date=1903
+|source=https://www.flickr.com/photos/24029425@N06/10713726083/
+|author=Boston Public Library
+|permission=
+|other versions=[[File:Colliers. Automobile Number - Edward Penfield. LCCN2006675100.jpg|200px]]
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10713726083|archive=|reviewdate=2021-07-06 00:09:25|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Collier's posters]]
+[[Category:Collier's, 1903]]
+[[Category:1903 posters of the United States]]
+[[Category:Posters by Edward Penfield]]
+[[Category:American art posters 1890-1920 in Boston Public Library]]
+[[Category:Fashion in 1903]]
+[[Category:1903 automobiles]]
+[[Category:Women with automobiles]]

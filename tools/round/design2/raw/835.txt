@@ -1,0 +1,44 @@
+File name: Cygnes - panneau décoratif - LjR (Louis Rhead) - btv1b53019422v.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Rhead, Louis (1857-1926). Illustrateur
+ |title              = Cygnes : panneau décoratif / LjR Louis Rhead
+ |description        = {{fr|1=Affiche
+Éditeur : [s.n.]}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1897
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=85|height=150}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb42403229f}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, ENT DP- 110 ROUL}}
+{{ARK-BNF|ark:/12148/btv1b53019422v}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Posters by Louis Rhead]]
+[[Category:Swans in Art Nouveau]]
+[[Category:Irises in Art Nouveau]]
+[[Category:Water-lilies in Art Nouveau]]
+[[Category:1897 posters of France]]
+[[Category:Water in Art Nouveau]]

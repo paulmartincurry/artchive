@@ -1,0 +1,30 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Klucis,_%D0%91%D0%B5%D0%B7_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9_%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D0%B8_%D0%BD%D0%B5_%D0%BC%D0%BE%D0%B6%D0%B5%D1%82_%D0%B1%D1%8B%D1%82%D1%8C_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F.jpg), fetched 19 Dec 2026:
+File name: Klucis, Без революционной теории не может быть революционного движения.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{ru|1=Без революционной теории не может быть революционного движения}}
+|date=1927
+|source=Снопков А., Снопков П., Шклярук А. 600 плакатов СССР
+|author={{Creator:Gustav Klutsis}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1944}}
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:Vladimir Lenin on posters of the Soviet Union]]
+[[Category:Karl Marx on posters]]
+[[Category:Joseph Stalin on posters of the Soviet Union]]
+[[Category:Posters of Russia and the Soviet Union in unidentified year]]
+[[Category:Portraits of Marx and Lenin]]
+[[Category:Portraits of Lenin and Stalin]]
+
+From https://en.wikipedia.org/wiki/Gustav_Klutsis (fetched 19 Dec 2026):
+my, serving in a Latvian riflemen detachment, then went to Moscow in 1917. As a soldier of the 9th Latvian Riflemen Regiment, Klutsis served among Vladimir Lenin's personal guard in the Smolny in 1917–1918 and was later transferred to Moscow to serve as part of the guard of the Kremlin (1919–1924). In 1918–1921 he began art studies under Kazimir Malevich and Antoine Pevsner, joined the Communist Party, met and married longtime collaborator Valentina Kulagina, and graduated from the state-run art school VKhUTEMAS. He would continue to be associated with VKhUTEMAS as a professor of color theory from 1924 until the school closed in 1930. Klutsis taught, wrote, and produc
+
+Evidence strings:
+Без революционной теории не может быть революционного движения
+|date=1927
+In 1918–1921 he began art studies under Kazimir Malevich and Antoine Pevsner

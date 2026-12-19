@@ -1,0 +1,29 @@
+File name: Cycles Waverley affiche Mucha 1898.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|wikidata=Q125091786
+|Source={{repro from art book}} - Jack Rennert, ''100 ans d'affiches de cycles'' 1973, Darien House Inc. New York. Édition française : 1974, Henri Veydier, Paris. Isbn:2851990144
+|other_versions=[[File:Poster Waverley Cycles.jpg|180 px]]
+}}
+
+{{Information
+|Description=
+{{fr|1=Affiche publicitaire française pour Waverley Cycles, entreprise américaine de fabrication de [[:fr:Vélo|vélos]], par {{wf|Alfons Mucha}} (1898).}}
+|Source=Jack Rennert, 100 ans d'affiches de cycles 1973, Darien House Inc. New York. Édition française : 1974, Henri Veydier, Paris. Isbn:2851990144.
+|Author=Alfons Mucha (1860-1939)
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:QI images by Siren-Com]]
+[[Category:Posters by Alfons Mucha]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+[[Category:1898 posters of France]]
+[[Category:Art Nouveau women with hair flowers]]
+[[Category:Bicycle advertisement posters in France]]
+[[Category:1898 advertisements]]
+[[Category:Bicycles in Art Nouveau]]
+{{QualityImage}}
+[[Category:Quality images of posters]]
+[[Category:Indiana Bicycle Company]]

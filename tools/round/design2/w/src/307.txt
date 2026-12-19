@@ -1,0 +1,21 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Collier%E2%80%99s_X%E2%80%99mas,_one_million_copies.jpg), fetched 19 Dec 2026:
+File name: Collier’s X’mas, one million copies.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Collier’s X’mas, one million copies}}
+|date={{other date|between|1890|1920}}
+|source=https://artvee.com/dl/colliers-xmas-one-million-copies/
+|author=Edward Penfield (American, 1866 - 1925)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Posters by Edward Penfield]]
+[[Category:Santa Claus in art]]
+
+Evidence strings:
+Collier’s X’mas, one million copies
+Posters by Edward Penfield

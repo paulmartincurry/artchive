@@ -1,0 +1,30 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:1920._%D0%91%D1%83%D0%B4%D1%8C_%D0%BD%D0%B0_%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B5!.jpg), fetched 19 Dec 2026:
+File name: 1920. Будь на страже!.jpg
+== {{int:filedesc}} ==
+{{Information
+| Description = {{en|Soviet Poster}}
+{{ru|Будь на страже!}}
+| Source      = http://redavantgarde.com/collection/show-collection/236-be-on-guard-.html?authorId=1
+| Date        = 1920
+| Author      = {{Creator:Dmitry Moor}}
+| Permission  = 
+| other_versions={{Otherversion|Russian Civil War poster.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Military posters of the Soviet Union]]
+[[Category:Military in Soviet art and propaganda]]
+[[Category:Budenovkas in art]]
+[[Category:1920 posters of Russia]]
+[[Category:Soviet posters of the Civil war of Russia]]
+[[Category:Posters of Russia about Leon Trotsky]]
+
+From https://en.wikipedia.org/wiki/Dmitry_Moor (fetched 19 Dec 2026):
+3 in Novocherkassk – 24 October 1946 in Moscow), a Russian artist noted for his propaganda posters. The pseudonym "Moor" was taken from the name of the protagonists in Friedrich Schiller's play The Robbers. thumb|Be on Guard! propaganda poster, depicting a red cavalryman in the [[Polish-Soviet War, with text by Trotsky.]] He was also the chief artist for the Bezbozhnik ("The godless") magazine. ==See also== * List of Soviet poster artists ==References== {{Commons category}} {{reflist}} ==External links== * {{Cite web|url=https://www.lambiek.net/artists/m/moor_dmitry.htm|title=Dmitry Moor|website=lambiek.net|acces
+
+Evidence strings:
+Будь на страже!
+with text by Trotsky

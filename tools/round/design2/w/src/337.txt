@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's_(for)_February_LCCN2015646438.jpg), fetched 19 Dec 2026:
+File name: Harper's (for) February LCCN2015646438.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] February
+''Abstract/medium:'' 1 print : color ; sheet 41 x 29 cm (poster format)}}
+|date=1894
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2015646438
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/43000/43080v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2015646438/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.43080}}
+|other_versions=<gallery>
+Harper's (for) February LCCN2015646438.tif|<div style="text-align:center">tif<br>4,840 × 6,660</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Forms part of the Artist poster filing series (Library of Congress)
+*Promotional goal: U.S. D42. 1894}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1894|02]]
+
+From https://en.wikipedia.org/wiki/Edward_Penfield (fetched 19 Dec 2026):
+nown as the "Golden Age of American Illustration" and he is considered the father of the American poster. His work has been included in almost every major book on American Illustration or the history of the poster. He is also a major figure in the evolution of graphic design. ==Youth and training== He was born June 2, 1866, in Brooklyn, New York, to Ellen Lock Moore and Josiah B. Penfield. He first studied at New York's Art Students League. He worked under George de Forest Brush, who was known for his romantic scenes of American Indian life. He first worked for Harper's Weekly and later became art director. He developed his own unique styl
+
+Evidence strings:
+Harper's [for] February
+date=1894
+He was born June 2, 1866, in Brooklyn, New York

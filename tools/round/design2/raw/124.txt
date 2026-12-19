@@ -1,0 +1,29 @@
+File name: Leslie Carter-npg NPG.2019.1.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{creator:Alfons Mucha}}
+ |author             = 
+ |title              =  Leslie Carter
+ |description        =  object from the National Portrait Gallery
+ |object type        =  Prints
+ |date               =  1908
+ |medium             =  Color lithograph
+ |institution        =  {{Institution:National Portrait Gallery, Washington}}
+ |department         =  {{size|cm|209.5|78.2}}
+ |accession number   =  NPG.2019.1
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        =  National Portrait Gallery, Smithsonian Institution
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             =  https://npg.si.edu/object/npg NPG.2019.1 <br> http://n2t.net/ark:/65665/sm47099f682-dd00-4bf7-b048-44c53d76ffb3 <br> https://www.muchafoundation.org/en/gallery/browse-works/object/287 {{NPGUS-cooperation}} {{Smithsonian}}
+ |permission         =  {{Cc-zero}}
+ |other versions     = 
+ |wikidata           = 
+ |other fields       = 
+}}{{Uploaded with Wiki API Connector}}
+
+[[Category:Posters by Alfons Mucha]]

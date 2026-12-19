@@ -1,0 +1,33 @@
+File name: CH-000957-X-9967 Klucis.jpg
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Artwork
+ |artist             = {{Creator:Gustav Klutsis}}
+ |author             = 
+ |title              = {{ru|'''Без тяжелой промышленности мы не можем построить никакую промышленности'''}} {{en|Without Heavy Industry We Cannot Build Any Industry}} {{de|Ohne Schwerindustrie ist keine Industrie möglich}}
+ |description        = 
+ |depicted people    = 
+ |date               = 1930
+ |medium             = {{Technique|lithograph}}
+ |dimensions         = {{Size|unit=cm|width=74|height=105}} 
+ |institution        = {{Institution:Plakatsammlung der Schule für Gestaltung Basel}}
+ |department         = 
+ |place of discovery = 
+ |object history     = {{ProvenanceEvent |type=gift |date=1935 |oldowner=Jan Tschichold |newowner=}} 
+ |exhibition history = {{Temporary Exhibition |name=Kunst und Propaganda |institution=Museum für Gestaltung |place=Zürich |begin=1989-6-1 |end=1989-8-13 |date= |status= |ISBN=3-907065-34-4 |p= |cat=270}} / {{Temporary Exhibition |name=dito |institution=Musée des arts décoratifs Lausanne|place= |begin=1989-10 |end=1990-1 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Deutsches Plakatmuseum|place=Essen |begin=1990-1 |end=1990-3 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Musée de la Publicité |place=Paris |begin=1990-4 |end=1990-6 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Werkbundarchiv |place=Berlin |begin=1990-10 |end=1990-12 |date= |status= |ISBN= |p= |cat=}}
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |accession number   = CH-000957-X:9967
+ |place of creation  = 
+ |source             = {{self-scanned}}
+ |permission         = {{PD-Art-two|PD-old-auto|PD-US-not renewed|deathyear=1938}}
+ |other_versions     = 
+ |references         = https://www.recherche-plakatsammlungbasel.ch/objects/21553
+ |depicted place     = 
+ |wikidata           = 
+}} 
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:1930 posters of the Soviet Union]]
+[[Category:Media contributed by Basel Poster Collection|Klucis 1930]]

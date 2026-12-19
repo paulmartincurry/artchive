@@ -1,0 +1,36 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Privat-Livemont_Boldoot.jpg), fetched 19 Dec 2026:
+File name: Privat-Livemont Boldoot.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|Affiche: J.C. Boldoot, Eau de Cologne Parfumerie, Amsterdam
+}}
+|Source=[https://resolver.kb.nl/resolve?urn=urn:gvn:RA01:4909 Geheugen van Nederland]
+|Author={{Creator:Henri Privat-Livemont}}
+|Date={{other date|~|1897}}
+|Permission=
+|other_versions=
+}}
+
+[[Category:Posters by Henri Privat-Livemont]]
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Advertising posters of the Netherlands]]
+[[Category:Boldoot]]
+[[Category:1897 posters of the Netherlands]]
+[[Category:1897 posters of Belgium]]
+[[Category:Art Nouveau women with hair flowers]]
+[[Category:Roses in Art Nouveau]]
+[[Category:Art Nouveau typography]]
+[[Category:Perfume advertising posters]]
+[[Category:Female people with roses in art]]
+[[Category:1 woman in art]]
+
+From https://en.wikipedia.org/wiki/Henri_Privat-Livemont (fetched 19 Dec 2026):
+fe== Livemont was born in Schaerbeek, Brussels, on 9 October 1861, to Henri Livemont and Marie Catherine Richard. From the age of 13 he studied drawing at the academy of Saint-Josse-ten-Noode under Louis Hendrickx. He graduated at the top of his class in 1883 and was awarded a government bursary to spend time in Paris, where he remained 1883–1889, working and studying in the studios of Lemaire (for the interior decoration of the Hôtel de Ville), and of Lavastre and Duvignaud (painting stage sets for the Opéra Garnier and the Comédie Française). He exhibited in the Paris Salon in 1886 and 1887. On 23 July 1889 he married Madeleine Brown, and
+
+Evidence strings:
+J.C. Boldoot, Eau de Cologne Parfumerie, Amsterdam
+other date|~|1897
+spend time in Paris, where he remained 1883–1889

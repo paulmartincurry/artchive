@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Plakatentwurf_-_1897.jpeg), fetched 19 Dec 2026:
+File name: Kolo Moser - Plakatentwurf - 1897.jpeg
+=={{int:filedesc}}==
+{{Artwork
+|Title={{title|lang=de|Plakatentwurf für die „Erste grosse Kunstaustellung“ der Secession}} 
+|Technique={{technique|watercolor|and=Gouache}}, {{technique|pencil|color=color|and=Metallfarben|canvas}} (Pausleinen)
+|Dimensions= 78,5 x 60,5 cm
+|Location=
+|Gallery= {{:Museum:Leopold Museum}}
+|Notes=
+|ID= 
+|Source=repro from artbook
+|Year=1897
+|Artist={{Creator:Koloman Moser}}
+|Permission={{PD-old}}
+|Other versions=
+}}
+
+[[Category:Works by Koloman Moser in the Leopold Museum]]
+[[Category:Ver Sacrum]]
+[[Category:Art Nouveau typography]]
+[[Category:Posters by Koloman Moser]]
+
+From https://en.wikipedia.org/wiki/Koloman_Moser (fetched 19 Dec 2026):
+stätte in 1907. Moser became ill with throat cancer in 1916. Correspondence with Alfred Roller detailed Moser's despair over who would succeed to his position at the University of Applied Arts Vienna. Moser died on 18 October 1918; he was buried three days later in the Hietzing Cemetery. ==Legacy== Moser was the lead designer for Austria's leading art journal Ver Sacrum (‘Sacred Spring’ in Latin), the official magazine of the Vienna Secession from 1898 to 1903. This art journal paid great attention to art and design and was managed mainly by Moser, Gustav Klimt and Josef Hoffmann. One of Moser's most prominent designs used in a building (The Steinhof Church) was s
+
+From https://en.wikipedia.org/wiki/Koloman_Moser (fetched 19 Dec 2026):
+{{Short description|Austrian artist and designer (1868–1918)}} {{Use British English|date=June 2026}} {{Use dmy dates|date=June 2026}} {{Infobox artist | bgcolour = | name = Koloman Moser | image = Koloman Moser.jpg | caption = Photograph of Koloman Moser (1905) | birth_name = | birth_date = 30 March 1868 | birth_place = Vienna, Austria-Hungary | death
+
+Evidence strings:
+|Title={{title|lang=de|Plakatentwurf für die „Erste grosse Kunstaustellung“ der Secession}}
+|Year=1897
+Moser was the lead designer for Austria's leading art journal Ver Sacrum
+1868

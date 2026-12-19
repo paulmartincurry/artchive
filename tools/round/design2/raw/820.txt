@@ -1,0 +1,21 @@
+File name: Kolo Moser - Plakatentwurf - 1897.jpeg
+=={{int:filedesc}}==
+{{Artwork
+|Title={{title|lang=de|Plakatentwurf für die „Erste grosse Kunstaustellung“ der Secession}} 
+|Technique={{technique|watercolor|and=Gouache}}, {{technique|pencil|color=color|and=Metallfarben|canvas}} (Pausleinen)
+|Dimensions= 78,5 x 60,5 cm
+|Location=
+|Gallery= {{:Museum:Leopold Museum}}
+|Notes=
+|ID= 
+|Source=repro from artbook
+|Year=1897
+|Artist={{Creator:Koloman Moser}}
+|Permission={{PD-old}}
+|Other versions=
+}}
+
+[[Category:Works by Koloman Moser in the Leopold Museum]]
+[[Category:Ver Sacrum]]
+[[Category:Art Nouveau typography]]
+[[Category:Posters by Koloman Moser]]

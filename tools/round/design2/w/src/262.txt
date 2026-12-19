@@ -1,0 +1,27 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BE%D1%80_%D0%BA%D0%B8%D0%BD%D0%BE_%D0%A2%D0%B8%D1%85%D0%BE_%D0%B0%D1%84%D0%B8%D1%88%D0%B0.JPG), fetched 19 Dec 2026:
+File name: Моор кино Тихо афиша.JPG
+=={{int:filedesc}}==
+{{Information
+|description=Dmitry Moor. Russian Empire cinema poster. 
+{{ru|1=Дмитрий Моор. Афиша дореволюционного фильма "Тихо из жизни ушёл".}}
+|date={{other date|s|1910}} / {{other date|before|1917}}
+|source={{own}} photo
+|author= {{Creator:Dmitry Moor}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Birds in art of Russia]]
+[[Category:Film posters of Russia]]
+[[Category:Films of Russia and the Soviet Union in unidentified year]]
+[[Category:Films of Russia and the Soviet Union to be categorised by studio]]
+[[Category:Posters of Russia and the Soviet Union in unidentified year]]
+[[Category:Taken with Canon PowerShot A630]]
+
+Evidence strings:
+Russian Empire cinema poster.
+Афиша дореволюционного фильма "Тихо из жизни ушёл"

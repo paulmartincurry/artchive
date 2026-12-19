@@ -1,0 +1,48 @@
+File name: Athalie d'après la tragédie de Jean Racine, adaptation et mise en scène de M. Michel Carré. Série d'Art Pathé-Frères - affiche - Paul Berthon - btv1b90121439.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul (1872-1934). Illustrateur
+ |title              = Athalie d'après la tragédie de Jean Racine, adaptation et mise en scène de M. Michel Carré. Série d'Art Pathé-Frères : [affiche] / Paul Berthon
+ |description        = {{fr|1=Sujet : Cinéma
+Référence bibliographique : Victor Arwas, Berthon &amp; Grasset, Academy Editions, 1978
+Référence bibliographique : Choko n°621
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Imp. Chaix, 30 rue Bergère (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1910
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=160|height=120}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40564595f}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DO-1 (BERTHON,Paul)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90121439}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1934}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Pathé]]
+[[Category:Athalie]]
+[[Category:Posters by Paul Berthon]]
+[[Category:Michel Carré (réalisateur)]]

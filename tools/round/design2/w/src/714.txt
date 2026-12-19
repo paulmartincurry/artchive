@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Georges_de_Feure_-_Affiche_L%C3%A9o-Bert.jpg), fetched 19 Dec 2026:
+File name: Georges de Feure - Affiche Léo-Bert.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist = Georges de Feure
+ |author = 
+ |title = Georges de Feure -  Affiche Léo-Bert
+ |description = Georges de Feure -  Affiche Léo-Bert
+ |date = 1900
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |place of creation = 
+ |source = [https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22Georges%20de%20Feure%22%29&lang=fr&suggest=0 Georges de Feure] sur Gallica
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Posters by Georges de Feure]]
+[[Category:Uploaded with pattypan]]
+
+From https://en.wikipedia.org/wiki/Georges_de_Feure (fetched 19 Dec 2026):
+ He was however influenced by Jules Chéret in his posters for the café concert but most likely was never his pupil and became the key designer of Siegfried Bing for L'Art Nouveau. He showed work in the Exposition Universelle de Paris exhibition in 1900. He designed furniture, worked for newspapers, created theatre designs for Le Chat Noir cabaret and posters. In August 1901, de Feure was nominated Chevalier in the Legion of Honour for his contribution to the decorative arts. He died in poverty at the age of 75 years in Paris. == Personal life == De Feure had two sons, Jean Corneille and Pierre Louis, in the early 1890s with his mistress Pauline Domec a
+
+Evidence strings:
+Affiche Léo-Bert
+date = 1900
+created theatre designs for Le Chat Noir cabaret and posters

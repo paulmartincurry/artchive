@@ -1,0 +1,20 @@
+File name: Boston Sunday Herald.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Poster ''The Boston Sunday herald, ladies want it Feb 24''}}
+|date=2019-12-08
+|source=[https://www.flickr.com/photos/boston_public_library/10871652155/sizes/m/]
+|author=Ethel Reed, b. 1874
+}}
+
+== {{int:license-header}} ==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10871652155|archive=https://web.archive.org/web/20200416073824/https://flickr.com/photos/24029425@N06/10871652155|reviewdate=2020-01-15 10:38:20|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Posters by Ethel Reed]]
+[[Category:The Boston Sunday Herald posters]]
+[[Category:Poppies in Art Nouveau]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Women reading newspapers]]
+[[Category:Reading women in art]]
+[[Category:1895 posters of the United States]]

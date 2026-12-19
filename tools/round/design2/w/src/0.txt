@@ -1,0 +1,49 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:CH-000957-X-40197_Stuck.jpg), fetched 19 Dec 2026:
+File name: CH-000957-X-40197 Stuck.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Franz von Stuck}}
+ |author             = 
+ |title              = {{de|'''Internationale Hygiene-Ausstellung Dresden'''}}
+ |description        = 
+ |depicted people    = 
+ |date               = 1911
+ |medium             = {{Technique|lithograph}}
+ |dimensions         = {{Size|unit=cm|width=44.5|height=59}} 
+ |institution        = {{Institution:Plakatsammlung der Schule für Gestaltung Basel}}
+ |department         = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = Meisenbach Riffarth & Co. Berlin-Schöneberg
+ |notes              = 
+ |accession number   = CH-000957-X:40197
+ |place of creation  = 
+ |source             = {{self-scanned}}
+ |permission         = {{PD-Art|PD-old-auto-1923|deathyear=1928}}
+ |other_versions     = 
+ |references         = https://www.recherche-plakatsammlungbasel.ch/objects/15447
+ |depicted place     = 
+ |wikidata           = 
+}} 
+
+
+[[Category:Deutsches Hygiene-Museum]]
+[[Category:Plakatstil]]
+[[Category:Exhibition posters of Germany]]
+[[Category:Human eyes in art]]
+[[Category:Stars in art]]
+[[Category:Columns in art]]
+[[Category:1911 advertisements]]
+[[Category:International Hygiene Exhibition|!]]
+[[Category:1911 posters of Switzerland]]
+[[Category:Franz von Stuck]]
+[[Category:Hans Sachs collection]]
+[[Category:Symbols of Freemasonry]]
+[[Category:Media contributed by Basel Poster Collection|Struck 1911]]
+
+Evidence strings:
+Meisenbach Riffarth & Co. Berlin-Schöneberg
+{{Size|unit=cm|width=44.5|height=59}}
+|date = 1911

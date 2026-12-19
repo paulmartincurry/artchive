@@ -155,7 +155,10 @@ BYHAND = {'Édouard Manet': 'Realism', 'Henri Fantin-Latour': 'Realism', 'Freder
   'Piero di Cosimo': 'Italian Renaissance', 'Giovanni Girolamo Savoldo': 'High Renaissance', 'Giovanni Battista Moroni': 'Italian Renaissance',
   'Carl Blechen': 'Romanticism', 'Antoine-Louis Barye': 'Romanticism', 'Carl Spitzweg': 'Biedermeier', 'Edward S. Curtis': 'Pictorialism',
   'Ansel Adams': 'Straight photography', 'E. A. Séguy': [('Art Nouveau', 1890, 1919), ('Art Deco', 1920, 1935)], 'George Barbier': 'Art Deco',
-  'Charles Marion Russell': '', 'Charles M. Russell': ''}
+  'Charles Marion Russell': '', 'Charles M. Russell': '',
+  # design collection, round two (19 Dec 2026): from the English Wikipedia articles on Plakatstil and on each maker
+  'Hans Rudi Erdt': 'Plakatstil', 'Ludwig Hohlwein': 'Plakatstil', 'Julius Klinger': 'Plakatstil', 'Paul Scheurich': 'Plakatstil',
+  'Henri Privat-Livemont': 'Art Nouveau', 'Paul Berthon': 'Art Nouveau', 'Georges de Feure': 'Art Nouveau', 'Gustav Klutsis': 'Constructivism'}
 LWIN = {'Rococo': (1700, 1795), 'Neoclassicism': (1750, 1860), 'Romanticism': (1770, 1880), 'German Romanticism': (1790, 1860),
   'Realism': (1830, 1915), 'Symbolism': (1860, 1930), 'Academic art': (1780, 1930), 'Baroque': (1580, 1770), 'Flemish Baroque': (1580, 1770),
   'Italian Baroque': (1580, 1770), 'Spanish Baroque': (1580, 1770), 'Dutch Golden Age painting': (1580, 1720), 'Mannerism': (1515, 1620),

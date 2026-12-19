@@ -1,0 +1,31 @@
+File name: Harper's April '98 LCCN92513861.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's April '98
+''Abstract/medium:'' 1 print (poster) : color.}}
+|date=1898
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/92513861
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3g00000/3g02000/3g02000/3g02067v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/92513861/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3g02067}}
+|other_versions=<gallery>
+Harper's April '98 LCCN92513861.tif|<div style="text-align:center">tif<br>1,144 × 1,452</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=Promotional goal: U.S. D41. 1898.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=golfers · men · clothing & dress · book & magazine posters · american · prints · color}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900 · Prints--Color--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1898|04]]
+[[Category:Illustrations of golf]]

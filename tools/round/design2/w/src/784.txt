@@ -1,0 +1,50 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Julius_Klinger_(Austrian_graphic_artist_1876%E2%80%931942)_-_AHIGA_Einkauf_Werte_bleiben_fest!_(AHIGA_Purchase_Values_Remain_Firm)_Lithograph_poster_180x126_cm_Wien_c._1925Wolfsonian-FIU_WOLF028534_xx1990.4061_000_Public_domain.jpg), fetched 19 Dec 2026:
+File name: Julius Klinger (Austrian graphic artist 1876–1942) - AHIGA Einkauf Werte bleiben fest! (AHIGA Purchase Values Remain Firm) Lithograph poster 180x126 cm Wien c. 1925Wolfsonian-FIU WOLF028534 xx1990.4061 000 Public domain.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''AHIGA Einkauf Werte bleiben fest!''''' ("AHIGA Purchase Prices Remain Firm")
+* Format: Poster, color lithographic poster in red and black, approx. 180 x 126 cm
+* Artist: [[:en:Julius Klinger|Julius Klinger]], Austrian graphic artist 1876–1942
+* Published: [http://kulturpool.bmb.gv.at/plugins/kulturpool/showitem.action?itemId=115965081095&kupoContext=default 1921]
+* Publisher: Ahiga (Ausstellung heimischer, industrieller und gewerblicher Arbeit) near the [[:en:Konzerthaus, Vienna|Konzerthaus]], Lothringerstraße, Vienna, Austria
+* Printer: Papier- u. Blechdruck-Industrie, Wien XIX
+* Image copied from the online collections of [[:en:Wolfsonian-FIU|The Wolfsonian–Florida International University]], Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection: https://digital.wolfsonian.org/WOLF028534
+: [https://wolfsonian.org/research/image-rights-reproductions/ Wolfsonian-FIU]: ''We encourage use of our images, but please help us respect artists' rights by following a few basic guidelines: when you use an image (on or offline), it's your responsibility to ensure that the use does not violate any third-party's rights.''
+: [[:en:Public domain|Public domain]]
+* [https://posterhouse.org/wp-content/uploads/2019/12/PH_Exh_Klinger_Archive_interactive_Final.pdf Posterhouse.org 2021]: 
+: '''''AHIGA''' was a sales exhibition of exquisite Austrian goods held at Vienna’s city concert hall.''
+:''Standing for ''Ausstellung heimischer, industrieller und gewerblicher Arbeit'' ("Exhibition of Domestic, Industrial, and Commercial Work"), AHIGA was held intermittently in Vienna and displayed all the best and latest Austrian products.
+
+:''Klinger created a variety of posters for this event, three of which are on display here. They all share a red-and-black color scheme but vary greatly in style—an intentional effort to show off his versatility as a designer. 
+
+:''In sharp contrast to Klinger’s other posters for this Austrian sales exhibition, this design relates the fixed prices of objects for sale at the event to consistent weather patterns (“purchase prices remain firm”); a price barometer featuring different international cities is even shown on the right side of the poster, with those in Vienna being the lowest and those in New York the highest.
+
+:''The postwar Austrian economy was in extreme crisis. Implying good value in the face of inflation was a solid and necessary sales strategy to encourage customers to purchase the products.}}
+|date=1921
+|source=https://digital.wolfsonian.org/
+(The Wolfsonian–Florida International University, The Mitchell Wolfson, Jr. Collection)
+|author={{Creator:Julius Klinger}}
+|permission=
+|other versions=
+
+<gallery mode=nolines>
+File:Julius Klinger (Austrian graphic artist 1876–1942) - AHIGA Einkauf Werte bleiben fest! (Purchase prices femain firm) Lithograph poster Sales exhibition Vienna c 1925 Wolfsonian-FIU WOLF028534 xx1990.4061000 Public domain.tif
+
+File:Julius Klinger (Austrian graphic artist 1876–1942) - AHIGA Einkauf Werte bleiben fest! (AHIGA Purchase Values Remain Firm) Lithograph poster 180x126 cm Wien c. 1925Wolfsonian-FIU WOLF028534 xx1990.4061 000 Public domain.jpg
+</gallery>}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Images from The Wolfsonian-FIU]]
+[[Category:Vienna in the 1920s]]
+´[[Category:Barometers]]
+[[Category:1920s posters]]
+[[Category:Temperature scale]]
+[[Category:Advertising in Austria]]
+[[Category:Papier- und Blechdruckindustrie]]
+
+Evidence strings:
+AHIGA Einkauf Werte bleiben fest
+color lithographic poster in red and black, approx. 180 x 126 cm

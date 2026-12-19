@@ -1,0 +1,51 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Two_girls_at_the_printing_press_-_Paul_Louis_Joseph_Berthon_-_20-1932-131.jpg), fetched 19 Dec 2026:
+File name: Two girls at the printing press - Paul Louis Joseph Berthon - 20-1932-131.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator | Wikidata = Q2178796| Option =}}
+ |author = 
+ |title = Two girls at the printing press
+ |description = This lithograph is typical of Berthon's Art Nouveau style. Berthon mainly produced posters; in 1900 he made this print for the Salon des Arts Libéraux. The poster was also printed in editions without letters for collectors. Only a few copies with the letters have survived. 
+
+It is interesting to see two women pictured near a printing press. For many centuries, printing and printmaking was a world dominated by men. Although we do not know whether Berthon was sending a message to the visitors to the Salon, the poster seems to introduce the 20th-century printing revolution, which will see women play a central role in disseminating powerful images and texts.
+ |date = 
+ |medium = 
+ |dimensions = 
+ |institution = Royal Albert Memorial Museum and Art Gallery
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = Royal Albert Memorial Museum and Art Gallery
+ |inscriptions = 
+ |notes = 
+ |accession number = [https://rammcollections.org.uk/collections/ac857ab3-d6ae-3052-b604-a15ae1043f55/?s%3D20%252F1932%252F131%26ct_bot_detector_event_token%3D8692f2d797ddfd435332016915cf5524aaa0055d45f2a9cc21cd1dbb40f29142&pos=1 20/1932/131]
+ |place of creation = 
+ |source = Royal Albert Memorial Museum and Art Gallery
+ |permission = {{PD-old-70}}
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{CC0}}
+
+
+[[Category:Images from Royal Albert Memorial Museum and Art Gallery]]
+[[Category:Uploaded by GLAM-E Lab]]
+[[Category:Printmaking at RAMM (Images from Royal Albert Memorial Museum and Art Gallery)]]
+
+[[Category:Uploaded with pattypan]]
+[[Category:Posters by Paul Berthon]]
+[[Category:Art Nouveau women]]
+[[Category:Art Nouveau wallpapers]]
+[[Category:Birds in Art Nouveau]]
+[[Category:Art Nouveau textiles]]
+[[Category:Lions in Art Nouveau]]
+[[Category:Printing presses in art]]
+[[Category:1900 lithographs]]
+
+Evidence strings:
+in 1900 he made this print for the Salon des Arts Libéraux
+The poster was also printed in editions without letters for collectors

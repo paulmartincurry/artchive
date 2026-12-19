@@ -1,0 +1,31 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:How_The_Brigadier_played_for_a_Kingdom._by_A._Conan_Doyle_affiche,_Louis_Rhead.jpg), fetched 19 Dec 2026:
+File name: How The Brigadier played for a Kingdom. by A. Conan Doyle affiche, Louis Rhead.jpg
+== {{int:filedesc}} ==
+
+{{Information
+|Description={{fr|1=<br>'''Title :'''  How The Brigadier played for a Kingdom... by A. Conan Doyle : [affiche] / [Louis Rhead]<br>'''Author :'''  Rhead, Louis (1857-1926). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publication date :'''  1895<br>'''Subject :'''  Livres et lecture -- Publicité  <br>'''Subject :'''  Édition  <br>'''Relationship :'''  http://catalogue.bnf.fr/ark:/12148/cb39840502w<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  english<br>'''Format :''' 1 est. : lithogr. en coul. ; 120 x 80 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b9013664h<br>'''Source :'''  Bibliothèque nationale de France, département Estampes et photographie, ENT DP-110 ROUL<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  30/04/2011
+}}
+|Date=1895
+|Source={{Gallica|btv1b9013664h}}
+|Author=Rhead, Louis (1857-1926). Illustrateur  
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1895 posters of France]]
+[[Category:Posters by Louis Rhead]]
+[[Category:Plays by Arthur Conan Doyle]]
+[[Category:Short stories by Arthur Conan Doyle]]
+[[Category:Will Shortly]]
+
+From https://en.wikipedia.org/wiki/Louis_Rhead (fetched 19 Dec 2026):
+ly 1890s, Rhead's poster art appeared regularly in Harper's Bazaar, Harper's Magazine, St. Nicolas, Century Magazine, Ladies Home Journal and Scribner's Magazine. An exhibition of his work was organized by the Salon des Cent in Paris. Three of his posters were published in Les Maîtres de l'Affiche. In 1895 he won a Gold Medal for Best American Poster Design at the first International Poster Show in Boston. By the late 1890s, the popularity of poster art declined, and Rhead turned his skills to book illustration. Between 1902 and his death in 1926, Rhead illustrated numerous children's books published by Harpers and others. Most notable among these were editions of: Robin Hood, The Swiss Family Robins
+
+Evidence strings:
+How The Brigadier played for a Kingdom
+1895
+In 1895 he won a Gold Medal for Best American Poster Design at the first International Poster Show in Boston.

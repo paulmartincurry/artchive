@@ -1,0 +1,41 @@
+File name: Privat livemont, biscotti e cioccolata delacre, 1896, litografia, 02.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = [[User:Sailko|Sailko]]
+ |title              = 
+ |description        = {{en|1=Museum of Ixelles}}
+ |object type        = 
+ |date               = 2016-03-10 11:08:56
+ |medium             = 
+ |dimensions         = 
+ |institution        = 
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = {{own}}
+ |permission         = 
+ |other_versions     = 
+ |wikidata           = 
+ |other_fields       = 
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-3.0}}
+
+{{Supported by Wikimedia CH|catname=Images by Sailko - Supported by Wikimedia CH}}
+
+[[Category:Delacre Biscuit]]
+[[Category:Posters in the Museum of Ixelles]]
+[[Category:1896 posters of Belgium]]
+[[Category:Posters by Henri Privat-Livemont]]
+[[Category:Photographs by User:Sailko]]
+[[Category:Photographs of graphics by User:Sailko]]
+[[Category:Art Nouveau women with hair flowers]]

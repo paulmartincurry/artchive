@@ -1,0 +1,36 @@
+File name: Maîtres de l'affiche vol 5 - Pl 200 - Louis John Rhead.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist = Louis Rhead
+ |author = 
+ |title = {{fr|1=Pl 200 - Louis John Rhead }}
+ |description = {{fr|1= Pl 200 - Louis John Rhead}}
+ |date = 1900
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |place of creation = 
+ |source = [https://digitalcollections.nypl.org/collections/les-matres-de-laffiche-publication-mensuelle-contenant-la-reproduction-des-plus#/?tab=navigation&roots=4:61b03f90-64d7-0135-5b1b-4f9c22922a7b Les Ma^tres de l'Affiche vol 5] New York Public Library Digital Collection
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Maîtres de l'affiche - vol. 5]]
+[[Category:Posters by Louis Rhead]]
+
+[[Category:Uploaded with pattypan]]
+[[Category:Fur fashion in 1900]]
+[[Category:Ice skating in art]]

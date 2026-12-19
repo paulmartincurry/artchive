@@ -1,0 +1,38 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Leslie_Carter-npg_NPG.2019.1.jpg), fetched 19 Dec 2026:
+File name: Leslie Carter-npg NPG.2019.1.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{creator:Alfons Mucha}}
+ |author             = 
+ |title              =  Leslie Carter
+ |description        =  object from the National Portrait Gallery
+ |object type        =  Prints
+ |date               =  1908
+ |medium             =  Color lithograph
+ |institution        =  {{Institution:National Portrait Gallery, Washington}}
+ |department         =  {{size|cm|209.5|78.2}}
+ |accession number   =  NPG.2019.1
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        =  National Portrait Gallery, Smithsonian Institution
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             =  https://npg.si.edu/object/npg NPG.2019.1 <br> http://n2t.net/ark:/65665/sm47099f682-dd00-4bf7-b048-44c53d76ffb3 <br> https://www.muchafoundation.org/en/gallery/browse-works/object/287 {{NPGUS-cooperation}} {{Smithsonian}}
+ |permission         =  {{Cc-zero}}
+ |other versions     = 
+ |wikidata           = 
+ |other fields       = 
+}}{{Uploaded with Wiki API Connector}}
+
+[[Category:Posters by Alfons Mucha]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+rincipal income in the United States came from teaching; he taught illustration and design at the New York School of Applied Design for Women, at the Philadelphia School of Art for five weeks, and became a visiting professor at the Art Institute of Chicago. He made posters for the U.S. actress Mrs. Leslie Carter (known as 'The U.S. Sarah Bernhardt') and the Broadway star Maude Adams, but they were largely echoes of his Bernhardt posters. He rejected most commercial proposals, but accepted one proposal in 1906 to design boxes and a store display for Savon Mucha, a soap bar. In 1908, he undertook one large decoration project, f
+
+Evidence strings:
+|title = Leslie Carter
+{{size|cm|209.5|78.2}}
+Leslie Carter (known as 'The U.S.

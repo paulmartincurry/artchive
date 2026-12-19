@@ -1,0 +1,22 @@
+File name: Maison moderne advertisement.jpg
+== {{int:filedesc}} ==
+{{artwork
+|Description={{en|1=An advertisement for the Art Nouveau gallery "La Maison Moderne".}} {{fr|1=Publicité de Manuel Orazi pour « La Maison moderne », vers 1902.}}
+|Source=https://www.flickr.com/photos/lineae/5352216130/in/set-72157625689072371
+|Date=1902
+|Author= {{creator:Manuel Orazi}}
+|Permission=
+|other_versions=[[file:Manuel Orazi - La Maison moderne.jpg|100px]]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1934}}
+
+[[Category:Art Nouveau posters|Manuel Orazi]]
+[[Category:1902 advertisements|Manuel Orazi]]
+[[Category:Julius Meier-Graefe]]
+[[Category:Art Nouveau women]]
+[[Category:Art Nouveau typography]]
+[[Category:La (text)]]
+[[Category:Lunaria annua in Art Nouveau]]
+[[Category:Posters by Manuel Orazi]]

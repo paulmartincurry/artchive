@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:CH-000957-X-9969_Klucis.jpg), fetched 19 Dec 2026:
+File name: CH-000957-X-9969 Klucis.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             = {{Creator:Gustav Klutsis}}
+ |author             = 
+ |title              = {{ru|'''Коммунизм - это советская власть плюс электрификация'''}} {{en|Communism Equals Soviet Power plus Electrification}} {{de|Kommunismus – das ist Sowjetmacht plus Elektrifizierung}}
+ |description        = 
+ |depicted people    = Q1394
+ |date               = 1930
+ |medium             = {{Technique|lithograph}}
+ |dimensions         = {{Size|unit=cm|width=52|height=71}} 
+ |institution        = {{Institution:Plakatsammlung der Schule für Gestaltung Basel}}
+ |department         = 
+ |place of discovery = 
+ |object history     = {{ProvenanceEvent |type=gift |date=1935 |oldowner=Jan Tschichold |newowner=}} 
+ |exhibition history = {{Temporary Exhibition |name=Kunst und Propaganda |institution=Museum für Gestaltung |place=Zürich |begin=1989-6-1 |end=1989-8-13 |date= |status= |ISBN=3-907065-34-4 |p= |cat=271}} / {{Temporary Exhibition |name=dito |institution=Musée des arts décoratifs Lausanne|place= |begin=1989-10 |end=1990-1 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Deutsches Plakatmuseum|place=Essen |begin=1990-1 |end=1990-3 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Musée de la Publicité |place=Paris |begin=1990-4 |end=1990-6 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Werkbundarchiv |place=Berlin |begin=1990-10 |end=1990-12 |date= |status= |ISBN= |p= |cat=}} / {{Temporary Exhibition |name=Die große Utopie |institution=Schirn Kunsthalle |place=Frankfurt |begin=1992-3-1 |end=1992-5-10 |date= |status= |ISBN= |p= |cat=433}} / {{Temporary Exhibition |name=De grote utopie |institution=Stedelijk Museum Amsterdam |place= |begin=1992-6-2 |end=1992-8-23 |date= |status= |ISBN= |p= |cat=}} / {{Temporary Exhibition |name=The Great Utopia |institution=Solomon R. Guggenheim Museum |place=New York City |begin=1992-9-25 |end=1992-12-15 |date= |status= |ISBN=0-89207-096-X |p= |cat=434}}
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |accession number   = CH-000957-X:9969
+ |place of creation  = 
+ |source             = {{self-scanned}}
+ |permission         = {{PD-Art-two|PD-old-auto|PD-US-not renewed|deathyear=1938}}
+ |other_versions     = <gallery>Klutsis (1929) Soviet Power plus electrification.png</gallery>
+ |references         = https://www.recherche-plakatsammlungbasel.ch/objects/21555
+ |depicted place     = 
+ |wikidata           = 
+}} 
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:Vladimir Lenin on posters of the Soviet Union]]
+[[Category:1930 posters of the Soviet Union]]
+[[Category:Media contributed by Basel Poster Collection|Klucis 1930]]
+
+From https://en.wikipedia.org/wiki/Gustav_Klutsis (fetched 19 Dec 2026):
+na in 1922, photomontage by Klutsis Born in Ķoņi parish, near Rūjiena, Klutsis began his artistic training in Riga in 1912. In 1915 he was drafted into the Russian Army, serving in a Latvian riflemen detachment, then went to Moscow in 1917. As a soldier of the 9th Latvian Riflemen Regiment, Klutsis served among Vladimir Lenin's personal guard in the Smolny in 1917–1918 and was later transferred to Moscow to serve as part of the guard of the Kremlin (1919–1924). In 1918–1921 he began art studies under Kazimir Malevich and Antoine Pevsner, joined the Communist Party, met and married longtime collaborator Valentina Kulagina, and graduated from the state-run art scho
+
+Evidence strings:
+Communism Equals Soviet Power plus Electrification
+|depicted people = Q1394
+served among Vladimir Lenin's personal guard in the Smolny in 1917–1918
