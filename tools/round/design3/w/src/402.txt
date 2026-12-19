@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:L'Animal._Maurice_Pillard-Verneuil_(15175533416).jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+| Description = BmN : cote 690 124-3
+| Source      = [https://www.flickr.com/photos/bmnstanislas/15175533416/ L'Animal. Maurice Pillard-Verneuil]
+| Date        = 2014-09-10 09:40
+| Author      = [https://www.flickr.com/people/67764147@N06 Bibliothèques de Nancy]
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=Bibliothèques de Nancy- Patrimoine|sourceurl=https://flickr.com/photos/67764147@N06/15175533416|archive=https://web.archive.org/web/20200520211504/https://www.flickr.com/photos/67764147@N06/15175533416|reviewdate=2018-09-23 18:11:44|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+[[Category:Bibliothèque de Nancy Art nouveau collection]]
+[[Category:Art Nouveau illustrations of plants]]
+[[Category:L'animal dans la décoration]]
+[[Category:Peacocks in Art Nouveau]]
+
+From https://en.wikipedia.org/wiki/Maurice_Pillard_Verneuil (fetched 19 Dec 2026):
+mb|175px|Maurice Pillard Verneuil thumb|175px|Poster from 1895 thumb|175px|Picture of the [[Armistice of 11 November 1918]] Maurice Pillard Verneuil (29 April 1869 – 21 September 1942) was a French artist and decorator in the Art Nouveau movement. ==Biography== He was born in Saint-Quentin, France. Maurice Pillard Verneuil learned his trade from the Swiss designer Eugène Grasset. Maurice Pillard Verneuil then went on to become a well-known artist and designer. He was inspired by Japanese art and nature, particularly the sea. He is known for his contribution to the Art Deco movement and, in particular, his use of bold, floral designs in ceramic tiles, wallpapers and other fu
+
+Evidence strings:
+Maurice Pillard Verneuil learned his trade from the Swiss designer Eugène Grasset.

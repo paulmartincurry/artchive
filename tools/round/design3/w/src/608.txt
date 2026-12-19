@@ -1,0 +1,29 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Das_Thier_in_der_decorativen_Kunst_-_No.17.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration no. 17 of ''Das Thier in der decorativen Kunst''}}
+|date=1896
+|source={{Extracted from|Das Thier in der decorativen Kunst.pdf}}
+|author=Anton Seder
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-70-expired}}
+
+[[Category:Das Thier in der decorativen Kunst]]
+[[Category:Uploads by User:ReneeWrites]]
+[[Category:Art Nouveau typography]]
+[[Category:Birds in Art Nouveau]]
+[[Category:Snakes in Art Nouveau]]
+[[Category:Leptoptilos crumenifer (illustrations)]]
+
+From https://en.wikipedia.org/wiki/Anton_Seder (fetched 19 Dec 2026):
+pment. At the age of nineteen, he enrolled at the Academy of Fine Arts, Munich. His career began in 1878, teaching architecture at the Technikum in Winterthur, Switzerland. In 1882. he returned to Munich, where he worked as a sculptor at the Academy. He also made several brief study trips to Italy. In 1889, he was appointed Director of the new École supérieure des arts décoratifs de Strasbourg, winning out over thirty-nine other candidates. In 1892, the school was able to move into its present building, whose façade he had designed and which was executed by {{ill|Léon Elchinger (ceramicist)|fr|Léon Elchinger|lt=Léon Elchinger}}, one of his first students. Exhibits held during the 1890s cemented the school's reputation as an innovative
+
+Evidence strings:
+date=1896
+Illustration no. 17 of
+In 1889, he was appointed Director of the new École supérieure des arts décoratifs de Strasbourg, winning out over thirty-nine other candidates.

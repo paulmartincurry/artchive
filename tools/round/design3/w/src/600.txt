@@ -1,0 +1,27 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Das_Thier_in_der_decorativen_Kunst_-_No.1.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration no. 1 of ''Das Thier in der decorativen Kunst''}}
+|date=1896
+|source={{Extracted from|Das Thier in der decorativen Kunst.pdf}}
+|author=Anton Seder
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+{{DEFAULTSORT:Das Thier in der decorativen Kunst - No.01}}
+[[Category:Das Thier in der decorativen Kunst]]
+[[Category:Uploads by User:ReneeWrites]]
+[[Category:Art Nouveau typography]]
+[[Category:Dragons in Art Nouveau]]
+
+From https://en.wikipedia.org/wiki/Anton_Seder (fetched 19 Dec 2026):
+ty of Strasbourg). His works on the Pont d'Auvergne, a bridge near the University, have not been preserved. He was also involved in goldsmithing and ironwork. Some grillwork for Sainte-Madeleine Church (now at the Strasbourg Museum of Modern and Contemporary Art) is a notable example. As an author, he published at least ten books on drawing and painting between 1882 and 1903. From 1901, he was a co-editor at the professional journal, Das Kunstgewerbe in Elsass-Lothringen. == References == == Sources == * Jean-Claude Richez: Städtische Kunstgewerbeschule Straßburg (1889–1914). ([http://www.beate-susanne-hanen.de/downloads/Jugendstil_154-163_Leseprobe.pdf PDF-Datei; 1,3 
+
+Evidence strings:
+date=1896
+Illustration no. 1 of
+he published at least ten books on drawing and painting between 1882 and 1903

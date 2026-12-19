@@ -1,0 +1,27 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Das_Thier_in_der_decorativen_Kunst_-_No.12.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration no. 12 of ''Das Thier in der decorativen Kunst''}}
+|date=1896
+|source={{Extracted from|Das Thier in der decorativen Kunst.pdf}}
+|author=Anton Seder
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-70-expired}}
+
+[[Category:Das Thier in der decorativen Kunst]]
+[[Category:Uploads by User:ReneeWrites]]
+[[Category:Art Nouveau typography]]
+[[Category:Dragons in Art Nouveau]]
+
+From https://en.wikipedia.org/wiki/Anton_Seder (fetched 19 Dec 2026):
+nd which was executed by {{ill|Léon Elchinger (ceramicist)|fr|Léon Elchinger|lt=Léon Elchinger}}, one of his first students. Exhibits held during the 1890s cemented the school's reputation as an innovative institution and spread its influence throughout Germany. Among the major changes he made were his emphasis on the workshop over the classroom, and the hiring of younger teachers, who were more open to experimentation. As the 20th century began, and styles changed, not all went well. In 1907, he was criticized by former students who were unable to find work. As World War I approached, local artists complained that the school was too Germa
+
+Evidence strings:
+date=1896
+Illustration no. 12 of
+his emphasis on the workshop over the classroom

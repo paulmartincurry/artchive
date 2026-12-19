@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:L%C3%A9zard_-_L'animal_dans_la_d%C3%A9coration_by_M._P._Verneuil_1897_(New_York_Public_Library,_enhanced_by_Rawpixel).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1='''''Lézard'''''<br>
+"Lizard."<br>
+* Chromolithographic patterns from ''L'animal dans la Décoration'' (1897) by [[:en:Maurice Pillard Verneuil|Maurice Pillard Verneuil]](1869–1942), French artist and decorator in the [[:en:Art Nouveau|Art Nouveau]] and [[:en:Art Deco|Art Deco]] movement. Verneuil studied and developed his style from [[:en:Eugène Grasset|Eugène Grasset]], a Franco-Swiss pioneer of Art Nouveau design. Inspired by Japanese art, nature and particularly the sea. He is known for his contributions to the Art Deco movement through the use of bold floral designs on ceramic tiles, wallpapers, textiles, and posters.<br>
+* We have digitally enhanced the decorative illustrations from ''L’animal dans la décoration'' (1897) for you to download for free under the creative commons 0 license. Higher resolutions with no attribution required can be downloaded: https://www.rawpixel.com/board/1221837/lanimal-dans-la-decoration-free-cc0-ornamental-designs?sort=curated&mode=shop&page=1
+* Original from the New York Public Library
+* Free download under CC Attribution (CC BY 4.0) Please credit the artist and rawpixel.com.}}
+|date=2019-12-05 09:17:10
+|source=https://www.flickr.com/photos/153584064@N07/50639790521/
+|author=Free Public Domain Illustrations by rawpixel
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Free Public Domain Illustrations by rawpixel|sourceurl=https://flickr.com/photos/153584064@N07/50639790521|archive=|reviewdate=2023-08-27 02:19:51|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:L'animal dans la décoration|25]]
+[[Category:Lizards in art]]
+[[Category:Images from Rawpixel]]
+
+From https://en.wikipedia.org/wiki/Maurice_Pillard_Verneuil (fetched 19 Dec 2026):
+t Deco periods subsequently transitioning into his much acclaimed geometric patterns. Verneuil also produced numerous poster works in France alongside the well-known artists such as Toulouse-Lautrec and Chéret. Other collaborators included Armand Point, René Juste, Alfons Mucha and Mathurin Méheut. After the First World War, he moved to Geneva, and then, from 1921 to his death to Rivaz where he lived with his third wife, Adélaïde Verneuil de Marval, who was also a painter and the photomodel he used for his portfolio, "Images d'une femme", in the 1930s. In 1925, Maurice Pillard Verneuil and his wife {{ill|Adélaïde Verneuil de Marval|fr}} 
+
+From https://en.wikipedia.org/wiki/Maurice_Pillard_Verneuil (fetched 19 Dec 2026):
+{{Refimprove|date=August 2015}} thumb|175px|Maurice Pillard Verneuil thumb|175px|Poster from 1895 thumb|175px|Picture of the [[Armistice of 11 November 1918]] Maurice Pillard Verneuil (29 April 1869 – 21 September 1942) was a French artist and decorator in the Art Nouveau movement. ==Biography== He was born in Saint-Quentin, France. Maurice Pillard Verneuil learned his trade from the Swiss designer Eugène Grasset. Maurice Pillard Verneuil then went on to become a well-known artist and designer. He was inspired by
+
+Evidence strings:
+Lézard'''''
+1897
+After the First World War, he moved to Geneva
+21 September 1942
