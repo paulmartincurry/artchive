@@ -8899,7 +8899,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const read = document.createElement('div'); read.className = 'pv-read'; read.id = 'pvRead';
   if (bar) bar.insertBefore(read, bar.firstChild);
   // ---- the movement header (19 Dec 2026, Paul picked it from the designer mocks): a search that is a movement by name gets its
-  // years, its makers, its colours to copy and a way to its own page. Facts from data/movements.json, written by build_pages
+  // years, its makers and its colours to copy. It never links off the wall (Paul, 19 Dec 2026: "if we break the wall we break the experience");
+  // the m/ pages are for people arriving from search engines. Facts from data/movements.json, written by build_pages
   // (tools/design/movement_pages.py); nothing in it is written by hand. Never on the plain wall, a board or Saved.
   const mvEl = document.createElement('div'); mvEl.className = 'pv-mv'; mvEl.hidden = true;
   if (bar && bar.parentNode) bar.parentNode.insertBefore(mvEl, bar);
@@ -8919,7 +8920,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const fy = y => y < 0 ? `${-y} BC` : String(y);
     const facts = [y0 == null ? '' : (y0 === y1 ? fy(y0) : `${fy(y0)}–${fy(y1)}`), `${n.toLocaleString()} works`, makers.join(', ')].filter(Boolean);
     mvEl.innerHTML = `<div class="pv-mv-l"><p class="pv-mv-eb">Movement</p><h2>${esc(title)}</h2><p class="pv-mv-f">${esc(facts.join(' · '))}</p>` +
-      `<p class="pv-mv-go"><a href="m/${esc(slug)}.html">Its page</a><a href="movements.html">All movements</a></p></div>` +
+      `</div>` +
       (pal.length ? `<div class="pv-mv-sw"><p>Its colours<button type="button" data-mv-all="1">Copy all</button></p><div>` +
         pal.map(c => `<button type="button" data-mv-hex="${esc(c)}" style="background:${esc(c)}" title="${esc(c)}" aria-label="Copy ${esc(c)}"></button>`).join('') + `</div></div>` : '');
     mvEl.hidden = false;

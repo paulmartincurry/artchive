@@ -105,7 +105,8 @@ h1{font-weight:400;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:10
 .wall{columns:4 220px;column-gap:22px}
 .wall a{display:block;break-inside:avoid;margin:0 0 22px;line-height:0;background:#141416}
 .wall img{width:100%;display:block;font-size:0;color:transparent}
-.go{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem;margin:8px 0 0}
+.go{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem;margin:18px 0 0}
+.btn{display:inline-block;padding:10px 16px;border:1px solid #eae8e3;text-decoration:none;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}.btn:hover{background:#eae8e3;color:#0b0b0c}
 section{margin-top:46px;padding-top:22px;border-top:1px solid #232220}
 h2{font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8780;margin:0 0 18px}
 .near a{margin-right:18px;font-size:1.05rem;text-decoration-color:#3a3936}
@@ -186,8 +187,8 @@ def write(info, root, site, move, thumb, esc):
         img = thumb(pics[0]).replace('../', site) if pics else ''
         page = head(f"{i['show']} — {gname[i['group']]}", desc, url, img if img.startswith('http') else '', site, move, esc, ld) + bar('../') + '<main>' + \
             f'<div class="top"><div><p class="eb">Movement</p><h1>{esc(i["show"])}</h1><p class="facts">{esc(" · ".join(facts))}</p>' + \
-            f'<p class="go"><a href="../index.html?q={quote(i["name"])}">See it on the wall</a></p></div>{sw}</div>' + \
-            '<div class="wall">' + ''.join(f'<a href="../w/{o["slug"]}.html" title="{esc(o.get("title") or "")}{", " + esc(o["artist"]) if o.get("artist") else ""}"><img loading="lazy" decoding="async" src="{esc(thumb(o))}" alt="{esc(o.get("title") or "")}"></a>' for o in pics) + '</div>' + \
+            f'<p class="go"><a class="btn" href="../index.html?q={quote(i["name"])}">Open {esc(i["show"])} on the wall</a></p></div>{sw}</div>' + \
+            '<div class="wall">' + ''.join(f'<a href="../index.html#w/{o["id"]}" title="{esc(o.get("title") or "")}{", " + esc(o["artist"]) if o.get("artist") else ""}"><img loading="lazy" decoding="async" src="{esc(thumb(o))}" alt="{esc(o.get("title") or "")}"></a>' for o in pics) + '</div>' + \
             (f'<section><h2>Around the same time</h2><p class="near">' + ''.join(f'<a href="{j["slug"]}.html">{esc(j["show"])}</a>' for j in near[:8]) + '</p></section>' if near else '') + \
             '</main>' + foot('../') + COPY_JS + '<script src="../site-config.js" defer></script></body></html>\n'
         fn = f'{i["slug"]}.html'
