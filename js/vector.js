@@ -26,8 +26,8 @@
       p: [['detail', 'Detail', 0, 100, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['shadows', 'Shadows', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
     { id: 'ink', n: 'Ink', s: 'Black and paper, for prints', d: { level: 0, abstract: 20, clean: 15, smooth: 2 },
       p: [['level', 'Level', -40, 40, 1], ['abstract', 'Abstract', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
-    { id: 'shapes', n: 'Shapes', s: 'Flat colour layers', d: { k: 5, abstract: 50, simplify: 2, clean: 25, smooth: 2, tones: 0 },
-      p: [['k', 'Colours', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
+    { id: 'shapes', n: 'Shapes', s: 'Flat color layers', d: { k: 5, abstract: 50, simplify: 2, clean: 25, smooth: 2, tones: 0 },
+      p: [['k', 'Colors', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
     { id: 'outline', n: 'Outline', s: 'Colouring-page lines', d: { k: 5, abstract: 50, weight: 1, simplify: 2, clean: 25, smooth: 2, fill: 0 },
       p: [['k', 'Regions', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
   ];
@@ -313,8 +313,8 @@
     const sl = L.p.slice(0, 1).map(slH).join(''), slMore = L.p.slice(1).map(slH).join('');
     const sws = ['#161514'].concat(pal.filter(h => h !== '#161514')).slice(0, 7);
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
-      <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${S.ink}"></label></div>`;
-    const extra = LOOK === 'shapes' ? `<div class="pv-st-lab">Colours</div><div class="pv-st-seg"><button type="button" data-tones="0" class="${q.tones ? '' : 'on'}">Picture</button><button type="button" data-tones="1" class="${q.tones ? 'on' : ''}">Ink tones</button></div>`
+      <div class="pv-st-any"><label>Any color <input type="color" data-inkc value="${S.ink}"></label></div>`;
+    const extra = LOOK === 'shapes' ? `<div class="pv-st-lab">Colors</div><div class="pv-st-seg"><button type="button" data-tones="0" class="${q.tones ? '' : 'on'}">Picture</button><button type="button" data-tones="1" class="${q.tones ? 'on' : ''}">Ink tones</button></div>`
       : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>`
       : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;

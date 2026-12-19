@@ -117,6 +117,14 @@ def main():
 
     open(DATA, 'w', encoding='utf-8').write(raw[:a] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + raw[b:])
 
+    # Holders by their short name wherever a visitor sees one (brand book, Paul's pick, 19 Dec 2026). works.js keeps
+    # the full name with its city; tools/design/holders.py holds the list. Applied after the master is saved.
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'design'))
+    from holders import short as holder_short
+    for w in works:
+        if w.get('museum') and w.get('itemType') != 'literature':
+            w['museum'] = holder_short(w['museum'])
+
     by_id = {w['id']: w for w in works}
     # Movement pages (19 Dec 2026): picked before the work pages so a work's movement line can link to its page
     sys.path.insert(0, os.path.join(ROOT, 'tools', 'design'))
@@ -234,34 +242,35 @@ def main():
 <meta property="og:site_name" content="The Artchive">
 {f'<meta property="og:image" content="{esc(img)}"><meta property="og:image:alt" content="{esc(title)}, {esc(maker)}">' if img else f'<meta property="og:image" content="{SITE}images/og-artchive.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Artchive">'}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)} — {esc(maker)}"><meta name="twitter:description" content="{esc(desc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 <style>
-body{{margin:0;background:#0b0b0c;color:#eae8e3;font-family:Georgia,'Times New Roman',serif;line-height:1.55}}
+body{{margin:0;background:#0b0b0c;color:#eceae4;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-weight:300;line-height:1.6}}
 header,main,footer{{max-width:760px;margin:0 auto;padding-left:22px;padding-right:22px}}
-header{{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;font-family:-apple-system,Helvetica,Arial,sans-serif}}
-.wm{{font-size:.8rem;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;white-space:nowrap}}
-header input{{width:170px;max-width:42vw;background:none;border:0;border-bottom:1px solid #3a3936;color:#eae8e3;font:inherit;font-size:.85rem;padding:6px 2px;border-radius:0;outline:0}}
-header input:focus{{border-bottom-color:#eae8e3}}
-header input::placeholder{{color:#8a8780}}
+header{{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif}}
+.wm{{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:1rem;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;white-space:nowrap}}
+header input{{width:170px;max-width:42vw;background:none;border:0;border-bottom:1px solid #3a3936;color:#eceae4;font:inherit;font-size:.85rem;padding:6px 2px;border-radius:0;outline:0}}
+header input:focus{{border-bottom-color:#eceae4}}
+header input::placeholder{{color:#9e9a92}}
 main{{padding-top:34px;padding-bottom:20px}}
 .hero{{display:block;max-width:100%;max-height:78vh;margin:0 auto 28px;{"max-width:" + str(int(w["imageW"] * 1.5)) + "px;" if w.get("fairUse") and w.get("imageW") else ""}}}
-blockquote{{margin:0 0 28px;font-size:1.35rem;line-height:1.5}}
-h1{{font-weight:400;font-size:1.5rem;margin:0 0 6px}}
-.label{{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#8a8780;margin:0 0 4px}}
+blockquote{{margin:0 0 28px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.6rem;line-height:1.4}}
+h1{{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:2rem;line-height:1.15;margin:0 0 8px}}
+.label{{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#9e9a92;margin:0 0 4px}}
 .label a{{color:#a29e96;text-decoration-color:#3a3936}}
 .note{{margin:22px 0 0;color:#cfccc5}}
-.go{{margin-top:30px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem}}
+.go{{margin-top:30px;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem}}
 .go a{{margin-right:22px}}
-a{{color:#eae8e3}}
+a{{color:#eceae4}}
 section{{margin-top:46px;padding-top:22px;border-top:1px solid #232220}}
-h2{{font-family:-apple-system,Helvetica,Arial,sans-serif;font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8780;margin:0 0 16px}}
+h2{{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#9e9a92;margin:0 0 16px}}
 .row{{display:flex;flex-wrap:wrap;gap:10px}}
 .row a{{display:block;line-height:0;background:#141416}}
 .row img{{display:block;height:112px;object-fit:cover;opacity:.92;font-size:0;color:transparent}}
 .row a:hover img{{opacity:1}}
-.lines a{{display:block;text-decoration:none;margin:0 0 14px;font-size:1.05rem;line-height:1.45}}
-.lines em{{display:block;margin-top:3px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-style:normal;font-size:.76rem;color:#8a8780}}
-.all{{display:inline-block;margin-top:16px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.8rem;color:#8a8780}}
-footer{{margin-top:54px;padding-top:22px;padding-bottom:64px;border-top:1px solid #232220;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#8a8780}}
+.lines a{{display:block;text-decoration:none;margin:0 0 14px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.25rem;line-height:1.4}}
+.lines em{{display:block;margin-top:3px;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-style:normal;font-size:.76rem;color:#9e9a92}}
+.all{{display:inline-block;margin-top:16px;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.8rem;color:#9e9a92}}
+footer{{margin-top:54px;padding-top:22px;padding-bottom:64px;border-top:1px solid #232220;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#9e9a92}}
 footer a{{margin-left:10px}}
 </style></head>
 <body>
@@ -269,7 +278,7 @@ footer a{{margin-left:10px}}
 <main>
 {chr(10).join(body)}
 </main>
-<footer>An archive of art, works, and words.<a href="../index.html">See the wall</a></footer>
+<footer>Iconic art and short, powerful writing for creative people.<a href="../index.html">See the wall</a></footer>
 <script>document.querySelectorAll('.row img').forEach(function(i){{function h(){{i.parentNode.style.display='none'}}i.addEventListener('error',h);if(i.complete&&!i.naturalWidth&&i.currentSrc)h()}})</script>
 <script src="../site-config.js" defer></script>
 </body></html>

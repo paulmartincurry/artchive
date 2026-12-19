@@ -230,7 +230,7 @@
       `<div class="pv-dx-h">Arrange</div><div class="pv-dx-g">${g('layout', LAYOUTS)}</div>` +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
-      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colours</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div></details>`;
+      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colors</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div></details>`;
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};

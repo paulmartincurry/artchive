@@ -272,7 +272,7 @@
     box: touch ? 'Drag on the picture to box a detail.' : 'Drag on the picture to box a detail. Drag a box to move it, its corner to resize.',
     lasso: touch ? 'Draw round a detail with your finger. Lift it to close the shape.' : 'Draw round a detail with the mouse held down. Let go to close it.',
     points: touch ? 'Tap to drop points round a detail. Tap the first point to close it.' : 'Click to drop points round a detail. Click the first point, double-click or press Enter to close.',
-    wand: touch ? 'Tap a part of the picture to select everything near that colour.' : 'Click a part of the picture to select everything near that colour.'
+    wand: touch ? 'Tap a part of the picture to select everything near that color.' : 'Click a part of the picture to select everything near that color.'
   };
   function draw() {
     ov.innerHTML = boxes.map((c, i) => `<div class="pv-de-box${polys[i] ? ' sh' : ''}${i === sel ? ' on' : ''}" data-i="${i}" style="left:${c[0] * 100}%;top:${c[1] * 100}%;width:${(c[2] - c[0]) * 100}%;height:${(c[3] - c[1]) * 100}%">`

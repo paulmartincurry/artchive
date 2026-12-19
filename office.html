@@ -14,7 +14,7 @@
   Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check.
 -->
 <style>
-:root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#75716a;
+:root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#86827a;
   --border:rgba(255,255,255,.09); --border-rule:rgba(255,255,255,.17); --border-active:rgba(255,255,255,.48); --accent:#b33a2c; --track:.16em;
   --serif:'Cormorant Garamond',Georgia,serif; }
 * { box-sizing:border-box; }
@@ -219,8 +219,8 @@ html.locked #gate{display:flex}
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one colour">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
-    <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="kName" style="flex:1;min-width:140px" placeholder="The colour's name" aria-label="The colour's name"><button id="kFill" class="quiet" title="The works closest to this colour, unsent first">Find</button></div>
+    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one color">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
+    <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The color"><input id="kName" style="flex:1;min-width:140px" placeholder="The color's name" aria-label="The color's name"><button id="kFill" class="quiet" title="The works closest to this color, unsent first">Find</button></div>
     <div id="kTheme" hidden>
       <div class="row" id="kTopicRow"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
       <div id="kPick" hidden></div>
@@ -229,7 +229,7 @@ html.locked #gate{display:flex}
     <input id="nFind" class="find" placeholder="Search the archive, or paste a work's link" aria-label="Search the archive">
     <div class="row">
       <button id="aPic" class="quiet">Random picture</button><button id="aLine" class="quiet">Random line</button>
-      <span class="colpick"><input id="aHex" type="color" class="swatch" value="#b33a2c" aria-label="Pick a colour"><button id="aCol" class="quiet" title="Works closest to this colour">By colour</button></span>
+      <span class="colpick"><input id="aHex" type="color" class="swatch" value="#b33a2c" aria-label="Pick a color"><button id="aCol" class="quiet" title="Works closest to this color">By color</button></span>
     </div>
     <div class="msg" id="fMsg">Loading the archive…</div>
     <div class="results" id="results"></div>
@@ -247,7 +247,7 @@ html.locked #gate{display:flex}
   </div>
   <div>
     <div class="row bar"><span></span>
-      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button><button data-look="tint" title="The letter in the colour itself">Colour</button></div></div>
+      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button><button data-look="tint" title="The letter in the color itself">Color</button></div></div>
     <div class="inbox"><span id="pSubject" contenteditable="true" data-ph="Subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
@@ -256,11 +256,11 @@ html.locked #gate{display:flex}
 </section>
 
 <section class="sec" id="s-posts" hidden>
-<div class="tabs"><button data-pk="colour">Colour of the Week</button><button data-pk="look">Look closer</button></div>
+<div class="tabs"><button data-pk="colour">Color of the Week</button><button data-pk="look">Look closer</button></div>
 <div class="pk" id="pk-colour">
   <div class="builder">
     <div>
-      <div class="row"><input id="cwHex" type="color" class="swatch" value="#b33a2c" aria-label="The colour"><input id="cwHexT" style="width:96px" aria-label="Hex code"><input id="cwName" style="flex:1;min-width:160px" placeholder="Its name" aria-label="The colour's name"></div>
+      <div class="row"><input id="cwHex" type="color" class="swatch" value="#b33a2c" aria-label="The color"><input id="cwHexT" style="width:96px" aria-label="Hex code"><input id="cwName" style="flex:1;min-width:160px" placeholder="Its name" aria-label="The color's name"></div>
       <div class="row"><input id="cwCap" placeholder="A caption, if you want one" aria-label="Caption"></div>
       <div class="row"><button id="cwFind" class="primary">Find works</button><button id="cwAuto" class="quiet">Pick nine again</button></div>
       <div class="msg" id="cwMsg"></div>
@@ -270,7 +270,7 @@ html.locked #gate{display:flex}
       <div class="row bar"><div class="seg"><button data-cf="story" title="9:16">Story</button><button data-cf="post" title="4:5">Post</button><button data-cf="pin" title="2:3">Pin</button></div>
         <div class="seg"><button data-cl="dark">Dark</button><button data-cl="paper">Paper</button></div></div>
       <canvas id="cwCanvas" class="stage"></canvas>
-      <div class="row send"><button id="cwDl" class="primary">Download</button><button id="cwZip" class="quiet" title="Each picture as a slide, plus the collage">Carousel .zip</button><button id="cwLink" class="quiet" title="Opens the wall on this colour">Copy link</button></div>
+      <div class="row send"><button id="cwDl" class="primary">Download</button><button id="cwZip" class="quiet" title="Each picture as a slide, plus the collage">Carousel .zip</button><button id="cwLink" class="quiet" title="Opens the wall on this color">Copy link</button></div>
       <div class="msg" id="cwOut"></div>
     </div>
   </div>
@@ -447,8 +447,8 @@ html.locked #gate{display:flex}
   // One column, a wordmark, a short opening, then the works: the shape most museum and archive letters use.
   // The preview is a canvas: click any words to change them, hover a work for its tools.
   const SERIF = "'Cormorant Garamond',Georgia,'Times New Roman',serif", SANS = "Helvetica,Arial,sans-serif";
-  const LOOKS = { dark: { bg: '#0b0b0c', ink: '#eceae4', body: '#d8d5ce', soft: '#b9b5ad', cap: '#9e9a92', faint: '#75716a', rule: '#2a2927' },
-                  paper: { bg: '#f3efe7', ink: '#1b1a18', body: '#2e2c28', soft: '#4a4741', cap: '#6f6a61', faint: '#8a857b', rule: '#d8d1c4' } };
+  const LOOKS = { dark: { bg: '#0b0b0c', ink: '#eceae4', body: '#d8d5ce', soft: '#b9b5ad', cap: '#9e9a92', faint: '#86827a', rule: '#2a2927' },
+                  paper: { bg: '#f1ece3', ink: '#161514', body: '#2e2c28', soft: '#4a4741', cap: '#6f6a61', faint: '#8a857b', rule: '#d8d1c4' } };
   if (!state.look) state.look = 'dark';
   // One template for every letter (Paul, 15 Dec 2026: no layout choices): the wordmark and issue line centred, the
   // heading and opening, the first picture large, the rest of the pictures in pairs, lines full width, then the close.
@@ -468,7 +468,7 @@ html.locked #gate{display:flex}
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
-    const ink = lum > 0.5 ? '#141311' : '#f4f1ea', ik = rgb(ink);
+    const ink = lum > 0.5 ? '#141311' : '#f1ece3', ik = rgb(ink);
     const mix = t => '#' + ik.map((v, i) => Math.round(v * (1 - t) + x[i] * t).toString(16).padStart(2, '0')).join('');
     return { bg: h, ink, body: mix(0.08), soft: mix(0.16), cap: mix(0.28), faint: mix(0.36), rule: mix(0.72) }; }
   const L = () => state.look === 'tint' ? (state.kind === 'colour' ? tint(state.hex || '#b33a2c') : LOOKS.dark) : LOOKS[state.look] || LOOKS.dark;
@@ -526,7 +526,7 @@ html.locked #gate{display:flex}
     const c = L();
     if (state.kind === 'colour') { const hx = (state.hex || '#b33a2c').toUpperCase();
       const band = state.look === 'tint' ? '' : `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
-      const name = state.cname || EDIT ? `<div${ed('cname', 'The colour’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
+      const name = state.cname || EDIT ? `<div${ed('cname', 'The color’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
       return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:11px;letter-spacing:2px;color:${c.cap};margin-top:8px;">${hx}</div></td></tr>`; }
     return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The ' + state.kind)} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
   }

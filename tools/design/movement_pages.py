@@ -90,44 +90,44 @@ def span(i):
     return f(a) if a == b else f'{f(a)}–{f(b)}'
 
 
-CSS = '''body{margin:0;background:#0b0b0c;color:#eae8e3;font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+CSS = '''body{margin:0;background:#0b0b0c;color:#eceae4;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-weight:300;line-height:1.6}
 header,main,footer{max-width:1180px;margin:0 auto;padding-left:22px;padding-right:22px}
-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;font-family:-apple-system,Helvetica,Arial,sans-serif}
-.wm{font-size:.8rem;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
-header input{width:170px;max-width:42vw;background:none;border:0;border-bottom:1px solid #3a3936;color:#eae8e3;font:inherit;font-size:.85rem;padding:6px 2px;border-radius:0;outline:0}
-header input:focus{border-bottom-color:#eae8e3}header input::placeholder{color:#8a8780}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif}
+.wm{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:1rem;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+header input{width:170px;max-width:42vw;background:none;border:0;border-bottom:1px solid #3a3936;color:#eceae4;font:inherit;font-size:.85rem;padding:6px 2px;border-radius:0;outline:0}
+header input:focus{border-bottom-color:#eceae4}header input::placeholder{color:#9e9a92}
 main{padding-top:40px;padding-bottom:20px}
-a{color:#eae8e3}
-.eb,h2,.tabs a,.facts,.swp,.yr{font-family:-apple-system,Helvetica,Arial,sans-serif}
-.eb{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8780;margin:0}
-h1{font-weight:400;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:10px 0 16px}
+a{color:#eceae4}
+.eb,h2,.tabs a,.facts,.swp,.yr{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif}
+.eb{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#9e9a92;margin:0}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:10px 0 16px}
 .facts{font-size:.86rem;color:#a29e96;margin:0 0 6px}
 .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;padding-bottom:30px;border-bottom:1px solid #232220;margin-bottom:34px}
 .sw{display:flex}.sw button{width:38px;height:56px;border:0;padding:0;cursor:pointer}
-.swp{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#8a8780;margin:0 0 8px}
-.swp button{all:unset;cursor:pointer;margin-left:12px;color:#6f6c66}.swp button:hover{color:#eae8e3}
+.swp{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#9e9a92;margin:0 0 8px}
+.swp button{all:unset;cursor:pointer;margin-left:12px;color:#6f6c66}.swp button:hover{color:#eceae4}
 .wall{columns:4 220px;column-gap:22px}
 .wall a{display:block;break-inside:avoid;margin:0 0 22px;line-height:0;background:#141416}
 .wall img{width:100%;display:block;font-size:0;color:transparent}
-.go{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem;margin:18px 0 0}
-.btn{display:inline-block;padding:10px 16px;border:1px solid #eae8e3;text-decoration:none;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}.btn:hover{background:#eae8e3;color:#0b0b0c}
+.go{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem;margin:18px 0 0}
+.btn{display:inline-block;padding:10px 16px;border:1px solid #eceae4;text-decoration:none;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}.btn:hover{background:#eceae4;color:#0b0b0c}
 section{margin-top:46px;padding-top:22px;border-top:1px solid #232220}
-h2{font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8780;margin:0 0 18px}
+h2{font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#9e9a92;margin:0 0 18px}
 .near a{margin-right:18px;font-size:1.05rem;text-decoration-color:#3a3936}
 .tabs{display:flex;flex-wrap:wrap;gap:8px 26px;margin:0 0 34px}
 .tabs a{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#a29e96;text-decoration:none}
-.tabs a:hover{color:#eae8e3}
+.tabs a:hover{color:#eceae4}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 30px}
 .card{text-decoration:none;display:block}
 .th{display:flex;gap:3px;height:150px;background:#141416}
 .th span{flex:1;background:#141416 center/cover no-repeat}
 .nm{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:10px}
-.nm b{font-weight:400;font-size:1.3rem;line-height:1.2}
-.yr{font-size:.68rem;letter-spacing:.1em;color:#8a8780;white-space:nowrap}
+.nm b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.3rem;line-height:1.2}
+.yr{font-size:.68rem;letter-spacing:.1em;color:#9e9a92;white-space:nowrap}
 .az{columns:4 200px;column-gap:24px;font-size:.95rem}.az a{display:block;text-decoration:none;margin:0 0 6px;color:#cfccc5}
-footer{margin-top:54px;padding-top:22px;padding-bottom:64px;border-top:1px solid #232220;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#8a8780}
+footer{margin-top:54px;padding-top:22px;padding-bottom:64px;border-top:1px solid #232220;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#9e9a92}
 footer a{margin-left:10px}
-.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#1b1b1e;border:1px solid #2c2b29;padding:8px 14px;font:12px -apple-system,Helvetica,Arial,sans-serif;opacity:0;transition:opacity .2s}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#1b1b1e;border:1px solid #2c2b29;padding:8px 14px;font:12px Inter,-apple-system,Helvetica,Arial,sans-serif;opacity:0;transition:opacity .2s}
 .toast.on{opacity:1}'''
 
 COPY_JS = '''<script>(function(){var t=document.createElement('div');t.className='toast';document.body.appendChild(t);
@@ -154,6 +154,7 @@ def head(title, desc, url, img, site, move, esc, ld=None, go=''):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="The Artchive">{og}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 <style>{CSS}</style></head>
 <body>'''
 
