@@ -25,7 +25,7 @@
     const w = [...t].reduce((s, ch) => s + x.measureText(ch).width + tr, -tr); let cx = align === 'right' ? X0 - w : align === 'center' ? X0 - w / 2 : X0;
     [...t].forEach(ch => { x.fillText(ch, cx, y); cx += x.measureText(ch).width + tr; }); return w;
   }
-  async function fonts() { try { await Promise.all([document.fonts.load('400 22px Inter'), document.fonts.load('500 20px Inter')]); } catch (e) {} }
+  async function fonts() { try { await Promise.all([document.fonts.load('400 22px Inter'), document.fonts.load('500 20px Inter'), document.fonts.load('500 20px "Cormorant Garamond"')]); } catch (e) {} }
   const boardNames = () => Object.keys(state.stacks || {});
   function keyTrap(el, close, extra) {
     document.addEventListener('keydown', (e) => {
@@ -430,7 +430,7 @@
   }
   function layout(Wd, Ht) {
     const ars = items.map(it => it.ar), n = ars.length; if (!n) return null;
-    const ref = C.style === 'reference', m = ref ? Math.round(Wd * 0.0375) : 0, g = ref ? Math.round(Wd * 0.01) : 0, cap = ref ? 40 : 0, foot = ref ? 70 : 0;
+    const ref = C.style === 'reference', m = ref ? Math.round(Wd * 0.0375) : 0, g = ref ? Math.round(Wd * 0.01) : 0, cap = ref ? 104 : 0, foot = ref ? 90 : 0;
     const AW = Wd - 2 * m, AH = Ht - 2 * m - foot; let best = null;
     for (let k = 1; k <= n; k++) {
       const rows = rowsOf(ars, k); if (rows.length !== k) continue;
@@ -468,11 +468,19 @@
     if (!lay) { cmsg.textContent = items.length ? '' : (skipped.refused ? 'None of these holders let the browser draw their files. Download pile still works.' : 'Nothing here to lay out yet. Save some pictures or details first.'); return; }
     const ref = C.style === 'reference';
     lay.cells.forEach((c, n) => { const it = items[c.i]; if (ref) fitShaped(x, it.im, c, it.w.shape); else cover(x, it.im, c.x, c.y, c.w, c.h, it.w.shape);
-      if (ref) { x.fillStyle = L.mute; x.font = '400 22px Inter, sans-serif'; x.textBaseline = 'top';
-        const num = String(n + 1).padStart(2, '0'), lab = c.w > 140 ? num + '  ' + [it.w.title, it.w.artist].filter(Boolean).join(' — ') : num;
-        x.fillText(ellipsize(x, lab, c.w), c.x, c.y + c.h + 10); } });
-    if (ref) { x.fillStyle = L.mute; x.font = '500 20px Inter, sans-serif'; x.textBaseline = 'alphabetic';
-      tracked(x, ('THE ARTCHIVE · ' + boardLabel).toUpperCase(), lay.m, Ht - lay.m + 6, 3, 'left'); }
+      if (ref) {   // the label under each picture (19 Dec 2026): number and title in ink, over two lines when it needs them, then maker and date, quieter
+        x.textBaseline = 'top'; x.font = '400 22px Inter, sans-serif'; const num = String(n + 1).padStart(2, '0'), ind = x.measureText(num + '  ').width, y0 = c.y + c.h + 12;
+        x.fillStyle = L.mute; x.fillText(num, c.x, y0); if (c.w <= 140) return;
+        const words = String(it.w.title || '').split(/\s+/), lines = ['']; words.forEach(wd => { const t = lines[lines.length - 1] ? lines[lines.length - 1] + ' ' + wd : wd; if (x.measureText(t).width <= c.w - ind || !lines[lines.length - 1]) lines[lines.length - 1] = t; else lines.push(wd); });
+        if (lines.length > 2) { lines[1] = lines.slice(1).join(' '); lines.length = 2; }
+        x.fillStyle = L.fg; lines.forEach((ln, i) => x.fillText(ellipsize(x, ln, c.w - ind), c.x + ind, y0 + i * 29));
+        const by = [it.w.artist && it.w.artist !== 'Maker unknown' ? it.w.artist : '', it.w.dateLabel].filter(Boolean).join(', ');
+        if (by) { x.fillStyle = L.mute; x.fillText(ellipsize(x, by, c.w - ind), c.x + ind, y0 + lines.length * 29); } } });
+    if (ref) {   // the foot: the board's name on the left, the wordmark (Cormorant, wide, behind the one switch) on the right, over a hairline
+      const fy = Ht - lay.m + 6; x.fillStyle = L.rule; x.fillRect(lay.m, fy - 50, Wd - 2 * lay.m, 1);
+      x.fillStyle = L.mute; x.font = '500 20px Inter, sans-serif'; x.textBaseline = 'alphabetic';
+      tracked(x, (boardLabel + ' · ' + items.length + (items.length === 1 ? ' work' : ' works')).toUpperCase(), lay.m, fy, 3, 'left');
+      if (!window.pvMark || window.pvMark()) { x.font = '500 27px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', Wd - lay.m, fy, 27 * .3, 'right'); } }
     const notes = []; if (skipped.refused) notes.push(skipped.refused + (skipped.refused > 1 ? ' pictures' : ' picture') + ' left out: the holder doesn’t let the browser draw them.');
     if (skipped.lit) notes.push('Writing is left out.'); if (skipped.extra) notes.push('The first 48 pictures only.');
     cmsg.textContent = ''; const nb = cbody.querySelector('.pv-dx-note'); if (nb) nb.textContent = notes.join(' ');
@@ -484,7 +492,7 @@
       <div class="pv-dx-h">Format</div>${g('fmt', FMT.map(f => [f[0], f[1]]))}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="png"${items.length ? '' : ' disabled'}>Download</button>
       <button type="button" class="pv-dx-quiet" data-a="jpg"${items.length ? '' : ' disabled'}>JPEG</button>
-      <button type="button" class="pv-dx-quiet" data-a="page">Printable page with notes</button></div><div class="pv-dx-note"></div>`;
+      <button type="button" class="pv-dx-quiet" data-a="page">Printable page with notes</button></div>${C.style === 'reference' && window.pvMarkHtml ? window.pvMarkHtml() : ''}<div class="pv-dx-note"></div>`;
     if (items.length) render();
   }
   cbody.addEventListener('click', async (e) => {
@@ -496,6 +504,7 @@
     download(blob, clean(boardLabel || 'Saved') + ' (' + C.style + ').' + (jpg ? 'jpg' : 'png')); flash(b, 'Downloaded');
   });
 
+  document.addEventListener('artchive:mark', () => { if (!cel.hidden && items.length) render(); });
   window.pvDetails = { open, close, get boxes() { return boxes; } };
   window.pvCollage = { open: copen, close: cclose, layout, state: C, get items() { return items; } };
 })();

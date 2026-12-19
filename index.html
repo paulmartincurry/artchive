@@ -2430,8 +2430,8 @@
     .pv-zoomhint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); font-size: 0.68rem; letter-spacing: .14em; text-transform: uppercase;
       color: rgba(234,232,227,.75); background: rgba(11,11,12,.55); padding: 6px 10px; pointer-events: none; opacity: 0; transition: opacity 300ms ease; z-index: 5; }
     .pv-zoomhint.on { opacity: 1; }
-    #pvBoot { position: fixed; inset: 0; z-index: 400; background: #0b0b0c; display: flex; align-items: center; justify-content: center; transition: opacity 600ms ease; pointer-events: none; }
-    #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: #eceae4; font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
+    #pvBoot { position: fixed; inset: 0; z-index: 400; background: var(--bg); display: flex; align-items: center; justify-content: center; transition: opacity 600ms ease; pointer-events: none; }
+    #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--text); font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
     #pvBoot.gone { opacity: 0; }
     @keyframes pvBootIn { from { opacity: 0; } to { opacity: .85; } }
     .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)):not(.pv-icrow) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
@@ -2921,10 +2921,26 @@
     #lbHighResLink, #lbShareBtn { margin-right: 8px; }
     .aside-footer .footer-row { gap: 0; }
     .aside-footer .pv-icrow { flex: 0 0 100%; }
-    #lbHighResLink, #lbShareBtn { display: inline-block; font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; padding: 10px 16px; border: 1px solid var(--line-strong, rgba(255,255,255,.4)); color: var(--text); text-decoration: none; line-height: 1.2; }
+    #lbHighResLink, #lbShareBtn { display: inline-block; font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; padding: 10px 16px; border: 1px solid var(--border-active); color: var(--text); text-decoration: none; line-height: 1.2; }
     #lbHighResLink { background: var(--text); color: var(--bg); border-color: var(--text); }
     #lbHighResLink:hover { opacity: .88; }
     #lbShareBtn:hover { border-color: var(--text); }
+    /* Light mode's own pass (19 Dec 2026). On paper a card is held by a hairline, not a dark drop shadow; the mood wash on a
+       writing card is halved so it reads as paper, not as a pink or gray card; the zoom hint stays on one line. */
+    body.light-wall .stage-reading-wrap { box-shadow: 0 14px 34px rgba(0,0,0,.07); border-color: var(--border-rule); }
+    body.light-wall .pv-savecard, body.light-wall .pv-tcard { box-shadow: 0 14px 34px rgba(0,0,0,.10); }
+    body.light-wall .pv-pad-dot, body.light-wall .pv-viv-dot { box-shadow: 0 0 0 1px rgba(0,0,0,.35), 0 1px 3px rgba(0,0,0,.25); }
+    body.light-wall .pocket-poet-cover[data-mood="Fury"] { background: linear-gradient(160deg, rgba(140, 38, 28, 0.07), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Dread"] { background: linear-gradient(160deg, rgba(35, 39, 48, 0.10), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Sublime"] { background: linear-gradient(160deg, rgba(180, 140, 50, 0.08), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Melancholy"] { background: linear-gradient(160deg, rgba(45, 72, 95, 0.08), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Dark Humor"] { background: linear-gradient(160deg, rgba(143, 71, 46, 0.07), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Resolve"] { background: linear-gradient(160deg, rgba(115, 110, 101, 0.08), var(--bg-plate) 65%); }
+    body.light-wall .pocket-poet-cover[data-mood="Yearning"] { background: linear-gradient(160deg, rgba(168, 68, 88, 0.07), var(--bg-plate) 65%); }
+    .pv-zoomhint { white-space: nowrap; }
+    @media (max-width: 720px) { body.light-wall #stageBackBtn { background: rgba(246, 244, 240, 0.86) !important; } }   /* was dark words on a dark chip */
+    /* The tools follow the label and folds instead of sitting at the foot of a tall empty panel (19 Dec 2026) */
+    @media (min-width: 721px) { .lightbox .lightbox-aside { justify-content: flex-start; } .lightbox-aside .aside-footer { margin-top: 30px; } }
     #lbSourceLink { font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; padding: 10px 6px; }
     .pv-mark-tg { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; color: var(--text-muted); cursor: pointer; }
     .pv-mark-tg input { accent-color: var(--accent); margin: 0; }
@@ -2953,7 +2969,7 @@
     .pv-st-mode { display: block; font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text); padding: 10px 0; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
     .pv-st-lab { font: 500 0.6rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); margin: 12px 0 6px; }
     .pv-st-seg { display: flex; flex-wrap: wrap; gap: 4px; }
-    .pv-st-looks { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.08); } .pv-st-looks + .pv-st-sl, .pv-st-looks + .pv-st-lab { margin-top: 14px; }
+    .pv-st-looks { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); } .pv-st-looks + .pv-st-sl, .pv-st-looks + .pv-st-lab { margin-top: 14px; }
     .pv-st-seg button { background: none; border: 1px solid var(--border); color: var(--text-muted); font: 0.7rem/1 Inter, sans-serif; padding: 7px 8px; cursor: pointer; }
     .pv-st-seg button:hover { color: var(--text); border-color: var(--text-muted); }
     .pv-st-seg button.on { color: var(--text); border-color: var(--accent); }
@@ -3036,6 +3052,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 </style>
 </head>
 <body>
+  <script>try { if (localStorage.getItem('pvLight') === '1') document.body.classList.add('light-wall'); } catch (e) {}</script>
   <div id="pvBoot" aria-hidden="true"><span>THE ARTCHIVE</span></div>
 
   <!-- Hidden SVG Filter for 2-Ink Risograph / Duotone Stage Lens -->
@@ -6423,6 +6440,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.getElementById('wallThemeBtn').addEventListener('click', (e) => {
       const isLight = document.body.classList.toggle('light-wall');
       e.currentTarget.textContent = isLight ? 'Dark' : 'Light';
+      try { localStorage.setItem('pvLight', isLight ? '1' : '0'); } catch (err) {}   // the choice is remembered (19 Dec 2026)
     });
 
 
@@ -10564,7 +10582,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="91506f2741">
+<script id="pvDoors" data-jsv="249404137f">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and

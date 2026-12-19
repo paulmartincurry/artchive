@@ -303,7 +303,7 @@
       else x.strokeRect(x0, y0, dw, dh);
       x.restore(); x.fillStyle = '#161514'; x.font = '500 34px Inter, sans-serif'; x.fillText(String(i + 1), x0 - 10, y0 - 14);
     }
-    let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'THE ARTCHIVE  ·  CUT SHEET', M, y, 4, 'left'); y += 60;
+    let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'CUT SHEET', M, y, 4, 'left'); if (!window.pvMark || window.pvMark()) { x.font = '500 34px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', W - M, y, 34 * .3, 'right'); } y += 60;
     x.font = '400 27px Inter, sans-serif'; const lines = (await credits()).split('\n'); lines.forEach(l => { x.fillText(ellipsize(x, l, W - 2 * M), M, y); y += 46; });
     return c;
   }

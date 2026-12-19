@@ -167,8 +167,13 @@ Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Insta
 
 ## 14. Still open
 
-- The flash sheet is off-brand (Inter italic headline, sans wordmark, clipped captions).
-- Buttondown's own subscribe and confirm pages keep their blue buttons on the free plan.
-- Light mode has not had its own design pass.
-- A dead gap sits between the folds and the tool row in the open work on tall screens.
+Closed on 19 Dec 2026, for the record:
+
+- **The board's reference sheet** (Saved, Tear sheet, Reference; wrongly called the flash sheet here before). Each label is the number, the title in ink over up to two lines, then maker and date, quieter; no dashes, nothing clipped unless a title runs past two lines. The foot is a hairline, the board's name and count on the left, the wordmark in Cormorant at 0.3em on the right, behind the same "Show 'The Artchive'" switch. The cut sheet's wordmark is Cormorant too.
+- **Light mode.** The choice is remembered (`localStorage pvLight`) and the opening screen follows it. On paper a card is held by a hairline and a faint shadow, never a dark one; the mood wash on writing cards is halved; Share's outline and Studio's divider use the border variables (they were white lines on paper); on a phone, Back to wall sits on a paper chip.
+- **The open work on tall screens.** The tool row follows the folds, 30px under them, instead of sitting at the foot of an empty panel (desktop widths only).
+
+Open:
+
+- Buttondown's own subscribe and confirm pages keep their blue buttons. That is a free-plan limit (custom CSS is paid); a paid plan or our own signup page fixes it.
 - The Saved bookmark is drawn with CSS borders, not an SVG; it matches well enough to leave alone.
