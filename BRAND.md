@@ -54,7 +54,7 @@ Every icon is a line drawing on the same grid so they read as one set:
 - Every icon has an `aria-label` and a slow tip (`data-tip`, plus `data-tip2` for a second line). No icon without a label behind it.
 - Words where a word is clearer (Download, Share, Source record, Details). Icons for things people use over and over in the same place.
 
-**The set (9 Dec 2026):**
+**The set (updated 19 Dec 2026):**
 
 | Icon | Where | Drawing |
 |---|---|---|
@@ -65,10 +65,12 @@ Every icon is a line drawing on the same grid so they read as one set:
 | Saved | header | a bookmark (drawn in CSS, fills oxblood when anything is saved) |
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
-| Pair | open work, footer | two frames side by side, a picture and lines of text |
-| Colours | open work, footer, after Pair (art only) | four small squares in a grid |
-| Studio | open work, footer, after Colours (Poster on writing) | three slider lines with knobs |
+| Pair | open work, footer (art and writing) | two frames side by side, a picture and lines of text |
+| Studio | open work, footer, after Pair (art only) | three slider lines with knobs |
 | Details | open work, footer, after Studio (art only) | a square inside four corner marks |
+| Print | open work, footer, last (art; on writing it sets the line as a poster) | a square inside a square, a mat around a picture |
+
+Colours left the icon row on 12 Dec 2026: the Colours fold in the open work and the Download card open it now (see docs/FEATURES.md).
 
 **Studio inks and papers.** Riso drum swatches in the Studio are close to common risograph drums, not official values: the panel tells people to check their printer's swatches. Papers: Cream, White, Newsprint, Kraft. These are tool colours for what people make, not UI colours; the UI accent rule is unchanged.
 
