@@ -464,7 +464,7 @@ html.locked #gate{display:flex}
     log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `${KINDS[state.kind][0]} No. ${kNo()} · ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `No. ${kNo()}`; };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
@@ -516,9 +516,9 @@ html.locked #gate{display:flex}
   }
   const blocks = () => stack(true);
   function masthead() {
-    const c = L(), left = false;
+    const c = L(), left = true;   // 19 Dec 2026 (Paul, design explore pick 5): journal masthead, wordmark left, issue number right, one hairline
     const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
-    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE ARTCHIVE</span></a>`;
+    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5.4px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE ARTCHIVE</span></a>`;
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
     return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
@@ -541,6 +541,13 @@ html.locked #gate{display:flex}
       + opt('by', 'By Paul Curry', 'Who made it', cap + 'margin-top:8px;') : '';
     return `<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};">${made}${opt('inv', INVITE, 'An invitation', `font-family:${SANS};font-size:14px;line-height:1.6;color:${c.soft};margin-top:${cr.img ? 24 : 0}px;`)}</td></tr>`;
   }
+  // The close (Paul, 19 Dec 2026, design explore pick 8): the arch as an end mark, then three links. {{ unsubscribe_url }} is
+  // Buttondown's own variable, filled in when the letter is sent.
+  function endMark() {
+    const c = L(), lk = (h, t) => `<a href="${h}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};">${t}</span></a>`;
+    return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
+<div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:22px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
+  }
   function emailHtml() {
     const c = L();
     const open = state.intro.trim() || EDIT ? `<tr><td style="padding:0 0 18px;">${paras(state.intro, 'intro', 'Write an opening…')}</td></tr>` : '';
@@ -553,7 +560,7 @@ ${open}
 ${blocks()}
 ${close}
 ${tailBlock()}
-<tr><td style="padding:30px 0 0;border-top:1px solid ${c.rule};font-family:${SANS};font-size:12px;line-height:1.6;color:${c.faint};text-align:center;">An archive of art, works, and words.<br><a href="${SITE}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};border-bottom:1px solid ${c.cap};">paulmartincurry.com/artchive</span></a></td></tr>
+${endMark()}
 </table></td></tr></table>`;
   }
   const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;

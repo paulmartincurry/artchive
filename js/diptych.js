@@ -41,6 +41,7 @@
       '<div class="pv-dx-side">' +
         '<div class="pv-dx-h">Format</div><div class="pv-dx-g" data-g="fmt"></div>' +
         '<div class="pv-dx-h">Look</div><div class="pv-dx-g" data-g="look"></div>' +
+        (window.pvMarkHtml ? window.pvMarkHtml() : '') +
         '<div class="pv-dx-acts">' +
           '<button type="button" class="pv-dx-main" data-x="download">Download image</button>' +
           '<button type="button" data-x="share" hidden>Share…</button>' +
@@ -294,7 +295,7 @@
     x.globalAlpha = at(after + 0.2, 0.9);
     const fy = H - m, fs = 17 * u, wm = `500 ${26 * u}px "Cormorant Garamond", Georgia, serif`;
     x.font = wm; const wmW = tracked(x, '', 0, 0, 0) || [...'THE ARTCHIVE'].reduce((s, ch) => s + x.measureText(ch).width + 3.4 * u, 0);
-    x.fillStyle = K.fg; tracked(x, 'THE ARTCHIVE', W - m, fy, 3.4 * u, 'right');
+    if (!window.pvMark || window.pvMark()) { x.fillStyle = K.fg; tracked(x, 'THE ARTCHIVE', W - m, fy, 3.4 * u, 'right'); }   // the switch: 19 Dec 2026
     x.fillStyle = K.mute; x.fillRect(m, fy - fs * 1.6 * 2 - 10 * u, 28 * u, Math.max(1, u));
     x.font = `400 ${fs}px Inter, -apple-system, sans-serif`;
     const room = W - m * 2 - wmW - 40 * u;
@@ -304,9 +305,10 @@
     });
     x.restore();
   }
+  document.addEventListener('artchive:mark', () => { if (typeof sheet !== 'undefined' && sheet && !sheet.hidden) preview(false); });
   async function renderFinal(fmtK, lookK) { const L = await prepare(fmtK, lookK); const c = document.createElement('canvas'); c.width = L.W; c.height = L.H; paint(c.getContext('2d'), L); return c; }
   const clean = (s) => String(s || '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const fname = (ext) => (LOOK[X.look].noPic ? clean(S.lit.title) + (S.lit.artist ? ' - ' + clean(S.lit.artist) : '') : clean(S.art.title) + ' + ' + clean(S.lit.title)).slice(0, 90) + ' (' + FMT[X.fmt].n.toLowerCase() + ').' + ext;
+  const fname = (ext) => (LOOK[X.look].noPic ? [clean(S.lit.title), clean(S.lit.artist), clean(S.lit.dateLabel)].filter(Boolean).join(', ') : clean(S.art.title) + ' + ' + clean(S.lit.title)).slice(0, 110) + ' (' + FMT[X.fmt].n.toLowerCase() + ').' + ext;
   function download(blob, name) {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);

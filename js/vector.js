@@ -6,7 +6,7 @@
   const isLit = (w) => w && w.itemType === 'literature';
   const yearOf = (w) => { const d = String(w.dateLabel || w.date || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').replace(/^By\b/, 'by').trim(); };
   const clean = (s) => String(s || '').replace(/×/g, 'x').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[–—]/g, '-').replace(/[‘’]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const fname = (w, tag, ext) => (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 90) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;
+  const fname = (w, tag, ext) => [clean(w.title), /^maker unknown$/i.test(w.artist || '') ? '' : clean(w.artist), clean(w.dateLabel)].filter(Boolean).join(', ').slice(0, 110) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
   const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   const DRAWN_CDN = 'https://pub-ecd3ddd4547349ea9d59c8a3195c5701.r2.dev/drawn/';
   function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = window.pvCors ? window.pvCors(src) : src; }); }

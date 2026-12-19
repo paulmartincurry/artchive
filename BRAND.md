@@ -1,14 +1,34 @@
-# The Artchive, house style
+# The Artchive brand book
 
-Written 9 Dec 2026 from what the site already uses. The point is to keep it, not to add to it. The work is the colour; the house is black, white and grey, with one oxblood for "this is on".
+The source for how The Artchive looks, sounds and travels. First written 9 Dec 2026 from what the site already used; rewritten 19 Dec 2026 after Paul's two rounds of picks (the brand book click-through and the design explore). Everything marked **Decided** is Paul's call and is live. A new icon, colour, button kind or export goes in this file.
 
-## In one line
+## 1. What it is
 
-A museum wall label at night. Serif for the name and the words, small tracked capitals for the controls, hairlines, square corners, one oxblood accent, thin line icons.
+**The Artchive** is iconic art and short, powerful writing for creative people. It is free, and every picture is free to use, client work included.
 
-## Colour
+- **The one line** (bios, press, link previews): "Iconic art and short, powerful writing for creative people."
+- **North star:** art belongs to the people. Take it and go make something.
+- **Not a museum.** Museum rigour in the facts and the labels; an independent archive in the manner: casual, inviting, no institution-speak.
+- **Restraint is the brand.** The work is the colour. The house is black, cream and grey with one oxblood. If a thing can be left off, it is.
 
-Dark is the default. Light is the sun icon. Every colour is a variable in the first `<style>` block of index.html; use the variable, never the hex.
+**In one picture:** a museum wall label at night. Serif for the name and the words, small tracked capitals for the controls, hairlines, square corners, one oxblood accent, thin line icons.
+
+## 2. The name
+
+- Written **The Artchive**, capital T, always, mid-sentence too ("Welcome to The Artchive", "Not in The Artchive"). **Decided.**
+- Never "the Artchive", "Artchive" alone in a sentence, or "ARTCHIVE" outside the wordmark.
+- The newsletter is **Notes from The Artchive**.
+
+## 3. The marks
+
+- **Wordmark:** THE ARTCHIVE, Cormorant Garamond 500, capitals, tracked wide at `0.3em`, everywhere, in plain text colour. **Decided.** No lockup, no tagline beside it. On a canvas it is always Cormorant, never Inter (fixed on the collage, poster and swatch card, 19 Dec 2026).
+- **The arch:** an arch that is also an A, cream `#f1ece3` on oxblood `#7a2420`, stroke 5 on a 64 grid. Files: `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`.
+- **Where the arch works:** the browser tab, the profile picture, and as an **end mark**: the close of every letter and the last frame of every reel or slide set. **Decided.** It never sits in the site header beside the wordmark.
+- **Profile picture:** cream arch on oxblood, `images/social/avatar-1024.png` (the arch is drawn smaller there so a circle crop never touches it). **Decided.**
+
+## 4. Colour
+
+Dark is the default. Light is the sun icon. Every colour is a variable in the first `<style>` block of index.html; use the variable, never the hex. (Code and variable names keep the spelling `colour`.)
 
 | Role | Variable | Dark | Light |
 |---|---|---|---|
@@ -24,37 +44,62 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 | **Accent (oxblood)** | `--accent` | #b33a2c | #8c2419 |
 | Text on accent | `--accent-ink` | #f3ece6 | #fff |
 
-**The accent rule.** Oxblood only means "on": a set filter, a saved work, a picked shade, a locked side, selected text, keyboard focus. Nothing that is always visible is oxblood. If it is oxblood and you didn't turn it on, it's a bug.
+- **The accent rule.** Oxblood only means "on": a set filter, a saved work, a picked choice, a locked side, selected text, keyboard focus. It is a line or a fill, never oxblood words. Nothing that is always visible is oxblood. If it is oxblood and you didn't turn it on, it's a bug.
+- **The mark's oxblood** is deeper, `#7a2420`, and is only used behind the arch. Two shades, one family; don't add a third.
+- **Two papers only. Decided.** `#f6f4f0` is the light site. `#f1ece3` is Paper for everything that leaves: exports, the newsletter's paper look, the back office, the arch's cream. One ink with them: `#161514`.
+- **Faintest text** passes 4.5:1 (`#86827a` dark, `#6c6862` light). **Decided.** Don't go fainter.
+- **A colour as the subject:** only a Color of the Week letter and its series cover may wear a colour other than the house's, and only that week's colour.
 
-**The mark's oxblood** is deeper, #7a2420, and is only used behind the favicon arch. The UI accent is brighter so it reads on black. Two shades, one family; don't add a third.
+## 5. Type
 
-## Type
+- **Cormorant Garamond** (serif): the wordmark, titles, pull quotes, the search field. Asian and Arabic scripts fall back to Noto Serif KR, JP, SC and Noto Naskh Arabic.
+- **Inter** (sans): everything else: labels, notes, controls.
+- **Controls** are small tracked capitals: about 0.62 to 0.72rem, `letter-spacing: var(--ui-track)` (0.16em), uppercase.
+- No bold for emphasis. No italics in the interface (pull quotes may be italic).
+- Work pages (`w/`) and movement pages (`m/`) load the same two faces. **Decided.**
 
-- **Cormorant Garamond** (serif): the wordmark, titles, pull quotes, the search field. It is the "museum" voice. Asian and Arabic scripts fall back to Noto Serif KR, JP, SC and Noto Naskh Arabic.
-- **Inter** (sans): everything else, labels, notes, controls.
-- **Controls** are small tracked capitals: about 0.68 to 0.72rem, `letter-spacing: var(--ui-track)` (0.16em), uppercase, `--text-muted`, `--text` on hover.
-- No bold for emphasis. No italics in the interface (pull quotes may be italic, as in Quote as image).
+## 6. Words
 
-## The mark
+- **Who speaks:** "we", The Artchive. **Decided.** The newsletter is sent as The Artchive. The site itself has no voice beyond the notes; Paul's taste shows in the curation.
+- **Spelling:** American, in every word a visitor reads: Color, gray, centered. **Decided.**
+- **Circa** is "ca." (ca. 1818). **Decided.** `tools/design/holders.py` `circa()`.
+- **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. **Decided.** `data/works.js` keeps the full name; `tools/design/holders.py` holds the list and `build_pages.py` applies it. The city stays where the name alone is ambiguous (National Gallery, London).
+- **Crediting us:** we never ask. **Decided.** No line on the Questions page, and the ready-made Copy credit names the work, the maker, the date, the holder and the photographer, then the source record. Nothing of ours.
+- **Notes** follow CLAUDE.md rule 1: a museum run by people who make things. Facts, plain sentences, what's in the picture first.
+- **Moods are not printed.** A writing card says what it is (Poem, Letter, Speech), never what to feel. **Decided.** Moods still work behind search.
+- The site says *movements*, never *schools*.
 
-- **Wordmark:** THE ARTCHIVE, Cormorant Garamond 500, capitals tracked wide (`letter-spacing: 0.3em`) everywhere, the site header included, plain `--text`. No lockup, no tagline beside it.
-- **Favicon:** an arch that is also an A, cream (#f1ece3) on oxblood (#7a2420), stroke 5 on a 64 grid. Files: `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`.
-- The arch is the only symbol. Don't put it in the header next to the wordmark; the wordmark is enough.
+## 7. The label
 
-## Lines and shapes
+The label is the brand's most repeated sentence. One order, everywhere: **Title. Maker, date, medium. Holder. Rights.**
 
-Square corners everywhere (captions icon allows a 1px radius). Hairline borders, never shadows for structure. Panels ease in; the wall dips and fades rather than flashing.
+- **In the open work: two lines under the title. Decided.** Line one: maker · date · medium. Line two: holder · the short rights line (Free to use / Free to use with credit / Free to use in the US). Size, place, the movement (a button that searches it) and the full rights line are in the Credit fold. Works shown for study only keep their whole credit line in view.
+- **On an export** (Pair card, slide, swatch card): title in Cormorant, then maker · date · holder small in Inter.
+- **As a file name: Title, Maker, Date, then what it is in brackets. Decided.** `Isle of the Dead, Arnold Böcklin, 1880 (8x10 print).pdf`. A board is `Islands board (deck).zip`. No brand in a file name.
 
-## Icons: yes, one small family
+## 8. Lines, shapes and buttons
+
+Square corners everywhere. Hairline borders, never shadows for structure. Panels ease in; the wall dips and fades rather than flashing.
+
+**One button family, four kinds. Decided.**
+
+| Kind | Means | Looks like | Example |
+|---|---|---|---|
+| Filled | the thing to do here; one per screen | cream fill, dark tracked caps | Download |
+| Outlined | something else you can do | hairline box, tracked caps | Share, Spin, Copy image |
+| Chip | a choice | hairline box, sentence case; **oxblood line when on** | Tone, 8 × 10, Paper |
+| Text | leave, or a quiet extra | tracked caps, no box | Source record, Back to the pair |
+
+A choice that is on gets the oxblood line and stays in the text colour. In the open work the tool row is four icons, each with its name under it (Pair, Studio, Details, Print), then Download (filled), Share (outlined), Source record (text). **Decided.**
+
+## 9. Icons
 
 Every icon is a line drawing on the same grid so they read as one set:
 
 - 24 × 24 viewBox, `fill="none"`, `stroke="currentColor"`, `stroke-width="1.6"`, round caps and joins.
-- Shown at 16 to 19 px. Colour `--text-muted` at rest, `--text` on hover, `--accent` only when on.
-- Every icon has an `aria-label` and a slow tip (`data-tip`, plus `data-tip2` for a second line). No icon without a label behind it.
-- Words where a word is clearer (Download, Share, Source record, Details). Icons for things people use over and over in the same place.
-
-**The set (updated 19 Dec 2026):**
+- Colour `--text-muted` at rest, `--text` on hover, `--accent` only when on.
+- Every icon has an `aria-label` and a tip (`data-tip`, `data-tip2`). The four tool icons also carry their name in view.
+- Words where a word is clearer. Icons for things people use over and over in the same place.
 
 | Icon | Where | Drawing |
 |---|---|---|
@@ -65,40 +110,66 @@ Every icon is a line drawing on the same grid so they read as one set:
 | Saved | header | a bookmark (drawn in CSS, fills oxblood when anything is saved) |
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
-| Pair | open work, footer (art and writing) | two frames side by side, a picture and lines of text |
-| Studio | open work, footer, after Pair (art only) | three slider lines with knobs |
-| Details | open work, footer, after Studio (art only) | a square inside four corner marks |
-| Print | open work, footer, last (art; on writing it sets the line as a poster) | a square inside a square, a mat around a picture |
-
-Colours left the icon row on 12 Dec 2026: the Colours fold in the open work and the Download card open it now (see docs/FEATURES.md).
-
-**Studio inks and papers.** Riso drum swatches in the Studio are close to common risograph drums, not official values: the panel tells people to check their printer's swatches. Papers: Cream, White, Newsprint, Kraft. These are tool colours for what people make, not UI colours; the UI accent rule is unchanged.
+| Pair | open work (art and writing) | two frames side by side, a picture and lines of text |
+| Studio | open work (art only) | three slider lines with knobs |
+| Details | open work (art only) | a square inside four corner marks |
+| Print | open work (art; on writing it sets the line as a poster) | a square inside a square |
 
 Adding one: draw it on the same grid and stroke, give it a label and a tip, and add it to this table. If it needs a second colour or a fill to be understood, it's the wrong icon.
 
-## Shared exports (10 Dec 2026)
+**Studio inks and papers** are tool colours for what people make, not UI colours. Riso drum swatches are close to common drums, not official values.
 
-The diptych's Save & share card is the brand leaving the site, so it carries it quietly: picture, quote in Cormorant italic, writer in Inter tracked caps, one hairline, credits small, THE ARTCHIVE wordmark at the foot. Three looks only: Dark (the site's black), Paper (#f1ece3, warm off-white with ink text) and Full bleed (picture fills the card, a dark fade under the words). No accent colour on exports; oxblood stays an on-state on the site. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
+## 10. What leaves the site
 
-## Decisions, 19 Dec 2026 (Paul's picks from the brand book click-through)
+The work isn't ours and what people make is theirs, so our name is a signature, never a stamp.
 
-These settle the places where the site disagreed with itself. All are live.
+- **Prints carry nothing of ours. Decided.** The caption is the work's own label.
+- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
+- **No accent colour on exports.** Looks are Dark (the site's black), Paper (`#f1ece3` with `#161514`) and, for Pair, Full bleed and Line only.
+- **Pair card:** picture, line in Cormorant italic, writer in tracked caps, one hairline, credits small, wordmark right. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
+- **Swatch card:** five colours as tall bands with hex and nearest pigment, the work's title in Cormorant, its label small.
+- **Poster:** Flush (big upright Cormorant, ranged left) or Centered (italic on the middle), credits in tracked caps under a hairline.
+- The picture-only Frame it crop in the open work is raw material and stays bare.
 
-1. **The name in a sentence:** The Artchive, capital T, always ("Welcome to The Artchive", "Not in The Artchive").
-2. **The one line** for bios, press and link previews: "Iconic art and short, powerful writing for creative people." The welcome card keeps its own longer copy.
-3. **Wordmark:** wide, 0.3em, everywhere.
-4. **Papers:** two only. `#f6f4f0` is the light site. `#f1ece3` is Paper for everything that leaves (exports, the newsletter, the back office, the arch's cream). One ink with them: `#161514`.
-5. **Circa** is written "ca." (`tools/design/holders.py` `circa()`; 6,645 date labels were changed). A round writes "ca." from now on.
-6. **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. `data/works.js` keeps the holder's full name and city; `tools/design/holders.py` holds the list and `build_pages.py` applies it to everything a visitor sees. Add a new holder's short form there. The city stays where the name alone is ambiguous (National Gallery, London).
-7. **Crediting us:** the site says nothing about crediting The Artchive. No ask, no line on the Questions page.
-8. **Who speaks:** "we", The Artchive. The newsletter is sent as The Artchive (was The Curator). The site itself still has no voice beyond the notes.
-9. **Spelling:** American. Color, Colors, gray, centered, in every word a visitor reads. Code names keep their old spelling (`colourStrength`, `data/colour.json`, `data-fold="colours"`, the `colour` arrange key): don't rename them.
-10. **Work pages and movement pages** are set in Cormorant and Inter, loaded with `display=swap`.
-11. **Social frames** carry a credit line and the wordmark, like the Pair cards. (The picture-only Frame it download in the open work is a raw crop for creators and stays bare.)
-12. **Faintest text** was lifted to pass 4.5:1: `#86827a` dark, `#6c6862` light.
+## 11. The newsletter
 
-## What's left to tidy (small)
+Notes from The Artchive, twice a week, sent as The Artchive from Buttondown (`classic` template). One template for every letter; built in the back office.
 
+- **Masthead: journal. Decided.** Wordmark left, issue number right ("No. 12", no date), one hairline under.
+- **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
+- **A Color of the Week letter** opens with a band of the colour under the masthead, then its name in Cormorant and its hex. **Decided.**
+- **The close: Decided.** The invitation to send what you made, then the arch as an end mark, then three links: The wall · Questions · Unsubscribe.
+- Dark or Paper. Labels follow section 7. No oxblood except the arch and a week's colour.
+
+## 12. Social
+
+Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Instagram, TikTok and Pinterest. They should look like one hand made them without looking like a template.
+
+- **The picture is whole. Decided.** A picture post is matted on black: the work uncropped, its label under it at the left, the wordmark at the right. Never full bleed (the exception is a Look closer detail, which is a crop on purpose and carries a slim black band with its count, the title and the wordmark).
+- **Credit and wordmark on every frame. Decided.**
+- **Series cover: a field of the colour. Decided.** The name large in Cormorant, hex and series in tracked caps above it, wordmark at the foot.
+- **Last frame: the arch, then the wordmark, on black. Decided.** Ready-made in `images/social/end-card-1080x1350.png`, `-1080x1920.png` and `-1080x1080.png`; the back office adds it to every slide set.
+- **Look closer** only runs when the detail has a story: the whole work, two or three details, the note, the end card.
+- The kits are in the back office Posts tab (`office-kit.js`).
+
+## 13. Where things live
+
+| Thing | Where |
+|---|---|
+| Colours, type, buttons | first `<style>` block and `toolsStyles` in index.html |
+| Tool icons and the wordmark switch | `<script id="pvDoors">` in index.html |
+| Export drawing | `js/diptych.js`, `js/studio.js`, `js/cut.js`, `js/details.js` |
+| Short holder names, "ca." | `tools/design/holders.py` |
+| Work and movement page type | `tools/build_pages.py`, `tools/design/movement_pages.py` |
+| Letter template | `office.html` (`masthead`, `headBlock`, `stack`, `endMark`) |
+| Social kits | `office-kit.js` |
+| Arch files, profile picture, end cards | repo root, `images/social/` |
+
+## 14. Still open
+
+- The link preview picture (`images/og-artchive.jpg`) predates these decisions; redraw it with the wide wordmark.
+- The flash sheet is off-brand (Inter italic headline, sans wordmark, clipped captions).
+- Buttondown's own subscribe and confirm pages keep their blue buttons on the free plan.
+- Light mode has not had its own design pass.
+- A dead gap sits between the folds and the tool row in the open work on tall screens.
 - The Saved bookmark is drawn with CSS borders, not an SVG; it matches well enough to leave alone.
-
-The design tools' exports follow the same rule (10 Dec 2026). The swatch card is the five colours as tall bands with hex and nearest pigment in Inter, the work's title in Cormorant, THE ARTCHIVE at the foot, Paper or Dark. The type poster has two layouts only: Flush (big upright Cormorant, ranged left) and Centred (Cormorant italic on the middle), Paper or Dark, credits in tracked caps under a hairline, the wordmark at the foot, no accent.
