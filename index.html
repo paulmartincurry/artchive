@@ -26,11 +26,12 @@
   <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
   <script src="site-config.js"></script>
   <script id="pvCorsScript">
-  /* Pictures the page redraws (rooms, palette, pile). Three holders send no CORS header, so on the live domain
+  /* Pictures the page redraws (rooms, palette, pile). Six holders send no CORS header, so on the live domain
      their files come through paulmartincurry.com's pass-through (vercel.json in the homepage repo, 18 Dec 2026).
      Wall tiles never use it. The Library of Congress serves the same file with CORS from tile.loc.gov. */
   (function () {
-    const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng' };
+    const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng',
+      'images-assets.nasa.gov': 'nasa', 'collections-images.lacma.org': 'lacma', 'resources.digicult-museen.net': 'dcm' };   // added 19 Dec 2026
     const base = () => window.__pvImgProxy || (location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
     window.pvCors = function (u) {
       if (!u || typeof u !== 'string') return u;
