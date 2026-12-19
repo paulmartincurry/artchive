@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Chitralekha, by Raja Ravi Varma. 50 x 35 cm, The Hemamalini and Ganesh Shivaswamy collection, Bengaluru. Print from the Ravi Varma Press derived from a painting by Raja Ravi Varma depicts an incident in the Bhagavata. The central figure is Usha, the daughter of Banasura who dreams of a prince, Aniruddha, the grandson of Krishna. Aniruddha is the son of Pradyumna born to Krishna and Rukmini. Usha is unable to identify the person in her dream when her companion Chitralekha paints pictures of all the princes known to her. Finally, she paints Aniruddha and Usha is elated when she views Aniruddha’s painting and is able to identify the personage in her dream.}}
+|Source=https://artsandculture.google.com/asset/chitralekha-ravi-varma-press-karla-lonavala/qQE-VXgmbkiPRw
+|Date={{unknown|date}}
+|Author={{creator:Raja Ravi Varma}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Depiction of Hindu Gods and Goddesses by Raja Ravi Varma]]
+[[Category:Ravi Varma Press]]
+[[Category:Files uploaded by Yann Forget]]
+[[Category:Uṣā]]
+[[Category:Chitralekha (Painter)]]

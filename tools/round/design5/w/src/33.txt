@@ -1,0 +1,28 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Bitter_Campari_(%22Lo_Spiritello%22)_-_Leonetto_Cappiello,_lithography_(Italy,_1921).png), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{it|1=Litografia di Leonetto Cappiello intitolata Bitter Campari ("Lo Spiritello") e realizzata nel 1921 per la ditta italiana di alcolici Campari}}
+|date=1889-01-01
+|source=[[:File:Leonetto cappiello, bitter campari (spiritello), 1921, litografia 01.jpg]]
+|author=[[:w:Leonetto Cappiello]] (painting); [[:User:Sailko|Sailko]] (photography)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-3.0}}
+
+[[Category:Campari advertisements]]
+[[Category:Alcohol advertising posters of Italy]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello|Campari]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+rcasson, Devambez functioned as an international agency without a dedicated print shop, subcontracting printing to large lithographic firms and expanding Cappiello's market across Europe. During this period, Cappiello produced many of his most iconic Art Deco designs, including Pâtes Baroni (1921), Bitter Campari featuring the red "Spiritello" figure (1921), Parapluie Revel (1922), and work for brands such as Pirelli, Chocolat Klaus, and Kub bouillon, as well as promotional posters for entertainer Mistinguett at the Casino de Paris. He remained under contract with Devambez until 1936. == Death and legacy == Cappiello died in Cannes on the French Rivie
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+rn advertising", Cappiello revolutionized commercial graphic design at the turn of the 20th century. Unlike his Belle Époque predecessors—such as Jules Chéret and Alphonse Mucha, whose posters relied on intricate, painterly detail and elaborate backgrounds—Cappiello introduced a new visual formula. He isolated brightly coloured, often surreal figures against flat, dark backgrounds to create brand images designed to capture the attention of fast-moving urban viewers. == Biography == === Early life and caricatures === Cappiello was born in Livorno, Tuscany. He had no formal academic art training. His first exhibition took place in 1892, when a painting was displayed at the mun
+
+Evidence strings:
+realizzata nel 1921 per la ditta italiana di alcolici Campari
+Bitter Campari featuring the red "Spiritello" figure (1921)
+He isolated brightly coloured, often surreal figures against flat, dark backgrounds

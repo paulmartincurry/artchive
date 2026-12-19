@@ -1,0 +1,56 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Folies-Berg%C3%A8re._Tous_les_soirs_spectacle_vari%C3%A9_-_affiche_-_L._Cappiello_1900_-_btv1b90149747.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Folies-Bergère. Tous les soirs spectacle varié : [affiche] / L. Cappiello 1900
+ |description        = {{fr|1=Sujet : Cabarets
+Spectacles et divertissements divers
+Cafés-concerts
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Impr. Chaix (Atelier Chéret) (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1900
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=130|height=90}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : https://catalogue.bnf.fr/ark:/12148/cb40564739h<br />
+Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40564739h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/1)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90149747}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:Posters of Folies Bergère]]
+[[Category:Theatre posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+ide hand-colored prints produced using the pochoir stencil process. In 1901, Cappiello married Suzanne Meyer. His brother Oreste married Camille Müller, sister of the painter Alfredo Müller. === Career in poster design === ==== The Vercasson period (1900–1914) ==== thumb|upright|Le Frou-frou, 1899. Cappiello's transition to poster art began in earnest in 1899 with a commission for the journal Le Frou-Frou. In 1900, he signed an exclusive contract with the French printer and publisher Pierre Vercasson. Vercasson sought to bring dynamic color to French street advertising and recognized that Cappiello's simplified visual style could offer advertisers unprecedented visual impact. Under Vercasson, Cappiel
+
+Evidence strings:
+date = 1900
+Impr. Chaix (Atelier Chéret) (Paris)
+Cappiello's transition to poster art began in earnest in 1899 with a commission for the journal Le Frou-Frou.

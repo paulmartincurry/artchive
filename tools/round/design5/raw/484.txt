@@ -1,0 +1,45 @@
+=={{int:filedesc}}==
+{{Artwork
+|artist             =
+|author             =
+|title              = A swan telling Damayanti of Nala's love. Chromolithograph by
+|description        = A swan telling Damayanti of Nala's love. Chromolithograph by R. Varma.
+<p>Iconographic Collections</p>
+Keywords: Ravi Varma
+|date               =
+|medium             =
+|dimensions         =
+|institution        =
+|department         =
+|references         = 
+* Library reference: ICV No 45724
+* Photo number: V0045111
+* Full Bibliographic Record: http://catalogue.wellcomelibrary.org/record=b1184439
+|object history     =
+|exhibition history =
+|credit line        = {{Wellcome Images}}
+|other_versions     =
+|source             = https://wellcomeimages.org/indexplus/obf_images/3d/9c/2a4fe06d5c11569c6e6dffb2d6df.jpg
+* Gallery: https://wellcomeimages.org/indexplus/image/V0045111.html
+* Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/phjgtsad [https://creativecommons.org/licenses/by/4.0/ CC-BY-4.0]
+|inscriptions       =
+|notes              =
+|permission         =
+|accession number   =
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+{{DEFAULTSORT:Raja Ravi Varma: Hamsa Damayanti}}
+[[Category:Images uploaded by Fæ|Wellcome V0045111.jpg]]
+[[Category:Prints of swans]]
+[[Category:Chromolithographs]]
+[[Category:Lithograph or Oleograph prints by Raja Ravi Varma Press]]
+
+[[Category:Damayanti and the hamsa]]
+[[Category:Depiction of scenes from the Mahabharata by Raja Ravi Varma]]
+[[Category:People with animals in art of India]]
+[[Category:Swans in art of India]]
+[[Category:Talk in art]]
+[[Category:Clothing of Maharashtra]]
+[[Category:Paintings of barefoot women]]

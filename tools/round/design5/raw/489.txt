@@ -1,0 +1,24 @@
+=={{int:filedesc}}==
+{{Artwork
+|object type=painting
+|description=Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910s
+|Source=https://www.britishmuseum.org/collection/object/A_1991-0517-0-24
+:Previously http://www.columbia.edu/itc/mealac/pritchett/00routesdata/bce_299_200/ramayana/hanmtn/hanmtn.html
+|Date=1910
+|Author=
+}}
+
+== {{int:license-header}} ==
+{{PD-India}}
+
+== {{Original upload log}} ==
+{{original description page|te.wikipedia|Hanuman_fetches_the_herb-bearing_mountain%2C_in_a_print_from_the_Ravi_Varma_Press%2C_1910%27s.jpg}}
+
+Upload date &#x7C; User &#x7C; Bytes &#x7C; Dimensions &#x7C; Comment
+
+*2012-03-02 13:54:45 &#x7C; [[:te:User:Sridhar1000|Sridhar1000]] &#x7C; 72234 &#x7C; 493&times;700 &#x7C; <small><nowiki>
+
+[[Category:Paintings of Hanuman]]
+[[Category:Lithograph or Oleograph prints by Raja Ravi Varma Press]]
+[[Category:Anant Shivaji Desai]]
+[[Category:Gada (mace)]]

@@ -1,0 +1,44 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Gajalakshmi.jpeg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Artwork
+|title={{en|1=Lakshmi Saraswati Sanyog}}
+|Description=Lakshmi as "Gajalakshmi" is flanked by two elephants, and here she is joined by Sarasvati and her peacock
+|Source=http://www.columbia.edu/itc/mealac/pritchett/00routesdata/0400_0499/pantheon/vahanas/vahanas.html
+|Date=1910
+|Artist={{Creator:Raja Ravi Varma}}
+|publisher=Ravi Varma Press, Malavi, G.I.P.
+|accession number=Registered No. 736
+|Permission=
+|references=https://artsandculture.google.com/asset/lakshmi-saraswati-sanyog-ravi-varma-press/qwEoeLSaCUBwrg
+|other_versions=<gallery>Saraswati by Raja Ravi Varma.jpg|Saraswati
+Lakshmi by Raja Ravi Varma.jpg|Lakshmi</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+== {{Original upload log}} ==
+{{original description page|te.wikipedia|Gajalakshmi1.jpg}}
+* 2012-03-06 13:39 [[:te:User:Sridhar1000|Sridhar1000]] 720×1000× (137490 bytes) ''<nowiki>*Source=http://www.columbia.edu/itc/mealac/pritchett/00routesdata/0400_0499/pantheon/vahanas/vahanas.html *Description=Lakshmi as "Gajalakshmi" is flanked by two elephants, and here she is joined by Sarasvati and her peacock; from the Ravi Varma Press,...</nowiki>''
+
+[[Category:Saraswati by Raja Ravi Varma]]
+[[Category:Lakshmi by Raja Ravi Varma]]
+[[Category:Lithograph or Oleograph prints by Raja Ravi Varma Press]]
+[[Category:Anant Shivaji Desai]]
+[[Category:Pavo cristatus in art]]
+[[Category:Peacocks in art of India]]
+[[Category:Gaja Lakshmi]]
+
+From https://en.wikipedia.org/wiki/Raja_Ravi_Varma (fetched 19 Dec 2026):
+oduced by the press were mostly of Hindu gods and goddesses in scenes adapted mainly from the Mahabharata, the Ramayana and the Puranas. The Ravi Varma press was managed by Varma's brother, Raja Varma, but under their management, it was a commercial failure. By 1899 the press was deeply in debt and in 1901, the press was sold to his printing technician from Germany, Fritz Schleicher. Schleicher continued to print Ravi Varma's prints, but later employed other artists to create new designs. Schleicher also broadened the product of press to include commercial and advertisement labels. Under the management of Schleicher and his successors, the press continued until the factory was
+
+From https://en.wikipedia.org/wiki/Raja_Ravi_Varma (fetched 19 Dec 2026):
+Adorning Her Hair | There Comes Papa | Galaxy of Musicians }} | education = University College Thiruvananthapuram | occupation = painter, artist | awards = Kaisar-i-Hind Gold Medal | signature = Raja Ravi Varma signature.png }} Raja Ravi Varma ({{IPA|ml|ɾaːd͡ʒaː ɾɐʋi ʋɐrmːɐ|lang}}) (29 April 1848 – 2 October 1906) was an Indian painter and lithographer known for making affordable lithographs of his paintings available to the public. His religious depictions of Hindu deities and works from Indian epic poetry and Puranas have received critical acclaim. He was part of the royal family of Parappanad, Malappuram
+
+Evidence strings:
+Lakshmi as "Gajalakshmi" is flanked by two elephants, and here she is joined by Sarasvati and her peacock
+Registered No. 736
+Ravi Varma Press, Malavi
+|Date=1910
+in 1901, the press was sold to his printing technician from Germany, Fritz Schleicher
+2 October 1906

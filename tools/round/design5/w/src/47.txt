@@ -1,0 +1,30 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Cappiello_Contratto.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|"Contratto"; an advertisement for liquor.}}
+|Source=[http://www.art.com/products/p10022558-sb-i783234/leonetto-cappiello-contratto.htm]
+|Date=1922
+|Author={{Creator:Leonetto Cappiello}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-1923|deathyear=1942}}
+
+== {{Original upload log}} ==
+{{original description|en.wikipedia|Cappiello+Contratto.jpg}}
+{| class="wikitable"
+! {{int:filehist-datetime}} !! {{int:filehist-dimensions}} !! {{int:filehist-user}} !! {{int:filehist-comment}}
+|-
+| 2007-02-27 01:42 || 236×350× (14561 bytes) || [[:en:User:NickElstrott|NickElstrott]] || ''<nowiki></nowiki>''
+|}
+
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+on, establishing a new visual paradigm for 20th-century graphic advertising. During World War I, Cappiello temporarily suspended his commercial work to serve as an interpreter for the Italian military. ==== The Devambez period (1921–1936) ==== After the war, Cappiello resumed his poster production, signing a long-term contract in 1921 with the Parisian publishing house Devambez. Unlike Vercasson, Devambez functioned as an international agency without a dedicated print shop, subcontracting printing to large lithographic firms and expanding Cappiello's market across Europe. During this period, Cappiello produced many of his most iconic Art Deco designs, including Pâtes Baro
+
+Evidence strings:
+Date=1922
+signing a long-term contract in 1921 with the Parisian publishing house Devambez

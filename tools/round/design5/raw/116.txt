@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Relsky’s Vodka poster.}}
+|date={{circa|1925}}
+|source=[https://retrographik.com/leonetto-cappiello-posters-collection/ Retrographik.com]
+|author={{Creator:Leonetto Cappiello}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]

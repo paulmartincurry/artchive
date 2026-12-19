@@ -1,0 +1,53 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Eau_de_vie_Dejean_-_affiche_-_Leonetto_Cappiello_-_btv1b9006066x.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Eau de vie Dejean : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[impr. Vercasson] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1912
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=140|height=99}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb398357807}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/14)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b9006066x}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:1912 posters of France]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+His brother Oreste married Camille Müller, sister of the painter Alfredo Müller. === Career in poster design === ==== The Vercasson period (1900–1914) ==== thumb|upright|Le Frou-frou, 1899. Cappiello's transition to poster art began in earnest in 1899 with a commission for the journal Le Frou-Frou. In 1900, he signed an exclusive contract with the French printer and publisher Pierre Vercasson. Vercasson sought to bring dynamic color to French street advertising and recognized that Cappiello's simplified visual style could offer advertisers unprecedented visual impact. Under Vercasson, Cappiello abandoned the complex narrative backgrounds typical of late 19th-century posters. Instead, he 
+
+Evidence strings:
+date = 1912
+impr. Vercasson
+In 1900, he signed an exclusive contract with the French printer and publisher Pierre Vercasson.

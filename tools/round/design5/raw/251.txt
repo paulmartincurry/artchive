@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Vintage woodblock print of Japanese textile from Shima-Shima (1904) by Furuya Korin. Digitally enhanced from our own original edition.}}
+|date=2017-12-05 15:01:05
+|source={{own}}
+|author=[[User:Rawpixel|Rawpixel]]
+|permission=
+|other versions=
+}}
+
+We have spent time retouching the image to create the highest quality digital example of this work. A higher resolution with no attribution required can be downloaded: rawpixel.com/category/public_domain
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Furuya Kōrin]]
+[[Category:Images from Rawpixel]]

@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Shin-bijutsukai_vol2_0131.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Image from the Japanese periodical Shin-Bijutsukai (New Oceans of Art), that was published between 1901 and 1906. The magazine was edited by Furuya Kōrin (1875–1910) and Kamisaka Sekka (1866–1942), and was published by Unsōdō. The title page of the magazines contained this description in English: “New Monthly Magazine of Various Designs by the Famous Artists of To-Day”.}}
+{{fr|1=Image provenant du périodique mensuel japonais Shin-Bijutsukai, qui fut pulié entre 1901 et 1906 par la maison d'édition Unsōdō. Les éditeurs du magazine étaient Furuya Kōrin (1875–1910) et Kamisaka Sekka (1866–1942). La page de titre des magazines comportait cette description en anglais: “Nouveau magazine mensuel de designs variés par les célèbres artistes d'aujourd'hui”.}}
+|date=1902
+|source=Smithsonian Museum https://library.si.edu/digital-library/book/shinbijutsukai2
+|author={{Unknown|author}}, published in Shin-Bijutsukai (1901-1902)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Shin-Bijutsukai]]
+
+From https://en.wikipedia.org/wiki/Shin-Bijutsukai (fetched 19 Dec 2026):
+{{Short description|Japanese design periodical (1901–1906)}} {{italic}} thumb|Page from the Japanese periodical Shin-Bijutsukai, 1901 Shin-Bijutsukai (New Oceans of Art) was an early 20th century Japanese magazine that was published between 1901 and 1906. The pages of the magazine were filled with decorative abstract designs in color with very little text. The magazine was edited by Furuya Kōrin and Kamisaka Sekka , and was published by Unsōdō. The title page of the magazines contained this description in English: “New Monthly Magazine of Various Designs by the Famous Artists of To-Day”. The artwork within, produced by several artists, has been descr
+
+Evidence strings:
+|date=1902
+published between 1901 and 1906
+The pages of the magazine were filled with decorative abstract designs in color with very little text.

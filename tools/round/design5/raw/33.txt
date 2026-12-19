@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{it|1=Litografia di Leonetto Cappiello intitolata Bitter Campari ("Lo Spiritello") e realizzata nel 1921 per la ditta italiana di alcolici Campari}}
+|date=1889-01-01
+|source=[[:File:Leonetto cappiello, bitter campari (spiritello), 1921, litografia 01.jpg]]
+|author=[[:w:Leonetto Cappiello]] (painting); [[:User:Sailko|Sailko]] (photography)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-3.0}}
+
+[[Category:Campari advertisements]]
+[[Category:Alcohol advertising posters of Italy]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello|Campari]]

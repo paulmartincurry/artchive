@@ -1,0 +1,54 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Cognac_Gautier_fr%C3%A8res_France_-_affiche_-_(Leonetto)_Cappiello_-_btv1b9005964w.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Cognac Gautier frères France : [affiche] / [Leonetto] Cappiello
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+impr. Vercasson, 43 rue de Lancry (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1911
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=162|height=122}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb39835772m<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb39835772m}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/5)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b9005964w}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Cognac advertising posters]]
+[[Category:Cognac Gautier]]
+
+From https://en.wikipedia.org/wiki/Leonetto_Cappiello (fetched 19 Dec 2026):
+ps, dancers, or whimsical characters—set against dark, solid backdrops. His 1903 poster for Chocolat Klaus and is 1906 design for the green absinthe aperitif Maurin Quina (featuring a mischievous green devil sneaking a cork out of the bottle) exemplified this approach and solidified his reputation. Between 1901 and 1914, Cappiello produced hundreds of posters for Vercasson, establishing a new visual paradigm for 20th-century graphic advertising. During World War I, Cappiello temporarily suspended his commercial work to serve as an interpreter for the Italian military. ==== The Devambez period (1921–1936) ==== After the war, Cappiello resumed his poster production, si
+
+Evidence strings:
+date = 1911
+Vercasson
+Between 1901 and 1914, Cappiello produced hundreds of posters for Vercasson

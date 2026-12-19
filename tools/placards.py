@@ -269,6 +269,13 @@ EXTRA_MAKERS = [('Mary Oliver', 1935, 2019), ('Ocean Vuong', 1988, None), ('Anne
                 ('Peter Saville', 1955, None), ('Neville Brody', 1957, None), ('David Carson', 1955, None, 'David Carson (graphic designer)'),
                 ('Shepard Fairey', 1970, None), ('Stefan Sagmeister', 1962, None), ('Barney Bubbles', 1942, 1983), ('Storm Thorgerson', 1944, 2013),
                 ('Ettore Sottsass', 1917, 2007), ('Bruno Munari', 1907, 1998), ('Fortunato Depero', 1892, 1960), ('Bertold Löffler', 1874, 1960), ('Carl Otto Czeschka', 1878, 1960), ('Stenberg brothers', 1899, 1982),
+                # design names abroad still in copyright (design collection, round five, 19 Dec 2026); dates read from their Wikipedia articles.
+                ('Henryk Tomaszewski', 1914, 2005, 'Henryk Tomaszewski (poster artist)'), ('Jan Lenica', 1928, 2001), ('Roman Cieślewicz', 1930, 1996),
+                ('Waldemar Świerzy', 1931, 2013), ('Franciszek Starowieyski', 1930, 2009), ('Sugiura Hisui', 1876, 1965, 'Hisui Sugiura'),
+                ('Shigeo Fukuda', 1932, 2009),
+                ('Leopoldo Méndez', 1902, 1969), ('Marcello Dudovich', 1878, 1962), ('Armando Testa', 1917, 1992), ('Piet Zwart', 1885, 1977),
+                ('Raymond Savignac', 1907, 2002), ('Paul Colin', 1892, 1985, 'Paul Colin (artist)'), ('Jean Carlu', 1900, 1997), ('Charles Loupot', 1892, 1962),
+                ('Morteza Momayez', 1936, 2005),
                 ('Erik Nitsche', 1908, 1998), ('Ikko Tanaka', 1930, 2002), ('Yusaku Kamekura', 1915, 1997), ('Tadanori Yokoo', 1936, None),
                 # missing makers and voices (18 Dec 2026): art makers whose work is still in copyright, the Beats, African writers.
                 # A fourth item is the Wikipedia title when it differs from the name.

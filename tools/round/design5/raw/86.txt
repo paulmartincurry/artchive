@@ -1,0 +1,44 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = La Marquisette liqueur de dessert : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[impr. Vercasson] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1904
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=140|height=101}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb39835791w<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb39835791w}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/4)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90150071}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]

@@ -1,0 +1,25 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Japanese_vintage_Illustration_from_Shima_Shima_by_Furuya_Korin_from_rawpixel's_antique_own_edition_of_the_publication_00072.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Vintage woodblock print of Japanese textile from Shima-Shima (1904) by Furuya Korin. Digitally enhanced from our own original edition.}}
+|date=2018-05-02 17:20:13
+|source={{own}}
+|author=[[User:Rawpixel|Rawpixel]]
+|permission=
+|other versions=
+}}
+
+We have spent time retouching the image to create the highest quality digital example of this work. A higher resolution with no attribution required can be downloaded: rawpixel.com/category/public_domain
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Furuya Kōrin]]
+[[Category:Images from Rawpixel]]
+
+From https://en.wikipedia.org/wiki/Furuya_K%C5%8Drin (fetched 19 Dec 2026):
+bes the book as "impressive". It contains images based on wave patterns as well as the traditional boatman in a skiff. Other works published by Yamada Unsōdō include several orihon (concertina-type binding) books with patterns based on flowers and plants (1905), pine trees (1905) and bamboo (1907). His works are held in the Metropolitan Museum of Art, New York, the British Museum, London, and the Rijksmuseum, Amsterdam. ==References== {{Commons category}} {{Reflist}} ;Bibliography *{{citation |author=John T. Carpenter |title=Designing Nature: The Rinpa Aesthetic in Japanese Art |year=2012 |publisher=Metropolitan Museum of Art |isbn=978-1-58839-471-2}} {{Authority control}} {{DEFAULTSORT:Kōrin, Furuya}} Category:18
+
+Evidence strings:
+Vintage woodblock print of Japanese textile from Shima-Shima (1904) by Furuya Korin.
+His works are held in the Metropolitan Museum of Art, New York, the British Museum, London, and the Rijksmuseum, Amsterdam.

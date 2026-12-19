@@ -1,0 +1,33 @@
+=={{int:filedesc}}==
+{{Photograph
+ |photographer = Giovanni Maria Mataloni
+ |title = {{fr|1=Pl 72 - Giovanni Mataloni }}
+ |description = {{fr|1=Pl 72 - Giovanni Mataloni }}
+ |depicted people = 
+ |depicted place = 
+ |date = 1895
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |references = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |source = [https://gallica.bnf.fr/ark:/12148/bpt6k1521550v/f1.item Les Maîtres de l'Affiche vol 2] sur Gallica
+ |permission = 
+ |other_versions = {{Extracted from|1=Maîtres de l'affiche V 2 - Pl 72 - Giovanni Mataloni.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Maîtres de l'affiche - vol. 2]]
+[[Category:Posters by Giovanni Maria Mataloni]]
+
+[[Category:Uploaded with pattypan]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Sunflowers in Art Nouveau]]

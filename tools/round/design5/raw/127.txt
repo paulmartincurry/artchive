@@ -1,0 +1,43 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Tog. Quinquina. Albert Trilles-Perpignan : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons alcoolisées -- Publicité
+Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Imp. P. Vercasson Vercasson &amp; Cie, 43 rue de Lancry ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1905
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=130|height=100}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb42495316q}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, ENT DN-1 (14)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b53019428j}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]

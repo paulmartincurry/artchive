@@ -1,0 +1,45 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+Imprimerie Nouvelles Affiches Cappiello. Illustrateur
+ |title              = Cremant du roi. Veuve Amiot. Grands vins mousseux : [affiche] / [Leonetto Cappiello]
+ |description        = {{fr|1=Sujet : Boissons
+Affiche
+Langue : français
+Éditeur : [s.n.]
+[Nouvelles affiches Cappiello] ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1922
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=160|height=120}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb398357760<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb398357760}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/19)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90105113}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Alcohol advertising posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]

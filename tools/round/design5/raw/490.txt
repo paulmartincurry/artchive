@@ -1,0 +1,24 @@
+=={{int:filedesc}}==
+{{Artwork
+|wikidata=Q107285172
+|description={{en|1=Indira Devi, c. early 20th century}}
+|medium=
+|publisher=Ravi Varma Press, Malavi-Lonavla
+|inscriptions={{Signed|bottom|right}}
+|institution=National Gallery of Modern Art, Mumbai, India
+|exhibition history=2018: ''The Romantic Realist''
+|dimensions=
+|date={{other date|?}}
+|accession_number=Registered no. 187
+|source=https://www.architecturaldigest.in/content/mv-dhurandhar-ngma-mumbai-retrospective/#s-cust0
+|author={{creator:M. V. Dhurandhar}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old}}
+
+[[Category:National Gallery of Modern Art, Mumbai]]
+[[Category:Religious paintings by M. V. Dhurandhar]]
+[[Category:Lithograph or Oleograph prints by Raja Ravi Varma Press]]

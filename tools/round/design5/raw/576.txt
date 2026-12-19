@@ -1,0 +1,47 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = {{Creator:Leonetto Cappiello}}
+ |title              = Folies-Bergère. Tous les soirs spectacle varié : [affiche] / L. Cappiello 1900
+ |description        = {{fr|1=Sujet : Cabarets
+Spectacles et divertissements divers
+Cafés-concerts
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Impr. Chaix (Atelier Chéret) (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1900
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=130|height=90}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : https://catalogue.bnf.fr/ark:/12148/cb40564739h<br />
+Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb40564739h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (CAPPIELLO,Leonetto/1)-ROUL}}
+{{ARK-BNF|ark:/12148/btv1b90149747}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1942}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:Posters of Folies Bergère]]
+[[Category:Theatre posters by Leonetto Cappiello]]
+[[Category:Lithographs by Leonetto Cappiello]]
