@@ -35,6 +35,21 @@ def slugify(s):
     s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
     return '-'.join(s.split('-')[:10])
 
+def snippet(s, n=160):
+    """A search snippet (19 Dec 2026, SEO pass): whole sentences up to about 160 characters, which is what Google shows;
+    a first sentence longer than that is cut at a word with an ellipsis. Never cut mid-word."""
+    s = ' '.join((s or '').split())
+    if len(s) <= n:
+        return s
+    out = ''
+    for sent in re.split(r'(?<=[.!?…])\s+(?=[A-Z0-9“"‘(])', s):
+        if len((out + ' ' + sent).strip()) > n:
+            break
+        out = (out + ' ' + sent).strip()
+    if out:
+        return out
+    return s[:n - 1].rsplit(' ', 1)[0].rstrip(',;:—–- ') + '…'
+
 def esc(s):
     return html.escape(s or '', quote=True)
 
@@ -159,7 +174,7 @@ def main():
             tail = ', '.join(x for x in ([title] if is_lit else []) + [maker, w.get('dateLabel'), None if is_lit else w.get('museum')] if x and x.lower() not in desc.lower())
             if tail:
                 desc = (desc.rstrip('.') + ('' if desc.rstrip()[-1:] in '!?' else '.') + f' {tail}.') if desc else tail
-        desc = desc[:200]
+        desc = snippet(desc)
         img = '' if is_lit else (w.get('imageUrl') or '')
         page_img = img if img.startswith('http') else ('../' + img if img else '')
         if img and not img.startswith('http'):
@@ -182,7 +197,12 @@ def main():
             rights = ''
         body = []
         if img:
-            body.append(f'<a href="{app}"><img class="hero" src="{esc(page_img)}" alt="{esc(title)} by {esc(maker)}"></a>')
+            try:
+                har = min(4.0, max(0.25, float(w.get('ar') or 0)))
+            except (TypeError, ValueError):
+                har = 0
+            hsz = f' width="960" height="{round(960 / har)}"' if har else ''   # reserves the picture's shape before it loads (no layout jump)
+            body.append(f'<a href="{app}"><img class="hero" src="{esc(page_img)}" alt="{esc(title)} by {esc(maker)}"{hsz} fetchpriority="high"></a>')
         if is_lit and hook:
             body.append('<blockquote>' + '<br>'.join(esc(l) for l in hook.split('\n')) + '</blockquote>')
         body.append(f'<h1>{esc(title)}</h1>')
@@ -200,7 +220,10 @@ def main():
         full = '' if is_lit or w.get('rightsTier') != 'free' else (w.get('highResUrl') or w.get('imageUrl') or '')
         if full and not full.startswith('http'):
             full = '../' + full
-        body.append(f'<p class="go"><a href="{app}">Open in The Artchive</a>' + (f'<a href="{esc(full)}" target="_blank" rel="noopener">Full-size file ↗</a>' if full else '') + '</p>')
+        src = w.get('sourceUrl') or ''
+        src = src if src.startswith('http') else ''
+        body.append(f'<p class="go"><a href="{app}">Open in The Artchive</a>' + (f'<a href="{esc(full)}" target="_blank" rel="noopener">Full-size file ↗</a>' if full else '')
+                    + (f'<a href="{esc(src)}" target="_blank" rel="noopener">{"Source text" if is_lit else "Source record"} ↗</a>' if src else '') + '</p>')
         # The front door: neighbours, the maker's other work, and the way onto the wall.
         like = [by_id[i] for i in near.get(w['id'], []) if i in by_id and by_id[i].get('slug')][:4 if is_lit else 6]
         row = 'lines' if is_lit else 'row'
@@ -216,12 +239,21 @@ def main():
         named = maker and not re.match(r'(?i)(maker|artist) unknown|anonymous|traditional', maker)
         if is_lit:
             ld = {'@context': 'https://schema.org', '@type': 'Quotation', 'name': title, 'text': hook or None,
-                  'creator': {'@type': 'Person', 'name': maker} if named else None}
+                  'creator': {'@type': 'Person', 'name': maker} if named else None,
+                  'translator': {'@type': 'Person', 'name': w['translator']} if w.get('translator') else None,
+                  'isBasedOn': src or None}
         else:
             ld = {'@context': 'https://schema.org', '@type': 'VisualArtwork', 'name': title,
                   'creator': {'@type': 'Person', 'name': maker} if named else None,
                   'artMedium': w.get('medium') or None, 'image': img or None,
-                  'isAccessibleForFree': True if w.get('rightsTier') == 'free' else None}
+                  'isAccessibleForFree': True if w.get('rightsTier') == 'free' else None,
+                  # the holder's record (or the Commons or Wikipedia page) for this very object; film frames point at the whole film, so not those
+                  'sameAs': src if src and 'archive.org' not in src else None}
+            if img and w.get('rightsTier') == 'free':
+                # Google Images' licence details (image license metadata): the rights page says what anyone may do with it
+                ld['image'] = {'@type': 'ImageObject', 'contentUrl': img, 'license': f'{SITE}rights.html', 'acquireLicensePage': f'{SITE}rights.html',
+                               'creditText': w.get('photoCredit') or w.get('museum') or None}
+                ld['image'] = {k: v for k, v in ld['image'].items() if v}
         ld.update({'dateCreated': str(w.get('dateLabel') or '') or None, 'description': note or None,
                    'url': f'{SITE}w/{w["slug"]}.html',
                    'isPartOf': {'@type': 'WebSite', 'name': 'The Artchive', 'url': SITE}})
@@ -252,7 +284,7 @@ header input{{width:170px;max-width:42vw;background:none;border:0;border-bottom:
 header input:focus{{border-bottom-color:#eceae4}}
 header input::placeholder{{color:#9e9a92}}
 main{{padding-top:34px;padding-bottom:20px}}
-.hero{{display:block;max-width:100%;max-height:78vh;margin:0 auto 28px;{"max-width:" + str(int(w["imageW"] * 1.5)) + "px;" if w.get("fairUse") and w.get("imageW") else ""}}}
+.hero{{display:block;max-width:100%;height:auto;max-height:78vh;object-fit:contain;margin:0 auto 28px;{"max-width:" + str(int(w["imageW"] * 1.5)) + "px;" if w.get("fairUse") and w.get("imageW") else ""}}}
 blockquote{{margin:0 0 28px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.6rem;line-height:1.4}}
 h1{{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:2rem;line-height:1.15;margin:0 0 8px}}
 .label{{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#9e9a92;margin:0 0 4px}}
@@ -292,6 +324,9 @@ footer a{{margin-left:10px}}
         if fn.endswith('.html') and fn not in keep:
             os.remove(os.path.join(out, fn))
     mv_urls, mv_json = movement_pages.write(MV, ROOT, SITE, MOVE, thumb, esc)
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'search'))
+    import llms
+    llms.write(ROOT, SITE, works, MV, movement_pages.span)
 
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
@@ -432,10 +467,16 @@ footer a{{margin-left:10px}}
     if ih2 != ih:
         open(ip, 'w', encoding='utf-8').write(ih2)
 
-    urls = [SITE, f'{SITE}rights.html'] + mv_urls + [f'{SITE}w/{w["slug"]}.html' for w in works]
+    # Each art page lists its picture too (image sitemap, 19 Dec 2026): most pictures live on the holders' servers,
+    # and this is how Google Images ties them to our page.
+    def pic(w):
+        u = '' if w.get('itemType') == 'literature' else (w.get('imageUrl') or '')
+        u = u if u.startswith('http') else (SITE + u if u else '')
+        return f'<image:image><image:loc>{html.escape(u, quote=False)}</image:loc></image:image>' if u else ''
+    rows = [(SITE, ''), (f'{SITE}rights.html', '')] + [(u, '') for u in mv_urls] + [(f'{SITE}w/{w["slug"]}.html', pic(w)) for w in works]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+        + ''.join(f'<url><loc>{u}</loc>{im}</url>\n' for u, im in rows) + '</urlset>\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
     print(len(works), 'pages')
 

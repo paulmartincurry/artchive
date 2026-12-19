@@ -1,0 +1,100 @@
+# Popular searches for llms.txt (19 Dec 2026, SEO pass). One search per line under a "## Heading".
+# Every line here was run in the real app (?q=) on 19 Dec 2026 and came back full and on topic. Keep to that:
+# check a new line in the app before adding it, and leave out anything that lands on a placard ("not in The Artchive").
+# These are links into the wall, not pages: never build a page for a search (Google's doorway-page rule).
+
+## For designers
+album cover idea
+tattoo flash
+jazz poster
+wine label
+tarot
+Rider-Waite-Smith Tarot
+band merch
+font inspiration
+typography
+patterns
+bookplates
+maps
+botanical illustration
+scientific plates
+Art Nouveau
+WPA Federal Art Project
+propaganda posters
+film stills
+
+## For painters, illustrators and photographers
+skull
+memento mori
+chiaroscuro
+self-portrait
+nudes
+hands
+anatomy
+horses
+cats
+birds
+insects
+snakes
+dragons
+storms
+fog
+the sea
+the moon
+stars and space
+night
+mountains
+flowers
+butterflies
+lovers
+
+## Dark and strange
+witches
+ghosts
+monsters
+the devil
+spooky
+death
+
+## For writers and speakers
+grief
+love poems
+eulogy
+speech about courage
+words for a protest sign
+hope
+melancholy
+poems about death
+quotes about art
+protest
+war
+
+## Movements, places and makers people look for
+Renaissance
+Baroque
+Dutch Golden Age
+Romanticism
+Pre-Raphaelites
+Impressionism
+Symbolism
+ukiyo-e
+Japanese woodblock prints
+Ancient Egyptian art
+African art
+women artists
+mexican artists
+Van Gogh
+Hokusai
+Klimt
+Goya
+Monet
+Rembrandt
+Vermeer
+Bosch
+Caravaggio
+Edvard Munch
+William Blake
+Mucha
+Shakespeare
+Emily Dickinson
+Rumi
