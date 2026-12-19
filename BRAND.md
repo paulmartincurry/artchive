@@ -82,6 +82,8 @@ The label is the brand's most repeated sentence. One order, everywhere: **Title.
 
 Square corners everywhere. Hairline borders, never shadows for structure. Panels ease in; the wall dips and fades rather than flashing.
 
+**Motion (19 Dec 2026, Paul's picks).** Things travel from where they were: the tapped tile grows into the open work and returns to its place, a swipe carries the picture under the finger, and a pressed tile sinks to 97%. Nothing waits on an empty frame: the wall's copy of a picture stands in until the big file lands. Moves are 150 to 320 ms on `cubic-bezier(.22,1,.36,1)`, never bouncy, and off under reduced motion. One haptic only: an 8 ms tick on Save, Android only. The long name, THE OPEN ART ARCHIVE, appears once, folding into the wordmark on a first visit's loading screen.
+
 **One button family, four kinds. Decided.**
 
 | Kind | Means | Looks like | Example |
