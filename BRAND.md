@@ -167,7 +167,6 @@ Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Insta
 
 ## 14. Still open
 
-- The link preview picture (`images/og-artchive.jpg`) predates these decisions; redraw it with the wide wordmark.
 - The flash sheet is off-brand (Inter italic headline, sans wordmark, clipped captions).
 - Buttondown's own subscribe and confirm pages keep their blue buttons on the free plan.
 - Light mode has not had its own design pass.
