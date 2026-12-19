@@ -38,8 +38,9 @@ what they want go only in the message to Paul.
 5. **Searches that came up short.** `python3 tools/desk/misses.py /tmp/desk`. Read the results and keep only real gaps.
    Each item names the search, what came up, and the small round that would answer it at the bar, or "nothing free
    exists" when that's the truth. A gap is never filled with weaker work.
-6. **Curator inbox.** With the Gmail connector: mail to curator.theartchive@gmail.com in the last eight days (Paul
-   forwards that address to his Gmail). One line each: who, what, and whether it needs him, in the message to Paul only (desk.json gets a count). Takedown requests and
+6. **Curator inbox.** With the Gmail connector: mail to curator@openartchive.com in the last eight days (the Zoho
+   mailbox keeps a copy and forwards one to Paul's Gmail; the old curator.theartchive@gmail.com forwards there too,
+   so search `to:curator@openartchive.com OR to:curator.theartchive@gmail.com`). One line each: who, what, and whether it needs him, in the message to Paul only (desk.json gets a count). Takedown requests and
    anything about rights go first. Draft replies in Gmail Drafts in his plain voice when one is needed; never send.
    If nothing forwarded has ever arrived, say once that forwarding isn't set up yet.
 7. **Public Domain calendar** (first Saturday of the month only). `python3 tools/desk/pdcal.py`. Decide the top makers:
