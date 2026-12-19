@@ -2444,10 +2444,11 @@
     html.pv-can-share #lbShareBtn { display: inline-block !important; }
     /* zoom into an open work (23 Nov 2026) */
     .stage-image-wrap.pv-zoomable { cursor: zoom-in; touch-action: none; }
-    .stage-image-wrap.pv-zoomed { cursor: grab; overflow: visible; z-index: 5; }
+    .stage-image-wrap.pv-zoomed { cursor: zoom-out; overflow: visible; z-index: 5; }
     .stage-image-wrap.pv-zoomed.pv-panning { cursor: grabbing; }
     .stage-image-wrap #lbImage.pv-zt { transition: opacity 0.32s ease !important; will-change: transform; }
-    .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease, transform 0.32s cubic-bezier(.22,.61,.36,1) !important; }
+    .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease, transform 0.36s cubic-bezier(.22,1,.36,1) !important; }
+    @media (prefers-reduced-motion: reduce) { .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease !important; } }
     .pv-zoomhint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); font-size: 0.68rem; letter-spacing: .14em; text-transform: uppercase;
       color: rgba(234,232,227,.75); background: rgba(11,11,12,.55); padding: 6px 10px; pointer-events: none; opacity: 0; transition: opacity 300ms ease; z-index: 5; }
     .pv-zoomhint.on { opacity: 1; }
@@ -10115,8 +10116,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 (function zoomer() {
   const wrap = document.getElementById('stageImageWrap'), img = document.getElementById('lbImage');
   if (!wrap || !img) return;
-  const MAX = 8;
-  let s = 1, tx = 0, ty = 0, hiTried = null, hint = null, hintShown = false;
+  const MAX = 8, ZOOM1 = 2.5;
+  let s = 1, tx = 0, ty = 0, hiTried = null;
   const cur = () => state.currentList[state.activeWorkIndex];
   const isArt = () => { const w = cur(); return !!(w && w.itemType !== 'literature' && document.getElementById('lightbox').classList.contains('open')); };
   function bigSrc(w, level) {
@@ -10180,17 +10181,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (cur() !== w || pre.naturalWidth <= img.naturalWidth) return;
       const bw = img.offsetWidth, bh = img.offsetHeight;
       img.style.width = bw + 'px'; img.style.height = bh + 'px';   // same box, sharper file
-      const keep = img.onload; img.onload = null; img.src = big; setTimeout(() => { img.onload = keep; }, 0);
+      const swap = () => { if (cur() !== w) return; const keep = img.onload; img.onload = null; img.src = big; setTimeout(() => { img.onload = keep; }, 0); };
+      if (pre.decode) pre.decode().then(swap, swap); else swap();   // decoded first, so the sharper file never shows as a blank frame
     };
     pre.src = big;
-  }
-  function showHint() {
-    if (hintShown || matchMedia('(hover: none)').matches) return;
-    try { if (localStorage.getItem('pvZoomHint')) { hintShown = true; return; } } catch (e) {}
-    hint = hint || Object.assign(document.createElement('div'), { className: 'pv-zoomhint', textContent: 'Pinch or double-click to zoom' });
-    wrap.appendChild(hint); requestAnimationFrame(() => hint.classList.add('on'));
-    setTimeout(() => hint && hint.classList.remove('on'), 2600);
-    hintShown = true; try { localStorage.setItem('pvZoomHint', '1'); } catch (e) {}
   }
   // a new work starts unzoomed, in its own box
   const o = openLightbox;
@@ -10199,7 +10193,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     img.style.transform = ''; img.style.width = ''; img.style.height = ''; img.classList.remove('pv-zt', 'pv-zease'); wrap.classList.remove('pv-zoomed');
     const r = o.apply(this, arguments);
     wrap.classList.toggle('pv-zoomable', isArt());
-    if (isArt()) setTimeout(showHint, 900);
     return r;
   };
   // trackpad pinch arrives as a wheel event with ctrlKey; two-finger scroll pans while zoomed
@@ -10218,15 +10211,31 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   wrap.addEventListener('pointerdown', (e) => {
     if (!isArt() || s <= 1 || e.pointerType === 'touch') return;
     e.preventDefault(); e.stopImmediatePropagation();
-    drag = { x: e.clientX - tx, y: e.clientY - ty, moved: false }; wrap.classList.add('pv-panning');
+    drag = { x: e.clientX - tx, y: e.clientY - ty, x0: e.clientX, y0: e.clientY, moved: false };
   }, { capture: true });
-  window.addEventListener('pointermove', (e) => { if (!drag) return; tx = e.clientX - drag.x; ty = e.clientY - drag.y; drag.moved = true; apply(); });
+  // a press that travels is a look around; one that stays put is a click, which steps back out (19 Dec 2026)
+  window.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    if (!drag.moved) { if (Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0) < 4) return; drag.moved = true; wrap.classList.add('pv-panning'); img.classList.remove('pv-zease'); }
+    tx = e.clientX - drag.x; ty = e.clientY - drag.y; apply();
+  });
   window.addEventListener('pointerup', () => { if (drag) { wrap.classList.remove('pv-panning'); setTimeout(() => { drag = null; }, 0); } });
-  wrap.addEventListener('click', (e) => { if (drag && drag.moved) { e.stopImmediatePropagation(); e.preventDefault(); } }, { capture: true });
-  wrap.addEventListener('dblclick', (e) => {
-    if (!isArt()) return; e.preventDefault(); e.stopImmediatePropagation();
-    if (s > 1) reset(true); else zoomAt(2.5, e.clientX, e.clientY, true);
+  window.addEventListener('pointercancel', () => { if (drag) { wrap.classList.remove('pv-panning'); drag = null; } });
+  // One click looks closer, at the spot clicked; one more click steps back (Paul, 19 Dec 2026: the cursor is a magnifying
+  // glass, so a click should investigate). A mouse or pen only: a finger pinches or double-taps, below.
+  let lastPT = 'mouse', lastTouch = 0;
+  wrap.addEventListener('pointerdown', (e) => { lastPT = e.pointerType || 'mouse'; }, { capture: true });
+  wrap.addEventListener('touchstart', () => { lastTouch = Date.now(); }, { capture: true, passive: true });
+  wrap.addEventListener('click', (e) => {
+    if (drag && drag.moved) { e.stopImmediatePropagation(); e.preventDefault(); return; }
+    if (!isArt() || state.eyedropperActive || (e.pointerType || lastPT) === 'touch' || Date.now() - lastTouch < 800) return;
+    if (e.target.closest && e.target.closest('button, a')) return;
+    if (s > 1) { e.stopImmediatePropagation(); e.preventDefault(); if (e.detail < 2) reset(true); return; }
+    if (e.target !== img) return;   // the empty stage around the picture still closes the work
+    e.stopImmediatePropagation(); e.preventDefault();
+    if (e.detail < 2) zoomAt(ZOOM1, e.clientX, e.clientY, true);   // the second click of a double-click is not a step back out
   }, { capture: true });
+  wrap.addEventListener('dblclick', (e) => { if (isArt()) { e.preventDefault(); e.stopImmediatePropagation(); } }, { capture: true });
   // touch: two fingers pinch, one finger pans while zoomed, double-tap jumps
   let t0 = null, lastTap = 0;
   const dist = (a, b) => Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
@@ -11061,11 +11070,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   closeLightbox = function () {
     const w = cur(), asked = performance.now() - closeAsk < 120; closeAsk = 0;
     let plan = null;
-    if (asked && isOpen() && !flyer && !calm() && plain(w) && !wrap.classList.contains('pv-zoomed') && (standFor === w || (img.complete && img.naturalWidth > 0))) {
+    const ready = img.complete && img.naturalWidth > 0;   // not so for a moment after a zoom swaps in the sharper file; the tile's copy flies then
+    if (asked && isOpen() && !flyer && !calm() && plain(w) && !wrap.classList.contains('pv-zoomed')) {
       const t = tileImg(w);
       if (t) {
         const from = img.getBoundingClientRect(), to = t.getBoundingClientRect();
-        if (from.width > 40 && to.width > 8 && to.bottom > 0 && to.top < innerHeight) plan = { src: standFor === w ? (t.currentSrc || t.src) : (img.currentSrc || img.src), from, to, tile: t.closest('.art-piece'), clip: img.style.clipPath };
+        if (from.width > 40 && to.width > 8 && to.bottom > 0 && to.top < innerHeight) plan = { src: (standFor === w || !ready) ? (t.currentSrc || t.src) : (img.currentSrc || img.src), from, to, tile: t.closest('.art-piece'), clip: img.style.clipPath };
       }
     }
     if (!plan) endFly();
