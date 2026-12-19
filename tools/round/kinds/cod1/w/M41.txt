@@ -1,0 +1,96 @@
+Record (https://www.metmuseum.org/art/collection/search/446297), fetched 19 Dec 2026:
+objectID: 446297
+isHighlight: True
+accessionNumber: 13.160.10
+accessionYear: 1913
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/is/original/DP232478.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/is/web-large/DP232478.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232479.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232480.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232486.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232487.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232488.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232491.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232494.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232497.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232506.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232508.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232513.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232517.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232521.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232523.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232526.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232527.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232528.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232530.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232533.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232535.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232537.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232538.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232539.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232540.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232543.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232544.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232545.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232557.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232561.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232562.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP232563.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP1.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/21317.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/18918.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80403.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80404.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80405.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80406.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80407.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80408.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80409.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80410.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80411.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80412.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80414.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80415.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80416.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80419.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80421.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80422.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80423.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80424.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80425.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80426.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80427.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80428.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/85046.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/85047.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/85048.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/85049.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45554.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45555.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45556.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45557.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45558.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45560.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45561.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45563.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45564.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/45565.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/80429.jpg
+additionalImages: https://images.me
+
+From https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi (fetched 19 Dec 2026):
+n ʿAbd al-Raḥmān ibn ʿUmar ibn Sahl al-Ṣūfī al-Rāzī —أَبُو الحُسَين عَبدُ اَلرَّحمَن بن عُمَر بن سَهل اَلصُّوفِي اَلرَّازِي; ابوالحسن عبدالرحمن صوفی رازی — 7 December 903{{snd}}25 May 986) was a Persian astronomer. His work, {{transliteration|ar|Kitāb ṣuwar al-kawākib}} ("The Book of Fixed Stars"), completed in 964, included both textual descriptions and illustrations. The Persian polymath Al-Biruni noted that al-Ṣūfī's work on the ecliptic was conducted in Shiraz. Al-Ṣūfī lived at the Buyid court in Isfahan. ==Biography== ʿAbd al-Raḥmān al-Ṣūfī was one of the nine famous Muslim astronomers.{{citation require
+
+From https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi (fetched 19 Dec 2026):
+ittarius” by al-Sufi in his book Ṣuwar al-kawākib al-thābita, [[Artuqid Mardin, 1131 CE.]] Al-Ṣūfī published {{transliteration|ar|Kitāb ṣuwar al-kawākib}} ("The Book of Fixed Stars") in 964, and dedicated it to Adud al-Dawla, the ruler of Buwayhid at the time.{{sfn|Hafez|Stephenson|Orchiston|2011}} This book describes 48 constellations and the stars within them.{{citation required|date=April 2023}} Al-Ṣūfī compared Greek constellations and stars as described in Ptolemy’s Almagest with Arabic ones, linking those that were the same.{{sfn|Cavin|2011}}{{page needed|date=April 2023}} He included two illustrations of each constellation, one showing the orientat
+
+From https://en.wikipedia.org/wiki/The_Book_of_Fixed_Stars (fetched 19 Dec 2026):
+ic territories, although the author himself was Persian. It was an attempt to create a synthesis of the comprehensive star catalogue in Ptolemy's Almagest (Books VII and VIII) with indigenous Arabic astronomical traditions on the constellations (notably the Arabic constellation system of the Anwā). The original manuscript no longer survives as an autograph; however, the importance of tradition and the practice of diligence, central to Islamic manuscript culture, have ensured the survival of the Book of Fixed Stars in later copies. == Historical context == thumb|[[Book of Fixed Stars (Kitāb suwar al-kawākib al-ṯābita), by ‛Abd al-Rahman ibn ‛Umar al-Ṣ
+
+Evidence strings:
+Kitab suwar al-kawakib al-thabita
+late 15th century
+completed in 964
+This book describes 48 constellations and the stars within them
+The original manuscript no longer survives as an autograph

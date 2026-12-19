@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Artwork
+| title = {{en|1=Hanging (China), 19th century}}
+| description = {{en|1=<nowiki>Flying phoenix holding curving sprays of tree peony in deep blue cut velvet on a rectangular foundation of tarnished gold. Border of stylized lotus and leaves reserved in gold on deep blue cut velvet ground. Narrow horizontal panel overlaid across top with two vertical pleats. Circular dragon medalliions flanking lobed central medallion with lucky monogram. Faced with blue cotton.</nowiki>}}
+| artist = {{Unknown|1=Artist}}
+| medium = silk, gilded paper, cotton lining
+| dimensions = H x W: 90 x 89 cm (35 7/16 x 35 1/16 in.)
+| date = {{other date|century|19}}
+| source = [https://collection.cooperhewitt.org/objects/18404785 Catalog] [https://images.collection.cooperhewitt.org/326475_79fdfb1b48b311ab_x.jpg Photo]
+| accession number = 1955-67-2
+| institution = {{Institution:Cooper Hewitt, Smithsonian Design Museum}}
+| department = Textiles
+| notes = 
+* Type: Hanging
+* Country: China
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Chinese textiles in the Cooper–Hewitt, Smithsonian Design Museum]]

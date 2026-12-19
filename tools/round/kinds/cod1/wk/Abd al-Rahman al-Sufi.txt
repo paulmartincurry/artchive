@@ -1,0 +1,101 @@
+{{Short description|Persian astronomer (903–986)}}
+{{Redirect|Azophi|the lunar crater|Azophi (crater)}}
+{{Use dmy dates|date=December 2024}}
+{{Infobox person
+| name               = ʿAbd al-Raḥmān al-Ṣūfī
+| image              = Al-Sufi depicted in Albrecht Dürers 'The Northern Celestial Hemisphere' (1515).jpg
+| caption = Al-Ṣūfī, as depicted in [[Albrecht Dürer]]'s [[woodcut]] ''Imagines coeli septentrionales cum duodecim imaginibus zodiaci [The Northern Celestial Hemisphere with the Twelve Signs of the Zodiac]'' (1515)
+| native_name = عبدالرحمن الصوفي
+| native_name_lang = fa
+| birth_date         = {{Birth date|903|12|7|df=y}}
+| birth_place        = [[Rey, Iran|Rey]], [[Jibal]], [[Abbasid Caliphate]]
+| death_date         = {{Death date and age|986|5|25|903|12|7|df=y}}
+| death_place        = 
+| occupation         = [[Astronomer]], [[mathematician]]
+| era                = [[Islamic Golden Age]]
+| notable_works      = ''[[The Book of Fixed Stars|{{transliteration|ar|Kitāb ṣuwar al-kawākib}}]]'' ("''The Book of Fixed Stars''")}}
+
+'''ʿAbd al-Raḥmān al-Ṣūfī''' (full name: Abū’l-Ḥusayn ʿAbd al-Raḥmān ibn ʿUmar ibn Sahl al-Ṣūfī al-Rāzī —{{langx|ar|أَبُو الحُسَين عَبدُ اَلرَّحمَن بن عُمَر بن سَهل اَلصُّوفِي اَلرَّازِي}}; {{langx|fa|ابوالحسن عبدالرحمن صوفی رازی}} — 7 December 903{{snd}}25 May 986) was a Persian [[astronomer]].<ref>[[Al-Qifti]]. ''Ikhbār al-ʿulamāʾ bi-akhbār al-ḥukamāʾ'' ("History of Learned Men"). In: ''ʿAbd al-Raḥmān al-Ṣūfī and his Book of the Fixed Stars: A Journey of Re-discovery'' by Ihsan Hafez, Richard F. Stephenson, Wayne Orchiston (2011). In: Orchiston, Wayne, ''Highlighting the history of astronomy in the Asia-Pacific region: proceedings of the ICOA-6 conference. Astrophysics and Space Science Proceedings''. New York: Springer. {{ISBN|978-1-4419-8161-5}}. "... is the honored, the perfect, the most intelligent and the friend of the King Adud al-Dawla Fanakhasru Shahenshah ibn Buwayh. He is the author of the most honored books in the science of astronomy. He was originally from Nisa and is of a Persian descent."</ref><ref name="Gen">{{cite web |last1=van Gent |first1=Robert Harry |title=Biography of al-Sūfī |url=https://webspace.science.uu.nl/~gent0113/alsufi/alsufi_biography.htm |publisher=[[University of Utrecht]] |access-date=11 January 2014}}</ref>
+
+His work, ''[[The Book of Fixed Stars|{{transliteration|ar|Kitāb ṣuwar al-kawākib}}]]'' ("The Book of Fixed Stars"), completed in 964, included both textual descriptions and illustrations. The Persian [[polymath]] [[Al-Biruni]] noted that al-Ṣūfī's work on the [[ecliptic]] was conducted in [[Shiraz]]. Al-Ṣūfī lived at the [[Buyid dynasty|Buyid]] court in [[Isfahan (city)|Isfahan]].
+
+==Biography==
+ʿAbd al-Raḥmān al-Ṣūfī was one of the nine famous Muslim astronomers.{{citation required|date=April 2023}} He lived at the court of [[Amir al-umara|Emir]] [['Adud al-Dawla]] in [[Isfahan]] and worked on translating and expanding [[Ancient Greek astronomy|ancient Greek astronomical works]], especially the ''[[Almagest]]'' of [[Ptolemy]]. He made corrections to Ptolemy's star list, and his estimations of star [[brightness]] and [[apparent magnitude|magnitude]] deviated from those of Ptolemy; just over half of al-Ṣūfī's magnitudes were identical to Ptolemy's.{{sfn|Schaefer|2013}} A Persian, al-Ṣūfī wrote in [[Arabic]], the [[lingua franca]] of the scientific Muslim world.{{sfn|Selin|1997|p=160}}
+
+Al-Ṣūfī was a major contributor to the translation into Arabic of [[Hellenistic]] astronomy, which had been centered in [[Alexandria]], [[Egypt]]. He was among the first to attempt to relate [[Greek language|Greek]] star names with the traditional [[Arabic language|Arabic]] names and [[constellation]]s, which were largely unrelated and overlapped in complex ways.{{citation required|date=April 2023}}
+
+==Astronomy==
+Al-Ṣūfī made his astronomical observations at a latitude of 32.7° N in Isfahan.{{sfn|Schaefer|2013}} It has been claimed that he identified the [[Large Magellanic Cloud]],{{citation required|date=April 2023}} but this appears to be a misunderstanding of a reference to some stars south of Canopus, which he admits he did not observe.{{sfn|Hafez|Stephenson|Orchiston|2011}} He also made the earliest recorded observation of the [[Andromeda Galaxy]] in 964, describing it as a "small cloud".{{sfn|Ridpath}} This was the first [[galaxy]] other than the [[Milky Way]] to be mentioned in writing.<ref name="Bri">{{cite web |title=Andromeda Galaxy |url=https://www.britannica.com/place/Andromeda-Galaxy |website=Britannica |access-date=13 January 2023}}</ref>
+
+=== Astrolabe ===
+Al-Ṣūfī also wrote about the [[astrolabe]], identifying numerous additional uses for it. According to American Near Eastern scholar Adam L. Bean, al-Ṣūfī's work describes over 1,000 different uses in areas as diverse as [[Islamic astronomy|astronomy]], [[Islamic astrology|astrology and horoscopes]], [[Mariner's astrolabe|navigation]], [[surveying]], [[time]]keeping, determining the [[Qibla]], and performing [[Salat]] prayer.<ref>{{Cite book |last=Bean |first=Adam L. |url= |title=Encyclopedia of Time: Science, Philosophy, Theology, & Culture |date=2009 |publisher=[[Sage Publishing|SAGE]] |isbn=978-1-4129-4164-8 |editor-last=Birx |editor-first=H. James |page=59 |language=en |chapter=Astrolabes |chapter-url=https://books.google.com/books?id=b3ddWSxmi9cC&pg=PA59}}</ref><ref name="Win">{{cite web |last1=Winterburn |first1=Emily |title=Using an Astrolabe |url=https://muslimheritage.com/using-an-astrolabe/ |website=Muslim Heritage |publisher=Foundation for Science, Technology and Civilisation, UK (FSTCUK) |access-date=22 January 2008 |date=2005}}</ref>
+
+===''{{transliteration|ar|Kitāb ṣuwar al-kawākib}}'' ("''The Book of Fixed Stars''")===
+{{Further|The Book of Fixed Stars}}
+[[File:“Sign of Sagittarius” by al-Sufi in his book Ṣuwar al-kawākib al-thābita, calligrapher Wathiq b. ʿAli b. ʿUmar b. al-Husayn al-maʿrūf bi-Shawqi, Artuqid Mardin, 1131, TSMK, A. 3493, fol. 91b. (Topkapı Palace Museum Library).jpg|thumb|“Sign of Sagittarius” by al-Sufi in his book ''Ṣuwar al-kawākib al-thābita'', [[Artuqid]] [[Mardin]], 1131 CE.<ref>{{cite book |last1=Atbaş |first1=Zeynep |title=Artistic Aspects of Sultan Bayezid II's Book Treasury Collection: Extant Volumes Preserved at the Topkapı Palace Museum Library (Treasures of Knowledge: An Inventory of the Ottoman Palace Library (1502/3-1503/4) (2 vols)) |date=1 August 2019 |publisher= Brill |pages=161–211 |doi=10.1163/9789004402508_005}}</ref>]]
+Al-Ṣūfī published ''{{transliteration|ar|Kitāb ṣuwar al-kawākib}}'' ("''[[The Book of Fixed Stars]]''") in 964, and dedicated it to Adud al-Dawla, the ruler of [[Buyid dynasty|Buwayhid]] at the time.{{sfn|Hafez|Stephenson|Orchiston|2011}} This book describes 48 constellations and the stars within them.{{citation required|date=April 2023}}
+
+Al-Ṣūfī compared Greek constellations and stars as described in [[Ptolemy]]’s ''[[Almagest]]'' with Arabic ones,<ref>{{cite book |last1=Atbaş |first1=Zeynep |title=Artistic Aspects of Sultan Bayezid II's Book Treasury Collection: Extant Volumes Preserved at the Topkapı Palace Museum Library (Treasures of Knowledge: An Inventory of the Ottoman Palace Library (1502/3-1503/4) (2 vols)) |date=1 August 2019 |publisher= Brill |page=195 |doi=10.1163/9789004402508_005}}</ref> linking those that were the same.{{sfn|Cavin|2011}}{{page needed|date=April 2023}} He included two illustrations of each constellation, one showing the orientation of the stars from the perspective outside the [[celestial globe]], and the other from the perspective of looking at the sky while standing on the Earth. He separated them into three groups; 21 seen from the north, 15 seen from the south, and the 12 [[zodiac]] constellations. He included a complete set of [[Celestial cartography|star charts]], that included the names and numbers of the individual stars in each of the 48 constellations, and each star's [[Astronomical coordinate systems|longitudinal and latitudinal coordinates]], [[Magnitude (astronomy)|magnitude]], and location north or south of the [[ecliptic]].{{sfn|Hafez|Stephenson|Orchiston|2011}} 
+
+[[Scribe|Scribal]] errors within the 35 surviving copies of ''The Book of Fixed Stars'' have caused the value of the magnitude for a particular star to vary from manuscript to manuscript.{{sfn|Orchiston|Green|Strom|2014}}{{page needed|date=April 2023}}{{sfn|Knobel|1885}} Al-Ṣūfī organized the stars in each of his drawings into two groups: those that form the image depicted, and others that are in close proximity to the image. He identified and described stars not included by Ptolemy, but he did not include them in his own star charts. Stating that his charts were modelled after Ptolemy, he left the stars excluded in Ptolemy's catalogue out of his charts as well.{{sfn|Hafez|Stephenson|Orchiston|2011}}
+
+To allow for the longitudinal placement of the stars within constellations having changed over the eight centuries since the ''Almagest'' was written, Al-Ṣūfī added 12° 42' to all the longitudes values provided by Ptolemy.{{sfn|Upton|1933}} Al-Ṣūfī differed from Ptolemy by having a three level scale to measure the magnitude of stars instead of a two level scale. This extra level increased the precision of his measurements. His methodology for determining these magnitude measurements cannot be found in any of his extant texts.{{sfn|Schaefer|2013}}
+
+Despite the importance of ''The Book of Fixed Stars'' in the [[history of astronomy]], it took more than 1000 years until the first partial English translation of the book was published in 2010.<ref>{{Cite thesis|last=Hafez|first=Ihsan|date=October 2010|title=ʿAbd al-Raḥmān al-Ṣūfī and his book of the fixed stars: a journey of re-discovery|url=https://researchonline.jcu.edu.au/28854/|journal=James Cook University|pages=2–4|type=phd}}</ref>{{better source|date=April 2023}}
+
+==Legacy==
+[[File:Book Al Sufi.jpg|thumbnail|[[Sagittarius (constellation)|Sagittarius]] from ''The Depiction of Celestial Constellations'']]
+Al-Ṣūfī's astronomical work was subsequently used by many other astronomers, including [[Ulugh Beg]] who was both a prince and astronomer.{{sfn|Hafez|Stephenson|Orchiston|2011}}
+
+The [[Azophi (crater)|lunar crater Azophi]]<ref name=GPN>{{gpn|524|Azophi}}</ref> and the minor planet [[12621 Alsufi]] are named after Al-Ṣūfī.{{citation required|date=April 2023}}
+
+The Astronomy Society of Iran – Amateur Committee has held international [[Sufi Observing Competition]]s in memory of the astronomer. The first competition was held in 2006 in the north of [[Semnan (city)|Semnan]] Province,<ref>{{cite web |title=A night full of memories; the first Sufi competition |url=http://www.asiac.ir/en/news/?NewsID=-333647997 |publisher=Nojum Magazine |access-date=7 January 2009 |archive-url=https://web.archive.org/web/20091020013951/http://www.asiac.ir/en/news/?NewsID=-333647997 |archive-date=20 October 2009 |url-status=dead}}</ref> and the second was held in the summer of 2008 in [[Ladiz District|Ladiz]] near the [[Zahedan]]. More than 100 attendees from Iran and Iraq participated in these events.<ref>[http://www.jamejamonline.ir/newstext.aspx?newsnum=100948106338 رقابت صوفي، درآمدي بر سال جهاني نجوم] [Sufi competition, an income for the International Year of Astronomy]</ref>
+
+[[Google Doodle]] commemorated Al-Ṣūfī's 1113th birthday on 7 December 2016.<ref>{{cite web|url=https://doodles.google/doodle/abd-al-rahman-al-sufis-azophi-1113th-birthday/|title=Abd al-Rahman Al-Sufi's (Azophi) 1113th Birthday|date=7 December 2016}}</ref>
+
+==See also==
+* [[List of pre-modern Iranian scientists and scholars]]
+* [[List of scientists in medieval Islamic world]]
+
+==Notes== 
+{{reflist|group=note}}
+
+== References==
+{{Reflist}}
+
+== Bibliography ==
+* [[Al-Qifti]]. ''Ikhbār al-ʿulamāʾ bi-akhbār al-ḥukamāʾ'' (''History of Learned Men''). In: ''ʿAbd al-Raḥmān al-Şūfī and his Book of the Fixed Stars: A Journey of Re-discovery'' by Ihsan Hafez, Richard F. Stephenson, Wayne Orchiston (2011). In: Orchiston, Wayne, ''Highlighting the history of astronomy in the Asia-Pacific region: proceedings of the ICOA-6 conference. Astrophysics and Space Science Proceedings''. New York: Springer. {{ISBN|978-1-4419-8161-5}}. "... is the honored, the perfect, the most intelligent and the friend of the King Adud al-Dawla Fanakhasru Shahenshah Ibn Buwaih. He is the author of the most honored books in the science of astronomy. He was originally from Nisa and is of a Persian descent."
+* {{cite book |last1=Cavin |first1=Jerry D. |title=The Amateur Astronomer's Guide to the Deep-Sky Catalogs |date=2011 |publisher=[[Springer Nature]] |isbn=978-1-4614-0656-3 |url=https://books.google.com/books?id=obLAoHOVodAC}}
+* {{cite book |last1=Hafez |first1=Ihsan |last2=Stephenson |first2=Richard |last3=Orchiston |first3=Wayne |editor1-last=Orchiston |editor1-first=Wayne |editor2-last=Nakamura |editor2-first=Tsuko |editor3-last=Strom |editor3-first=Richard G. |title=Highlighting the History of Astronomy in the Asia-Pacific Region |date=2011 |publisher=[[Springer Nature]] |isbn=978-14419-8-161-5 |pages=121{{ndash}}138 |url=https://www.researchgate.net/publication/319183952 |chapter=Abd al-Rahman al-Sufi and his Book of the Fixed Stars}}
+*{{cite book |last1=Kepple |first1=George Robert |last2=Sanner |first2=Glen W. |title=The Night Sky Observer's Guide |date=1998 |publisher=Willmann-Bell |isbn=0-943396-58-1 |edition=|volume=1}}
+* {{cite journal |last1=Knobel |first1=E. B. |title=On Al Sufi's star magnitudes |journal=Monthly Notices of the Royal Astronomical Society |date=1885 |volume=45 |issue=8 |pages=417{{ndash}}425 |publisher=[[Royal Astronomical Society]]|doi=10.1093/mnras/45.8.417 |bibcode=1885MNRAS..45..417K |doi-access=free }}
+* {{cite encyclopedia | last=Kunitzsch| first=P. |author-link=| title=ʿAbd-al-Raḥmān b. ʿOmar Ṣūfī | url=https://www.iranicaonline.org/articles/abd-al-rahman-b-omar-sufi | encyclopedia=[[Encyclopædia Iranica]] | year=1988 }}
+* {{cite book |editor1-last=Orchiston |editor1-first=Wayne |editor2-last=Green |editor2-first=David A. |editor3-last=Strom |editor3-first=Richard |title=New Insights From Recent Studies in Historical Astronomy: Following in the Footsteps of F. Richard Stephenson: A Meeting to Honor F. Richard Stephenson on His 70th Birthday |date=2014 |publisher=[[Springer Nature]] |isbn=978-3-319-07614-0 |url=https://books.google.com/books?id=YfyWBQAAQBAJ&q=Abd+al-Rahman+al-Sufi&pg=PA143}}
+* {{cite web |last1=Ridpath |first1=Ian |title=Star Tales: al-Şūfī's nebulae| url=http://www.ianridpath.com/startales/alsufi.html#nebulae}}
+* {{cite book |editor1-last=Russell |editor1-first=G.A. |title=The 'Arabik' Interest of the Natural Philosophers in Seventeenth Century England |date=1994 |publisher=E.J. Brill |location=Leiden; New York; Cologne |isbn=9004098887 |url=https://archive.org/details/StudiesInIntellectualHistory/Bsih047Russell-ThearabickInterestOfTheNaturalPhilosophersInSeventeenth-centuryEngland/page/n1/mode/2up?view=theater |language=|series=Brill's Studies in Intellectual History}}
+* {{cite journal |last=Schaefer |first=Bradley E. |date=2013 |title=The Thousand Star Magnitudes in the Catalogues of Ptolemy, Al Sufi, and Tycho are All Corrected for Atmospheric Extinction |journal=Journal for the History of Astronomy |volume=44 |issue=1 |pages=47{{ndash}}A91 |doi=10.1177/002182861304400103 |issn=0021-8286 |bibcode=2013JHA....44...47S |arxiv=1303.1833 |s2cid=119202231}}
+* {{cite book |last1=Selin |first1=Helaine |author-link=Helaine Selin |title=Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures |date=1997 |publisher=[[Springer Nature]] |location=Berlin; New York |isbn=978-1-4020-4960-6 |url=https://archive.org/details/encyclopaediaofh0000unse/page/n5/mode/2up |url-access=registration }}
+* {{cite journal |last1=Upton |first1=Joseph M. |title=A Manuscript of "The Book of the Fixed Stars" by ʿAbd Ar-Raḥmān Aṣ-Ṣūfī |journal=Metropolitan Museum Studies |date=1933 |volume=4 |issue=2 |pages=179{{ndash}}197 |doi=10.2307/1522800 |trans-title=|jstor=1522800}}
+
+== External links ==
+* [http://www.atlascoelestis.com/alsufi%20pagina.htm  Abd ar-Rahman as-Sufi (903-986): Liber locis stellarum fixarum, 964] - illustrations from copies of ''The Book of Fixed Stars'', and information and links relating to the work (self-published, in Italian)
+* [http://www.atlascoelestis.com/Sufi%201730%20Pagina.htm   Liber locis stellarum fixarum, 964, manoscritto del 1417 riprodotto il 1730  da www.atlascoelestis.com]
+* [http://www.atlascoelestis.com/ulug%201436%20Pagina.htm Ulug Beg in www.atlascoelestis.com]
+* [http://www.ianridpath.com/startales/alsufi.html Al-Sufi's constellations]
+* [https://webspace.science.uu.nl/~gent0113/alsufi/alsufi.htm Al-Sūfī’s Book of the Constellations of the Fixed Stars and its Influence on Islamic and Western Celestial Cartography] – with comprehensive bibliography and list of known manuscripts.
+* Objects related to [https://urus.uw.edu.pl/person/2918 Abd al-Rahman al-Sufi] in the [https://urus.uw.edu.pl/ Urus : Techniques and Reception of Graphic Art in Central and Eastern Europe (15th–18th centuries)] database
+
+{{Islamic astronomy}}
+{{Authority control}}
+
+{{DEFAULTSORT:Sufi, Abd Al-Rahman al-}}
+[[Category:10th-century Iranian astronomers]]
+[[Category:Astronomers of the medieval Islamic world]]
+[[Category:903 births]]
+[[Category:986 deaths]]
+[[Category:Scholars under the Buyid dynasty]]
+[[Category:Greek–Arabic translators]]
+[[Category:People from Ray, Iran]]
+[[Category:Astronomical instrument makers]]
+[[Category:Discoverers of astronomical objects]]
+[[Category:People associated with astronomical catalogues]]

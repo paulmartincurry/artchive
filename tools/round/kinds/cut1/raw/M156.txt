@@ -1,0 +1,27 @@
+objectID: 452904
+isHighlight: False
+accessionNumber: 1978.546.43
+accessionYear: 1978
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/is/original/sf1978-546-43.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/is/web-large/sf1978-546-43.jpg
+department: Islamic Art
+objectName: Paper cut-out
+title: Paper Cut-Out
+objectDate: 10th century
+objectBeginDate: 900
+objectEndDate: 999
+medium: Paper; cut-out and pasted
+dimensions: H. 1 1/2 in. (3.8 cm)
+W. 8 in. (20.3 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 3.8
+measurements.elementMeasurements.Width: 20.3
+creditLine: Gift of Nelly, Violet and Elie Abemayor, in memory of Michel Abemayor, 1978
+geographyType: Made in
+country: Egypt
+classification: Codices
+metadataDate: 2025-01-30T04:54:21.21Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/452904
+isTimelineWork: False

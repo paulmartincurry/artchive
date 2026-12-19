@@ -1,0 +1,40 @@
+Record (https://www.metmuseum.org/art/collection/search/448282), fetched 19 Dec 2026:
+objectID: 448282
+isHighlight: True
+accessionNumber: 29.160.24
+accessionYear: 1929
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/is/original/DP238056.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/is/web-large/DP238056.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf29-160-24a.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/76178.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/76179.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf29-160-24b.jpg
+department: Islamic Art
+objectName: Folio from a non-illustrated manuscript
+title: Folio from a Qur'an Manuscript
+objectDate: ca. 1180
+objectBeginDate: 1155
+objectEndDate: 1205
+medium: Ink, opaque watercolor, and gold on paper
+dimensions: H. 11 3/4 in. (29.8 cm)
+W.  8 3/4 in. (22.2 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 29.84506
+measurements.elementMeasurements.Width: 22.225044
+creditLine: H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929
+geographyType: Attributed to
+country: Eastern Iran or present-day Afghanistan
+classification: Codices
+metadataDate: 2026-12-15T04:56:40.32Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/448282
+tags.term: Qur'an
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300265128
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q428
+objectWikidata_URL: https://www.wikidata.org/wiki/Q29385071
+isTimelineWork: False
+
+Evidence strings:
+ca. 1180
+Eastern Iran or present-day Afghanistan

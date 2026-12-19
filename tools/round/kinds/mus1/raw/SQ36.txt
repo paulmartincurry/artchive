@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 246 of the ''[[:w:Squarcialupi Codex|Squarcialupi Codex]]'', with historiated initial believed to portray [[:w:Francesco Landini|Francesco Landini]]}}
+|date={{other date|<|1415}}
+|source=Squarcialupi Codex
+|author={{unknown|author}}
+|permission=
+|other versions={{Extracted from|1=Squarcialupi Codex page 246.jpg}}
+}}
+
+=={{int:license-header}}==
+
+{{PD-art-100-expired}}
+
+[[Category:Francesco Landini]]
+[[Category:Codex Squarcialupi]]
+[[Category:Portative organs]]

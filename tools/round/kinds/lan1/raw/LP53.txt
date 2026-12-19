@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Interpretation of Robertson's Fantasmagorie}}
+|date=1867
+|source=F. Marion "L'Optique" 1867
+|author=Alphonse de Neuville  or A. Jahandier
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Phantasmagoria]]
+[[Category:1867 illustrations]]

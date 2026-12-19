@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Anafil_players,_Cantigas_de_Santa_Maria,_Bl-2_286R.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Anafil players, Cantigas de Santa Maria, Bl-2 286R}}
+|date=circa 1280 A.D.
+|source=ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+Page 286R of the Codex of the musicians
+https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=582
+|author=The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art}}{{PD-1996}}
+
+[[Category:Buisine]]
+[[Category:Codex of the musicians]]
+
+From https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria (fetched 19 Dec 2026):
+ollections of monophonic (solo) songs from the Middle Ages and is characterized by the mention of the Virgin Mary in every song, while every tenth song is a hymn. The Cantigas have survived in four manuscript codices: two at El Escorial, one at Madrid's National Library, and one in Florence, Italy. The E codex from El Escorial is illuminated with colored miniatures showing pairs of musicians playing a wide variety of instruments. The Códice Rico (T) from El Escorial and the one in the Biblioteca Nazionale Centrale of Florence (F) are richly illuminated with narrative vignettes. ==Description== thumb|200px|left|An illustration from the E Codex, Codex of the musicians, Cantigas de Santa Maria. {{Listen|filename=Santa Maria.o
+
+Evidence strings:
+Cantigas de Santa Maria
+The E codex from El Escorial is illuminated with colored miniatures showing pairs of musicians playing a wide variety of instruments
+Anafil players
+Bl-2 286R

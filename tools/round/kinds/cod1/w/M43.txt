@@ -1,0 +1,56 @@
+Record (https://www.metmuseum.org/art/collection/search/466070), fetched 19 Dec 2026:
+objectID: 466070
+isHighlight: True
+accessionNumber: 1981.322
+accessionYear: 1981
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/md/original/sf1981-322s1.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/md/web-large/sf1981-322s1.jpg
+department: Medieval Art
+objectName: Missal; Manuscript leaf
+title: Manuscript Leaf with the Crucifixion, from a Missal
+culture: French
+objectDate: ca. 1270–80
+objectBeginDate: 1270
+objectEndDate: 1280
+medium: Tempera and gold on parchment
+dimensions: Overall (folio): 8 3/4 x 5 7/8in. (22.2 x 14.9cm)
+Mat: 19 1/4 x 14 3/16 in. (48.9 x 36.1 cm)
+measurements.elementName: Overall
+measurements.elementDescription: folio
+measurements.elementMeasurements.Height: 22.2
+measurements.elementMeasurements.Width: 14.9
+measurements.elementName: Other
+measurements.elementDescription: Mat
+measurements.elementMeasurements.Height: 48.9
+measurements.elementMeasurements.Width: 36.1
+creditLine: Purchase, Bequest of Thomas W. Lamont, by exchange, 1981
+geographyType: Made in
+state: Paris
+country: France
+classification: Manuscripts and Illuminations
+metadataDate: 2026-10-06T04:59:37.62Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/466070
+tags.term: Angels
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300379004
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q235113
+tags.term: Christ
+tags.AAT_URL: http://vocab.getty.edu/page/ia/901000087
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q642420
+tags.term: Saint John the Evangelist
+tags.AAT_URL: http://vocab.getty.edu/page/ia/901001171
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q328804
+tags.term: Virgin Mary
+tags.AAT_URL: http://vocab.getty.edu/page/ia/901000032
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q345
+tags.term: Crucifixion
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300404300
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q3235597
+objectWikidata_URL: https://www.wikidata.org/wiki/Q29385399
+isTimelineWork: True
+
+Evidence strings:
+Manuscript Leaf with the Crucifixion, from a Missal
+Missal; Manuscript leaf
+culture: French

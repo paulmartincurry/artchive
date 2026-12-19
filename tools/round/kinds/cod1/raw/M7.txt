@@ -1,0 +1,33 @@
+objectID: 453369
+isHighlight: True
+accessionNumber: 1996.238.2
+accessionYear: 1996
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/is/original/sf1996-238-2r.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/is/web-large/sf1996-238-2r.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/1996.238.2.jpg
+department: Islamic Art
+objectName: Folio from a non-illustrated manuscript
+title: Folio from a Qur'an Manuscript
+objectDate: dated 531 AH/1137 CE
+objectBeginDate: 1136
+objectEndDate: 1138
+medium: Ink, gold, and watercolor on paper
+dimensions: H. 8 9/16 in. (21.8 cm)
+W. 4 11/16 in. (11.9 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 21.8
+measurements.elementMeasurements.Width: 11.9
+creditLine: Purchase, Friends of Islamic Art Gifts, 1996
+geographyType: Attributed to
+country: Iran or Iraq
+classification: Codices
+metadataDate: 2026-01-21T04:52:24.343Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/453369
+tags.term: Qur'an
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300265128
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q428
+objectWikidata_URL: https://www.wikidata.org/wiki/Q29385241
+isTimelineWork: False
+GalleryNumber: 453

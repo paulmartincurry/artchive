@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Cantigas_de_Santa_Maria,_Musician's_Codex,_page_Bl-2_062V.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Psalteries in the Cantigas de Santa Maria, Musician's Codex, page Bl-2 062V}}
+|date=1280 A.D.
+|source=Cantigas de Santa Maria, Musician's Codex
+ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+original manuscript: [https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=135 Page 062V of the Codex of the musicians]
+|author=Original from The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Psalteries in paintings]]
+[[Category:Box zithers]]
+[[Category:Codex of the musicians]]
+
+From https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria (fetched 19 Dec 2026):
+, Codex of the musicians, Cantigas de Santa Maria. {{Listen|filename=Santa Maria.ogg|title="Santa Maria, strela do dia"|description=Cantiga 100, "Santa Maria, strela do dia"|format=Ogg}} The Cantigas are written in the early Medieval Galician variety of Galician-Portuguese, using Galician spelling; this was because of Galician-Portuguese being fashionable as a lyrical language in Castile at the time, as well as Alfonso X having passed part of his early years in Galicia and so probably being a fluent speaker since his childhood. The Cantigas are a collection of 420 poems, 356 of which are in a narrative format relating to Marian miracles; the rest of them, except an intro
+
+Evidence strings:
+Cantigas de Santa Maria
+Psalteries
+page Bl-2 062V
+this was because of Galician-Portuguese being fashionable as a lyrical language

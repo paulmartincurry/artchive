@@ -1,0 +1,76 @@
+Record (https://www.metmuseum.org/art/collection/search/365307), fetched 19 Dec 2026:
+objectID: 365307
+isHighlight: False
+accessionNumber: 38.145.392
+accessionYear: 1938
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP141861.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP141861.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/MM9166.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP-14419-001.jpg
+constituents.constituentID: 161861
+constituents.role: Artist
+constituents.name: Auguste Edouart
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+department: Drawings and Prints
+objectName: Cut paper
+title: The Magic Lantern
+artistRole: Artist
+artistDisplayName: Auguste Edouart
+artistDisplayBio: French, 1789–1861
+artistAlphaSort: Edouart, Auguste
+artistNationality: French
+artistBeginDate: 1789
+artistEndDate: 1861
+artistWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+objectDate: ca. 1835
+objectBeginDate: 1830
+objectEndDate: 1840
+medium: Cut paper and wash
+dimensions: image: 9 1/2 x 13 3/8 in. (24.2 x 33.9 cm)
+sheet: 10 1/4 x 13 1/2 in. (26 x 34.3 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 26.0351
+measurements.elementMeasurements.Width: 34.2901
+measurements.elementName: Image
+measurements.elementMeasurements.Height: 24.2
+measurements.elementMeasurements.Width: 33.9
+creditLine: Bequest of Mary Martin, 1938
+classification: Cut Paper
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/365307
+tags.term: Boys
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300247598
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q3010
+tags.term: Girls
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300247581
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q3031
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Dogs
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300265714
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q144
+tags.term: Horses
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300250148
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q726
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Auguste_Edouart (fetched 19 Dec 2026):
+861) was a French-born portrait artist who worked in England, Scotland and the United States in the 19th century. He specialised in silhouette portraits. ==Biography== Born in Dunkerque, he left France in 1814, and established himself in London, where he began his career making portraits from hair. In 1825, he began work as a silhouette portraitist, taking full-length likenesses in profile by cutting out black paper with scissors. Edouart spent fifteen years touring England and in 1829 arrived in Edinburgh. He remained there for three years, during which time he produced some 5,000 likenesses. Edouart travelled in the United States in about 1839–49, visiting New York, Boston and other locales. He later returned to France, w
+
+From https://en.wikipedia.org/wiki/Silhouette (fetched 19 Dec 2026):
+the outline, the word has also been used in fields such as fashion, fitness, and concept art to describe the shape of a person's body or the shape created by wearing clothing of a particular style or period. ==Etymology and origins== thumb|upright|[[Goethe facing a grave monument, cut paper, 1780]] The word silhouette is derived from the name of Étienne de Silhouette, a French finance minister who, in 1759, was forced by France's credit crisis during the Seven Years' War to impose severe economic demands upon the French people, particularly the wealthy. Because of de Silhouette's austere economies, his name became synonymous with anything done or made cheaply and so with these outline po
+
+From https://en.wikipedia.org/wiki/Silhouette (fetched 19 Dec 2026):
+rd silhouette is derived from the name of Étienne de Silhouette, a French finance minister who, in 1759, was forced by France's credit crisis during the Seven Years' War to impose severe economic demands upon the French people, particularly the wealthy. Because of de Silhouette's austere economies, his name became synonymous with anything done or made cheaply and so with these outline portraits. Prior to the advent of photography, silhouette profiles cut from black card were the cheapest way of recording a person's appearance. The term silhouette, although existing from the 18th century, was not applied to the art of portrait-making until the 19th century. In the 18th and early 19th centu
+
+Evidence strings:
+The Magic Lantern
+Cut paper and wash
+In 1825, he began work as a silhouette portraitist, taking full-length likenesses in profile by cutting out black paper with scissors
+The word silhouette is derived from the name of Étienne de Silhouette, a French finance minister
+his name became synonymous with anything done or made cheaply and so with these outline portraits

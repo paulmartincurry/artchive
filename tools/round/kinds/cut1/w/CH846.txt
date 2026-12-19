@@ -1,0 +1,46 @@
+Record (https://commons.wikimedia.org/wiki/File:Johann-Jakob_Hauswirth_-_sik_work-12481674.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator|wikidata=Q57701161}}
+ |author             =
+ |title              = Bauernleben mit Alpaufzug
+ |object type        =
+ |description        = Bunter Scherenschnitt und Collage; 26 x 37 cm (Lichtmass)
+ |depicted people    =
+ |depicted place     =
+ |date               = created before 1872
+ |medium             =
+ |dimensions         =
+ |institution        =
+ |department         =
+ |accession number   =
+ |place of creation  =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |source             = https://recherche.sik-isea.ch/en/sik:work-12481674/in/sikart/actor
+ |permission         =
+ |other_versions     =
+ |wikidata           =
+}} 
+
+=={{int:license-header}}==
+{{PD-old-auto|deathyear=1871}}
+{{PD-old-auto-expired|deathyear=1871}}
+
+[[Category:Johann-Jakob Hauswirth]]
+
+From https://en.wikipedia.org/wiki/de_Johann_Jakob_Hauswirth (fetched 19 Dec 2026):
+ischer Volkskunst und ist für seine Werke über die Schweiz hinaus bekannt und geschätzt. Auf den Scherenschnitten sind das alpine Alltagsleben, Alpfahrten, Blumenarrangements und Dorffeste dargestellt. Er verwendete dabei die gleichen Motive wie volkstümliche Maler, Stickerinnen oder Kerbschneider. Die Alpauffahrt ist ein immer wiederkehrendes Motiv, welches er meistens als symmetrischen Faltschnitt darstellt. Hauswirth benützte ausser dem schwarzen Glanzpapier auch farbige Papiere aller Art. Seine Werke verkaufte, verschenkte und tauschte er im Pays d’Enhaut an Dorfbewohner und Arbeitgeber. Die Entdeckung von Hauswirths Werk verdankt man Théodore Delachaux. Dieser verbrachte am Anfang des 20. Jahrhunde
+
+From https://en.wikipedia.org/wiki/de_Johann_Jakob_Hauswirth (fetched 19 Dec 2026):
+lt. Er verwendete dabei die gleichen Motive wie volkstümliche Maler, Stickerinnen oder Kerbschneider. Die Alpauffahrt ist ein immer wiederkehrendes Motiv, welches er meistens als symmetrischen Faltschnitt darstellt. Hauswirth benützte ausser dem schwarzen Glanzpapier auch farbige Papiere aller Art. Seine Werke verkaufte, verschenkte und tauschte er im Pays d’Enhaut an Dorfbewohner und Arbeitgeber. Die Entdeckung von Hauswirths Werk verdankt man Théodore Delachaux. Dieser verbrachte am Anfang des 20. Jahrhunderts einige Zeit im Pays d’Enhaut. Dort war auch sein Bruder Constant Delachaux (1875–1952) als Arzt tätig und Mitbegründer eines 1907 erbauten Kurhotels in Château-d’Oex. Die Brüder kau
+
+Evidence strings:
+Bauernleben mit Alpaufzug
+Die Alpauffahrt ist ein immer wiederkehrendes Motiv, welches er meistens als symmetrischen Faltschnitt darstellt
+Seine Werke verkaufte, verschenkte und tauschte er im Pays d’Enhaut an Dorfbewohner und Arbeitgeber

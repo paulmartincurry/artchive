@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Cantigas_de_Santa_Maria,_Musician's_Codex,_page_Bl-2_133R.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=2-string lutes, illustrated in the Cantigas de Sanata Maria, Musician's Codex, page Bl-2 133R}}
+|date=1280 A.D.
+|source=Cantigas de Santa Maria, Musician's Codex
+ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+original manuscript: [https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=276 :Page 133R of the Codex of the musicians]
+|author=Original from The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Codex of the musicians]]
+[[Category:Musicians in art]]
+[[Category:Lutes in art]]
+
+From https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria (fetched 19 Dec 2026):
+ɐ maˈɾi.ɐ|lang}}, {{IPA|pt|kɐ̃ˈtiɣɐʒ ðɨ ˈsɐ̃tɐ mɐˈɾi.ɐ|lang}}; "Canticles of Holy Mary") are 420 poems with musical notation, written in the medieval Galician-Portuguese language during the reign of Alfonso X of Castile El Sabio (1221–1284). Traditionally, they are all attributed to Alfonso, though scholars have since established that the musicians and poets of his court were responsible for most of them, with Alfonso being credited with a few as well.{{sfn|Fassler|2014|pp=163–164}} It is one of the largest collections of monophonic (solo) songs from the Middle Ages and is characterized by the mention of the Virgin Mary in every song, while every tenth song is a hymn. The Cantigas have survived in 
+
+Evidence strings:
+Cantigas de Santa Maria
+2-string lutes
+scholars have since established that the musicians and poets of his court were responsible for most of them

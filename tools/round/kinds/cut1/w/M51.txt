@@ -1,0 +1,64 @@
+Record (https://www.metmuseum.org/art/collection/search/825353), fetched 19 Dec 2026:
+objectID: 825353
+isHighlight: False
+accessionNumber: 50.602.208
+accessionYear: 1950
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP886282.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP886282.jpg
+constituents.constituentID: 164576
+constituents.role: Artist
+constituents.name: After Henry Inman
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500021656
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q3132855
+constituents.constituentID: 88488
+constituents.role: Lithographer
+constituents.name: Cephas Grier Childs
+constituents.constituentULAN_URL: (not assigned)
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q53499233
+constituents.constituentID: 162691
+constituents.role: Subject
+constituents.name: George Washington
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500126198
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q23
+department: Drawings and Prints
+objectName: Print
+title: Mount Vernon with hidden silhouette of George Washington
+artistRole: Artist
+artistPrefix: After
+artistDisplayName: Henry Inman
+artistDisplayBio: American, Utica, New York 1801–1846 New York
+artistAlphaSort: Inman, Henry
+artistNationality: American
+artistBeginDate: 1801
+artistEndDate: 1846
+artistWikidata_URL: https://www.wikidata.org/wiki/Q3132855
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500021656
+objectDate: 1832
+objectBeginDate: 1832
+objectEndDate: 1832
+medium: Lithograph
+dimensions: Sheet: 9 15/16 in. × 7 in. (25.2 × 17.8 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 25.2
+measurements.elementMeasurements.Width: 17.8
+creditLine: The Glenn Tilley Morse Collection, Bequest of Glenn Tilley Morse, 1950
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/825353
+tags.term: George Washington
+tags.AAT_URL: http://vocab.getty.edu/page/ulan/500126198
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q23
+tags.term: Trees
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300132410
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q10884
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/George_Washington (fetched 19 Dec 2026):
+, 1799 | predecessor5 = Richard Terrick | successor5 = John Tyler | office6 = President of the Constitutional Convention | term_start6 = May 25, 1787 | term_end6 = September 17, 1787 | predecessor6 = Office established | successor6 = Office abolished {{Collapsed infobox section end}} | birth_date = February 22, 1732{{efn|name=fn1}} | birth_place = Popes Creek, Virginia, British America | death_date = {{death date and age|1799|12|14|1732|2|22}} | death_place = Mount Vernon, Virginia, U.S. | resting_place = Mount Vernon | party = Independent | spouse = {{marriage|Martha Dandridge|January 6, 1759}} | relatives = 
+
+Evidence strings:
+Mount Vernon with hidden silhouette of George Washington
+1832
+February 22, 1732

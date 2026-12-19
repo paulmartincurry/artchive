@@ -1,0 +1,62 @@
+Record (https://www.metmuseum.org/art/collection/search/786115), fetched 19 Dec 2026:
+objectID: 786115
+isHighlight: False
+accessionNumber: 60.603.13
+accessionYear: 1960
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP889918.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP889918.jpg
+constituents.constituentID: 161861
+constituents.role: Artist
+constituents.name: Auguste Edouart
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+department: Drawings and Prints
+objectName: Cut paper; print
+title: Kate and Harry Lucas, playing with a dog and a bird
+artistRole: Artist
+artistDisplayName: Auguste Edouart
+artistDisplayBio: French, 1789–1861
+artistAlphaSort: Edouart, Auguste
+artistNationality: French
+artistBeginDate: 1789
+artistEndDate: 1861
+artistWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+objectDate: 1826–49
+objectBeginDate: 1826
+objectEndDate: 1849
+medium: Cut paper silhouette
+dimensions: Image: 6 7/16 in. × 7 in. (16.3 × 17.8 cm)
+Sheet: 9 3/16 × 11 5/8 in. (23.3 × 29.5 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 23.3
+measurements.elementMeasurements.Width: 29.5
+measurements.elementName: Image
+measurements.elementMeasurements.Height: 16.3
+measurements.elementMeasurements.Width: 17.8
+creditLine: Mary Martin Fund, 1960
+classification: Cut Paper
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/786115
+tags.term: Birds
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300266506
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q5113
+tags.term: Boys
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300247598
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q3010
+tags.term: Girls
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300247581
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q3031
+tags.term: Dogs
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300265714
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q144
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Silhouette (fetched 19 Dec 2026):
+e, from black card became popular in the mid-18th century, though the term silhouette was seldom used until the early decades of the 19th century, and the tradition has continued under this name into the 21st century. They represented a cheap but effective alternative to the portrait miniature, and skilled specialist artists could cut a high-quality bust portrait, by far the most common style, in a matter of minutes, working purely by eye. Other artists, especially from about 1790, drew an outline on paper, then painted it in, which could be equally quick. From its original graphic meaning, the term silhouette has been extended to describe the sight or representation of a person, object or scene that is backlit and appears dark agai
+
+Evidence strings:
+Kate and Harry Lucas, playing with a dog and a bird
+skilled specialist artists could cut a high-quality bust portrait, by far the most common style, in a matter of minutes, working purely by eye

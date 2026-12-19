@@ -1,0 +1,65 @@
+{{Short description|Persian poet (1454–1521)}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox poet
+| name          = Hatefi
+| image         = Hatifi.jpg
+| caption       = Portrait of Hatefi by [[Kamal ud-Din Behzad]]
+| birth_date    = 1454
+| birth_place   = [[Khar Gerd|Khargerd]], [[Greater Khorasan|Khorasan]], [[Timurid Empire]]
+| death_date    = {{death year and age|1521|1454}}
+| death_place   = Khargerd, Khorasan, [[Safavid Iran]]
+| occupation    = Poet
+| notable_works = ''[[Timurnama]]''<br>''Khamsa'' of Hatefi
+| relatives     = [[Jami]] (uncle)
+}}
+
+'''Abd-Allah Hatefi''', commonly known as '''Hatefi''' (also spelled '''Hatifi'''; {{langx|fa|هاتفی}}; 1454 – 1521) was a Persian poet and nephew of the distinguished poet [[Jami]] (died 1492).{{sfn|Bernardini|2003|pp=55–57}}
+
+==Life==
+Hatefi was born in 1454 in [[Khar Gerd]], a village that formed a district of the town [[Torbat-e Jam]], which was in turn a dependency of the [[Greater Khorasan|Khwarezmian]] city of [[Herat]]. Hatefi's mother was a sister of the distinguished poet [[Jami]] (died 1492). Unlike his [[Sunni Islam|Sunni]] uncle, Hatefi was a [[Twelver Shi'ism|Twelver Shi'a]].{{sfn|Bernardini|2003|pp=55–57}}{{sfn|Huart|Massé|1971|p=274}} Jami spent most of his whole life in his hometown, where he served as the custodian of the mausoleum of the Timurid-era poet [[Qasim-i Anvar]]. Hatefi became part of the literary elite after prevailing in a test set up by Jami. In the late 15th century, Hatefi travelled alongside fellow poet Amir Homayun Esfaraini to [[Azerbaijan (Iran)|Iranian Azerbaijan]] and [[Lower Mesopotamia]].{{sfn|Bernardini|2003|pp=55–57}} Between 1485 and 1490, Hatefi stayed at the court of the [[Aq Qoyunlu]] ruler [[Yaqub (Aq Qoyunlu)|Ya'qub Beg]] ({{reign|1478|1490}}) in [[Tabriz]] in northwestern Iran.{{sfn|Lingwood|2013|p=112}} 
+
+Because he was a Shi'a, Hatefi was respected by the [[Safavid Iran|Safavid emperor]] [[Ismail I]] ({{reign|1501|1524}}), who had conquered Khorasan in 1510. Hatefi later acted as a mediator for the Sunni population of Jam, who were seen negatively by the emperor.{{sfn|Bernardini|2003|pp=55–57}} Ismail, who sought to associate himself with Persian literature, requested Hatefi to write a historical epic similar to that of his previous ''[[Timurnama]]'' (also known as the ''Zafurnama''), a biography of the [[Turco-Mongol]] ruler [[Timur]] ({{reign|1370|1405}}).{{sfn|Newman|2008|p=19}}
+
+Hatefi died in 1521 in Khar Gerd and was buried in his former garden.{{sfn|Bernardini|2003|pp=55–57}}
+
+==Works==
+{{Anchor|Khamsa of Hatefi}}
+Hatefi composed poetry in several genres, but he is known above all for his ''Khamsa'' "Pentalogue". Modelled after previous pentologues of Persian literature, including those of [[Nizami Ganjavi]], his ''Khamsa'' became famous even outside of [[Iran]]. Lami'i Chelebi produced an [[Ottoman Turkish]] translation of his work, and the several editions of his ''Khamsa'' from the [[Ottoman Empire]] and in [[India]] are proof of his widespread fame. Hatefi's literary fame rests on his realistic and straightforward style.{{sfn|Bernardini|2003|pp=55–57}} He displayed remarkable originality in handling his stories with his style often emulated by later poets.{{sfn|Bernardini|2003|pp=55–57}} Four of his works in his ''Khamsa'' have been published thus far.
+
+The five works which are comprised by his ''Khamsa'' are:
+*''Layli o Majnun''
+*''Shirin o Khosrow''
+*''Haft manzar''
+*''[[Timurnama]]'' (also known as ''Zafarnama'')
+*''Fotuhat-e shahi''
+
+==See also==
+{{portal|Poetry}}
+*[[List of Persian poets and authors]]
+*[[Persian literature]]
+
+{{clear}}
+
+==References==
+{{commonscat|Hatifi}}
+{{reflist|2}}
+
+== Sources ==
+* {{Encyclopaedia Iranica | volume=12 | fascicle=1 | title = Hātefi, ʿAbd-Allāh | last = Bernardini | first = Michele | url = https://iranicaonline.org/articles/hatefi | pages = 55–57 }}
+* {{EI2|last1=Huart|first1=Cl.|last2=Massé|first2=H.|volume=3|title=Hātifī|page=274|url=https://referenceworks.brillonline.com/entries/encyclopaedia-of-islam-2/hatifi-SIM_2803}}
+* {{cite book |title= Politics, Poetry, and Sufism in Medieval Iran: New Perspectives on Jāmī's Salāmān va Absāl |first=Chad |last=Lingwood|publisher=Brill|isbn=978-9004254046|year=2013 }}
+* {{cite book | title = Safavid Iran: Rebirth of a Persian Empire | year = 2008 | publisher = I.B.Tauris | location = | editor-last = | editor-first = | last = Newman | first = Andrew J. | authorlink = | chapter = | pages = 1–296 | isbn = 978-0857716613 | url = https://books.google.com/books?id=KPgBAwAAQBAJ&q=false}}
+
+{{Persian literature}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Hatefi}}
+[[Category:1450s births]]
+[[Category:1521 deaths]]
+[[Category:15th-century Iranian writers]]
+[[Category:16th-century Iranian writers]]
+[[Category:15th-century Persian-language poets]]
+[[Category:16th-century Persian-language poets]]
+[[Category:Poets from the Timurid Empire]]
+[[Category:Poets under the Aq Qoyunlu]]

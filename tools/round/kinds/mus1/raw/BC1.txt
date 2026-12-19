@@ -1,0 +1,14 @@
+
+== {{int:filedesc}} ==
+{{Information
+|description={{fr|1=Codex Chantilly}}
+|date=2018-11-05
+|source=[https://imslp.org/wiki/Codex_Chantilly_(Various)]
+|author=Baude Cordier
+}}
+
+== {{int:license-header}} ==
+{{PD-Scan|PD-old-100-1923}}
+
+[[Category:Codex Chantilly]]
+[[Category:Baude Cordier]]

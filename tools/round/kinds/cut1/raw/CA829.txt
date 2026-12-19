@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|1=[[:de:Hans Christian Andersen|Hans Christian Andersen]]: Seiltänzerinnen, weißer [[:de:Scherenschnitt|Faltscherenschnitt]] auf braunem Untergrund, [[:de:Odense|Odense]], H. C. Andersen Haus.}}
+|Source=Ackermann, Marion; Denk, Claudia; Friedel, Helmut (Hg.): SchattenRisse : Silhouetten und Cutouts, Ostfildern-Ruit 2001, Seite 114.
+|Author=Hans Christian Andersen (1805-1875)
+|Date={{other date|<|1876}}
+|Permission=
+|other_versions=
+}}
+
+[[Category:Paper cuts by Hans Christian Andersen]]
+
+== {{int:license-header}} ==
+{{PD-old}}

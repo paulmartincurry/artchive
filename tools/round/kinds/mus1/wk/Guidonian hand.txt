@@ -1,0 +1,124 @@
+{{short description|Medieval mnemonic device for choral singers}}
+[[Image:Guidonian hand.jpg|thumb|right|One example of the Guidonian hand, from a Bodleian Library MS]]
+
+The '''Guidonian hand''' was a [[mnemonic]] device used to assist people learning to [[sight reading|sight-sing]]. Some form of the device may have been used by [[Guido of Arezzo]], a medieval [[music theory|music theorist]] who wrote several treatises, including one instructing singers in sightreading. The hand occurs in some manuscripts before Guido's time as a tool to find the semitone; it does not have the depicted form until the 12th century. [[Sigebertus Gemblacensis]] in {{circa}} 1105–1110 did describe Guido using the joints of the hand to aid in teaching his [[Hexachord#Middle Ages|hexachord]]. The Guidonian hand is closely linked with Guido's ideas about how to learn music, including the use of hexachords, and the first known Western use of [[solfège]].
+
+==Theory==
+The idea of the Guidonian hand is that each portion of the hand represents a specific note within the hexachord system, which spans nearly three [[octave]]s from "Γ ''ut''" (that is, "[[Gamma]] ''ut''") (the contraction of which is "[[Gamut (music)|Gamut]]", which can refer to the entire span) to "E ''la''" (in other words, from the G at the bottom of the modern [[Clef#The F clef|bass clef]] to the E at the top of the [[Clef#The G clef|treble clef]]). The compound names combine the tone's pitch letter and up to three hexachordal syllables to indicate each note's function.<ref>Willi Apel, "Hexachord," In the ''Harvard Dictionary of Music,'' Willi Apel, ed. (Cambridge: Bellknap Press, 1972), 384.</ref> These compound names were sometimes rendered with spaces between the pitch letter and the syllables, but in prose were also sometimes combined into one word, adding an "e" after the pitch letter if it was a consonant, yielding the names in the chart below. Some of the compound names clarify the register (for example, C ''fa ut'', C ''sol fa ut'', and C ''sol fa'' indicate three different octaves of C), but some names repeat (for instance, the same name B ''mi'' appears in three different octaves).
+
+In teaching, an instructor would indicate a series of notes for their students to sing by pointing to them on their hand,{{cn|date=February 2022}} as in the system of hand signals sometimes used in conjunction with [[solfège]]. Commonly, as in the example below, the notes of the gamut were mentally superimposed onto the joints and fingertips of the left hand. Thus "gamma ''ut''" (two Gs below middle C) was the tip of the thumb, A ("A ''re''") was the inside of the thumb knuckle, B ("B ''mi''") was the joint at the base of the thumb, C ("C ''fa ut''") was the joint at the base of the index finger, and so on, spiraling around the hand counterclockwise past [[middle C]] ("C ''sol fa ut''") until the D a ninth above middle C ("D ''la sol''") (the middle joint of the middle finger) and the E above that ("E ''la''") (the back of that joint, the only note on the back of the hand) were reached. The exact position of the notes on the hand varies from source to source, so it can be argued that no version is definitive.<ref name="Andrew Hughes 2001">[[Andrew Hughes (musicologist)|Andrew Hughes]], "Solmization", ''The New Grove Dictionary of Music and Musicians'', second edition, edited by [[Stanley Sadie]] and [[John Tyrrell (musicologist)|John Tyrrell]] (London: Macmillan Publishers, 2001).</ref>
+
+This device allowed people to visualize the half steps of the gamut and the interlocking positions of the hexachords (the names of which—''ut re mi fa sol la''—were taken from the hymn "[[Ut queant laxis]]"). The Guidonian hand was reproduced in numerous medieval treatises.
+{| class="wikitable floatleft" style="text-align: center"
+|+ The medieval hexachordal system (c′ = [[Middle C]])
+!rowspan=3| [[Helmholtz pitch notation|Modern<br>note name]] !!rowspan=3| Medieval<br>note name !! colspan="7" | Mutation !!rowspan=3 colspan=2| Compound<br />Names
+|-
+|style="background-color:#FF7FFF;"|'''1'''||style="background-color:#FF7F7F;"|'''2'''||style="background-color:#7FFF7F;"|'''3'''||style="background-color:#FF7FFF;"|'''4'''||style="background-color:#FF7F7F;"|'''5'''||style="background-color:#7FFF7F;"|'''6'''||style="background-color:#FF7FFF;" |'''7'''
+|-
+!colspan=7| Solmization 
+|-
+| e″ || ee || colspan="6"| || style="background-color:#FF7FFF;" | la || E la || Ela
+|-
+| d″ || dd || colspan="5"| || style="background-color:#7FFF7F;" | la || style="background-color:#FF7FFF;" | sol || D la sol || Delasol
+|-
+| c″ || cc || colspan="5"| || style="background-color:#7FFF7F;" | sol || style="background-color:#FF7FFF;" | fa || C sol fa || Cesolfa
+|-
+| b′ || {{music|natural}}{{music|natural}} || colspan="6"| || style="background-color:#FF7FFF;" | mi || B mi || Bemi
+|-
+| b{{music|flat}}′ ||{{music|flat}}{{music|flat}} || colspan="5"| || style="background-color:#7FFF7F;" | fa || || B fa || Befa
+|-
+| a′ || aa || colspan="4"| || style="background-color:#FF7F7F;" | la || style="background-color:#7FFF7F;" | mi || style="background-color:#FF7FFF;" | re || A la mi re || Alamire
+|-
+| g′ ||  g || colspan="4"| || style="background-color:#FF7F7F;" | sol || style="background-color:#7FFF7F;" | re || style="background-color:#FF7FFF;" | ut || G sol re ut || [[Gesolreut]]
+|-
+| f′ ||  f || colspan="4"| || style="background-color:#FF7F7F;" | fa || style="background-color:#7FFF7F;" | ut || || F fa ut || Fefaut
+|-
+| e′ ||  e || colspan="3"| || style="background-color:#FF7FFF;" | la || style="background-color:#FF7F7F;" | mi || colspan="2" | || E la mi || Elami
+|-
+| d′ ||  d || colspan="2"| || style="background-color:#7FFF7F;" | la || style="background-color:#FF7FFF;" | sol || style="background-color:#FF7F7F;" | re || colspan="2" | || D la sol re || Delasolre
+|-
+| c′ ||  c || colspan="2"| || style="background-color:#7FFF7F;" | sol || style="background-color:#FF7FFF;" | fa || style="background-color:#FF7F7F;" | ut || colspan="2" | || C sol fa ut || Cesolfaut
+|-
+| b || {{music|natural}} || colspan="3"|  || style="background-color:#FF7FFF;" | mi || colspan="3" | || B mi || Bemi
+|-
+| b{{music|flat}} || {{music|flat}} || colspan="2"| || style="background-color:#7FFF7F;" | fa || colspan="4" | || B fa || Befa
+|-
+| a ||  a  || colspan="1"| || style="background-color:#FF7F7F;" | la || style="background-color:#7FFF7F;" | mi || style="background-color:#FF7FFF;" | re || colspan="3" | || A la mi re || Alamire
+|-
+| g ||  G || colspan="1"| || style="background-color:#FF7F7F;" | sol || style="background-color:#7FFF7F;" | re || style="background-color:#FF7FFF;" | ut || colspan="3" | || G sol re ut || Gesolreut
+|-
+| f || F || colspan="1"| || style="background-color:#FF7F7F;" | fa || style="background-color:#7FFF7F;" | ut || colspan="4" | || F fa ut || Fefaut
+|-
+| e || E || style="background-color:#FF7FFF;" | la || style="background-color:#FF7F7F;" | mi || colspan="5" | || E la mi || Elami
+|-
+| d || D || style="background-color:#FF7FFF;" | sol || style="background-color:#FF7F7F;" | re || colspan="5" | || D sol re || Desolre
+|-
+| c || C || style="background-color:#FF7FFF;" | fa || style="background-color:#FF7F7F;" | ut || colspan="5" | || C fa ut || Cefaut
+|-
+| B || B || style="background-color:#FF7FFF;" | mi || colspan="6" | || B mi || Bemi
+|-
+| A || A || style="background-color:#FF7FFF;" | re || colspan="6" | || A re || Are
+|-
+| G || Γ || style="background-color:#FF7FFF;" | ut || colspan="6" | || colspan=2| Gamma ut
+|}
+
+[[File:Guidonischehand-en.gif|thumb|400px|center|Guidonian hand. Colors indicate the three modes of hexachord: ''durum'' (hard, equivalent to G major), ''naturale'' (natural, equivalent to C major), and ''molle'' (soft, equivalent to F major).]]{{clear}}
+Exact notation to the hexachord system can be found in a reproduction of ''Ameri Practica artis musice'' (1271),<ref>Ameri Practica artis musice (1271), ed. Cesarino Ruini, Corpus scriptorum de musica, vol. 25 (n.p.: [[American Institute of Musicology]], 1977), 19–112. http://www.chmtl.indiana.edu/tml/13th/AMEPRA_TEXT.html</ref> or in the 1784 source ''Scriptores ecclesiastici de musica sacra potissimum''.<ref>Elias Salomo, "Scientia artis musicae", ''Scriptores ecclesiastici de musica sacra potissimum'', 3 vols., ed. Martin Gerbert (St. Blaise: Typis San-Blasianis, 1784; [http://www.chmtl.indiana.edu/tml/13th/SALSCI_TEXT.html reprint ed.], Hildesheim: Olms, 1963)</ref>
+
+==The hexachord in the Middle Ages==
+[[Image:Hexachorde-1271.svg|thumb|500px|right| Reproduction of ''Ameri Practica artis musice'' (1271), ed. Cesarino Ruini, Corpus scriptorum de musica, vol. 25.<ref>Reproduction aus Ameri Practica artis musice (1271), ed. Cesarino Ruini, Corpus scriptorum de musica, vol. 25 http://www.chmtl.indiana.edu/tml/13th/AMEPRA_02GF.gif</ref>]]
+[[Guido of Arezzo]] first described the hexachord as a mnemonic device in his ''Epistola de ignoto cantu'' and his treatise ''Micrologus''.<ref name="Jehoash Hirshberg 2001">Jehoash Hirshberg, "Hexachord", ''The New Grove Dictionary of Music and Musicians'', second edition, edited by [[Stanley Sadie]] and [[John Tyrrell (musicologist)|John Tyrrell]] (London: Macmillan Publishers, 2001).</ref> It was the most basic pedagogical tool for learning new music in the European Middle Ages and was often referenced in contemporary musical theory.{{Citation needed|date=October 2009|reason=both pedagogical tool and reference in theory need citations}} In each hexachord, all adjacent pitches are a [[whole tone]] apart, except for the middle two, which are separated by a [[semitone]]. These six pitches are named ''ut'', ''re'', ''mi'', ''fa'', ''sol'', and ''la'', with the semitone between ''mi'' and ''fa''.  The names derive from the first syllable of each half-line of the 8th-century hymn "[[Ut queant laxis]]".
+
+Each hexachord could start on G, C, or F, and the adjacent table, reading upward from the bottom, shows the notes in each hexachord for each of three octaves. Reading from left to right could, within certain limits, permit notes within different octaves to be distinguished from each other.  Thus, C (modern ''c'') was "C fa ut" (or "Cefaut"), c (modern c′) was "C sol fa ut", and cc (modern c″) was "C sol fa".  Since the lowest pitch was designated by the Greek letter Γ (gamma, for 'g'), the pitch was known as "Gamma ut" or "[[Gamut (music)|Gamut]]", a term which came to designate the range of notes available, and later, a complete range of anything.<ref name="McNaught">
+{{Cite journal
+  | last       = McNaught
+  | first      = W. G.
+  | year       = 1893
+  | title      = The History and Uses of the Sol-fa Syllables
+  | journal    = Proceedings of the Musical Association
+  | volume     = 19
+  | pages      = 35–51
+  | doi = 10.1093/jrma/19.1.35
+ | issn       = 0958-8442
+  | url        = https://books.google.com/books?id=nNYPAAAAYAAJ&pg=PA35
+  | access-date = 2010-02-26
+}}</ref>
+
+The hexachordal system also distinguished between B{{music|flat}} (''fa'' in the F hexachord, and known as "B molle" for 'soft B') and B♮ (''mi'' in the G hexachord, and known as "B durum" for 'hard B'). Over time, the soft and hard variants of 'b' were depicted as a rounded '{{music|flat}}' and a squared-off '{{music|natural}}' which gradually developed into the modern flat and natural signs (or, in Northern Europe, into the letters 'b' and 'h').<ref name="HDM_Hexachord">
+{{cite encyclopedia
+  | editor = Randel, Don Michael|editor-link=Don Michael Randel
+  | encyclopedia = The Harvard Dictionary of Music
+  | title = Hexachord
+  | url = https://books.google.com/books?id=02rFSecPhEsC&pg=PA390
+  | access-date = 2010-02-26
+  | edition = 4th
+  | year = 2003
+  | publisher = Harvard University Press
+  | location = Cambridge, MA
+  | isbn = 978-0-674-01163-2
+  | pages = 390–391
+}}</ref>
+
+Since a single hexachord did not cover every possible note in the range of the gamut (only C–A, F–D excluding B{{music|natural}}, or G–E excluding B{{music|flat}}), singers had to "mutate" between hexachords if the range of a sixth was exceeded or if there was an alternation between B{{music|natural}} and B{{music|flat}}.<ref name="HDM_Hexachord" /> In this way the "Guidonian" system of multiple hexachords differs from the modern system of [[solfège]], wherein a single set of syllables suffices to name all possible pitches (including, often, chromatic pitches) within a mode.
+
+Because it included B ''durum'', the G hexachord was called ''hexachordum durum''; likewise, the F hexachord was called ''hexachordum molle''. The C hexachord, containing neither B, was called ''hexachordum naturale''.<ref name="HDM_Hexachord" />
+
+In the 14th century, this system was expanded to hexachords that accommodate an increased use of signed accidentals. From then onward, the use of such notes was called [[musica ficta]].<ref name="Jehoash Hirshberg 2001"/>
+
+==See also==
+*[[Diatonic hexachord]]
+
+==References==
+<references />
+
+==Further reading==
+*Claude V. Palisca. "Guido of Arezzo", ''[[Grove Dictionary of Music and Musicians|Grove Music Online]]'', ed. L. Macy (accessed June 13, 2007), [http://www.grovemusic.com/ grovemusic.com] {{Webarchive|url=https://web.archive.org/web/20080516041031/http://www.grovemusic.com/ |date=2008-05-16 }} (subscription access).
+*[[Andrew Hughes (musicologist)|Andrew Hughes]]. "Solmization", ''[[Grove Dictionary of Music and Musicians|Grove Music Online]]'', ed. L. Macy (accessed March 12, 2006), [http://www.grovemusic.com/ grovemusic.com] {{Webarchive|url=https://web.archive.org/web/20080516041031/http://www.grovemusic.com/ |date=2008-05-16 }} (subscription access).
+
+==External links==
+{{Commons category|Guidonian hands}}
+* Margo Schulter, [http://www.medieval.org/emfaq/harmony/hex1.html Hexachords, solmization, and musica ficta]
+
+[[Category:Music mnemonics]]
+[[Category:Musical notation]]
+[[Category:Medieval music theory]]

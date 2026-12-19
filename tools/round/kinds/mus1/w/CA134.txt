@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Cantigas_de_Santa_Maria,_Musician's_Codex,_page_Bl-2_096V.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Psalteries from the Cantigas de Santa Maria, Musician's Codex, page Bl-2 096V}}
+|date=1280 A.D.
+|source=Cantigas de Santa Maria, Musician's Codex
+ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+original manuscript: [https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=203 Page 096V of the Codex of the musicians]
+|author=Original from The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Psalteries in paintings]]
+[[Category:Box zithers]]
+[[Category:Codex of the musicians]]
+
+From https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria (fetched 19 Dec 2026):
+ited with a few as well.{{sfn|Fassler|2014|pp=163–164}} It is one of the largest collections of monophonic (solo) songs from the Middle Ages and is characterized by the mention of the Virgin Mary in every song, while every tenth song is a hymn. The Cantigas have survived in four manuscript codices: two at El Escorial, one at Madrid's National Library, and one in Florence, Italy. The E codex from El Escorial is illuminated with colored miniatures showing pairs of musicians playing a wide variety of instruments. The Códice Rico (T) from El Escorial and the one in the Biblioteca Nazionale Centrale of Florence (F) are richly illu
+
+Evidence strings:
+Cantigas de Santa Maria
+Psalteries
+page Bl-2 096V
+two at El Escorial, one at Madrid

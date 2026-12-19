@@ -1,0 +1,107 @@
+Record (https://www.metmuseum.org/art/collection/search/452037), fetched 19 Dec 2026:
+objectID: 452037
+isHighlight: True
+accessionNumber: 69.27
+accessionYear: 1969
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/is/original/DP234022.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/is/web-large/DP234022.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236650.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236657.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236656.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236652.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236653.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236654.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236655.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256325.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256334.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256338.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256331.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256340.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256343.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256333.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256347.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256335.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256345.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256330.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256350.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256352.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256328.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256322.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256346.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256329.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256336.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256341.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256342.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256326.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256324.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP251282.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256332.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256327.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256323.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256337.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256351.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256344.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP256339.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27frontcov.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/DP236651.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27frontinsidecov.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27stamp.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-1v.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-2r.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-15v.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-22v.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-32r.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-49v.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-67v.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27colophon.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27-goldfleckpaper.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27backcov.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/is/original/sf69-27backinsidecov.jpg
+constituents.constituentID: 134332
+constituents.role: Poet
+constituents.name: Hatifi
+constituents.constituentULAN_URL: (not assigned)
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q2820926
+constituents.constituentID: 135166
+constituents.role: Artist
+constituents.name: Calligraphy, illumination, and painting by Suzi
+department: Islamic Art
+objectName: Illustrated manuscript
+title: Khusrau and Shirin
+artistRole: Poet
+artistDisplayName: Hatifi
+artistDisplayBio: Iranian, active Istanbul, died 1521
+artistAlphaSort: Hatifi
+artistNationality: Iranian, active Istanbul
+artistBeginDate: 1441
+artistEndDate: 1521
+artistWikidata_URL: https://www.wikidata.org/wiki/Q2820926
+artistULAN_URL: (not assigned)
+objectDate: dated 904 AH/1498–99 CE
+objectBeginDate: 1498
+objectEndDate: 1499
+medium: Main support: ink, opaque watercolor, and gold on paper; binding: leather
+dimensions: H.  9 7/16 in. (24 cm)
+W. 6 7/16 in. (16.4 cm)
+creditLine: Harris Brisbane Dick Fund, 1969
+geographyType: Attributed to
+city: probably Istanbul or Amasya
+country: Turkey
+classification: Codices
+metadataDate: 2026-01-21T04:52:24.343Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/452037
+tags.term: Battles
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300185692
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q178561
+tags.term: Men
+t
+
+From https://en.wikipedia.org/wiki/Hatefi (fetched 19 Dec 2026):
+san, Timurid Empire | death_date = {{death year and age|1521|1454}} | death_place = Khargerd, Khorasan, Safavid Iran | occupation = Poet | notable_works = Timurnama<br>Khamsa of Hatefi | relatives = Jami (uncle) }} Abd-Allah Hatefi, commonly known as Hatefi (also spelled Hatifi; هاتفی; 1454 – 1521) was a Persian poet and nephew of the distinguished poet Jami (died 1492).{{sfn|Bernardini|2003|pp=55–57}} ==Life== Hatefi was born in 1454 in Khar Gerd, a village that formed a district of the town Torbat-e Jam, which was in turn a dependency of the Khwarezmian city of Herat. Hatefi's mother was a sister of the distinguished poet Jami (died 1492). Unlike his
+
+Evidence strings:
+Khusrau and Shirin
+dated 904 AH/1498–99 CE
+was a Persian poet and nephew of the distinguished poet Jami

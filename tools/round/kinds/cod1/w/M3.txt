@@ -1,0 +1,61 @@
+Record (https://www.metmuseum.org/art/collection/search/459207), fetched 19 Dec 2026:
+objectID: 459207
+isHighlight: True
+accessionNumber: 1975.1.2490
+accessionYear: 1975
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/rl/original/DT738.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/rl/web-large/DT738.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/rl/original/DT3624.jpg
+constituents.constituentID: 161895
+constituents.role: Artist
+constituents.name: Jean Fouquet
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500118806
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q311398
+department: Robert Lehman Collection
+objectName: Leaf from manuscript, illumination
+title: The Right Hand of God Protecting the Faithful against the Demons
+artistRole: Artist
+artistDisplayName: Jean Fouquet
+artistDisplayBio: French, Tours ca. 1425–ca. 1478 Tours
+artistAlphaSort: Fouquet, Jean
+artistNationality: French
+artistBeginDate: 1425
+artistEndDate: 1478
+artistWikidata_URL: https://www.wikidata.org/wiki/Q311398
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500118806
+objectDate: ca. 1452–60
+objectBeginDate: 1449
+objectEndDate: 1463
+medium: Tempera and gold leaf on parchment
+dimensions: leaf: 7 5/8 x 5 3/4 in.  (19.4 x 14.6 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 19.4
+measurements.elementMeasurements.Width: 14.6
+creditLine: Robert Lehman Collection, 1975
+classification: Manuscripts and Illuminations
+metadataDate: 2026-12-11T04:54:00.293Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/459207
+tags.term: Cities
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300008389
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q515
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Demons
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300379730
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q177413
+objectWikidata_URL: https://www.wikidata.org/wiki/Q1671114
+isTimelineWork: True
+
+From https://en.wikipedia.org/wiki/Hours_of_%C3%89tienne_Chevalier (fetched 19 Dec 2026):
+he surviving miniatures from the Hours. | title=Hours of Étienne Chevalier | artist=Jean Fouquet | year=1450s | height_metric=16.5 | width_metric=12 | metric_unit=cm | imperial_unit=in | city=Château de Chantilly | museum=Musée Condé }} The Hours of Étienne Chevalier is an illuminated book of hours commissioned by Étienne Chevalier, treasurer to King Charles VII of France, from the miniature painter and illuminator Jean Fouquet. Only 48 of its leaves with 47 miniatures survive, dispersed across seven collections in Europe and the United States of America, of which 40 illuminations are held at the Musée Condé in the Château de Chantilly in France. == History == It wa
+
+From https://en.wikipedia.org/wiki/Hours_of_%C3%89tienne_Chevalier (fetched 19 Dec 2026):
+width_metric=12 | metric_unit=cm | imperial_unit=in | city=Château de Chantilly | museum=Musée Condé }} The Hours of Étienne Chevalier is an illuminated book of hours commissioned by Étienne Chevalier, treasurer to King Charles VII of France, from the miniature painter and illuminator Jean Fouquet. Only 48 of its leaves with 47 miniatures survive, dispersed across seven collections in Europe and the United States of America, of which 40 illuminations are held at the Musée Condé in the Château de Chantilly in France. == History == It was probably commissioned by Chevalier for his personal use around 1452, just after he was made treasurer of 
+
+Evidence strings:
+The Right Hand of God Protecting the Faithful against the Demons
+commissioned by Étienne Chevalier, treasurer to King Charles VII of France
+Only 48 of its leaves with 47 miniatures survive

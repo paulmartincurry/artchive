@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=
+<br><br><big>'''Objectgegevens'''</big> <br>'''Titel: ''' 	Vierkante gekleurde toverlantaarnplaat <br>'''Beschrijving:'''  	Vierkante plaat voor een toverlantaarn, glas met gekleurde afbeelding. De platen bestaan gewoonlijk uit twee lagen, aan elkaar bevestigd met zwart papieren plakband. Afbeelding van muizen die door katten achternagezeten worden. Engelse tekst. Vervolg van 61379. <br>'''Trefwoorden:'''  	lantaarnplaat, diapositief, 	 <br>'''Opschrift / merk:'''  	Linksboven: "6". "But while they were all a merry making / A cat & her kittens came tumbling in / The cat seized the rat by the crown / The kittens tiny putted the little mouse / down" en "With Rowley powley gammon & spinach / Heigho! says Anthony Rowley." <br>'''Datering:'''  	1900 - 1915 <br>'''Technieken:'''  	decalcomanie	 <br>'''Materiaal:'''  	glas	 <br>'''Afmetingen:'''  (cm) 	hg 8,2 / br 8,2 / dp 0,2 <br>'''Associatie:'''  	optica, toverlantaarn, toverlantaarnplaatje, speelgoed, projecteren, humor, satire	 <br>'''Vorm & decoratie:'''  	dier, knaagdier, muis, rat, kat, poes	 <br>'''Inventarisnr:''' 	Museum Rotterdam 61380  }}
+|Date= 	{{between|1900|1915}} 
+|Source=https://museumrotterdam.nl/collectie/item/61380
+|Author=Museum Rotterdam
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-3.0}}
+
+[[Category:Magic lantern images in Museum Rotterdam]]
+[[Category:Anthropomorphic mice]]
+[[Category:Anthropomorphic rats]]

@@ -1,0 +1,101 @@
+Record (https://commons.wikimedia.org/wiki/File:Two_Pierrots_Balancing_on_Swans_and_Two_Dancers_MET_DP155095.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Hans Christian Andersen}}
+ |author             = 
+ |title              = Two Pierrots Balancing on Swans and Two Dancers
+ |description        = ; Cut paper; Cut Paper
+ |object type        = 
+ |date               = 1820–75
+ |medium             = Cutout in blue paper, mounted on an album sheet
+ |dimensions         = sheet: 6 7/16 x 4 7/8 in. (16.4 x 12.4 cm)
+frame: 21 x 16 in. (53.3 x 40.6 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 2003.384
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Mary Martin Fund, 2003
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/363042{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Two Pierrots Balancing on Swans and Two Dancers MET DP155095
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/DP155095.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"2003.384","artist":"Hans Christian Andersen","author":null,"credit line":"Mary Martin Fund, 2003","date":"1820\u201375","demo":null,"department":"Drawings and Prints","description":"; Cut paper; Cut Paper","dimensions":"sheet: 6 7\/16 x 4 7\/8 in. (16.4 x 12.4 cm)\nframe: 21 x 16 in. (53.3 x 40.6 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Cutout in blue paper, mounted on an album sheet","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/363042","strict":null,"title":"Two Pierrots Balancing on Swans and Two Dancers","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Two Pierrots Balancing on Swans and Two Dancers MET DP155095","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/DP155095.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;sheet: 6 7/16 x 4 7/8 in. (16.4 x 12.4 cm)
+frame: 21 x 16 in. (53.3 x 40.6 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Two Pierrots Balancing on Swans and Two Dancers&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;2003.384&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1875&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Cutout in blue paper, mounted on an album sheet&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1820&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Cut paper&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Hans Christian Andersen&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1820–75&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1875      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;Danish, Odense 1805–1875 Copenhagen&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;Danish&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Andersen, Hans Christian&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Mary Martin Fund, 2003&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Cut Paper&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/363042&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1805      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;363042&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/DP155095.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Two Pierrots Balancing on Swans and Two Dancers MET DP155095&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+
+
+[[Category:Hans Christian Andersen]]
+[[Category:Department of Drawings and Prints, Metropolitan Museum of Art]]
+
+Evidence strings:
+Two Pierrots Balancing on Swans and Two Dancers
+Cut paper

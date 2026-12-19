@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=
+<br><br><big>'''Objectgegevens'''</big> <br>'''Titel: ''' 	Vierkante gekleurde toverlantaarnplaat <br>'''Beschrijving:'''  	Vierkante plaat voor een toverlantaarn, glas met gekleurde afbeelding. De plaat bestaat uit twee lagen, aan elkaar bevestigd met zwart papieren plakband. Afbeelding van edellieden in tuin bij gebouw met zuilen. <br>'''Trefwoorden:'''  	lantaarnplaat, diapositief, 	 <br>'''Opschrift / merk:'''  	Linksboven: "7". <br>'''Datering:'''  	1900 - 1915 <br>'''Technieken:'''  	decalcomanie	 <br>'''Materiaal:'''  	glas, papier	 <br>'''Afmetingen:'''  (cm) 	hg 8,2 / br 8,2 / dp 0,4 <br>'''Associatie:'''  	optica, toverlantaarn, toverlantaarnplaatje, speelgoed, sprookje, projecteren	 <br>'''Vorm & decoratie:'''  	vrouw, man, adellijk persoon, figuur, tuin	 <br>'''Inventarisnr:''' 	Museum Rotterdam 61367  }}
+|Date= 	{{between|1900|1915}} 
+|Source=https://museumrotterdam.nl/collectie/item/61367
+|Author=Museum Rotterdam
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-3.0}}
+
+[[Category:Magic lantern images in Museum Rotterdam]]

@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Motet 'Celeste beneficium' by Jean Mouton, Royal 8 G.vii, ff. 2v-3 from a sumptuous choirbook made for King Henry VIII of England  1509-1547).}}
+|date=2011-11-12
+|source=British Library [http://britishlibrary.typepad.co.uk/digitisedmanuscripts/2011/08/index.html]
+|author=Medieval scribe and illuminator from the workshop of Petrus Alamire
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-scan}}
+
+[[Category:Illuminated manuscripts in the British Library]]
+[[Category:Musical manuscripts]]
+[[Category:Motets]]
+[[Category:Facsimiles of mensural notation]]
+[[Category:Royal MS 8 G VII]]
+[[Category:Henry VIII of England]]

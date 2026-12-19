@@ -1,0 +1,45 @@
+Record (https://www.metmuseum.org/art/collection/search/370831), fetched 19 Dec 2026:
+objectID: 370831
+isHighlight: False
+accessionNumber: 50.602.143
+accessionYear: 1950
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP140863.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP140863.jpg
+constituents.constituentID: 69623
+constituents.role: Artist
+constituents.name: Anonymous, American, 19th century
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500397994
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q4233718
+department: Drawings and Prints
+objectName: Cut paper
+title: Two Men, One Cutting a Silhouette
+artistRole: Artist
+artistDisplayName: Anonymous, American, 19th century
+artistAlphaSort: Anonymous, American, 19th century
+artistNationality: American
+artistBeginDate: 1800
+artistEndDate: 1900
+artistWikidata_URL: https://www.wikidata.org/wiki/Q4233718
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500397994
+objectDate: 1830–1900
+objectBeginDate: 1830
+objectEndDate: 1900
+medium: Cut paper and ink wash
+dimensions: sheet: 15 13/16 x 13 1/16 in. (40.2 x 33.2 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 40.2
+measurements.elementMeasurements.Width: 33.2
+creditLine: The Glenn Tilley Morse Collection, Bequest of Glenn Tilley Morse, 1950
+classification: Cut Paper
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/370831
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+isTimelineWork: False
+
+Evidence strings:
+Two Men, One Cutting a Silhouette
+Cut paper and ink wash

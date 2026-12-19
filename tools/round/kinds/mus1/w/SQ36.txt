@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Francesco_Landini,_Squarcialupi_Codex,_page_246.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Page 246 of the ''[[:w:Squarcialupi Codex|Squarcialupi Codex]]'', with historiated initial believed to portray [[:w:Francesco Landini|Francesco Landini]]}}
+|date={{other date|<|1415}}
+|source=Squarcialupi Codex
+|author={{unknown|author}}
+|permission=
+|other versions={{Extracted from|1=Squarcialupi Codex page 246.jpg}}
+}}
+
+=={{int:license-header}}==
+
+{{PD-art-100-expired}}
+
+[[Category:Francesco Landini]]
+[[Category:Codex Squarcialupi]]
+[[Category:Portative organs]]
+
+From https://en.wikipedia.org/wiki/Francesco_Landini (fetched 19 Dec 2026):
+ini probably spent some time in northern Italy prior to 1370. Evidence in some of his music also points to this: a motet by a certain "Franciscus" is dedicated to Andrea Contarini, who was Doge of Venice from 1368 to 1382; and in addition, his works are well represented in northern Italian sources. He was employed as organist at the Florentine monastery of Santa Trinità in 1361, and at the church of San Lorenzo from 1365 onward. He was heavily involved in the political and religious controversies of his day, according to Villani, but he seems to have remained in the good graces of the Florentine authorities. Landini knew many of the other Italian composers of the Trecento
+
+From https://en.wikipedia.org/wiki/Francesco_Landini (fetched 19 Dec 2026):
+ famous Florentine citizens by the chronicler Filippo Villani, who was also born approximately 1325. ==Life and career== thumb|upright|Landini's tombstone with him shown playing a [[portative organ]] Landini was most likely born in Florence, though Cristoforo Landino gave his birthplace as Fiesole. Blind from childhood (an effect of contracting smallpox), Landini became devoted to music early in life, and mastered many instruments, including the lute, as well as the art of singing, writing poetry, and composition. Villani, in his chronicle, also stated that Francesco was an inventor of instruments, including a st
+
+From https://en.wikipedia.org/wiki/Squarcialupi_Codex (fetched 19 Dec 2026):
+ated manuscript compiled in Florence in the early fifteenth century.{{r|grove}} It is named for the noted fifteenth-century organist Antonio Squarcialupi, who owned it.{{r|hoppin|p=448}} It is the single largest primary source of secular polyphonic music of the Trecento – the Italian ars nova – and contains the largest surviving collection of the compositions of Francesco Landini. The illuminated portraits of the musicians are attributed to Lorenzo Monaco and his circle. It is not known by whom, for what purpose, nor under whose patronage the compilation was made.{{r|camb|p=202}} == The manuscript == It consists of 216 parchment folios, organized by composer, with each comp
+
+Evidence strings:
+Page 246
+believed to portray
+He was employed as organist at the Florentine monastery of Santa Trinità in 1361
+Blind from childhood
+contains the largest surviving collection of the compositions of Francesco Landini
