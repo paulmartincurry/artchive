@@ -1,0 +1,13 @@
+{"month": "2027-01", "made": "2026-12-19T23:59:00Z",
+ "letters": [
+  {"date": "2026-12-29", "kind": "colour", "name": "Gold leaf", "hex": "#c9a23f", "why": "New year, icons, Klimt. Launch week."},
+  {"date": "2027-01-01", "kind": "year", "span": [1931, 1931], "why": "Public Domain Day and launch: the Class of 2027 lands this morning. If the round slips, swap to Theme: New Year."},
+  {"date": "2027-01-05", "kind": "colour", "name": "Lapis", "hex": "#26619c", "why": "Epiphany is the 6th: the Magi's blue."},
+  {"date": "2027-01-08", "kind": "theme", "subject": "Beginnings", "why": "First full week of the year."},
+  {"date": "2027-01-12", "kind": "colour", "name": "Kite red", "hex": "#c8382b", "why": "Makar Sankranti kites, 13 to 15 Jan."},
+  {"date": "2027-01-15", "kind": "nation", "subject": "India", "why": "Lohri, Makar Sankranti and Pongal fall this week."},
+  {"date": "2027-01-19", "kind": "colour", "name": "Raven", "hex": "#2c2f3a", "why": "Poe was born 19 January 1809."},
+  {"date": "2027-01-22", "kind": "theme", "subject": "Dreams", "why": "Martin Luther King Jr. Day is Monday the 18th. King's speech is in copyright: one line with its rights line at most."},
+  {"date": "2027-01-25", "kind": "nation", "subject": "Scotland", "why": "Burns Night."},
+  {"date": "2027-01-29", "kind": "colour", "name": "Ink black", "hex": "#1b1b1b", "why": "Deep winter; prints and drawings."}
+ ]}
