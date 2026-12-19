@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|description   ={{en|1=Colored lobby card for [[w:Frankenstein (1931 film)|Frankenstein]], featuring [[:Category:Colin Clive|Colin Clive]], [[w:Dwight Frye|DwightFrye]] and [[:Category:Boris Karloff|Boris Karloff]]. Image is assumed to be in the public domain as no copyright is in evidence.}}
+|source        =https://www.ebay.ca/itm/Precious-and-RARE-Lobby-Card-for-Frankenstein-Universal-1931-CGC-Graded-9-2/222927502291
+|author        =Universal Studios
+|date          =1931
+|permission    ={{PD-Pre1978}}
+}}
+{{Image extracted|1=Frankenstein1931CliveKarloff (cropped).jpg}}
+
+[[Category:Boris Karloff as The Frankenstein Monster]]
+[[Category:Colin Clive]]
+[[Category:Dwight Frye]]
+[[Category:Frankenstein (1931 lobby cards)]]

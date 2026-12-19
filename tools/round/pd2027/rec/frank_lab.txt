@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Information
+|description   ={{en|1=Colored lobby card for [[w:Frankenstein (1931 film)|Frankenstein]], featuring [[:Category:Colin Clive|Colin Clive]] and [[:Category:Boris Karloff|Boris Karloff]]. Image is assumed to be in the public domain as no copyright is in evidence.}}
+|source        =http://www.dreadcentral.com/news/109342/vintage-horror-movie-lobby-cards-posters-and-more-going-up-for-auction/
+|author        =Universal Studios
+|date          =1931
+|permission    ={{PD-Pre1978}}
+}}
+
+[[Category:Colin Clive]]
+[[Category:Frankenstein (1931 lobby cards)]]
+[[Category:Boris Karloff as The Frankenstein Monster]]
