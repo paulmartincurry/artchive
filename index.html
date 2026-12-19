@@ -3093,6 +3093,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       var b = document.getElementById('pvBoot'), sp = b && b.querySelector('span'); if (!sp || !sp.animate) return;
       sp.innerHTML = 'THE OPEN ART<i style="display:inline-block;overflow:hidden;white-space:pre;vertical-align:bottom;font-style:normal"> AR</i>CHIVE';
       sp.style.animation = 'pvBootIn 220ms ease both'; sp.style.whiteSpace = 'nowrap';
+      var full = sp.getBoundingClientRect().width, room = (window.innerWidth || 360) - 44;
+      if (full > room) sp.style.fontSize = (parseFloat(getComputedStyle(sp).fontSize) * room / full).toFixed(2) + 'px';   // a narrow phone
       var g = sp.querySelector('i'), w = g.getBoundingClientRect().width;
       var a = g.animate([{ width: w + 'px', opacity: 1, offset: 0 }, { width: w + 'px', opacity: 1, offset: 0.42 }, { width: '0px', opacity: 0, offset: 1 }], { duration: 950, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
       window.__pvBootHold = new Promise(function (res) { a.onfinish = res; a.oncancel = res; setTimeout(res, 1100); });
@@ -10997,6 +10999,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (!wrap.classList.contains('pv-zoomed')) { img.style.width = ''; img.style.height = ''; }
   }
   img.addEventListener('load', clearStand); img.addEventListener('error', clearStand);
+  window.addEventListener('resize', () => { if (!standFor || wrap.classList.contains('pv-zoomed')) return; const box = boxFor(standFor); if (box) { img.style.width = box[0] + 'px'; img.style.height = box[1] + 'px'; } endFly(); });
   function standIn(w) {
     clearStand();
     if (!plain(w) || (img.complete && img.naturalWidth > 0)) return false;
@@ -11011,22 +11014,27 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // ---- the tile travels ----
   let flyer = null, fromTile = null, closeAsk = 0;
   function endFly() { if (flyer) { flyer.remove(); flyer = null; } lb.classList.remove('pv-gliding'); document.querySelectorAll('.art-piece.pv-away').forEach(e => { e.classList.remove('pv-away'); e.style.visibility = ''; }); }
-  function fly(src, from, to, clip, back, done) {
+  function fly(src, from, to, clip, back, tile) {
     endFly();
+    lb.classList.add('pv-gliding'); if (tile) { tile.classList.add('pv-away'); tile.style.visibility = 'hidden'; }
     const f = flyer = document.createElement('img'); f.className = 'pv-flyer'; f.alt = ''; f.src = src;
     Object.assign(f.style, { left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px', clipPath: clip || '' });
     document.body.appendChild(f);
     const a = `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`;
     const an = f.animate([{ transform: a }, { transform: 'none' }], { duration: back ? 280 : 320, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'both' });
-    const fin = () => { if (flyer === f) { done && done(); endFly(); } };
+    const fin = () => { if (flyer === f) endFly(); };
     an.onfinish = fin; an.oncancel = fin; setTimeout(fin, 600);
   }
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('#galleryGrid .art-piece');
     fromTile = a ? { el: a, t: performance.now() } : null;
-    if (e.target.closest && (e.target.closest('#stageBackBtn, #lbCloseBtn') || e.target.id === 'lightboxStage' || e.target.id === 'stageImageWrap')) closeAsk = performance.now();
+    const bare = e.target.id === 'lightboxStage' || e.target.id === 'stageImageWrap';
+    if (bare && flyer && isOpen()) { e.stopPropagation(); e.preventDefault(); return; }   // a second tap while the tile is still landing is not a close
+    if (bare || (e.target.closest && e.target.closest('#stageBackBtn, #lbCloseBtn'))) closeAsk = performance.now();
   }, true);
   window.addEventListener('keydown', e => { if (e.key === 'Escape') closeAsk = performance.now(); }, true);
+  let openedAt = 0;   // an impatient double tap on a tile opens the work once; it does not also zoom it
+  document.addEventListener('dblclick', e => { if (isOpen() && (flyer || performance.now() - openedAt < 450)) { e.stopPropagation(); e.preventDefault(); } }, true);
 
   const o = openLightbox;
   openLightbox = function (index) {
@@ -11035,13 +11043,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const w = state.currentList[index];
     if (!w || state.activeWorkIndex !== index) return r;
     if (was && prev === w && !standFor) return r;   // the same work redrawn (its details arrived): leave the picture alone
+    if (!was) openedAt = performance.now();
     const stood = standIn(w);
     if (!was && (stood || (plain(w) && img.complete && img.naturalWidth > 0)) && !calm() && fromTile && performance.now() - fromTile.t < 500 && fromTile.el.dataset.wid === w.id) {
       const t = tileImg(w), tile = fromTile.el;
-      lb.classList.add('pv-gliding');
+      lb.classList.add('pv-gliding');   // the stage sits where it will end up while it is measured
       const to = img.getBoundingClientRect(), from = t.getBoundingClientRect();
-      if (to.width > 40 && from.width > 8) { tile.classList.add('pv-away'); tile.style.visibility = 'hidden'; fly(t.currentSrc || t.src, from, to, img.style.clipPath, false); }
-      else lb.classList.remove('pv-gliding');
+      lb.classList.remove('pv-gliding');
+      if (to.width > 40 && from.width > 8) fly(t.currentSrc || t.src, from, to, img.style.clipPath, false, tile);
     }
     fromTile = null;
     return r;
@@ -11060,8 +11069,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (!plan) endFly();
     const r = c.apply(this, arguments);
     if (plan && plan.tile.isConnected) {
-      lb.classList.add('pv-gliding'); plan.tile.classList.add('pv-away'); plan.tile.style.visibility = 'hidden';
-      fly(plan.src, plan.from, plan.to, plan.clip, true);
+      fly(plan.src, plan.from, plan.to, plan.clip, true, plan.tile);
     }
     return r;
   };
@@ -11074,7 +11082,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     sw = null;
     if (busy || !isOpen() || e.touches.length !== 1 || zoomed() || state.currentList.length < 2) return;
     if (e.target.closest && e.target.closest('button, a, input, .pv-wall, .pv-detail-btn')) return;
-    const t = e.touches[0]; sw = { x: t.clientX, y: t.clientY, t: performance.now(), dx: 0, on: false, el: mover() };
+    const t = e.touches[0];
+    if (t.clientX < 22 || t.clientX > innerWidth - 22) return;   // the screen's edges belong to the browser's back and forward swipe
+    sw = { x: t.clientX, y: t.clientY, t: performance.now(), dx: 0, on: false, el: mover() };
   }, { passive: true });
   stage.addEventListener('touchmove', e => {
     if (!sw) return;
@@ -11084,9 +11094,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
       if (Math.abs(dx) < Math.abs(dy) * 1.3) { sw = null; return; }   // a vertical move is a scroll
       sw.on = true; lb.classList.add('pv-swiping'); endFly();
+      if (sw.el.getAnimations) sw.el.getAnimations().forEach(a => a.cancel());   // the last work may still be settling in
     }
     e.preventDefault();
-    sw.dx = dx; sw.el.style.transform = `translateX(${dx}px)`; sw.el.style.opacity = String(Math.max(.35, 1 - Math.abs(dx) / (innerWidth * 1.1)));
+    sw.dx = dx; sw.el.style.transform = `translateX(${dx}px)`; sw.el.style.opacity = String(Math.max(.35, 1 - Math.abs(dx) / ((stage.clientWidth || innerWidth) * 1.1)));
   }, { passive: false });
   const settle = (el, ms, tf, op) => new Promise(res => {
     if (calm()) { el.style.transform = tf; el.style.opacity = op; res(); return; }
@@ -11095,8 +11106,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   });
   function endSwipe() {
     if (!sw) return; const s = sw; sw = null; if (!s.on) return;
-    const v = s.dx / Math.max(1, performance.now() - s.t), W = innerWidth, go = Math.abs(s.dx) > W * 0.28 || Math.abs(v) > 0.45;
-    if (!go) { settle(s.el, 220, '', '').then(() => lb.classList.remove('pv-swiping')); return; }
+    const v = s.dx / Math.max(1, performance.now() - s.t), W = Math.min(innerWidth, stage.clientWidth || innerWidth), go = Math.abs(s.dx) > W * 0.28 || Math.abs(v) > 0.45;
+    if (!go) { settle(s.el, 220, '', '').then(() => { if (!sw || !sw.on) lb.classList.remove('pv-swiping'); }); return; }
     const dir = s.dx < 0 ? 1 : -1, n = state.currentList.length; busy = true;
     settle(s.el, 150, `translateX(${-dir * W * 0.9}px)`, '0').then(() => {
       if (!isOpen()) { s.el.style.transform = ''; s.el.style.opacity = ''; lb.classList.remove('pv-swiping'); busy = false; return; }
@@ -11104,8 +11115,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       openLightbox((state.activeWorkIndex + dir + n) % n);
       const el = mover(); el.style.transform = `translateX(${dir * W * 0.35}px)`; el.style.opacity = '0';
       void el.offsetWidth;
+      busy = false;   // the next swipe may start while this one settles
       return settle(el, 260, '', '');
-    }).then(() => { lb.classList.remove('pv-swiping'); busy = false; });
+    }).then(() => { if (!sw || !sw.on) lb.classList.remove('pv-swiping'); busy = false; });
   }
   stage.addEventListener('touchend', endSwipe); stage.addEventListener('touchcancel', endSwipe);
 
