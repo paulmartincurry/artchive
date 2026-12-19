@@ -118,6 +118,10 @@ def main():
     open(DATA, 'w', encoding='utf-8').write(raw[:a] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + raw[b:])
 
     by_id = {w['id']: w for w in works}
+    # Movement pages (19 Dec 2026): picked before the work pages so a work's movement line can link to its page
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'design'))
+    import movement_pages
+    MV = movement_pages.pick(works)
     near = {}
     try:
         sim = json.load(open(os.path.join(ROOT, 'data', 'similar.json'), encoding='utf-8'))
@@ -174,7 +178,11 @@ def main():
         if is_lit and hook:
             body.append('<blockquote>' + '<br>'.join(esc(l) for l in hook.split('\n')) + '</blockquote>')
         body.append(f'<h1>{esc(title)}</h1>')
-        body.append(f'<p class="label">{esc(" · ".join(label))}</p>')
+        mvs = '' if is_lit else (w.get('movement') or '')
+        lab_html = ' · '.join(
+            ' · '.join(f'<a href="../m/{MV[m]["slug"]}.html">{esc(m)}</a>' if m in MV else esc(m) for m in mvs.split(' · ')) if (x == mvs and mvs) else esc(x)
+            for x in label)
+        body.append(f'<p class="label">{lab_html}</p>')
         if credit:
             body.append(f'<p class="label">{esc(credit)}</p>')
         if rights:
@@ -239,6 +247,7 @@ main{{padding-top:34px;padding-bottom:20px}}
 blockquote{{margin:0 0 28px;font-size:1.35rem;line-height:1.5}}
 h1{{font-weight:400;font-size:1.5rem;margin:0 0 6px}}
 .label{{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.82rem;color:#8a8780;margin:0 0 4px}}
+.label a{{color:#a29e96;text-decoration-color:#3a3936}}
 .note{{margin:22px 0 0;color:#cfccc5}}
 .go{{margin-top:30px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:.85rem}}
 .go a{{margin-right:22px}}
@@ -273,6 +282,7 @@ footer a{{margin-left:10px}}
     for fn in os.listdir(out):
         if fn.endswith('.html') and fn not in keep:
             os.remove(os.path.join(out, fn))
+    mv_urls, mv_json = movement_pages.write(MV, ROOT, SITE, MOVE, thumb, esc)
 
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
@@ -284,8 +294,12 @@ footer a{{margin-left:10px}}
     detail = {}
     slim = []
     texts = {}   # full texts ship in data/texts.json, loaded just after the wall appears (speed pass, 21 Nov 2026)
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'design'))
+    from shelves import shelves as design_shelves   # shelves for design work (19 Dec 2026): the Medium panel's second row
     for w in works:
-        r = {k: v for k, v in w.items() if k not in DROP}
+        r = {k: v for k, v in w.items() if k not in DROP and k != 'designShelf'}
+        ds = design_shelves(w)
+        if ds: r['dshelf'] = ds
         # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if
         # the picture had failed, so the wall does not wait on them. Take a host off the list when it answers.
         # iiifod.npm.gov.tw (National Palace Museum, Taipei): every image timed out from Paul's Chrome, 7 Dec 2026.
@@ -398,7 +412,7 @@ footer a{{margin-left:10px}}
     dip = hashlib.sha1(open(DIP, 'rb').read()).hexdigest() if os.path.exists(DIP) else ''
     CUTJ = os.path.join(ROOT, 'data', 'cuts.json')   # the Cutting table's cutouts (tools/cutouts/build_cuts.py) share the stamp
     cutj = hashlib.sha1(open(CUTJ, 'rb').read()).hexdigest() if os.path.exists(CUTJ) else ''
-    ver = hashlib.sha1((site_js + texts_json + detail_json + plac + wall_js + rest_js + dip + cutj).encode('utf-8')).hexdigest()[:10]
+    ver = hashlib.sha1((site_js + texts_json + detail_json + plac + wall_js + rest_js + dip + cutj + mv_json).encode('utf-8')).hexdigest()[:10]
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
     ih2 = re.sub(r'<script src="data/(?:works|site|wall)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/wall.js?v={ver}"></script>', ih)
@@ -409,7 +423,7 @@ footer a{{margin-left:10px}}
     if ih2 != ih:
         open(ip, 'w', encoding='utf-8').write(ih2)
 
-    urls = [SITE, f'{SITE}rights.html'] + [f'{SITE}w/{w["slug"]}.html' for w in works]
+    urls = [SITE, f'{SITE}rights.html'] + mv_urls + [f'{SITE}w/{w["slug"]}.html' for w in works]
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
