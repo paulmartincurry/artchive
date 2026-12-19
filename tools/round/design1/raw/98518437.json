@@ -1,0 +1,109 @@
+{
+"source_created": "1998-10-30T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05602"
+],
+"title": "Visit the aquarium",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05602r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518437/",
+"other_control_numbers": [
+"11724624"
+],
+"notes": [
+{
+"note": "Poster designed by Hugh Stevenson, Philadelphia.",
+"label": null
+},
+{
+"note": "Date stamped on verso: Aug 4 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:28:28Z",
+"summary": "Poster promoting aquariums as places to visit, showing jellyfish.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Lithographs--Color--1930-1940.",
+"title": "Lithographs--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518437/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : lithograph, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05602_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Pennsylvania : WPA Federal Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "98518437",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .S74, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Aquariums--Pennsylvania--1930-1940.",
+"title": "Aquariums--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Jellyfishes--1930-1940.",
+"title": "Jellyfishes--1930-1940."
+}
+],
+"source_modified": "2007-11-15T10:50:23Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5602 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05602_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2016-04-20T14:28:28Z",
+"control_number": "98518437",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania",
+"longitude": "",
+"title": "Pennsylvania"
+}
+],
+"creators": [],
+"created_published_date": "[1936 or 1937]"
+}

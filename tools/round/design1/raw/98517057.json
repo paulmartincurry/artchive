@@ -1,0 +1,126 @@
+{
+"source_created": "1998-10-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48822"
+],
+"title": "The Works Progress Administration in Ohio presents The Federal Theatre for Youth in \"The emperor's new clothes\"",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48822r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517057/",
+"other_control_numbers": [
+"11723389"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Sept 7 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 102",
+"label": null
+}
+],
+"modified": "2016-04-21T02:28:03Z",
+"summary": "Poster for Federal Theatre Project presentation of \"The Emperor's New Clothes,\" showing two figures in black and white.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517057/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48822_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Chorpenning%2C%20Charlotte%20B.%20%28Charlotte%20Barrows%29",
+"role": "",
+"title": "Chorpenning, Charlotte B. (Charlotte Barrows)"
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[Columbus, Ohio] : Federal Art Project, [19]37.",
+"title_translation": "",
+"id": "98517057",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .R457, no. 1 (B size) [P&P]",
+"sort_date": "1937",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--Ohio--Columbus--1930-1940.",
+"title": "Theatrical productions--Ohio--Columbus--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Emperors--1930-1940.",
+"title": "Emperors--1930-1940."
+}
+],
+"source_modified": "2007-11-27T16:45:21Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-922 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48822_150px.jpg",
+"date": "[19]37.",
+"created": "2016-04-21T02:28:03Z",
+"control_number": "98517057",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus",
+"longitude": "",
+"title": "Ohio--Columbus"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Reminick%2C%20Harry%2C%201913-",
+"role": "artist",
+"title": "Reminick, Harry, 1913-"
+}
+],
+"created_published_date": "[19]37."
+}

@@ -1,0 +1,107 @@
+{
+"source_created": "1998-06-23T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49058"
+],
+"title": "51st annual exhibition - American painting and sculpture - The Art Institute of Chicago",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49058r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "galic.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98510009/",
+"other_control_numbers": [
+"11717003"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T22:52:41Z",
+"summary": "Poster for art exhibit showing the American flag.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98510009/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49058_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Chi[cago] : Illinois WPA Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98510009",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .G36, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20Institute%20of%20Chicago--Exhibitions%20%26%20displays--1930-1940.",
+"title": "Art Institute of Chicago--Exhibitions & displays--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Illinois--Chicago--1930-1940.",
+"title": "Art exhibitions--Illinois--Chicago--1930-1940."
+}
+],
+"source_modified": "2007-10-04T15:36:13Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1158 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49058_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-20T22:52:40Z",
+"control_number": "98510009",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

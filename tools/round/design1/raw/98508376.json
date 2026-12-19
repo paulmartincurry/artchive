@@ -1,0 +1,112 @@
+{
+"source_created": "1998-05-22T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48792"
+],
+"title": "Ceiling zero 3 act play by Frank Wead : sponsored by the Junior Chamber of Commerce for the East St. Louis community art center fund /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48792r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "D.S.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98508376/",
+"other_control_numbers": [
+"11715496"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jun 22 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles: Wheatly Press, c1987, no. 111",
+"label": null
+}
+],
+"modified": "2016-04-21T02:26:59Z",
+"summary": "Poster for presentation of \"Ceiling Zero\" at the high school auditorium, showing two planes flying in close formation.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98508376/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48792_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Wead%2C%20Frank%20W.%20%28Frank%20Wilber%29%2C%201895-1947.",
+"role": "",
+"title": "Wead, Frank W. (Frank Wilber), 1895-1947."
+}
+],
+"created_published": "Ill[inois] : Federal Art Project, WPA, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98508376",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .S075, no. 4 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--1930-1940.",
+"title": "Theatrical productions--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Melodramas--1930-1940.",
+"title": "Melodramas--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Airplanes--1930-1940.",
+"title": "Airplanes--1930-1940."
+}
+],
+"source_modified": "2011-03-16T20:34:11Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-892 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48792_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-21T02:26:59Z",
+"control_number": "98508376",
+"place": [],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

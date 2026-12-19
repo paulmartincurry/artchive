@@ -1,0 +1,101 @@
+{
+"source_created": "1998-10-28T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05588"
+],
+"title": "The 5 & 10 [cent] store",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05588r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518346/",
+"other_control_numbers": [
+"11724551"
+],
+"notes": [
+{
+"note": "Date stamped on verso: May 24 1941.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:48Z",
+"summary": "Poster showing various items that can be purchased at a five and ten cent store, such as rings, pans, games of checkers, china, cards, clothing, and other items.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518346/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05588_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98518346",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .F537, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Variety%20stores--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Variety stores--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2007-10-04T15:33:55Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5588 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05588_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-20T22:53:48Z",
+"control_number": "98518346",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

@@ -1,0 +1,112 @@
+{
+"source_created": "1998-08-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05239",
+"https://hdl.loc.gov/loc.pnp/cph.3b48717"
+],
+"title": "Moments with genius Written by the Illinois Writers Project : presented by the Museum of Science & Industry /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05239r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "D.S.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513494/",
+"other_control_numbers": [
+"11720161"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Mar 25 1941.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T02:27:33Z",
+"summary": "Poster for a radio presentation \"Moments with genius\" by the Barnum Radio Players on radio station WBBM, showing the stylized face of a man holding a test tube.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513494/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05239_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Chicago : Illinois WPA Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98513494",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .S075, no. 3 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Museum%20of%20Science%20and%20Industry%20%28Chicago%2C%20Ill.%29--Public%20relations--1930-1950.",
+"title": "Museum of Science and Industry (Chicago, Ill.)--Public relations--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Radio%20broadcasting--Illinois--Chicago--1930-1950.",
+"title": "Radio broadcasting--Illinois--Chicago--1930-1950."
+}
+],
+"source_modified": "2007-11-05T13:41:28Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5239 (color film copy slide)\nLC-USZC2-817 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05239_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-21T02:27:33Z",
+"control_number": "98513494",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

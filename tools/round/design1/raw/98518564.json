@@ -1,0 +1,124 @@
+{
+"source_created": "1998-11-03T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.55837",
+"https://hdl.loc.gov/loc.pnp/cph.3b48908"
+],
+"title": "Planned housing fights disease",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/55800/55837r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518564/",
+"other_control_numbers": [
+"11724745"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "New York City Housing Authority - Fiorello H. La Guardia, Mayor - Langdon W. Post, Commissoner.",
+"label": null
+},
+{
+"note": "Exhibited: Germ City: Microbes, Migration, and the Metropolis, Museum of the City of New York, 1220 Fifth Avenue, New York, N.Y., 10029, September 14, 2018 - April 28, 2019.",
+"label": null
+}
+],
+"modified": "2018-07-17T06:29:32Z",
+"summary": "Poster promoting planned housing as a method to deter disease in cities, showing microorganisms.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518564/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; sheet 70.8 x 55.8 cm.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/55800/55837_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : Federal Art Project, [between 1936 and 1938]",
+"title_translation": "",
+"id": "98518564",
+"contents": "",
+"raw_collections": [
+"diof",
+"exh",
+"l5163",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .P63, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20City%20Housing%20Authority--Public%20relations--1930-1940.",
+"title": "New York City Housing Authority--Public relations--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Microorganisms--1930-1940.",
+"title": "Microorganisms--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Diseases--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Diseases--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=City%20planning--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "City planning--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Housing--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Housing--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2018-07-12T08:11:42Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-55837 (digital file from original item)\nLC-USZC2-1008 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/55800/55837_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2018-07-17T06:29:31Z",
+"control_number": "98518564",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1938]"
+}

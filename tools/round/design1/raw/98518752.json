@@ -1,0 +1,131 @@
+{
+"source_created": "1998-11-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49082"
+],
+"title": "Visit Pennsylvania Where pre-revolutionary costumes still survive /",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49082r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Katherine Milhous.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518752/",
+"other_control_numbers": [
+"11724916"
+],
+"notes": [
+{
+"note": "Signed in pencil by the artist.",
+"label": null
+},
+{
+"note": "No. 55.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 302",
+"label": null
+}
+],
+"modified": "2021-08-05T21:24:31Z",
+"summary": "Poster promoting Pennsylvania, showing head-and-shoulders portrait of a woman in eighteenth-century costume against a background of fraktur.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Lithographs--Color--1930-1940.",
+"title": "Lithographs--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Travel%20posters--1930-1940.",
+"title": "Travel posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518752/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : lithograph, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49082_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Pennsylvania] : Pennsylvania Art Project, WPA, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98518752",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .M54, no. 5 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Pennsylvania%20Dutch--1930-1940.",
+"title": "Pennsylvania Dutch--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Tourism--Pennsylvania--1930-1940.",
+"title": "Tourism--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Women--Clothing%20%26%20dress--Pennsylvania--1930-1940.",
+"title": "Women--Clothing & dress--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Frakturs%20%28Illumination%29--1930-1940.",
+"title": "Frakturs (Illumination)--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Pennsylvania--1930-1940.",
+"title": "Pennsylvania--1930-1940."
+}
+],
+"source_modified": "2020-12-17T18:52:00Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1182 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49082_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2021-08-05T21:24:30Z",
+"control_number": "98518752",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania",
+"longitude": "",
+"title": "Pennsylvania"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Milhous%2C%20Katherine%2C%201894-1977",
+"role": "artist",
+"title": "Milhous, Katherine, 1894-1977"
+}
+],
+"created_published_date": "[between 1936 and 1940]"
+}

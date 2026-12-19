@@ -1,0 +1,115 @@
+{
+"source_created": "1998-09-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05377"
+],
+"title": "Health for efficiency Free courses in health education sponsored by Adult Education Project of the Board of Education and the WPA.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05377r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516603/",
+"other_control_numbers": [
+"11722974"
+],
+"notes": [
+{
+"note": "Caption continues with course listing: Everyday problems in healthful living ; Family health and family recreation ; Problems of the child and youth ; Mental hygiene ; Home hygiene and care of the sick ; First aid ; Child care for mother's helpers' ; Camp counselors ; Hygiene of beauty.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T02:27:59Z",
+"summary": "Poster for Adult Education Project announcing free courses in health education.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516603/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05377_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York : Federal Art Project, between 1936 and 1941]",
+"title_translation": "",
+"id": "98516603",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .K358, no. 2 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Adult%20education--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Adult education--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Health care--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20education--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Health education--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2007-11-20T11:08:08Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5377 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05377_150px.jpg",
+"date": "between 1936 and 1941]",
+"created": "2016-04-21T02:27:59Z",
+"control_number": "98516603",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Kaplan%2C%20Ben",
+"role": "artist",
+"title": "Kaplan, Ben"
+}
+],
+"created_published_date": "between 1936 and 1941]"
+}

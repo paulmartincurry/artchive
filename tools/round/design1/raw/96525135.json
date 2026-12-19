@@ -1,0 +1,116 @@
+{
+"source_created": "1996-12-12T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g05063",
+"https://hdl.loc.gov/loc.pnp/cph.3b48746"
+],
+"title": "The United States' first foreign trade zone, Staten Island, city of New York, opened February 1, 1937",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05063r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Herzog.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96525135/",
+"other_control_numbers": [
+"11688157"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jan 6 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 191",
+"label": null
+}
+],
+"modified": "2016-04-21T05:55:58Z",
+"summary": "Poster for the City of New York Department of Docks, showing smokestack of ship and cargo being loaded.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96525135/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05063_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Works Progress Administration Federal Art Project, [1937]",
+"title_translation": "",
+"id": "96525135",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .H47, no. 9 (C size) [P&P]",
+"sort_date": "1937",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Shipping--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Shipping--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Smokestacks--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Smokestacks--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2007-11-20T11:03:13Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-5063 (color film copy transparency)\nLC-USZC2-846 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05063_150px.jpg",
+"date": "[1937]",
+"created": "2016-04-21T05:55:57Z",
+"control_number": "96525135",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Herzog%2C%20Harry",
+"role": "artist",
+"title": "Herzog, Harry"
+}
+],
+"created_published_date": "[1937]"
+}

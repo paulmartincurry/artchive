@@ -1,0 +1,129 @@
+{
+"source_created": "1998-08-14T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48826"
+],
+"title": "Indian art of the United States Prehistoric art living traditions - Indian art for modern living : Museum of Modern Art.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48826r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513683/",
+"other_control_numbers": [
+"11720329"
+],
+"notes": [
+{
+"note": "An exhibition prepared by the Indian Arts and Crafts Board U.S. Dept. of The Interior.",
+"label": null
+},
+{
+"note": "Attributed to Pistchal.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 77",
+"label": null
+}
+],
+"modified": "2016-04-21T02:27:37Z",
+"summary": "Poster announcing exhibition of Native American art at the Museum of Modern Art, 11 West 53 Street, New York City, showing example of Native American art.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1950.",
+"title": "Exhibition posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513683/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48826_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=United%20States.%20Indian%20Arts%20and%20Crafts%20Board",
+"role": "sponsor",
+"title": "United States. Indian Arts and Crafts Board"
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "New York : New York City W.P.A. Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98513683",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpa2pos09",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .P58, no. 3 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Museum%20of%20Modern%20Art%20%28New%20York%2C%20N.Y.%29--Exhibitions%20%26%20displays--1930-1950.",
+"title": "Museum of Modern Art (New York, N.Y.)--Exhibitions & displays--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Indians%20of%20North%20America--Arts%20%26%20crafts--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Indians of North America--Arts & crafts--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Art exhibitions--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2015-06-08T09:49:01Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-926 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48826_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-21T02:27:36Z",
+"control_number": "98513683",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

@@ -1,0 +1,124 @@
+{
+"source_created": "1993-04-22T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmscd.03760",
+"https://hdl.loc.gov/loc.pnp/cph.3b48731",
+"https://hdl.loc.gov/loc.pnp/cph.3g02615"
+],
+"title": "See America",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03760r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Frank S. Nicholson.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/93505613/",
+"other_control_numbers": [
+"11617536"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jun 28 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 133",
+"label": null
+},
+{
+"note": "Exhibited: \"The Declaration’s Promise: A Revolutionary Idea\" at the Treasures Gallery, Library of Congress, Washington, D.C., June 29, 2026 - January 8, 2027.",
+"label": null
+}
+],
+"modified": "2026-02-24T05:31:01Z",
+"summary": "Poster for the United States Travel Bureau promoting tourism, showing two cowboys on horseback by stream near desert rock formation.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Travel%20posters--1930-1940.",
+"title": "Travel posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/93505613/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; sheet 71.3 x 56 cm",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03760_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Works Progress Administration Federal Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "93505613",
+"contents": "",
+"raw_collections": [
+"00",
+"01",
+"101",
+"2",
+"diof",
+"exh",
+"l5340",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .N53, no. 4 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Tourism--1930-1940.",
+"title": "Tourism--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Cowboys--1930-1940.",
+"title": "Cowboys--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Rock%20formations--1930-1940.",
+"title": "Rock formations--1930-1940."
+}
+],
+"source_modified": "2026-02-17T15:32:36Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmscd-03760 (digital file from original)\nLC-USZC2-831 (color film copy slide)\nLC-USZC4-2615 (color film copy transparency)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03760_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2026-02-24T05:30:34Z",
+"control_number": "93505613",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Nicholson%2C%20Frank%20S.",
+"role": "artist",
+"title": "Nicholson, Frank S."
+}
+],
+"created_published_date": "[between 1936 and 1939]"
+}

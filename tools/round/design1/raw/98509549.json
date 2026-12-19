@@ -1,0 +1,115 @@
+{
+"source_created": "1998-06-16T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05201"
+],
+"title": "Picasso--40 years of his art",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05201r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98509549/",
+"other_control_numbers": [
+"11716574"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 16 1940.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:54:26Z",
+"summary": "Poster for art exhibition Feb. 1 to Mar. 3 at the Art Institute of Chicago.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98509549/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05201_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Chicago, Ill. : WPA Federal Art Project, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98509549",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .01 .P531, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Picasso%2C%20Pablo%2C--1881-1973--Exhibitions--Illinois--Chicago.",
+"title": "Picasso, Pablo,--1881-1973--Exhibitions--Illinois--Chicago."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20Institute%20of%20Chicago--Exhibitions%20%26%20displays--1930-1940.",
+"title": "Art Institute of Chicago--Exhibitions & displays--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Illinois--Chicago--1930-1940.",
+"title": "Art exhibitions--Illinois--Chicago--1930-1940."
+}
+],
+"source_modified": "2007-11-14T10:43:04Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5201 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05201_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2016-04-20T09:54:26Z",
+"control_number": "98509549",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1940]"
+}

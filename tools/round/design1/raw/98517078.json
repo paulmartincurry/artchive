@@ -1,0 +1,122 @@
+{
+"source_created": "1998-10-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05426"
+],
+"title": "Cuyahoga County Opera Association and Federal Music Project present \"Giroflé Girofla\" by Charles Le Coq Comic opera.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05426r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517078/",
+"other_control_numbers": [
+"11723409"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jul 20 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:32Z",
+"summary": "Poster for Federal Music Project presentation of \"Giroflé Girofla\" at the Alliance of Poles Hall, 6964 Broadway.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517078/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05426_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Lecocq%2C%20Charles%2C%201832-1918.",
+"role": "",
+"title": "Lecocq, Charles, 1832-1918."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Music%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Music Project (U.S.)"
+}
+],
+"created_published": "[Ohio] : Federal Art Project, 1938.",
+"title_translation": "",
+"id": "98517078",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .S35, no. 3 (B size) [P&P]",
+"sort_date": "1938",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Operas%20%26%20operettas--Ohio--1930-1940.",
+"title": "Operas & operettas--Ohio--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Comedies--1930-1940.",
+"title": "Comedies--1930-1940."
+}
+],
+"source_modified": "2007-12-10T11:26:59Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5426 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05426_150px.jpg",
+"date": "1938.",
+"created": "2016-04-20T22:53:32Z",
+"control_number": "98517078",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio",
+"longitude": "",
+"title": "Ohio"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Schuler%2C%20Earl",
+"role": "artist",
+"title": "Schuler, Earl"
+}
+],
+"created_published_date": "1938."
+}

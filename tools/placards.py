@@ -255,6 +255,21 @@ EXTRA_MAKERS = [('Mary Oliver', 1935, 2019), ('Ocean Vuong', 1988, None), ('Anne
                 ('Thomas Pynchon', 1937, None), ('Don DeLillo', 1936, None), ('Philip Roth', 1933, 2018), ('Ursula K. Le Guin', 1929, 2018),
                 ('Octavia E. Butler', 1947, 2006), ('Flannery O\'Connor', 1925, 1964), ('Truman Capote', 1924, 1984),
                 ('Tennessee Williams', 1911, 1983), ('Arthur Miller', 1915, 2005), ('Ralph Ellison', 1913, 1994),
+                # designers whose work is still in copyright (design collection, 19 Dec 2026): the canon a designer searches for.
+                ('Saul Bass', 1920, 1996), ('Paul Rand', 1914, 1996), ('Josef Müller-Brockmann', 1914, 1996), ('Armin Hofmann', 1920, 2020),
+                ('Herbert Bayer', 1900, 1985), ('Cassandre', 1901, 1968, 'Cassandre (artist)'), ('Jan Tschichold', 1902, 1974), ('Massimo Vignelli', 1931, 2014),
+                ('Milton Glaser', 1929, 2020), ('Lucian Bernhard', 1883, 1972), ('Herbert Matter', 1907, 1984), ('Alexey Brodovitch', 1898, 1971),
+                ('Wim Crouwel', 1928, 2019), ('Otl Aicher', 1922, 1991), ('Adrian Frutiger', 1928, 2015), ('Max Miedinger', 1910, 1980),
+                ('Ivan Chermayeff', 1932, 2017), ('Paula Scher', 1948, None), ('Seymour Chwast', 1931, None), ('Alvin Lustig', 1915, 1955),
+                ('Ladislav Sutnar', 1897, 1976), ('Bradbury Thompson', 1911, 1995), ('Cipe Pineles', 1908, 1991), ('Lester Beall', 1903, 1969),
+                ('Charley Harper', 1922, 2007), ('Mary Blair', 1911, 1978), ('Charles Eames', 1907, 1978), ('Ray Eames', 1912, 1988),
+                ('Dieter Rams', 1932, None), ('Marianne Brandt', 1893, 1983), ('Marcel Breuer', 1902, 1981), ('Gerd Arntz', 1900, 1988),
+                ('Varvara Stepanova', 1894, 1958), ('Tom Eckersley', 1914, 1997), ('Abram Games', 1914, 1996),
+                ('Reid Miles', 1927, 1993), ('Wes Wilson', 1937, 2020), ('Victor Moscoso', 1936, None), ('Rick Griffin', 1944, 1991),
+                ('Peter Saville', 1955, None), ('Neville Brody', 1957, None), ('David Carson', 1955, None, 'David Carson (graphic designer)'),
+                ('Shepard Fairey', 1970, None), ('Stefan Sagmeister', 1962, None), ('Barney Bubbles', 1942, 1983), ('Storm Thorgerson', 1944, 2013),
+                ('Ettore Sottsass', 1917, 2007), ('Bruno Munari', 1907, 1998), ('Fortunato Depero', 1892, 1960), ('Bertold Löffler', 1874, 1960), ('Carl Otto Czeschka', 1878, 1960), ('Stenberg brothers', 1899, 1982),
+                ('Erik Nitsche', 1908, 1998), ('Ikko Tanaka', 1930, 2002), ('Yusaku Kamekura', 1915, 1997), ('Tadanori Yokoo', 1936, None),
                 # missing makers and voices (18 Dec 2026): art makers whose work is still in copyright, the Beats, African writers.
                 # A fourth item is the Wikipedia title when it differs from the name.
                 ('Bill Traylor', 1853, 1949), ('James Van Der Zee', 1886, 1983), ('William H. Johnson', 1901, 1970, 'William H. Johnson (artist)'),

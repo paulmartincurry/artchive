@@ -1,0 +1,101 @@
+{
+"source_created": "1998-10-14T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48801"
+],
+"title": "Trends in modern art",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48801r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "S.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517385/",
+"other_control_numbers": [
+"11723707"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jan 23 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T04:14:49Z",
+"summary": "Poster for Federal Art Project exhibition of modern art at the Federal Art Gallery, 1621 Pennsylvania Blvd., Philadelphia, Pa. showing abstract work.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517385/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48801_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Pennsylvania : Designed and executed by the Pennsylvania Federal Art Project, WPA, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98517385",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .S07, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Pennsylvania--Philadelphia--1930-1940.",
+"title": "Art exhibitions--Pennsylvania--Philadelphia--1930-1940."
+}
+],
+"source_modified": "2007-11-15T10:22:06Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-901 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48801_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-20T04:14:49Z",
+"control_number": "98517385",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania--Philadelphia",
+"longitude": "",
+"title": "Pennsylvania--Philadelphia"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

@@ -1,0 +1,123 @@
+{
+"source_created": "1998-08-12T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48841"
+],
+"title": "Be wise Don't play with firecrackers : Department of Health, New York City.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48841r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513469/",
+"other_control_numbers": [
+"11720137"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Apr 16 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 234",
+"label": null
+}
+],
+"modified": "2016-04-20T08:12:12Z",
+"summary": "Poster warning of the dangers of playing with firecrackers, showing the face of a boy with an injured eye.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513469/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48841_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York : Federal Art Project, 1936 or 1937]",
+"title_translation": "",
+"id": "98513469",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 13 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20%28N.Y.%29.--Dept.%20of%20Health--1930-1940.",
+"title": "New York (N.Y.).--Dept. of Health--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children--Health%20%26%20welfare--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Children--Health & welfare--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Safety--1930-1940.",
+"title": "Safety--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Firecrackers--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Firecrackers--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2007-11-15T12:16:35Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-941 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48841_150px.jpg",
+"date": "1936 or 1937]",
+"created": "2016-04-20T08:12:12Z",
+"control_number": "98513469",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "1936 or 1937]"
+}

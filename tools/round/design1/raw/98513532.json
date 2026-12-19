@@ -1,0 +1,107 @@
+{
+"source_created": "1998-08-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05231"
+],
+"title": "Sand modeling W.P.A recreation project - Dist. no. 2 /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05231r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Shari.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513532/",
+"other_control_numbers": [
+"11720197"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Apr 3 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T06:00:25Z",
+"summary": "Poster showing a boy and a girl playing in sand.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513532/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05231_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Chicago, Ill. : WPA Federal Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98513532",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .W43, no. 3 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children%20playing%20in%20sand--Illinois--1930-1940.",
+"title": "Children playing in sand--Illinois--1930-1940."
+}
+],
+"source_modified": "2007-11-27T16:27:08Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5231 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05231_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-21T06:00:25Z",
+"control_number": "98513532",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois",
+"longitude": "",
+"title": "Illinois"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Weisberg%2C%20Shari",
+"role": "artist",
+"title": "Weisberg, Shari"
+}
+],
+"created_published_date": "[between 1936 and 1939]"
+}

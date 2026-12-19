@@ -1,0 +1,125 @@
+{
+"source_created": "1998-11-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49008"
+],
+"title": "Air raid precautions Keep cool, don't scream, don't run, prevent disorder, obey all instructions.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49008r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518711/",
+"other_control_numbers": [
+"11724879"
+],
+"notes": [
+{
+"note": "Date stamped on recto: Jan 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Hand-written in pencil on recto: Artist: Charlotte Angus.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 269",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:53Z",
+"summary": "Poster offering instructions for proper procedures during air raids.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518711/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49008_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[Pennsylvania] : Penna Art WPA, [between 1941 and 1943]",
+"title_translation": "",
+"id": "98518711",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .A54, no. 1 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Civil%20defense--Pennsylvania.",
+"title": "World War, 1939-1945--Civil defense--Pennsylvania."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Air%20raid%20drills--Pennsylvania--1940-1950.",
+"title": "Air raid drills--Pennsylvania--1940-1950."
+}
+],
+"source_modified": "2007-11-15T12:02:47Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1108 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49008_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-20T22:53:53Z",
+"control_number": "98518711",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania",
+"longitude": "",
+"title": "Pennsylvania"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Angus%2C%20Charlotte",
+"role": "artist",
+"title": "Angus, Charlotte"
+}
+],
+"created_published_date": "[between 1941 and 1943]"
+}

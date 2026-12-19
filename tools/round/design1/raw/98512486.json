@@ -1,0 +1,113 @@
+{
+"source_created": "1998-07-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05269"
+],
+"title": "The Federal Theatre Div. of W.P.A. presents \"Ten minute alibi\" [by] Anthony Armstrong A startling mystery in 3 acts.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05269r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98512486/",
+"other_control_numbers": [
+"11719235"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jul 8 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2025-03-11T06:16:47Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Ten minute alibi\" at the Waterloo Theater, showing stylized clock.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98512486/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05269_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Armstrong%2C%20Anthony%2C%201897-1976.",
+"role": "",
+"title": "Armstrong, Anthony, 1897-1976."
+}
+],
+"created_published": "[Iowa] : Federal Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "98512486",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrclock",
+"flickrppoc",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - IOWA .01 .P871, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--Iowa--1930-1940.",
+"title": "Theatrical productions--Iowa--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Clocks%20%26%20watches--1930-1940.",
+"title": "Clocks & watches--1930-1940."
+}
+],
+"source_modified": "2025-03-05T13:46:50Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5269 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05269_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2025-03-11T06:16:46Z",
+"control_number": "98512486",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Iowa",
+"longitude": "",
+"title": "Iowa"
+}
+],
+"creators": [],
+"created_published_date": "[1936 or 1937]"
+}

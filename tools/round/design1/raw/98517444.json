@@ -1,0 +1,105 @@
+{
+"source_created": "1998-10-15T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05440"
+],
+"title": "World's fair IBM show Art of 79 countries.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05440r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517444/",
+"other_control_numbers": [
+"11723765"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Aug 19 1940.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T09:42:36Z",
+"summary": "Poster for World's Fair IBM presentation of art from around the world at the Utah Art Center, 59 S. State St., Salt Lake City, Utah, showing framed illustration in orange and light blue.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517444/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05440_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Utah : Federal Art Project, 1939 or 1940]",
+"title_translation": "",
+"id": "98517444",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - UT .01 .W79, no. 1 (B size) [P&P]",
+"sort_date": "1939",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=International%20Business%20Machines%20Corporation--Exhibitions%20%26%20displays--1930-1940.",
+"title": "International Business Machines Corporation--Exhibitions & displays--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Utah--Salt%20Lake%20City--1930-1940.",
+"title": "Art exhibitions--Utah--Salt Lake City--1930-1940."
+}
+],
+"source_modified": "2007-11-15T11:31:59Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5440 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05440_150px.jpg",
+"date": "1939 or 1940]",
+"created": "2016-04-21T09:42:36Z",
+"control_number": "98517444",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Utah--Salt%20Lake%20City",
+"longitude": "",
+"title": "Utah--Salt Lake City"
+}
+],
+"creators": [],
+"created_published_date": "1939 or 1940]"
+}

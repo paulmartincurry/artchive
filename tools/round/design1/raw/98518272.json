@@ -1,0 +1,113 @@
+{
+"source_created": "1998-10-27T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48726"
+],
+"title": "Understanding the arts",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48726r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Shari.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518272/",
+"other_control_numbers": [
+"11724484"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jan 8 1942.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 175",
+"label": null
+},
+{
+"note": "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos",
+"label": null
+}
+],
+"modified": "2016-04-21T09:42:48Z",
+"summary": "Poster promoting the study of the arts, showing abstract print.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Abstract%20prints--1930-1950.",
+"title": "Abstract prints--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518272/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48726_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Ill. : Federal Art Project, WPA, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98518272",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpapos12",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .W43, no. 6 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20education--1930-1950.",
+"title": "Art education--1930-1950."
+}
+],
+"source_modified": "2011-12-12T17:49:05Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-826 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48726_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-21T09:42:48Z",
+"control_number": "98518272",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Weisberg%2C%20Shari",
+"role": "artist",
+"title": "Weisberg, Shari"
+}
+],
+"created_published_date": "[between 1936 and 1941]"
+}

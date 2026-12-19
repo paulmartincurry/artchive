@@ -1,0 +1,98 @@
+{
+"source_created": "1998-10-21T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05556"
+],
+"title": "Safety for you, for all",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05556r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517824/",
+"other_control_numbers": [
+"11724102"
+],
+"notes": [
+{
+"note": "Hand-written on verso: 10/13/36.",
+"label": null
+},
+{
+"note": "Designed by Carken.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T02:28:10Z",
+"summary": "Poster for the WPA Illinois Safety Division promoting safety, showing a civil defense symbol.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517824/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05556_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Ill. : Federal Art Project, WPA, [1936]",
+"title_translation": "",
+"id": "98517824",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .C37, no. 7 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Safety--1930-1940.",
+"title": "Safety--1930-1940."
+}
+],
+"source_modified": "2007-11-14T11:42:39Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5556 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05556_150px.jpg",
+"date": "[1936]",
+"created": "2016-04-21T02:28:10Z",
+"control_number": "98517824",
+"place": [],
+"creators": [],
+"created_published_date": "[1936]"
+}

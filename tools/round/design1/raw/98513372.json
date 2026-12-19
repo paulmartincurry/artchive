@@ -1,0 +1,107 @@
+{
+"source_created": "1998-08-12T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05312"
+],
+"title": "\"Boom Town ballyhoo\" - sponsored by the A&R Department - at the Post Gym Glee club, singers, instrumentalists, comedy sketches : selected from the \"Boom Town subdivision\" of the A&R Dept.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05312r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513372/",
+"other_control_numbers": [
+"11720053"
+],
+"notes": [
+{
+"note": "Date stamped on verso: May 14 1941.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:54:49Z",
+"summary": "Poster for New York State A&R Dept. presentation of a Boom Town ballyhoo at the Post Gym, featuring a variety of acts, showing singers on a stage.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1940-1950.",
+"title": "Theatrical posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513372/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05312_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "New York : New York State W.P.A. Art Project, [1941]",
+"title_translation": "",
+"id": "98513372",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NJ .01 .B565, no. 1 (B size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Musical%20revues%20%26%20comedies--New%20York%20%28State%29--1940-1950.",
+"title": "Musical revues & comedies--New York (State)--1940-1950."
+}
+],
+"source_modified": "2015-06-04T09:32:50Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5312 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05312_150px.jpg",
+"date": "[1941]",
+"created": "2016-04-20T09:54:49Z",
+"control_number": "98513372",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29",
+"longitude": "",
+"title": "New York (State)"
+}
+],
+"creators": [],
+"created_published_date": "[1941]"
+}

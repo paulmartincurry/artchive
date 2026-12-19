@@ -1,0 +1,117 @@
+{
+"source_created": "1998-09-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48850"
+],
+"title": "WPA Federal Music Project presents songs and piano music everybody should know Free to the public /",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48850r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "BL.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516606/",
+"other_control_numbers": [
+"11722977"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 243",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:22Z",
+"summary": "Poster for a Federal Music Project series of programs on songs and piano music at the Prospect Plaza Community Centre, 912 Union Street, Brooklyn, New York.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516606/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48850_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Music%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Music Project (U.S.)"
+}
+],
+"created_published": "[New York : Federal Art Project, between 1936 and 1941]",
+"title_translation": "",
+"id": "98516606",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .L37, no. 5 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Music--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Music--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Music%20education--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Music education--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2007-11-20T11:21:14Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-950 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48850_150px.jpg",
+"date": "between 1936 and 1941]",
+"created": "2016-04-20T22:53:22Z",
+"control_number": "98516606",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Lassen%2C%20B.",
+"role": "artist",
+"title": "Lassen, B."
+}
+],
+"created_published_date": "between 1936 and 1941]"
+}

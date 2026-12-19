@@ -1,0 +1,120 @@
+{
+"source_created": "1991-05-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48914",
+"https://hdl.loc.gov/loc.pnp/cph.3c03092"
+],
+"title": "Don't wait - 70% are doomed if treatment of syphilis is delayed for 3 years after the disease is contracted Consult a reputable physician.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48914r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/91725481/",
+"other_control_numbers": [
+"11563267"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Dec 1 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Promotional goal: U.S. G32. 1937.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 219",
+"label": null
+}
+],
+"modified": "2016-04-20T03:51:32Z",
+"summary": "Poster encouraging persons with syphilis to seek treatment as soon as possible, showing telephone dial.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/91725481/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48914_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=New%20York%20%28N.Y.%29.%20Department%20of%20Correction",
+"role": "sponsor",
+"title": "New York (N.Y.). Department of Correction"
+}
+],
+"created_published": "NYC : Works Progress Administration, Federal Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "91725481",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .D68, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Syphilis--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Syphilis--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Health care--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2013-05-23T10:51:09Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1014 (color film copy slide)\nLC-USZ62-103092 (b&w film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48914_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2016-04-20T03:51:32Z",
+"control_number": "91725481",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[1936 or 1937]"
+}

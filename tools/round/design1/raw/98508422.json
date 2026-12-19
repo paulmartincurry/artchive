@@ -1,0 +1,109 @@
+{
+"source_created": "1998-05-26T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48755"
+],
+"title": "National letter writing week, Oct. 1-7 That letter will be appreciated.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48755r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98508422/",
+"other_control_numbers": [
+"11715537"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 16 1940.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos",
+"label": null
+}
+],
+"modified": "2016-04-21T09:41:20Z",
+"summary": "Poster showing a mail carrier holding a letter.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98508422/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Chicago : Illinois WPA Art Project, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98508422",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpapos13",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .01 .N387, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Correspondence--1930-1940.",
+"title": "Correspondence--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Letter%20carriers--1930-1940.",
+"title": "Letter carriers--1930-1940."
+}
+],
+"source_modified": "2011-12-12T17:49:44Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-855 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2016-04-21T09:41:15Z",
+"control_number": "98508422",
+"place": [],
+"creators": [],
+"created_published_date": "[between 1936 and 1940]"
+}

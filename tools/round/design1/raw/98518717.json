@@ -1,0 +1,109 @@
+{
+"source_created": "1998-11-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48999"
+],
+"title": "Be careful near machinery",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48999r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518717/",
+"other_control_numbers": [
+"11724885"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Blocks by Hymen Rasdolsky.",
+"label": null
+},
+{
+"note": "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos",
+"label": null
+}
+],
+"modified": "2016-04-20T08:13:24Z",
+"summary": "Poster promoting safety in the workplace, showing a man standing by a machine.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Woodcuts--Color--1930-1950.",
+"title": "Woodcuts--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518717/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : woodblock, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48999_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Pennsylvania : Federal Art Project, W.P.A., [between 1936 and 1941]",
+"title_translation": "",
+"id": "98518717",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpapos14",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .L33, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Safety--1930-1950.",
+"title": "Safety--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Machinery--1930-1950.",
+"title": "Machinery--1930-1950."
+}
+],
+"source_modified": "2011-12-12T17:50:18Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1099 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48999_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-20T08:13:24Z",
+"control_number": "98518717",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Lachenmann%2C%20Robert",
+"role": "artist",
+"title": "Lachenmann, Robert"
+}
+],
+"created_published_date": "[between 1936 and 1941]"
+}

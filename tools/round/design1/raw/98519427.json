@@ -1,0 +1,117 @@
+{
+"source_created": "1998-12-03T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05721",
+"https://hdl.loc.gov/loc.pnp/cph.3f05722"
+],
+"title": "\"Alien corn\" by Sidney Howard",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05700/3f05721r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98519427/",
+"other_control_numbers": [
+"11725545"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:56:01Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98519427/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Howard%2C%20Sidney%20Coe%2C%201891-1939.",
+"role": "",
+"title": "Howard, Sidney Coe, 1891-1939."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[California : Federal Art Project, 1938]",
+"title_translation": "",
+"id": "98519427",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - CA .01 .A534, no. 3 (H size) [P&P]",
+"sort_date": "1938",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--California--1930-1940.",
+"title": "Theatrical productions--California--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Ocean%20liners--1930-1940.",
+"title": "Ocean liners--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Corn--1930-1940.",
+"title": "Corn--1930-1940."
+}
+],
+"source_modified": "2007-10-04T15:41:21Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5721 (color film copy slide of top half)\nLC-USZC2-5722 (color film copy slide of bottom half)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg",
+"date": "1938]",
+"created": "2016-04-20T09:56:00Z",
+"control_number": "98519427",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=California",
+"longitude": "",
+"title": "California"
+}
+],
+"creators": [],
+"created_published_date": "1938]"
+}

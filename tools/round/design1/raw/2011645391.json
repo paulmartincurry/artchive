@@ -1,0 +1,110 @@
+{
+"source_created": "2011-04-06T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.31266"
+],
+"title": "Don't gum up a book",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/31200/31266r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/2011645391/",
+"other_control_numbers": [
+"16723443"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "Purchase; Swann Galleries; 2010; (DLC/PP-2010:157.05).",
+"label": null
+}
+],
+"modified": "2016-04-21T01:05:00Z",
+"summary": "WPA poster shows a boy walking on a book with gummed up feet and hands.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/2011645391/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; 35.6 x 28 cm.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/31200/31266_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=United%20States.%20Works%20Progress%20Administration%20%28Ill.%29",
+"role": "sponsor",
+"title": "United States. Works Progress Administration (Ill.)"
+}
+],
+"created_published": "Chicago : Made by Illinois W.P.A. Art Project, [between 1936 and 1940]",
+"title_translation": "",
+"id": "2011645391",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .G75, no. 10 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Books--1930-1940.",
+"title": "Books--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Conservation%20%26%20restoration--1930-1940.",
+"title": "Conservation & restoration--1930-1940."
+}
+],
+"source_modified": "2011-04-20T17:44:58Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-31266 (digital file from original item)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/31200/31266_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2016-04-21T01:05:00Z",
+"control_number": "2011645391",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Gregg%2C%20Arlington",
+"role": "artist",
+"title": "Gregg, Arlington"
+}
+],
+"created_published_date": "[between 1936 and 1940]"
+}

@@ -1,0 +1,124 @@
+{
+"source_created": "1998-05-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48827"
+],
+"title": "Photography exhibition Photographs by the W.P.A. Federal Art Project.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48827r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98507251/",
+"other_control_numbers": [
+"11714486"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 315",
+"label": null
+},
+{
+"note": "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos",
+"label": null
+}
+],
+"modified": "2016-04-21T09:41:02Z",
+"summary": "Poster for Federal Art Project exhibition of photographs at the Hotel Nassau, Long Beach, L.I., showing camera and photograph of buildings.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1940-1950.",
+"title": "Exhibition posters--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98507251/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Federal Art Project, [1941]",
+"title_translation": "",
+"id": "98507251",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpapos20",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .V44, no. 5 (B size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--New%20York%20%28State%29--Long%20Beach--1940-1950.",
+"title": "Art exhibitions--New York (State)--Long Beach--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Cameras--1940-1950.",
+"title": "Cameras--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Photographic%20prints--1940-1950.",
+"title": "Photographic prints--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Skyscrapers--1940-1950.",
+"title": "Skyscrapers--1940-1950."
+}
+],
+"source_modified": "2015-12-03T10:56:58Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-927 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+"date": "[1941]",
+"created": "2016-04-21T09:41:01Z",
+"control_number": "98507251",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Long%20Beach",
+"longitude": "",
+"title": "New York (State)--Long Beach"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Velonis%2C%20Anthony%2C%201911-1997",
+"role": "artist",
+"title": "Velonis, Anthony, 1911-1997"
+}
+],
+"created_published_date": "[1941]"
+}

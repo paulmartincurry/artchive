@@ -1,0 +1,114 @@
+{
+"source_created": "1998-10-23T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48725"
+],
+"title": "Keep mum chum",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48725r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518047/",
+"other_control_numbers": [
+"11724296"
+],
+"notes": [
+{
+"note": "Date stamped on recto: Jan 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Hand-written on recto in pencil: Designed by William B. Finley.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 274",
+"label": null
+}
+],
+"modified": "2016-04-21T06:00:59Z",
+"summary": "Poster suggesting careless communication may be harmful to the war effort, showing an army cap and a hand sinking in water.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518047/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48725_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Missouri : Missouri W.P.A. Art Project, [between 1941 and 1943]",
+"title_translation": "",
+"id": "98518047",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - MO .F55, no. 1 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Communications.",
+"title": "World War, 1939-1945--Communications."
+}
+],
+"source_modified": "2007-11-16T10:06:49Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-825 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48725_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-21T06:00:59Z",
+"control_number": "98518047",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Finley%2C%20William%20B.",
+"role": "artist",
+"title": "Finley, William B."
+}
+],
+"created_published_date": "[between 1941 and 1943]"
+}

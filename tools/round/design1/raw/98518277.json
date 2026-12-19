@@ -1,0 +1,112 @@
+{
+"source_created": "1998-10-27T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49488"
+],
+"title": "\"Censored\" Let's censor our conversation about the war.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49400/3b49488r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518277/",
+"other_control_numbers": [
+"11724489"
+],
+"notes": [
+{
+"note": "Date stamped on recto: Jan 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T08:13:17Z",
+"summary": "Poster suggesting careless communication may be harmful to the war effort, showing a letter from a soldier stamped \"examined by 42.\"",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518277/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49400/3b49488_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "La. : WPA War Services of La., [between 1941 and 1943]",
+"title_translation": "",
+"id": "98518277",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - LA .01 .C463, no. 1 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Communications.",
+"title": "World War, 1939-1945--Communications."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Censorship--1940-1950.",
+"title": "Censorship--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Correspondence--1940-1950.",
+"title": "Correspondence--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=National%20security--1940-1950.",
+"title": "National security--1940-1950."
+}
+],
+"source_modified": "2007-10-05T15:38:51Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1588 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49400/3b49488_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-20T08:13:16Z",
+"control_number": "98518277",
+"place": [],
+"creators": [],
+"created_published_date": "[between 1941 and 1943]"
+}

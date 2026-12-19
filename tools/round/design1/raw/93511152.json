@@ -1,0 +1,123 @@
+{
+"source_created": "1993-08-16T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48997",
+"https://hdl.loc.gov/loc.pnp/cph.3c08350"
+],
+"title": "Report dog bites",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48997r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/93511152/",
+"other_control_numbers": [
+"11622261"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Mar 13 1941.",
+"label": null
+},
+{
+"note": "Food and Drug Administration.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 232",
+"label": null
+}
+],
+"modified": "2016-04-20T22:35:59Z",
+"summary": "Poster for the Cleveland Division of Health encouraging dog bite victims to report dog bites to the proper authorities, showing dog and injured hand.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1940-1950.",
+"title": "Posters--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/93511152/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48997_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Ohio : WPA Art Program, [19]41.",
+"title_translation": "",
+"id": "93511152",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .S35, no. 5 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health--1940-1950.",
+"title": "Health--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Safety--1940-1950.",
+"title": "Safety--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Dogs--1940-1950.",
+"title": "Dogs--1940-1950."
+}
+],
+"source_modified": "2007-11-27T15:34:03Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1097 (color film copy slide)\nLC-USZ62-108350 (b&w film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48997_150px.jpg",
+"date": "[19]41.",
+"created": "2016-04-20T22:35:59Z",
+"control_number": "93511152",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Schuler%2C%20Earl",
+"role": "artist",
+"title": "Schuler, Earl"
+}
+],
+"created_published_date": "[19]41."
+}

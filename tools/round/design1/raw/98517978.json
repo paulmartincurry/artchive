@@ -1,0 +1,114 @@
+{
+"source_created": "1998-10-22T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05561"
+],
+"title": "Join now The office of civilian defense needs you for decontamination squads /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05561r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "John McCrady.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517978/",
+"other_control_numbers": [
+"11724236"
+],
+"notes": [
+{
+"note": "Date stamped on recto: Jan 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:28:20Z",
+"summary": "Poster encouraging civilians to join civil defense squads, showing a man in uniform spraying a building.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517978/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05561_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "La. : W.P.A. War Services, [between 1941 and 1943]",
+"title_translation": "",
+"id": "98517978",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - LA .M33, no. 3 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Civil%20defense.",
+"title": "World War, 1939-1945--Civil defense."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Sanitation--1940-1950.",
+"title": "Sanitation--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Recruiting%20%26%20enlistment--1940-1950.",
+"title": "Recruiting & enlistment--1940-1950."
+}
+],
+"source_modified": "2007-12-10T10:01:02Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5561 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05561_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-20T14:28:20Z",
+"control_number": "98517978",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=McCrady%2C%20John%2C%201911-1968",
+"role": "artist",
+"title": "McCrady, John, 1911-1968"
+}
+],
+"created_published_date": "[between 1941 and 1943]"
+}

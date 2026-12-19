@@ -1,0 +1,115 @@
+{
+"source_created": "1998-09-30T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48830"
+],
+"title": "Federal Art Project, Works Progress Administration art exhibition by artists of the Federal Art Project ... [at the] Albany Institute of History and Art",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48830r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516718/",
+"other_control_numbers": [
+"11723084"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Sep 16 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 44",
+"label": null
+}
+],
+"modified": "2016-04-20T08:12:59Z",
+"summary": "Poster for Federal Art Project exhibition of art by WPA Federal Art Project artists at the Albany Institute of History and Art.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516718/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48830_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : WPA Federal Art Project, [between 1936 and 1938]",
+"title_translation": "",
+"id": "98516718",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .R68, no. 15 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Albany%20Institute%20of%20History%20and%20Art--Public%20relations--1930-1940.",
+"title": "Albany Institute of History and Art--Public relations--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--New%20York%20%28State%29--Albany--1930-1940.",
+"title": "Art exhibitions--New York (State)--Albany--1930-1940."
+}
+],
+"source_modified": "2007-11-27T16:40:59Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-930 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48830_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2016-04-20T08:12:59Z",
+"control_number": "98516718",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Albany",
+"longitude": "",
+"title": "New York (State)--Albany"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Rothstein%2C%20Jerome%20Henry%2C%201918-",
+"role": "artist",
+"title": "Rothstein, Jerome Henry, 1918-"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}

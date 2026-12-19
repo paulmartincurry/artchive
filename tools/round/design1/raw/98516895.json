@@ -1,0 +1,112 @@
+{
+"source_created": "1998-10-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05469"
+],
+"title": "\"Haiti\" A drama of the black Napoleon by William Du Bois : With the New York cast.",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05469r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516895/",
+"other_control_numbers": [
+"11723248"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T08:13:02Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Haiti\" at the Copley Theatre, 463 Stuart St., Boston, Mass., showing bust portrait of Toussaint Louverture.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516895/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05469_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20William%2C%201903-1997.",
+"role": "",
+"title": "Du Bois, William, 1903-1997."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[Massachusetts : Federal Art Project, 1938]",
+"title_translation": "",
+"id": "98516895",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - MASS .01 .H335, no. 1 (D size) [P&P]",
+"sort_date": "1938",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Toussaint%20Louverture%2C--1743-1803.",
+"title": "Toussaint Louverture,--1743-1803."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--Massachusetts--Boston--1930-1940.",
+"title": "Theatrical productions--Massachusetts--Boston--1930-1940."
+}
+],
+"source_modified": "2010-10-22T14:43:58Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5469 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05469_150px.jpg",
+"date": "1938]",
+"created": "2016-04-20T08:13:02Z",
+"control_number": "98516895",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Massachusetts--Boston",
+"longitude": "",
+"title": "Massachusetts--Boston"
+}
+],
+"creators": [],
+"created_published_date": "1938]"
+}

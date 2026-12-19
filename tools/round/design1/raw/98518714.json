@@ -1,0 +1,114 @@
+{
+"source_created": "1998-11-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49005"
+],
+"title": "Stop and get your free fag bag Careless matches aid the Axis.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49005r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518714/",
+"other_control_numbers": [
+"11724882"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 273",
+"label": null
+}
+],
+"modified": "2016-04-20T14:28:35Z",
+"summary": "Poster encouraging use of \"fag bag\" for disposal of matches, showing stylized Japanese soldier standing behind a tree with a match, with the rising sun in the background.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518714/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49005_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[Pennsylvania : WPA War Services Project, between 1941 and 1943]",
+"title_translation": "",
+"id": "98518714",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .H57, no. 2 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Japanese.",
+"title": "World War, 1939-1945--Japanese."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Forest%20fires--1940-1950.",
+"title": "Forest fires--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Conservation%20of%20natural%20resources--1940-1950.",
+"title": "Conservation of natural resources--1940-1950."
+}
+],
+"source_modified": "2007-11-20T11:05:53Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1105 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49005_150px.jpg",
+"date": "between 1941 and 1943]",
+"created": "2016-04-20T14:28:34Z",
+"control_number": "98518714",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Hirshman%2C%20Louis",
+"role": "artist",
+"title": "Hirshman, Louis"
+}
+],
+"created_published_date": "between 1941 and 1943]"
+}

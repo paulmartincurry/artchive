@@ -1,0 +1,130 @@
+{
+"source_created": "1996-07-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g04725",
+"https://hdl.loc.gov/loc.pnp/cph.3b48845"
+],
+"title": "Your family needs protection against syphilis Your wife or husband and children should be examined and treated if necessary.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04700/3g04725r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96514780/",
+"other_control_numbers": [
+"11678977"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jun 28 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 218",
+"label": null
+},
+{
+"note": "Published in: Eyes of the nation : a visual history of the United States / Vincent Virga and curators of the Library of Congress ; historical commentary by Alan Brinkley. New York : Knopf, 1997.",
+"label": null
+}
+],
+"modified": "2016-04-21T09:35:33Z",
+"summary": "Poster for New York State Dept. of Health encouraging examination and treatment for syphilis, showing stylized mother with child on lap.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96514780/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04700/3g04725_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Works Progress Administration Federal Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "96514780",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .V47, no. 3 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Mothers%20%26%20children--1930-1940.",
+"title": "Mothers & children--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Syphilis--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Syphilis--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--1930-1940.",
+"title": "Health care--New York (State)--1930-1940."
+}
+],
+"source_modified": "2007-11-27T16:06:38Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-4725 (color film copy transparency)\nLC-USZC2-945 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04700/3g04725_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-21T09:35:33Z",
+"control_number": "96514780",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29",
+"longitude": "",
+"title": "New York (State)"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Verschuuren%2C%20Charles",
+"role": "artist",
+"title": "Verschuuren, Charles"
+}
+],
+"created_published_date": "[between 1936 and 1939]"
+}

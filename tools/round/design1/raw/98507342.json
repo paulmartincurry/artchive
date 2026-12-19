@@ -1,0 +1,109 @@
+{
+"source_created": "1998-05-06T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49055"
+],
+"title": "\"The amazing Dr. Clitterhouse\" by Barre Lyndon",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49055r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98507342/",
+"other_control_numbers": [
+"11714570"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2025-01-14T05:41:51Z",
+"summary": "Poster for Federal Theatre Project presentation of \"The Amazing Dr. Clitterhouse\" at the Hollywood Playhouse, showing light from a suspended lamp.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98507342/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49055_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Lyndon%2C%20Barr%C3%A9%2C%201896-1972.",
+"role": "",
+"title": "Lyndon, Barré, 1896-1972."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[California : Federal Art Project, between 1936 and 1938]",
+"title_translation": "",
+"id": "98507342",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrlight",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - CA .01 .A55, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--California--1930-1940.",
+"title": "Theatrical productions--California--1930-1940."
+}
+],
+"source_modified": "2025-01-08T11:45:22Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1155 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49055_150px.jpg",
+"date": "between 1936 and 1938]",
+"created": "2025-01-14T05:41:50Z",
+"control_number": "98507342",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=California",
+"longitude": "",
+"title": "California"
+}
+],
+"creators": [],
+"created_published_date": "between 1936 and 1938]"
+}

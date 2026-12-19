@@ -1,0 +1,131 @@
+{
+"source_created": "1998-08-20T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.04892",
+"https://hdl.loc.gov/loc.pnp/cph.3f05333"
+],
+"title": "Just one long step to Sea Cliff, L.I. By land or water : 250 feet above sea level : No mosquitos!",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/04800/04892r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98514124/",
+"other_control_numbers": [
+"11720715"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "Date stamped on verso: Feb 2 1939.",
+"label": null
+},
+{
+"note": "Sponsored by the village of Sea Cliff.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T09:42:12Z",
+"summary": "Poster promoting Sea Cliff, Long Island for tourism, showing buildings of the New York World's Fair.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Travel%20posters--1930-1940.",
+"title": "Travel posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98514124/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/04800/04892_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : WPA Federal Art Project, Dis. 4, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98514124",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpa2pos11",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .J88, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20World%27s%20Fair--%281939-1940%20%3A--New%20York%2C%20N.Y.%29--Buildings.",
+"title": "New York World's Fair--(1939-1940 :--New York, N.Y.)--Buildings."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Tourism--New%20York%20%28State%29--Sea%20Cliff--1930-1940.",
+"title": "Tourism--New York (State)--Sea Cliff--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Sea%20Cliff%20%28N.Y.%29--1930-1940.",
+"title": "Sea Cliff (N.Y.)--1930-1940."
+}
+],
+"source_modified": "2015-08-14T14:50:52Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-04892 (digital file from original)\nLC-USZC2-5333 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/04800/04892_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-21T09:42:11Z",
+"control_number": "98514124",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Sea%20Cliff",
+"longitude": "",
+"title": "New York (State)--Sea Cliff"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York--Sea%20Cliff%20",
+"longitude": "",
+"title": "New York--Sea Cliff "
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%2C%20N.Y.%29",
+"longitude": "",
+"title": "New York, N.Y.)"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

@@ -1,0 +1,115 @@
+{
+"source_created": "1998-08-19T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05332",
+"https://hdl.loc.gov/loc.pnp/cph.3j00205"
+],
+"title": "John is not really dull - he may only need his eyes examined",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05332r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513999/",
+"other_control_numbers": [
+"11720607"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Dec 1 1937.",
+"label": null
+},
+{
+"note": "Sponsored by Town of Hempstead, W.H. Runcie, M.D., Health Officer.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:08Z",
+"summary": "Poster recommending eye examinations for children having difficulty learning, showing a woman holding an eye chart(?) in front of a boy reading a book.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513999/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05332_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : W.P.A. Fed. Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "98513999",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpa2pos18",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .J64, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children--Health%20%26%20welfare--New%20York%20%28State%29--Hempstead--1930-1940.",
+"title": "Children--Health & welfare--New York (State)--Hempstead--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children--Education--New%20York%20%28State%29--Hempstead--1930-1940.",
+"title": "Children--Education--New York (State)--Hempstead--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Eye%20examinations--New%20York%20%28State%29--Hempstead--1930-1940.",
+"title": "Eye examinations--New York (State)--Hempstead--1930-1940."
+}
+],
+"source_modified": "2015-06-08T09:56:51Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5332 (color film copy slide)\nLC-USZCN4-205 (color film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05332_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2016-04-20T22:53:07Z",
+"control_number": "98513999",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Hempstead",
+"longitude": "",
+"title": "New York (State)--Hempstead"
+}
+],
+"creators": [],
+"created_published_date": "[1936 or 1937]"
+}

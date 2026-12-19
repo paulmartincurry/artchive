@@ -1,0 +1,108 @@
+{
+"source_created": "1998-05-06T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49054"
+],
+"title": "\"Bird of paradise\" by Richard Walton Tully",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49054r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98507359/",
+"other_control_numbers": [
+"11714582"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:26:45Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Bird of Paradise\" at the Belasco Theatre, showing a woman wearing a bikini top and skirt, standing next to a palm tree.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1950.",
+"title": "Theatrical posters--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98507359/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49054_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Tully%2C%20Richard%20Walton%2C%201877-1945.",
+"role": "",
+"title": "Tully, Richard Walton, 1877-1945."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[California : Federal Art Project, between 1936 and 1941]",
+"title_translation": "",
+"id": "98507359",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - CA .01 .B549, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--California--1930-1950.",
+"title": "Theatrical productions--California--1930-1950."
+}
+],
+"source_modified": "2007-10-04T16:33:57Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1154 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49054_150px.jpg",
+"date": "between 1936 and 1941]",
+"created": "2016-04-20T14:26:45Z",
+"control_number": "98507359",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=California",
+"longitude": "",
+"title": "California"
+}
+],
+"creators": [],
+"created_published_date": "between 1936 and 1941]"
+}

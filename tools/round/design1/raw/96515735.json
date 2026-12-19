@@ -1,0 +1,102 @@
+{
+"source_created": "1996-08-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g13592",
+"https://hdl.loc.gov/loc.pnp/cph.3g04739"
+],
+"title": "Haiti, a drama of the black Napoleon, by William Du Bois, Lafayette Theatre",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13500/3g13592r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96515735/",
+"other_control_numbers": [
+"11679814"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 116",
+"label": null
+}
+],
+"modified": "2022-10-25T05:35:14Z",
+"summary": "Poster showing stylized black Napoleon.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--American--Color--1930-1940.",
+"title": "Screen prints--American--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--American--1930-1940.",
+"title": "Theatrical posters--American--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96515735/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13500/3g13592_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "funder/sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[1938]",
+"title_translation": "",
+"id": "96515735",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 1 (C size) [P&P]",
+"sort_date": "1938",
+"subjects": [],
+"source_modified": "2022-10-18T14:47:31Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-13592 (color film copy transparency)\nLC-USZC4-4739 (color film copy transparency)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13500/3g13592_150px.jpg",
+"date": "[1938]",
+"created": "2022-10-25T05:35:13Z",
+"control_number": "96515735",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "[1938]"
+}

@@ -1,0 +1,141 @@
+{
+"source_created": "1996-06-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.52097",
+"https://hdl.loc.gov/loc.pnp/cph.3b49032",
+"https://hdl.loc.gov/loc.pnp/cph.3b38140"
+],
+"title": "Better housing The solution to infant mortality in the slums.",
+"related_items": [],
+"medium_brief": "1 print on board :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/52000/52097r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96510351/",
+"other_control_numbers": [
+"11675109"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "New York City Housing Authority - Fiorello H. La Guardia, Mayor - Langdon W. Post, Commissioner.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatley Press, c1987, no. 314",
+"label": null
+},
+{
+"note": "Forms part of: Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Exhibited: \"Living in America : Frank Lloyd Wright, Harlem, and Modern Housing\" at the Wallach Art Gallery, Columbia University, New York, N.Y., Sept. - Dec. 2017.",
+"label": null
+}
+],
+"modified": "2017-06-06T04:52:29Z",
+"summary": "Poster promoting better housing as a solution for high rates of infant mortality in the slums, showing a planned housing community and in the background a crossed-out telescopic view of tenement housing.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96510351/marc/",
+"mediums": [
+{
+"medium": "1 print on board : color silkscreen ; sheet 71 x 56 cm (poster format)",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/52000/52097_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : Federal Art Project [between 1936 and 1938]",
+"title_translation": "",
+"id": "96510351",
+"contents": "",
+"raw_collections": [
+"00",
+"001",
+"diof",
+"exh",
+"l5123",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .V44, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20City%20Housing%20Authority--Public%20relations--1930-1940.",
+"title": "New York City Housing Authority--Public relations--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Housing--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Housing--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Infants--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Infants--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Death--1930-1940.",
+"title": "Death--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=City%20planning--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "City planning--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2017-05-30T14:40:10Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-52097 (digital file from original print)\nLC-USZC2-1132 (color film copy slide)\nLC-USZ62-91802 (b&w film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/52000/52097_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2017-06-06T04:52:28Z",
+"control_number": "96510351",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Velonis%2C%20Anthony%2C%201911-1997",
+"role": "artist",
+"title": "Velonis, Anthony, 1911-1997"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}
