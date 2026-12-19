@@ -394,7 +394,7 @@
     const art = S.filter(w => !/^LIT-/.test(w.id)), lit = S.length - art.length, noted = O.D ? art.filter(w => (O.D[w.id] || {}).note).length : null;
     push({ name: 'The archive', ok: true, n: S.length, note: art.length.toLocaleString() + ' art, ' + lit.toLocaleString() + ' words' + (noted != null ? ', ' + Math.round(noted / art.length * 1000) / 10 + '% of art with a note' : '') });
     const pageRow = (name, url) => fetch(url, { cache: 'no-store' }).then(r => push({ name, ok: r.ok, note: r.ok ? '' : 'answered ' + r.status })).catch(() => push({ name, ok: false, note: 'no answer' }));
-    await Promise.all([pageRow('The wall (index.html)', 'index.html?h=' + Date.now()), pageRow('Sitemap', 'sitemap.xml?h=' + Date.now()), pageRow('Search and notes (detail.json)', 'data/detail.json?h=' + Math.floor(Date.now() / 600000))]);
+    await Promise.all([pageRow('The wall (index.html)', 'index.html?h=' + Date.now()), pageRow('Sitemap', 'sitemap.xml?h=' + Date.now()), pageRow('Search and notes (detail.json)', (O.DATA || '') + 'data/detail.json?h=' + Math.floor(Date.now() / 600000))]);
     await fetch('https://api.github.com/repos/paulmartincurry/artchive/commits?per_page=1').then(r => r.ok ? r.json() : Promise.reject(r.status))
       .then(a => push({ name: 'GitHub (the repository)', ok: true, note: a[0] ? 'last change ' + ago(new Date(a[0].commit.committer.date).getTime()) : '' }))
       .catch(e => push({ name: 'GitHub (the repository)', ok: e === 403 ? null : false, note: e === 403 ? 'rate-limited, try later' : 'no answer' }));

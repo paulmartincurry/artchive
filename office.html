@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head>
+<script>if(location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Back office · The Open Artchive</title>
@@ -368,14 +369,16 @@ html.locked #gate{display:flex}
   // ---- the archive ----
   let W = [], byId = {}, D = null;
   const v = Math.floor(Date.now() / 600000);
-  const s = document.createElement('script'); s.src = 'data/site.js?o' + v;
+  // The big data files come straight from GitHub Pages (same files, CORS open), so they don't count against Vercel's free plan.
+  const DATA = /(^|\.)openartchive\.com$/.test(location.hostname) ? 'https://paulmartincurry.github.io/artchive/' : '';
+  const s = document.createElement('script'); s.src = DATA + 'data/site.js?o' + v;
   s.onload = () => { W = (window.SEED_WORKS || []).filter(w => !w._broken); W.forEach(w => byId[w.id] = w);
     const A = window.SEED_WORKS || [], art = A.filter(w => !/^LIT-/.test(w.id)).length;
     $('sBig').textContent = art.toLocaleString(); $('sWords').textContent = 'works of art, and ' + (A.length - art).toLocaleString() + ' pieces of writing.';
     $('fMsg').textContent = ''; draw(); document.dispatchEvent(new Event('off:works')); };
   s.onerror = () => { $('fMsg').textContent = 'The archive did not load. Reload the page.'; };
   document.head.appendChild(s);
-  fetch('data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); document.dispatchEvent(new Event('off:detail')); }).catch(() => {});
+  fetch(DATA + 'data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); document.dispatchEvent(new Event('off:detail')); }).catch(() => {});
   const det = w => (D && D[w.id]) || {};
   const isLit = w => /^LIT-/.test(w.id);
   const img = w => { const u = w.imageUrl || ''; return /^https?:/.test(u) ? u : SITE + u.replace(/^\.?\//, ''); };
@@ -842,7 +845,7 @@ ${endMark()}
     show((L.ids || []).map(i => byId[i]).filter(Boolean), "This week's desk. " + (L.why ? L.why + ' ' : ''));
     location.hash = 'letters';
   }
-  window.OFF = { issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad,
+  window.OFF = { DATA, issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad,
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();
