@@ -1,4 +1,4 @@
-# The Artchive — how the app works
+# The Open Artchive — how the app works
 
 Moved word for word from CLAUDE.md's "How it's built" on 13 Dec 2026 (housekeeping), in the old order. These paragraphs describe parts of the app as they were built; the dates say when. Where a later paragraph changes an earlier one, the later one wins, and CLAUDE.md wins over both.
 

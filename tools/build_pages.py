@@ -222,7 +222,7 @@ def main():
             full = '../' + full
         src = w.get('sourceUrl') or ''
         src = src if src.startswith('http') else ''
-        body.append(f'<p class="go"><a href="{app}">Open in The Artchive</a>' + (f'<a href="{esc(full)}" target="_blank" rel="noopener">Full-size file ↗</a>' if full else '')
+        body.append(f'<p class="go"><a href="{app}">Open in The Open Artchive</a>' + (f'<a href="{esc(full)}" target="_blank" rel="noopener">Full-size file ↗</a>' if full else '')
                     + (f'<a href="{esc(src)}" target="_blank" rel="noopener">{"Source text" if is_lit else "Source record"} ↗</a>' if src else '') + '</p>')
         # The front door: neighbours, the maker's other work, and the way onto the wall.
         like = [by_id[i] for i in near.get(w['id'], []) if i in by_id and by_id[i].get('slug')][:4 if is_lit else 6]
@@ -256,7 +256,7 @@ def main():
                 ld['image'] = {k: v for k, v in ld['image'].items() if v}
         ld.update({'dateCreated': str(w.get('dateLabel') or '') or None, 'description': note or None,
                    'url': f'{SITE}w/{w["slug"]}.html',
-                   'isPartOf': {'@type': 'WebSite', 'name': 'The Artchive', 'url': SITE}})
+                   'isPartOf': {'@type': 'WebSite', 'name': 'The Open Artchive', 'url': SITE}})
         ld_json = json.dumps({k: v for k, v in ld.items() if v is not None}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -264,15 +264,15 @@ def main():
 <script type="application/ld+json">{ld_json}</script>
 <script>var b=location.search.match(/[?&]b=([^&#]+)/);if(b)location.replace('../index.html#b='+b[1])</script>
 <link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml"><link rel="icon" href="{SITE}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{SITE}apple-touch-icon.png">
-<title>{esc(title)} — {esc(maker)} · The Artchive</title>
+<title>{esc(title)} — {esc(maker)} · The Open Artchive</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{SITE}w/{w["slug"]}.html">
 <meta property="og:title" content="{esc(title)} — {esc(maker)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}w/{w["slug"]}.html">
-<meta property="og:site_name" content="The Artchive">
-{f'<meta property="og:image" content="{esc(img)}"><meta property="og:image:alt" content="{esc(title)}, {esc(maker)}">' if img else f'<meta property="og:image" content="{SITE}images/og-artchive.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Artchive">'}
+<meta property="og:site_name" content="The Open Artchive">
+{f'<meta property="og:image" content="{esc(img)}"><meta property="og:image:alt" content="{esc(title)}, {esc(maker)}">' if img else f'<meta property="og:image" content="{SITE}images/og-artchive.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Open Artchive">'}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)} — {esc(maker)}"><meta name="twitter:description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -306,7 +306,7 @@ footer{{margin-top:54px;padding-top:22px;padding-bottom:64px;border-top:1px soli
 footer a{{margin-left:10px}}
 </style></head>
 <body>
-<header><a class="wm" href="../index.html">The Artchive</a><form action="../index.html" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search The Artchive" autocomplete="off"></form></header>
+<header><a class="wm" href="../index.html">The Open Artchive</a><form action="../index.html" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search The Open Artchive" autocomplete="off"></form></header>
 <main>
 {chr(10).join(body)}
 </main>

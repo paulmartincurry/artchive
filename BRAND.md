@@ -1,10 +1,10 @@
-# The Artchive brand book
+# The Open Artchive brand book
 
-The source for how The Artchive looks, sounds and travels. First written 9 Dec 2026 from what the site already used; rewritten 19 Dec 2026 after Paul's two rounds of picks (the brand book click-through and the design explore). Everything marked **Decided** is Paul's call and is live. A new icon, colour, button kind or export goes in this file.
+The source for how The Open Artchive looks, sounds and travels. First written 9 Dec 2026 from what the site already used; rewritten 19 Dec 2026 after Paul's two rounds of picks (the brand book click-through and the design explore). Everything marked **Decided** is Paul's call and is live. A new icon, colour, button kind or export goes in this file.
 
 ## 1. What it is
 
-**The Artchive** is iconic art and short, powerful writing for creative people. It is free, and every picture is free to use, client work included.
+**The Open Artchive** is iconic art and short, powerful writing for creative people. It is free, and every picture is free to use, client work included.
 
 - **The one line** (bios, press, link previews): "Iconic art and short, powerful writing for creative people."
 - **North star:** art belongs to the people. Take it and go make something.
@@ -15,13 +15,14 @@ The source for how The Artchive looks, sounds and travels. First written 9 Dec 2
 
 ## 2. The name
 
-- Written **The Artchive**, capital T, always, mid-sentence too ("Welcome to The Artchive", "Not in The Artchive"). **Decided.**
-- Never "the Artchive", "Artchive" alone in a sentence, or "ARTCHIVE" outside the wordmark.
-- The newsletter is **Notes from The Artchive**.
+- **Renamed 19 Dec 2026 (Paul's pick), from The Artchive.** artchive.com (Mark Harden's art site, 1998) and its Wikipedia page, titled "The Artchive", own the old name in search and in what AI assistants know. The name reads as "The Open Art Archive" folded together; animation may show that long form pushing into the name, and nowhere else uses it. The arch favicon stays (the A of Artchive). Code names keep `artchive` (ids, storage keys, events, file names, the repo, GoatCounter and Buttondown usernames, the curator inbox address). **Decided.**
+- Written **The Open Artchive**, capital T, always, mid-sentence too ("Welcome to The Open Artchive", "Not in The Open Artchive"). **Decided.**
+- Never "the Open Artchive", "Open Artchive" or "Artchive" alone in a sentence, "Artchives", or the name in capitals outside the wordmark.
+- The newsletter is **Notes from The Open Artchive**.
 
 ## 3. The marks
 
-- **Wordmark:** THE ARTCHIVE, Cormorant Garamond 500, capitals, tracked wide at `0.3em`, everywhere, in plain text colour. **Decided.** No lockup, no tagline beside it. On a canvas it is always Cormorant, never Inter (fixed on the collage, poster and swatch card, 19 Dec 2026).
+- **Wordmark:** THE OPEN ARTCHIVE, Cormorant Garamond 500, capitals, tracked wide at `0.3em`, everywhere, in plain text colour. **Decided.** No lockup, no tagline beside it. On a canvas it is always Cormorant, never Inter (fixed on the collage, poster and swatch card, 19 Dec 2026).
 - **The arch:** an arch that is also an A, cream `#f1ece3` on oxblood `#7a2420`, stroke 5 on a 64 grid. Files: `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`.
 - **Where the arch works:** the browser tab, the profile picture, and as an **end mark**: the close of every letter and the last frame of every reel or slide set. **Decided.** It never sits in the site header beside the wordmark.
 - **Profile picture:** cream arch on oxblood, `images/social/avatar-1024.png` (the arch is drawn smaller there so a circle crop never touches it). **Decided.**
@@ -60,7 +61,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## 6. Words
 
-- **Who speaks:** "we", The Artchive. **Decided.** The newsletter is sent as The Artchive. The site itself has no voice beyond the notes; Paul's taste shows in the curation.
+- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent as The Open Artchive. The site itself has no voice beyond the notes; Paul's taste shows in the curation.
 - **Spelling:** American, in every word a visitor reads: Color, gray, centered. **Decided.**
 - **Circa** is "ca." (ca. 1818). **Decided.** `tools/design/holders.py` `circa()`.
 - **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. **Decided.** `data/works.js` keeps the full name; `tools/design/holders.py` holds the list and `build_pages.py` applies it. The city stays where the name alone is ambiguous (National Gallery, London).
@@ -124,7 +125,7 @@ Adding one: draw it on the same grid and stroke, give it a label and a tip, and 
 The work isn't ours and what people make is theirs, so our name is a signature, never a stamp.
 
 - **Prints carry nothing of ours. Decided.** The caption is the work's own label.
-- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
+- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Open Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
 - **No accent colour on exports.** Looks are Dark (the site's black), Paper (`#f1ece3` with `#161514`) and, for Pair, Full bleed and Line only.
 - **Pair card:** picture, line in Cormorant italic, writer in tracked caps, one hairline, credits small, wordmark right. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
 - **Swatch card:** five colours as tall bands with hex and nearest pigment, the work's title in Cormorant, its label small.
@@ -133,7 +134,7 @@ The work isn't ours and what people make is theirs, so our name is a signature, 
 
 ## 11. The newsletter
 
-Notes from The Artchive, twice a week, sent as The Artchive from Buttondown (`classic` template). One template for every letter; built in the back office.
+Notes from The Open Artchive, twice a week, sent as The Open Artchive from Buttondown (`classic` template). One template for every letter; built in the back office.
 
 - **Masthead: journal. Decided.** Wordmark left, issue number right ("No. 12", no date), one hairline under.
 - **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
@@ -169,7 +170,7 @@ Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Insta
 
 Closed on 19 Dec 2026, for the record:
 
-- **The board's reference sheet** (Saved, Tear sheet, Reference; wrongly called the flash sheet here before). Each label is the number, the title in ink over up to two lines, then maker and date, quieter; no dashes, nothing clipped unless a title runs past two lines. The foot is a hairline, the board's name and count on the left, the wordmark in Cormorant at 0.3em on the right, behind the same "Show 'The Artchive'" switch. The cut sheet's wordmark is Cormorant too.
+- **The board's reference sheet** (Saved, Tear sheet, Reference; wrongly called the flash sheet here before). Each label is the number, the title in ink over up to two lines, then maker and date, quieter; no dashes, nothing clipped unless a title runs past two lines. The foot is a hairline, the board's name and count on the left, the wordmark in Cormorant at 0.3em on the right, behind the same "Show 'The Open Artchive'" switch. The cut sheet's wordmark is Cormorant too.
 - **Light mode.** The choice is remembered (`localStorage pvLight`) and the opening screen follows it. On paper a card is held by a hairline and a faint shadow, never a dark one; the mood wash on writing cards is halved; Share's outline and Studio's divider use the border variables (they were white lines on paper); on a phone, Back to wall sits on a paper chip.
 - **The open work on tall screens.** The tool row follows the folds, 30px under them, instead of sitting at the foot of an empty panel (desktop widths only).
 

@@ -1,4 +1,4 @@
-// The Artchive, site settings (10 Dec 2026). Loaded by index.html, every w/ page and office.html.
+// The Open Artchive, site settings (10 Dec 2026). Loaded by index.html, every w/ page and office.html.
 // Only public values go here: this file is in a public repo. Keys and the subscriber list never do.
 //   goatcounter: the code from your GoatCounter address (for https://artchive.goatcounter.com, write 'artchive').
 //   buttondown:  your Buttondown username (for https://buttondown.com/artchive, write 'artchive').

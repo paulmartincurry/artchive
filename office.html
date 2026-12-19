@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Back office · The Artchive</title>
+<title>Back office · The Open Artchive</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -188,7 +188,7 @@ html.locked #gate{display:flex}
 </style>
 <script>try{if(localStorage.getItem('officeOpen')!=='j5ziLb0S')document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
 </head><body>
-<form id="gate" autocomplete="off"><div class="cap">THE ARTCHIVE · BACK OFFICE</div><input id="gatePw" type="password" aria-label="Password" autofocus><div class="msg" id="gateMsg"></div></form>
+<form id="gate" autocomplete="off"><div class="cap">THE OPEN ARTCHIVE · BACK OFFICE</div><input id="gatePw" type="password" aria-label="Password" autofocus><div class="msg" id="gateMsg"></div></form>
 <script>
 (function(){
   const SALT='XnuL6IdLPZ4Yt3I/4MQOeA==', IT=210000, HASH='j5ziLb0SqZQo4KybO9gYM+UQdxSh46rqGU69en67lMg=';
@@ -205,7 +205,7 @@ html.locked #gate{display:flex}
 </script>
 <div class="wrap">
 <header>
-  <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
+  <a class="wm" href="index.html">THE OPEN ARTCHIVE<small>BACK OFFICE</small></a>
   <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
   <a class="cap out" href="index.html">The wall</a>
 </header>
@@ -525,7 +525,7 @@ html.locked #gate{display:flex}
   function masthead() {
     const c = L(), left = true;   // 19 Dec 2026 (Paul, design explore pick 5): journal masthead, wordmark left, issue number right, one hairline
     const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
-    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5.4px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE ARTCHIVE</span></a>`;
+    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5.4px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE OPEN ARTCHIVE</span></a>`;
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
     return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
@@ -552,7 +552,7 @@ html.locked #gate{display:flex}
   // Buttondown's own variable, filled in when the letter is sent.
   function endMark() {
     const c = L(), lk = (h, t) => `<a href="${h}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};">${t}</span></a>`;
-    return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
+    return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Open Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
 <div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:22px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
   }
   function emailHtml() {
@@ -570,7 +570,7 @@ ${tailBlock()}
 ${endMark()}
 </table></td></tr></table>`;
   }
-  const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;
+  const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Open Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;
   const CANVAS_CSS = `<base target="_blank"><style>
     [data-e]{outline:1px dashed transparent;outline-offset:4px;cursor:text;border-radius:1px}
     [data-e]:hover{outline-color:rgba(158,154,146,.45)} [data-e]:focus{outline:1px solid rgba(158,154,146,.8)}

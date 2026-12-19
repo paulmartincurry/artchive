@@ -54,7 +54,7 @@ def write(root, site, works, movements, span):
         bits = ', '.join(x for x in [w.get('artist'), w.get('dateLabel'), None if w.get('itemType') == 'literature' else w.get('museum')] if x)
         return f'- [{w["title"]}]({site}w/{w["slug"]}.html): {bits}\n'
 
-    s = ('# The Artchive\n\n'
+    s = ('# The Open Artchive\n\n'
          '> An archive of public domain art, works, and words, actively sourced from international museums and institutions.\n\n'
          'Iconic art and short, powerful writing for creative people.\n\n'
          f'- {len(art):,} artworks held by {holders:,} museums, libraries, archives and collections, from {countries} countries and territories, and {len(lit):,} pieces of writing.\n'
