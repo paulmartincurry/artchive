@@ -1,0 +1,30 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Famine1922Rus.jpg), fetched 19 Dec 2026:
+File name: Famine1922Rus.jpg
+== {{int:filedesc}} ==
+{{Information
+| description = {{uk|Плакат помощи голодающим России 1922}} {{en|Russian famine relief poster 1922}}
+| source      = Козлов А. М. Д. С. Моор. М.-Л., 1949; 
+| date        = 1922
+| author      = {{Creator:Dmitry Moor}}
+}}
+{{PD-Russia-expired}}
+{| border="1"
+! date/time || username || resolution || size || edit summary
+|----
+| 2009-04-03T19:45:03Z || Jo0doe || 237×350 || 20345 || <nowiki>{{зображення
+| Опис       = Плакат помощи голодающим России 1922
+| Джерело       = 
+| Час створення = 1922
+| Автор          = Д.С.Моор
+}}
+{{PD-old}}</nowiki>
+|}
+[[Category:1922 posters of the Soviet Union]]
+[[Category:Posters by Dmitry Moor]]
+[[Category:Posters of Russia to be categorised by subject]]
+[[Category:Spiders in propaganda]]
+[[Category:Famine in Russia, 1921-1922]]
+[[Category:The return from rent-free lease of church valuables in Russia in 1922]]
+
+Evidence strings:
+Russian famine relief poster 1922

@@ -1,0 +1,36 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Harper's_Poster_-_January_1895_-_Edward_Penfield.jpg), fetched 19 Dec 2026:
+File name: Brooklyn Museum - Harper's Poster - January 1895 - Edward Penfield.jpg
+{{Allow Overwriting}}
+== {{int:filedesc}} ==
+{{Artwork
+ | Artist            = {{Creator:Edward Penfield}}
+ | Title             = ''Harper's Poster - January 1895''
+ | Year              = {{other_date|~|1895}}
+ | Technique         = {{Technique|lithograph|wove paper}}
+ | Dimensions        = {{Size|cm|45.7|32.8}}
+ | Institution       = {{Institution:Brooklyn Museum}}
+ | Location          = {{Brooklyn Museum location|collection=american art}} 
+ | Credit_line       = {{painting-provenanceorcl|Dick S. Ramsay Fund}}
+ | Inscriptions      = {{inscription|}}
+ | Notes             = 
+ | Source            = [http://www.brooklynmuseum.org/opencollection/objects/67295/Harpers_Poster_-_January_1895 Online Collection] of [[w:Brooklyn Museum|Brooklyn Museum]]; Photo: Brooklyn Museum, 53.167.10_transpc002.jpg
+ | accession number  = [http://www.brooklynmuseum.org/opencollection/objects/67295/Harpers_Poster_-_January_1895 53.167.10]
+ | Permission        = {{Brooklyn_Museum-no_known_restrictions}}
+ | Other_versions    = 
+}}
+
+== {{int:license-header}} ==	
+{{PD-Art|PD-old-70}}
+
+[[Category:Posters by Edward Penfield]]
+[[Category:American prints in the Brooklyn Museum]]
+[[Category:Dick S. Ramsay Fund]]
+[[Category:Harper's Magazine posters, 1895|01]]
+
+From https://en.wikipedia.org/wiki/Edward_Penfield (fetched 19 Dec 2026):
+evolution of graphic design. ==Youth and training== He was born June 2, 1866, in Brooklyn, New York, to Ellen Lock Moore and Josiah B. Penfield. He first studied at New York's Art Students League. He worked under George de Forest Brush, who was known for his romantic scenes of American Indian life. He first worked for Harper's Weekly and later became art director. He developed his own unique style of simplified figures with bold outlines in settings free of extraneous detail. He believed, "A design that needs study is not a poster, no matter how well executed." He wrote and published a book titled Holland Sketches, which was published by Scribner's in 1907. 
+
+Evidence strings:
+Harper's Poster - January 1895
+Size|cm|45.7|32.8
+He first worked for Harper's Weekly and later became art director.

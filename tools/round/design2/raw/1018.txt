@@ -1,0 +1,48 @@
+File name: Olympia ... Rêve de Noël, pantomime en 3 tableaux ... (avec) Liane de Pougy et Rose Demay - affiche - Orazi - btv1b9012433z.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Orazi, Manuel (1860-1934). Illustrateur
+ |title              = Olympia ... Rêve de Noël, pantomime en 3 tableaux ... [avec] Liane de Pougy et Rose Demay : [affiche] / Orazi
+ |description        = {{fr|1=Sujet : Théâtre
+Pantomimes
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Impr. Lemercier ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1896
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=1150|height=112}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb41040335x}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DO-1 (ORAZI,Manuel)-GRAND ROUL}}
+{{ARK-BNF|ark:/12148/btv1b9012433z}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Posters from Gallica]]
+[[Category:1896 posters of France]]
+[[Category:Posters of Liane de Pougy]]
+[[Category:Posters of the Paris Olympia]]
+[[Category:Le Rêve de Noël]]
+[[Category:Posters by Manuel Orazi]]
+[[Category:Rose Demay]]

@@ -1,0 +1,39 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Privat-Livemont-Cercle_Artistique_de_Schaerbeek-1900.jpg), fetched 19 Dec 2026:
+File name: Privat-Livemont-Cercle Artistique de Schaerbeek-1900.jpg
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           = {{Creator:T. Privat-Livemont}}
+ |title            = Cercle Artistique de Schaerbeek
+ |description      = 
+ |date             = 1900
+ |medium           = {{technique|lithograph}}
+ |dimensions       = 
+ |institution      = 
+ |location         = 
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = [http://www.yaneff.com/index.html Yaneff.com gallery], [http://www.yaneff.com/html/plates/pl212.html Plate 212]
+ |permission       = Public domain.
+ |other_versions   = 
+}}
+
+{{Creator:T. Privat-Livemont}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1936}}
+
+[[Category:1900 posters of Belgium]]
+[[Category:Exhibition posters of Belgium]]
+[[Category:Posters by Henri Privat-Livemont]]
+
+From https://en.wikipedia.org/wiki/Henri_Privat-Livemont (fetched 19 Dec 2026):
+n the studios of Lemaire (for the interior decoration of the Hôtel de Ville), and of Lavastre and Duvignaud (painting stage sets for the Opéra Garnier and the Comédie Française). He exhibited in the Paris Salon in 1886 and 1887. On 23 July 1889 he married Madeleine Brown, and shortly after marriage returned to Schaarbeek to work as a painter and interior designer, establishing his own studio in 1890. During this period he also produced a number of portraits. From 1891 he was also a professor of drawing and ornamental design at the industrial design school in Schaarbeek, teaching alongside Adolphe Crespin, Paul Hankar and Paul Saintenoy. From 1893 to 1902 he painted a number of grand ceilings i
+
+Evidence strings:
+Cercle Artistique de Schaerbeek
+date = 1900
+returned to Schaarbeek to work as a painter and interior designer, establishing his own studio in 1890

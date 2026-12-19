@@ -1,0 +1,39 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's_(for)_Christmas_LCCN2002720209.jpg), fetched 19 Dec 2026:
+File name: Harper's (for) Christmas LCCN2002720209.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] Christmas
+''Abstract/medium:'' 1 print (poster) : color ; 65 x 52 cm.}}
+|date=1895
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002720209
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48300/3b48370r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002720209/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b48370}}
+|other_versions=<gallery>
+Harper's (for) Christmas LCCN2002720209.tif|<div style="text-align:center">tif<br>1,226 × 1,536</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Promotional goal: U.S. D42. 1897.
+*This record contains unverified, old data from caption card.
+*Caption card tracings: I. Harper's magazine.  Holidays; Santa Claus; Toasts.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1895|12]]
+
+Evidence strings:
+Harper's [for] Christmas
+date=1895
+65 x 52 cm

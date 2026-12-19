@@ -1,0 +1,19 @@
+File name: Die Kunst der Nadel - Ausstellung der Arbeitsschule der Frau Anita Müller.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Information
+|description={{en|1=Die Kunst der Nadel - Ausstellung der Arbeitsschule der Frau Anita Müller}}
+|date=1916
+|source=https://data.onb.ac.at/rec/baa14770267
+|author= {{Creator:Julius Klinger}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Collections of the Austrian National Library]]
+[[Category:Exhibition posters of Austria]]
+[[Category:Posters by Julius Klinger]]
+[[Category:1916 posters]]

@@ -1,0 +1,31 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Biscuits_and_Chocolat_Delacre.jpg), fetched 19 Dec 2026:
+File name: Biscuits and Chocolat Delacre.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|Affiche: Biscuits and Chocolat Delacre
+}}
+|Source=[http://www.museumsyndicate.com/item.php?item=34360]
+|Author={{Creator:Henri Privat-Livemont}}
+|Date=1896
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1936}}
+
+[[Category:Posters by Henri Privat-Livemont]]
+[[Category:Advertising posters of Belgium]]
+[[Category:Delacre Biscuit]]
+[[Category:French-language posters]]
+[[Category:1896 posters of Belgium]]
+[[Category:Art Nouveau women with hair flowers]]
+[[Category:Art Nouveau typography]]
+
+From https://en.wikipedia.org/wiki/Henri_Privat-Livemont (fetched 19 Dec 2026):
+912 thumb|Bitter Oriental (1897) for distillery De Schoonen, Brussels (from the collection of the [[Jenevermuseum, Hasselt)]] Privat Antoine Théodore Livemont (1861&ndash;1936) was a Belgian Symbolist painter and Art Nouveau decorator who sometimes worked under the name T. Privat-Livemont. ==Life== Livemont was born in Schaerbeek, Brussels, on 9 October 1861, to Henri Livemont and Marie Catherine Richard. From the age of 13 he studied drawing at the academy of Saint-Josse-ten-Noode under Louis Hendrickx. He graduated at the top of his class in 1883 and was awarded a government bursary to spend time in Paris, where he remained 1883–1889, working and stu
+
+Evidence strings:
+Affiche: Biscuits and Chocolat Delacre
+Date=1896
+Livemont was born in Schaerbeek, Brussels, on 9 October 1861

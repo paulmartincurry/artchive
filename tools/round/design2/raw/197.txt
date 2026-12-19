@@ -1,0 +1,16 @@
+File name: 1920. Врангель идёт на нас!.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description = {{ru|
+Врангель идёт на нас! [Изоматериал] : Черный разбойник - барон хочет захватить хлеб, уголь и нефть, рабочих и крестьян. Не дадим врагу задушить нас голодом! Кровью добытое - кровью отстоим! : [плакат] / [худож. Д. Моор]. - [Москва] : Лит. изд. отд. Политупр. РВСР, [1920] (Типо-лит. МГСНХ бывш. И. М. Машистова). - 1 л. : хромолитогр.; 58 х 37 см.}}
+|Source      = https://search.rsl.ru/ru/record/01005401078
+|Date        = 1920
+|Author      = {{Creator:Dmitry Moor}}
+|Permission  = 
+|other_versions = 
+}}
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:1920 posters of Russia]]

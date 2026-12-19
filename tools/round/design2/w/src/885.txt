@@ -1,0 +1,41 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Prang's_Easter_publications_-_10713774403.jpg), fetched 19 Dec 2026:
+File name: Prang's Easter publications - 10713774403.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Local Accession Number: 2012.AAP.389
+Title: Prang's Easter publications
+Creator/Contributor: Rhead, Louis, 1857-1926 (artist)
+Date issued: 1896 (inferred)
+Physical description: 1 print (poster) : lithograph, color ; 61 x 43 cm. 
+Summary: The bust of an angel in blue behind a white lily.
+Genre: Book & magazine posters; Lithographs
+Subjects: Angels; Lilies
+Notes: Title from item.
+Date note: Date from: American Posters of the Nineties.
+Statement of responsibility: Louis Rhead
+Collection: American Art Posters 1890-1920
+Location: Boston Public Library, Print Department
+Rights: No known restrictions.}}
+|date=2013-09-03 10:01:02
+|source=https://www.flickr.com/photos/24029425@N06/10713774403/
+|author=Boston Public Library
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10713774403|archive=|reviewdate=2021-04-28 08:18:39|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Easter in art]]
+[[Category:Louis Prang & Company]]
+[[Category:Flowers in art of the United States]]
+[[Category:Posters by Louis Rhead]]
+[[Category:1896 prints]]
+[[Category:American art posters 1890-1920 in Boston Public Library]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Art nouveau angels]]
+[[Category:Lilies in Art Nouveau]]
+
+Evidence strings:
+The bust of an angel in blue behind a white lily
+1896 (inferred)

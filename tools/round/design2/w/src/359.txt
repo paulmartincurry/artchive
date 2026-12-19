@@ -1,0 +1,46 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's_(for)_November_LCCN2002720200.jpg), fetched 19 Dec 2026:
+File name: Harper's (for) November LCCN2002720200.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] November
+''Abstract/medium:'' 1 print (poster) : color ; 43 x 30 cm.}}
+|date=1893
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002720200
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48300/3b48361v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002720200/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b48361}}
+|other_versions=<gallery>
+Harper's (for) November LCCN2002720200.tif|<div style="text-align:center">tif<br>3,565 × 5,060</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Color poster by Edward Penfield, 1866-1925.
+*New York, Harper & Brothers.
+*Promotional goal: U.S. D42. 1893.
+*This record contains unverified, old data from caption card.
+*Caption card tracings: I. Harper's magazine.  Child labor; Carriages.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Harper's Magazine posters, 1893|11]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Carriages on posters]]
+
+From https://en.wikipedia.org/wiki/Edward_Penfield (fetched 19 Dec 2026):
+ican poster. His work has been included in almost every major book on American Illustration or the history of the poster. He is also a major figure in the evolution of graphic design. ==Youth and training== He was born June 2, 1866, in Brooklyn, New York, to Ellen Lock Moore and Josiah B. Penfield. He first studied at New York's Art Students League. He worked under George de Forest Brush, who was known for his romantic scenes of American Indian life. He first worked for Harper's Weekly and later became art director. He developed his own unique style of simplified figures with bold outlines in settings free of extraneous detail. He believed, "A
+
+Evidence strings:
+Harper's [for] November
+date=1893
+43 x 30 cm
+He first studied at New York's Art Students League.

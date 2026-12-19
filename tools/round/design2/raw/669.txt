@@ -1,0 +1,103 @@
+File name: Folly or Saintliness MET DP837283.jpg
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Ethel Reed}}{{Creator:Lamson Wolffe & Co.}}
+ |author             = 
+ |title              = Folly or Saintliness
+ |description        = ; Print; Poster; Prints
+ |object type        = 
+ |date               = 1895
+ |medium             = {{technique|lithograph}}
+ |dimensions         = Sheet: 20 1/8 × 15 1/16 in. (51.1 × 38.2 cm)
+Image: 19 3/16 × 13 7/8 in. (48.8 × 35.2 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 1984.1202.132
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/339587{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Folly or Saintliness MET DP837283
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/DP837283.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"1984.1202.132","artist":"Ethel Reed|Lamson Wolffe & Co.","author":null,"credit line":"Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984","date":"1895","demo":null,"department":"Drawings and Prints","description":"; Print; Poster; Prints|Posters","dimensions":"Sheet: 20 1\/8 \u00d7 15 1\/16 in. (51.1 \u00d7 38.2 cm)\nImage: 19 3\/16 \u00d7 13 7\/8 in. (48.8 \u00d7 35.2 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Lithograph","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/339587","strict":null,"title":"Folly or Saintliness","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Folly or Saintliness MET DP837283","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/DP837283.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;Sheet: 20 1/8 × 15 1/16 in. (51.1 × 38.2 cm)
+Image: 19 3/16 × 13 7/8 in. (48.8 × 35.2 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Folly or Saintliness&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Publisher&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;1984.1202.132&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1895&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Lithograph&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1895&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Print; Poster&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Ethel Reed|Lamson Wolffe &amp;amp; Co.&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1895&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1900      |1900      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;American, 1874–after 1900&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;American&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Reed, Ethel|Lamson Wolffe &amp;amp; Co.&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Leonard A. Lauder Collection of American Posters, Gift of Leonard A. Lauder, 1984&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Prints|Posters&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/339587&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1874      |1895      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;339587&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/DP837283.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Folly or Saintliness MET DP837283&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+
+
+[[Category:Posters by Ethel Reed]]
+[[Category:Lamson, Wolffe and Company]]
+[[Category:Department of Drawings and Prints, Metropolitan Museum of Art]]
+[[Category:José Echegaray]]
+[[Category:1895 lithographs]]
+[[Category:1895 posters of the United States]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Poppies in Art Nouveau]]

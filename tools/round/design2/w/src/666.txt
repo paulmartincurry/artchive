@@ -1,0 +1,32 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Boston_Sunday_Herald.jpg), fetched 19 Dec 2026:
+File name: Boston Sunday Herald.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Poster ''The Boston Sunday herald, ladies want it Feb 24''}}
+|date=2019-12-08
+|source=[https://www.flickr.com/photos/boston_public_library/10871652155/sizes/m/]
+|author=Ethel Reed, b. 1874
+}}
+
+== {{int:license-header}} ==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10871652155|archive=https://web.archive.org/web/20200416073824/https://flickr.com/photos/24029425@N06/10871652155|reviewdate=2020-01-15 10:38:20|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Posters by Ethel Reed]]
+[[Category:The Boston Sunday Herald posters]]
+[[Category:Poppies in Art Nouveau]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:Women reading newspapers]]
+[[Category:Reading women in art]]
+[[Category:1895 posters of the United States]]
+
+From https://en.wikipedia.org/wiki/Ethel_Reed (fetched 19 Dec 2026):
+sm and the use of sleeping medications contributed to her death. == Recognition after death == In March 2022, Poster House opened Ethel Reed: I Am My Own Person, a show featuring poster and magazine cover illustrations Reed designed in the late 19th and early 20th centuries. ==Works illustrated== * Boston Sunday Herald (1895) * Boston Illustrated (1895) * Lily Lewis Rood, Pierre Puvis de Chavannes: A Sketch (Boston: L. Prang & Co., 1895) * Albert Morris Bagby, Miss Träumerei: A Weimar Idyl (Boston: Lamson, Wolffe & Co., 1895) * Gertrude Smith, The Arabella and Araminta Stories (Boston: Copeland & Day, 1895) * Julia Ward
+
+From https://en.wikipedia.org/wiki/Ethel_Reed (fetched 19 Dec 2026):
+ 1874. She was the daughter of a local photographer Edgar Eugene Reed and Mary Elizabeth Mahoney, an immigrant from County Cork, Ireland. Her father died of tuberculosis in 1892,{{Sfn|Peterson|2013a|pp=2–5}} and Reed and her mother consequently suffered hardship. After they moved to Boston in 1890, she studied briefly at the Cowles Art School in 1893, and after 1894 began to receive public notice for her illustrations. Reed's youthful beauty and cleverness caught the attention of a Newburyport artist Laura Hills, who became a mentor. During her time in Boston, she achieved national fame as a poster artist while still in her early 20s. She did m
+
+Evidence strings:
+The Boston Sunday herald, ladies want it Feb 24
+Boston Sunday Herald (1895)
+she studied briefly at the Cowles Art School in 1893

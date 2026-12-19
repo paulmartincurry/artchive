@@ -1,0 +1,19 @@
+File name: 1919. Советская Россия - осажденный лагерь. Все на оборону!.jpg
+== {{int:filedesc}} ==
+{{Information
+| Description = {{en|Soviet Poster "Soviet Russia is a besieged camp. All on defense!"}}
+{{ru|Советская Россия - осажденный лагерь. Все на оборону!}}
+| Source      = http://redavantgarde.com/collection/show-collection/1870-soviet-russia---besiege-camp-all-to-the-defence-.html?authorId=1
+| Date        = 1919
+| Author      = {{Creator:Dmitry Moor}}
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:1919 posters of Russia]]
+[[Category:Posters of Russia to be categorised by subject]]
+[[Category:Red star as a Soviet symbol]]

@@ -1,0 +1,34 @@
+File name: 8. Kriegsanleihe LCCN2004666166.jpg
+
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' 8. Kriegsanleihe
+''Abstract:'' Poster shows a dragon, with its neck through a figure eight, pierced by eight arrows. Text: 8th War Loan.
+''Physical description:'' 1 print (poster) : lithograph, color ; 95 x 63 cm.
+''Notes:'' Forms part of: Rehse-Archiv für Zeitgeschichte und Publizistik.; Julius Klinger.; Title from item.}}
+|date=1918
+|author=[[:de:Julius Klinger|Klinger, Julius]] (1876–1942)
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2004666166
+* ''Image download:'' http://lcweb2.loc.gov/service/pnp/cph/3g10000/3g12000/3g12200/3g12214v.jpg
+* ''Original url:'' http://hdl.loc.gov/loc.pnp/cph.3g12214
+|permission=No known restrictions on publication. For information see "World War I Posters" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html){{LOC-image|id=cph.3g12214}}
+|other_versions=
+<gallery mode=nolines>
+Julius Klinger (Austrian graphic artist 1876–1942) - 8. Kriegsanleihe (The 8th War Loan) Poster 1918 J. Weiner, Vienna 95 x 63 cmWolfsonian-FIU WOLF007489 84.4.213 000 No known copyright.tif|(High resolution TIFF file)
+Julius Klinger WWI poster.jpg|(Low resolution JPEG file)
+8. Kriegsanleihe LCCN2004666166.tif|(High resolution TIFF file)
+8. Kriegsanleihe LCCN2004666166.jpg|(Low resolution JPEG file)
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD/1923|1942}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:World War I posters in the Library of Congress]]
+[[Category:Austria in World War I]]
+[[Category:World War I war bond posters of Austria-Hungary]]
+[[Category:8 (number) in art]]
+[[Category:Posters by Julius Klinger]]

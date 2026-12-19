@@ -1,0 +1,46 @@
+File name: Almanach d'Alsace et de Lorraine - Paul Berthon - btv1b10225131m.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul Emile (1872-1909). Illustrateur
+ |title              = Almanach d'Alsace et de Lorraine / Paul Berthon
+ |description        = {{fr|1=Sujet : Femmes -- Costume
+Femmes -- Costume -- France -- Alsace (France) (1870-1914Affiches
+Appartient à l’ensemble documentaire : BNUStr016
+Appartient à l’ensemble documentaire : BNUStras1
+Appartient à l’ensemble documentaire : BNUStr000
+Langue : français
+Éditeur : Affiches artistiques de La Plume (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1896
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=65|height=50}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb41932242r}}
+ |source             = {{fr|1=Bibliothèque nationale et universitaire de Strasbourg, MAFFICHE1261}}
+{{ARK-BNF|ark:/12148/btv1b10225131m}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1909}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1896)]]
+[[Category:Posters by Paul Berthon]]

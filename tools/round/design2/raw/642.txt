@@ -1,0 +1,30 @@
+File name: The girl on the land serves the nation's need LCCN2002719430.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' The  girl on the land serves the nation's need
+''Abstract:'' Poster showing four young women carrying tools and a basket of produce, and leading a team of horses.
+''Physical description:'' 1 print (poster) : lithograph, color ; 63 x 76 cm.
+''Notes:'' Edward Penfield.}}
+|date=1918
+|author=Penfield, Edward, 1866-1925
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002719430
+* ''Image download:'' http://lcweb2.loc.gov/service/pnp/cph/3b40000/3b48000/3b48400/3b48421r.jpg
+* ''Original url:'' http://hdl.loc.gov/loc.pnp/cph.3g10322
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b01713}}
+|other_versions=[[File:The girl on the land serves the nation's need LCCN2002719430.tif|220px]]
+<gallery>
+The girl on the land serves the nation's need Apply Y.W.C.A. Land Service Committee - - Edward Penfield. LCCN2002719430.jpg|<div style="text-align:center">jpg<br>1,024 × 824</div>
+The girl on the land serves the nation's need Apply Y.W.C.A. Land Service Committee - - Edward Penfield. LCCN2002719430.tif|<div style="text-align:center">tif<br>5,000 × 4,025</div>
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:World War I posters in the Library of Congress]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Horses in posters]]
+[[Category:1918 posters of the United States]]

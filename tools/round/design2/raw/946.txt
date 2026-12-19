@@ -1,0 +1,38 @@
+File name: Ludendorff-Spende LCCN2007680403.jpg
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Ludendorff-Spende
+''Abstract/medium:'' 1 photomechanical print (postcard) : halftone, color.}}
+|date=1918
+|author={{Creator:Ludwig Hohlwein}}
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2007680403
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3a20000/3a23000/3a23600/3a23674r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2007680403/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3a23674}}
+|other_versions=<gallery>
+Ludendorff-Spende LCCN2007680403.tif|<div style="text-align:center">tif<br>1,536 × 1,035</div>
+Ludendorff-Spende_Plakat_Ludwig_Hohlwein.jpg
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Miscellaneous Items in High Demand, PPOC, Library of Congress}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Printed on back: Künstlerpostkarte  nr.2 von Prof. Ludw. Hohlwein, München.}}
+{{Information field|name=Part of|value=lot 4639 · prints and photographs division}}
+{{Information field|name=Subject|value=world war · casualties · german · charitable organizations · germany · fund raising · disabled veterans · halftone photomechanical prints · color · postcards}}
+{{Information field|name=Location|value=germany}}
+{{Information field|name=Place|value=Germany}}
+{{Information field|name=Genre|value=Postcards--1910-1920 · Halftone photomechanical prints--Color--1910-1920}}}}
+
+=={{int:License-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:World War I posters of Germany]]
+[[Category:Wounded soldiers in World War I]]
+[[Category:Wounded soldiers in art]]
+[[Category:Ludendorff-Spende]]

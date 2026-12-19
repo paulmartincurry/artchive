@@ -1,0 +1,36 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist = {{Creator:Alfons Mucha }}
+ |author = 
+ |title = 
+ |description = 
+ |date = 
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |place of creation = 
+ |source = https://archive.org/details/alphonsemuchacom0000much
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{PD-art|PD-old}}
+
+[[Category:Alphonse Mucha, the complete graphic works (1980)]]
+[[Category:Alphonse Mucha, the complete graphic works (1980) (The colour plates)]]
+[[Category:Uploaded with pattypan]]
+[[Category:Performances at the Théâtre de la Renaissance]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+[[Category:Posters by Alfons Mucha]]
+[[Category:Theatre posters of Paris]]

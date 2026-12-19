@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:De_FEURE,_Georges._Lithographies_Originales,_Album_N%C2%BA_2,_1896._(49796726253).png), fetched 19 Dec 2026:
+File name: De FEURE, Georges. Lithographies Originales, Album Nº 2, 1896. (49796726253).png
+== {{int:filedesc}} ==
+{{Information
+| Description = de FEURE, Georges. Lithographies Originales, Album Nº 2, 1896.
+| Source      = [https://www.flickr.com/photos/halloweenhjb/49796726253/ de FEURE, Georges.  Lithographies Originales, Album Nº 2, 1896.]
+| Date        = 2023-09-06 17:24
+| Author      = [https://www.flickr.com/people/72185053@N00 Halloween HJB]
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Posters of France]]
+[[Category:Posters by Georges de Feure]]
+
+From https://en.wikipedia.org/wiki/Georges_de_Feure (fetched 19 Dec 2026):
+Infobox person/wikidata | fetchwikidata = ALL | dateformat = dmy }} Georges de Feure (pseodonym of Georges Joseph van Sluijters; 6 September 1868 – 26 November 1943) was a Dutch-French painter, theatrical designer, and industrial art designer in the symbolism and Art Nouveau styles. == Biography == Georges Joseph van Sluijters was born in 1868 in Paris, but in 1870 he moved to The Hague where he would grow up. His father was the affluent Dutch architect Jan Hendrik van Sluijters, and his mother was Belgian. In 1886, de Feure was one of the eleven students admitted at the Rijksakademie van beeldende kunsten in Amsterdam, which he did however leave very quickly for Paris in 1889, since he felt that formal 
+
+Evidence strings:
+Lithographies Originales, Album Nº 2, 1896
+Georges Joseph van Sluijters was born in 1868 in Paris, but in 1870 he moved to The Hague where he would grow up.

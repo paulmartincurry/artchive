@@ -1,0 +1,22 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Plakat_-_Summer_in_Germany_-_L_Hohlwein_-_1927.jpg), fetched 19 Dec 2026:
+File name: Plakat - Summer in Germany - L Hohlwein - 1927.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Plakat - Summer in Germany - L Hohlwein - 1927}}
+|date=1927
+|source=https://catalogue.swanngalleries.com/full//192/752192.jpg
+|author=L Hohlwein
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:1927 advertisements in the United States]]
+[[Category:Posters of Germany]]
+
+Evidence strings:
+Summer in Germany - L Hohlwein - 1927
+date=1927

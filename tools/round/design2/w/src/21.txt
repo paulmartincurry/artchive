@@ -1,0 +1,39 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1902_-_Cycles_Perfecta.jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - 1902 - Cycles Perfecta.jpg
+== {{Int:filedesc}} ==
+{{Artwork
+|wikidata=Q4036795
+  |artist           = {{Creator:Alfons Mucha}}
+  |title            = {{En|''Cycles Perfecta''}} {{Fr|''Cycles Perfecta''}}
+  |description      = 
+  |date             = 1902
+  |medium           = {{Technique|lithograph}}
+  |dimensions       = {{Size|unit=cm|height=105|width=50}}
+  |institution      = {{Private collection}}
+  |location         = <!-- location within the gallery/museum -->     
+  |references       = 
+  |object history   = 
+  |credit line      = 
+  |inscriptions     = 
+  |notes            = 
+  |accession number = 
+  |source           = [https://rs.1000museums.com/filestore/6/4/9/1_c13e7dd08be2916/6491lpr_031efd8b516676e.jpg 1000 Museums]
+  |permission       = 
+  |other_versions   = 
+}}
+
+== {{Int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+{{PD-France}}
+
+[[Category:1902 advertisements]]
+[[Category:1902 lithographs]]
+[[Category:Bicycle advertisement posters in France]]
+[[Category:Posters by Alfons Mucha]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+[[Category:Perfecta (text)]]
+[[Category:Bicycles in Art Nouveau]]
+
+Evidence strings:
+{{Size|unit=cm|height=105|width=50}}
+|date = 1902

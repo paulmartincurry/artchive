@@ -1,0 +1,20 @@
+File name: Julius Klinger - Karikaturisten-Ball im Admiralspalast, 1914.jpg
+== {{int:filedesc}} ==
+{{Information
+|description= {{c|Julius Klinger}} - Karikaturisten-Ball im Admiralspalast; 1914. Farblithographie, 700 mm x 950 mm
+|date= 1914-01-17
+|source= [http://www.kulturpool.at/plugins/kulturpool/showitem.action?itemId=4295567891 kulturpool.at]
+|author={{Creator:Julius Klinger}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1942}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Admiralspalast, Berlin]]
+[[Category:1914 lithographs]]
+[[Category:1914 in Berlin]]
+[[Category:1914 posters of Germany]]

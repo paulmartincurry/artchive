@@ -1,0 +1,27 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:1895_Edward_Penfield_advertising_poster_Harper%E2%80%99s_New_Monthly_Magazine,_May.jpg), fetched 19 Dec 2026:
+File name: 1895 Edward Penfield advertising poster Harper’s New Monthly Magazine, May.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description=
+{{de|Im Rahmen ihrer vom 12. März bis 31. August 2013 gezeigten Ausstellung
+{{Zitat|Posters on media history}}
+bot das [[:de:Deutsches Buch- und Schriftmuseum|Deutsche Buch- und Schriftmuseum]] anlässlich der Einweihung des vierten Erweiterungsbaus der [[:de:Deutsche Nationalbibliothek|Deutschen Nationalbibliothek]] in [[:de:Leipzig|Leipzig]] neben einer Presseerklärung in deutscher und englischer Sprache unter anderem hochaufgelöste [[:de:Gemeinfreiheit|gemeinfreie]] Plakate zum Herunterladen. Dieser von [[:de:Edward Penfield|Edward Penfield]] signierte  Vielfarbdruck wirbt für die 1895 in New York erschienene Mai-Ausgabe der Zeitschrift
+{{Zitat|[[:de:Harper’s Magazine|Harper’s New Monthly Magazine]]}}
+...}}
+|Source=http://www.dnb.de/EN/Aktuell/Presse/aeAnschlag.html
+|Date=
+|Author=[[:de:Edward Penfield|Edward Penfield]]
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+[[Category:Deutsches Buch- und Schriftmuseum]]
+[[Category:2018 Digitalisate Wikipedia-Büro Hannover]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1895|05]]
+
+Evidence strings:
+Deutsche Buch- und Schriftmuseum
+Harper's Magazine posters, 1895

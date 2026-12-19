@@ -1,0 +1,21 @@
+File name: Alfons Mucha - Princess Hyacinth, 1911.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=Princess Hyacinth}}
+|Description = 
+|Date = 1911
+|object type = Posters 
+|medium = Colour lithograph
+|dimensions = {{size|cm|125.5|83.5}}
+|gallery = 
+|Source = [https://www.posterlounge.com/p/511975.html][https://www.muchafoundation.org/en/gallery/browse-works/object/246]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]

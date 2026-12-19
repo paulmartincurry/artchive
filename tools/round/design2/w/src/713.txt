@@ -1,0 +1,37 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Georges_de_Feure_-_Affiche_Le_Diablotin.jpg), fetched 19 Dec 2026:
+File name: Georges de Feure - Affiche Le Diablotin.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist = Georges de Feure
+ |author = 
+ |title = {{fr=Georges de Feure - Affiche Le Diablotin }}
+ |description = {{fr=Georges de Feure - Affiche Le Diablotin }}
+ |date = 1900
+ |medium = 
+ |dimensions = 
+ |institution = 
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = 
+ |inscriptions = 
+ |notes = 
+ |accession number = 
+ |place of creation = 
+ |source = [https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22Georges%20de%20Feure%22%29&lang=fr&suggest=0 Georges de Feure] sur Gallica
+ |permission = 
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Posters by Georges de Feure]]
+[[Category:Uploaded with pattypan]]
+
+Evidence strings:
+Affiche Le Diablotin
+date = 1900

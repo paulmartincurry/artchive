@@ -1,0 +1,22 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Kitty_Starling_-_Ludwig_Hohlwein,_1924.jpg), fetched 19 Dec 2026:
+File name: Kitty Starling - Ludwig Hohlwein, 1924.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Ludwig Hohlwein}}: {{c|Kitty Starling}}, 1924. Lithograph, 4 x 5.5 inches; 10 x 14 cm
+|Source= https://www.periodpaper.com/products/1924-lithograph-ludwig-hohlwein-mini-poster-art-kitty-starling-dancer-dance-021536-mkp1-011
+|Date= 1924
+|Author= {{Creator:Ludwig Hohlwein}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:1924 posters of Germany]]
+[[Category:1924 lithographs]]
+[[Category:Kitty Starling]]
+
+Evidence strings:
+Kitty Starling
+1924. Lithograph, 4 x 5.5 inches; 10 x 14 cm

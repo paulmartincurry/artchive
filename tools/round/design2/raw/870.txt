@@ -1,0 +1,20 @@
+File name: PP D317 poster by louis j rhead for his own poster exhibition.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=poster by louis j rhead for his own poster exhibition}}
+|date=1896
+|source=[https://archive.org/details/PicturePosters Picture Posters by Charles Hiatt]
+|author=Various
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Picture Posters (book)]]
+
+[[Category:1896 posters of the United States]]
+[[Category:English-language posters]]
+[[Category:Posters by Louis Rhead]]

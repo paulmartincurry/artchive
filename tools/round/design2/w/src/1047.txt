@@ -1,0 +1,55 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Soci%C3%A9t%C3%A9_des_Amis_des_arts_de_la_Manche_-_affiche_-_Paul_Berthon_-_btv1b9004928q.jpg), fetched 19 Dec 2026:
+File name: Société des Amis des arts de la Manche - affiche - Paul Berthon - btv1b9004928q.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul (1872-1934). Illustrateur
+ |title              = Société des Amis des arts de la Manche : [affiche] / Paul Berthon
+ |description        = {{fr|1=Sujet : Expositions
+Référence bibliographique : Victor Arwas, Berthon &amp; Grasset, Academy Editions, 1978
+Appartient à l’ensemble documentaire : BNormand1
+Affiche
+Langue : français
+Éditeur : [s.n.]}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1899
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=88|height=60}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb403865621
+Appartient à : [Recueil. Oeuvre de Paul Berthon]
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40564605x}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DO-1 (BERTHON,Paul)-FT6}}
+{{ARK-BNF|ark:/12148/btv1b9004928q}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1899)]]
+[[Category:Posters by Paul Berthon]]
+
+From https://en.wikipedia.org/wiki/Paul_Berthon (fetched 19 Dec 2026):
+ lithographs. == Early life and education== Paul Louis Joseph Berthon was born in 1872 in Villefranche-sur-Saône in France, where he studied painting before moving to Paris. He later enrolled at the Ecole Normale d'Enseignement de Dessin. He followed lessons in painting from Luc-Olivier Merson, and in decorative arts from Eugène Grasset. The latter had a far greater influence on him, and he may be regarded as his pupil. == Career == Berthon's work contains primarily coloured lithograph posters in Art Nouveau style, much like his contemporary Alphonse Mucha. His decorative arts studies influenced his printmaking, resulting in his c
+
+Evidence strings:
+Société des Amis des arts de la Manche
+date = 1899
+in decorative arts from Eugène Grasset

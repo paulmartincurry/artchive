@@ -1,0 +1,29 @@
+File name: Volkspende für die deutschen Kriegs-und Zivil-Gefangenen LCCN2004665953.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Volkspende für die deutschen Kriegs-und Zivil-Gefangenen
+''Abstract:'' Poster shows a soldier standing next to prison bars; in the background a large red heart. Text: People's Fund for German War and Civil Prisoners. Collection days: July 1 - 7, 1916.
+''Physical description:'' 1 print (poster) : lithograph, color ; 42 x 29 cm.
+''Notes:'' Forms part of: Rehse-Archiv für Zeitgeschichte und Publizistik.; Ludwig Hohlwein, München.; Title from item.}}
+|date=1916
+|author= {{Creator:Ludwig Hohlwein}}
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2004665953
+* ''Image download:'' http://lcweb2.loc.gov/service/pnp/cph/3g10000/3g11000/3g11600/3g11628v.jpg
+* ''Original url:'' http://hdl.loc.gov/loc.pnp/cph.3g11628
+|permission=No known restrictions on publication. For information see "World War I Posters" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html){{LOC-image|id=cph.3g11628}}
+|other_versions=
+<gallery>
+File:Volkspende für die deutschen Kriegs-und Zivil-Gefangenen ... - Ludwig Hohlwein, München. LCCN2004665953.tif|.tif
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|deathyear=1949}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:World War I posters in the Library of Congress]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:World War I posters of Germany]]
+[[Category:Texts in Fraktur typeface]]
+[[Category:Undeleted in 2020]]

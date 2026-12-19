@@ -1,0 +1,35 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_La_Tosca,_1899.jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - La Tosca, 1899.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=La Tosca}}
+|Description = 
+|Date = 1899
+|object type = Posters 
+|medium = Colour lithograph
+|dimensions = {{size|cm|103|36}}
+|gallery = 
+|Source = [https://www.posterlounge.com/p/720911.html][https://www.muchafoundation.org/en/gallery/browse-works/object/27]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+
+From https://en.wikipedia.org/wiki/La_Tosca (fetched 19 Dec 2026):
+cters = | setting = Rome, 17 June 1800 | premiere_date = 24 November 1887 | premiere_place = Théâtre de la Porte Saint-Martin, Paris | original_language = French | subject = | genre = Historical drama | website = }}La Tosca is a five-act drama by the 19th-century French playwright Victorien Sardou. It was first performed on 24 November 1887 at the Théâtre de la Porte Saint-Martin in Paris, with Sarah Bernhardt in the title role. Despite negative reviews from the Paris critics at the opening night, it became one of Sardou's most successful plays and was toured by Bernhardt throughout the world in the years following its premiere. The play itself had dropped from the standard theatrical repertoire by the mid-1920s, but its o
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+rt.{{Sfn|Sato|2015|page=26}}{{sfn|Thiébaut|2018|page=70}} Mucha designed posters for each successive Bernhardt play, beginning with a reprise of one of her early great successes, La Dame aux Camelias (September 1896), followed by Lorenzaccio (1896); Medea (1898); La Tosca (1898), and Hamlet (1899). He sometimes worked from photographs of Bernhardt, as he did for La Tosca. In addition to posters, he designed theatrical programs, sets, costumes, and jewellery for Bernhardt. The enterprising Bernhardt set aside a certain number of printed posters of each play to sell to collectors.{{Sfn|Tierchant|2009|pages=238–240}} <gallery mode="packed" heights="250" caption="Poster
+
+Evidence strings:
+|Title = {{title|en=La Tosca}}
+{{size|cm|103|36}}
+It was first performed on 24 November 1887 at the Théâtre de la Porte Saint-Martin in Paris, with Sarah Bernhardt in the title role.
+He sometimes worked from photographs of Bernhardt, as he did for La Tosca.

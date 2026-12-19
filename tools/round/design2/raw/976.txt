@@ -1,0 +1,23 @@
+File name: Ludwig Hohlwein - Zoo Berlin (Luchs).jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Ludwig Hohlwein}} - Zoo Berlin. Farblithografie auf Papier, 61 x 47 cm. Herstellervermerk Herm. Sonntag & Co. München
+|Source= https://www.mehlis.eu/de/catalogs/9720/item/402/
+|Date= {{other date|s|1920}}
+|Author= {{Creator:Ludwig Hohlwein}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:History of Zoologischer Garten Berlin]]
+[[Category:Lynxes in art]]
+[[Category:Lynx in zoos]]
+[[Category:1920s lithographs]]
+[[Category:1920s posters of Germany]]
+[[Category:Images from Mehlis Auktionen]]
+[[Category:Zoo posters|Berlin]]

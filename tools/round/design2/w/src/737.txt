@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:CH-000957-X-9967_Klucis.jpg), fetched 19 Dec 2026:
+File name: CH-000957-X-9967 Klucis.jpg
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Artwork
+ |artist             = {{Creator:Gustav Klutsis}}
+ |author             = 
+ |title              = {{ru|'''Без тяжелой промышленности мы не можем построить никакую промышленности'''}} {{en|Without Heavy Industry We Cannot Build Any Industry}} {{de|Ohne Schwerindustrie ist keine Industrie möglich}}
+ |description        = 
+ |depicted people    = 
+ |date               = 1930
+ |medium             = {{Technique|lithograph}}
+ |dimensions         = {{Size|unit=cm|width=74|height=105}} 
+ |institution        = {{Institution:Plakatsammlung der Schule für Gestaltung Basel}}
+ |department         = 
+ |place of discovery = 
+ |object history     = {{ProvenanceEvent |type=gift |date=1935 |oldowner=Jan Tschichold |newowner=}} 
+ |exhibition history = {{Temporary Exhibition |name=Kunst und Propaganda |institution=Museum für Gestaltung |place=Zürich |begin=1989-6-1 |end=1989-8-13 |date= |status= |ISBN=3-907065-34-4 |p= |cat=270}} / {{Temporary Exhibition |name=dito |institution=Musée des arts décoratifs Lausanne|place= |begin=1989-10 |end=1990-1 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Deutsches Plakatmuseum|place=Essen |begin=1990-1 |end=1990-3 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Musée de la Publicité |place=Paris |begin=1990-4 |end=1990-6 |date= |status= | |p= |cat=}} / {{Temporary Exhibition |name=dito |institution=Werkbundarchiv |place=Berlin |begin=1990-10 |end=1990-12 |date= |status= |ISBN= |p= |cat=}}
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |accession number   = CH-000957-X:9967
+ |place of creation  = 
+ |source             = {{self-scanned}}
+ |permission         = {{PD-Art-two|PD-old-auto|PD-US-not renewed|deathyear=1938}}
+ |other_versions     = 
+ |references         = https://www.recherche-plakatsammlungbasel.ch/objects/21553
+ |depicted place     = 
+ |wikidata           = 
+}} 
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:1930 posters of the Soviet Union]]
+[[Category:Media contributed by Basel Poster Collection|Klucis 1930]]
+
+From https://en.wikipedia.org/wiki/Gustav_Klutsis (fetched 19 Dec 2026):
+rd of the Kremlin (1919–1924). In 1918–1921 he began art studies under Kazimir Malevich and Antoine Pevsner, joined the Communist Party, met and married longtime collaborator Valentina Kulagina, and graduated from the state-run art school VKhUTEMAS. He would continue to be associated with VKhUTEMAS as a professor of color theory from 1924 until the school closed in 1930. Klutsis taught, wrote, and produced political art for the Soviet state for the rest of his life. As the political background degraded through the 1920s and 1930s, Klutsis and Kulagina came under increasing pressure to limit their subject matter and techniques. Once joyful, revolutionary and utopia
+
+Evidence strings:
+Without Heavy Industry We Cannot Build Any Industry
+{{Size|unit=cm|width=74|height=105}}
+as a professor of color theory from 1924 until the school closed in 1930

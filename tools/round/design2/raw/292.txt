@@ -1,0 +1,31 @@
+File name: Arrow washed handkerchiefs, clean and soft in sanitary packages LCCN2006676064.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Arrow washed handkerchiefs, clean and soft in sanitary packages
+''Abstract/medium:'' 1 print (poster) : lithograph, color ; 28 x 54 cm.}}
+|date=
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2006676064
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3g10000/3g13000/3g13200/3g13263v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2006676064/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3g13263}}
+|other_versions=<gallery>
+Arrow washed handkerchiefs, clean and soft in sanitary packages LCCN2006676064.tif|<div style="text-align:center">tif<br>5,121 × 4,104</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Number on item: 647.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=men · clothing & dress · advertisements · lithographs · color · posters · american}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Handkerchiefs in art]]

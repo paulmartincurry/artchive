@@ -1,0 +1,105 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's-_Joan_of_Arc,_April_MET_DP823626.jpg), fetched 19 Dec 2026:
+File name: Harper's- Joan of Arc, April MET DP823626.jpg
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Edward Penfield}}{{Creator:Harper and Brothers, Publishers}}
+ |author             = 
+ |title              = Harper&#39;s: Joan of Arc, April
+ |description        = ; Print; Poster; Prints
+ |object type        = 
+ |date               = 1895
+ |medium             = {{technique|lithograph}}
+ |dimensions         = Sheet: 17 7/8 × 12 11/16 in. (45.4 × 32.3 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 57.627.9(50)
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Museum Accession, transferred from the Library, 1957
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/339502{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Harper&#39;s- Joan of Arc, April MET DP823626
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/DP823626.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"57.627.9(50)","artist":"Edward Penfield|Harper and Brothers, Publishers","author":null,"credit line":"Museum Accession, transferred from the Library, 1957","date":"1895","demo":null,"department":"Drawings and Prints","description":"; Print; Poster; Prints|Posters","dimensions":"Sheet: 17 7\/8 \u00d7 12 11\/16 in. (45.4 \u00d7 32.3 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Lithograph","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/339502","strict":null,"title":"Harper's: Joan of Arc, April","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Harper's- Joan of Arc, April MET DP823626","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/DP823626.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;Sheet: 17 7/8 × 12 11/16 in. (45.4 × 32.3 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Harper&#039;s: Joan of Arc, April&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist|Publisher&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;57.627.9(50)&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1895&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Lithograph&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1895&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Print; Poster&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Edward Penfield|Harper and Brothers, Publishers&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1895&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1925      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;American, Brooklyn, New York 1866–1925 Beacon, New York&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;American&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Penfield, Edward|Harper and Brothers, Publishers&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Museum Accession, transferred from the Library, 1957&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Prints|Posters&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/339502&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1866      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;339502&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/DP823626.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Harper&#039;s- Joan of Arc, April MET DP823626&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+[[Category:Lithographs in the Metropolitan Museum of Art]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1895|04]]
+[[Category:Personal Recollections of Joan of Arc]]
+[[Category:Posters of Jeanne d'Arc]]
+[[Category:Prints of Jeanne d'Arc]]
+[[Category:Posters in the Metropolitan Museum of Art]]
+[[Category:April 1895]]
+
+Evidence strings:
+Joan of Arc, April
+date = 1895
+45.4 × 32.3 cm

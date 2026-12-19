@@ -1,0 +1,21 @@
+File name: Alfons Mucha - Champagne Roederer.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=Champagne Roederer}}
+|Description = 
+|Date = 1902
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|22|60.5}}
+|gallery = 
+|Source = [https://auctions.posterauctions.com/lots/view/1-8MJSOE/champagne-roederer]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]

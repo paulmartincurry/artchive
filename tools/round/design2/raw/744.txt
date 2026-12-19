@@ -1,0 +1,16 @@
+File name: Klucis, Вся Москва строит метро.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{ru|1=Вся Москва строит метро}}
+|date=1934
+|source=Снопков А., Снопков П., Шклярук А. 600 плакатов СССР
+|author={{Creator:Gustav Klutsis}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-70}}
+
+[[Category:Posters by Gustav Klutsis]]
+[[Category:Posters of Russia and the Soviet Union in unidentified year]]

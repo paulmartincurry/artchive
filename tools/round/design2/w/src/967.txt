@@ -1,0 +1,23 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Poster_Audi_Automobil-Werke.jpg), fetched 19 Dec 2026:
+File name: Ludwig Hohlwein - Poster Audi Automobil-Werke.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Ludwig Hohlwein - Poster Audi Automobil-Werke}}
+|date=1912
+|source=https://www.kunstkopie.nl/a/ludwig-hohlwein/audi-2.html
+|author={{Creator:Ludwig Hohlwein}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Horch advertisements]]
+[[Category:1912 posters of Germany]]
+[[Category:Advertising posters of Germany]]
+
+Evidence strings:
+Poster Audi Automobil-Werke
+date=1912

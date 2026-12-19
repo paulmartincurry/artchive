@@ -1,0 +1,41 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's_(for)_June_-_Edward_Penfield_LCCN2002721210.jpg), fetched 19 Dec 2026:
+File name: Harper's (for) June - Edward Penfield LCCN2002721210.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] June / Edward Penfield
+''Abstract/medium:'' 1 print (poster) : color.}}
+|date=1896
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002721210
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49600/3b49631r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002721210/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b49631}}
+|other_versions=<gallery>
+Harper's (for) June - Edward Penfield LCCN2002721210.tif|<div style="text-align:center">tif<br>1,129 × 1,536</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Promotional goal: U.S. D41. 1896.
+*This record contains unverified, old data from caption card.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1896|06]]
+
+From https://en.wikipedia.org/wiki/Edward_Penfield (fetched 19 Dec 2026):
+hich was organized in 1912. ==Poster designs== His posters were bold and stood out from a distance with great clarity. As artists like Alphonse Mucha, Théophile Steinlen and Toulouse-Lautrec popularized the poster in Europe, Penfield accomplished the same feat in the United States. For his posters, Penfield utilized simple shapes and a limited palette of colors that lent themselves to the primitive methods of reproduction of the era. ==Gallery== <gallery> File:Edward Penfield, Harper's June, 1896.jpg|Harper's Magazine, June 1896 File:Three Gringos by Richard Harding Davis 1896.jpg|Book cover: Three Gringos by Richard Harding Davis, 1896 File:Bookplate of 
+
+Evidence strings:
+Harper's [for] June / Edward Penfield
+date=1896
+Penfield utilized simple shapes and a limited palette of colors

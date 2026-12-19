@@ -1,0 +1,43 @@
+File name: Geneviève Williams (artiste de music-hall) - affiche - Paul Berthon - btv1b9004960x.jpg
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Berthon, Paul (1872-1934). Illustrateur
+ |title              = Geneviève Williams [artiste de music-hall ?] : [affiche] / Paul Berthon
+ |description        = {{fr|1=Affiche
+Langue : français
+Éditeur : [s.n.]
+Imp. Chaix, 30 rue Bergère (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1911
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=80|height=60}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb405646006}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DO-1 (BERTHON,Paul)-FT6}}
+{{ARK-BNF|ark:/12148/btv1b9004960x}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1934}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Portraits from Gallica]]
+[[Category:Geneviève Williams]]
+[[Category:Posters by Paul Berthon]]

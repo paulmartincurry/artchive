@@ -1,0 +1,23 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Stuart_Webbs_-_Das_Rattenloch,_Filmplakat_1921.jpg), fetched 19 Dec 2026:
+File name: Ludwig Hohlwein - Stuart Webbs - Das Rattenloch, Filmplakat 1921.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description= {{c|Ludwig Hohlwein}}: Stuart Webbs - Das Rattenloch, Filmplakat 1921. 29,5 cm x 21,5 cm
+|Source= [https://www.ebay.de/itm/Ludwig-Hohlwein-Farbige-Werbegraphik-20er-Jahre-Motiv-Das-Rattenloch-Film-1921/201861637795 ebay]
+|Date= 1921
+|Author= {{Creator:Ludwig Hohlwein}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+[[Category:Das Rattenloch (1921)]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Film posters of Germany]]
+[[Category:1921 film posters]]
+[[Category:Film posters of silent films]]
+[[Category:1921 lithographs]]
+
+Evidence strings:
+Stuart Webbs - Das Rattenloch, Filmplakat 1921

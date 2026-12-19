@@ -1,0 +1,22 @@
+File name: Les Maîtres de l'Affiche - 9 - Carnaval 1896. Samedi Gras 15 février. Grand Veglione de Gala (bgw20 0301).jpg
+=={{int:filedesc}}==
+{{Art Photo
+ |wikidata          = Q90012021
+ |artwork license   = {{PD-Old-70}}
+ |photo description = {{fr|1= Planche 9 du "Les Maîtres de l'Affiche : publication mensuelle contenant la reproduction des plus belles affiches illustrées des grands artistes, français et étrangers", éditée par L'Imprimerie Chaix, Premier Volume, Paris, 1896.}}
+ |photo date        = 2020
+ |photographer      = {{creator:Benjamin Gavaudo}}
+ |source            = https://regards.monuments-nationaux.fr/fr/feature/873/les-maitres-de-l-affiche/page/1/nobc/1
+ |photo license     = {{Licence ouverte}}
+ |other_versions    =
+}} 
+
+[[Category:Les maîtres de l'affiche]]
+[[Category:Photographs by Benjamin Gavaudo]]
+[[Category:Base Regards]]
+[[Category:Posters by Paul Berthon]]
+[[Category:Posters by Jules Chéret]]
+[[Category:Bals du Carnaval de Paris]]
+[[Category:Carnaval de Paris 1896]]
+[[Category:1896 advertisements in France]]
+[[Category:1896-02-15]]

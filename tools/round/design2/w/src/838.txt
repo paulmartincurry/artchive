@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:During_the_holidays_use_The_Sun_to_advertise_in_(1896_poster).jpg), fetched 19 Dec 2026:
+File name: During the holidays use The Sun to advertise in (1896 poster).jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=lithogr., en coul. ; 130 x 87 cm}}
+|date=1896
+|source=[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000836607 Ville de Paris - Bibliothèque Forney]
+|author={{Creator:Louis Rhead}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Posters by Louis Rhead]]
+[[Category:English-language posters]]
+[[Category:1896 posters of the United States]]
+[[Category:Christmas tree illustrations]]
+
+Evidence strings:
+lithogr., en coul. ; 130 x 87 cm
+date=1896
+Bibliothèque Forney

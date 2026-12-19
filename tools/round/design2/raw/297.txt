@@ -1,0 +1,28 @@
+File name: Cadet days, a story of West Point by Capt. Charles King U.S.A., illustrated - Edward Penfield. LCCN2006676063.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Cadet days, a story of West Point by Capt. Charles King U.S.A., illustrated / Edward Penfield.
+''Abstract/medium:'' 1 print (poster) : lithograph, color ; 43 x 30 cm.}}
+|date=1894
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2006676063
+* ''Image download:'' http://cdn.loc.gov/service/pnp/cph/3g10000/3g13000/3g13200/3g13256v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2006676063/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3g13256}}
+|other_versions=<gallery>
+Cadet days, a story of West Point by Capt. Charles King U.S.A., illustrated - Edward Penfield. LCCN2006676063.tif|<div style="text-align:center">tif<br>4,088 × 5,104</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=Title from item.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=cadets · book & magazine posters · american · lithographs · color}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]

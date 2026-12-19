@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:La_Passion_1904.jpg), fetched 19 Dec 2026:
+File name: La Passion 1904.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{az|1=Muxanın 1904-cü ildə "La Passion" dini tamaşası üçün çəkdiyi plakat. Bu, rəssamın dini mövzuda işlədiyi ilk plakat olub. Onu çəkdikdən sonra ABŞ-a köçmüşdür.}}
+|date=2025.05.07
+|source={{own}}
+|author=[[User:Qrup133|Qrup133]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Posters by Alfons Mucha]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+96) File:Sarah Bernhardt in the role of La Tosca. Wellcome L0044654.jpg|La Tosca (1898) File:Alfons Mucha - Medea.jpg|Medea (1898) File:Alfons Mucha - 1899 - Hamlet.jpg|Hamlet (1899) File:La Primevère - affiche - Mucha 99 - btv1b525058327.jpg|La Primevère (1899) File:La Passion d’Edmond Haraucourt. Drame sacré en six parties, musique de Jean Sébastien Bach (1904) Alphonse Mucha.jpg|La Passion (1904) </gallery> ==Commercial art and posters== thumb|Rêverie, poster for the publishing house Champenois (1897) The success of the Bernhardt posters brought Mucha commissions for advertising posters. He designed posters for JOB cigarette papers, Ruinart Champagne, Le
+
+Evidence strings:
+La Passion
+|date=2025.05.07
+Drame sacré en six parties, musique de Jean Sébastien Bach (1904)

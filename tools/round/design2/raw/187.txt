@@ -1,0 +1,15 @@
+File name: 1919. Петрограда не отдадим.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description = {{ru|Плакат. 1919. Петрограда не отдадим.jpg}}
+|Source      = http://redavantgarde.com/collection/show-collection/387-we-will-not-give-up-petrograd-.html?authorId=1
+|Date        = 1919
+|Author      = {{Creator:Dmitry Moor}}
+|Permission  = 
+|other_versions = 
+}}
+== {{int:license-header}} ==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:1919 posters of Russia]]

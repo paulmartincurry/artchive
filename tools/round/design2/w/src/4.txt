@@ -1,0 +1,31 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Johann_Vincenz_Cissarz_-_Ausstellung_der_K%C3%BCnstlerkolonie_Darmstadt,_1904.jpg), fetched 19 Dec 2026:
+File name: Johann Vincenz Cissarz - Ausstellung der Künstlerkolonie Darmstadt, 1904.jpg
+== {{int:filedesc}} ==
+{{Artwork
+|artist     ={{Creator:Johann Vincenz Cissarz}}
+|title      =
+|description={{de|1=Johann Vincenz Cissarz - Ausstellung der [[:de:Darmstädter Künstlerkolonie|Künstlerkolonie Darmstadt]], 1904. Lithograph in colours, 1904, printed by Friedr. Schoembs, Offenbach, 30 x 20 in. (77 x 50 cm.)}}
+|date       =1904
+|medium     ={{technique|lithograph}}
+|dimensions =
+|institution= 
+|location   =<!--within the institution-->
+|source     = https://www.christies.com/lotfinder/Lot/johann-vincenz-cissarz-1873-1942-darmstadt-1904-6005100-details.aspx
+|other versions=
+}}
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1942}}
+
+[[Category:Johann Vincenz Cissarz]]
+[[Category:Art Nouveau in Darmstadt]]
+[[Category:Plakatstil]]
+[[Category:1904 posters of Germany]]
+[[Category:1904 lithographs]]
+[[Category:Images from Christie's]]
+[[Category:2nd Darmstadt Artists’ Colony Exhibition (1904)]]
+[[Category:Art Nouveau women]]
+[[Category:Art Nouveau typography]]
+[[Category:Posters for the Darmstadt Artists' Colony exhibitions]]
+
+Evidence strings:
+Lithograph in colours, 1904, printed by Friedr. Schoembs, Offenbach, 30 x 20 in. (77 x 50 cm.)

@@ -1,0 +1,45 @@
+File name: Société Populaire des Beaux-Arts. L'Art enseigné au peuple par les projections - affiche - Mucha - btv1b90050990.jpg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Mucha, Alphonse (1860-1939). Illustrateur
+ |title              = Société Populaire des Beaux-Arts. L'Art enseigné au peuple par les projections : [affiche] / Mucha
+ |description        = {{fr|1=Sujet : Enseignement
+Éducation et enseignement
+Art
+Référence bibliographique : Rennert et Weill, 23
+Affiche
+Langue : français
+Éditeur : [s.n.]
+Imp. F. Champenois ([Paris])}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1897
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=63|height=46}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40461643k}}
+ |source             = {{fr|1=Bibliothèque nationale de France, ENT DN-1 (MUCHA,Alphonse)-FT6}}
+{{ARK-BNF|ark:/12148/btv1b90050990}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1897)]]
+[[Category:Posters by Alfons Mucha]]

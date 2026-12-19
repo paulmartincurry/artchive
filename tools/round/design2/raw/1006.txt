@@ -1,0 +1,21 @@
+File name: Aben Hamet, opéra de MM Léonce Détroyat & A. Lauziéres. Musique de Théodore Dubois affiche, Orazi.jpg
+== {{int:filedesc}} ==
+
+{{Information
+|Description={{fr|1=<br>'''Title :'''  Aben Hamet, opéra de MM Léonce Détroyat & A. Lauziéres. Musique de Théodore Dubois : [affiche] / Orazi<br>'''Author :'''  Orazi, Manuel (1860-1934). Illustrateur  <br>'''Publisher :'''  [s.n.]<br>'''Publisher :'''  Imp. Delanchy, Ancourt & Cie (Paris)<br>'''Publication date :'''  1890<br>'''Subject :'''  Dubois, Théodore (1837-1924)  <br>'''Subject :'''  Théâtre lyrique (genre)  <br>'''Subject :'''  Musique  <br>'''Subject :'''  Opéra  <br>'''Relationship :'''  http://catalogue.bnf.fr/ark:/12148/cb40464145m<br>'''Type :''' image <br>'''Type :''' still image <br>'''Type :''' engraving <br>'''Language :'''  french<br>'''Format :''' 1 est. : lithographie, en coul. ; 80 x 60 cm <br>'''Format :''' image/jpeg <br>'''Format :''' Nombre total de vues : 1 <br>'''Description :''' Affiche <br>'''Rights :'''  Public domain<br>'''Identifier :'''  ark:/12148/btv1b69095041<br>'''Source :'''  Bibliothèque nationale de France, département Estampes et photographie, BnF, Est. ENT DO-1 (ORAZI, Manuel)-FT 6<br>'''Provenance :'''  Bibliothèque nationale de France<br>'''Online date :'''  30/05/2011
+}}
+|Date=1890
+|Source={{Gallica|btv1b69095041}}
+|Author=Orazi, Manuel (1860-1934). Illustrateur  
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-Zero}}{{PD-US}}
+
+[[Category:Posters from Gallica]]
+[[Category:1890 posters of France]]
+[[Category:Posters by Manuel Orazi]]
+[[Category:Aben-Hamet]]
+[[Category:Opera posters of France]]

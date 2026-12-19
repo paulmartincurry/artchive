@@ -1,0 +1,35 @@
+File name: Kolo Moser - Russisches Plakat - ca1904.jpeg
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator:Koloman Moser}}
+ |author             = 
+ |title              = {{title|lang=de|Plakat für die Möbelfirma „Jacob & Josef Kohn“ zur Bewerbung in Russland}}
+ |description        = 
+ |object type        = 
+ |date               = {{circa|1904}}
+ |medium             = {{technique|lithograph|color=color}}
+ |dimensions         = {{size|cm|95|63}}
+ |institution        = {{Institution:Österreichisches Museum für angewandte Kunst}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = Druck: Albert Berger, Wien
+ |references         = 
+ |source             = repro from artbook
+ |permission         = {{PD-old}}
+ |other_versions     = 
+ |wikidata           = 
+ |other_fields       = 
+}}
+
+[[Category:Jacob & Josef Kohn]]
+[[Category:Art Nouveau women]]
+[[Category:Posters by Koloman Moser]]
+[[Category:Art Nouveau lithographs]]
+[[Category:1904 posters]]
+[[Category:Albert Berger (printing company)]]

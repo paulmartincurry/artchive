@@ -1,0 +1,31 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Hans_Rudi_Erdt_-_Bar_Riche,_Filserbr%C3%A4ustr.1.jpg), fetched 19 Dec 2026:
+File name: Hans Rudi Erdt - Bar Riche, Filserbräustr.1.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=[[Hans Rudi Erdt]] - Bar Riche, Filserbräustr.1 (in München), Lithographie 124,5 x 90,5 cm [https://www.emuseum.ch/objects/193710/bar-riche--filserbraustr-1--an-der-weinstrasse;jsessionid=4FE5685EA40508C05A84797FD45EACB8]}}
+|date= 1907
+|source= [https://www.ebay.de/itm/ADVERT-BAR-RICHE-HANS-RUDI-ERDT-LARGE-WALL-ART-PRINT-POSTER-PICTURE-LF1853/122191412316 ebay]
+|author={{Creator:Hans Rudi Erdt}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1918}}
+
+[[Category:Hans Rudi Erdt]]
+[[Category:Bars in Munich]]
+[[Category:Advertising posters of Germany]]
+[[Category:Plakatstil]]
+[[Category:1907 posters]]
+[[Category:1907 lithographs]]
+[[Category:1907 prints of people]]
+
+From https://en.wikipedia.org/wiki/Hans_Rudi_Erdt (fetched 19 Dec 2026):
+denstadt, Julius Klinger, Julius Gipkens, Paul Scheurich and Karl Schulpig make him one of the most important representatives of German poster art between 1906 and 1918. Erdt has also been recognized for his innovative use of typography in posters. ==Life and work== Born in Benediktbeuern, Bavaria, he trained as a lithographer and became a student of Maximilian Dasio at the Munich School of Applied Arts. He joined Hollerbaum und Schmidt around 1908, becoming part of the "Berlin School", where he created what is considered one of the most enduring examples of Sachplakat, an advertisement for the nascent racing division of the Opel car manufacturer. During World War I he created propaganda posters f
+
+Evidence strings:
+Bar Riche, Filserbräustr.1 (in München), Lithographie 124,5 x 90,5 cm
+|date= 1907
+he trained as a lithographer and became a student of Maximilian Dasio at the Munich School of Applied Arts

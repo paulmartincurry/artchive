@@ -1,0 +1,34 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_The_Arts_Dance,_1898.jpg), fetched 19 Dec 2026:
+File name: Alfons Mucha - The Arts Dance, 1898.jpg
+== {{int:filedesc}} ==
+{{artwork
+|wikidata = 
+|artist = {{creator:Alfons Mucha}}
+|Title = {{title|en=The Arts: Dance}}
+|Description = 
+|Date = 1898
+|object type = Posters
+|medium = Colour lithograph
+|dimensions = {{size|cm|60|38}}
+|gallery = 
+|Source = [https://www.posterlounge.com/p/512066.html][https://www.muchafoundation.org/en/gallery/themes/theme/art-posters/object/94]
+|Permission =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+[[Category:The Arts - Alfons Mucha (1898)]]
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+orative panel of a young woman in a floral setting, called Rêverie, for Champenois. He also designed a calendar with a woman's head surrounded by the signs of the zodiac. The rights were resold to Léon Deschamps, the editor of the arts review La Plume, who brought it out with great success in 1897. The Seasons (1896) series was followed by The Flowers (1898), The Arts (1898), The Times of Day (1899), Precious Stones (1900), and The Moon and the Stars (1902).{{Sfn|Thiébaut|2018|pages=74–77}} Between 1896 and 1904 Mucha created over one hundred poster designs for Champenois. These were sold in various formats, ranging from expensive versions printed on Japanese paper or 
+
+From https://en.wikipedia.org/wiki/Alphonse_Mucha (fetched 19 Dec 2026):
+id not show a train or any identifiable scene of Monaco or Monte Carlo; it showed a beautiful young woman in a kind of reverie, surrounded by swirling floral images, which suggested the turning wheels of a train.{{Sfn|Thiébaut|2018|page=1897}} With Champenois, he also created a new kind of product, a decorative panel, a poster without text, purely for decoration. They were published in large print runs for a modest price. The first series was The Seasons (1896), depicting four different women in extremely decorative floral settings representing the seasons of the year. In 1897 he produced an individual decorative panel of a young woman in a floral setting,
+
+Evidence strings:
+|Title = {{title|en=The Arts: Dance}}
+The Seasons (1896) series was followed by The Flowers (1898), The Arts (1898)
+a decorative panel, a poster without text, purely for decoration

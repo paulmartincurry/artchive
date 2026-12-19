@@ -1,0 +1,37 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Edward_Penfield,_College_crews,_1908.jpg), fetched 19 Dec 2026:
+File name: Edward Penfield, College crews, 1908.jpg
+== {{int:filedesc}} ==
+{{Do not crop}}
+{{Information
+|Description=Ten men representing members of rowing crews, from Yale, Harvard, Princeton, Annapolis (Navy), Cornell, University of Pennsylvania, Columbia, Wisconsin, Georgetown, and Syracuse, holding oars.
+|Source={{LOC-image|id=cph.3g03099}}
+*Restoration by [[User:trialsanderrors|trialsanderrors]]: [https://www.flickr.com/photos/trialsanderrors/3128832113/ Edward Penfield: College crews, 1908]
+|Date=1908
+|Author={{Creator:Edward Penfield}}
+|Permission=
+|other_versions={{Image extracted|Cornell; Edward Penfield, College crews, 1908.jpg}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-expired|deathyear=1925}}
+
+[[Category:Oars in art]]
+[[Category:Rowers]]
+[[Category:Posters of sportspeople]]
+[[Category:1908 posters of the United States]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Yale Bulldogs rowing]]
+[[Category:Harvard Men's Crew]]
+[[Category:Princeton University athletics]]
+[[Category:Cornell Big Red rowing]]
+[[Category:College Boat Club]]
+[[Category:Columbia University athletics]]
+[[Category:Wisconsin Badgers Crew]]
+[[Category:Georgetown University athletics]]
+[[Category:Syracuse Orange Crew]]
+[[Category:Navy Midshipmen rowing]]
+[[Category:Syracuse, New York in the 1900s]]
+
+Evidence strings:
+Ten men representing members of rowing crews
+Date=1908

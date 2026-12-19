@@ -1,0 +1,22 @@
+File name: 1920. Будь на страже!.jpg
+== {{int:filedesc}} ==
+{{Information
+| Description = {{en|Soviet Poster}}
+{{ru|Будь на страже!}}
+| Source      = http://redavantgarde.com/collection/show-collection/236-be-on-guard-.html?authorId=1
+| Date        = 1920
+| Author      = {{Creator:Dmitry Moor}}
+| Permission  = 
+| other_versions={{Otherversion|Russian Civil War poster.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-Russia-expired}}
+
+[[Category:Posters by Dmitry Moor]]
+[[Category:Military posters of the Soviet Union]]
+[[Category:Military in Soviet art and propaganda]]
+[[Category:Budenovkas in art]]
+[[Category:1920 posters of Russia]]
+[[Category:Soviet posters of the Civil war of Russia]]
+[[Category:Posters of Russia about Leon Trotsky]]

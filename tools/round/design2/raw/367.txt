@@ -1,0 +1,33 @@
+File name: Harper's (for) October. LCCN2015646452.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Harper's [for] October.
+''Abstract/medium:'' 1 print : color ; sheet 39 x 29 cm (poster format)}}
+|date=1895
+|author=Penfield, Edward, 1866-1925, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2015646452
+* ''Image download:'' https://cdn.loc.gov/service/pnp/ppmsca/43000/43096v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2015646452/
+|permission=No known restrictions on publication.{{LOC-image|id=ppmsca.43096}}
+|other_versions=<gallery>
+Harper's (for) October. LCCN2015646452.tif|<div style="text-align:center">tif<br>4,596 × 6,256</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Forms part of the Artist poster filing series (Library of Congress)
+*Promotional goal: U.S. D41. 1895}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Posters by Edward Penfield]]
+[[Category:Harper's Magazine posters, 1895|10]]

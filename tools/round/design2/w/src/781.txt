@@ -1,0 +1,28 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Flugplatz_Berlin_Johannisthal_-_Julius_Klinger,_1908.jpg), fetched 19 Dec 2026:
+File name: Flugplatz Berlin Johannisthal - Julius Klinger, 1908.jpg
+== {{int:filedesc}} ==
+{{Information
+|description={{c|Flugplatz Berlin-Johannisthal}}. 1924 two-color lithograph of a poster, designed by {{c|Julius Klinger}} in 1908
+|date= 1908 / 1924
+|source= https://www.periodpaper.com/collections/poster-images/products/1924-lithograph-julius-klinger-mini-poster-art-flugplatz-johannisthal-air-field-021540-mkp1-015
+|author={{Creator:Julius Klinger}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-1923|deathyear=1942}}
+
+[[Category:Posters by Julius Klinger]]
+[[Category:Aviation posters]]
+[[Category:Flugplatz Berlin-Johannisthal]]
+[[Category:1908 advertisements in Germany]]
+[[Category:1908 in aviation in Germany]]
+[[Category:1908 posters]]
+[[Category:1908 drawings in Germany]]
+[[Category:People looking up in art]]
+
+Evidence strings:
+1924 two-color lithograph of a poster, designed by
+in 1908

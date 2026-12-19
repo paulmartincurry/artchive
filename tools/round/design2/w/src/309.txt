@@ -1,0 +1,20 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Cornell_Baseball2.jpg), fetched 19 Dec 2026:
+File name: Cornell Baseball2.jpg
+{{Information
+|Description="Cornell" Print shows a baseball player, from Cornell University, holding bat.  1 print (poster) : chromolithograph.
+|Source=Library of Congress[http://hdl.loc.gov/loc.pnp/ppmsca.18479]
+|Date=1908
+|Author=Penfield, Edward, 1866-1925, artist.
+|Permission=
+|other_versions=Restored version of [[:File:Cornell Baseball.jpg]].  Cropped, dirt and stains removed.  Selected areas repigmented.  Histogram adjusted and colors balanced.
+}}
+{{PD-1923}}
+[[Category:Cornell Big Red baseball]]
+[[Category:History of baseball]]
+[[Category:Posters by Edward Penfield]]
+[[Category:1908 posters of the United States]]
+[[Category:Illustrations of baseball]]
+
+Evidence strings:
+Print shows a baseball player, from Cornell University, holding bat
+Date=1908

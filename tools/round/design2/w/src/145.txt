@@ -1,0 +1,45 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Mucha-Heidsieck_and_Co.-1901.jpg), fetched 19 Dec 2026:
+File name: Mucha-Heidsieck and Co.-1901.jpg
+== {{int:filedesc}} ==
+
+{{Artwork
+ |artist           = {{creator:Alfons Mucha}}
+ |title            = Heidsieck & Co.
+ |description      = 
+ |date             = 1901
+ |medium           = {{Technique|lithograph}}
+ |dimensions       = 66.5 × 49.7 cm
+ |institution      = {{Private collection}}
+ |location         = 
+ |accession number = 
+ |object history   = 
+ |credit line      = 
+ |inscriptions     = 
+ |notes            = 
+ |references       = 
+ |source           = {{Art RC|4446}}
+ |permission       = 
+ |other_versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1939}}
+
+[[Category:Posters by Alfons Mucha]]
+[[Category:Art Nouveau women with hair flowers]]
+[[Category:1901 posters of France]]
+[[Category:Private art collections]]
+[[Category:1901 advertisements in France]]
+[[Category:Champagne advertisements in France]]
+[[Category:Heidsieck & Co]]
+[[Category:Females drinking in art]]
+[[Category:Women in advertisements]]
+[[Category:Pictures from the Art Renewal Center]]
+[[Category:Alcohol advertising posters of France]]
+[[Category:Alcohol in Art Nouveau]]
+[[Category:Art Nouveau women by Alfons Mucha]]
+
+Evidence strings:
+|title = Heidsieck & Co.
+|dimensions = 66.5 × 49.7 cm
+|date = 1901

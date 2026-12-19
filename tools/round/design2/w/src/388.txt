@@ -1,0 +1,42 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Harper's_Christmas_-_10713428995.jpg), fetched 19 Dec 2026:
+File name: Harper's Christmas - 10713428995.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Local Accession Number: 2012.AAP.205
+Title: Harper's Christmas
+Creator/Contributor: Penfield, Edward, 1866-1925 (artist)
+Date issued: 1894 (inferred)
+Physical description: 1 print (poster) : lithograph, color ; 47 x 32 cm.
+Summary: A woman sits on a couch reading a magazine next to a cat. 
+Genre: Book & magazine posters; Lithographs
+Subjects: Women; Cats
+Notes: Title from item. 
+Date note: Date from: American Art Posters of the 1890s in the Metropolitan Museum of Art, Including the Leonard A. Lauder Collection.
+Statement of responsibility: Edward Penfield 
+Collection: American Art Posters 1890-1920
+Location: Boston Public Library, Print Department
+Rights: No known restrictions.}}
+|date=2013-09-03 09:49:49
+|source=https://www.flickr.com/photos/24029425@N06/10713428995/
+|author=Boston Public Library
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=Boston Public Library|sourceurl=https://flickr.com/photos/24029425@N06/10713428995|archive=|reviewdate=2021-07-05 23:09:55|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:American art posters 1890-1920 in Boston Public Library]]
+[[Category:Harper's Magazine posters, 1894|12]]
+[[Category:Christmas 1894]]
+[[Category:December 1894]]
+[[Category:Women with cats in art]]
+[[Category:Women reading books in art]]
+[[Category:1894 in Boston]]
+[[Category:Christmas in Boston]]
+[[Category:Posters by Edward Penfield]]
+
+Evidence strings:
+A woman sits on a couch reading a magazine next to a cat
+1894 (inferred)
+47 x 32 cm

@@ -1,0 +1,18 @@
+File name: Affiche 'Bitter Oriental' van Privat Livemont voor stokerij De Schoonen, Brussel, 1897.jpg
+== {{int:license-header}} ==
+{{PD-old-70}}
+
+=={{int:filedesc}}==
+{{Artwork     
+|artist           =   Georges Privat Livemont 
+|title            = {{nl|1= Affiche 'Bitter Oriental' van Privat Livemont voor stokerij De Schoonen, Brussel, 1897}}
+|object type =  poster
+|gallery = {{Institution:Jenevermuseum}}
+|location = Hasselt        
+|accession number = JM.2018.0061.00
+[[Category:Collections in Jenevermuseum Hasselt]] [[Category:Alcohol advertising posters of Belgium]]
+[[Category:Stokerij Henri De Schoonen]]
+}}
+[[Category:Uploaded with OpenRefine]]
+[[Category:Posters by Henri Privat-Livemont]]
+[[Category:1897 posters of Belgium]]

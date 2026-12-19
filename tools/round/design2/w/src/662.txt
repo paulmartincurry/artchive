@@ -1,0 +1,53 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Arabella_and_Araminta_Stories_by_Gertrude_Smith_LCCN2002720174.jpg), fetched 19 Dec 2026:
+File name: Arabella and Araminta Stories by Gertrude Smith LCCN2002720174.jpg
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Arabella and Araminta Stories by Gertrude Smith
+''Abstract/medium:'' 1 print (poster) : color ; 68 x 38.5 cm.}}
+|date=1895
+|author=Reed, Ethel, 1874-, artist
+|source=Library of Congress
+* ''Catalog:'' http://lccn.loc.gov/2002720174
+* ''Image download:'' http://cdn.loc.gov/service/pnp/ppmsca/38300/38329v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2002720174/
+|permission=No known restrictions on publication.
+No known restrictions on publication.{{LOC-image|id=ppmsca.38329}}
+|other_versions=<gallery>
+Arabella and Araminta Stories by Gertrude Smith LCCN2002720174.tif|<div style="text-align:center">tif<br>6,404 × 11,028</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Artist Posters}}
+{{Information field|name=Notes|value=
+*Title from item.
+*Color poster by Ethel Reed, 1876.
+*Promotional goal: U.S. D41. 1895.
+*This record contains unverified, old data from caption card.
+*Caption card tracings: I. Smith, Gertrude, 1860-1917. Arabella and Araminta Stories. II. Title.  Women; Twins.
+*Exhibited: "Craft and Modernity : Professional Women Artists in Boston" at the Boston University Art Gallery, Boston, Massachusetts, Nov. - Dec. 2014.}}
+{{Information field|name=Part of|value=[https://www.loc.gov/collections/artists-posters posters: artist posters] · prints and photographs division}}
+{{Information field|name=Subject|value=book & magazine posters · american}}
+{{Information field|name=Genre|value=Book & magazine posters--American--1890-1900}}}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Library of Congress Artist Posters collection]]
+[[Category:Gertrude Smith]]
+[[Category:Posters by Ethel Reed]]
+[[Category:Copeland and Day]]
+[[Category:Poppies in Art Nouveau]]
+[[Category:Lithographs of girls]]
+[[Category:Girls in advertisements]]
+[[Category:Art Nouveau women with flowers]]
+[[Category:1900 posters of the United States]]
+
+From https://en.wikipedia.org/wiki/Ethel_Reed (fetched 19 Dec 2026):
+n the late 19th and early 20th centuries. ==Works illustrated== * Boston Sunday Herald (1895) * Boston Illustrated (1895) * Lily Lewis Rood, Pierre Puvis de Chavannes: A Sketch (Boston: L. Prang & Co., 1895) * Albert Morris Bagby, Miss Träumerei: A Weimar Idyl (Boston: Lamson, Wolffe & Co., 1895) * Gertrude Smith, The Arabella and Araminta Stories (Boston: Copeland & Day, 1895) * Julia Ward Howe, Is Polite Society Polite? (Boston: Lamson, Wolffe & Co., 1895) * Charles Knowles Bolton, The Love Story of Ursula Wolcott (Boston: Lamson, Wolffe, & Co., 1896) * Mabel Fuller Blodgett, Fairy Tales (Boston: Lamson, Wolffe, & Co., 1896) * Louise Chandler Moulton, In Childhood's Cou
+
+Evidence strings:
+Arabella and Araminta Stories by Gertrude Smith
+date=1895
+68 x 38.5 cm
+Gertrude Smith, The Arabella and Araminta Stories (Boston: Copeland & Day, 1895)

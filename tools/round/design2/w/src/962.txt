@@ -1,0 +1,24 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Kaloderma_Seife,_Gel%C3%A9e,_Puder,_1924.jpg), fetched 19 Dec 2026:
+File name: Ludwig Hohlwein - Kaloderma Seife, Gelée, Puder, 1924.jpg
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|1={{c|Ludwig Hohlwein}} - Kaloderma Seife, Gelée, Puder. {{c|F. Wolff & Sohn}}, Karlsruhe. (Aus der Wochenschrift für Kunst und Leben 'Jugend' Nr. 22, 1924)}}
+|Source= [https://digi.ub.uni-heidelberg.de/diglit/jugend1924_2/0057/image Jugend: Münchner illustrierte Wochenschrift für Kunst und Leben — 29.1924, Band 2 (Nr. 20-45)]
+|Author= {{Creator:Ludwig Hohlwein}}
+|Date=1924-07
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-1923|deathyear=1949}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Jugend (1924)|22]]
+[[Category:1924 advertisements in Germany]]
+[[Category:F. Wolff & Sohn]]
+[[Category:Perfume advertising posters]]
+[[Category:Kaloderma]]
+
+Evidence strings:
+Kaloderma Seife, Gelée, Puder
+Aus der Wochenschrift für Kunst und Leben 'Jugend' Nr. 22, 1924

@@ -1,0 +1,26 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Plakat_Zigarettenfabrik_Jasmatzi_1913.jpg), fetched 19 Dec 2026:
+File name: Plakat Zigarettenfabrik Jasmatzi 1913.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Plakat für die Dresdner Zigarettenfabrik ''Georg Jasmatzi & Söhne''<!--nicht identisch mit der Dresdner Zigarettenfabrik ''Georg A. Jasmatzi AG''!-->}}
+|date=1913
+|source=Sammlung Marc Wegner, Berlin
+|Author={{Creator:Ludwig Hohlwein}}
+|Permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1949}}
+
+[[Category:Tobacco advertising posters of Germany]]
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:Cigarette advertisements]]
+[[Category:Zigarettenfabrik Jasmatzi]]
+[[Category:1913 in Dresden]]
+[[Category:1913 advertisements in Germany]]
+[[Category:1913 posters of Germany]]
+
+Evidence strings:
+Plakat für die Dresdner Zigarettenfabrik
+date=1913

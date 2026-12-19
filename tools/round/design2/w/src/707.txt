@@ -1,0 +1,85 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:EN_VENTE_CHEZ_tous_lES_LIBRAIRES_PARIS-_ALMANACHTexte_de_E.GOUDEAU,Illustr%C3%A9_par_DILLON.Edit%C3%A9_par_SAGOT_39,bis_Rue,_AFF1340.jpg), fetched 19 Dec 2026:
+File name: EN VENTE CHEZ tous lES LIBRAIRES PARIS- ALMANACHTexte de E.GOUDEAU,Illustré par DILLON.Edité par SAGOT 39,bis Rue, AFF1340.jpg
+== {{int:filedesc}} ==
+
+{{Information
+|Description=<!-- {{fr| -->
+
+{{{!}} class="wikitable unsortable" 
+{{!}}-
+! Auteur(s):
+{{!!}}van Sluyters, Joseph (dit Georges de Feure) (Paris, 06–09–1868 - Paris, 26–11–1943), dessinateur
+Imprimerie Bourgerie et Cie, imprimeur
+{{!}}-
+! Date de production:
+{{!!}}En 1894
+Datation en siècle: 
+19e siècle
+{{!}}-
+! Type(s) d'objet(s):
+{{!!}}Arts graphiques
+{{!}}-
+! Dénomination(s):
+{{!!}}Affiche
+{{!}}-
+! Matériaux et techniques:
+{{!!}}Lithographie, Estampe en couleurs
+{{!}}-
+! Dimensions - Oeuvre:
+{{!!}}
+    Hauteur : 79.4 cm
+    Largeur : 60 cm
+
+Dimensions - Montage:
+
+    Hauteur : 82.4 cm
+    Largeur : 62.2 cm
+
+{{!}}-
+! Description:
+{{!!}}
+Affiche
+{{!}}-
+! Marques, inscriptions, poinçons:
+{{!!}}Signature - S.B.G.: " DE FEURE "
+Lettre - "EN VENTE CHEZ/ tous lES LIBRAIRES/ PARIS-/ ALMANACH/Texte de E.GOUDEAU,/Illustré par DILLON./Edité par SAGOT/ 39,bis Rue de Châteaudun, PARIS. "
+Lettre - B.G.: " IMP. BOURGERIE & CIE. Paris. (Affiches ANCOURT) "
+Lettre - Sur le livre: "-PARIS-/ ALMANACH. "
+Marque du musée - B.D.: " CARNAVALET "
+{{!}}-
+! Description iconographique:
+{{!!}}
+Publicité, Publication , Guide, Almanach, Edition , Paris, 9ème arrondissement , Emile Goudeau, Henri Patrice Dillon, Edmond Sagot, Jeune femme un livre à la main , en arrière-plan: une foule essentiellement masculine
+{{!}}-
+! Mode d'acquisition:
+{{!!}}Mode d'acquisition inconnu
+{{!}}-
+! Institution:
+{{!!}}Musée Carnavalet, Histoire de Paris
+{{!}}-
+! Numéro d’inventaire:
+{{!!}}AFF1340
+{{!}}-
+! IIIF Manifest:
+{{!!}}https://apicollections.parismusees.paris.fr/iiif/320007892/manifest
+
+{{!}}}
+
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/en-vente-chez-tous-les-libraires-paris-almanachtexte-de-egoudeauillustre#infos-principales
+|Date=En 1894
+|Author=van Sluyters, Joseph (dit Georges de Feure) (Paris, 06–09–1868 - Paris, 26–11–1943), dessinateur
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{CC-0}}
+
+[[Category:Images from Paris Musées]]
+[[Category:Lithographs in Musée Carnavalet]]
+[[Category:Posters by Georges de Feure]]
+[[Category:Imprimerie Bourgerie et Cie]]
+
+Evidence strings:
+En 1894
+musee-carnavalet

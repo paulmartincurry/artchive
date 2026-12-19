@@ -1,0 +1,29 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:PP_D317_poster_by_louis_j_rhead_for_his_own_poster_exhibition.jpg), fetched 19 Dec 2026:
+File name: PP D317 poster by louis j rhead for his own poster exhibition.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=poster by louis j rhead for his own poster exhibition}}
+|date=1896
+|source=[https://archive.org/details/PicturePosters Picture Posters by Charles Hiatt]
+|author=Various
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Picture Posters (book)]]
+
+[[Category:1896 posters of the United States]]
+[[Category:English-language posters]]
+[[Category:Posters by Louis Rhead]]
+
+From https://en.wikipedia.org/wiki/Louis_Rhead (fetched 19 Dec 2026):
+ecame a prominent poster artist and was heavily influenced by the work of Swiss artist Eugène Grasset. During the poster craze of the early 1890s, Rhead's poster art appeared regularly in Harper's Bazaar, Harper's Magazine, St. Nicolas, Century Magazine, Ladies Home Journal and Scribner's Magazine. An exhibition of his work was organized by the Salon des Cent in Paris. Three of his posters were published in Les Maîtres de l'Affiche. In 1895 he won a Gold Medal for Best American Poster Design at the first International Poster Show in Boston. By the late 1890s, the popularity of poster art declined, and Rhead turned his skills to book illustration. Between 1902 and
+
+Evidence strings:
+poster by louis j rhead for his own poster exhibition
+Picture Posters by Charles Hiatt
+An exhibition of his work was organized by the Salon des Cent in Paris.

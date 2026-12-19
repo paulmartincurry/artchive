@@ -1,0 +1,41 @@
+Commons file page (https://commons.wikimedia.org/wiki/File:Oberurseler_Umlaufmotor_--_Motorenfabrik_Oberursel,_poster._Ludwig_Hohlwein_ca._1914._81.9_x_63.5_cm._Victoria_and_Albert_Museum,_London.,.jpg), fetched 19 Dec 2026:
+File name: Oberurseler Umlaufmotor -- Motorenfabrik Oberursel, poster. Ludwig Hohlwein ca. 1914. 81.9 x 63.5 cm. Victoria and Albert Museum, London.,.jpg
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Oberurseler Umlaufmotor -- Motorenfabrik Oberursel Act. Ges.'' <br>
+Alternative title: ''Oberursel Motor Works'', poster<br>
+Creator: Ludwig Hohlwein (German graphic designer, 1874-1949)<br>
+Date: ca. 1914<br>
+Materials: color lithograph<br>
+Measurements: 81.9 cm (height) x 63.5 cm (width)<br>
+Work type: advertisements; posters<br>
+Work location: [[:en:Victoria and Albert Museum|Victoria and Albert Museum]] (London, England, United Kingdom)<br>
+Image_Filename: 12100403
+Subjects: Airplanes in art; Soldiers in art; World War I, 1914-1918
+
+'''[[:en:Motorenfabrik Oberursel|Motorenfabrik Oberursel A.G.]]''' was a German manufacturer of automobile, locomotive and aircraft engines situated in [[:en:Oberursel (Taunus)|Oberursel]], near [[:en:Frankfurt (Main)|Frankfurt]], Germany. During World War I it supplied a major 100&nbsp;hp-class [[:en:rotary engine|rotary engine]] that was used in a number of early-war [[:en:fighter aircraft|fighter aircraft]] designs. In 1921 the company merged with [[:en:Deutz AG|Deutz AG]], and then again in 1930 with [[:en:Humboldt-Deutz Motoren|Humboldt-Deutz Motoren]], and finally in 1938 with [[:en:Klöcknerwerke AG|Klöcknerwerke AG]]. }}
+|date=2012-10-04 06:17:21
+|source=https://www.flickr.com/photos/69184488@N06/10349096674/
+|author={{creator:Ludwig Hohlwein}} [[:en:Minneapolis College of Art and Design|Minneapolis College of Art and Design (MCAD)]] Library
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}{{FlickreviewR|status=passed|author=MCAD Library|sourceurl=https://flickr.com/photos/69184488@N06/10349096674|archive=|reviewdate=2024-12-27 00:29:43|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Posters by Ludwig Hohlwein]]
+[[Category:World War I German airship aviators]]
+[[Category:World War I posters of Germany]]
+[[Category:World War I aviation posters]]
+[[Category:Motorenfabrik Oberursel]]
+[[Category:Oberursel aircraft engines]]
+[[Category:Files from the MCAD Library Flickr stream]]
+
+From https://en.wikipedia.org/wiki/Ludwig_Hohlwein (fetched 19 Dec 2026):
+ebsite = <!-- {{URL|Example.com}} --> | module = }} Ludwig Hohlwein (26 July 1874 in Wiesbaden – 15 September 1949 in Berchtesgaden) was a German poster artist, a pioneer of the Sachplakat style. He trained and practiced as an architect in Munich before he switched to poster design. ==Early years== Hohlwein was born in the Rhine-Main region of Germany, though he and his work are associated with Munich and Bavaria in southern Germany. There were two schools of "Gebrauchsgrafik" in Germany at the time, North and South. Hohlwein's high tonal contrasts and a network of interlocking shapes made his work instantly recognizable.{{citation needed|date=March 2017}} ==Career== A large portion of his work dates to 190
+
+Evidence strings:
+Oberurseler Umlaufmotor -- Motorenfabrik Oberursel Act. Ges.
+Date: ca. 1914
+Hohlwein was born in the Rhine-Main region of Germany, though he and his work are associated with Munich and Bavaria
