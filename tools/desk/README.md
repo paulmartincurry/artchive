@@ -6,10 +6,15 @@ morning. Nothing stacks up: each Saturday replaces the last, so an unused week j
 (`office-desk.js`), and Paul clicks what goes in, as he always has.
 
 Everything lands in the `desk/` folder on main, through one pull request a week (the guard runs, then merge):
-`desk.json`, `pins.csv`, `pinned.json` (every work ever put in a pins file, so none repeats) and `plan-YYYY-MM.md`
-(the month's content plan). The API can't make a side branch from a session, so the folder is the way. **The folder
+`desk.json`, `pins.csv`, `pinned.json` (every work ever put in a pins file, so none repeats), `plan-YYYY-MM.md`
+(the month's content plan), `month-YYYY-MM.json` (the month's letters on their days, for the Calendar) and
+`dates-YYYY.json` (the year's special dates, from `dates.py`). The API can't make a side branch from a session, so the folder is the way. **The folder
 is public** (GitHub Pages serves it): nothing from the curator inbox beyond a count goes in desk.json; who wrote and
 what they want go only in the message to Paul.
+
+**Paul's way of working (19 Dec 2026): he sits down, loads up a month on the back office Calendar, then watches it
+run and does it again later.** So the desk only preps what he hasn't already done. Step 1 finds that out; a week he has
+filled is left alone, and the desk says so in one line instead of offering it again. Same for posts.
 
 ## Each Saturday
 
@@ -20,6 +25,11 @@ what they want go only in the message to Paul.
    `Authorization: Token <key>`): collect every `w/<slug>.html` and `#w/<id>` in their bodies. Last weeks' desks:
    `git log -p -- desk/desk.json` for the colors and subjects already suggested. Don't repeat either within
    about two months.
+   Then **what's already done**: `python3 tools/desk/covered.py <this Sunday>` (on the last Saturday of the month,
+   `<this Sunday> <last day of next month>`). It reads the letters Paul has scheduled in Buttondown and the Calendar's
+   marks. Two letters scheduled in a week: no letters for that week. One: only the missing kind. Posts marked done: no
+   posts. A day he planned by hand is his subject: prep that one. If the whole week is done, desk.json still goes out
+   (pins, searches, inbox, the guard) with `letters: []` and the posts he still needs.
 2. **Letters.** Follow the month's plan, adjusting if something better or more timely turns up.
    - Color of the Week: a color the collection is deep in (reds, golds, blues, teal, earths; true violet is thin),
      a plain name a person would say, the hex, and about 24 candidate artworks by palette and taste, unsent first,
@@ -52,7 +62,19 @@ what they want go only in the message to Paul.
    for each, whether their work clears the bar and is free in the US (published before the US year) or only in Europe,
    and set `status` (todo, held, round, skip) and `why` in `tools/desk/pd/<year>.json`. Commit that through a pull
    request (the guard runs) and merge. Report the makers set for the 1 January round.
-8. **Monthly plan** (last Saturday of the month only). Write next month's `plan-YYYY-MM.md`: for each week, the Color of
+8. **Month prep** (last Saturday of the month only, and only for the slots `covered.py` shows as open). Write
+   `month-YYYY-MM.json` for next month: every letter of the month on its day, so Paul can load the whole month in one
+   sitting from the Calendar. Shape: `{"month": "2027-02", "made": "…", "letters": [{"date": "2027-02-02", "kind":
+   "colour", "name": "…", "hex": "#…", "ids": ["VAULT-…"], "intro": "…", "why": "…"}, {"date": "2027-02-05", "kind":
+   "theme", "subject": "…", …}, {"kind": "nation", "subject": "<country as the site spells it>"}, {"kind": "year",
+   "span": [1889, 1889]}]}`. Color on Tuesday and the rotating letter on Friday unless a date asks for another day
+   (the hook's own day wins: `desk/dates-YYYY.json` has them, with how many works we hold for each). `ids` are about
+   ten works in the letter's order, chosen by eye as in step 2, and `intro` the short draft opening; with no `ids`
+   the office's Fill it picks them. `why` is the hook in one line. Pass the file to publish.py. Each later Saturday
+   may rewrite the slots still open (a better hook, a thin search) and must not touch a day already scheduled.
+   In December also run `python3 tools/desk/dates.py <next year>` (and `makers_dates.py` first if many makers were
+   added) and commit `desk/dates-<year>.json`.
+   Also write next month's `plan-YYYY-MM.md`: for each week, the Color of
    the Week, the second letter's subject, the social series slots, and the hook it rides (hooks: CLAUDE.md, the launch
    plan's calendar, the month's own dates, worldwide, never forced). Then each Saturday follows it and adjusts.
 9. **The guard.** `gh api repos/paulmartincurry/artchive/actions/workflows/guard.yml/runs?branch=main&per_page=5`:

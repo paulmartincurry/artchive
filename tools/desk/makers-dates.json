@@ -1,0 +1,7777 @@
+{
+"made": "2026-12-19",
+"order": [
+"William Shakespeare",
+"Eugène Delacroix",
+"Vincent van Gogh",
+"Claude Monet",
+"Lewis Carroll",
+"Théodore Géricault",
+"John Milton",
+"Samuel Johnson",
+"Lord Byron",
+"Gustav Klimt",
+"Johannes Vermeer",
+"William Wordsworth",
+"Robert Burns",
+"Ben Jonson",
+"Édouard Manet",
+"Artemisia Gentileschi",
+"Diego Velázquez",
+"Samuel Taylor Coleridge",
+"Hieronymus Bosch",
+"Edward Hopper",
+"Gian Lorenzo Bernini",
+"El Greco",
+"J. M. W. Turner",
+"Ralph Waldo Emerson",
+"Matthew Arnold",
+"Ivan Aivazovsky",
+"Jacques-Louis David",
+"Caravaggio",
+"Percy Bysshe Shelley",
+"Thomas Jefferson",
+"Christopher Marlowe",
+"John Everett Millais",
+"Thomas Gray",
+"Abraham Lincoln",
+"Edgar Allan Poe",
+"Dante Gabriel Rossetti",
+"Robert Louis Stevenson",
+"François de La Rochefoucauld",
+"John Keats",
+"Christina Rossetti",
+"Andrew Marvell",
+"Algernon Charles Swinburne",
+"Jan van Eyck",
+"Walt Whitman",
+"Grant Wood",
+"William Lloyd Garrison",
+"Oscar Wilde",
+"William Jennings Bryan",
+"Michelangelo",
+"Alexander Pope",
+"Paul Gauguin",
+"Paul Cézanne",
+"Rosa Bonheur",
+"Gustave Caillebotte",
+"Ilya Repin",
+"Pablo Picasso",
+"Vasily Surikov",
+"Raphael",
+"Arkhip Kuindzhi",
+"Jean-Auguste-Dominique Ingres",
+"Franz von Stuck",
+"Henri de Toulouse-Lautrec",
+"Francisco de Zurbarán",
+"Henri Rousseau",
+"Robert Herrick",
+"John Constable",
+"Marcel Duchamp",
+"Dante Alighieri",
+"Gustave Courbet",
+"Edgar Degas",
+"Auguste Rodin",
+"Mary Cassatt",
+"Caspar David Friedrich",
+"Edvard Munch",
+"Egon Schiele",
+"Jean-Léon Gérôme",
+"Leo Tolstoy",
+"Albert Bierstadt",
+"Titian",
+"William Blake",
+"Peter Paul Rubens",
+"Alexandre Cabanel",
+"Wassily Kandinsky",
+"O. Henry",
+"Isaac Newton",
+"Galileo Galilei",
+"Ada Lovelace",
+"Jan Matejko",
+"Joseph Wright of Derby",
+"Emanuel Leutze",
+"Karl Bryullov",
+"James McNeill Whistler",
+"Arnold Böcklin",
+"Hans Memling",
+"Kazimir Malevich",
+"Frederic Edwin Church",
+"Jean-Honoré Fragonard",
+"Nicolas Poussin",
+"Thomas Eakins",
+"Georges de La Tour",
+"John William Waterhouse",
+"Piet Mondrian",
+"Vasily Vereshchagin",
+"Henri Matisse",
+"Thomas Gainsborough",
+"Katsushika Hokusai",
+"John Singleton Copley",
+"Andrea Mantegna",
+"Rogier van der Weyden",
+"Piero della Francesca",
+"Lawrence Alma-Tadema",
+"Amedeo Modigliani",
+"Albrecht Altdorfer",
+"Jean-François Millet",
+"Giuseppe Arcimboldo",
+"Elizabeth Cady Stanton",
+"Hugo Simberg",
+"Parmigianino",
+"Claude Lorrain",
+"Franz Marc",
+"Winslow Homer",
+"Francesco Hayez",
+"John Martin",
+"Giovanni Bellini",
+"William Holman Hunt",
+"Frederic Leighton",
+"T. S. Eliot",
+"Nikola Tesla",
+"Giambologna",
+"Ivan Kramskoi",
+"Gustave Moreau",
+"Jules Bastien-Lepage",
+"Henry Wallis",
+"Ernst Ludwig Kirchner",
+"Frans Hals",
+"Jusepe de Ribera",
+"William Hogarth",
+"George Bellows",
+"Berthe Morisot",
+"Akseli Gallen-Kallela",
+"Osman Hamdi Bey",
+"Umberto Boccioni",
+"Bartolomé Esteban Murillo",
+"Thomas Cole",
+"Félicien Rops",
+"Sir Thomas Browne",
+"Francis Pharcellus Church",
+"James Ensor",
+"Jacob van Ruisdael",
+"Odilon Redon",
+"Martin Johnson Heade",
+"Pieter Bruegel the Elder",
+"Mikhail Vrubel",
+"Pedro Américo",
+"Juan Luna",
+"Jean-Baptiste Carpeaux",
+"Paolo Uccello",
+"Piero di Cosimo",
+"Carel Fabritius",
+"Robert Frost",
+"Kahlil Gibran",
+"Herman Melville",
+"Ludwig Wittgenstein",
+"Ogata Kōrin",
+"Natalia Goncharova",
+"Raden Saleh",
+"Marc Chagall",
+"Francis Bacon",
+"Jane Austen",
+"Charles Darwin",
+"Friedrich Nietzsche",
+"Emily Dickinson",
+"Miguel de Cervantes",
+"Plato",
+"Anton Chekhov",
+"Mary Shelley",
+"Camille Claudel",
+"Abanindranath Tagore",
+"Joan Miró",
+"Hans Christian Andersen",
+"Alphonse Mucha",
+"Blaise Pascal",
+"Edward Lear",
+"Hans Holbein the Younger",
+"Victor Hugo",
+"Ansel Adams",
+"Georges Seurat",
+"Henry Ossawa Tanner",
+"El Lissitzky",
+"Henry David Thoreau",
+"Johann Wolfgang von Goethe",
+"Time",
+"Voltaire",
+"William Butler Yeats",
+"Immanuel Kant",
+"Constantin Brâncuși",
+"Dorothea Lange",
+"Charles Perrault",
+"Andrea del Sarto",
+"Salvator Rosa",
+"W. E. B. Du Bois",
+"E. E. Cummings",
+"Sigmund Freud",
+"Thornton Wilder",
+"Agatha Christie",
+"Zora Neale Hurston",
+"Robert Graves",
+"Walter Lippmann",
+"P. G. Wodehouse",
+"Philip K. Dick",
+"H. P. Lovecraft",
+"Langston Hughes",
+"D. H. Lawrence",
+"Willa Cather",
+"William Faulkner",
+"Aldous Huxley",
+"F. Scott Fitzgerald",
+"Virginia Woolf",
+"E. M. Forster",
+"André Gide",
+"John Dos Passos",
+"Ernest Hemingway",
+"G. K. Chesterton",
+"Edith Wharton",
+"James Joyce",
+"Ezra Pound",
+"Bernard Shaw",
+"Dorothy L. Sayers",
+"Thomas Mann",
+"Ryūnosuke Akutagawa",
+"Karel Čapek",
+"Olaf Stapledon",
+"Theodore Dreiser",
+"Ivan Bunin",
+"J. M. Barrie",
+"Margaret Mead",
+"Li Bai",
+"Alain-Fournier",
+"Marianne Moore",
+"Marcel Proust",
+"Siegfried Sassoon",
+"H. G. Wells",
+"L. Frank Baum",
+"Mark Twain",
+"Louisa May Alcott",
+"Kenneth Grahame",
+"Arthur Conan Doyle",
+"Henry James",
+"Stephen Crane",
+"Anna Sewell",
+"Jerome K. Jerome",
+"Jonathan Swift",
+"Edgar Rice Burroughs",
+"Charles Dickens",
+"George Eliot",
+"Thomas Hardy",
+"Joseph Conrad",
+"Ivan Turgenev",
+"Harriet Beecher Stowe",
+"Wilkie Collins",
+"Laurence Sterne",
+"Anthony Trollope",
+"Henry Fielding",
+"Daniel Defoe",
+"Oliver Goldsmith",
+"Samuel Butler",
+"Beatrix Potter",
+"Jules Verne",
+"Jack London",
+"Nathaniel Hawthorne",
+"Horace Walpole",
+"Ann Radcliffe",
+"Walter Scott",
+"Tobias Smollett",
+"Lew Wallace",
+"Michelangelo Buonarroti",
+"Confucius",
+"Rupert Brooke",
+"Carl Sandburg",
+"Niccolò Machiavelli",
+"Jean-Jacques Rousseau",
+"Aristotle",
+"John Bunyan",
+"Gustave Flaubert",
+"Mirza Ghalib",
+"Ignatius Sancho",
+"Henryk Siemiradzki",
+"Antoni Gaudí",
+"Rainer Maria Rilke",
+"Matsuo Bashō",
+"Virgil",
+"Horace",
+"Federico García Lorca",
+"Fernando Pessoa",
+"Geoffrey Chaucer",
+"Ovid",
+"Sylvia Plath",
+"Maya Angelou",
+"James Baldwin",
+"Dylan Thomas",
+"Pablo Neruda",
+"Jorge Luis Borges",
+"Osip Mandelstam",
+"George Orwell",
+"Albert Camus",
+"Jean-Paul Sartre",
+"Samuel Beckett",
+"John Steinbeck",
+"J. D. Salinger",
+"Vladimir Nabokov",
+"Jack Kerouac",
+"Kurt Vonnegut",
+"Gabriel García Márquez",
+"Toni Morrison",
+"Martin Luther King Jr.",
+"W. H. Auden",
+"Mary Oliver",
+"Wisława Szymborska",
+"Philip Larkin",
+"Seamus Heaney",
+"Derek Walcott",
+"Gwendolyn Brooks",
+"Audre Lorde",
+"Clement Clarke Moore",
+"Benjamin Franklin",
+"Wilfred Owen",
+"Robert Browning",
+"Giovanni Battista Piranesi",
+"Sesshū Tōyō",
+"Joseph Jacobs",
+"Juan de Valdés Leal",
+"Utagawa Kuniyoshi",
+"Fra Angelico",
+"Kawanabe Kyōsai",
+"Camille Pissarro",
+"Augustus Saint-Gaudens",
+"Willem Kalf",
+"George Frederic Watts",
+"Ray Bradbury",
+"Edna St. Vincent Millay",
+"Ernest Shackleton",
+"William Ernest Henley",
+"Paul Laurence Dunbar",
+"Elizabeth Barrett Browning",
+"Emily Brontë",
+"Charlotte Brontë",
+"Alfred Noyes",
+"Augustine of Hippo",
+"Teresa of Ávila",
+"Honoré de Balzac",
+"Phillis Wheatley",
+"Taras Shevchenko",
+"Dashiell Hammett",
+"Erich Maria Remarque",
+"Alexandre Dumas",
+"John Trumbull",
+"François Boucher",
+"Ford Madox Brown",
+"Hasegawa Tōhaku",
+"Kanō Eitoku",
+"Edmonia Lewis",
+"John Bauer",
+"Gustave Doré",
+"Arthur Rackham",
+"Hart Crane",
+"Waring Cuney",
+"Gwendolyn B. Bennett",
+"Helene Johnson",
+"Georgia Douglas Johnson",
+"Arna Bontemps",
+"Evelyn Waugh",
+"Bertrand Russell",
+"Hermann Hesse",
+"Fritz Leiber",
+"Alfred Bester",
+"Wallace Stevens",
+"Countee Cullen",
+"Richard Hughes",
+"Richard Aldington",
+"Reinhold Niebuhr",
+"J. B. Priestley",
+"Laura Riding",
+"Henry Green",
+"Frank Herbert",
+"Robert Sheckley",
+"H. Beam Piper",
+"A. A. Milne",
+"Arthur Eddington",
+"W. R. Burnett",
+"Radclyffe Hall",
+"Sinclair Lewis",
+"Albert Schweitzer",
+"T. E. Lawrence",
+"Italo Svevo",
+"Jean Rhys",
+"Wallace Thurman",
+"Elizabeth Bowen",
+"Robert Benchley",
+"Claude McKay",
+"Sara Teasdale",
+"Sylvia Townsend Warner",
+"Ford Madox Ford",
+"Katherine Mansfield",
+"William Carlos Williams",
+"Gertrude Stein",
+"Edna Ferber",
+"Sherwood Anderson",
+"George Santayana",
+"Liam O'Flaherty",
+"Edmund Wilson",
+"Julien Benda",
+"Ring Lardner",
+"Mary Webb",
+"Jessie Redmon Fauset",
+"Frederik Pohl",
+"Damon Knight",
+"Henry Williamson",
+"Rose Macaulay",
+"I. A. Richards",
+"Alfred North Whitehead",
+"Stephen Vincent Benét",
+"Stanley Kunitz",
+"Ursula Parrott",
+"Viña Delmar",
+"Henri Pirenne",
+"Compton Mackenzie",
+"Floyd Dell",
+"Wyndham Lewis",
+"Jean Toomer",
+"James Stephens",
+"Elizabeth Gaskell",
+"John Buchan",
+"Charlotte Perkins Gilman",
+"Arnold Bennett",
+"Rafael Sabatini",
+"Owen Wister",
+"Charles Kingsley",
+"George Gissing",
+"Frank Norris",
+"Edward Bellamy",
+"Zane Grey",
+"George Moore",
+"Mary Mapes Dodge",
+"Mary Elizabeth Braddon",
+"William Dean Howells",
+"John Muir",
+"William Clark",
+"William Hazlitt",
+"Arthur Schopenhauer",
+"Thomas Carlyle",
+"John Ruskin",
+"David Hume",
+"Michel de Montaigne",
+"Helen Keller",
+"Thomas Paine",
+"Frederick Douglass",
+"Ludwig van Beethoven",
+"René Descartes",
+"John Dryden",
+"John Locke",
+"Edmund Spenser",
+"Booker T. Washington",
+"Thomas More",
+"Julius Caesar",
+"James Weldon Johnson",
+"Ida B. Wells",
+"William Makepeace Thackeray",
+"Władysław Podkowiński",
+"Orazio Gentileschi",
+"Jeong Seon",
+"Ivan Bilibin",
+"Victor Meirelles",
+"Winsor McCay",
+"José Rizal",
+"John F. Kennedy",
+"Dwight D. Eisenhower",
+"Lyndon B. Johnson",
+"Ronald Reagan",
+"Dorothy Parker",
+"George W. Bush",
+"Jimmy Carter",
+"Bill Clinton",
+"Barack Obama",
+"Harry S. Truman",
+"Woodrow Wilson",
+"George H. W. Bush",
+"Calvin Coolidge",
+"Itō Jakuchū",
+"William-Adolphe Bouguereau",
+"George Stubbs",
+"Honoré Daumier",
+"Alfred Sisley",
+"Guido Reni",
+"Utagawa Hiroshige",
+"Frank Lloyd Wright",
+"William Morris",
+"Frederick Sandys",
+"Thomas De Quincey",
+"Mary Wollstonecraft",
+"Edward Thomas",
+"Gerard Manley Hopkins",
+"Edwin Arlington Robinson",
+"Thomas Hobbes",
+"Adam Smith",
+"John Stuart Mill",
+"Edward Gibbon",
+"Edmund Burke",
+"Alexis de Tocqueville",
+"Florence Nightingale",
+"Rabindranath Tagore",
+"Robert Falcon Scott",
+"Robert W. Service",
+"Henry Lawson",
+"Ulysses S. Grant",
+"Carl von Clausewitz",
+"Walter Pater",
+"Mikhail Lermontov",
+"Anna Atkins",
+"Albert Edelfelt",
+"Jean de La Fontaine",
+"Anders Zorn",
+"Frederic Remington",
+"Jacob Riis",
+"William James",
+"Olive Schreiner",
+"Ohara Koson",
+"Aelbert Cuyp",
+"Jan Steen",
+"Vilhelm Hammershøi",
+"Fernand Khnopff",
+"Annibale Carracci",
+"William Henry Fox Talbot",
+"Benjamin West",
+"Harry Clarke",
+"Aubrey Beardsley",
+"Charles Lamb",
+"Joseph Addison",
+"Marcus Aurelius",
+"Robert Burton",
+"Samuel Pepys",
+"John Masefield",
+"Walter de la Mare",
+"Isaac Rosenberg",
+"Ernest Dowson",
+"Edgar Lee Masters",
+"Henry Newbolt",
+"Sarojini Naidu",
+"Washington Irving",
+"William Cullen Bryant",
+"Emma Goldman",
+"Mary Seacole",
+"Thomas Campion",
+"Henry Vaughan",
+"Dirck van Baburen",
+"Judith Leyster",
+"Julia Margaret Cameron",
+"Édouard Vuillard",
+"Gilbert Stuart",
+"Gerard David",
+"Pieter de Hooch",
+"Fridtjof Nansen",
+"John Wesley Powell",
+"Thomas Babington Macaulay",
+"Filippino Lippi",
+"Élisabeth Louise Vigée Le Brun",
+"Jules Breton",
+"Timothy H. O'Sullivan",
+"Sergei Eisenstein",
+"Giovanni Battista Tiepolo",
+"Jean-Baptiste Greuze",
+"Jacopo Tintoretto",
+"Léon Bakst",
+"Charles Marion Russell",
+"Marianne North",
+"Koloman Moser",
+"Giovanni Paolo Panini",
+"Roger Fenton",
+"Marsden Hartley",
+"Fritz Lang",
+"George Hendrik Breitner",
+"George Inness",
+"John La Farge",
+"Maria Sibylla Merian",
+"Edward Steichen",
+"Antonio Canova",
+"Giorgio Vasari",
+"Norman Rockwell",
+"Dorothy Wordsworth",
+"Lafcadio Hearn",
+"James Elroy Flecker",
+"Ivor Gurney",
+"Apsley Cherry-Garrard",
+"Henry Adams",
+"Walter Savage Landor",
+"Thomas Hood",
+"Robert Bridges",
+"Walter Bagehot",
+"Albert Pinkham Ryder",
+"Pamela Colman Smith",
+"Otto Dix",
+"Käthe Kollwitz",
+"Max Beckmann",
+"Gustave Le Gray",
+"Anna Ancher",
+"Eadweard Muybridge",
+"Ferdinand Hodler",
+"Nadar",
+"Kitagawa Utamaro",
+"Robert Henri",
+"Edward Burne-Jones",
+"Henri Fantin-Latour",
+"Constantin Hansen",
+"Ambrose Bierce",
+"Jean de La Bruyère",
+"Nicolas Chamfort",
+"Gilbert White",
+"Isabella Bird",
+"Elinor Wylie",
+"Mary Austin",
+"W. H. Davies",
+"Charlotte Mew",
+"Adelaide Crapsey",
+"Stephen Leacock",
+"Jean-Henri Fabre",
+"Arthur Hugh Clough",
+"George Meredith",
+"Roger Fry",
+"Anne Spencer",
+"David Teniers the Younger",
+"Jan van Huysum",
+"George Catlin",
+"Carleton Watkins",
+"José Guadalupe Posada",
+"Lewis Hine",
+"Sakai Hōitsu",
+"Alexej von Jawlensky",
+"Robert Delaunay",
+"William Merritt Chase",
+"Sebastiano del Piombo",
+"Simon Vouet",
+"David Roberts",
+"Moretto da Brescia",
+"Jacques Callot",
+"Jan Toorop",
+"Max Klinger",
+"Paul Strand",
+"Edmund Dulac",
+"Jean-Baptiste Oudry",
+"Juan Gris",
+"Henri-Frédéric Amiel",
+"Alexander William Kinglake",
+"Logan Pearsall Smith",
+"Clive Bell",
+"Carl Blechen",
+"Utagawa Kunisada",
+"Johan Christian Dahl",
+"Rachel Ruysch",
+"Frank Hurley",
+"Berenice Abbott",
+"Hendrick ter Brugghen",
+"Eugène Grasset",
+"Jozef Israëls",
+"Paula Modersohn-Becker",
+"Giovanni Segantini",
+"Louis Le Breton",
+"Guercino",
+"Jules Chéret",
+"Simeon Solomon",
+"Torii Kiyonaga",
+"Thomas Moran",
+"Eugène Atget",
+"Gordon Parks",
+"Edward S. Curtis",
+"Alexander Gardner",
+"Owen Jones",
+"Walter Crane",
+"Boris Kustodiev",
+"Alfred Roller",
+"Richard Dadd",
+"Lovis Corinth",
+"Suzuki Harunobu",
+"Keisai Eisen",
+"Kobayashi Kiyochika",
+"Pierre Puvis de Chavannes",
+"Alvin Langdon Coburn",
+"August Macke",
+"John Earle",
+"Ferruccio Busoni",
+"William Stanley Braithwaite",
+"Anselm Feuerbach",
+"Félix Resurrección Hidalgo",
+"Walker Evans",
+"Kamisaka Sekka",
+"Alessandro Magnasco",
+"Anthony van Dyck",
+"Samuel Palmer",
+"Toyohara Kunichika",
+"Arthur Wesley Dow",
+"Étienne Léopold Trouvelot",
+"Marion Post Wolcott",
+"Jack Delano",
+"Christopher Dresser",
+"Dmitry Moor",
+"Jehan Georges Vibert",
+"Aleksander Gierymski",
+"Francesco Guardi",
+"Willem van de Velde the Younger",
+"Hubert Robert",
+"Pierre Bonnard",
+"Mark Catesby",
+"Gertrude Käsebier",
+"Gerard ter Borch",
+"Melchior d'Hondecoeter",
+"Mariano Fortuny Marsal",
+"Tivadar Csontváry Kosztka",
+"Franz Xaver Winterhalter",
+"Otto Mueller",
+"William Nicholson",
+"Théo van Rysselberghe",
+"J. C. Leyendecker",
+"Virginia Frances Sterrett",
+"Paulus Potter",
+"Louis Comfort Tiffany",
+"Carl Larsson",
+"Soga Shōhaku",
+"Hakuin Ekaku",
+"Pál Szinyei Merse",
+"Paul Sérusier",
+"Helene Schjerfbeck",
+"Gerard van Honthorst",
+"James Tissot",
+"John Frederick Kensett",
+"Edward Hicks",
+"Hendrick Avercamp",
+"Julius Klinger",
+"Jan Brueghel the Elder",
+"Paul Signac",
+"Simone Martini",
+"Luca Signorelli",
+"Ralph Albert Blakelock",
+"Jasper Francis Cropsey",
+"Frédéric Bazille",
+"William Sidney Mount",
+"Robert Wiene",
+"F. W. Murnau",
+"Victor Sjöström",
+"Richard Bergh",
+"Isaac Levitan",
+"Ary Scheffer",
+"Jacob Jordaens",
+"Nicolaes Maes",
+"Gerrit Dou",
+"Bruno Liljefors",
+"Alexandre-Gabriel Decamps",
+"Pierre-Joseph Redouté",
+"Russell Lee",
+"Helen Hyde",
+"Chaïm Soutine",
+"John Quidor",
+"Valentin de Boulogne",
+"Charles Le Brun",
+"Valentin Serov",
+"Philippe de Champaigne",
+"Meindert Hobbema",
+"Luca Giordano",
+"George Luks",
+"Carlo Bugatti",
+"Childe Hassam",
+"Théodore Rousseau",
+"Wojciech Kossak",
+"Horace Vernet",
+"Carl Spitzweg",
+"Dieric Bouts",
+"Ferdinand von Wright",
+"Viktor Vasnetsov",
+"Jan Davidsz. de Heem",
+"Anton Mauve",
+"Bartholomeus van der Helst",
+"Jacopo Bassano",
+"Anton Raphael Mengs",
+"Utagawa Hiroshige II",
+"Max Pechstein",
+"Maurice Denis",
+"Ludwig Hohlwein",
+"Stanisław Wyspiański",
+"Jacek Malczewski",
+"Bernardo Bellotto",
+"Ludovico Carracci",
+"Jean Fouquet",
+"Eero Järnefelt",
+"Ramon Casas",
+"Oskar Schlemmer",
+"Hans Thoma",
+"Charles-François Daubigny",
+"Abraham Bloemaert",
+"Jan van Goyen",
+"Hishikawa Moronobu",
+"Antoine-Louis Barye",
+"Maurice Prendergast",
+"Maximilien Luce",
+"Pierre-Paul Prud'hon",
+"Pietro Longhi",
+"Jens Juel",
+"Wilhelm Leibl",
+"Frans Snyders",
+"Louis-Léopold Boilly",
+"Rembrandt Peale",
+"Roger de La Fresnaye",
+"Asher Brown Durand",
+"Francesco Solimena",
+"Richard Wilson",
+"Eugène Jansson",
+"Christian Krohg",
+"Konrad Mägi",
+"Pompeo Batoni",
+"Giovanni Domenico Tiepolo",
+"Ferdinand Georg Waldmüller",
+"Max Liebermann",
+"Sebastiano Ricci",
+"Jan Gossaert",
+"George Romney",
+"Henri Rivière",
+"Joseph Stella",
+"Wenceslaus Hollar",
+"Giovanni Benedetto Castiglione",
+"Henri-Edmond Cross",
+"Michael Ancher",
+"Hans Makart",
+"Richard Gerstl",
+"Richard Parkes Bonington",
+"Samuel Colman",
+"Carl Fredrik Hill",
+"Karl Nordström",
+"Yosa Buson",
+"Janis Rozentāls",
+"Tom Roberts",
+"Arthur Streeton",
+"Jan van der Heyden",
+"Giovanni Battista Moroni",
+"Pieter Lastman",
+"Domenico Beccafumi",
+"Félix Bracquemond",
+"James Gillray",
+"Thomas Doughty",
+"Elihu Vedder",
+"Viggo Johansen",
+"Henry Scott Tuke",
+"Christian Rohlfs",
+"Artur Grottger",
+"Nicolas Lancret",
+"Thomas Sully",
+"Bernardo Strozzi",
+"Gwen John",
+"Simon Bening",
+"William Morris Hunt",
+"Magnus Enckell",
+"Marcus Larson",
+"Emily Carr",
+"George W. Lambert",
+"Kamal-ol-molk",
+"Jean Béraud",
+"Philipp Veit",
+"Joseph Anton Koch",
+"Giuseppe Maria Crespi",
+"Max Slevogt",
+"Adriaen van Ostade",
+"Utagawa Toyokuni",
+"Sanford Robinson Gifford",
+"Ferdinand Bol",
+"Francesco Francia",
+"Corrado Giaquinto",
+"Aert van der Neer",
+"Abbott Handerson Thayer",
+"Giovanni Battista Piazzetta",
+"Edwin Lord Weeks",
+"Bernhard Strigel",
+"Vilmos Aba-Novák",
+"Leon Chwistek",
+"Leon Wyczółkowski",
+"Tadeusz Makowski",
+"Balthasar van der Ast",
+"John Henry Twachtman",
+"Kenyon Cox",
+"Francis Danby",
+"Joseph Noel Paton",
+"William Orpen",
+"Tom Thomson",
+"Jan Weenix",
+"Worthington Whittredge",
+"Raphaelle Peale",
+"Sano di Pietro",
+"Laurent de La Hyre",
+"Eastman Johnson",
+"Kristian Zahrtmann",
+"Theodor Philipsen",
+"Julius Paulsen",
+"Ivan Grohar",
+"Józef Pankiewicz",
+"Ștefan Luchian",
+"Jan Victors",
+"William Trost Richards",
+"Maruyama Ōkyo",
+"Rodolfo Amoedo",
+"Adam Elsheimer",
+"Jean-Marc Nattier",
+"Carl Rottmann",
+"William Stanley Haseltine",
+"Georges Lemmen",
+"Carolus-Duran",
+"George Cruikshank",
+"Gari Melchers",
+"John Tenniel",
+"Mikuláš Galanda",
+"Zygmunt Waliszewski",
+"Alexander Kanoldt",
+"Friedrich von Amerling",
+"Fritz von Uhde",
+"Frans van Mieris the Elder",
+"Fitz Henry Lane",
+"Jan van Kessel the Elder",
+"Lilly Martin Spencer",
+"Tosa Mitsuoki",
+"William Bradford",
+"Fanny Churberg",
+"Pekka Halonen",
+"Arturo Michelena",
+"Joos van Cleve",
+"Miyagawa Chōshun",
+"Hanabusa Itchō",
+"Tani Bunchō",
+"Alvan Fisher",
+"Robert John Thornton",
+"Charles Meynier",
+"Albertus Seba",
+"John Thomson",
+"Christen Købke",
+"Niko Pirosmani",
+"Howard Pyle",
+"Theodor Kittelsen",
+"Séraphine Louis",
+"Charles Verschuuren",
+"Konrad Krzyżanowski",
+"Jan Ciągliński",
+"Ion Andreescu",
+"Cornelis Troost",
+"Jean-Louis Forain",
+"Thomas Chambers",
+"Erastus Salisbury Field",
+"Ernest Lawson",
+"Frank Duveneck",
+"Robert Fludd",
+"Suzuki Kiitsu",
+"Mihály Munkácsy",
+"Charles Conder",
+"Frederick McCubbin",
+"Benvenuto di Giovanni",
+"Utagawa Toyokuni I",
+"Kubo Shunman",
+"Harald Giersing",
+"Albert Gottschalk",
+"Peter Hansen",
+"N. C. Wyeth",
+"Georg Scholz",
+"Peter Krafft",
+"Henry Ward Ranger",
+"Theodore Robinson",
+"Jerome Myers",
+"Mori Sosen",
+"Josef Čapek",
+"John Peter Russell",
+"Vardges Sureniants",
+"Vasily Perov",
+"Jean-Baptiste Pater",
+"John Frederick Lewis",
+"Kishi Ganku",
+"Vlaho Bukovac",
+"Jessie Willcox Smith",
+"Adolf Wölfli",
+"Edward Penfield",
+"Nicolae Grigorescu",
+"Wilhelm von Kobell",
+"Charles Ethan Porter",
+"Jacques-Laurent Agasse",
+"Mikalojus Konstantinas Čiurlionis",
+"Jakub Schikaneder",
+"Bertalan Székely",
+"John Lavery",
+"José Ferraz de Almeida Júnior",
+"Juan Manuel Blanes",
+"Charles Martin",
+"George Barbier",
+"John Margolies",
+"Ivana Kobilca",
+"Anton Ažbe",
+"Arlington Gregg",
+"Theodor Aman",
+"Abraham Solomon",
+"Cándido López",
+"Cristóbal Rojas",
+"William Dyce",
+"Miguel Cabrera",
+"Nagasawa Rosetsu",
+"Aaron Douglas",
+"Henri Privat-Livemont",
+"Peter Michal Bohúň",
+"Leopoldo Metlicovitz",
+"George Henry Hall",
+"E. Phillips Fox",
+"Arthur Segal",
+"Allan Ramsay",
+"Alexander Nasmyth",
+"Uroš Predić",
+"József Rippl-Rónai",
+"Károly Ferenczy",
+"Frances Hodgkins",
+"Kiyohara Yukinobu",
+"Hans Smidth",
+"Ivan Khrutsky",
+"Bela Čikoš Sesija",
+"Þórarinn B. Þorláksson",
+"Paul Berthon",
+"Arthur Beecher Carles",
+"John White Alexander",
+"Columbano Bordalo Pinheiro",
+"Daniel Maclise",
+"Eliseu Visconti",
+"Juan Lepiani",
+"Pedro Figari",
+"Johann Joachim Kändler",
+"Théodore Roussel",
+"Charles Willson Peale",
+"Bahruz Kangarli",
+"Kate Greenaway",
+"Elsa Beskow",
+"Martin Weitzman",
+"Ethel Reed",
+"Georges de Feure",
+"Jozef Božetech Klemens",
+"Christoph Jamnitzer",
+"Prilidiano Pueyrredón",
+"Rupert Bunny",
+"Michel-Jean Cazabon",
+"Elizabeth Shippen Green",
+"Louis Eilshemius",
+"José Malhoa",
+"Roderic O'Conor",
+"James Dickson Innes",
+"Jean Pascal Sébah",
+"Frederick Crace",
+"Carl Theodor Reiffenstein",
+"John R. Neill",
+"Thomas Waterman Wood",
+"Fernando Fader",
+"Seth Eastman",
+"Edward Kemeys",
+"Anton Perko",
+"Johann Walter-Kurau",
+"Vera Bock",
+"Louis Rhead",
+"Anton Seder",
+"Konštantín Bauer",
+"William James Aylward",
+"Hayley Lever",
+"Francisco Laso",
+"Oleksandr Murashko",
+"Václav Špála",
+"Jāzeps Grosvalds",
+"Warwick Goble",
+"Hans Rudi Erdt",
+"Winold Reiss",
+"Abraham Walkowitz",
+"Archibald Thorburn",
+"Alexandre Lunois",
+"John Burke",
+"Hermann Lismann",
+"Friedrich Maximilian Hessemer",
+"Wilhelm Gutmann",
+"Charles Blomfield",
+"Walter de Navazio",
+"Armando Menocal",
+"Christophe Huet",
+"Tsubaki Chinzan",
+"Georg Melchior Kraus",
+"Hermenegildo Bustos",
+"Maurice Maindron",
+"Joseph Decker",
+"Samuel Murray",
+"Jakob Nussbaum",
+"Johann Georg Pforr",
+"Charlotte Angus",
+"Katherine Milhous",
+"Maurice Pillard Verneuil",
+"Ammi Phillips",
+"John F. Francis",
+"Gustáv Mallý",
+"August Babberger",
+"Zhang Wei",
+"Jean-Antoine Linck",
+"Johann Nepomuk Rauch",
+"Ľudovít Pitthordt",
+"Paul Verlaine",
+"Arthur Rimbaud",
+"Heinrich Heine",
+"Lucretius",
+"Meister Eckhart",
+"Bram Stoker",
+"Giacomo Leopardi",
+"Guillaume Apollinaire",
+"Charles Baudelaire",
+"Franz Kafka"
+],
+"people": {
+"William Wordsworth": {
+"q": "Q45546",
+"sl": 141,
+"b": "1770-04-07",
+"d": "1850-04-23"
+},
+"Thomas Jefferson": {
+"q": "Q11812",
+"sl": 225,
+"b": "1743-04-13",
+"d": "1826-07-04"
+},
+"Samuel Johnson": {
+"q": "Q183266",
+"sl": 135,
+"b": "1709-09-18",
+"d": "1784-12-13"
+},
+"Thomas Gray": {
+"q": "Q315516",
+"sl": 55,
+"b": "1716-12-26",
+"d": null
+},
+"William Shakespeare": {
+"q": "Q692",
+"sl": 336,
+"b": "1564-05-03",
+"d": "1616-05-03"
+},
+"Robert Burns": {
+"q": "Q81960",
+"sl": 124,
+"b": null,
+"d": "1796-07-21"
+},
+"Vincent van Gogh": {
+"q": "Q5582",
+"sl": 268,
+"b": "1853-03-30",
+"d": "1890-07-29"
+},
+"Lewis Carroll": {
+"q": "Q38082",
+"sl": 157,
+"b": null,
+"d": "1898-01-14"
+},
+"John Keats": {
+"q": "Q82083",
+"sl": 146,
+"b": "1795-10-31",
+"d": "1821-02-23"
+},
+"Johannes Vermeer": {
+"q": "Q41264",
+"sl": 117,
+"b": "1632-10-31",
+"d": null
+},
+"Claude Monet": {
+"q": "Q296",
+"sl": 160,
+"b": "1840-11-14",
+"d": "1926-12-05"
+},
+"Diego Velázquez": {
+"q": "Q297",
+"sl": 169,
+"b": null,
+"d": "1660-08-07"
+},
+"El Greco": {
+"q": "Q301",
+"sl": 117,
+"b": null,
+"d": "1614-04-07"
+},
+"Robert Louis Stevenson": {
+"q": "Q1512",
+"sl": 156,
+"b": "1850-11-13",
+"d": "1894-12-03"
+},
+"Lord Byron": {
+"q": "Q5679",
+"sl": 220,
+"b": "1788-01-22",
+"d": "1824-04-19"
+},
+"Edgar Allan Poe": {
+"q": "Q16867",
+"sl": 225,
+"b": "1809-01-19",
+"d": "1849-10-07"
+},
+"Christopher Marlowe": {
+"q": "Q28975",
+"sl": 102,
+"b": "1564-02-16",
+"d": "1593-06-09"
+},
+"Abraham Lincoln": {
+"q": "Q91",
+"sl": 297,
+"b": "1809-02-12",
+"d": "1865-04-15"
+},
+"Eugène Delacroix": {
+"q": "Q33477",
+"sl": 124,
+"b": "1798-04-26",
+"d": "1863-08-13"
+},
+"Gustav Klimt": {
+"q": "Q34661",
+"sl": 108,
+"b": "1862-07-14",
+"d": "1918-02-06"
+},
+"Édouard Manet": {
+"q": "Q40599",
+"sl": 119,
+"b": "1832-01-23",
+"d": "1883-04-30"
+},
+"Caravaggio": {
+"q": "Q42207",
+"sl": 117,
+"b": "1571-10-09",
+"d": null
+},
+"Ralph Waldo Emerson": {
+"q": "Q48226",
+"sl": 157,
+"b": "1803-05-25",
+"d": "1882-04-27"
+},
+"Matthew Arnold": {
+"q": "Q271032",
+"sl": 75,
+"b": null,
+"d": "1888-04-15"
+},
+"John Milton": {
+"q": "Q79759",
+"sl": 156,
+"b": "1608-12-09",
+"d": "1674-11-08"
+},
+"Edward Hopper": {
+"q": "Q203401",
+"sl": 60,
+"b": "1882-07-22",
+"d": "1967-05-15"
+},
+"Gian Lorenzo Bernini": {
+"q": "Q160538",
+"sl": 80,
+"b": "1598-12-07",
+"d": "1680-11-28"
+},
+"Samuel Taylor Coleridge": {
+"q": "Q82409",
+"sl": 123,
+"b": "1772-10-21",
+"d": "1834-07-25"
+},
+"Jacques-Louis David": {
+"q": "Q83155",
+"sl": 95,
+"b": "1748-08-30",
+"d": "1825-12-29"
+},
+"Percy Bysshe Shelley": {
+"q": "Q93343",
+"sl": 144,
+"b": "1792-08-04",
+"d": "1822-07-08"
+},
+"Hieronymus Bosch": {
+"q": "Q130531",
+"sl": 94,
+"b": null,
+"d": "1516-08-09"
+},
+"John Everett Millais": {
+"q": "Q159606",
+"sl": 56,
+"b": "1829-06-08",
+"d": "1896-08-13"
+},
+"J. M. W. Turner": {
+"q": "Q159758",
+"sl": 88,
+"b": "1775-04-23",
+"d": "1851-12-19"
+},
+"Ivan Aivazovsky": {
+"q": "Q181568",
+"sl": 73,
+"b": "1817-07-29",
+"d": "1900-05-02"
+},
+"Théodore Géricault": {
+"q": "Q184212",
+"sl": 71,
+"b": "1791-09-21",
+"d": "1824-01-26"
+},
+"Dante Gabriel Rossetti": {
+"q": "Q186748",
+"sl": 85,
+"b": "1828-05-12",
+"d": "1882-04-09"
+},
+"Ben Jonson": {
+"q": "Q193857",
+"sl": 88,
+"b": "1572-06-21",
+"d": "1637-08-16"
+},
+"Artemisia Gentileschi": {
+"q": "Q212657",
+"sl": 78,
+"b": "1593-07-08",
+"d": null
+},
+"Christina Rossetti": {
+"q": "Q236596",
+"sl": 66,
+"b": "1830-12-05",
+"d": "1894-12-29"
+},
+"François de La Rochefoucauld": {
+"q": "Q273708",
+"sl": 99,
+"b": "1613-09-15",
+"d": "1680-03-17"
+},
+"Algernon Charles Swinburne": {
+"q": "Q315511",
+"sl": 61,
+"b": "1837-04-05",
+"d": "1909-04-10"
+},
+"Andrew Marvell": {
+"q": "Q365935",
+"sl": 48,
+"b": "1621-03-31",
+"d": "1678-08-16"
+},
+"John Constable": {
+"q": "Q159297",
+"sl": 72,
+"b": "1776-06-11",
+"d": "1837-03-31"
+},
+"William Blake": {
+"q": "Q41513",
+"sl": 163,
+"b": "1757-11-28",
+"d": "1827-08-12"
+},
+"Galileo Galilei": {
+"q": "Q307",
+"sl": 271,
+"b": "1564-02-25",
+"d": "1642-01-08"
+},
+"Isaac Newton": {
+"q": "Q935",
+"sl": 305,
+"b": "1643-01-04",
+"d": null
+},
+"Dante Alighieri": {
+"q": "Q1067",
+"sl": 273,
+"b": null,
+"d": "1321-09-22"
+},
+"Karl Bryullov": {
+"q": "Q4768",
+"sl": 54,
+"b": "1799-12-12",
+"d": "1852-06-11"
+},
+"Michelangelo": {
+"q": "Q5592",
+"sl": 260,
+"b": "1475-03-15",
+"d": "1564-02-28"
+},
+"Pablo Picasso": {
+"q": "Q5593",
+"sl": 266,
+"b": "1881-10-25",
+"d": "1973-04-08"
+},
+"Peter Paul Rubens": {
+"q": "Q5599",
+"sl": 176,
+"b": "1577-07-08",
+"d": "1640-05-30"
+},
+"Raphael": {
+"q": "Q5597",
+"sl": 197,
+"b": "1483-04-15",
+"d": "1520-04-16"
+},
+"Marcel Duchamp": {
+"q": "Q5912",
+"sl": 93,
+"b": "1887-07-28",
+"d": "1968-10-01"
+},
+"Leo Tolstoy": {
+"q": "Q7243",
+"sl": 283,
+"b": "1828-09-09",
+"d": "1910-11-20"
+},
+"Ada Lovelace": {
+"q": "Q7259",
+"sl": 138,
+"b": "1815-12-10",
+"d": "1852-11-27"
+},
+"Jean-Auguste-Dominique Ingres": {
+"q": "Q23380",
+"sl": 135,
+"b": "1780-08-29",
+"d": "1867-01-14"
+},
+"Auguste Rodin": {
+"q": "Q30755",
+"sl": 131,
+"b": "1840-11-12",
+"d": "1917-11-17"
+},
+"Oscar Wilde": {
+"q": "Q30875",
+"sl": 225,
+"b": "1854-10-16",
+"d": "1900-11-30"
+},
+"Gustave Courbet": {
+"q": "Q34618",
+"sl": 89,
+"b": "1819-06-10",
+"d": "1877-12-31"
+},
+"Paul Cézanne": {
+"q": "Q35548",
+"sl": 144,
+"b": "1839-01-19",
+"d": "1906-10-22"
+},
+"Paul Gauguin": {
+"q": "Q37693",
+"sl": 138,
+"b": "1848-06-07",
+"d": "1903-05-08"
+},
+"Edvard Munch": {
+"q": "Q41406",
+"sl": 122,
+"b": "1863-12-12",
+"d": "1944-04-23"
+},
+"Egon Schiele": {
+"q": "Q44032",
+"sl": 74,
+"b": "1890-06-12",
+"d": "1918-10-18"
+},
+"Franz von Stuck": {
+"q": "Q45006",
+"sl": 39,
+"b": "1863-02-23",
+"d": "1928-08-30"
+},
+"Edgar Degas": {
+"q": "Q46373",
+"sl": 120,
+"b": "1834-07-19",
+"d": "1917-09-27"
+},
+"Titian": {
+"q": "Q47551",
+"sl": 110,
+"b": null,
+"d": "1576-10-06"
+},
+"Wassily Kandinsky": {
+"q": "Q61064",
+"sl": 104,
+"b": "1866-12-04",
+"d": "1944-12-14"
+},
+"Alexander Pope": {
+"q": "Q164047",
+"sl": 123,
+"b": "1688-05-31",
+"d": "1744-06-10"
+},
+"Robert Herrick": {
+"q": "Q553554",
+"sl": 34,
+"b": "1591-08-24",
+"d": "1674-10-12"
+},
+"Henri Rousseau": {
+"q": "Q156386",
+"sl": 73,
+"b": "1844-05-21",
+"d": "1910-09-04"
+},
+"William Lloyd Garrison": {
+"q": "Q360155",
+"sl": 44,
+"b": "1805-12-12",
+"d": "1879-05-24"
+},
+"Albert Bierstadt": {
+"q": "Q77132",
+"sl": 43,
+"b": "1830-01-07",
+"d": "1902-02-18"
+},
+"Walt Whitman": {
+"q": "Q81438",
+"sl": 152,
+"b": "1819-05-31",
+"d": "1892-03-26"
+},
+"Henri de Toulouse-Lautrec": {
+"q": "Q82445",
+"sl": 98,
+"b": "1864-11-24",
+"d": "1901-09-09"
+},
+"Jan van Eyck": {
+"q": "Q102272",
+"sl": 87,
+"b": null,
+"d": "1441-07-18"
+},
+"Caspar David Friedrich": {
+"q": "Q104884",
+"sl": 92,
+"b": "1774-09-05",
+"d": "1840-05-07"
+},
+"Vasily Surikov": {
+"q": "Q110228",
+"sl": 53,
+"b": "1848-01-24",
+"d": "1916-03-19"
+},
+"O. Henry": {
+"q": "Q172788",
+"sl": 96,
+"b": "1862-09-11",
+"d": null
+},
+"Ilya Repin": {
+"q": "Q172911",
+"sl": 91,
+"b": "1844-08-05",
+"d": "1930-09-30"
+},
+"Mary Cassatt": {
+"q": "Q173223",
+"sl": 92,
+"b": "1844-05-22",
+"d": "1926-06-14"
+},
+"Jan Matejko": {
+"q": "Q189117",
+"sl": 62,
+"b": "1838-06-24",
+"d": "1893-11-01"
+},
+"William Jennings Bryan": {
+"q": "Q205282",
+"sl": 52,
+"b": "1860-03-19",
+"d": null
+},
+"Francisco de Zurbarán": {
+"q": "Q209615",
+"sl": 81,
+"b": "1598-11-07",
+"d": "1664-08-27"
+},
+"Jean-Léon Gérôme": {
+"q": "Q212499",
+"sl": 57,
+"b": "1824-05-11",
+"d": "1904-01-10"
+},
+"Joseph Wright of Derby": {
+"q": "Q214062",
+"sl": 44,
+"b": "1734-09-03",
+"d": "1797-08-29"
+},
+"Grant Wood": {
+"q": "Q217434",
+"sl": 53,
+"b": "1891-02-13",
+"d": "1942-02-13"
+},
+"Rosa Bonheur": {
+"q": "Q241732",
+"sl": 51,
+"b": "1822-03-16",
+"d": "1899-05-25"
+},
+"Gustave Caillebotte": {
+"q": "Q295144",
+"sl": 55,
+"b": "1848-08-19",
+"d": "1894-02-21"
+},
+"Alexandre Cabanel": {
+"q": "Q310437",
+"sl": 45,
+"b": "1823-09-28",
+"d": "1889-01-23"
+},
+"Arkhip Kuindzhi": {
+"q": "Q353628",
+"sl": 50,
+"b": null,
+"d": "1910-07-24"
+},
+"Emanuel Leutze": {
+"q": "Q452321",
+"sl": 30,
+"b": "1816-05-24",
+"d": "1868-07-18"
+},
+"John Martin": {
+"q": "Q937096",
+"sl": 30,
+"b": "1789-07-17",
+"d": "1854-02-17"
+},
+"Giovanni Bellini": {
+"q": "Q17169",
+"sl": 74,
+"b": null,
+"d": "1516-12-09"
+},
+"Vasily Vereshchagin": {
+"q": "Q127017",
+"sl": 56,
+"b": "1842-10-26",
+"d": "1904-04-13"
+},
+"Katsushika Hokusai": {
+"q": "Q5586",
+"sl": 178,
+"b": "1760-10-31",
+"d": "1849-05-10"
+},
+"Henri Matisse": {
+"q": "Q5589",
+"sl": 183,
+"b": "1869-12-31",
+"d": "1954-11-03"
+},
+"Andrea Mantegna": {
+"q": "Q5681",
+"sl": 71,
+"b": null,
+"d": "1506-09-23"
+},
+"Piero della Francesca": {
+"q": "Q5822",
+"sl": 69,
+"b": null,
+"d": "1492-10-30"
+},
+"Giuseppe Arcimboldo": {
+"q": "Q7751",
+"sl": 66,
+"b": "1527-04-15",
+"d": "1593-07-11"
+},
+"Nikola Tesla": {
+"q": "Q9036",
+"sl": 221,
+"b": "1856-07-10",
+"d": "1943-01-07"
+},
+"Parmigianino": {
+"q": "Q9348",
+"sl": 49,
+"b": "1503-01-21",
+"d": "1540-09-03"
+},
+"T. S. Eliot": {
+"q": "Q37767",
+"sl": 160,
+"b": "1888-09-26",
+"d": "1965-01-04"
+},
+"Nicolas Poussin": {
+"q": "Q41554",
+"sl": 92,
+"b": null,
+"d": "1665-11-19"
+},
+"Franz Marc": {
+"q": "Q44054",
+"sl": 75,
+"b": "1880-02-08",
+"d": "1916-03-04"
+},
+"Gustave Moreau": {
+"q": "Q203828",
+"sl": 53,
+"b": "1826-04-06",
+"d": "1898-04-18"
+},
+"Claude Lorrain": {
+"q": "Q214074",
+"sl": 54,
+"b": "1600-12-16",
+"d": "1682-11-23"
+},
+"Jean-François Millet": {
+"q": "Q148458",
+"sl": 69,
+"b": "1814-10-04",
+"d": "1875-01-20"
+},
+"Rogier van der Weyden": {
+"q": "Q68631",
+"sl": 61,
+"b": null,
+"d": "1464-06-25"
+},
+"Hans Memling": {
+"q": "Q106851",
+"sl": 52,
+"b": null,
+"d": "1494-08-20"
+},
+"Amedeo Modigliani": {
+"q": "Q120993",
+"sl": 88,
+"b": "1884-07-12",
+"d": "1920-01-24"
+},
+"Arnold Böcklin": {
+"q": "Q123071",
+"sl": 56,
+"b": "1827-10-16",
+"d": "1901-01-16"
+},
+"Jean-Honoré Fragonard": {
+"q": "Q127171",
+"sl": 59,
+"b": "1732-04-05",
+"d": "1806-08-22"
+},
+"Kazimir Malevich": {
+"q": "Q130777",
+"sl": 85,
+"b": "1879-02-23",
+"d": "1935-05-15"
+},
+"Piet Mondrian": {
+"q": "Q151803",
+"sl": 90,
+"b": "1872-03-07",
+"d": "1944-02-01"
+},
+"Albrecht Altdorfer": {
+"q": "Q153746",
+"sl": 52,
+"b": null,
+"d": "1538-02-12"
+},
+"Frederic Leighton": {
+"q": "Q160252",
+"sl": 45,
+"b": "1830-12-03",
+"d": "1896-01-25"
+},
+"Thomas Gainsborough": {
+"q": "Q192720",
+"sl": 72,
+"b": "1727-05-14",
+"d": "1788-08-02"
+},
+"Georges de La Tour": {
+"q": "Q203371",
+"sl": 53,
+"b": "1593-03-13",
+"d": "1652-01-30"
+},
+"James McNeill Whistler": {
+"q": "Q203643",
+"sl": 70,
+"b": "1834-07-11",
+"d": "1903-07-17"
+},
+"Ivan Kramskoi": {
+"q": "Q207758",
+"sl": 57,
+"b": "1837-06-08",
+"d": "1887-04-05"
+},
+"William Holman Hunt": {
+"q": "Q211763",
+"sl": 53,
+"b": "1827-04-02",
+"d": "1910-09-07"
+},
+"John William Waterhouse": {
+"q": "Q212754",
+"sl": 49,
+"b": "1849-04-06",
+"d": "1917-02-11"
+},
+"Thomas Eakins": {
+"q": "Q214905",
+"sl": 52,
+"b": "1844-07-25",
+"d": "1916-06-25"
+},
+"Giambologna": {
+"q": "Q220136",
+"sl": 46,
+"b": null,
+"d": "1608-08-13"
+},
+"Francesco Hayez": {
+"q": "Q223725",
+"sl": 52,
+"b": null,
+"d": "1882-12-21"
+},
+"Lawrence Alma-Tadema": {
+"q": "Q240526",
+"sl": 51,
+"b": "1836-01-08",
+"d": "1912-06-25"
+},
+"Hugo Simberg": {
+"q": "Q263080",
+"sl": 34,
+"b": "1873-06-24",
+"d": "1917-07-12"
+},
+"John Singleton Copley": {
+"q": "Q316016",
+"sl": 39,
+"b": "1737-07-03",
+"d": "1815-09-09"
+},
+"Winslow Homer": {
+"q": "Q344838",
+"sl": 45,
+"b": "1836-02-24",
+"d": "1910-09-29"
+},
+"Frederic Edwin Church": {
+"q": "Q366212",
+"sl": 43,
+"b": "1826-05-04",
+"d": "1900-04-07"
+},
+"Elizabeth Cady Stanton": {
+"q": "Q465335",
+"sl": 80,
+"b": null,
+"d": "1902-10-26"
+},
+"Jules Bastien-Lepage": {
+"q": "Q541859",
+"sl": 32,
+"b": "1848-11-01",
+"d": "1884-12-10"
+},
+"Juan Luna": {
+"q": "Q28867",
+"sl": 27,
+"b": "1857-10-23",
+"d": "1899-12-07"
+},
+"Robert Frost": {
+"q": "Q168728",
+"sl": 129,
+"b": "1874-03-26",
+"d": "1963-01-29"
+},
+"Thomas Cole": {
+"q": "Q334001",
+"sl": 49,
+"b": "1801-02-01",
+"d": "1848-02-11"
+},
+"Francis Bacon": {
+"q": "Q37388",
+"sl": 188,
+"b": "1561-02-01",
+"d": null
+},
+"Jane Austen": {
+"q": "Q96085049",
+"sl": 0,
+"b": "1655-11-21",
+"d": null
+},
+"Sir Thomas Browne": {
+"q": "Q75447012",
+"sl": 0,
+"b": null,
+"d": "1640-04-13"
+},
+"Henry Wallis": {
+"q": "Q977276",
+"sl": 15,
+"b": "1830-02-21",
+"d": "1916-12-20"
+},
+"William Hogarth": {
+"q": "Q171344",
+"sl": 83,
+"b": "1697-11-10",
+"d": "1764-10-26"
+},
+"Ogata Kōrin": {
+"q": "Q952938",
+"sl": 23,
+"b": null,
+"d": "1716-06-02"
+},
+"Osman Hamdi Bey": {
+"q": "Q1190012",
+"sl": 33,
+"b": "1842-12-30",
+"d": "1910-02-24"
+},
+"Raden Saleh": {
+"q": "Q1375979",
+"sl": 28,
+"b": null,
+"d": "1880-04-23"
+},
+"Martin Johnson Heade": {
+"q": "Q3123472",
+"sl": 22,
+"b": "1819-08-11",
+"d": "1904-09-04"
+},
+"Charles Darwin": {
+"q": "Q1035",
+"sl": 281,
+"b": "1809-02-12",
+"d": "1882-04-19"
+},
+"Kahlil Gibran": {
+"q": "Q47737",
+"sl": 158,
+"b": null,
+"d": "1931-04-10"
+},
+"James Ensor": {
+"q": "Q158840",
+"sl": 51,
+"b": "1860-04-13",
+"d": "1949-11-19"
+},
+"Ludwig Wittgenstein": {
+"q": "Q9391",
+"sl": 176,
+"b": "1889-04-26",
+"d": "1951-04-29"
+},
+"Herman Melville": {
+"q": "Q4985",
+"sl": 133,
+"b": "1819-08-01",
+"d": "1891-09-28"
+},
+"Friedrich Nietzsche": {
+"q": "Q9358",
+"sl": 257,
+"b": "1844-10-15",
+"d": "1900-08-25"
+},
+"Pieter Bruegel the Elder": {
+"q": "Q43270",
+"sl": 92,
+"b": null,
+"d": "1569-09-19"
+},
+"Marc Chagall": {
+"q": "Q93284",
+"sl": 104,
+"b": "1887-07-14",
+"d": "1985-03-28"
+},
+"Berthe Morisot": {
+"q": "Q105320",
+"sl": 81,
+"b": "1841-01-14",
+"d": "1895-03-02"
+},
+"Umberto Boccioni": {
+"q": "Q152797",
+"sl": 54,
+"b": "1882-10-19",
+"d": "1916-08-16"
+},
+"Odilon Redon": {
+"q": "Q154349",
+"sl": 60,
+"b": "1840-04-20",
+"d": "1916-07-06"
+},
+"George Bellows": {
+"q": "Q167132",
+"sl": 37,
+"b": "1882-08-12",
+"d": "1925-01-08"
+},
+"Frans Hals": {
+"q": "Q167654",
+"sl": 68,
+"b": null,
+"d": "1666-09-01"
+},
+"Akseli Gallen-Kallela": {
+"q": "Q170068",
+"sl": 53,
+"b": null,
+"d": "1931-03-07"
+},
+"Jean-Baptiste Carpeaux": {
+"q": "Q182791",
+"sl": 35,
+"b": "1827-05-11",
+"d": "1875-10-11"
+},
+"Bartolomé Esteban Murillo": {
+"q": "Q192062",
+"sl": 81,
+"b": "1617-12-31",
+"d": null
+},
+"Paolo Uccello": {
+"q": "Q192488",
+"sl": 59,
+"b": "1397-06-15",
+"d": "1475-12-19"
+},
+"Jacob van Ruisdael": {
+"q": "Q213612",
+"sl": 48,
+"b": null,
+"d": "1682-06-14"
+},
+"Mikhail Vrubel": {
+"q": "Q215100",
+"sl": 50,
+"b": "1856-03-17",
+"d": "1910-04-14"
+},
+"Ernst Ludwig Kirchner": {
+"q": "Q229272",
+"sl": 75,
+"b": "1880-05-06",
+"d": "1938-06-15"
+},
+"Natalia Goncharova": {
+"q": "Q232391",
+"sl": 48,
+"b": "1881-06-16",
+"d": "1962-10-17"
+},
+"Piero di Cosimo": {
+"q": "Q280851",
+"sl": 45,
+"b": null,
+"d": "1522-04-22"
+},
+"Jusepe de Ribera": {
+"q": "Q297838",
+"sl": 69,
+"b": "1591-01-12",
+"d": null
+},
+"Carel Fabritius": {
+"q": "Q352954",
+"sl": 37,
+"b": "1622-02-27",
+"d": "1654-10-12"
+},
+"Francis Pharcellus Church": {
+"q": "Q356856",
+"sl": 12,
+"b": "1839-02-22",
+"d": "1906-04-11"
+},
+"Félicien Rops": {
+"q": "Q378129",
+"sl": 34,
+"b": null,
+"d": "1898-08-23"
+},
+"Pedro Américo": {
+"q": "Q540219",
+"sl": 33,
+"b": "1843-04-29",
+"d": null
+},
+"William Butler Yeats": {
+"q": "Q40213",
+"sl": 155,
+"b": "1865-06-13",
+"d": "1939-01-28"
+},
+"Dorothea Lange": {
+"q": "Q230673",
+"sl": 59,
+"b": "1895-05-26",
+"d": null
+},
+"Mary Shelley": {
+"q": "Q47152",
+"sl": 137,
+"b": "1797-08-30",
+"d": "1851-02-01"
+},
+"Victor Hugo": {
+"q": "Q535",
+"sl": 269,
+"b": "1802-02-26",
+"d": "1885-05-22"
+},
+"Plato": {
+"q": "Q859",
+"sl": 304,
+"b": "-0428-05-16",
+"d": null
+},
+"Blaise Pascal": {
+"q": "Q1290",
+"sl": 197,
+"b": "1623-06-19",
+"d": "1662-08-19"
+},
+"Emily Dickinson": {
+"q": "Q4441",
+"sl": 147,
+"b": "1830-12-10",
+"d": "1886-05-15"
+},
+"Andrea del Sarto": {
+"q": "Q5571",
+"sl": 62,
+"b": "1487-07-25",
+"d": "1530-10-09"
+},
+"Hans Christian Andersen": {
+"q": "Q5673",
+"sl": 246,
+"b": "1805-04-02",
+"d": "1875-08-04"
+},
+"Miguel de Cervantes": {
+"q": "Q5682",
+"sl": 251,
+"b": "1547-10-09",
+"d": "1616-04-22"
+},
+"Anton Chekhov": {
+"q": "Q5685",
+"sl": 240,
+"b": "1860-01-29",
+"d": "1904-07-15"
+},
+"Johann Wolfgang von Goethe": {
+"q": "Q5879",
+"sl": 281,
+"b": null,
+"d": "1832-03-22"
+},
+"Voltaire": {
+"q": "Q9068",
+"sl": 259,
+"b": "1694-11-21",
+"d": "1778-05-30"
+},
+"Sigmund Freud": {
+"q": "Q9215",
+"sl": 254,
+"b": "1856-05-06",
+"d": "1939-09-23"
+},
+"Immanuel Kant": {
+"q": "Q9312",
+"sl": 257,
+"b": "1724-04-22",
+"d": "1804-02-12"
+},
+"Georges Seurat": {
+"q": "Q34013",
+"sl": 81,
+"b": "1859-12-02",
+"d": "1891-03-29"
+},
+"D. H. Lawrence": {
+"q": "Q34970",
+"sl": 108,
+"b": null,
+"d": "1930-03-02"
+},
+"Agatha Christie": {
+"q": "Q35064",
+"sl": 200,
+"b": "1890-09-15",
+"d": "1976-01-12"
+},
+"Hans Holbein the Younger": {
+"q": "Q48319",
+"sl": 73,
+"b": null,
+"d": "1543-11-29"
+},
+"Ansel Adams": {
+"q": "Q60809",
+"sl": 69,
+"b": "1902-02-20",
+"d": "1984-04-22"
+},
+"Robert Graves": {
+"q": "Q201732",
+"sl": 77,
+"b": "1895-07-24",
+"d": "1985-12-07"
+},
+"Langston Hughes": {
+"q": "Q188093",
+"sl": 88,
+"b": "1901-02-01",
+"d": "1967-05-22"
+},
+"Time": {
+"q": "Q117454115",
+"sl": 0,
+"b": "1988-09-29",
+"d": null
+},
+"Walter Lippmann": {
+"q": "Q316568",
+"sl": 55,
+"b": "1889-09-23",
+"d": "1974-12-14"
+},
+"Camille Claudel": {
+"q": "Q120582",
+"sl": 54,
+"b": "1864-12-08",
+"d": "1943-10-19"
+},
+"Charles Perrault": {
+"q": "Q128460",
+"sl": 108,
+"b": "1628-01-12",
+"d": "1703-05-16"
+},
+"Henry David Thoreau": {
+"q": "Q131149",
+"sl": 148,
+"b": "1817-07-12",
+"d": "1862-05-06"
+},
+"Alphonse Mucha": {
+"q": "Q146691",
+"sl": 70,
+"b": "1860-07-24",
+"d": null
+},
+"El Lissitzky": {
+"q": "Q152233",
+"sl": 53,
+"b": "1890-11-23",
+"d": "1941-12-30"
+},
+"Joan Miró": {
+"q": "Q152384",
+"sl": 105,
+"b": "1893-04-20",
+"d": "1983-12-25"
+},
+"Constantin Brâncuși": {
+"q": "Q153048",
+"sl": 65,
+"b": "1876-02-19",
+"d": "1957-03-16"
+},
+"Thornton Wilder": {
+"q": "Q155087",
+"sl": 69,
+"b": "1897-04-17",
+"d": "1975-12-07"
+},
+"W. E. B. Du Bois": {
+"q": "Q158060",
+"sl": 77,
+"b": null,
+"d": "1963-08-27"
+},
+"H. P. Lovecraft": {
+"q": "Q169566",
+"sl": 118,
+"b": "1890-08-20",
+"d": "1937-03-15"
+},
+"Philip K. Dick": {
+"q": "Q171091",
+"sl": 97,
+"b": "1928-12-16",
+"d": "1982-03-02"
+},
+"P. G. Wodehouse": {
+"q": "Q207515",
+"sl": 66,
+"b": "1881-10-15",
+"d": "1975-02-14"
+},
+"Zora Neale Hurston": {
+"q": "Q220480",
+"sl": 68,
+"b": "1891-01-07",
+"d": "1960-01-28"
+},
+"Willa Cather": {
+"q": "Q229480",
+"sl": 66,
+"b": "1873-12-07",
+"d": "1947-04-24"
+},
+"E. E. Cummings": {
+"q": "Q298703",
+"sl": 62,
+"b": "1894-10-14",
+"d": "1962-09-03"
+},
+"Edward Lear": {
+"q": "Q309759",
+"sl": 58,
+"b": "1812-05-12",
+"d": "1888-01-29"
+},
+"Salvator Rosa": {
+"q": "Q359421",
+"sl": 45,
+"b": "1615-06-21",
+"d": "1673-03-15"
+},
+"Abanindranath Tagore": {
+"q": "Q691796",
+"sl": 33,
+"b": "1871-08-07",
+"d": "1951-12-05"
+},
+"Henry Ossawa Tanner": {
+"q": "Q1374436",
+"sl": 21,
+"b": "1859-06-21",
+"d": "1937-05-24"
+},
+"Thomas Mann": {
+"q": "Q37030",
+"sl": 167,
+"b": "1875-06-06",
+"d": "1955-08-12"
+},
+"Bernard Shaw": {
+"q": "Q322736",
+"sl": 11,
+"b": "1940-05-22",
+"d": "2022-09-07"
+},
+"Henry James": {
+"q": "Q170509",
+"sl": 101,
+"b": "1843-04-15",
+"d": "1916-02-28"
+},
+"Charles Dickens": {
+"q": "Q5686",
+"sl": 252,
+"b": "1812-02-07",
+"d": "1870-06-09"
+},
+"Joseph Conrad": {
+"q": "Q82925",
+"sl": 134,
+"b": "1857-12-03",
+"d": "1924-08-03"
+},
+"Karel Čapek": {
+"q": "Q155855",
+"sl": 110,
+"b": "1890-01-09",
+"d": "1938-12-25"
+},
+"Samuel Butler": {
+"q": "Q312829",
+"sl": 72,
+"b": "1835-12-04",
+"d": "1902-06-18"
+},
+"Henry Fielding": {
+"q": "Q34190",
+"sl": 82,
+"b": "1707-04-22",
+"d": "1754-10-08"
+},
+"Thomas Hardy": {
+"q": "Q132805",
+"sl": 120,
+"b": "1840-06-02",
+"d": "1928-01-28"
+},
+"William Faulkner": {
+"q": "Q38392",
+"sl": 149,
+"b": "1897-09-25",
+"d": "1962-07-06"
+},
+"Oliver Goldsmith": {
+"q": "Q236236",
+"sl": 83,
+"b": "1728-11-10",
+"d": "1774-04-04"
+},
+"James Joyce": {
+"q": "Q6882",
+"sl": 210,
+"b": "1882-02-02",
+"d": "1941-01-13"
+},
+"Li Bai": {
+"q": "Q7071",
+"sl": 199,
+"b": "0701-05-23",
+"d": "0762-12-04"
+},
+"Marcel Proust": {
+"q": "Q7199",
+"sl": 194,
+"b": "1871-07-10",
+"d": "1922-11-18"
+},
+"Mark Twain": {
+"q": "Q7245",
+"sl": 253,
+"b": "1835-11-30",
+"d": "1910-04-21"
+},
+"Ernest Hemingway": {
+"q": "Q23434",
+"sl": 210,
+"b": "1899-07-21",
+"d": "1961-07-02"
+},
+"Arthur Conan Doyle": {
+"q": "Q35610",
+"sl": 185,
+"b": "1859-05-22",
+"d": "1930-07-07"
+},
+"Virginia Woolf": {
+"q": "Q40909",
+"sl": 177,
+"b": "1882-01-25",
+"d": "1941-03-28"
+},
+"Daniel Defoe": {
+"q": "Q40946",
+"sl": 146,
+"b": "1660-04-03",
+"d": null
+},
+"Jonathan Swift": {
+"q": "Q41166",
+"sl": 162,
+"b": "1667-11-30",
+"d": "1745-10-19"
+},
+"H. G. Wells": {
+"q": "Q42511",
+"sl": 170,
+"b": "1866-09-21",
+"d": "1946-08-13"
+},
+"Ivan Turgenev": {
+"q": "Q42831",
+"sl": 153,
+"b": "1818-11-09",
+"d": "1883-09-03"
+},
+"Ivan Bunin": {
+"q": "Q46602",
+"sl": 127,
+"b": "1870-10-10",
+"d": null
+},
+"André Gide": {
+"q": "Q47484",
+"sl": 145,
+"b": "1869-11-22",
+"d": "1922-02-19"
+},
+"Anthony Trollope": {
+"q": "Q318399",
+"sl": 58,
+"b": "1815-04-24",
+"d": "1882-12-06"
+},
+"George Eliot": {
+"q": "Q131333",
+"sl": 140,
+"b": "1819-11-22",
+"d": "1880-12-22"
+},
+"Marianne Moore": {
+"q": "Q278495",
+"sl": 47,
+"b": "1887-11-15",
+"d": "1972-02-05"
+},
+"Stephen Crane": {
+"q": "Q206534",
+"sl": 64,
+"b": "1871-11-01",
+"d": null
+},
+"Aldous Huxley": {
+"q": "Q81447",
+"sl": 144,
+"b": "1894-07-26",
+"d": "1963-11-22"
+},
+"J. M. Barrie": {
+"q": "Q81796",
+"sl": 101,
+"b": "1860-05-09",
+"d": null
+},
+"F. Scott Fitzgerald": {
+"q": "Q93354",
+"sl": 124,
+"b": "1896-09-24",
+"d": "1940-12-21"
+},
+"Harriet Beecher Stowe": {
+"q": "Q102513",
+"sl": 120,
+"b": "1811-06-14",
+"d": "1896-07-01"
+},
+"Dorothy L. Sayers": {
+"q": "Q106740",
+"sl": 57,
+"b": "1893-06-13",
+"d": "1957-12-17"
+},
+"Edgar Rice Burroughs": {
+"q": "Q148234",
+"sl": 85,
+"b": "1875-09-01",
+"d": "1950-03-19"
+},
+"Ezra Pound": {
+"q": "Q163366",
+"sl": 110,
+"b": "1885-10-30",
+"d": "1972-11-01"
+},
+"Margaret Mead": {
+"q": "Q180099",
+"sl": 98,
+"b": "1901-12-16",
+"d": "1978-11-15"
+},
+"G. K. Chesterton": {
+"q": "Q183167",
+"sl": 119,
+"b": "1874-05-29",
+"d": "1936-06-14"
+},
+"Louisa May Alcott": {
+"q": "Q185696",
+"sl": 112,
+"b": "1832-11-29",
+"d": null
+},
+"Ryūnosuke Akutagawa": {
+"q": "Q186326",
+"sl": 97,
+"b": null,
+"d": "1927-07-24"
+},
+"E. M. Forster": {
+"q": "Q189119",
+"sl": 86,
+"b": "1879-01-01",
+"d": "1970-06-07"
+},
+"L. Frank Baum": {
+"q": "Q207544",
+"sl": 75,
+"b": null,
+"d": "1919-05-06"
+},
+"Wilkie Collins": {
+"q": "Q210740",
+"sl": 69,
+"b": null,
+"d": "1889-09-23"
+},
+"Beatrix Potter": {
+"q": "Q214565",
+"sl": 90,
+"b": "1866-07-28",
+"d": "1943-12-22"
+},
+"Jerome K. Jerome": {
+"q": "Q218698",
+"sl": 83,
+"b": "1859-05-02",
+"d": "1927-06-16"
+},
+"Laurence Sterne": {
+"q": "Q218960",
+"sl": 79,
+"b": "1713-11-24",
+"d": "1768-03-18"
+},
+"Anna Sewell": {
+"q": "Q258741",
+"sl": 47,
+"b": "1820-03-20",
+"d": "1878-04-25"
+},
+"Edith Wharton": {
+"q": "Q276032",
+"sl": 91,
+"b": "1862-01-24",
+"d": "1937-08-11"
+},
+"Alain-Fournier": {
+"q": "Q298394",
+"sl": 52,
+"b": "1886-10-03",
+"d": "1914-09-22"
+},
+"John Dos Passos": {
+"q": "Q312407",
+"sl": 64,
+"b": "1896-01-14",
+"d": "1970-09-28"
+},
+"Kenneth Grahame": {
+"q": "Q314897",
+"sl": 53,
+"b": "1859-03-08",
+"d": null
+},
+"Olaf Stapledon": {
+"q": "Q337373",
+"sl": 51,
+"b": "1886-05-10",
+"d": "1950-09-06"
+},
+"Siegfried Sassoon": {
+"q": "Q363729",
+"sl": 44,
+"b": "1886-09-08",
+"d": "1967-09-01"
+},
+"Theodore Dreiser": {
+"q": "Q486096",
+"sl": 78,
+"b": "1871-08-27",
+"d": "1945-12-28"
+},
+"Mary Oliver": {
+"q": "Q454836",
+"sl": 44,
+"b": "1935-09-10",
+"d": "2019-01-17"
+},
+"John Steinbeck": {
+"q": "Q39212",
+"sl": 151,
+"b": "1902-02-27",
+"d": "1968-12-20"
+},
+"Walter Scott": {
+"q": "Q79025",
+"sl": 139,
+"b": "1771-08-15",
+"d": "1832-09-21"
+},
+"Horace": {
+"q": "Q6197",
+"sl": 173,
+"b": "-0064-12-06",
+"d": "-0007-11-25"
+},
+"Antoni Gaudí": {
+"q": "Q25328",
+"sl": 131,
+"b": "1852-06-25",
+"d": "1926-06-10"
+},
+"Aristotle": {
+"q": "Q868",
+"sl": 321,
+"b": null,
+"d": "-0321-03-02"
+},
+"Jorge Luis Borges": {
+"q": "Q909",
+"sl": 195,
+"b": "1899-08-24",
+"d": "1986-03-26"
+},
+"Virgil": {
+"q": "Q1398",
+"sl": 248,
+"b": "-0069-10-13",
+"d": null
+},
+"Niccolò Machiavelli": {
+"q": "Q1399",
+"sl": 231,
+"b": "1469-05-12",
+"d": "1527-07-02"
+},
+"George Orwell": {
+"q": "Q3335",
+"sl": 215,
+"b": "1903-06-25",
+"d": "1950-01-21"
+},
+"Confucius": {
+"q": "Q4604",
+"sl": 316,
+"b": "-0551-10-03",
+"d": "-0478-03-04"
+},
+"Matsuo Bashō": {
+"q": "Q5676",
+"sl": 203,
+"b": null,
+"d": "1694-11-28"
+},
+"Geoffrey Chaucer": {
+"q": "Q5683",
+"sl": 183,
+"b": null,
+"d": "1400-11-03"
+},
+"Gabriel García Márquez": {
+"q": "Q5878",
+"sl": 210,
+"b": "1927-03-06",
+"d": "2014-04-17"
+},
+"Jean-Jacques Rousseau": {
+"q": "Q6527",
+"sl": 237,
+"b": "1712-06-28",
+"d": "1778-07-02"
+},
+"Ovid": {
+"q": "Q7198",
+"sl": 205,
+"b": "-0042-03-18",
+"d": null
+},
+"Martin Luther King Jr.": {
+"q": "Q8027",
+"sl": 254,
+"b": "1929-01-15",
+"d": "1968-04-04"
+},
+"Jean-Paul Sartre": {
+"q": "Q9364",
+"sl": 204,
+"b": "1905-06-21",
+"d": "1980-04-15"
+},
+"Maya Angelou": {
+"q": "Q19526",
+"sl": 148,
+"b": "1928-04-04",
+"d": "2014-05-28"
+},
+"Jules Verne": {
+"q": "Q33977",
+"sl": 190,
+"b": "1828-02-08",
+"d": "1905-03-24"
+},
+"Pablo Neruda": {
+"q": "Q34189",
+"sl": 168,
+"b": "1904-07-12",
+"d": null
+},
+"Albert Camus": {
+"q": "Q34670",
+"sl": 206,
+"b": "1913-11-07",
+"d": "1960-01-04"
+},
+"Vladimir Nabokov": {
+"q": "Q36591",
+"sl": 154,
+"b": "1899-04-22",
+"d": "1977-07-02"
+},
+"Samuel Beckett": {
+"q": "Q37327",
+"sl": 140,
+"b": "1906-04-13",
+"d": "1989-12-22"
+},
+"Federico García Lorca": {
+"q": "Q41408",
+"sl": 144,
+"b": "1898-06-05",
+"d": "1936-08-17"
+},
+"Wisława Szymborska": {
+"q": "Q42552",
+"sl": 123,
+"b": "1923-07-02",
+"d": "2012-02-01"
+},
+"Gustave Flaubert": {
+"q": "Q43444",
+"sl": 160,
+"b": "1821-12-12",
+"d": "1880-05-08"
+},
+"Jack London": {
+"q": "Q45765",
+"sl": 146,
+"b": "1876-01-12",
+"d": "1916-11-22"
+},
+"Kurt Vonnegut": {
+"q": "Q49074",
+"sl": 123,
+"b": "1922-11-11",
+"d": "2007-04-11"
+},
+"James Baldwin": {
+"q": "Q273210",
+"sl": 82,
+"b": "1924-08-02",
+"d": "1987-12-01"
+},
+"John Bunyan": {
+"q": "Q108206",
+"sl": 83,
+"b": "1628-11-28",
+"d": "1688-08-31"
+},
+"Dylan Thomas": {
+"q": "Q191023",
+"sl": 77,
+"b": "1914-10-27",
+"d": "1953-11-09"
+},
+"Philip Larkin": {
+"q": "Q313758",
+"sl": 48,
+"b": "1922-08-09",
+"d": "1985-12-02"
+},
+"Fernando Pessoa": {
+"q": "Q173481",
+"sl": 106,
+"b": "1888-06-13",
+"d": "1935-11-30"
+},
+"Ann Radcliffe": {
+"q": "Q231944",
+"sl": 61,
+"b": "1764-07-09",
+"d": "1823-02-07"
+},
+"Nathaniel Hawthorne": {
+"q": "Q69339",
+"sl": 117,
+"b": "1804-07-04",
+"d": "1864-05-19"
+},
+"Toni Morrison": {
+"q": "Q72334",
+"sl": 135,
+"b": "1931-02-18",
+"d": "2019-08-05"
+},
+"Rainer Maria Rilke": {
+"q": "Q76483",
+"sl": 136,
+"b": "1875-12-04",
+"d": "1926-12-29"
+},
+"J. D. Salinger": {
+"q": "Q79904",
+"sl": 117,
+"b": "1919-01-01",
+"d": "2010-01-27"
+},
+"Seamus Heaney": {
+"q": "Q93356",
+"sl": 106,
+"b": "1939-04-13",
+"d": "2013-08-30"
+},
+"Mirza Ghalib": {
+"q": "Q107000",
+"sl": 82,
+"b": "1797-12-27",
+"d": "1869-02-15"
+},
+"Sylvia Plath": {
+"q": "Q133054",
+"sl": 112,
+"b": "1932-10-27",
+"d": "1963-02-11"
+},
+"Jack Kerouac": {
+"q": "Q160534",
+"sl": 100,
+"b": "1922-03-12",
+"d": "1969-10-21"
+},
+"W. H. Auden": {
+"q": "Q178698",
+"sl": 101,
+"b": "1907-02-21",
+"d": "1973-09-29"
+},
+"Osip Mandelstam": {
+"q": "Q189950",
+"sl": 74,
+"b": "1891-07-03",
+"d": "1938-12-27"
+},
+"Henryk Siemiradzki": {
+"q": "Q192544",
+"sl": 34,
+"b": "1843-10-24",
+"d": "1902-08-23"
+},
+"Carl Sandburg": {
+"q": "Q193608",
+"sl": 86,
+"b": "1878-01-06",
+"d": "1967-07-22"
+},
+"Horace Walpole": {
+"q": "Q309903",
+"sl": 68,
+"b": "1717-09-24",
+"d": "1797-03-02"
+},
+"Tobias Smollett": {
+"q": "Q356283",
+"sl": 51,
+"b": "1721-03-19",
+"d": "1771-09-17"
+},
+"Lew Wallace": {
+"q": "Q357102",
+"sl": 49,
+"b": "1827-04-10",
+"d": "1905-02-15"
+},
+"Rupert Brooke": {
+"q": "Q366086",
+"sl": 45,
+"b": null,
+"d": "1915-04-23"
+},
+"Ignatius Sancho": {
+"q": "Q1657368",
+"sl": 12,
+"b": null,
+"d": "1780-12-14"
+},
+"Michelangelo Buonarroti": {
+"q": "Q1930983",
+"sl": 12,
+"b": "1568-11-24",
+"d": "1646-01-11"
+},
+"Benjamin Franklin": {
+"q": "Q34969",
+"sl": 217,
+"b": "1706-01-17",
+"d": "1790-04-17"
+},
+"Robert Browning": {
+"q": "Q233265",
+"sl": 98,
+"b": "1812-05-07",
+"d": "1889-12-12"
+},
+"Joseph Jacobs": {
+"q": "Q981949",
+"sl": 24,
+"b": "1854-08-29",
+"d": "1916-01-30"
+},
+"Alfred Noyes": {
+"q": "Q1390604",
+"sl": 17,
+"b": "1880-09-16",
+"d": "1958-06-28"
+},
+"Emily Brontë": {
+"q": "Q80137",
+"sl": 131,
+"b": "1818-07-30",
+"d": "1848-12-19"
+},
+"Charlotte Brontë": {
+"q": "Q127332",
+"sl": 135,
+"b": null,
+"d": "1855-03-31"
+},
+"Derek Walcott": {
+"q": "Q132701",
+"sl": 96,
+"b": "1930-01-23",
+"d": "2017-03-17"
+},
+"Camille Pissarro": {
+"q": "Q134741",
+"sl": 94,
+"b": "1830-07-10",
+"d": "1903-11-13"
+},
+"Taras Shevchenko": {
+"q": "Q134958",
+"sl": 139,
+"b": "1814-03-09",
+"d": "1861-03-10"
+},
+"Teresa of Ávila": {
+"q": "Q174880",
+"sl": 110,
+"b": "1515-04-07",
+"d": "1582-10-15"
+},
+"George Frederic Watts": {
+"q": "Q183245",
+"sl": 31,
+"b": "1817-02-23",
+"d": "1904-06-01"
+},
+"Dashiell Hammett": {
+"q": "Q186335",
+"sl": 72,
+"b": "1894-05-27",
+"d": "1961-01-10"
+},
+"Wilfred Owen": {
+"q": "Q212719",
+"sl": 55,
+"b": "1893-03-18",
+"d": "1918-11-04"
+},
+"Elizabeth Barrett Browning": {
+"q": "Q228494",
+"sl": 91,
+"b": "1806-03-06",
+"d": "1861-06-30"
+},
+"Phillis Wheatley": {
+"q": "Q257911",
+"sl": 52,
+"b": "1753-05-08",
+"d": "1784-12-05"
+},
+"Gwendolyn Brooks": {
+"q": "Q270715",
+"sl": 45,
+"b": "1917-06-07",
+"d": "2000-12-03"
+},
+"Giovanni Battista Piranesi": {
+"q": "Q316307",
+"sl": 46,
+"b": "1720-10-04",
+"d": null
+},
+"Utagawa Kuniyoshi": {
+"q": "Q317736",
+"sl": 35,
+"b": "1798-01-01",
+"d": "1861-04-14"
+},
+"Audre Lorde": {
+"q": "Q463319",
+"sl": 61,
+"b": "1934-02-18",
+"d": "1992-11-17"
+},
+"Juan de Valdés Leal": {
+"q": "Q518898",
+"sl": 21,
+"b": "1622-05-04",
+"d": "1690-10-15"
+},
+"William Ernest Henley": {
+"q": "Q552617",
+"sl": 33,
+"b": null,
+"d": "1903-07-11"
+},
+"Augustus Saint-Gaudens": {
+"q": "Q770625",
+"sl": 22,
+"b": "1848-03-01",
+"d": "1907-08-03"
+},
+"Ernest Shackleton": {
+"q": "Q957543",
+"sl": 76,
+"b": "1874-02-15",
+"d": "1922-01-05"
+},
+"Paul Laurence Dunbar": {
+"q": "Q974678",
+"sl": 30,
+"b": "1872-06-27",
+"d": null
+},
+"Kawanabe Kyōsai": {
+"q": "Q2838030",
+"sl": 16,
+"b": null,
+"d": "1889-04-26"
+},
+"Clement Clarke Moore": {
+"q": "Q2978887",
+"sl": 21,
+"b": "1779-07-15",
+"d": "1863-07-10"
+},
+"Fra Angelico": {
+"q": "Q5664",
+"sl": 77,
+"b": null,
+"d": "1455-02-27"
+},
+"Augustine of Hippo": {
+"q": "Q8018",
+"sl": 230,
+"b": "0354-11-14",
+"d": "0430-08-29"
+},
+"Honoré de Balzac": {
+"q": "Q9711",
+"sl": 178,
+"b": "1799-05-20",
+"d": "1850-08-18"
+},
+"Willem Kalf": {
+"q": "Q28144",
+"sl": 26,
+"b": null,
+"d": "1693-07-31"
+},
+"Ray Bradbury": {
+"q": "Q40640",
+"sl": 121,
+"b": "1920-08-22",
+"d": "2012-06-05"
+},
+"Erich Maria Remarque": {
+"q": "Q47293",
+"sl": 125,
+"b": "1898-06-22",
+"d": "1970-09-25"
+},
+"Sesshū Tōyō": {
+"q": "Q48514",
+"sl": 44,
+"b": null,
+"d": "1506-09-05"
+},
+"Edna St. Vincent Millay": {
+"q": "Q62134",
+"sl": 62,
+"b": "1892-02-22",
+"d": "1950-10-19"
+},
+"Hermann Hesse": {
+"q": "Q25973",
+"sl": 164,
+"b": "1877-07-02",
+"d": "1962-08-09"
+},
+"John Trumbull": {
+"q": "Q369263",
+"sl": 30,
+"b": "1756-06-06",
+"d": "1843-11-10"
+},
+"François Boucher": {
+"q": "Q180932",
+"sl": 60,
+"b": "1703-09-29",
+"d": "1770-05-30"
+},
+"Albert Schweitzer": {
+"q": "Q49325",
+"sl": 122,
+"b": "1875-01-14",
+"d": "1965-09-04"
+},
+"Elizabeth Bowen": {
+"q": "Q235308",
+"sl": 46,
+"b": "1899-06-07",
+"d": "1973-02-22"
+},
+"Henry Green": {
+"q": "Q1285562",
+"sl": 16,
+"b": "1905-10-29",
+"d": "1973-12-13"
+},
+"Gustave Doré": {
+"q": "Q6682",
+"sl": 79,
+"b": "1833-01-06",
+"d": "1883-01-23"
+},
+"Frank Herbert": {
+"q": "Q7934",
+"sl": 92,
+"b": "1920-10-08",
+"d": "1986-02-11"
+},
+"Bertrand Russell": {
+"q": "Q33760",
+"sl": 187,
+"b": "1872-05-18",
+"d": "1970-02-02"
+},
+"Alexandre Dumas": {
+"q": "Q38337",
+"sl": 175,
+"b": "1802-08-05",
+"d": "1870-12-05"
+},
+"Richard Hughes": {
+"q": "Q302433",
+"sl": 20,
+"b": "1900-04-19",
+"d": "1976-04-28"
+},
+"John Bauer": {
+"q": "Q214043",
+"sl": 46,
+"b": "1882-06-04",
+"d": "1918-11-20"
+},
+"Evelyn Waugh": {
+"q": "Q107002",
+"sl": 71,
+"b": "1903-10-28",
+"d": "1966-04-10"
+},
+"Sinclair Lewis": {
+"q": "Q123469",
+"sl": 120,
+"b": "1885-02-07",
+"d": null
+},
+"Wallace Stevens": {
+"q": "Q166835",
+"sl": 55,
+"b": "1879-10-02",
+"d": "1955-08-02"
+},
+"T. E. Lawrence": {
+"q": "Q170596",
+"sl": 93,
+"b": null,
+"d": "1935-05-19"
+},
+"A. A. Milne": {
+"q": "Q207036",
+"sl": 82,
+"b": "1882-01-18",
+"d": "1956-01-31"
+},
+"Arthur Eddington": {
+"q": "Q215022",
+"sl": 77,
+"b": "1882-12-28",
+"d": "1944-11-22"
+},
+"Italo Svevo": {
+"q": "Q216478",
+"sl": 61,
+"b": "1861-12-19",
+"d": "1928-09-13"
+},
+"Jean Rhys": {
+"q": "Q230598",
+"sl": 45,
+"b": "1890-08-24",
+"d": "1979-05-14"
+},
+"Radclyffe Hall": {
+"q": "Q237639",
+"sl": 35,
+"b": "1880-08-12",
+"d": "1943-10-07"
+},
+"Alfred Bester": {
+"q": "Q286116",
+"sl": 40,
+"b": "1913-12-18",
+"d": "1987-09-30"
+},
+"Fritz Leiber": {
+"q": "Q313185",
+"sl": 42,
+"b": "1910-12-24",
+"d": "1992-09-05"
+},
+"Arthur Rackham": {
+"q": "Q314938",
+"sl": 39,
+"b": "1867-09-19",
+"d": "1939-09-06"
+},
+"Ford Madox Brown": {
+"q": "Q319843",
+"sl": 42,
+"b": "1821-04-16",
+"d": "1893-10-11"
+},
+"Robert Sheckley": {
+"q": "Q333246",
+"sl": 46,
+"b": "1928-07-17",
+"d": "2005-12-09"
+},
+"Reinhold Niebuhr": {
+"q": "Q358561",
+"sl": 47,
+"b": "1892-06-21",
+"d": "1971-06-01"
+},
+"Hart Crane": {
+"q": "Q380723",
+"sl": 42,
+"b": "1899-07-21",
+"d": "1932-04-27"
+},
+"J. B. Priestley": {
+"q": "Q443528",
+"sl": 44,
+"b": "1894-09-13",
+"d": "1984-08-14"
+},
+"Edmonia Lewis": {
+"q": "Q512065",
+"sl": 34,
+"b": "1845-07-04",
+"d": "1907-09-17"
+},
+"Richard Aldington": {
+"q": "Q514998",
+"sl": 53,
+"b": "1892-07-08",
+"d": "1962-07-27"
+},
+"Kanō Eitoku": {
+"q": "Q536696",
+"sl": 25,
+"b": "1543-02-26",
+"d": "1590-10-12"
+},
+"Arna Bontemps": {
+"q": "Q690103",
+"sl": 11,
+"b": "1902-10-13",
+"d": "1973-06-04"
+},
+"Hasegawa Tōhaku": {
+"q": "Q719668",
+"sl": 24,
+"b": null,
+"d": "1610-03-19"
+},
+"Countee Cullen": {
+"q": "Q1137066",
+"sl": 21,
+"b": "1903-05-30",
+"d": "1946-01-09"
+},
+"W. R. Burnett": {
+"q": "Q1287768",
+"sl": 17,
+"b": "1899-10-25",
+"d": "1982-04-25"
+},
+"Wallace Thurman": {
+"q": "Q1354130",
+"sl": 12,
+"b": "1902-08-16",
+"d": "1934-12-26"
+},
+"H. Beam Piper": {
+"q": "Q1364100",
+"sl": 17,
+"b": "1904-03-23",
+"d": "1964-11-04"
+},
+"Helene Johnson": {
+"q": "Q1601979",
+"sl": 7,
+"b": "1906-07-07",
+"d": "1995-07-07"
+},
+"Waring Cuney": {
+"q": "Q2159886",
+"sl": 6,
+"b": "1906-05-06",
+"d": "1976-06-30"
+},
+"Laura Riding": {
+"q": "Q3312332",
+"sl": 20,
+"b": "1901-01-16",
+"d": null
+},
+"Gwendolyn B. Bennett": {
+"q": "Q3780149",
+"sl": 13,
+"b": "1902-07-08",
+"d": "1981-05-31"
+},
+"Georgia Douglas Johnson": {
+"q": "Q5547461",
+"sl": 12,
+"b": "1877-09-10",
+"d": "1966-05-14"
+},
+"Stephen Vincent Benét": {
+"q": "Q1348138",
+"sl": 27,
+"b": "1898-07-22",
+"d": "1943-03-13"
+},
+"George Moore": {
+"q": "Q965927",
+"sl": 32,
+"b": "1852-02-24",
+"d": "1933-01-21"
+},
+"Mary Webb": {
+"q": "Q2306224",
+"sl": 17,
+"b": "1881-03-25",
+"d": "1927-10-08"
+},
+"John Buchan": {
+"q": "Q333004",
+"sl": 50,
+"b": "1875-08-26",
+"d": "1940-02-11"
+},
+"Elizabeth Gaskell": {
+"q": "Q229226",
+"sl": 69,
+"b": "1810-09-29",
+"d": "1865-11-12"
+},
+"Edward Bellamy": {
+"q": "Q455776",
+"sl": 47,
+"b": "1850-03-26",
+"d": "1898-05-22"
+},
+"Wyndham Lewis": {
+"q": "Q780102",
+"sl": 30,
+"b": "1882-11-18",
+"d": "1957-03-07"
+},
+"Claude McKay": {
+"q": "Q1096967",
+"sl": 26,
+"b": "1889-09-15",
+"d": "1948-05-22"
+},
+"Compton Mackenzie": {
+"q": "Q1122051",
+"sl": 26,
+"b": "1883-01-17",
+"d": "1972-11-30"
+},
+"Jean Toomer": {
+"q": "Q1277467",
+"sl": 19,
+"b": "1894-12-26",
+"d": "1967-03-30"
+},
+"Henry Williamson": {
+"q": "Q1278677",
+"sl": 17,
+"b": "1895-12-01",
+"d": "1977-08-13"
+},
+"Owen Wister": {
+"q": "Q1281119",
+"sl": 21,
+"b": "1860-07-14",
+"d": "1938-07-21"
+},
+"Robert Benchley": {
+"q": "Q1790472",
+"sl": 35,
+"b": "1889-09-15",
+"d": "1945-11-21"
+},
+"Stanley Kunitz": {
+"q": "Q1974852",
+"sl": 28,
+"b": "1905-07-29",
+"d": null
+},
+"Mary Mapes Dodge": {
+"q": "Q2518093",
+"sl": 33,
+"b": "1831-01-26",
+"d": "1905-08-21"
+},
+"Viña Delmar": {
+"q": "Q3561703",
+"sl": 9,
+"b": "1903-01-29",
+"d": "1990-01-19"
+},
+"James Stephens": {
+"q": "Q508101",
+"sl": 16,
+"b": "1882-02-02",
+"d": "1950-12-26"
+},
+"Ursula Parrott": {
+"q": "Q7901271",
+"sl": 7,
+"b": "1900-03-26",
+"d": null
+},
+"Frank Norris": {
+"q": "Q712746",
+"sl": 28,
+"b": "1870-03-05",
+"d": "1902-10-25"
+},
+"Edmund Wilson": {
+"q": "Q704931",
+"sl": 31,
+"b": "1895-05-08",
+"d": "1972-06-12"
+},
+"Charles Kingsley": {
+"q": "Q353238",
+"sl": 49,
+"b": "1819-06-12",
+"d": "1875-01-23"
+},
+"Liam O'Flaherty": {
+"q": "Q370973",
+"sl": 27,
+"b": null,
+"d": "1984-09-07"
+},
+"Zane Grey": {
+"q": "Q146763",
+"sl": 41,
+"b": "1872-01-31",
+"d": "1939-10-23"
+},
+"Julien Benda": {
+"q": "Q155270",
+"sl": 33,
+"b": "1867-12-26",
+"d": "1956-06-07"
+},
+"William Carlos Williams": {
+"q": "Q178106",
+"sl": 66,
+"b": "1883-09-17",
+"d": "1963-03-04"
+},
+"Alfred North Whitehead": {
+"q": "Q183372",
+"sl": 100,
+"b": "1861-02-15",
+"d": "1947-12-30"
+},
+"Gertrude Stein": {
+"q": "Q188385",
+"sl": 84,
+"b": "1874-02-03",
+"d": "1946-07-27"
+},
+"Sherwood Anderson": {
+"q": "Q233898",
+"sl": 68,
+"b": "1876-09-13",
+"d": "1941-03-08"
+},
+"George Santayana": {
+"q": "Q237833",
+"sl": 84,
+"b": "1863-12-16",
+"d": "1952-09-26"
+},
+"Katherine Mansfield": {
+"q": "Q270632",
+"sl": 69,
+"b": "1888-10-14",
+"d": "1923-01-09"
+},
+"Sara Teasdale": {
+"q": "Q276013",
+"sl": 43,
+"b": "1884-08-08",
+"d": "1933-01-29"
+},
+"Edna Ferber": {
+"q": "Q283496",
+"sl": 46,
+"b": "1885-08-15",
+"d": "1968-04-16"
+},
+"Charlotte Perkins Gilman": {
+"q": "Q287752",
+"sl": 58,
+"b": "1860-07-03",
+"d": "1935-08-17"
+},
+"Henri Pirenne": {
+"q": "Q312501",
+"sl": 42,
+"b": "1862-12-23",
+"d": null
+},
+"Frederik Pohl": {
+"q": "Q312641",
+"sl": 46,
+"b": "1919-11-26",
+"d": "2013-09-02"
+},
+"Arnold Bennett": {
+"q": "Q314158",
+"sl": 55,
+"b": null,
+"d": "1931-03-27"
+},
+"Rafael Sabatini": {
+"q": "Q345104",
+"sl": 41,
+"b": "1875-04-29",
+"d": "1950-02-13"
+},
+"George Gissing": {
+"q": "Q369790",
+"sl": 40,
+"b": "1857-11-22",
+"d": "1903-12-28"
+},
+"Mary Elizabeth Braddon": {
+"q": "Q437184",
+"sl": 30,
+"b": null,
+"d": "1915-02-04"
+},
+"Sylvia Townsend Warner": {
+"q": "Q462270",
+"sl": 20,
+"b": "1893-12-06",
+"d": "1978-05-01"
+},
+"Jessie Redmon Fauset": {
+"q": "Q465624",
+"sl": 21,
+"b": "1882-04-27",
+"d": "1961-04-30"
+},
+"William Dean Howells": {
+"q": "Q526709",
+"sl": 35,
+"b": null,
+"d": "1920-05-11"
+},
+"Rose Macaulay": {
+"q": "Q528576",
+"sl": 19,
+"b": "1881-08-01",
+"d": "1958-10-30"
+},
+"Damon Knight": {
+"q": "Q534599",
+"sl": 29,
+"b": "1922-09-19",
+"d": "2002-04-15"
+},
+"Ford Madox Ford": {
+"q": "Q537112",
+"sl": 40,
+"b": "1873-12-17",
+"d": "1939-06-26"
+},
+"Floyd Dell": {
+"q": "Q679659",
+"sl": 12,
+"b": "1887-06-28",
+"d": "1969-07-23"
+},
+"I. A. Richards": {
+"q": "Q718585",
+"sl": 26,
+"b": "1893-02-26",
+"d": "1979-06-07"
+},
+"Ring Lardner": {
+"q": "Q919515",
+"sl": 22,
+"b": "1885-03-06",
+"d": "1933-09-27"
+},
+"Helen Keller": {
+"q": "Q38203",
+"sl": 170,
+"b": "1880-06-27",
+"d": "1968-06-01"
+},
+"Michel de Montaigne": {
+"q": "Q41568",
+"sl": 141,
+"b": "1533-03-10",
+"d": "1592-09-12"
+},
+"Thomas More": {
+"q": "Q42544",
+"sl": 133,
+"b": "1478-02-16",
+"d": "1535-07-16"
+},
+"Ivan Bilibin": {
+"q": "Q312024",
+"sl": 43,
+"b": "1876-08-16",
+"d": "1942-02-07"
+},
+"John Dryden": {
+"q": "Q213355",
+"sl": 98,
+"b": "1631-08-19",
+"d": null
+},
+"John F. Kennedy": {
+"q": "Q9696",
+"sl": 252,
+"b": "1917-05-29",
+"d": "1963-11-22"
+},
+"William Makepeace Thackeray": {
+"q": "Q167768",
+"sl": 98,
+"b": "1811-07-18",
+"d": "1863-12-24"
+},
+"William Clark": {
+"q": "Q355348",
+"sl": 36,
+"b": "1770-08-01",
+"d": "1838-09-01"
+},
+"John Muir": {
+"q": "Q379580",
+"sl": 61,
+"b": "1838-04-21",
+"d": "1914-12-24"
+},
+"John Locke": {
+"q": "Q9353",
+"sl": 212,
+"b": "1632-08-29",
+"d": "1704-11-08"
+},
+"David Hume": {
+"q": "Q37160",
+"sl": 159,
+"b": "1711-05-07",
+"d": "1776-08-25"
+},
+"Thomas Paine": {
+"q": "Q126462",
+"sl": 137,
+"b": "1737-02-09",
+"d": "1809-06-08"
+},
+"Julius Caesar": {
+"q": "Q1048",
+"sl": 285,
+"b": null,
+"d": "-0043-03-13"
+},
+"John Ruskin": {
+"q": "Q179126",
+"sl": 118,
+"b": "1819-02-08",
+"d": "1900-01-20"
+},
+"José Rizal": {
+"q": "Q1500",
+"sl": 91,
+"b": "1861-06-19",
+"d": "1896-12-30"
+},
+"René Descartes": {
+"q": "Q9191",
+"sl": 257,
+"b": "1596-03-31",
+"d": "1650-02-11"
+},
+"Dwight D. Eisenhower": {
+"q": "Q9916",
+"sl": 192,
+"b": "1890-10-14",
+"d": "1969-03-28"
+},
+"Ludwig van Beethoven": {
+"q": "Q255",
+"sl": 275,
+"b": "1770-12-17",
+"d": "1827-03-26"
+},
+"Arthur Schopenhauer": {
+"q": "Q38193",
+"sl": 177,
+"b": "1788-02-22",
+"d": "1860-09-21"
+},
+"William Hazlitt": {
+"q": "Q126596",
+"sl": 55,
+"b": "1778-04-10",
+"d": "1830-09-18"
+},
+"Thomas Carlyle": {
+"q": "Q151403",
+"sl": 120,
+"b": "1795-12-04",
+"d": "1881-02-05"
+},
+"Winsor McCay": {
+"q": "Q207960",
+"sl": 47,
+"b": null,
+"d": "1934-07-26"
+},
+"Frederick Douglass": {
+"q": "Q215562",
+"sl": 96,
+"b": "1818-02-14",
+"d": null
+},
+"Ida B. Wells": {
+"q": "Q289428",
+"sl": 51,
+"b": "1862-07-16",
+"d": "1931-03-25"
+},
+"Booker T. Washington": {
+"q": "Q319871",
+"sl": 64,
+"b": "1856-04-05",
+"d": "1915-11-14"
+},
+"Orazio Gentileschi": {
+"q": "Q367360",
+"sl": 34,
+"b": "1563-07-29",
+"d": null
+},
+"James Weldon Johnson": {
+"q": "Q478450",
+"sl": 26,
+"b": "1871-06-17",
+"d": "1938-06-26"
+},
+"Jeong Seon": {
+"q": "Q489785",
+"sl": 14,
+"b": null,
+"d": "1759-04-20"
+},
+"Victor Meirelles": {
+"q": "Q727060",
+"sl": 19,
+"b": "1832-08-18",
+"d": "1903-02-22"
+},
+"Władysław Podkowiński": {
+"q": "Q2065760",
+"sl": 21,
+"b": "1866-02-06",
+"d": "1895-01-05"
+},
+"Edmund Spenser": {
+"q": "Q4352055",
+"sl": 78,
+"b": null,
+"d": "1599-01-23"
+},
+"Mikhail Lermontov": {
+"q": "Q46599",
+"sl": 129,
+"b": "1814-10-15",
+"d": "1841-07-27"
+},
+"Jean de La Fontaine": {
+"q": "Q49496",
+"sl": 146,
+"b": null,
+"d": "1695-04-13"
+},
+"John Stuart Mill": {
+"q": "Q50020",
+"sl": 152,
+"b": "1806-05-20",
+"d": "1873-05-08"
+},
+"William James": {
+"q": "Q125249",
+"sl": 126,
+"b": "1842-01-11",
+"d": "1910-08-26"
+},
+"Henry Lawson": {
+"q": "Q453577",
+"sl": 28,
+"b": "1867-06-17",
+"d": "1922-09-02"
+},
+"William Morris": {
+"q": "Q182589",
+"sl": 78,
+"b": "1834-03-24",
+"d": "1896-10-03"
+},
+"Edward Thomas": {
+"q": "Q1293865",
+"sl": 23,
+"b": "1878-03-03",
+"d": "1917-04-09"
+},
+"Edward Gibbon": {
+"q": "Q161841",
+"sl": 105,
+"b": "1737-05-08",
+"d": "1794-01-16"
+},
+"Calvin Coolidge": {
+"q": "Q36023",
+"sl": 162,
+"b": "1872-07-04",
+"d": "1933-01-05"
+},
+"Edmund Burke": {
+"q": "Q165792",
+"sl": 124,
+"b": null,
+"d": "1797-07-09"
+},
+"Jimmy Carter": {
+"q": "Q23685",
+"sl": 202,
+"b": "1924-10-01",
+"d": "2024-12-29"
+},
+"Adam Smith": {
+"q": "Q9381",
+"sl": 227,
+"b": "1723-06-05",
+"d": "1790-07-17"
+},
+"George W. Bush": {
+"q": "Q207",
+"sl": 282,
+"b": "1946-07-06",
+"d": null
+},
+"Woodrow Wilson": {
+"q": "Q34296",
+"sl": 191,
+"b": "1856-12-28",
+"d": "1924-02-23"
+},
+"Dorothy Parker": {
+"q": "Q270707",
+"sl": 74,
+"b": "1893-08-22",
+"d": "1967-06-07"
+},
+"Frank Lloyd Wright": {
+"q": "Q5604",
+"sl": 180,
+"b": "1867-06-08",
+"d": "1959-04-09"
+},
+"Rabindranath Tagore": {
+"q": "Q7241",
+"sl": 250,
+"b": "1861-05-07",
+"d": "1941-08-07"
+},
+"Lyndon B. Johnson": {
+"q": "Q9640",
+"sl": 176,
+"b": "1908-08-27",
+"d": "1973-01-22"
+},
+"Ronald Reagan": {
+"q": "Q9960",
+"sl": 306,
+"b": "1911-02-06",
+"d": "2004-06-05"
+},
+"Harry S. Truman": {
+"q": "Q11613",
+"sl": 200,
+"b": "1884-05-08",
+"d": "1972-12-26"
+},
+"George H. W. Bush": {
+"q": "Q23505",
+"sl": 198,
+"b": "1924-06-12",
+"d": "2018-11-30"
+},
+"Ulysses S. Grant": {
+"q": "Q34836",
+"sl": 161,
+"b": "1822-04-27",
+"d": null
+},
+"Florence Nightingale": {
+"q": "Q37103",
+"sl": 153,
+"b": "1820-05-12",
+"d": "1910-08-13"
+},
+"Thomas Hobbes": {
+"q": "Q37621",
+"sl": 161,
+"b": null,
+"d": "1679-12-04"
+},
+"Alexis de Tocqueville": {
+"q": "Q140694",
+"sl": 117,
+"b": "1805-07-29",
+"d": "1859-04-16"
+},
+"Jacob Riis": {
+"q": "Q379211",
+"sl": 38,
+"b": "1849-05-03",
+"d": "1914-05-26"
+},
+"Bill Clinton": {
+"q": "Q1124",
+"sl": 225,
+"b": "1946-08-19",
+"d": null
+},
+"Barack Obama": {
+"q": "Q76",
+"sl": 343,
+"b": "1961-08-04",
+"d": null
+},
+"Carl von Clausewitz": {
+"q": "Q76430",
+"sl": 109,
+"b": "1780-07-01",
+"d": "1831-11-16"
+},
+"Mary Wollstonecraft": {
+"q": "Q101638",
+"sl": 132,
+"b": "1759-04-27",
+"d": "1797-09-10"
+},
+"Robert Falcon Scott": {
+"q": "Q102527",
+"sl": 82,
+"b": "1868-06-06",
+"d": "1912-03-29"
+},
+"Guido Reni": {
+"q": "Q109061",
+"sl": 55,
+"b": "1575-11-14",
+"d": "1642-08-18"
+},
+"Alfred Sisley": {
+"q": "Q175130",
+"sl": 80,
+"b": "1839-10-30",
+"d": "1899-01-29"
+},
+"Honoré Daumier": {
+"q": "Q187506",
+"sl": 65,
+"b": "1808-02-26",
+"d": "1879-02-10"
+},
+"Utagawa Hiroshige": {
+"q": "Q200798",
+"sl": 69,
+"b": null,
+"d": "1858-10-12"
+},
+"Anders Zorn": {
+"q": "Q206820",
+"sl": 53,
+"b": "1860-02-10",
+"d": "1920-08-22"
+},
+"Anna Atkins": {
+"q": "Q264269",
+"sl": 46,
+"b": "1799-03-16",
+"d": null
+},
+"Gerard Manley Hopkins": {
+"q": "Q313693",
+"sl": 44,
+"b": "1844-07-28",
+"d": "1889-06-08"
+},
+"Thomas De Quincey": {
+"q": "Q317160",
+"sl": 61,
+"b": null,
+"d": "1859-12-08"
+},
+"Walter Pater": {
+"q": "Q352528",
+"sl": 39,
+"b": "1839-08-04",
+"d": "1894-06-30"
+},
+"Albert Edelfelt": {
+"q": "Q356644",
+"sl": 43,
+"b": "1854-07-21",
+"d": "1905-08-18"
+},
+"George Stubbs": {
+"q": "Q381728",
+"sl": 36,
+"b": "1724-08-24",
+"d": "1806-07-10"
+},
+"William-Adolphe Bouguereau": {
+"q": "Q483992",
+"sl": 63,
+"b": "1825-11-30",
+"d": "1905-08-19"
+},
+"Frederic Remington": {
+"q": "Q560787",
+"sl": 31,
+"b": "1861-10-04",
+"d": "1909-12-26"
+},
+"Itō Jakuchū": {
+"q": "Q1240575",
+"sl": 15,
+"b": "1716-03-01",
+"d": "1800-10-27"
+},
+"Edwin Arlington Robinson": {
+"q": "Q1294394",
+"sl": 30,
+"b": "1869-12-22",
+"d": "1935-04-06"
+},
+"Robert W. Service": {
+"q": "Q1392250",
+"sl": 18,
+"b": "1874-01-16",
+"d": "1958-09-11"
+},
+"Frederick Sandys": {
+"q": "Q1470796",
+"sl": 22,
+"b": "1829-05-01",
+"d": "1904-06-25"
+},
+"Ernest Dowson": {
+"q": "Q1231493",
+"sl": 25,
+"b": "1867-08-02",
+"d": "1900-02-23"
+},
+"Henry Vaughan": {
+"q": "Q545363",
+"sl": 25,
+"b": "1621-04-17",
+"d": "1695-04-28"
+},
+"Thomas Babington Macaulay": {
+"q": "Q19519573",
+"sl": 7,
+"b": "1826-01-17",
+"d": "1878-01-17"
+},
+"Harry Clarke": {
+"q": "Q981851",
+"sl": 18,
+"b": "1889-03-17",
+"d": "1931-01-06"
+},
+"Charles Lamb": {
+"q": "Q372984",
+"sl": 58,
+"b": "1775-02-10",
+"d": "1834-12-27"
+},
+"Robert Burton": {
+"q": "Q259132",
+"sl": 52,
+"b": "1577-02-18",
+"d": "1640-01-25"
+},
+"Benjamin West": {
+"q": "Q313498",
+"sl": 35,
+"b": "1738-11-10",
+"d": "1820-03-11"
+},
+"Jan Steen": {
+"q": "Q205863",
+"sl": 54,
+"b": null,
+"d": "1679-02-03"
+},
+"Isaac Rosenberg": {
+"q": "Q1673451",
+"sl": 20,
+"b": "1890-11-25",
+"d": "1918-04-03"
+},
+"Marcus Aurelius": {
+"q": "Q1430",
+"sl": 178,
+"b": "0121-04-25",
+"d": "0180-03-16"
+},
+"Annibale Carracci": {
+"q": "Q7824",
+"sl": 51,
+"b": null,
+"d": "1609-07-15"
+},
+"Sergei Eisenstein": {
+"q": "Q8003",
+"sl": 149,
+"b": "1898-01-22",
+"d": "1948-02-11"
+},
+"Gilbert Stuart": {
+"q": "Q41402",
+"sl": 33,
+"b": "1755-12-03",
+"d": "1828-07-09"
+},
+"Ohara Koson": {
+"q": "Q2585236",
+"sl": 15,
+"b": "1877-02-09",
+"d": null
+},
+"Henry Newbolt": {
+"q": "Q3402352",
+"sl": 12,
+"b": "1862-06-06",
+"d": "1938-04-19"
+},
+"Joseph Addison": {
+"q": "Q206384",
+"sl": 89,
+"b": "1672-05-01",
+"d": "1719-06-17"
+},
+"Thomas Campion": {
+"q": "Q455618",
+"sl": 30,
+"b": "1567-02-22",
+"d": "1620-03-01"
+},
+"Olive Schreiner": {
+"q": "Q151180",
+"sl": 42,
+"b": "1855-03-24",
+"d": "1920-12-11"
+},
+"Walter de la Mare": {
+"q": "Q981086",
+"sl": 32,
+"b": "1873-04-25",
+"d": "1956-06-22"
+},
+"Samuel Pepys": {
+"q": "Q106143",
+"sl": 56,
+"b": "1632-02-23",
+"d": "1703-05-26"
+},
+"Fridtjof Nansen": {
+"q": "Q72292",
+"sl": 113,
+"b": "1861-10-10",
+"d": "1930-05-13"
+},
+"Emma Goldman": {
+"q": "Q79969",
+"sl": 128,
+"b": "1869-06-27",
+"d": "1940-05-14"
+},
+"Washington Irving": {
+"q": "Q181667",
+"sl": 109,
+"b": "1783-04-03",
+"d": "1859-11-28"
+},
+"Élisabeth Louise Vigée Le Brun": {
+"q": "Q213163",
+"sl": 69,
+"b": null,
+"d": "1842-04-30"
+},
+"Julia Margaret Cameron": {
+"q": "Q230120",
+"sl": 49,
+"b": "1815-06-11",
+"d": "1879-01-26"
+},
+"Judith Leyster": {
+"q": "Q232423",
+"sl": 44,
+"b": null,
+"d": "1660-02-10"
+},
+"Édouard Vuillard": {
+"q": "Q239394",
+"sl": 41,
+"b": "1868-11-11",
+"d": "1940-06-21"
+},
+"Sarojini Naidu": {
+"q": "Q250165",
+"sl": 70,
+"b": "1879-02-13",
+"d": "1949-03-02"
+},
+"Aubrey Beardsley": {
+"q": "Q272566",
+"sl": 47,
+"b": "1872-08-24",
+"d": "1898-03-16"
+},
+"Jules Breton": {
+"q": "Q282043",
+"sl": 36,
+"b": "1827-05-01",
+"d": "1906-06-05"
+},
+"Filippino Lippi": {
+"q": "Q296265",
+"sl": 49,
+"b": null,
+"d": "1504-04-28"
+},
+"William Henry Fox Talbot": {
+"q": "Q299565",
+"sl": 48,
+"b": "1800-02-11",
+"d": "1877-09-17"
+},
+"Aelbert Cuyp": {
+"q": "Q313194",
+"sl": 41,
+"b": "1620-10-20",
+"d": "1691-11-15"
+},
+"Pieter de Hooch": {
+"q": "Q314889",
+"sl": 43,
+"b": "1629-12-20",
+"d": "1684-03-24"
+},
+"Gerard David": {
+"q": "Q333380",
+"sl": 38,
+"b": null,
+"d": "1523-08-23"
+},
+"John Wesley Powell": {
+"q": "Q348325",
+"sl": 39,
+"b": "1834-03-24",
+"d": "1902-09-23"
+},
+"Vilhelm Hammershøi": {
+"q": "Q380706",
+"sl": 32,
+"b": "1864-05-15",
+"d": "1916-02-13"
+},
+"Dirck van Baburen": {
+"q": "Q380708",
+"sl": 31,
+"b": null,
+"d": "1624-02-21"
+},
+"William Cullen Bryant": {
+"q": "Q454840",
+"sl": 40,
+"b": "1794-11-03",
+"d": null
+},
+"Edgar Lee Masters": {
+"q": "Q468247",
+"sl": 36,
+"b": "1868-08-23",
+"d": "1950-03-05"
+},
+"John Masefield": {
+"q": "Q471413",
+"sl": 40,
+"b": "1878-06-01",
+"d": "1967-05-12"
+},
+"Fernand Khnopff": {
+"q": "Q559559",
+"sl": 30,
+"b": "1858-09-12",
+"d": "1921-11-12"
+},
+"Mary Seacole": {
+"q": "Q963703",
+"sl": 42,
+"b": "1805-11-23",
+"d": "1881-05-14"
+},
+"Timothy H. O'Sullivan": {
+"q": "Q1371063",
+"sl": 12,
+"b": null,
+"d": "1882-01-17"
+},
+"Jacopo Tintoretto": {
+"q": "Q9319",
+"sl": 86,
+"b": "1518-10-09",
+"d": "1594-05-31"
+},
+"Fritz Lang": {
+"q": "Q19504",
+"sl": 77,
+"b": "1890-12-05",
+"d": "1976-08-02"
+},
+"Nadar": {
+"q": "Q40116",
+"sl": 65,
+"b": "1820-04-06",
+"d": "1910-03-21"
+},
+"Koloman Moser": {
+"q": "Q45055",
+"sl": 36,
+"b": "1868-03-30",
+"d": "1918-10-18"
+},
+"Maria Sibylla Merian": {
+"q": "Q62530",
+"sl": 74,
+"b": "1647-04-02",
+"d": "1717-01-13"
+},
+"Giorgio Vasari": {
+"q": "Q128027",
+"sl": 89,
+"b": "1511-08-09",
+"d": "1574-07-07"
+},
+"Antonio Canova": {
+"q": "Q5547",
+"sl": 61,
+"b": "1757-11-01",
+"d": "1822-10-13"
+},
+"Henry Adams": {
+"q": "Q458390",
+"sl": 65,
+"b": "1838-02-16",
+"d": null
+},
+"Thomas Hood": {
+"q": "Q722533",
+"sl": 36,
+"b": "1799-05-23",
+"d": "1845-05-03"
+},
+"Dorothy Wordsworth": {
+"q": "Q448992",
+"sl": 25,
+"b": "1771-12-25",
+"d": "1855-01-25"
+},
+"Roger Fenton": {
+"q": "Q345666",
+"sl": 31,
+"b": "1819-03-28",
+"d": "1869-08-09"
+},
+"Robert Bridges": {
+"q": "Q925991",
+"sl": 24,
+"b": null,
+"d": "1930-04-21"
+},
+"Albert Pinkham Ryder": {
+"q": "Q948598",
+"sl": 21,
+"b": "1847-03-19",
+"d": "1917-03-28"
+},
+"Gustave Le Gray": {
+"q": "Q982549",
+"sl": 20,
+"b": "1820-08-30",
+"d": "1884-07-29"
+},
+"Charles Marion Russell": {
+"q": "Q1065418",
+"sl": 22,
+"b": "1864-03-19",
+"d": "1926-10-25"
+},
+"James Elroy Flecker": {
+"q": "Q1680343",
+"sl": 19,
+"b": "1884-11-05",
+"d": "1915-01-03"
+},
+"John La Farge": {
+"q": "Q3120087",
+"sl": 24,
+"b": "1835-03-31",
+"d": "1910-11-14"
+},
+"Apsley Cherry-Garrard": {
+"q": "Q498976",
+"sl": 24,
+"b": "1886-01-02",
+"d": "1959-05-18"
+},
+"Max Beckmann": {
+"q": "Q164683",
+"sl": 62,
+"b": "1884-02-27",
+"d": "1950-12-27"
+},
+"Käthe Kollwitz": {
+"q": "Q142472",
+"sl": 60,
+"b": null,
+"d": "1945-04-22"
+},
+"Otto Dix": {
+"q": "Q153104",
+"sl": 67,
+"b": "1891-12-02",
+"d": "1969-07-25"
+},
+"Giovanni Battista Tiepolo": {
+"q": "Q186202",
+"sl": 67,
+"b": "1696-03-05",
+"d": "1770-03-27"
+},
+"Eadweard Muybridge": {
+"q": "Q190568",
+"sl": 56,
+"b": "1830-04-09",
+"d": "1904-05-08"
+},
+"Ambrose Bierce": {
+"q": "Q191050",
+"sl": 101,
+"b": "1842-06-24",
+"d": null
+},
+"Ferdinand Hodler": {
+"q": "Q214564",
+"sl": 47,
+"b": "1853-03-14",
+"d": "1918-05-19"
+},
+"Léon Bakst": {
+"q": "Q214666",
+"sl": 48,
+"b": "1866-05-10",
+"d": "1924-12-27"
+},
+"Edward Burne-Jones": {
+"q": "Q216406",
+"sl": 47,
+"b": "1833-08-28",
+"d": "1898-06-17"
+},
+"Anna Ancher": {
+"q": "Q253446",
+"sl": 39,
+"b": "1859-08-18",
+"d": "1935-04-15"
+},
+"Marianne North": {
+"q": "Q271648",
+"sl": 32,
+"b": "1830-10-24",
+"d": "1890-08-30"
+},
+"Norman Rockwell": {
+"q": "Q271884",
+"sl": 53,
+"b": "1894-02-03",
+"d": "1978-11-08"
+},
+"Kitagawa Utamaro": {
+"q": "Q272045",
+"sl": 50,
+"b": null,
+"d": "1806-10-31"
+},
+"Giovanni Paolo Panini": {
+"q": "Q286670",
+"sl": 37,
+"b": "1691-06-17",
+"d": "1765-10-21"
+},
+"George Hendrik Breitner": {
+"q": "Q289441",
+"sl": 27,
+"b": "1857-09-12",
+"d": "1923-06-05"
+},
+"Henri Fantin-Latour": {
+"q": "Q310715",
+"sl": 46,
+"b": null,
+"d": "1904-08-25"
+},
+"Lafcadio Hearn": {
+"q": "Q313638",
+"sl": 52,
+"b": null,
+"d": "1904-09-26"
+},
+"Edward Steichen": {
+"q": "Q313899",
+"sl": 37,
+"b": null,
+"d": "1973-03-25"
+},
+"Jean de La Bruyère": {
+"q": "Q314975",
+"sl": 79,
+"b": "1645-08-16",
+"d": "1696-05-11"
+},
+"Ivor Gurney": {
+"q": "Q323048",
+"sl": 15,
+"b": "1890-08-28",
+"d": "1937-12-26"
+},
+"Jean-Baptiste Greuze": {
+"q": "Q347139",
+"sl": 37,
+"b": "1725-08-21",
+"d": "1805-03-21"
+},
+"Walter Bagehot": {
+"q": "Q369022",
+"sl": 48,
+"b": null,
+"d": "1877-03-24"
+},
+"Pamela Colman Smith": {
+"q": "Q515745",
+"sl": 28,
+"b": "1878-02-16",
+"d": "1951-09-18"
+},
+"Constantin Hansen": {
+"q": "Q539474",
+"sl": 25,
+"b": "1804-11-03",
+"d": "1880-03-29"
+},
+"Marsden Hartley": {
+"q": "Q553259",
+"sl": 27,
+"b": "1877-01-04",
+"d": "1943-09-02"
+},
+"Walter Savage Landor": {
+"q": "Q645138",
+"sl": 42,
+"b": "1775-01-30",
+"d": "1864-09-17"
+},
+"George Inness": {
+"q": "Q704868",
+"sl": 25,
+"b": "1825-05-01",
+"d": "1894-08-03"
+},
+"Robert Henri": {
+"q": "Q724860",
+"sl": 27,
+"b": "1865-06-24",
+"d": "1929-07-12"
+},
+"Gilbert White": {
+"q": "Q772840",
+"sl": 26,
+"b": "1720-07-18",
+"d": "1793-06-26"
+},
+"David Roberts": {
+"q": "Q369776",
+"sl": 28,
+"b": "1796-10-24",
+"d": "1864-11-25"
+},
+"Mary Austin": {
+"q": "Q33129243",
+"sl": 4,
+"b": "1951-03-06",
+"d": null
+},
+"Anne Spencer": {
+"q": "Q4121378",
+"sl": 11,
+"b": "1882-02-06",
+"d": "1975-07-27"
+},
+"Max Klinger": {
+"q": "Q44252",
+"sl": 35,
+"b": "1857-02-12",
+"d": "1920-07-04"
+},
+"Jan van Huysum": {
+"q": "Q527869",
+"sl": 27,
+"b": "1682-04-15",
+"d": "1749-02-08"
+},
+"George Meredith": {
+"q": "Q90238",
+"sl": 59,
+"b": "1828-02-12",
+"d": "1909-05-18"
+},
+"Edmund Dulac": {
+"q": "Q27032",
+"sl": 19,
+"b": "1882-10-22",
+"d": "1953-05-25"
+},
+"Robert Delaunay": {
+"q": "Q33978",
+"sl": 60,
+"b": "1885-04-12",
+"d": "1941-10-25"
+},
+"George Catlin": {
+"q": "Q5537757",
+"sl": 3,
+"b": "1896-07-29",
+"d": "1979-02-08"
+},
+"Paul Strand": {
+"q": "Q453839",
+"sl": 37,
+"b": "1890-10-16",
+"d": "1976-03-31"
+},
+"Frank Hurley": {
+"q": "Q958587",
+"sl": 21,
+"b": "1885-10-15",
+"d": "1962-01-16"
+},
+"Jacques Callot": {
+"q": "Q460124",
+"sl": 35,
+"b": "1592-03-25",
+"d": "1635-03-24"
+},
+"Roger Fry": {
+"q": "Q547470",
+"sl": 34,
+"b": "1866-12-14",
+"d": null
+},
+"Clive Bell": {
+"q": "Q684978",
+"sl": 26,
+"b": "1881-09-16",
+"d": "1964-09-18"
+},
+"Henri-Frédéric Amiel": {
+"q": "Q123916",
+"sl": 60,
+"b": null,
+"d": "1881-05-11"
+},
+"Carl Blechen": {
+"q": "Q149571",
+"sl": 21,
+"b": "1798-07-29",
+"d": "1840-07-23"
+},
+"Juan Gris": {
+"q": "Q151152",
+"sl": 63,
+"b": null,
+"d": "1927-05-11"
+},
+"Alexej von Jawlensky": {
+"q": "Q156426",
+"sl": 46,
+"b": "1864-03-26",
+"d": "1941-03-15"
+},
+"Johan Christian Dahl": {
+"q": "Q164735",
+"sl": 37,
+"b": "1788-02-24",
+"d": "1857-10-14"
+},
+"Berenice Abbott": {
+"q": "Q231861",
+"sl": 41,
+"b": "1898-07-17",
+"d": null
+},
+"Rachel Ruysch": {
+"q": "Q234385",
+"sl": 38,
+"b": "1664-06-03",
+"d": "1750-08-12"
+},
+"William Merritt Chase": {
+"q": "Q265820",
+"sl": 25,
+"b": "1849-11-01",
+"d": "1916-10-25"
+},
+"Sebastiano del Piombo": {
+"q": "Q285423",
+"sl": 38,
+"b": null,
+"d": "1547-07-01"
+},
+"Isabella Bird": {
+"q": "Q288210",
+"sl": 42,
+"b": null,
+"d": "1904-10-08"
+},
+"Jean-Henri Fabre": {
+"q": "Q313348",
+"sl": 53,
+"b": "1823-12-21",
+"d": "1915-10-11"
+},
+"Simon Vouet": {
+"q": "Q317920",
+"sl": 42,
+"b": "1590-01-08",
+"d": "1649-06-30"
+},
+"Logan Pearsall Smith": {
+"q": "Q328494",
+"sl": 20,
+"b": "1865-10-18",
+"d": "1946-03-02"
+},
+"Alexander William Kinglake": {
+"q": "Q334080",
+"sl": 13,
+"b": "1809-08-05",
+"d": "1891-01-02"
+},
+"David Teniers the Younger": {
+"q": "Q335022",
+"sl": 31,
+"b": null,
+"d": "1690-04-25"
+},
+"Lewis Hine": {
+"q": "Q347194",
+"sl": 38,
+"b": "1874-09-26",
+"d": "1940-11-03"
+},
+"Nicolas Chamfort": {
+"q": "Q347891",
+"sl": 68,
+"b": "1741-04-06",
+"d": "1794-04-13"
+},
+"Jan Toorop": {
+"q": "Q369416",
+"sl": 33,
+"b": "1858-12-20",
+"d": "1928-03-03"
+},
+"Charlotte Mew": {
+"q": "Q458169",
+"sl": 18,
+"b": "1869-11-15",
+"d": "1928-03-24"
+},
+"Elinor Wylie": {
+"q": "Q460055",
+"sl": 18,
+"b": "1885-09-07",
+"d": "1928-12-16"
+},
+"Utagawa Kunisada": {
+"q": "Q467427",
+"sl": 25,
+"b": null,
+"d": "1865-01-12"
+},
+"Stephen Leacock": {
+"q": "Q508029",
+"sl": 44,
+"b": "1869-12-30",
+"d": "1944-03-28"
+},
+"Arthur Hugh Clough": {
+"q": "Q709930",
+"sl": 17,
+"b": "1819-01-01",
+"d": null
+},
+"José Guadalupe Posada": {
+"q": "Q732526",
+"sl": 15,
+"b": "1852-02-02",
+"d": null
+},
+"Jean-Baptiste Oudry": {
+"q": "Q737137",
+"sl": 28,
+"b": "1686-03-17",
+"d": "1755-04-30"
+},
+"Moretto da Brescia": {
+"q": "Q954504",
+"sl": 22,
+"b": null,
+"d": "1555-01-01"
+},
+"W. H. Davies": {
+"q": "Q985138",
+"sl": 21,
+"b": "1871-07-03",
+"d": "1940-09-26"
+},
+"Carleton Watkins": {
+"q": "Q2939083",
+"sl": 13,
+"b": "1829-11-11",
+"d": "1916-06-23"
+},
+"Sakai Hōitsu": {
+"q": "Q3469342",
+"sl": 13,
+"b": "1761-08-01",
+"d": "1828-01-04"
+},
+"Adelaide Crapsey": {
+"q": "Q4681702",
+"sl": 17,
+"b": "1878-09-09",
+"d": "1914-10-08"
+},
+"John Earle": {
+"q": "Q16029310",
+"sl": 5,
+"b": "1865-11-15",
+"d": "1932-02-06"
+},
+"Owen Jones": {
+"q": "Q1518861",
+"sl": 24,
+"b": "1984-08-08",
+"d": null
+},
+"Thomas Moran": {
+"q": "Q983441",
+"sl": 26,
+"b": "1837-02-12",
+"d": "1926-08-25"
+},
+"August Macke": {
+"q": "Q33981",
+"sl": 64,
+"b": "1887-01-03",
+"d": "1914-09-26"
+},
+"Alexander Gardner": {
+"q": "Q661176",
+"sl": 18,
+"b": "1821-10-17",
+"d": "1882-12-10"
+},
+"Gordon Parks": {
+"q": "Q365682",
+"sl": 36,
+"b": "1912-11-30",
+"d": "2006-03-07"
+},
+"Alfred Roller": {
+"q": "Q78981",
+"sl": 17,
+"b": "1864-10-02",
+"d": "1935-06-12"
+},
+"Lovis Corinth": {
+"q": "Q157610",
+"sl": 50,
+"b": "1858-07-21",
+"d": "1925-07-17"
+},
+"Pierre Puvis de Chavannes": {
+"q": "Q216873",
+"sl": 40,
+"b": "1824-12-14",
+"d": "1898-10-24"
+},
+"Ferruccio Busoni": {
+"q": "Q219551",
+"sl": 55,
+"b": "1866-04-01",
+"d": "1924-07-27"
+},
+"Paula Modersohn-Becker": {
+"q": "Q234370",
+"sl": 55,
+"b": "1876-02-08",
+"d": "1907-11-30"
+},
+"Anselm Feuerbach": {
+"q": "Q250194",
+"sl": 36,
+"b": "1829-09-12",
+"d": "1880-01-04"
+},
+"Boris Kustodiev": {
+"q": "Q313275",
+"sl": 45,
+"b": "1878-02-23",
+"d": "1927-05-28"
+},
+"Eugène Atget": {
+"q": "Q322030",
+"sl": 29,
+"b": "1857-02-12",
+"d": "1927-08-04"
+},
+"Guercino": {
+"q": "Q334262",
+"sl": 46,
+"b": "1591-02-08",
+"d": "1666-12-22"
+},
+"Suzuki Harunobu": {
+"q": "Q360978",
+"sl": 34,
+"b": null,
+"d": "1770-07-08"
+},
+"Louis Le Breton": {
+"q": "Q361970",
+"sl": 13,
+"b": "1818-01-15",
+"d": "1866-08-30"
+},
+"Walker Evans": {
+"q": "Q363308",
+"sl": 33,
+"b": "1903-11-03",
+"d": "1975-04-10"
+},
+"Giovanni Segantini": {
+"q": "Q379300",
+"sl": 34,
+"b": "1858-01-15",
+"d": "1899-09-28"
+},
+"Torii Kiyonaga": {
+"q": "Q427642",
+"sl": 23,
+"b": null,
+"d": "1815-07-28"
+},
+"Edward S. Curtis": {
+"q": "Q433128",
+"sl": 27,
+"b": "1868-02-16",
+"d": "1952-10-19"
+},
+"Hendrick ter Brugghen": {
+"q": "Q437233",
+"sl": 30,
+"b": null,
+"d": "1629-11-01"
+},
+"Alvin Langdon Coburn": {
+"q": "Q449156",
+"sl": 19,
+"b": "1882-06-11",
+"d": "1966-11-23"
+},
+"Richard Dadd": {
+"q": "Q449519",
+"sl": 19,
+"b": "1817-08-01",
+"d": "1886-01-08"
+},
+"Alessandro Magnasco": {
+"q": "Q516941",
+"sl": 24,
+"b": "1667-02-04",
+"d": "1749-03-12"
+},
+"Eugène Grasset": {
+"q": "Q524154",
+"sl": 26,
+"b": null,
+"d": "1917-10-23"
+},
+"Jozef Israëls": {
+"q": "Q528460",
+"sl": 33,
+"b": "1824-01-27",
+"d": "1911-08-12"
+},
+"Jules Chéret": {
+"q": "Q610202",
+"sl": 30,
+"b": "1836-05-31",
+"d": "1932-09-23"
+},
+"Walter Crane": {
+"q": "Q660917",
+"sl": 28,
+"b": "1845-08-15",
+"d": "1915-03-14"
+},
+"Simeon Solomon": {
+"q": "Q732617",
+"sl": 19,
+"b": "1840-10-09",
+"d": "1905-08-14"
+},
+"Félix Resurrección Hidalgo": {
+"q": "Q2391230",
+"sl": 12,
+"b": "1855-02-21",
+"d": "1913-03-13"
+},
+"Keisai Eisen": {
+"q": "Q3046492",
+"sl": 20,
+"b": null,
+"d": "1848-08-20"
+},
+"Kobayashi Kiyochika": {
+"q": "Q3121142",
+"sl": 15,
+"b": "1847-09-10",
+"d": "1915-11-28"
+},
+"Kamisaka Sekka": {
+"q": "Q6358490",
+"sl": 13,
+"b": "1866-02-26",
+"d": "1942-01-04"
+},
+"William Stanley Braithwaite": {
+"q": "Q8018731",
+"sl": 9,
+"b": "1878-12-06",
+"d": "1962-06-08"
+},
+"Pierre Bonnard": {
+"q": "Q26408",
+"sl": 54,
+"b": "1867-10-03",
+"d": "1947-01-23"
+},
+"Étienne Léopold Trouvelot": {
+"q": "Q32426",
+"sl": 14,
+"b": "1827-12-26",
+"d": "1895-04-22"
+},
+"William Nicholson": {
+"q": "Q695200",
+"sl": 23,
+"b": "1753-12-13",
+"d": "1815-05-21"
+},
+"Samuel Palmer": {
+"q": "Q982251",
+"sl": 27,
+"b": "1805-01-26",
+"d": "1881-05-24"
+},
+"Edward Hicks": {
+"q": "Q2723190",
+"sl": 23,
+"b": "1780-04-04",
+"d": "1849-08-23"
+},
+"Otto Mueller": {
+"q": "Q317041",
+"sl": 32,
+"b": "1874-10-16",
+"d": "1930-09-24"
+},
+"Mark Catesby": {
+"q": "Q334914",
+"sl": 25,
+"b": "1683-03-24",
+"d": "1749-12-23"
+},
+"Carl Larsson": {
+"q": "Q187310",
+"sl": 57,
+"b": "1853-05-28",
+"d": "1919-01-02"
+},
+"Paulus Potter": {
+"q": "Q355406",
+"sl": 41,
+"b": "1625-11-20",
+"d": "1654-01-17"
+},
+"Anthony van Dyck": {
+"q": "Q150679",
+"sl": 85,
+"b": "1599-03-22",
+"d": "1641-12-09"
+},
+"Franz Xaver Winterhalter": {
+"q": "Q168659",
+"sl": 41,
+"b": "1805-04-20",
+"d": "1873-07-08"
+},
+"Hakuin Ekaku": {
+"q": "Q177059",
+"sl": 27,
+"b": "1686-01-19",
+"d": null
+},
+"Helene Schjerfbeck": {
+"q": "Q236985",
+"sl": 41,
+"b": "1862-07-10",
+"d": "1946-01-23"
+},
+"Gertrude Käsebier": {
+"q": "Q271918",
+"sl": 27,
+"b": null,
+"d": "1934-10-12"
+},
+"Melchior d'Hondecoeter": {
+"q": "Q304411",
+"sl": 24,
+"b": null,
+"d": "1695-04-03"
+},
+"Louis Comfort Tiffany": {
+"q": "Q312950",
+"sl": 37,
+"b": "1848-02-18",
+"d": "1933-01-17"
+},
+"Gerard van Honthorst": {
+"q": "Q314548",
+"sl": 43,
+"b": "1592-11-04",
+"d": "1656-04-27"
+},
+"Francesco Guardi": {
+"q": "Q318769",
+"sl": 42,
+"b": null,
+"d": "1793-01-01"
+},
+"Paul Sérusier": {
+"q": "Q326606",
+"sl": 38,
+"b": "1864-11-09",
+"d": "1927-10-07"
+},
+"Gerard ter Borch": {
+"q": "Q346808",
+"sl": 39,
+"b": null,
+"d": "1681-12-08"
+},
+"Mariano Fortuny Marsal": {
+"q": "Q380052",
+"sl": 29,
+"b": "1838-07-11",
+"d": "1874-11-21"
+},
+"James Tissot": {
+"q": "Q381248",
+"sl": 47,
+"b": "1836-10-15",
+"d": "1902-08-08"
+},
+"Willem van de Velde the Younger": {
+"q": "Q432266",
+"sl": 30,
+"b": "1633-12-18",
+"d": "1707-04-06"
+},
+"Marion Post Wolcott": {
+"q": "Q436687",
+"sl": 13,
+"b": "1910-06-07",
+"d": null
+},
+"Dmitry Moor": {
+"q": "Q504262",
+"sl": 14,
+"b": "1883-11-03",
+"d": "1946-10-24"
+},
+"Hubert Robert": {
+"q": "Q548205",
+"sl": 31,
+"b": "1733-05-22",
+"d": "1808-04-15"
+},
+"J. C. Leyendecker": {
+"q": "Q565457",
+"sl": 23,
+"b": "1874-03-23",
+"d": "1951-07-25"
+},
+"Tivadar Csontváry Kosztka": {
+"q": "Q613125",
+"sl": 31,
+"b": "1853-07-05",
+"d": "1919-06-20"
+},
+"Jack Delano": {
+"q": "Q639121",
+"sl": 15,
+"b": "1914-08-01",
+"d": "1997-08-12"
+},
+"Théo van Rysselberghe": {
+"q": "Q671883",
+"sl": 31,
+"b": "1862-11-23",
+"d": "1926-12-13"
+},
+"Arthur Wesley Dow": {
+"q": "Q711974",
+"sl": 20,
+"b": "1857-04-06",
+"d": "1922-12-13"
+},
+"Pál Szinyei Merse": {
+"q": "Q742322",
+"sl": 20,
+"b": null,
+"d": "1920-02-02"
+},
+"Aleksander Gierymski": {
+"q": "Q958927",
+"sl": 26,
+"b": "1850-01-30",
+"d": null
+},
+"John Frederick Kensett": {
+"q": "Q982284",
+"sl": 26,
+"b": "1816-03-22",
+"d": "1872-12-14"
+},
+"Christopher Dresser": {
+"q": "Q1086650",
+"sl": 17,
+"b": "1834-07-04",
+"d": "1904-11-24"
+},
+"Jehan Georges Vibert": {
+"q": "Q1280412",
+"sl": 14,
+"b": "1840-09-30",
+"d": "1902-07-26"
+},
+"Toyohara Kunichika": {
+"q": "Q2738241",
+"sl": 13,
+"b": "1835-06-30",
+"d": null
+},
+"Soga Shōhaku": {
+"q": "Q3076703",
+"sl": 8,
+"b": null,
+"d": "1781-01-30"
+},
+"Virginia Frances Sterrett": {
+"q": "Q7934270",
+"sl": 8,
+"b": null,
+"d": "1931-06-08"
+},
+"Julius Klinger": {
+"q": "Q105521702",
+"sl": 0,
+"b": "1873-01-15",
+"d": null
+},
+"Luca Signorelli": {
+"q": "Q7031",
+"sl": 50,
+"b": null,
+"d": "1523-11-02"
+},
+"William Sidney Mount": {
+"q": "Q45431",
+"sl": 15,
+"b": "1807-11-26",
+"d": "1868-11-19"
+},
+"Victor Sjöström": {
+"q": "Q55170",
+"sl": 43,
+"b": "1879-09-20",
+"d": "1960-01-03"
+},
+"F. W. Murnau": {
+"q": "Q55412",
+"sl": 53,
+"b": "1888-12-28",
+"d": "1931-03-11"
+},
+"Russell Lee": {
+"q": "Q514628",
+"sl": 10,
+"b": "1903-07-21",
+"d": "1986-08-28"
+},
+"Luca Giordano": {
+"q": "Q332494",
+"sl": 39,
+"b": "1634-10-18",
+"d": "1705-01-03"
+},
+"Simone Martini": {
+"q": "Q221043",
+"sl": 52,
+"b": null,
+"d": "1344-08-09"
+},
+"Maurice Denis": {
+"q": "Q440369",
+"sl": 50,
+"b": "1870-11-25",
+"d": "1943-11-03"
+},
+"Théodore Rousseau": {
+"q": "Q310025",
+"sl": 48,
+"b": "1812-04-15",
+"d": "1867-12-22"
+},
+"Richard Bergh": {
+"q": "Q1356488",
+"sl": 23,
+"b": "1858-12-28",
+"d": null
+},
+"Robert Wiene": {
+"q": "Q76552",
+"sl": 38,
+"b": "1873-04-27",
+"d": "1938-07-17"
+},
+"Anton Raphael Mengs": {
+"q": "Q76718",
+"sl": 50,
+"b": "1728-03-12",
+"d": "1779-06-29"
+},
+"Paul Signac": {
+"q": "Q151573",
+"sl": 64,
+"b": "1863-11-11",
+"d": "1935-08-15"
+},
+"Chaïm Soutine": {
+"q": "Q160141",
+"sl": 47,
+"b": "1893-01-13",
+"d": "1943-08-09"
+},
+"Horace Vernet": {
+"q": "Q161145",
+"sl": 40,
+"b": "1789-06-30",
+"d": "1863-01-17"
+},
+"Max Pechstein": {
+"q": "Q162105",
+"sl": 37,
+"b": "1881-12-31",
+"d": "1955-06-29"
+},
+"Carl Spitzweg": {
+"q": "Q164979",
+"sl": 51,
+"b": "1808-02-05",
+"d": "1885-09-23"
+},
+"Viktor Vasnetsov": {
+"q": "Q204138",
+"sl": 64,
+"b": "1848-05-15",
+"d": "1926-06-23"
+},
+"Frédéric Bazille": {
+"q": "Q207298",
+"sl": 58,
+"b": "1841-12-06",
+"d": "1870-11-28"
+},
+"Jan Brueghel the Elder": {
+"q": "Q209050",
+"sl": 46,
+"b": null,
+"d": "1625-01-13"
+},
+"Isaac Levitan": {
+"q": "Q211356",
+"sl": 54,
+"b": "1860-08-30",
+"d": "1900-08-04"
+},
+"Hendrick Avercamp": {
+"q": "Q212593",
+"sl": 44,
+"b": "1585-01-27",
+"d": "1634-05-15"
+},
+"Valentin Serov": {
+"q": "Q217128",
+"sl": 54,
+"b": "1865-01-19",
+"d": "1911-12-05"
+},
+"Jacob Jordaens": {
+"q": "Q270658",
+"sl": 44,
+"b": "1593-05-19",
+"d": "1678-10-18"
+},
+"Charles Le Brun": {
+"q": "Q271676",
+"sl": 53,
+"b": "1619-02-24",
+"d": "1690-02-12"
+},
+"Dieric Bouts": {
+"q": "Q313561",
+"sl": 40,
+"b": null,
+"d": "1475-05-15"
+},
+"Ludwig Hohlwein": {
+"q": "Q314525",
+"sl": 12,
+"b": "1874-07-27",
+"d": "1949-09-14"
+},
+"Philippe de Champaigne": {
+"q": "Q314814",
+"sl": 43,
+"b": "1602-05-26",
+"d": "1674-08-12"
+},
+"Gerrit Dou": {
+"q": "Q335927",
+"sl": 38,
+"b": "1613-04-07",
+"d": "1675-02-09"
+},
+"Meindert Hobbema": {
+"q": "Q336908",
+"sl": 36,
+"b": "1638-10-31",
+"d": "1709-12-07"
+},
+"George Luks": {
+"q": "Q337733",
+"sl": 16,
+"b": "1867-08-13",
+"d": "1933-10-29"
+},
+"Jacopo Bassano": {
+"q": "Q346502",
+"sl": 40,
+"b": null,
+"d": "1592-02-13"
+},
+"Bartholomeus van der Helst": {
+"q": "Q380704",
+"sl": 30,
+"b": null,
+"d": "1670-12-16"
+},
+"Ary Scheffer": {
+"q": "Q436726",
+"sl": 30,
+"b": "1795-02-20",
+"d": "1858-06-15"
+},
+"Jan Davidsz. de Heem": {
+"q": "Q454656",
+"sl": 27,
+"b": "1606-04-17",
+"d": "1684-04-26"
+},
+"Alexandre-Gabriel Decamps": {
+"q": "Q458288",
+"sl": 24,
+"b": "1803-03-03",
+"d": "1860-08-22"
+},
+"Nicolaes Maes": {
+"q": "Q505150",
+"sl": 30,
+"b": null,
+"d": "1693-11-24"
+},
+"Carlo Bugatti": {
+"q": "Q549250",
+"sl": 16,
+"b": null,
+"d": "1940-03-31"
+},
+"Pierre-Joseph Redouté": {
+"q": "Q551638",
+"sl": 31,
+"b": "1759-07-10",
+"d": "1840-06-19"
+},
+"Anton Mauve": {
+"q": "Q591907",
+"sl": 36,
+"b": "1838-09-18",
+"d": "1888-02-05"
+},
+"Utagawa Hiroshige II": {
+"q": "Q653454",
+"sl": 13,
+"b": null,
+"d": "1869-10-21"
+},
+"Wojciech Kossak": {
+"q": "Q727637",
+"sl": 22,
+"b": "1856-12-31",
+"d": "1942-07-29"
+},
+"Bruno Liljefors": {
+"q": "Q730008",
+"sl": 24,
+"b": "1860-05-14",
+"d": "1939-12-18"
+},
+"Childe Hassam": {
+"q": "Q737635",
+"sl": 28,
+"b": "1859-10-17",
+"d": "1935-08-27"
+},
+"Valentin de Boulogne": {
+"q": "Q1337275",
+"sl": 22,
+"b": "1591-01-03",
+"d": "1632-08-19"
+},
+"Ralph Albert Blakelock": {
+"q": "Q1353482",
+"sl": 14,
+"b": "1847-10-15",
+"d": "1919-08-09"
+},
+"Ferdinand von Wright": {
+"q": "Q1399223",
+"sl": 12,
+"b": "1822-03-19",
+"d": "1906-07-31"
+},
+"Jasper Francis Cropsey": {
+"q": "Q1451318",
+"sl": 20,
+"b": "1823-02-18",
+"d": "1900-06-22"
+},
+"John Quidor": {
+"q": "Q3182324",
+"sl": 10,
+"b": "1801-01-26",
+"d": "1881-12-14"
+},
+"Helen Hyde": {
+"q": "Q3609561",
+"sl": 7,
+"b": null,
+"d": "1919-05-13"
+},
+"Samuel Colman": {
+"q": "Q1751436",
+"sl": 21,
+"b": "1832-03-04",
+"d": "1920-03-26"
+},
+"Richard Wilson": {
+"q": "Q516671",
+"sl": 29,
+"b": "1936-07-09",
+"d": null
+},
+"Henri Rivière": {
+"q": "Q2731112",
+"sl": 15,
+"b": "1864-05-11",
+"d": "1951-08-24"
+},
+"Jean Fouquet": {
+"q": "Q311398",
+"sl": 49,
+"b": null,
+"d": "1478-01-10"
+},
+"Hans Thoma": {
+"q": "Q678094",
+"sl": 29,
+"b": "1839-10-02",
+"d": null
+},
+"George Romney": {
+"q": "Q371280",
+"sl": 32,
+"b": "1735-01-06",
+"d": "1802-11-15"
+},
+"Max Liebermann": {
+"q": "Q158062",
+"sl": 53,
+"b": "1847-07-20",
+"d": "1935-02-08"
+},
+"Jens Juel": {
+"q": "Q581361",
+"sl": 30,
+"b": "1745-05-12",
+"d": "1802-12-27"
+},
+"Frans Snyders": {
+"q": "Q29231",
+"sl": 31,
+"b": "1579-11-11",
+"d": "1657-08-19"
+},
+"Yosa Buson": {
+"q": "Q31523",
+"sl": 48,
+"b": null,
+"d": "1784-01-17"
+},
+"Giovanni Benedetto Castiglione": {
+"q": "Q40823",
+"sl": 22,
+"b": null,
+"d": "1664-05-05"
+},
+"Richard Gerstl": {
+"q": "Q129113",
+"sl": 23,
+"b": "1883-09-14",
+"d": "1908-11-04"
+},
+"Bernardo Bellotto": {
+"q": "Q164688",
+"sl": 46,
+"b": "1721-01-30",
+"d": "1780-11-17"
+},
+"Ferdinand Georg Waldmüller": {
+"q": "Q186816",
+"sl": 30,
+"b": "1793-01-15",
+"d": "1865-08-23"
+},
+"Maurice Prendergast": {
+"q": "Q248707",
+"sl": 17,
+"b": "1858-10-10",
+"d": "1924-02-01"
+},
+"Charles-François Daubigny": {
+"q": "Q252357",
+"sl": 49,
+"b": "1817-02-15",
+"d": "1878-02-19"
+},
+"Christian Krohg": {
+"q": "Q334200",
+"sl": 37,
+"b": "1852-08-13",
+"d": "1925-10-16"
+},
+"Stanisław Wyspiański": {
+"q": "Q312627",
+"sl": 48,
+"b": "1869-01-15",
+"d": "1907-11-28"
+},
+"Jan van Goyen": {
+"q": "Q315996",
+"sl": 42,
+"b": "1596-01-13",
+"d": "1656-04-27"
+},
+"Abraham Bloemaert": {
+"q": "Q329811",
+"sl": 31,
+"b": "1567-01-03",
+"d": "1651-01-13"
+},
+"Jan Gossaert": {
+"q": "Q346952",
+"sl": 34,
+"b": null,
+"d": "1532-09-12"
+},
+"Rembrandt Peale": {
+"q": "Q375926",
+"sl": 21,
+"b": "1778-02-22",
+"d": "1860-10-04"
+},
+"Richard Parkes Bonington": {
+"q": "Q380395",
+"sl": 34,
+"b": "1802-10-25",
+"d": "1828-09-23"
+},
+"Ludovico Carracci": {
+"q": "Q380553",
+"sl": 43,
+"b": "1555-05-01",
+"d": "1619-11-13"
+},
+"Konrad Mägi": {
+"q": "Q389816",
+"sl": 27,
+"b": "1878-11-01",
+"d": "1925-08-15"
+},
+"Asher Brown Durand": {
+"q": "Q391608",
+"sl": 29,
+"b": "1796-08-21",
+"d": "1886-09-17"
+},
+"Giovanni Domenico Tiepolo": {
+"q": "Q435316",
+"sl": 25,
+"b": "1727-08-30",
+"d": "1804-03-03"
+},
+"Pietro Longhi": {
+"q": "Q447058",
+"sl": 32,
+"b": "1701-11-15",
+"d": "1785-05-08"
+},
+"Jacek Malczewski": {
+"q": "Q448189",
+"sl": 33,
+"b": "1854-07-14",
+"d": "1929-10-08"
+},
+"Wenceslaus Hollar": {
+"q": "Q448555",
+"sl": 32,
+"b": "1607-07-13",
+"d": "1677-03-25"
+},
+"Antoine-Louis Barye": {
+"q": "Q451489",
+"sl": 29,
+"b": "1796-09-24",
+"d": "1875-06-25"
+},
+"Oskar Schlemmer": {
+"q": "Q458816",
+"sl": 40,
+"b": "1888-09-04",
+"d": "1943-04-13"
+},
+"Michael Ancher": {
+"q": "Q468252",
+"sl": 35,
+"b": "1849-06-09",
+"d": "1927-09-19"
+},
+"Pierre-Paul Prud'hon": {
+"q": "Q469056",
+"sl": 29,
+"b": "1758-04-04",
+"d": "1823-02-16"
+},
+"Pompeo Batoni": {
+"q": "Q505613",
+"sl": 34,
+"b": null,
+"d": "1787-02-04"
+},
+"Sebastiano Ricci": {
+"q": "Q506483",
+"sl": 25,
+"b": "1659-08-01",
+"d": "1734-05-15"
+},
+"Hans Makart": {
+"q": "Q511444",
+"sl": 29,
+"b": "1840-05-28",
+"d": "1884-10-03"
+},
+"Maximilien Luce": {
+"q": "Q545293",
+"sl": 29,
+"b": "1858-03-13",
+"d": "1941-02-04"
+},
+"Henri-Edmond Cross": {
+"q": "Q555224",
+"sl": 33,
+"b": "1856-05-20",
+"d": "1910-05-16"
+},
+"Eugène Jansson": {
+"q": "Q647473",
+"sl": 23,
+"b": "1862-03-18",
+"d": "1915-06-15"
+},
+"Wilhelm Leibl": {
+"q": "Q704661",
+"sl": 29,
+"b": "1844-10-23",
+"d": "1900-12-05"
+},
+"Louis-Léopold Boilly": {
+"q": "Q715909",
+"sl": 28,
+"b": "1761-07-05",
+"d": "1845-01-04"
+},
+"Roger de La Fresnaye": {
+"q": "Q718882",
+"sl": 19,
+"b": "1885-07-11",
+"d": "1925-11-27"
+},
+"Ramon Casas": {
+"q": "Q725681",
+"sl": 28,
+"b": null,
+"d": "1932-02-29"
+},
+"Francesco Solimena": {
+"q": "Q736065",
+"sl": 30,
+"b": "1657-10-04",
+"d": "1747-04-03"
+},
+"Hishikawa Moronobu": {
+"q": "Q746217",
+"sl": 30,
+"b": null,
+"d": "1694-07-25"
+},
+"Carl Fredrik Hill": {
+"q": "Q858483",
+"sl": 18,
+"b": "1849-03-31",
+"d": "1911-02-22"
+},
+"Joseph Stella": {
+"q": "Q1347418",
+"sl": 19,
+"b": "1877-06-13",
+"d": "1946-11-05"
+},
+"Karl Nordström": {
+"q": "Q1380734",
+"sl": 14,
+"b": "1855-07-11",
+"d": "1923-08-16"
+},
+"Eero Järnefelt": {
+"q": "Q1390614",
+"sl": 25,
+"b": "1863-11-08",
+"d": "1937-11-15"
+},
+"Tom Roberts": {
+"q": "Q1291901",
+"sl": 23,
+"b": "1856-03-09",
+"d": "1931-09-14"
+},
+"Viggo Johansen": {
+"q": "Q2259866",
+"sl": 19,
+"b": "1851-01-03",
+"d": "1935-12-18"
+},
+"Thomas Doughty": {
+"q": "Q284954",
+"sl": 21,
+"b": "1793-07-19",
+"d": "1856-07-22"
+},
+"Francesco Francia": {
+"q": "Q260057",
+"sl": 26,
+"b": null,
+"d": "1517-01-15"
+},
+"Pieter Lastman": {
+"q": "Q352864",
+"sl": 31,
+"b": null,
+"d": "1633-04-04"
+},
+"Philipp Veit": {
+"q": "Q548914",
+"sl": 23,
+"b": null,
+"d": "1877-12-18"
+},
+"Janis Rozentāls": {
+"q": "Q975168",
+"sl": 22,
+"b": "1866-03-18",
+"d": "1916-12-26"
+},
+"Kamal-ol-molk": {
+"q": "Q1659496",
+"sl": 24,
+"b": "1847-09-29",
+"d": "1940-08-18"
+},
+"Edwin Lord Weeks": {
+"q": "Q3735411",
+"sl": 18,
+"b": null,
+"d": "1903-11-17"
+},
+"Marcus Larson": {
+"q": "Q5936739",
+"sl": 11,
+"b": "1825-01-05",
+"d": "1864-01-26"
+},
+"Thomas Sully": {
+"q": "Q786545",
+"sl": 18,
+"b": "1783-06-08",
+"d": "1872-11-05"
+},
+"Utagawa Toyokuni": {
+"q": "Q17194158",
+"sl": 1,
+"b": "1903-02-03",
+"d": "2000-11-11"
+},
+"Gwen John": {
+"q": "Q274339",
+"sl": 35,
+"b": "1876-06-22",
+"d": "1939-09-18"
+},
+"Bernardo Strozzi": {
+"q": "Q437724",
+"sl": 26,
+"b": null,
+"d": "1644-08-02"
+},
+"Jean Béraud": {
+"q": "Q461907",
+"sl": 30,
+"b": "1849-01-12",
+"d": null
+},
+"Jan van der Heyden": {
+"q": "Q370567",
+"sl": 26,
+"b": "1637-03-05",
+"d": "1712-03-28"
+},
+"George W. Lambert": {
+"q": "Q105330488",
+"sl": 0,
+"b": "1912-08-21",
+"d": "1971-05-16"
+},
+"Sanford Robinson Gifford": {
+"q": "Q615161",
+"sl": 21,
+"b": "1823-07-10",
+"d": "1880-08-29"
+},
+"Vilmos Aba-Novák": {
+"q": "Q18165",
+"sl": 25,
+"b": "1894-03-15",
+"d": "1941-09-29"
+},
+"Christian Rohlfs": {
+"q": "Q62992",
+"sl": 23,
+"b": "1849-12-22",
+"d": "1938-01-08"
+},
+"Nicolas Lancret": {
+"q": "Q188172",
+"sl": 24,
+"b": "1689-01-22",
+"d": "1745-09-14"
+},
+"Joseph Anton Koch": {
+"q": "Q263569",
+"sl": 23,
+"b": "1768-07-27",
+"d": "1839-01-12"
+},
+"Giovanni Battista Piazzetta": {
+"q": "Q282670",
+"sl": 25,
+"b": null,
+"d": "1754-04-29"
+},
+"Emily Carr": {
+"q": "Q289624",
+"sl": 37,
+"b": "1871-12-13",
+"d": "1945-03-02"
+},
+"Abbott Handerson Thayer": {
+"q": "Q306759",
+"sl": 20,
+"b": "1849-08-12",
+"d": "1921-05-29"
+},
+"Adriaen van Ostade": {
+"q": "Q352438",
+"sl": 33,
+"b": "1610-12-10",
+"d": "1685-05-02"
+},
+"Ferdinand Bol": {
+"q": "Q374039",
+"sl": 35,
+"b": null,
+"d": "1680-07-24"
+},
+"Aert van der Neer": {
+"q": "Q381801",
+"sl": 22,
+"b": null,
+"d": "1677-11-09"
+},
+"Elihu Vedder": {
+"q": "Q389726",
+"sl": 15,
+"b": null,
+"d": "1923-01-29"
+},
+"Domenico Beccafumi": {
+"q": "Q455712",
+"sl": 34,
+"b": null,
+"d": "1551-05-25"
+},
+"Henry Scott Tuke": {
+"q": "Q463962",
+"sl": 21,
+"b": "1858-06-12",
+"d": "1929-03-13"
+},
+"Giovanni Battista Moroni": {
+"q": "Q504949",
+"sl": 34,
+"b": null,
+"d": "1578-02-05"
+},
+"James Gillray": {
+"q": "Q520806",
+"sl": 33,
+"b": "1757-08-13",
+"d": "1815-06-01"
+},
+"William Morris Hunt": {
+"q": "Q527599",
+"sl": 16,
+"b": "1824-03-31",
+"d": "1879-09-08"
+},
+"Giuseppe Maria Crespi": {
+"q": "Q528620",
+"sl": 32,
+"b": "1665-03-16",
+"d": "1747-03-25"
+},
+"Félix Bracquemond": {
+"q": "Q633574",
+"sl": 21,
+"b": "1833-05-22",
+"d": "1914-10-29"
+},
+"Bernhard Strigel": {
+"q": "Q637420",
+"sl": 13,
+"b": null,
+"d": "1528-05-14"
+},
+"Max Slevogt": {
+"q": "Q703356",
+"sl": 22,
+"b": "1868-11-08",
+"d": "1932-09-20"
+},
+"Arthur Streeton": {
+"q": "Q709280",
+"sl": 22,
+"b": "1867-04-08",
+"d": null
+},
+"Leon Chwistek": {
+"q": "Q711431",
+"sl": 17,
+"b": "1884-06-13",
+"d": "1944-08-20"
+},
+"Artur Grottger": {
+"q": "Q714401",
+"sl": 20,
+"b": null,
+"d": "1867-12-13"
+},
+"Corrado Giaquinto": {
+"q": "Q740934",
+"sl": 15,
+"b": "1703-02-08",
+"d": "1766-04-18"
+},
+"Simon Bening": {
+"q": "Q928015",
+"sl": 17,
+"b": null,
+"d": "1561-11-16"
+},
+"Leon Wyczółkowski": {
+"q": "Q943537",
+"sl": 27,
+"b": "1852-04-11",
+"d": "1936-12-27"
+},
+"Magnus Enckell": {
+"q": "Q967073",
+"sl": 19,
+"b": "1870-11-09",
+"d": "1925-11-27"
+},
+"Tadeusz Makowski": {
+"q": "Q1394353",
+"sl": 16,
+"b": "1882-01-29",
+"d": "1932-11-01"
+},
+"Laurent de La Hyre": {
+"q": "Q59894",
+"sl": 20,
+"b": "1606-02-27",
+"d": "1656-12-28"
+},
+"Alexander Kanoldt": {
+"q": "Q62544",
+"sl": 17,
+"b": "1881-09-29",
+"d": "1939-01-24"
+},
+"Tom Thomson": {
+"q": "Q2035136",
+"sl": 22,
+"b": "1877-08-05",
+"d": "1917-07-08"
+},
+"Rodolfo Amoedo": {
+"q": "Q153845",
+"sl": 18,
+"b": "1857-12-12",
+"d": "1941-05-31"
+},
+"Fritz von Uhde": {
+"q": "Q210201",
+"sl": 24,
+"b": "1848-05-22",
+"d": "1911-02-25"
+},
+"Zygmunt Waliszewski": {
+"q": "Q245397",
+"sl": 11,
+"b": "1897-12-01",
+"d": "1936-10-05"
+},
+"Carolus-Duran": {
+"q": "Q274901",
+"sl": 30,
+"b": "1837-07-04",
+"d": "1917-02-17"
+},
+"Jean-Marc Nattier": {
+"q": "Q277738",
+"sl": 34,
+"b": "1685-03-17",
+"d": "1766-11-07"
+},
+"Adam Elsheimer": {
+"q": "Q310285",
+"sl": 31,
+"b": "1578-03-28",
+"d": "1610-12-11"
+},
+"George Cruikshank": {
+"q": "Q360466",
+"sl": 33,
+"b": "1792-08-27",
+"d": "1873-02-01"
+},
+"Ștefan Luchian": {
+"q": "Q397123",
+"sl": 21,
+"b": "1868-01-06",
+"d": "1916-06-28"
+},
+"Maruyama Ōkyo": {
+"q": "Q405444",
+"sl": 17,
+"b": "1733-06-12",
+"d": "1795-08-31"
+},
+"Friedrich von Amerling": {
+"q": "Q452397",
+"sl": 29,
+"b": "1803-04-14",
+"d": "1887-01-15"
+},
+"John Tenniel": {
+"q": "Q457881",
+"sl": 46,
+"b": "1820-02-28",
+"d": "1914-01-25"
+},
+"Fitz Henry Lane": {
+"q": "Q462404",
+"sl": 13,
+"b": "1804-12-19",
+"d": "1865-08-13"
+},
+"Balthasar van der Ast": {
+"q": "Q472522",
+"sl": 28,
+"b": null,
+"d": "1657-03-07"
+},
+"Jan van Kessel the Elder": {
+"q": "Q515553",
+"sl": 21,
+"b": "1626-04-05",
+"d": "1679-04-17"
+},
+"Carl Rottmann": {
+"q": "Q647805",
+"sl": 14,
+"b": "1797-07-11",
+"d": "1850-07-07"
+},
+"Francis Danby": {
+"q": "Q709816",
+"sl": 13,
+"b": "1793-11-16",
+"d": "1861-02-10"
+},
+"William Orpen": {
+"q": "Q922483",
+"sl": 29,
+"b": "1878-11-27",
+"d": "1931-09-29"
+},
+"Kenyon Cox": {
+"q": "Q933739",
+"sl": 23,
+"b": "1856-10-27",
+"d": "1919-03-17"
+},
+"Frans van Mieris the Elder": {
+"q": "Q959236",
+"sl": 21,
+"b": "1635-04-16",
+"d": "1681-03-12"
+},
+"Józef Pankiewicz": {
+"q": "Q1038450",
+"sl": 20,
+"b": "1866-11-29",
+"d": "1940-07-04"
+},
+"Eastman Johnson": {
+"q": "Q1278282",
+"sl": 21,
+"b": "1824-07-29",
+"d": "1906-04-05"
+},
+"John Henry Twachtman": {
+"q": "Q1342683",
+"sl": 19,
+"b": "1853-08-04",
+"d": "1902-08-08"
+},
+"Jan Weenix": {
+"q": "Q1346044",
+"sl": 18,
+"b": null,
+"d": "1719-09-19"
+},
+"Jan Victors": {
+"q": "Q1357477",
+"sl": 12,
+"b": "1619-06-13",
+"d": null
+},
+"Joseph Noel Paton": {
+"q": "Q1364698",
+"sl": 17,
+"b": "1821-12-13",
+"d": "1901-12-26"
+},
+"Worthington Whittredge": {
+"q": "Q1370512",
+"sl": 16,
+"b": "1820-05-22",
+"d": "1910-02-25"
+},
+"Raphaelle Peale": {
+"q": "Q1374536",
+"sl": 15,
+"b": "1774-02-17",
+"d": "1825-03-05"
+},
+"Sano di Pietro": {
+"q": "Q1379714",
+"sl": 10,
+"b": "1405-12-02",
+"d": null
+},
+"Gari Melchers": {
+"q": "Q1387035",
+"sl": 13,
+"b": "1860-08-11",
+"d": "1932-11-30"
+},
+"Theodor Philipsen": {
+"q": "Q1393242",
+"sl": 20,
+"b": "1840-06-10",
+"d": "1920-03-03"
+},
+"Georges Lemmen": {
+"q": "Q1963612",
+"sl": 15,
+"b": "1865-11-25",
+"d": "1916-07-05"
+},
+"William Trost Richards": {
+"q": "Q1985982",
+"sl": 14,
+"b": "1833-06-03",
+"d": "1905-11-08"
+},
+"Ivan Grohar": {
+"q": "Q2339347",
+"sl": 24,
+"b": "1867-06-15",
+"d": "1911-04-19"
+},
+"Kristian Zahrtmann": {
+"q": "Q2361850",
+"sl": 18,
+"b": "1843-03-31",
+"d": "1917-06-22"
+},
+"William Stanley Haseltine": {
+"q": "Q2762575",
+"sl": 16,
+"b": "1835-06-11",
+"d": "1900-02-03"
+},
+"Mikuláš Galanda": {
+"q": "Q3489752",
+"sl": 18,
+"b": "1895-05-04",
+"d": "1938-06-05"
+},
+"Julius Paulsen": {
+"q": "Q6160022",
+"sl": 12,
+"b": "1860-10-22",
+"d": "1940-02-17"
+},
+"John Thomson": {
+"q": "Q736862",
+"sl": 14,
+"b": "1837-06-14",
+"d": "1921-09-29"
+},
+"Peter Hansen": {
+"q": "Q580032",
+"sl": 15,
+"b": "1921-12-05",
+"d": "2017-04-09"
+},
+"William Bradford": {
+"q": "Q1210370",
+"sl": 26,
+"b": "1590-03-19",
+"d": null
+},
+"Harald Giersing": {
+"q": "Q4994489",
+"sl": 9,
+"b": "1881-04-24",
+"d": "1927-01-15"
+},
+"Robert John Thornton": {
+"q": "Q5928444",
+"sl": 8,
+"b": null,
+"d": "1837-01-21"
+},
+"Thomas Chambers": {
+"q": "Q18508680",
+"sl": 7,
+"b": "1808-12-11",
+"d": "1869-11-24"
+},
+"Pekka Halonen": {
+"q": "Q1192814",
+"sl": 20,
+"b": "1865-09-23",
+"d": "1933-12-01"
+},
+"Hanabusa Itchō": {
+"q": "Q3109209",
+"sl": 15,
+"b": null,
+"d": "1724-02-07"
+},
+"Ernest Lawson": {
+"q": "Q1185478",
+"sl": 11,
+"b": "1873-03-22",
+"d": "1939-12-18"
+},
+"Albert Gottschalk": {
+"q": "Q120354",
+"sl": 12,
+"b": "1866-07-03",
+"d": "1906-02-13"
+},
+"Cornelis Troost": {
+"q": "Q2627927",
+"sl": 11,
+"b": "1696-10-08",
+"d": "1750-03-07"
+},
+"Fanny Churberg": {
+"q": "Q139836",
+"sl": 18,
+"b": "1845-12-12",
+"d": "1892-05-10"
+},
+"Joos van Cleve": {
+"q": "Q153472",
+"sl": 26,
+"b": null,
+"d": "1540-11-10"
+},
+"Séraphine Louis": {
+"q": "Q235165",
+"sl": 28,
+"b": "1864-09-02",
+"d": "1942-12-11"
+},
+"Konrad Krzyżanowski": {
+"q": "Q301139",
+"sl": 13,
+"b": "1872-02-15",
+"d": "1922-05-25"
+},
+"Niko Pirosmani": {
+"q": "Q310896",
+"sl": 49,
+"b": "1862-05-05",
+"d": "1918-05-05"
+},
+"Theodor Kittelsen": {
+"q": "Q380085",
+"sl": 30,
+"b": "1857-04-27",
+"d": "1914-01-21"
+},
+"Christen Købke": {
+"q": "Q381458",
+"sl": 25,
+"b": "1810-05-26",
+"d": "1848-02-07"
+},
+"Robert Fludd": {
+"q": "Q453697",
+"sl": 33,
+"b": "1574-01-27",
+"d": "1637-09-08"
+},
+"Albertus Seba": {
+"q": "Q523866",
+"sl": 18,
+"b": "1665-05-12",
+"d": "1736-05-02"
+},
+"Howard Pyle": {
+"q": "Q525713",
+"sl": 28,
+"b": "1853-03-05",
+"d": "1911-11-09"
+},
+"Mihály Munkácsy": {
+"q": "Q551652",
+"sl": 30,
+"b": null,
+"d": "1900-05-01"
+},
+"Erastus Salisbury Field": {
+"q": "Q597126",
+"sl": 7,
+"b": "1805-05-19",
+"d": null
+},
+"Frank Duveneck": {
+"q": "Q660767",
+"sl": 14,
+"b": "1848-10-09",
+"d": "1919-01-03"
+},
+"Arturo Michelena": {
+"q": "Q715363",
+"sl": 16,
+"b": "1863-06-16",
+"d": "1898-07-29"
+},
+"Jean-Louis Forain": {
+"q": "Q719614",
+"sl": 25,
+"b": "1852-10-23",
+"d": "1931-07-11"
+},
+"Ion Andreescu": {
+"q": "Q723350",
+"sl": 20,
+"b": "1850-02-27",
+"d": "1882-11-03"
+},
+"Benvenuto di Giovanni": {
+"q": "Q818396",
+"sl": 11,
+"b": "1436-09-13",
+"d": null
+},
+"Utagawa Toyokuni I": {
+"q": "Q950316",
+"sl": 21,
+"b": null,
+"d": "1825-02-24"
+},
+"Frederick McCubbin": {
+"q": "Q965809",
+"sl": 18,
+"b": "1855-02-25",
+"d": "1917-12-20"
+},
+"Charles Meynier": {
+"q": "Q970511",
+"sl": 12,
+"b": "1763-11-23",
+"d": "1832-09-06"
+},
+"N. C. Wyeth": {
+"q": "Q983349",
+"sl": 23,
+"b": "1882-10-22",
+"d": "1945-10-19"
+},
+"Charles Conder": {
+"q": "Q1284465",
+"sl": 18,
+"b": "1868-10-24",
+"d": "1909-02-09"
+},
+"Tani Bunchō": {
+"q": "Q1375891",
+"sl": 12,
+"b": "1763-10-15",
+"d": "1841-01-06"
+},
+"Jan Ciągliński": {
+"q": "Q1671969",
+"sl": 11,
+"b": "1858-02-20",
+"d": "1913-01-06"
+},
+"Charles Verschuuren": {
+"q": "Q1938807",
+"sl": 2,
+"b": "1891-06-16",
+"d": "1955-10-08"
+},
+"Lilly Martin Spencer": {
+"q": "Q2986384",
+"sl": 16,
+"b": "1822-11-26",
+"d": "1902-05-22"
+},
+"Alvan Fisher": {
+"q": "Q3063754",
+"sl": 7,
+"b": "1792-08-09",
+"d": "1863-02-13"
+},
+"Tosa Mitsuoki": {
+"q": "Q3180225",
+"sl": 15,
+"b": "1617-10-23",
+"d": "1691-09-25"
+},
+"Suzuki Kiitsu": {
+"q": "Q3196514",
+"sl": 11,
+"b": null,
+"d": "1858-10-16"
+},
+"Kubo Shunman": {
+"q": "Q3200184",
+"sl": 9,
+"b": null,
+"d": "1820-10-26"
+},
+"Miyagawa Chōshun": {
+"q": "Q3317298",
+"sl": 15,
+"b": null,
+"d": "1753-12-18"
+},
+"Jessie Willcox Smith": {
+"q": "Q139452",
+"sl": 18,
+"b": "1863-09-06",
+"d": "1935-05-03"
+},
+"Ivana Kobilca": {
+"q": "Q236878",
+"sl": 32,
+"b": "1862-12-20",
+"d": "1926-12-04"
+},
+"Bertalan Székely": {
+"q": "Q251217",
+"sl": 19,
+"b": "1835-05-08",
+"d": "1910-08-22"
+},
+"Mikalojus Konstantinas Čiurlionis": {
+"q": "Q297137",
+"sl": 50,
+"b": "1875-09-22",
+"d": "1911-04-10"
+},
+"Vasily Perov": {
+"q": "Q315237",
+"sl": 52,
+"b": "1834-01-02",
+"d": "1882-06-10"
+},
+"Adolf Wölfli": {
+"q": "Q364638",
+"sl": 20,
+"b": "1864-02-29",
+"d": "1930-11-06"
+},
+"Charles Martin": {
+"q": "Q16227033",
+"sl": 16,
+"b": "1986-04-24",
+"d": null
+},
+"Nicolae Grigorescu": {
+"q": "Q454321",
+"sl": 26,
+"b": "1838-05-15",
+"d": "1907-07-21"
+},
+"Josef Čapek": {
+"q": "Q454568",
+"sl": 54,
+"b": "1887-04-23",
+"d": null
+},
+"Vlaho Bukovac": {
+"q": "Q468219",
+"sl": 30,
+"b": "1855-08-04",
+"d": "1922-04-23"
+},
+"Jacques-Laurent Agasse": {
+"q": "Q506256",
+"sl": 25,
+"b": "1767-03-24",
+"d": "1849-12-27"
+},
+"Miguel Cabrera": {
+"q": "Q735354",
+"sl": 21,
+"b": "1983-04-18",
+"d": null
+},
+"George Barbier": {
+"q": "Q3101412",
+"sl": 16,
+"b": "1864-11-19",
+"d": "1945-07-19"
+},
+"Kishi Ganku": {
+"q": "Q555061",
+"sl": 8,
+"b": null,
+"d": "1839-01-19"
+},
+"José Ferraz de Almeida Júnior": {
+"q": "Q569859",
+"sl": 22,
+"b": "1850-05-08",
+"d": null
+},
+"Anton Ažbe": {
+"q": "Q588124",
+"sl": 31,
+"b": "1862-05-30",
+"d": "1905-08-06"
+},
+"John Lavery": {
+"q": "Q609328",
+"sl": 17,
+"b": "1856-03-20",
+"d": "1941-01-10"
+},
+"Cristóbal Rojas": {
+"q": "Q655986",
+"sl": 12,
+"b": "1857-12-15",
+"d": "1890-11-08"
+},
+"Theodor Aman": {
+"q": "Q716808",
+"sl": 25,
+"b": "1831-03-20",
+"d": "1891-08-19"
+},
+"Juan Manuel Blanes": {
+"q": "Q722644",
+"sl": 16,
+"b": "1831-06-01",
+"d": null
+},
+"Jean-Baptiste Pater": {
+"q": "Q731533",
+"sl": 18,
+"b": "1695-12-29",
+"d": "1736-07-25"
+},
+"Wilhelm von Kobell": {
+"q": "Q878197",
+"sl": 10,
+"b": "1766-04-06",
+"d": "1855-07-15"
+},
+"John Peter Russell": {
+"q": "Q1365633",
+"sl": 22,
+"b": "1858-07-16",
+"d": "1930-04-22"
+},
+"Jakub Schikaneder": {
+"q": "Q1376646",
+"sl": 16,
+"b": "1855-02-27",
+"d": "1924-11-15"
+},
+"Theodore Robinson": {
+"q": "Q1384543",
+"sl": 19,
+"b": null,
+"d": "1896-04-02"
+},
+"John Frederick Lewis": {
+"q": "Q1391078",
+"sl": 15,
+"b": "1804-07-14",
+"d": "1876-08-15"
+},
+"Georg Scholz": {
+"q": "Q65029751",
+"sl": 2,
+"b": "1937-06-24",
+"d": null
+},
+"Nagasawa Rosetsu": {
+"q": "Q1632536",
+"sl": 9,
+"b": null,
+"d": "1799-07-10"
+},
+"William Dyce": {
+"q": "Q2095630",
+"sl": 15,
+"b": "1806-09-19",
+"d": "1864-02-14"
+},
+"Henri Privat-Livemont": {
+"q": "Q2602763",
+"sl": 10,
+"b": "1861-10-09",
+"d": "1936-10-04"
+},
+"Edward Penfield": {
+"q": "Q2912571",
+"sl": 9,
+"b": "1866-06-02",
+"d": "1925-02-08"
+},
+"Leopoldo Metlicovitz": {
+"q": "Q3229819",
+"sl": 10,
+"b": "1868-07-17",
+"d": "1944-10-19"
+},
+"Mori Sosen": {
+"q": "Q3324063",
+"sl": 8,
+"b": null,
+"d": "1821-08-18"
+},
+"Peter Michal Bohúň": {
+"q": "Q4180080",
+"sl": 16,
+"b": "1822-09-29",
+"d": "1879-05-20"
+},
+"Peter Krafft": {
+"q": "Q2076406",
+"sl": 1,
+"b": "1938-03-01",
+"d": null
+},
+"Arlington Gregg": {
+"q": "Q113574896",
+"sl": 1,
+"b": "1908-11-08",
+"d": null
+},
+"Aaron Douglas": {
+"q": "Q301940",
+"sl": 23,
+"b": "1971-08-23",
+"d": null
+},
+"Abraham Solomon": {
+"q": "Q4669189",
+"sl": 7,
+"b": "1823-05-07",
+"d": "1862-12-19"
+},
+"Vardges Sureniants": {
+"q": "Q4446492",
+"sl": 15,
+"b": "1860-02-27",
+"d": "1921-04-06"
+},
+"Charles Ethan Porter": {
+"q": "Q5077434",
+"sl": 6,
+"b": null,
+"d": "1923-03-06"
+},
+"Henry Ward Ranger": {
+"q": "Q5729856",
+"sl": 9,
+"b": "1858-01-29",
+"d": "1916-11-07"
+},
+"Cándido López": {
+"q": "Q5795879",
+"sl": 3,
+"b": null,
+"d": "1992-08-16"
+},
+"Jerome Myers": {
+"q": "Q12062250",
+"sl": 9,
+"b": "1867-03-20",
+"d": null
+},
+"John Margolies": {
+"q": "Q32174152",
+"sl": 5,
+"b": "1940-05-16",
+"d": "2016-05-26"
+},
+"Allan Ramsay": {
+"q": "Q560792",
+"sl": 26,
+"b": "1713-10-13",
+"d": null
+},
+"Uroš Predić": {
+"q": "Q225840",
+"sl": 25,
+"b": null,
+"d": "1953-02-12"
+},
+"Arthur Segal": {
+"q": "Q215049",
+"sl": 15,
+"b": "1875-07-13",
+"d": "1944-06-23"
+},
+"Johann Joachim Kändler": {
+"q": "Q73593",
+"sl": 12,
+"b": "1706-06-15",
+"d": "1775-05-18"
+},
+"Kate Greenaway": {
+"q": "Q204936",
+"sl": 30,
+"b": "1846-03-17",
+"d": "1901-11-06"
+},
+"Charles Willson Peale": {
+"q": "Q454945",
+"sl": 30,
+"b": null,
+"d": "1827-02-22"
+},
+"Elsa Beskow": {
+"q": "Q466623",
+"sl": 32,
+"b": "1874-02-11",
+"d": "1953-06-30"
+},
+"Prilidiano Pueyrredón": {
+"q": "Q474810",
+"sl": 15,
+"b": "1823-01-24",
+"d": null
+},
+"József Rippl-Rónai": {
+"q": "Q569369",
+"sl": 21,
+"b": "1861-05-23",
+"d": "1927-11-25"
+},
+"Elizabeth Shippen Green": {
+"q": "Q590936",
+"sl": 12,
+"b": "1871-09-01",
+"d": "1954-05-29"
+},
+"Martin Weitzman": {
+"q": "Q591572",
+"sl": 13,
+"b": "1942-04-01",
+"d": "2019-08-27"
+},
+"Károly Ferenczy": {
+"q": "Q701504",
+"sl": 16,
+"b": "1862-02-08",
+"d": "1917-03-18"
+},
+"Alexander Nasmyth": {
+"q": "Q966180",
+"sl": 16,
+"b": "1758-09-09",
+"d": "1840-04-10"
+},
+"Christoph Jamnitzer": {
+"q": "Q1085228",
+"sl": 4,
+"b": "1563-05-11",
+"d": null
+},
+"Columbano Bordalo Pinheiro": {
+"q": "Q1112288",
+"sl": 23,
+"b": "1857-11-21",
+"d": "1929-11-06"
+},
+"Daniel Maclise": {
+"q": "Q1161631",
+"sl": 18,
+"b": "1806-01-25",
+"d": "1870-04-26"
+},
+"Frances Hodgkins": {
+"q": "Q1264271",
+"sl": 15,
+"b": "1869-04-28",
+"d": "1947-05-13"
+},
+"Pedro Figari": {
+"q": "Q1388990",
+"sl": 17,
+"b": "1861-06-29",
+"d": null
+},
+"John White Alexander": {
+"q": "Q1702146",
+"sl": 19,
+"b": "1856-10-07",
+"d": "1915-05-31"
+},
+"Georges de Feure": {
+"q": "Q1921617",
+"sl": 14,
+"b": "1868-09-06",
+"d": "1943-11-26"
+},
+"Paul Berthon": {
+"q": "Q2178796",
+"sl": 10,
+"b": "1872-03-15",
+"d": "1934-02-27"
+},
+"Eliseu Visconti": {
+"q": "Q2340277",
+"sl": 12,
+"b": "1866-07-30",
+"d": null
+},
+"Bela Čikoš Sesija": {
+"q": "Q2350945",
+"sl": 7,
+"b": "1864-01-27",
+"d": "1931-02-11"
+},
+"E. Phillips Fox": {
+"q": "Q2379882",
+"sl": 9,
+"b": "1865-03-12",
+"d": "1915-10-08"
+},
+"Théodore Roussel": {
+"q": "Q2430573",
+"sl": 9,
+"b": "1847-03-23",
+"d": "1926-04-23"
+},
+"Ivan Khrutsky": {
+"q": "Q2509630",
+"sl": 12,
+"b": "1810-02-08",
+"d": "1885-01-13"
+},
+"Rupert Bunny": {
+"q": "Q3056806",
+"sl": 12,
+"b": "1864-09-29",
+"d": "1947-05-25"
+},
+"Þórarinn B. Þorláksson": {
+"q": "Q3480307",
+"sl": 11,
+"b": "1867-02-14",
+"d": "1924-07-10"
+},
+"Bahruz Kangarli": {
+"q": "Q4219337",
+"sl": 14,
+"b": "1892-01-22",
+"d": "1922-02-07"
+},
+"Ethel Reed": {
+"q": "Q4394452",
+"sl": 13,
+"b": "1874-03-13",
+"d": "1912-03-01"
+},
+"Arthur Beecher Carles": {
+"q": "Q4797967",
+"sl": 10,
+"b": "1882-03-09",
+"d": null
+},
+"Hans Smidth": {
+"q": "Q5650733",
+"sl": 7,
+"b": "1839-10-02",
+"d": "1917-05-05"
+},
+"Jozef Božetech Klemens": {
+"q": "Q8420126",
+"sl": 8,
+"b": "1817-03-08",
+"d": "1883-01-17"
+},
+"Kiyohara Yukinobu": {
+"q": "Q11560527",
+"sl": 12,
+"b": null,
+"d": "1682-06-05"
+},
+"Michel-Jean Cazabon": {
+"q": "Q14298845",
+"sl": 6,
+"b": "1813-09-20",
+"d": "1888-11-20"
+},
+"George Henry Hall": {
+"q": "Q16058686",
+"sl": 9,
+"b": "1825-09-21",
+"d": "1913-02-17"
+},
+"Juan Lepiani": {
+"q": "Q18223979",
+"sl": 6,
+"b": "1864-09-20",
+"d": "1932-11-28"
+},
+"José Malhoa": {
+"q": "Q720979",
+"sl": 18,
+"b": "1857-04-28",
+"d": "1929-10-26"
+},
+"Edward Kemeys": {
+"q": "Q75905899",
+"sl": 0,
+"b": null,
+"d": "1710-10-17"
+},
+"Roderic O'Conor": {
+"q": "Q7356577",
+"sl": 12,
+"b": "1860-10-17",
+"d": "1940-03-18"
+},
+"John R. Neill": {
+"q": "Q45111",
+"sl": 12,
+"b": "1877-11-12",
+"d": "1943-09-13"
+},
+"Hans Rudi Erdt": {
+"q": "Q125417",
+"sl": 8,
+"b": "1883-03-31",
+"d": "1918-05-24"
+},
+"Anton Perko": {
+"q": "Q592467",
+"sl": 3,
+"b": "1833-07-05",
+"d": "1905-03-06"
+},
+"Anton Seder": {
+"q": "Q594070",
+"sl": 4,
+"b": "1850-01-11",
+"d": "1916-12-01"
+},
+"Seth Eastman": {
+"q": "Q931422",
+"sl": 5,
+"b": "1808-01-24",
+"d": "1875-08-31"
+},
+"Carl Theodor Reiffenstein": {
+"q": "Q1040802",
+"sl": 5,
+"b": "1820-01-12",
+"d": "1893-12-06"
+},
+"Louis Rhead": {
+"q": "Q1866386",
+"sl": 11,
+"b": "1847-11-06",
+"d": "1926-07-29"
+},
+"Václav Špála": {
+"q": "Q2477590",
+"sl": 10,
+"b": "1885-08-24",
+"d": "1946-05-12"
+},
+"Winold Reiss": {
+"q": "Q2584780",
+"sl": 7,
+"b": "1886-09-16",
+"d": "1953-08-29"
+},
+"Archibald Thorburn": {
+"q": "Q2860099",
+"sl": 11,
+"b": "1860-05-31",
+"d": "1935-10-09"
+},
+"Fernando Fader": {
+"q": "Q2879180",
+"sl": 11,
+"b": "1882-04-11",
+"d": "1935-02-28"
+},
+"James Dickson Innes": {
+"q": "Q3404191",
+"sl": 7,
+"b": "1887-02-27",
+"d": "1914-08-22"
+},
+"Johann Walter-Kurau": {
+"q": "Q4102980",
+"sl": 10,
+"b": "1869-02-03",
+"d": "1932-12-19"
+},
+"Jāzeps Grosvalds": {
+"q": "Q4150307",
+"sl": 8,
+"b": "1891-04-24",
+"d": "1920-01-01"
+},
+"Oleksandr Murashko": {
+"q": "Q4307907",
+"sl": 26,
+"b": "1875-09-07",
+"d": "1919-06-14"
+},
+"Abraham Walkowitz": {
+"q": "Q4669219",
+"sl": 7,
+"b": "1878-03-28",
+"d": "1965-01-27"
+},
+"Francisco Laso": {
+"q": "Q5483574",
+"sl": 11,
+"b": "1823-05-10",
+"d": null
+},
+"Frederick Crace": {
+"q": "Q5497590",
+"sl": 3,
+"b": null,
+"d": "1859-09-18"
+},
+"Hayley Lever": {
+"q": "Q5686851",
+"sl": 8,
+"b": "1876-09-28",
+"d": "1958-12-06"
+},
+"Louis Eilshemius": {
+"q": "Q6687104",
+"sl": 11,
+"b": "1864-02-04",
+"d": "1941-12-29"
+},
+"Thomas Waterman Wood": {
+"q": "Q7794913",
+"sl": 6,
+"b": "1823-11-12",
+"d": "1903-04-14"
+},
+"Warwick Goble": {
+"q": "Q7971138",
+"sl": 8,
+"b": "1862-11-22",
+"d": "1943-01-22"
+},
+"William James Aylward": {
+"q": "Q8013430",
+"sl": 4,
+"b": "1875-09-05",
+"d": "1956-02-26"
+},
+"Konštantín Bauer": {
+"q": "Q12769451",
+"sl": 3,
+"b": "1893-11-24",
+"d": "1928-12-28"
+},
+"Jean Pascal Sébah": {
+"q": "Q20741684",
+"sl": 4,
+"b": "1872-01-28",
+"d": "1947-06-06"
+},
+"Vera Bock": {
+"q": "Q97607237",
+"sl": 3,
+"b": "1905-04-04",
+"d": null
+},
+"John Burke": {
+"q": "Q367733",
+"sl": 11,
+"b": "1859-02-25",
+"d": "1937-05-14"
+},
+"Charles Blomfield": {
+"q": "Q5075653",
+"sl": 4,
+"b": "1848-01-05",
+"d": "1926-03-15"
+},
+"Jakob Nussbaum": {
+"q": "Q24256439",
+"sl": 3,
+"b": "1873-01-08",
+"d": "1936-12-19"
+},
+"Wilhelm Gutmann": {
+"q": "Q1689270",
+"sl": 2,
+"b": "1900-06-09",
+"d": "1976-02-16"
+},
+"Samuel Murray": {
+"q": "Q11147565",
+"sl": 5,
+"b": null,
+"d": "1941-11-03"
+},
+"Joseph Decker": {
+"q": "Q20859324",
+"sl": 4,
+"b": null,
+"d": "1924-04-01"
+},
+"Charlotte Angus": {
+"q": "Q28923769",
+"sl": 4,
+"b": "1911-02-02",
+"d": "1989-03-02"
+},
+"Georg Melchior Kraus": {
+"q": "Q871199",
+"sl": 8,
+"b": "1737-07-26",
+"d": "1806-11-05"
+},
+"Maurice Pillard Verneuil": {
+"q": "Q971442",
+"sl": 5,
+"b": "1869-04-29",
+"d": "1942-09-21"
+},
+"Friedrich Maximilian Hessemer": {
+"q": "Q1461066",
+"sl": 5,
+"b": "1800-02-24",
+"d": "1860-12-01"
+},
+"Hermann Lismann": {
+"q": "Q1612000",
+"sl": 4,
+"b": "1878-05-04",
+"d": null
+},
+"Johann Georg Pforr": {
+"q": "Q1693923",
+"sl": 3,
+"b": "1745-01-14",
+"d": "1798-06-09"
+},
+"Ammi Phillips": {
+"q": "Q2843640",
+"sl": 5,
+"b": "1788-04-24",
+"d": "1865-07-11"
+},
+"Christophe Huet": {
+"q": "Q2966287",
+"sl": 5,
+"b": "1700-06-22",
+"d": "1759-05-02"
+},
+"Maurice Maindron": {
+"q": "Q3301109",
+"sl": 10,
+"b": "1857-02-07",
+"d": "1911-07-19"
+},
+"Tsubaki Chinzan": {
+"q": "Q3541614",
+"sl": 6,
+"b": "1801-07-14",
+"d": "1854-08-06"
+},
+"Armando Menocal": {
+"q": "Q4792791",
+"sl": 5,
+"b": "1863-07-08",
+"d": "1942-09-28"
+},
+"John F. Francis": {
+"q": "Q6232278",
+"sl": 5,
+"b": "1808-08-13",
+"d": "1886-11-15"
+},
+"Katherine Milhous": {
+"q": "Q6376488",
+"sl": 5,
+"b": "1894-11-27",
+"d": "1977-12-05"
+},
+"Gustáv Mallý": {
+"q": "Q13537274",
+"sl": 4,
+"b": "1879-05-21",
+"d": "1952-08-03"
+},
+"Hermenegildo Bustos": {
+"q": "Q16574734",
+"sl": 5,
+"b": "1832-04-13",
+"d": null
+},
+"Walter de Navazio": {
+"q": "Q16647720",
+"sl": 4,
+"b": "1887-09-18",
+"d": "1921-05-23"
+},
+"Alexandre Lunois": {
+"q": "Q16649811",
+"sl": 5,
+"b": "1863-02-02",
+"d": "1916-09-01"
+},
+"Zhang Wei": {
+"q": "Q3377356",
+"sl": 8,
+"b": "1986-02-12",
+"d": null
+},
+"Meister Eckhart": {
+"q": "Q76548",
+"sl": 74,
+"b": null,
+"d": "1328-02-05"
+},
+"Guillaume Apollinaire": {
+"q": "Q133855",
+"sl": 109,
+"b": "1880-08-26",
+"d": "1918-11-09"
+},
+"Giacomo Leopardi": {
+"q": "Q172599",
+"sl": 114,
+"b": "1798-06-29",
+"d": "1837-06-14"
+},
+"August Babberger": {
+"q": "Q760840",
+"sl": 4,
+"b": "1885-12-08",
+"d": "1936-09-03"
+},
+"Johann Nepomuk Rauch": {
+"q": "Q21153699",
+"sl": 3,
+"b": "1804-05-15",
+"d": null
+},
+"Jean-Antoine Linck": {
+"q": "Q24004924",
+"sl": 2,
+"b": "1766-12-14",
+"d": "1843-09-20"
+},
+"Lucretius": {
+"q": "Q47154",
+"sl": 125,
+"b": null,
+"d": "-0054-10-13"
+},
+"Franz Kafka": {
+"q": "Q905",
+"sl": 242,
+"b": "1883-07-03",
+"d": "1924-06-03"
+},
+"Ľudovít Pitthordt": {
+"q": "Q50746876",
+"sl": 1,
+"b": "1860-07-22",
+"d": "1946-01-10"
+},
+"Heinrich Heine": {
+"q": "Q44403",
+"sl": 169,
+"b": "1797-12-13",
+"d": "1856-02-17"
+},
+"Arthur Rimbaud": {
+"q": "Q493",
+"sl": 145,
+"b": "1854-10-20",
+"d": "1891-11-10"
+},
+"Charles Baudelaire": {
+"q": "Q501",
+"sl": 179,
+"b": "1821-04-09",
+"d": "1867-08-31"
+},
+"Paul Verlaine": {
+"q": "Q755",
+"sl": 119,
+"b": "1844-03-30",
+"d": "1896-01-08"
+},
+"Bram Stoker": {
+"q": "Q36184",
+"sl": 107,
+"b": "1847-03-08",
+"d": "1912-04-20"
+}
+}
+}
