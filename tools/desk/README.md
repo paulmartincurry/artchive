@@ -23,10 +23,15 @@ what they want go only in the message to Paul.
 2. **Letters.** Follow the month's plan, adjusting if something better or more timely turns up.
    - Color of the Week: a color the collection is deep in (reds, golds, blues, teal, earths; true violet is thin),
      a plain name a person would say, the hex, and about 24 candidate artworks by palette and taste, unsent first,
-     no maker twice, chosen by eye.
+     no maker twice, chosen by eye. Writing goes in only when the line names that color or a close one (Paul,
+     19 Dec 2026): `candidates.py colour` lists those lines after the art; none is fine.
    - The second letter rotates Theme, Nation, Year in Paul's browser, so give one of each: `theme` with a subject,
      `nation` with the country name as the site spells it, `year` with `span: [from, to]`. About 20 candidates each,
      art and writing both, unsent first.
+   - Every letter is an Open Letter, numbered in one run (Paul, 19 Dec 2026). A sent letter holds 8 to 12 works,
+     more or fewer as the subject asks, each with its note; a Theme letter has at least one line of writing.
+   - `intro` is a short draft opening for each letter, one or two plain sentences in the "we" voice (BRAND.md), facts
+     only, from the works themselves; Paul edits it before it goes. The Load button puts it in an empty opening.
    - `why` is one plain line for Paul (the hook, the season), never copy for the letter.
 3. **Posts** (the series in BRAND.md): the Color reel uses the week's color and its candidates; one Look closer, only
    on a work whose detail has a real story (the artist's signature move, a hidden object, a fact from its note), with
@@ -61,7 +66,7 @@ what they want go only in the message to Paul.
 
 ```json
 {"week": "2026-12-26", "made": "2026-12-26T11:47:00Z",
- "letters": [{"kind": "colour", "name": "Oxblood", "hex": "#6b1f1a", "ids": ["VAULT-…"], "why": "…"},
+ "letters": [{"kind": "colour", "name": "Oxblood", "hex": "#6b1f1a", "ids": ["VAULT-…"], "intro": "…", "why": "…"},
              {"kind": "theme", "subject": "Snow", "ids": [], "why": ""},
              {"kind": "nation", "subject": "Japan", "ids": [], "why": ""},
              {"kind": "year", "span": [1889, 1889], "ids": [], "why": ""}],

@@ -18,7 +18,7 @@ The source for how The Open Artchive looks, sounds and travels. First written 9 
 - **Renamed 19 Dec 2026 (Paul's pick), from The Artchive.** artchive.com (Mark Harden's art site, 1998) and its Wikipedia page, titled "The Artchive", own the old name in search and in what AI assistants know. The name reads as "The Open Art Archive" folded together; animation may show that long form pushing into the name, and nowhere else uses it. The arch favicon stays (the A of Artchive). Code names keep `artchive` (ids, storage keys, events, file names, the repo, GoatCounter and Buttondown usernames, the curator inbox address). **Decided.**
 - Written **The Open Artchive**, capital T, always, mid-sentence too ("Welcome to The Open Artchive", "Not in The Open Artchive"). **Decided.**
 - Never "the Open Artchive", "Open Artchive" or "Artchive" alone in a sentence, "Artchives", or the name in capitals outside the wordmark.
-- The newsletter is **The Open Letter** (Paul, 19 Dec 2026). Color of the Week keeps its own name; the rotating letter's subject reads "The Open Letter: Cats". "The Artchivist" appears only as a small italic sign-off under the arch, never as a persona or an "I".
+- The newsletter's issues are **Open Letters** (Paul, 19 Dec 2026, evening; it was "The Open Letter" that afternoon): Open Letter 1, Open Letter 2, one numbered run for every letter, Color of the Week included. The list itself is named The Open Artchive and is sent from The Open Artchive. Subject: "Open Letter 12: Cats" (pending Paul's pick of the exact form). "The Artchivist" appears only as a small italic sign-off under the arch, never as a persona or an "I".
 
 ## 3. The marks
 
@@ -61,7 +61,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## 6. Words
 
-- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent as The Open Letter, and still speaks as "we". The site itself has no voice beyond the notes; Paul's taste shows in the curation.
+- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent from The Open Artchive as Open Letters, and speaks as "we". The site itself has no voice beyond the notes; Paul's taste shows in the curation.
 - **Spelling:** American, in every word a visitor reads: Color, gray, centered. **Decided.**
 - **Circa** is "ca." (ca. 1818). **Decided.** `tools/design/holders.py` `circa()`.
 - **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. **Decided.** `data/works.js` keeps the full name; `tools/design/holders.py` holds the list and `build_pages.py` applies it. The city stays where the name alone is ambiguous (National Gallery, London).
@@ -136,9 +136,16 @@ The work isn't ours and what people make is theirs, so our name is a signature, 
 
 ## 11. The newsletter
 
-The Open Letter, twice a week, sent as The Open Letter from Buttondown (`classic` template). One template for every letter; built in the back office.
+Open Letters, twice a week, sent from The Open Artchive through Buttondown (`classic` template). One numbered run; one template for every letter; built in the back office. Picks of 19 Dec 2026 (Paul):
 
-- **Masthead: journal. Decided.** Wordmark left, issue number right ("No. 12", no date), one hairline under.
+- **Size:** about 8 to 12 works, more or fewer as the subject asks. **A note under every work.**
+- **Writing:** every Theme, Nation and Year letter has at least one line. A color letter takes a line only when it names that color or a close one (`tools/desk/colour_words.json`).
+- **Opening:** short, drafted by the Saturday desk from the works, edited by Paul.
+- **The invitation** to send what you made goes out only beside a creation.
+- **Signup line:** "Sign up for Open Letters and get inspiration in your inbox twice a week. Carefully chosen works curated by color, theme, or region." with a Past letters link to Buttondown's archive.
+- **Welcome email:** wanted (a short welcome and the latest letter), but Buttondown's free plan doesn't allow a custom one.
+
+- **Masthead: journal. Decided.** Wordmark left, "Open Letter 12" right (no date), one hairline under.
 - **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
 - **A Color of the Week letter** opens with a band of the colour under the masthead, then its name in Cormorant and its hex. **Decided.**
 - **The close: Decided.** The invitation to send what you made, then the arch as an end mark, then three links: The wall · Questions · Unsubscribe.

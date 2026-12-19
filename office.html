@@ -430,13 +430,14 @@ html.locked #gate{display:flex}
   const INVITE = 'Made something with the archive? Reply to this email and send it. The best get shared here, with credit.';
   if (!KINDS[state.kind]) state.kind = 'theme';
   if (!state.cr) state.cr = {};
-  const kNo = () => (store.get('officeKinds', {})[state.kind] || 0) + 1;
+  // One numbered run for every letter, color ones included (Paul, 19 Dec 2026: Open Letter 1, Open Letter 2…).
+  const kNo = () => { const k = store.get('officeKinds', {}); return (k.all != null ? k.all : Math.max(0, ...Object.values(k))) + 1; };
   function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj;
     if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
-  function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme ? 'The Open Letter: ' + state.theme : '');   // 19 Dec 2026 (Paul): the rotating letter is The Open Letter
+  function autoSubject() { const top = state.kind === 'colour' ? state.cname : state.theme, want = top ? 'Open Letter ' + kNo() + ': ' + top : '';   // 19 Dec 2026 (Paul): every letter is an Open Letter, numbered in one run
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
-  function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
+  function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: !!det(byId[id]).note }); draw(); save(); }   // a note under every work by default (Paul, 19 Dec 2026)
   function draw() {
     document.querySelectorAll('#results .res').forEach(r => r.classList.toggle('in', state.items.some(i => i.id === r.dataset.id)));
     $('items').innerHTML = state.items.map((it, i) => { const w = byId[it.id]; if (!w) return '';
@@ -469,12 +470,12 @@ html.locked #gate{display:flex}
   // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
   function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
     const log = store.get('officeLog', []).filter(e => !(e.issue === state.issue && e.via === via));
-    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k[state.kind] = Math.max(k[state.kind] || 0, kNo()); store.set('officeKinds', k);
+    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k.all = kNo(); store.set('officeKinds', k);
       if (OTHERS.includes(state.kind)) store.set('officeOtherLast', state.kind); }
     log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return (state.kind === 'colour' ? 'Color of the Week' : 'The Open Letter') + ` · No. ${kNo()}`; };   // number only: the date is already in the inbox (19 Dec 2026)
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return 'Open Letter ' + kNo(); };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
@@ -545,6 +546,7 @@ html.locked #gate{display:flex}
     const c = L(), cap = `font-family:${SANS};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (state.kind === 'colour') return `<tr><td style="padding:30px 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}#c=${(state.hex || '#b33a2c').slice(1).toLowerCase()}" style="${cap}color:${c.ink};text-decoration:none;"><span style="color:${c.ink};border-bottom:1px solid ${c.ink};padding-bottom:2px;">The whole wall in this color</span></a></td></tr>`;
     const cr = state.cr || {}, opt = (k, d, ph, st) => { const t = val(cr, k, d); return t || EDIT ? `<div${ed('cr_' + k, ph)} style="${st}">${txt(t)}</div>` : ''; };
+    if (!cr.img) return '';   // the invitation only goes out beside a creation (Paul, 19 Dec 2026)
     const made = cr.img ? opt('h', 'Made this week', 'A heading', cap)
       + `<img src="${esc(cr.img)}" width="560" alt="${esc(val(cr, 't', '') || 'A creation')}" style="display:block;width:100%;max-width:560px;height:auto;border:0;margin-top:16px;">`
       + opt('t', '', 'Its title', `font-family:${SERIF};font-size:22px;line-height:1.2;color:${c.ink};margin-top:16px;`)
@@ -637,7 +639,16 @@ ${endMark()}
   $('kFill').onclick = () => { const hx = state.hex || '#b33a2c', c = rgb(hx);
     const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
     const ranked = W.filter(w => !isLit(w) && (w.palette || [])[0] && !state.items.some(i => i.id === w.id)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 60).map(x => x[1]);
-    fillWith(ranked, 'Closest to ' + hx + '. '); };
+    const lines = colourLines(hx, state.cname);
+    fillWith(ranked.slice(0, 60 - lines.length).concat(lines), 'Closest to ' + hx + (lines.length ? ', and ' + lines.length + ' line' + (lines.length > 1 ? 's' : '') + ' that name it' : '') + '. '); };
+  // A Color of the Week letter takes writing only when the line names that color or a close one (Paul, 19 Dec 2026).
+  let CW = null; fetch(DATA + 'tools/desk/colour_words.json?o' + v).then(r => r.json()).then(j => { delete j._; CW = j; }).catch(() => {});
+  function colourLines(hx, name) {
+    if (!CW) return []; const c = rgb(hx), named = norm(name || '').split(/\s+/);
+    const words = Object.keys(CW).filter(k => named.includes(k) || Math.hypot(...rgb(CW[k]).map((x, i) => x - c[i])) < 60);
+    if (!words.length) return []; const re = new RegExp('\\b(' + words.join('|') + ')\\b', 'i');
+    return W.filter(w => isLit(w) && re.test(String(w.hook || '')) && !state.items.some(i => i.id === w.id))
+      .sort((a, b) => (b.fame || 0) - (a.fame || 0)).slice(0, 12); }
   // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
   const placeOf = w => norm(w.country || String(w.region || '').split('(')[0]);
   // ---- Nation and Year (Paul, 15 Dec 2026): a version of the wall's Region map and Era timeline, not a search box. ----
@@ -837,16 +848,17 @@ ${endMark()}
   // The Saturday desk (19 Dec 2026, launch plan): load one of this week's suggested letters. Nothing is added:
   // the candidates show in the results and Paul clicks what goes in (his rule since 13 Dec 2026).
   function deskLoad(L) {
-    freshKind(L.kind);
+    const auto = !state.subject || state.subject === state.autoSubj; freshKind(L.kind); if (auto) state.subject = '';
     if (L.kind === 'colour') { state.hex = L.hex || state.hex; state.cname = L.name || ''; }
     else if (L.kind === 'nation') { state.country = L.subject; state.theme = L.subject; }
     else if (L.kind === 'year' && L.span) { state.span = L.span; state.theme = spanLbl(L.span); }
     else state.theme = L.subject || '';
+    if (L.intro && !String(state.intro || '').trim()) state.intro = L.intro;   // the desk's short draft opening, for Paul to edit (19 Dec 2026)
     autoSubject(); drawKind(); drawLook(); draw(); save();
     show((L.ids || []).map(i => byId[i]).filter(Boolean), "This week's desk. " + (L.why ? L.why + ' ' : ''));
     location.hash = 'letters';
   }
-  window.OFF = { DATA, issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad,
+  window.OFF = { DATA, issueName: () => 'Open Letter ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad,
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();
