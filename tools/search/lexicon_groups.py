@@ -95,10 +95,73 @@ USES = {
     'living room wall': 'landscape, still life, flowers, calm, large painting, harmony',
     'office wall': 'landscape, map, architecture, calm, botanical, bold abstract',
     'birthday card': 'flowers, celebration, feast, dancing, cake, joyful, bright',
+    'wine label': 'label, vineyard, grapes, bacchus, harvest, ornament, engraving, decorative border, lettering',
+    'beer label': 'label, hops, tavern, drinkers, engraving, lettering, decorative border',
+    'whiskey label': 'label, engraving, stag, highlands, lettering, decorative border',
+    'coffee label': 'label, coffee, trade card, engraving, exotic birds, lettering',
+    'apothecary label': 'label, botanical illustration, herbal, medicine, engraving, lettering',
+    'perfume label': 'label, flowers, art nouveau, ornament, elegant woman, pattern',
+    'label design': 'label, lettering, ornament, decorative border, trade card, engraving',
     'christmas card': 'snow, winter landscape, nativity, angels, holly, skating, candlelight',
+    # designers' briefs (19 Dec 2026, Paul: designers may start here): what the job is, read as what to look at
+    'band merch': 'skull, woodcut, engraving, monsters, demons, bold graphic, strong outline, snake, raven',
+    'merch design': 'bold graphic, woodcut, skull, animal, strong outline, lettering',
+    'logo inspiration': 'emblem, monogram, seal, coat of arms, symbol, bold simple shape, lettering',
+    'menu design': 'feast, food, still life, wine, ornament, decorative border, lettering',
+    'cocktail menu': 'nightclub, cabaret, jazz age, art deco, drinkers, glamour',
+    'restaurant menu': 'feast, food, still life, kitchen, ornament, decorative border',
+    'letterhead': 'lettering, ornament, decorative border, monogram, engraving',
+    'stationery': 'ornament, decorative border, botanical, pattern, lettering',
+    'greeting card': 'flowers, birds, celebration, gentle, colour, storybook illustration',
+    'zine cover': 'photocopy, collage, woodcut, bold graphic, protest, strange',
+    'book jacket': 'bold, graphic, striking single image, ornament, decorative border, dramatic figure',
+    'editorial illustration': 'caricature, satire, illustration, newspaper, drawing, wit',
+    'children s book': 'storybook illustration, fairy tale, animals, nursery rhyme, gentle colour',
+    'font inspiration': 'typeface, alphabet, lettering, letterforms, calligraphy, poster lettering',
+    'infographic': 'chart, diagram, map, data, statistics, scientific illustration',
+    'data visualisation': 'chart, diagram, statistics, map, data',
+    'data visualization': 'chart, diagram, statistics, map, data',
+    'game art': 'fantasy, dragon, knights, monsters, castle, fairy tale, battle',
+    'board game': 'game board, playing cards, map, chess, allegory',
+    'patch design': 'emblem, badge, coat of arms, animal, strong outline',
+    'stamp design': 'postage stamp, emblem, portrait, engraving, small bold image',
 }
 for k, v in USES.items():
     L[k] = '=' + v
+
+# designers' briefs that name a kind of thing (19 Dec 2026): plain widenings, so a title that says "poster" or "label" still counts;
+# an entry already in the lexicon keeps its words
+BRIEFS = {
+    'jazz poster': 'jazz age, dancers, nightclub, music, bold poster, lettering, art deco, cabaret',
+    'concert poster': 'bold poster, lettering, music, musicians, cabaret, dramatic figure',
+    'festival poster': 'bold poster, lettering, celebration, dancing, crowd, bright colour',
+    'film poster': 'bold poster, lettering, dramatic figure, film still, theatre poster',
+    'movie poster': 'bold poster, lettering, dramatic figure, film still, theatre poster',
+    'theatre poster': 'theatre poster, actress, stage, lettering, bold poster',
+    'travel poster': 'travel poster, railway, ocean liner, resort, landscape, bold flat colour',
+    'protest poster': 'propaganda poster, war poster, slogan, lettering, raised fist, crowd',
+    'tea packaging': 'packaging, tea, porcelain, chinoiserie, botanical, pattern',
+    'seed packet': 'botanical illustration, flowers, vegetables, colour plate, garden',
+    'tarot deck': 'tarot, playing cards, allegory, death, the fool, magician, astrology, zodiac, symbolism, occult',
+    'tarot card': 'tarot, playing cards, allegory, death, the fool, magician, astrology, zodiac, symbolism, occult',
+    'playing cards': 'playing cards, kings, queens, knaves, tarot, ornament',
+    'magazine cover': 'bold poster, cover illustration, elegant woman, art deco, fashion plate, lettering',
+    'textile print': 'textile design, pattern, repeat, printed cotton, chintz, ikat, botanical',
+    'fabric pattern': 'textile design, pattern, repeat, printed cotton, chintz, ikat, botanical',
+    'wallpaper pattern': 'wallpaper, pattern, repeat, botanical, william morris, ornament',
+    'seamless pattern': 'pattern, repeat, wallpaper, textile design, tile, ornament',
+    'surface pattern': 'pattern, repeat, wallpaper, textile design, tile, ornament',
+    'tile pattern': 'tile, pattern, islamic geometry, mosaic, ornament',
+    'embroidery pattern': 'embroidery, needlework, sampler, textile, flowers, pattern',
+    'quilt pattern': 'quilt, patchwork, geometric, textile, pattern',
+    'frame ornament': 'decorative border, ornament, frame, cartouche, scroll',
+    'drop cap': 'initial letter, illuminated manuscript, lettering, alphabet',
+    'sign painting': 'sign, shop sign, lettering, trade card, folk art',
+    'map design': 'map, chart, atlas, celestial chart, cartography',
+    'fashion design': 'fashion plate, costume, dress, textile, pattern, embroidery',
+}
+for k, v in BRIEFS.items():
+    if k not in L: L[k] = v
 
 json.dump(L, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(L), 'entries')
