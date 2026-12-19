@@ -64,6 +64,7 @@ def mtags(q):
 # HAND groups: (tag, maker regex, window or None)
 HAND = [
  ('Die Brücke (The Bridge)', r'Ernst Ludwig Kirchner|Erich Heckel|Karl Schmidt-Rottluff|Max Pechstein|Otto Mueller|Fritz Bleyl|Cuno Amiet', (1905, 1914)),
+ ('Die Brücke (The Bridge)', r'Emil Nolde', (1906, 1907)), ('Expressionism', r'Emil Nolde', None),   # Class of 2027 (1 Jan 2027): Nolde was a member 1906-07
  ('Der Blaue Reiter (The Blue Rider)', r'Wassily Kandinsky|Franz Marc|August Macke|Gabriele Münter|Alexej von Jawlensky|Marianne von Werefkin|Heinrich Campendonk|Paul Klee|Albert Bloch', (1911, 1914)),
  ('Bauhaus', r'Paul Klee', (1921, 1931)), ('Bauhaus', r'Wassily Kandinsky', (1922, 1933)), ('Bauhaus', r'Lyonel Feininger', (1919, 1933)),
  ('Bauhaus', r'Oskar Schlemmer', (1920, 1929)), ('Bauhaus', r'Johannes Itten|Gerhard Marcks', (1919, 1925)), ('Bauhaus', r'Moholy-Nagy', (1923, 1928)),

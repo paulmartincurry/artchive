@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Bela Lugosi as Dracula, anonymous photograph from 1931, Universal Studios}}
+|Source         =Universal Studios
+|Author         ={{Creator:Unknown}}
+|Date           =1931
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-US-not renewed}}
+
+[[Category:Bela Lugosi]]
+[[Category:Dracula (1931 film)]]
+[[Category:Count Dracula]]
+[[Category:Film costumes by Vera West]]
+[[Category:Universal Pictures publicity photos]]
