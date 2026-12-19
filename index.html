@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
+  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
   <script id="pvDataHost">
     // Heavy data off the Vercel path (19 Dec 2026, launch plan). On www.paulmartincurry.com every byte passes through the
     // homepage's free Vercel plan (100 GB a month, then paused). Data files other than wall.js are fetched straight from
     // GitHub Pages instead: same files, same deploy, same ?v= stamps, CORS open. Pages and pictures stay where they are.
     (function () {
       window.pvDataUrl = function (u) { return u; };
-      if (!/(^|\.)paulmartincurry\.com$/.test(location.hostname)) return;
-      var O = 'https://paulmartincurry.github.io', P = /^\/artchive\/data\//, K = /\/data\/wall\.js$/, f = window.fetch;
+      // openartchive.com since 19 Dec 2026 (its own Vercel project, same free plan): paths have no /artchive there.
+      if (!/(^|\.)(paulmartincurry|openartchive)\.com$/.test(location.hostname)) return;
+      var O = 'https://paulmartincurry.github.io/artchive', P = /^(\/artchive)?\/data\//, K = /\/data\/wall\.js$/, f = window.fetch;
       window.pvDataUrl = function (u) {
-        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname) && !K.test(a.pathname)) return O + a.pathname + a.search; } catch (e) {}
+        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname) && !K.test(a.pathname)) return O + a.pathname.replace(/^\/artchive/, '') + a.search; } catch (e) {}
         return u;
       };
       window.fetch = function (u, o) { if (typeof u === 'string' || u instanceof URL) u = window.pvDataUrl(String(u)); return f.call(this, u, o); };
@@ -26,30 +27,30 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#0b0b0c">
   <meta name="description" content="Iconic art and short, powerful writing for creative people.">
-  <link rel="canonical" href="https://www.paulmartincurry.com/artchive/">
+  <link rel="canonical" href="https://openartchive.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Open Artchive">
   <meta property="og:title" content="The Open Artchive">
   <meta property="og:description" content="Iconic art and short, powerful writing for creative people.">
-  <meta property="og:url" content="https://www.paulmartincurry.com/artchive/">
-  <meta property="og:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
+  <meta property="og:url" content="https://openartchive.com/">
+  <meta property="og:image" content="https://openartchive.com/images/og-artchive.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Open Artchive, over Goya, Munch, Van Gogh, Fuseli, Friedrich and Böcklin">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Open Artchive">
   <meta name="twitter:description" content="Iconic art and short, powerful writing for creative people.">
-  <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Open Artchive","url":"https://www.paulmartincurry.com/artchive/","description":"Iconic art and short, powerful writing for creative people.","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://www.paulmartincurry.com/artchive/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+  <meta name="twitter:image" content="https://openartchive.com/images/og-artchive.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Open Artchive","url":"https://openartchive.com/","description":"Iconic art and short, powerful writing for creative people.","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://openartchive.com/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
   <script src="site-config.js"></script>
   <script id="pvCorsScript">
   /* Pictures the page redraws (rooms, palette, pile). Six holders send no CORS header, so on the live domain
-     their files come through paulmartincurry.com's pass-through (vercel.json in the homepage repo, 18 Dec 2026).
+     their files come through the site's own pass-through (/img/ on openartchive.com, its Vercel project; 18 Dec 2026).
      Wall tiles never use it. The Library of Congress serves the same file with CORS from tile.loc.gov. */
   (function () {
     const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng',
       'images-assets.nasa.gov': 'nasa', 'collections-images.lacma.org': 'lacma', 'resources.digicult-museen.net': 'dcm' };   // added 19 Dec 2026
-    const base = () => window.__pvImgProxy || (location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
+    const base = () => window.__pvImgProxy || (location.hostname === 'openartchive.com' ? '/img/' : location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
     window.pvCors = function (u) {
       if (!u || typeof u !== 'string') return u;
       if (u.startsWith('https://cdn.loc.gov/service/')) return 'https://tile.loc.gov/storage-services/' + u.slice(20);
@@ -3603,7 +3604,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=42aa0b6e8b"></script>
+  <script src="data/wall.js?v=39dcc450f0"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -6249,7 +6250,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       if (lines.length) {
         const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
         const lt = lines.map(w => [String(w.hook || '').trim(), '', '— ' + [w.artist, w.title, w.dateLabel].filter(Boolean).join(', ') + (w.translator ? ` (tr. ${w.translator})` : ''),
-          WR[w.wr] || 'Public domain', w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : ''].filter((x, k) => k === 1 || x).join('\n')).join('\n\n* * *\n\n');
+          WR[w.wr] || 'Public domain', w.slug ? `https://openartchive.com/w/${w.slug}.html` : ''].filter((x, k) => k === 1 || x).join('\n')).join('\n\n* * *\n\n');
         files.push({ name: 'lines.txt', data: new TextEncoder().encode(lt + '\n') });
       }
       const blob = makeZip(files);
@@ -6300,7 +6301,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const firstSize = d => String(d || '').replace(/^(framed|unframed|overall|image|sheet|plate)\s*:\s*/i, '').split(/;\s*(?:framed|unframed|overall|sheet|image|plate|mount)\s*:/i)[0].trim();
       const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
       const page = w => {
-        const slug = w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : '';
+        const slug = w.slug ? `https://openartchive.com/w/${w.slug}.html` : '';
         return slug ? `<a href="${E(slug)}">${E(slug.replace(/^https:\/\/www\./, ''))}</a>` : '';
       };
       const cards = saved.map((w, i) => {
@@ -10339,7 +10340,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // a credit line ready to paste (11 Dec 2026)
     function creditLine(w) {
       const head = [w.title, w.artist && !/^maker unknown$/i.test(w.artist) ? w.artist : '', w.dateLabel].filter(Boolean).join(', ');
-      const link = w.slug ? 'https://www.paulmartincurry.com/artchive/w/' + w.slug + '.html' : '';
+      const link = w.slug ? 'https://openartchive.com/w/' + w.slug + '.html' : '';
       return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', (w.sourceUrl && /^https?:/.test(w.sourceUrl) ? 'Source record: ' + w.sourceUrl : '')].filter(Boolean).join(' ');   // 19 Dec 2026 (Paul): the credit names the work and the holder only, nothing of ours   // 11 Dec 2026: the holder's record, for creators who need proof
     }
     window.pvCreditLine = creditLine;

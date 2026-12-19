@@ -250,7 +250,7 @@
       capLines.forEach((l, i) => ctx.fillText(l, m, bottom + Math.round(Wd * 0.05) + i * Math.round(Wd * 0.042))); }
     ctx.fillStyle = L.rule; ctx.fillRect(m, Ht - m - foot + Math.round(Wd * 0.02), Wd - 2 * m, 1);
     ctx.fillStyle = L.ink; ctx.font = `400 ${Math.round(Wd * 0.026)}px "Cormorant Garamond"`; track(ctx, 'THE OPEN ARTCHIVE', m, Ht - m - Math.round(Wd * 0.01), 5);
-    ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.016)}px Inter`; ctx.textAlign = 'right'; ctx.fillText('paulmartincurry.com/artchive', Wd - m, Ht - m - Math.round(Wd * 0.012)); ctx.textAlign = 'left';
+    ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.016)}px Inter`; ctx.textAlign = 'right'; ctx.fillText('openartchive.com', Wd - m, Ht - m - Math.round(Wd * 0.012)); ctx.textAlign = 'left';
     const miss = works.length - good.length;
     $('cwOut').textContent = works.length ? good.length + ' on the card.' + (miss ? ' ' + miss + ' left off: their holder won\'t let the browser use the file. Pick others.' : '') : '';
     cw.good = good;
@@ -368,7 +368,7 @@
   };
 
   // ---------- health ----------
-  const hostOf = u => { if (!u) return '(none)'; if (!/^https?:/.test(u)) return 'paulmartincurry.com (hosted here)'; try { return new URL(u).hostname; } catch (e) { return '(bad address)'; } };
+  const hostOf = u => { if (!u) return '(none)'; if (!/^https?:/.test(u)) return 'openartchive.com (hosted here)'; try { return new URL(u).hostname; } catch (e) { return '(bad address)'; } };
   const KNOWN_DOWN = ['iiifod.npm.gov.tw'];
   function drawHealth(h) {
     if (!h) return; const bad = h.rows.filter(r => r.ok === false), hosts = h.rows.filter(r => r.host);

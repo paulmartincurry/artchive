@@ -8,7 +8,7 @@ A hidden page for running the Artchive. Five sections across the top, with the t
 - **Health:** one button that checks every image host the site uses, the pages and the services, and says what is down.
 - **Settings:** your keys (kept only in this browser) and Count my visits.
 
-**How to open it:** on the site, click **THE ARTCHIVE** (the name at top left) five times quickly. Or go straight to `paulmartincurry.com/artchive/office.html`.
+**How to open it:** on the site, click **THE OPEN ARTCHIVE** (the name at top left) five times quickly. Or go straight to `openartchive.com/office.html`.
 
 **What "secret" means here.** The door is hidden and the page asks for a password (your own; only a scrambled check of it is in the code, never the password). Once it opens in a browser it stays open there. The site's files are public on GitHub, so treat the password as a curtain, not a vault: the page still holds nothing private, no keys and no subscriber list. The real locks are the logins on each service below. Your Buttondown key is kept only in your own browser, never on the site.
 
@@ -20,7 +20,7 @@ Counts visits and which works people open. No cookies, no banner needed.
 
 1. Go to **goatcounter.com** and click **Sign up**.
 2. For "Code", pick a short name, for example `artchive`. Your dashboard will live at `artchive.goatcounter.com`.
-3. Enter your email and a password. Skip "Site domain" or put `www.paulmartincurry.com`.
+3. Enter your email and a password. Skip "Site domain" or put `openartchive.com`.
 4. Confirm the email they send you.
 5. **Send Claude the code you picked** (just the word, like `artchive`). That's all it needs; it switches the counting on.
 

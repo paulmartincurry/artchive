@@ -13,7 +13,7 @@ Skips writing, details, works without a page or picture, euFree works (free in t
 import csv, datetime, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(HERE + '/../..')
 sys.path.insert(0, ROOT + '/tools/design')
-SITE = 'https://www.paulmartincurry.com/artchive/'
+SITE = 'https://openartchive.com/'
 BOARDS = json.load(open(HERE + '/boards.json'))['boards']
 try:
     from holders import short as holder_short
