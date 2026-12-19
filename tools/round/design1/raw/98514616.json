@@ -1,0 +1,123 @@
+{
+"source_created": "1998-08-27T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48912"
+],
+"title": "Skiing in the East The best trails and how to get there : A guide for winter sport fans : Describing over 1000 trails in 216 localities.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48912r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98514616/",
+"other_control_numbers": [
+"11721166"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 2 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T06:00:29Z",
+"summary": "Poster for WPA Federal Writers' Project, 110 King Street, New York City, \"American Guide Series\" guide to winter sports in the East (from Pennsylvania to Maine), showing a man skiing.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Advertisements--1930-1940.",
+"title": "Advertisements--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98514616/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48912_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Writers%27%20Project",
+"role": "sponsor",
+"title": "Federal Writers' Project"
+}
+],
+"created_published": "[New York] : WPA Federal Art Project, Dis. 4, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98514616",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .S65, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=American%20guide%20series.",
+"title": "American guide series."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Skiing--1930-1940.",
+"title": "Skiing--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Winter--1930-1940.",
+"title": "Winter--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--New%20York.",
+"title": "United States--New York."
+}
+],
+"source_modified": "2007-11-14T11:59:41Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1012 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48912_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-21T06:00:29Z",
+"control_number": "98514616",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York",
+"longitude": "",
+"title": "New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

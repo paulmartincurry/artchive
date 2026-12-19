@@ -1,0 +1,113 @@
+{
+"source_created": "1998-09-24T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05365"
+],
+"title": "WPA Federal Music Project presents four evening programs devoted to chamber music, lieder, and piano soli of Ludwig van Beethoven",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05365r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516406/",
+"other_control_numbers": [
+"11722802"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T06:00:39Z",
+"summary": "Poster for Federal Music Project presentation of chamber music, songs, and piano solos by Beethoven at the Greenwich House Music School, 46 Barrow Street, New York City.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Concert%20posters--1930-1950.",
+"title": "Concert posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516406/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05365_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Music%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Music Project (U.S.)"
+}
+],
+"created_published": "[New York] : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98516406",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 2 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Beethoven%2C%20Ludwig%20van%2C--1770-1827.",
+"title": "Beethoven, Ludwig van,--1770-1827."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Concerts--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Concerts--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2007-11-16T09:11:05Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5365 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05365_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-21T06:00:39Z",
+"control_number": "98516406",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "[between 1936 and 1941]"
+}

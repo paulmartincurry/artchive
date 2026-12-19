@@ -1,0 +1,101 @@
+{
+"source_created": "1998-10-21T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05554"
+],
+"title": "Keep mum - the world has ears",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05554r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Grigware.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517820/",
+"other_control_numbers": [
+"11724099"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T22:53:39Z",
+"summary": "Poster for Thirteenth Naval District, United States Navy, showing a woman talking on the telephone and a globe with ears eavesdropping.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517820/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05554_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Washington : Federal Art Project, between 1941 and 1943]",
+"title_translation": "",
+"id": "98517820",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpa2pos08",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - WASH .G76, no. 3 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Civil%20defense.",
+"title": "World War, 1939-1945--Civil defense."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Eavesdropping--1940-1950.",
+"title": "Eavesdropping--1940-1950."
+}
+],
+"source_modified": "2015-06-08T09:48:30Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5554 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05500/3f05554_150px.jpg",
+"date": "between 1941 and 1943]",
+"created": "2016-04-20T22:53:39Z",
+"control_number": "98517820",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Grigware%2C%20Edward%20T.%20%28Edward%20Thomas%29%2C%201889-1960",
+"role": "artist",
+"title": "Grigware, Edward T. (Edward Thomas), 1889-1960"
+}
+],
+"created_published_date": "between 1941 and 1943]"
+}

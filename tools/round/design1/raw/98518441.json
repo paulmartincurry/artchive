@@ -1,0 +1,111 @@
+{
+"source_created": "1998-10-30T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05606"
+],
+"title": "Visit the zoo",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05606r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518441/",
+"other_control_numbers": [
+"11724628"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Aug 4 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T09:42:53Z",
+"summary": "Poster promoting the zoo as a place to visit, showing two penguins.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Woodcuts--Color--1930-1940.",
+"title": "Woodcuts--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518441/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : woodcut, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05606_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Pennsylvania : WPA Federal Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "98518441",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .W47, no. 2 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Penguins--1930-1940.",
+"title": "Penguins--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Zoos--Pennsylvania--1930-1940.",
+"title": "Zoos--Pennsylvania--1930-1940."
+}
+],
+"source_modified": "2013-05-23T12:18:04Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5606 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05606_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2016-04-21T09:42:53Z",
+"control_number": "98518441",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania",
+"longitude": "",
+"title": "Pennsylvania"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Welsh%2C%20Louise%20%28Artist%29",
+"role": "",
+"title": "Welsh, Louise (Artist)"
+}
+],
+"created_published_date": "[1936 or 1937]"
+}

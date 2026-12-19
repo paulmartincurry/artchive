@@ -1,0 +1,109 @@
+{
+"source_created": "1993-08-16T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48902",
+"https://hdl.loc.gov/loc.pnp/cph.3c08352"
+],
+"title": "WPA rumor",
+"related_items": [],
+"medium_brief": "1 print  on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48902r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/93511160/",
+"other_control_numbers": [
+"11622267"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 275",
+"label": null
+}
+],
+"modified": "2016-04-20T09:34:39Z",
+"summary": "Poster showing a man with WPA shovel attacking wolf labeled rumor.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/93511160/marc/",
+"mediums": [
+{
+"medium": "1 print  on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48902_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : Federal Art Project, [between 1939 and 1941]",
+"title_translation": "",
+"id": "93511160",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 15 (C size) [P&P]",
+"sort_date": "1939",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Economic%20%26%20social%20conditions--1930-1950.",
+"title": "Economic & social conditions--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Rumor--1930-1950.",
+"title": "Rumor--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Wolves--1930-1950.",
+"title": "Wolves--1930-1950."
+}
+],
+"source_modified": "2007-10-15T10:20:21Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1002 (color film copy slide)\nLC-USZ62-108352 (b&w film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48902_150px.jpg",
+"date": "[between 1939 and 1941]",
+"created": "2016-04-20T09:34:39Z",
+"control_number": "93511160",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "[between 1939 and 1941]"
+}

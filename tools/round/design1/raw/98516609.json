@@ -1,0 +1,109 @@
+{
+"source_created": "1998-09-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05379"
+],
+"title": "Prevent syphilis in marriage",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05379r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "M. Lewis Jacobs(?).",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516609/",
+"other_control_numbers": [
+"11722979"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jul 19 1940.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T08:12:57Z",
+"summary": "Poster for the New York State Department of Health encouraging couples to take action to prevent syphilis in marriage.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516609/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05379_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[New York] : NYC Art Project, Work Projects Administration [between 1936 and 1940]",
+"title_translation": "",
+"id": "98516609",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .L47, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Syphilis--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Syphilis--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Health care--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Marriage--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Marriage--New York (State)--New York--1930-1950."
+}
+],
+"source_modified": "2007-11-14T10:50:50Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5379 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05300/3f05379_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2016-04-20T08:12:56Z",
+"control_number": "98516609",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1940]"
+}

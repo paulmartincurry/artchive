@@ -1,0 +1,111 @@
+{
+"source_created": "1998-10-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05471"
+],
+"title": "On stage America's greatest colored musical revue \"Dixie to Broadway\"",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05471r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516900/",
+"other_control_numbers": [
+"11723252"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:55:22Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Dixie to Broadway\" at the Lincoln Theatre, Decatur, Illinois, showing chorus girl, band, and cotton plant.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516900/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05471_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "St. Louis ; Chicago : Globe Poster Corp., [1937]",
+"title_translation": "",
+"id": "98516900",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .01 .D59, no. 1 (D size) [P&P]",
+"sort_date": "1937",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Performances%20%26%20portrayals--1930-1940.",
+"title": "African Americans--Performances & portrayals--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Musical%20revues%20%26%20comedies--Illinois--Decatur--1930-1940.",
+"title": "Musical revues & comedies--Illinois--Decatur--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Chorus%20girls--1930-1940.",
+"title": "Chorus girls--1930-1940."
+}
+],
+"source_modified": "2007-11-14T10:31:38Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5471 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05400/3f05471_150px.jpg",
+"date": "[1937]",
+"created": "2016-04-20T09:55:22Z",
+"control_number": "98516900",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Decatur",
+"longitude": "",
+"title": "Illinois--Decatur"
+}
+],
+"creators": [],
+"created_published_date": "[1937]"
+}

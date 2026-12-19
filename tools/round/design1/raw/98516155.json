@@ -1,0 +1,124 @@
+{
+"source_created": "1998-09-21T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48865"
+],
+"title": "Birds of the world An illustrated natural history in popular style with 100 candid photos : A New York City, W.P.A. Federal Writers' Project book : American guide series.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48865r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516155/",
+"other_control_numbers": [
+"11722563"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jun 28 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Attributed to Sidney Jacobson.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 257",
+"label": null
+}
+],
+"modified": "2016-04-20T08:12:52Z",
+"summary": "Poster advertising WPA Federal Writers' Project illustrated guide to natural history of birds of the world.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Advertisements--1930-1940.",
+"title": "Advertisements--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516155/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48865_150px.jpg",
+"rights_information": "",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Writers%27%20Project",
+"role": "sponsor",
+"title": "Federal Writers' Project"
+}
+],
+"created_published": "N.Y.C. : WPA Federal Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98516155",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .J34, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=American%20guide%20series.",
+"title": "American guide series."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Pelicans--1930-1940.",
+"title": "Pelicans--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Toucans--1930-1940.",
+"title": "Toucans--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Books--1930-1940.",
+"title": "Books--1930-1940."
+}
+],
+"source_modified": "2004-12-23T12:46:14Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-965 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48865_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-20T08:12:52Z",
+"control_number": "98516155",
+"place": [],
+"creators": [],
+"created_published_date": "[between 1936 and 1939]"
+}

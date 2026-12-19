@@ -1,0 +1,107 @@
+{
+"source_created": "1998-08-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05295"
+],
+"title": "Free instruction in painting & drawing Art Teaching Division of the Federal Art Project, Works Progress Administration.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05295r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513647/",
+"other_control_numbers": [
+"11720298"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 9 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:54:50Z",
+"summary": "Poster announcing free art classes in painting and drawing, showing a stylized still life.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513647/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05295_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "N.Y.C. : WPA Federal Art Project, [between 1936 and 1938]",
+"title_translation": "",
+"id": "98513647",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B877, no. 5 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20education--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Art education--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2007-11-16T09:23:33Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5295 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05295_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2016-04-20T09:54:50Z",
+"control_number": "98513647",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Burroughs%2C%20Leslie%20Bryan",
+"role": "artist",
+"title": "Burroughs, Leslie Bryan"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}

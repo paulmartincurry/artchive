@@ -1,0 +1,103 @@
+{
+"source_created": "1996-12-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g05064",
+"https://hdl.loc.gov/loc.pnp/cph.3f05589"
+],
+"title": "Fruit store",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05064r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96525164/",
+"other_control_numbers": [
+"11688182"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Mar 24 1941.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Promotional goal: U.S. D32. 1941.",
+"label": null
+}
+],
+"modified": "2016-04-20T22:48:05Z",
+"summary": "Poster showing different kinds of fruit in store.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96525164/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05064_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "96525164",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .F7440, no. 1 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Fruit--1930-1950.",
+"title": "Fruit--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Stores%20%26%20shops--1930-1950.",
+"title": "Stores & shops--1930-1950."
+}
+],
+"source_modified": "2007-10-15T11:51:03Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-5064 (color film copy transparency)\nLC-USZC2-5589 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g05000/3g05000/3g05064_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-20T22:48:04Z",
+"control_number": "96525164",
+"place": [],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

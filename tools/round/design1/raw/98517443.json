@@ -1,0 +1,105 @@
+{
+"source_created": "1998-10-15T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48823"
+],
+"title": "Exhibit 1st anniversary Art Center : Visit your art center.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48823r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517443/",
+"other_control_numbers": [
+"11723764"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Nov 28 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 32",
+"label": null
+}
+],
+"modified": "2016-04-21T09:42:36Z",
+"summary": "Poster for Federal Art Project exhibition commemorating the first anniversary of the Art Center, 59 S. State St., Salt Lake City, Utah, showing a hand with an eye.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517443/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48823_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Utah : Federal Art Project, between 1936 and 1939]",
+"title_translation": "",
+"id": "98517443",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - UT .01 .E7951, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Utah--Salt%20Lake%20City--1930-1940.",
+"title": "Art exhibitions--Utah--Salt Lake City--1930-1940."
+}
+],
+"source_modified": "2007-10-15T10:20:55Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-923 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48823_150px.jpg",
+"date": "between 1936 and 1939]",
+"created": "2016-04-21T09:42:36Z",
+"control_number": "98517443",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Utah--Salt%20Lake%20City",
+"longitude": "",
+"title": "Utah--Salt Lake City"
+}
+],
+"creators": [],
+"created_published_date": "between 1936 and 1939]"
+}

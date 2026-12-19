@@ -1,0 +1,131 @@
+{
+"source_created": "1998-10-23T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.33811",
+"https://hdl.loc.gov/loc.pnp/cph.3b48724"
+],
+"title": "Mobilizing Michigan for farm and factory U.S. Employment Service survey conducted house to house by veteran's organizations.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/33800/33811r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518032/",
+"other_control_numbers": [
+"11724283"
+],
+"notes": [
+{
+"note": "Date stamped on recto: Jan 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 189",
+"label": null
+},
+{
+"note": "Exhibited: \"Maurice Merlin and the American Scene, 1930-1947\" at The Huntington Library, Art Collections, and Botanical Gardens, San Marino, CA, January 2013-April 2013.",
+"label": null
+}
+],
+"modified": "2016-04-21T02:28:13Z",
+"summary": "Poster announcing employment opportunities for farm and industrial laborers in Michigan, showing a hand holding a wrench and a man on a tractor.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518032/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/33800/33811_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Michigan : Michigan Art & Craft Project, W.P.A., [between 1941 and 1943]",
+"title_translation": "",
+"id": "98518032",
+"contents": "",
+"raw_collections": [
+"00",
+"001",
+"diof",
+"exh",
+"flickrwpa2pos16",
+"l4922",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - MICH .01 .M62, no. 1 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Economic%20%26%20industrial%20aspects--Michigan.",
+"title": "World War, 1939-1945--Economic & industrial aspects--Michigan."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Employment--Michigan--1940-1950.",
+"title": "Employment--Michigan--1940-1950."
+}
+],
+"source_modified": "2015-06-08T09:55:40Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-33811 (digital file from original item)\nLC-USZC2-824 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/33800/33811_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-21T02:28:13Z",
+"control_number": "98518032",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Michigan",
+"longitude": "",
+"title": "Michigan"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Merlin%2C%20Maurice",
+"role": "artist",
+"title": "Merlin, Maurice"
+}
+],
+"created_published_date": "[between 1941 and 1943]"
+}

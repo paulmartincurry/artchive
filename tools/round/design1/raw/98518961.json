@@ -1,0 +1,111 @@
+{
+"source_created": "1998-11-10T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48984"
+],
+"title": "Occupations related to industrial arts",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48984r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518961/",
+"other_control_numbers": [
+"11725110"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Nov 24 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T06:01:13Z",
+"summary": "Poster promoting occupations in the industrial arts, such as radio repairman, compositor, blue print worker, draftsman, teacher of industrial arts, pressman, cabinet maker, and electrician, showing cog wheel and factory.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518961/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48984_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Ohio : Federal Art Project in Ohio, WPA, 1937.",
+"title_translation": "",
+"id": "98518961",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .R33, no. 3 (C size) [P&P]",
+"sort_date": "1937",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Occupations--1930-1940.",
+"title": "Occupations--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Construction%20industry--Ohio--Cincinnati--1930-1940.",
+"title": "Construction industry--Ohio--Cincinnati--1930-1940."
+}
+],
+"source_modified": "2007-12-10T11:03:05Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1084 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48984_150px.jpg",
+"date": "1937.",
+"created": "2016-04-21T06:01:13Z",
+"control_number": "98518961",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio--Cincinnati",
+"longitude": "",
+"title": "Ohio--Cincinnati"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Radin%2C%20Peter",
+"role": "artist",
+"title": "Radin, Peter"
+}
+],
+"created_published_date": "1937."
+}

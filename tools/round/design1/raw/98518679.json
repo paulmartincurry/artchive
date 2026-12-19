@@ -1,0 +1,127 @@
+{
+"source_created": "1998-11-04T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48905"
+],
+"title": "Don't fight cancer alone Ask these agencies for advice [....]",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48905r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518679/",
+"other_control_numbers": [
+"11724854"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Sep 2 1938.",
+"label": null
+},
+{
+"note": "Caption continues: Your state or local medical society - Your state or local health department - Cancer committee or state medical societies - The Women's Field Army of The American Society for the Control of Cancer.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "U.S. Public Health Service in cooperation with the American Society for Control of Cancer.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 280",
+"label": null
+}
+],
+"modified": "2016-04-21T06:01:09Z",
+"summary": "Poster encouraging cancer patients to seek information from various agencies, showing a woman holding a caduceus and standing on a crab.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518679/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48905_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "NYC : Works Progress Administration Federal Art Project, [between 1936 and 1938]",
+"title_translation": "",
+"id": "98518679",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 11 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States.--Public%20Health%20Service--Public%20relations--1930-1940.",
+"title": "United States.--Public Health Service--Public relations--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Cancer--1930-1940.",
+"title": "Cancer--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Health care--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2007-11-15T12:17:23Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1005 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48905_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2016-04-21T06:01:09Z",
+"control_number": "98518679",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}

@@ -1,0 +1,111 @@
+{
+"source_created": "1998-06-17T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05225"
+],
+"title": "Big tent theatre - now playing - Abraham Lincoln, the great commoner",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05225r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98509674/",
+"other_control_numbers": [
+"11716682"
+],
+"notes": [
+{
+"note": "Attributed to Carken.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T02:27:08Z",
+"summary": "Poster for Federal Theatre Project presentation showing a head-and-shoulders portrait of Lincoln.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98509674/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05225_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[Illinois] : Federal Art Project, [1936]",
+"title_translation": "",
+"id": "98509674",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .C37, no. 2 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Lincoln%2C%20Abraham%2C--1809-1865--Portrayals.",
+"title": "Lincoln, Abraham,--1809-1865--Portrayals."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--Illinois--1930-1940.",
+"title": "Theatrical productions--Illinois--1930-1940."
+}
+],
+"source_modified": "2007-10-04T16:32:58Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5225 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05225_150px.jpg",
+"date": "[1936]",
+"created": "2016-04-21T02:27:08Z",
+"control_number": "98509674",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois",
+"longitude": "",
+"title": "Illinois"
+}
+],
+"creators": [],
+"created_published_date": "[1936]"
+}

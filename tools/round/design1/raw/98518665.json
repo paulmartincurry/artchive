@@ -1,0 +1,143 @@
+{
+"source_created": "1998-11-04T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48742"
+],
+"title": "History of civic services in the city of New York Fire Department No. 1 : Fire department founded by Petrus Stuyvesant.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48742r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518665/",
+"other_control_numbers": [
+"11724840"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 177",
+"label": null
+}
+],
+"modified": "2016-04-20T09:55:43Z",
+"summary": "Poster for Federal Art Project series on the history of civic services, showing Peter Stuyvesant directing bucket brigade to put out building fire in 1656.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518665/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48742_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[New York] : Mayor's Poster Project Emergency Relief Bureau, [1936]",
+"title_translation": "",
+"id": "98518665",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .B635, no. 6 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Stuyvesant%2C%20Peter%2C--1592-1672.",
+"title": "Stuyvesant, Peter,--1592-1672."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20%28N.Y.%29.--Fire%20Dept.--1650-1660.",
+"title": "New York (N.Y.).--Fire Dept.--1650-1660."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=History--New%20York%20%28State%29--New%20York--1650-1660.",
+"title": "History--New York (State)--New York--1650-1660."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Fire%20fighters--New%20York%20%28State%29--New%20York--1650-1660.",
+"title": "Fire fighters--New York (State)--New York--1650-1660."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Settlements--New%20York%20%28State%29--New%20York--1650-1660.",
+"title": "Settlements--New York (State)--New York--1650-1660."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Municipal%20services--New%20York%20%28State%29--New%20York--1650-1660.",
+"title": "Municipal services--New York (State)--New York--1650-1660."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=New%20York%20%28N.Y.%29--1650-1660.",
+"title": "New York (N.Y.)--1650-1660."
+}
+],
+"source_modified": "2007-11-15T12:18:26Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-842 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48742_150px.jpg",
+"date": "[1936]",
+"created": "2016-04-20T09:55:42Z",
+"control_number": "98518665",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York--New%20York",
+"longitude": "",
+"title": "New York--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Bock%2C%20Vera",
+"role": "artist",
+"title": "Bock, Vera"
+}
+],
+"created_published_date": "[1936]"
+}

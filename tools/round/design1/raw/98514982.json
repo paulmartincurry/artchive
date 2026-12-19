@@ -1,0 +1,138 @@
+{
+"source_created": "1998-09-03T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.41974",
+"https://hdl.loc.gov/loc.pnp/cph.3b48780"
+],
+"title": "W.P.A. Federal Music Project of New York City [presents] two chamber operas, \"The romance of robot\" [and] \"La serva padrona\"",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41974r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98514982/",
+"other_control_numbers": [
+"11721511"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 245",
+"label": null
+},
+{
+"note": "Forms part of: Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Exhibited: \"Robotics\" at the Vitra Design Museum, Weil am Rhein, Germany, February - May 2017, at additional venues thru March 2018.",
+"label": null
+}
+],
+"modified": "2016-06-14T05:11:12Z",
+"summary": "Poster for Federal Music Project presentation of \"The Romance of Robot\" a romantic satire by Frederic Hart and Tillman Breiseth, and \"La Serva Padrona\" a comic interlude by Pergolesi; dramatic production devised and directed by Felix Brentano, with Paul Vellucci, music director, and Felicia Sorel, choreographer, at the W.P.A. Theatre of Music, 254 West 54th Street, New York City.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1950.",
+"title": "Theatrical posters--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98514982/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; sheet 55.8 x 35.7 cm.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41974_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Pergolesi%2C%20Giovanni%20Battista%2C%201710-1736.",
+"role": "",
+"title": "Pergolesi, Giovanni Battista, 1710-1736."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Vellucci%2C%20Paul.",
+"role": "",
+"title": "Vellucci, Paul."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Music%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Music Project (U.S.)"
+}
+],
+"created_published": "NYC : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98514982",
+"contents": "",
+"raw_collections": [
+"00",
+"001",
+"diof",
+"exh",
+"l5091",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .01 .T89, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Operas%20%26%20operettas--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Operas & operettas--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Romances--1930-1950.",
+"title": "Romances--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Comedies--1930-1950.",
+"title": "Comedies--1930-1950."
+}
+],
+"source_modified": "2016-06-13T08:44:50Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-41974 (digital file from original print)\nLC-USZC2-880 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41974_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-06-14T05:11:12Z",
+"control_number": "98514982",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

@@ -1,0 +1,142 @@
+{
+"source_created": "1996-01-25T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g04165",
+"https://hdl.loc.gov/loc.pnp/cph.3f05576"
+],
+"title": "Information - Brookfield Zoo",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04165r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Waltrip.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96501239/",
+"other_control_numbers": [
+"11667233"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Aug 15 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress)",
+"label": null
+},
+{
+"note": "Promotional goal: U.S. K5. 1938.",
+"label": null
+}
+],
+"modified": "2016-04-20T04:06:22Z",
+"summary": "Poster for the Brookfield Zoo, showing hippopotamuses superimposed over outline of Africa.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Advertisements--1930-1940.",
+"title": "Advertisements--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96501239/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04165_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Ill. : Federal Art Project, WPA, [between 1936 and 1938]",
+"title_translation": "",
+"id": "96501239",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .W36, no. 2 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Zoos--Illinois--Chicago--1930-1940.",
+"title": "Zoos--Illinois--Chicago--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Hippopotamuses--Illinois--1930-1940.",
+"title": "Hippopotamuses--Illinois--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Brookfield%20Zoo%20%28Ill.%29--1930-1940.",
+"title": "Brookfield Zoo (Ill.)--1930-1940."
+}
+],
+"source_modified": "2007-11-27T15:38:14Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-4165 (color film copy transparency)\nLC-USZC2-5576 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04165_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2016-04-20T04:06:22Z",
+"control_number": "96501239",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois",
+"longitude": "",
+"title": "Illinois"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Brookfield%20Zoo%20",
+"longitude": "",
+"title": "Illinois--Brookfield Zoo "
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Waltrip%2C%20Mildred",
+"role": "artist",
+"title": "Waltrip, Mildred"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}

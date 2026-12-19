@@ -1,0 +1,115 @@
+{
+"source_created": "1992-01-11T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f03739"
+],
+"title": "51st annual exhibition - American painting and sculpture",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f03000/3f03700/3f03739r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/92500653/",
+"other_control_numbers": [
+"11592538"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Date stamped on verso: Nov 1 1940.",
+"label": null
+}
+],
+"modified": "2016-04-21T05:38:50Z",
+"summary": "Poster for art exhibition at the Art Institute of Chicago, November 14 to January 5, showing part of an American flag.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1940.",
+"title": "Exhibition posters--1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940.",
+"title": "Screen prints--Color--1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/92500653/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f03000/3f03700/3f03739_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Chicago : Illinois WPA Art Project, 1940.",
+"title_translation": "",
+"id": "92500653",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .01 .A565, no. 1 (B size) [P&P]",
+"sort_date": "1940",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20Institute%20of%20Chicago--Exhibitions%20%26%20displays--Illinois--Chicago--1940.",
+"title": "Art Institute of Chicago--Exhibitions & displays--Illinois--Chicago--1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Flags--American--1940.",
+"title": "Flags--American--1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Illinois--Chicago--1940.",
+"title": "Art exhibitions--Illinois--Chicago--1940."
+}
+],
+"source_modified": "2007-10-04T15:35:14Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-3739 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f03000/3f03700/3f03739_150px.jpg",
+"date": "1940.",
+"created": "2016-04-21T05:38:50Z",
+"control_number": "92500653",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+}
+],
+"creators": [],
+"created_published_date": "1940."
+}

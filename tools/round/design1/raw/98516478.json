@@ -1,0 +1,152 @@
+{
+"source_created": "1998-09-25T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmscd.04572",
+"https://hdl.loc.gov/loc.pnp/cph.3f05373"
+],
+"title": "\"Battle hymn\" a new play about John Brown of Harpers Ferry by Michael Blankfort and Michael Gold At the Experimental Theatre.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/04500/04572r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516478/",
+"other_control_numbers": [
+"11722863"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Exhibited: \"The Declaration’s Promise: A Revolutionary Idea\" at the Treasures Gallery, Library of Congress, Washington, D.C., June 29, 2026 - January 8, 2027.",
+"label": null
+}
+],
+"modified": "2026-02-24T05:38:14Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Battle Hymn\" at the Experimental Theatre, east of Broadway, showing a silhouette of John Brown.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Drama.--https%3A//id.loc.gov/authorities/genreForms/gf2014026297",
+"title": "Drama.--https://id.loc.gov/authorities/genreForms/gf2014026297"
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1950.",
+"title": "Theatrical posters--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516478/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; sheet 55.9 x 35.6 cm",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/04500/04572_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Blankfort%2C%20Michael%2C%201907-",
+"role": "",
+"title": "Blankfort, Michael, 1907-"
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Gold%2C%20Michael%2C%201893-1967.",
+"role": "",
+"title": "Gold, Michael, 1893-1967."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28New%20York%2C%20N.Y.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (New York, N.Y.)"
+}
+],
+"created_published": "[New York : Federal Art Project, between 1936 and 1941]",
+"title_translation": "",
+"id": "98516478",
+"contents": "",
+"raw_collections": [
+"00",
+"01",
+"139",
+"2",
+"diof",
+"exh",
+"l5340",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .G655, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Brown%2C%20John%2C--1800-1859--Drama.",
+"title": "Brown, John,--1800-1859--Drama."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Historical%20dramas--1930-1950.",
+"title": "Historical dramas--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Theatrical productions--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Harpers%20Ferry%20%28W.%20Va.%29--History--John%20Brown%27s%20Raid%2C%201859.",
+"title": "Harpers Ferry (W. Va.)--History--John Brown's Raid, 1859."
+}
+],
+"source_modified": "2026-02-17T19:33:51Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmscd-04572 (digital file from original)\nLC-USZC2-5373 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/04500/04572_150px.jpg",
+"date": "between 1936 and 1941]",
+"created": "2026-02-24T05:38:10Z",
+"control_number": "98516478",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Harpers%20Ferry%20%28W.%20Va.%29",
+"longitude": "",
+"title": "Harpers Ferry (W. Va.)"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Goldschmidt%2C%20George",
+"role": "artist",
+"title": "Goldschmidt, George"
+}
+],
+"created_published_date": "between 1936 and 1941]"
+}

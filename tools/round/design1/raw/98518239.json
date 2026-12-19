@@ -1,0 +1,115 @@
+{
+"source_created": "1998-10-27T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49070"
+],
+"title": "Blackout means black",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49070r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "CH.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518239/",
+"other_control_numbers": [
+"11724455"
+],
+"notes": [
+{
+"note": "Issued by the Oakland Defense Council.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 271",
+"label": null
+}
+],
+"modified": "2016-04-20T04:14:57Z",
+"summary": "Poster reminding citizens of complete blackouts as a civil defense procedure.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.",
+"title": "War posters--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518239/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49070_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Oakland, [Ca.] : W.P.A. Art Program, [between 1941 and 1943]",
+"title_translation": "",
+"id": "98518239",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - CA .H05, no. 1 (C size) [P&P]",
+"sort_date": "1941",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=World%20War%2C%201939-1945--Civil%20defense--California--Oakland.",
+"title": "World War, 1939-1945--Civil defense--California--Oakland."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=War%20blackouts--California--Oakland--1940-1950.",
+"title": "War blackouts--California--Oakland--1940-1950."
+}
+],
+"source_modified": "2007-10-04T16:37:18Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1170 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49070_150px.jpg",
+"date": "[between 1941 and 1943]",
+"created": "2016-04-20T04:14:57Z",
+"control_number": "98518239",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=California--Oakland",
+"longitude": "",
+"title": "California--Oakland"
+}
+],
+"creators": [],
+"created_published_date": "[between 1941 and 1943]"
+}

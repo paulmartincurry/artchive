@@ -1,0 +1,121 @@
+{
+"source_created": "1998-10-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48817"
+],
+"title": "Children's drawings",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48817r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517079/",
+"other_control_numbers": [
+"11723410"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 9 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2019-09-17T18:23:02Z",
+"summary": "Poster for Federal Art Project exhibition of children's drawings at the Federal Art Gallery, 4300 Euclid Ave., showing drawing of a clown by Charles Golphin, age 10.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517079/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48817_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Work%20Projects%20Administration%20Poster%20Collection%20%28Library%20of%20Congress%29%20DLC",
+"role": "",
+"title": "Work Projects Administration Poster Collection (Library of Congress) DLC"
+}
+],
+"created_published": "Ohio : Federal Art Project, W.P.A., 1939.",
+"title_translation": "",
+"id": "98517079",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .S57, no. 1 (B size) [P&P]",
+"sort_date": "1939",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Ohio--1930-1940.",
+"title": "Art exhibitions--Ohio--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Clowns--1930-1940.",
+"title": "Clowns--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children%27s%20art--1930-1940.",
+"title": "Children's art--1930-1940."
+}
+],
+"source_modified": "2019-07-19T09:02:20Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-917 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48817_150px.jpg",
+"date": "1939.",
+"created": "2019-09-17T18:23:01Z",
+"control_number": "98517079",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio",
+"longitude": "",
+"title": "Ohio"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Vander%20Sluis%2C%20George%2C%201915-1984",
+"role": "artist",
+"title": "Vander Sluis, George, 1915-1984"
+}
+],
+"created_published_date": "1939."
+}

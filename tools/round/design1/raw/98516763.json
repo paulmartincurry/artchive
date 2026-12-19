@@ -1,0 +1,132 @@
+{
+"source_created": "1998-10-01T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.41975",
+"https://hdl.loc.gov/loc.pnp/cph.3f05399"
+],
+"title": "Learn to swim campaign Classes for all ages forming in all pools /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41975r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Wagner.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516763/",
+"other_control_numbers": [
+"11723128"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "Date stamped on verso: Jul 22 1940.",
+"label": null
+},
+{
+"note": "Poster design by John Wagner.",
+"label": null
+},
+{
+"note": "Forms part of: Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Exhibited: \"New York at Its Core\" at the Museum of the City of New York, New York, N.Y., November 2016 - December 2017.",
+"label": null
+}
+],
+"modified": "2016-07-05T03:42:57Z",
+"summary": "Poster for New York Department of Parks announcing classes forming for swimming lessons, showing African Americans on one side and white children on the other.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516763/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; sheet 55.9 x 35.6 cm.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41975_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "New York : New York City W.P.A. Art Project, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98516763",
+"contents": "",
+"raw_collections": [
+"00",
+"001",
+"diof",
+"exh",
+"l5094",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .W33, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Swimming--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Swimming--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Diving--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Diving--New York (State)--New York--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Segregation--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Segregation--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2016-06-28T15:35:19Z",
+"part_of": "Work Projects Administration poster collection (Library of Congress)",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-41975 (digital file from original print)\nLC-USZC2-5399 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/41900/41975_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2016-07-05T03:42:57Z",
+"control_number": "98516763",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1940]"
+}

@@ -1,0 +1,115 @@
+{
+"source_created": "1998-06-16T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48753"
+],
+"title": "Poster show--at the Hull House ... in Benedict Art Gallery",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48753r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98509552/",
+"other_control_numbers": [
+"11716576"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Feb 24 1940.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles: Wheatly Press, c1987, no. 39",
+"label": null
+}
+],
+"modified": "2017-11-21T04:57:18Z",
+"summary": "Poster for Illinois Art Project poster show March 1 to 31.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98509552/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48753_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[Illinois] : WPA Illinois Art Project, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98509552",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .01 .P65, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Hull%20House%20%28Chicago%2C%20Ill.%29--Exhibitions%20%26%20displays--1930-1940.",
+"title": "Hull House (Chicago, Ill.)--Exhibitions & displays--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Illinois--Chicago--1930-1940.",
+"title": "Art exhibitions--Illinois--Chicago--1930-1940."
+}
+],
+"source_modified": "2017-11-07T10:49:42Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-853 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48700/3b48753_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2017-11-21T04:57:18Z",
+"control_number": "98509552",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1940]"
+}

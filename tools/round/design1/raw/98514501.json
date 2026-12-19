@@ -1,0 +1,136 @@
+{
+"source_created": "1998-08-26T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/ppmsca.38340",
+"https://hdl.loc.gov/loc.pnp/cph.3b48848"
+],
+"title": "Syphilis False shame and fear may destroy your future : Have your blood tested.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/ppmsca/38300/38340r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98514501/",
+"other_control_numbers": [
+"11721061"
+],
+"notes": [
+{
+"note": "Title from item.",
+"label": null
+},
+{
+"note": "Date stamped on verso: Nov 8 1938.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 299",
+"label": null
+},
+{
+"note": "Forms part of: Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Exhibited: \"Works Progress Administration (WPA)\" at the Memorial Art Gallery, University of Rochester, Rochester, N.Y., Oct. 2015 - Jan. 2016.",
+"label": null
+}
+],
+"modified": "2016-04-21T02:27:47Z",
+"summary": "Poster for treatment of syphilis, showing a man and a woman bowing their heads in shame.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98514501/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color ; 55.9 x 35.6 cm (board)",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/ppmsca/38300/38340_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Rochester, N.Y.] : WPA Federal Art Project, [between 1936 and 1938]",
+"title_translation": "",
+"id": "98514501",
+"contents": "",
+"raw_collections": [
+"00",
+"007",
+"diof",
+"exh",
+"l4990",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .K737, no. 3 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Syphilis--New%20York%20%28State%29--1930-1940.",
+"title": "Syphilis--New York (State)--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Blood%20testing--New%20York%20%28State%29--1930-1940.",
+"title": "Blood testing--New York (State)--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Health%20care--New%20York%20%28State%29--1930-1940.",
+"title": "Health care--New York (State)--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Disgrace--1930-1940.",
+"title": "Disgrace--1930-1940."
+}
+],
+"source_modified": "2014-07-16T16:10:55Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-DIG-ppmsca-38340 (digital file from original poster)\nLC-USZC2-948 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+"service_low": "https://cdn.loc.gov/service/pnp/ppmsca/38300/38340_150px.jpg",
+"date": "[between 1936 and 1938]",
+"created": "2016-04-21T02:27:46Z",
+"control_number": "98514501",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29",
+"longitude": "",
+"title": "New York (State)"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Krause%2C%20Erik%20Hans%2C%201899-1990",
+"role": "artist",
+"title": "Krause, Erik Hans, 1899-1990"
+}
+],
+"created_published_date": "[between 1936 and 1938]"
+}

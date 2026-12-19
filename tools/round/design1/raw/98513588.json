@@ -1,0 +1,111 @@
+{
+"source_created": "1998-08-13T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48859"
+],
+"title": "Exhibition of oil paintings by artists in the easel division of the W.P.A. Federal Art Project at the W.P.A. Federal Art Project Gallery",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48859r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513588/",
+"other_control_numbers": [
+"11720246"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 50",
+"label": null
+}
+],
+"modified": "2016-04-20T08:12:21Z",
+"summary": "Poster for exhibition of oil paintings at the W.P.A. Federal Art Project Gallery, 7 East 38th Street, New York City, New York, showing painting equipment.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1950.",
+"title": "Exhibition posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513588/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48859_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "N.Y.C. : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98513588",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .F6, no. 6 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--New%20York%20%28State%29--New%20York--1930-1950.",
+"title": "Art exhibitions--New York (State)--New York--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Oil%20paintings--1930-1950.",
+"title": "Oil paintings--1930-1950."
+}
+],
+"source_modified": "2007-11-16T10:08:19Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-959 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48859_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-20T08:12:20Z",
+"control_number": "98513588",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Floethe%2C%20Richard",
+"role": "artist",
+"title": "Floethe, Richard"
+}
+],
+"created_published_date": "[between 1936 and 1941]"
+}

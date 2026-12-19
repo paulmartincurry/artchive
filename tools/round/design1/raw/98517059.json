@@ -1,0 +1,107 @@
+{
+"source_created": "1998-10-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48815"
+],
+"title": "A road to future success - learning Free : Enroll - Federal adult schools : Many courses - many places - informal teaching.",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48815r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517059/",
+"other_control_numbers": [
+"11723391"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Apr 27 1938.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:28:06Z",
+"summary": "Poster announcing free adult education classes and encouraging adults to return to school, showing outline of building.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517059/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48815_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Columbus, Ohio : Federal Art Project, 1938.",
+"title_translation": "",
+"id": "98517059",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .R458, no. 2 (B size) [P&P]",
+"sort_date": "1938",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Adult%20education--Ohio--Columbus--1930-1940.",
+"title": "Adult education--Ohio--Columbus--1930-1940."
+}
+],
+"source_modified": "2007-12-10T11:05:33Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-915 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48815_150px.jpg",
+"date": "1938.",
+"created": "2016-04-20T14:28:06Z",
+"control_number": "98517059",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus",
+"longitude": "",
+"title": "Ohio--Columbus"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Rentschler%2C%20Fred",
+"role": "artist",
+"title": "Rentschler, Fred"
+}
+],
+"created_published_date": "1938."
+}

@@ -1,0 +1,108 @@
+{
+"source_created": "1998-10-30T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49072"
+],
+"title": "Work with care",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49072r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518435/",
+"other_control_numbers": [
+"11724622"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Mar 27 1937.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 236",
+"label": null
+}
+],
+"modified": "2016-04-20T09:55:38Z",
+"summary": "Poster encouraging safety in the workplace, showing machinery.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Woodcuts--Color--1930-1940.",
+"title": "Woodcuts--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518435/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : woodcut, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49072_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "Pennsylvania : WPA Federal Art Project, [1936 or 1937]",
+"title_translation": "",
+"id": "98518435",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .S56, no. 2 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Saftey--1930-1940.",
+"title": "Saftey--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Machinery--1930-1940.",
+"title": "Machinery--1930-1940."
+}
+],
+"source_modified": "2007-12-10T11:29:00Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1172 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49072_150px.jpg",
+"date": "[1936 or 1937]",
+"created": "2016-04-20T09:55:38Z",
+"control_number": "98518435",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Sherman%2C%20Nathan",
+"role": "artist",
+"title": "Sherman, Nathan"
+}
+],
+"created_published_date": "[1936 or 1937]"
+}

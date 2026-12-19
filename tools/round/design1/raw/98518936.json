@@ -1,0 +1,104 @@
+{
+"source_created": "1998-11-10T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48987"
+],
+"title": "Occupations related to mathematics",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48987r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Blanche L. Anish.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518936/",
+"other_control_numbers": [
+"11725085"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T09:43:00Z",
+"summary": "Poster promoting occupations that require a background in mathematics, such as mathematics teacher, calculating machine operator, mechanical engineer, accounting auditor bookkeeper, actuary statistician.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1950.",
+"title": "Posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518936/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48987_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Ohio] : Federal Art Project, [between 1936 and 1941]",
+"title_translation": "",
+"id": "98518936",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .A59, no. 9 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Employment--1930-1950.",
+"title": "Employment--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Mathematics--1930-1950.",
+"title": "Mathematics--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Occupations--1930-1950.",
+"title": "Occupations--1930-1950."
+}
+],
+"source_modified": "2007-11-15T12:07:23Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1087 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48900/3b48987_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-21T09:43:00Z",
+"control_number": "98518936",
+"place": [],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Anish%2C%20Blanche%20L.",
+"role": "artist",
+"title": "Anish, Blanche L."
+}
+],
+"created_published_date": "[between 1936 and 1941]"
+}

@@ -1,0 +1,119 @@
+{
+"source_created": "1998-11-02T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49064"
+],
+"title": "Port of Philadelphia",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49064r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518510/",
+"other_control_numbers": [
+"11724695"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Nov 6 1936.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Blocks by Domenic Rotoli.",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 139",
+"label": null
+}
+],
+"modified": "2016-04-20T04:15:02Z",
+"summary": "Poster promoting Philadelphia, showing railroad freight cars at the Port of Philadelphia.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Woodcuts--Color--1930-1940.",
+"title": "Woodcuts--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518510/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : woodblock, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49064_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Pennsylvania : WPA Federal Art Project, 1936]",
+"title_translation": "",
+"id": "98518510",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .M83, no. 5a (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Shipping--Pennsylvania--Philadelphia--1930-1940.",
+"title": "Shipping--Pennsylvania--Philadelphia--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Railroad%20freight%20cars--Pennsylvania--Philadelphia--1930-1940.",
+"title": "Railroad freight cars--Pennsylvania--Philadelphia--1930-1940."
+}
+],
+"source_modified": "2007-12-10T10:45:17Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1164 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49064_150px.jpg",
+"date": "1936]",
+"created": "2016-04-20T04:15:02Z",
+"control_number": "98518510",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania--Philadelphia",
+"longitude": "",
+"title": "Pennsylvania--Philadelphia"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Muchley%2C%20Robert",
+"role": "artist",
+"title": "Muchley, Robert"
+}
+],
+"created_published_date": "1936]"
+}

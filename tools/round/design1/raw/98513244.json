@@ -1,0 +1,115 @@
+{
+"source_created": "1998-08-11T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05286"
+],
+"title": "WPA exhibition [of] Dorothy Loeb [and] Blanche Lazzell Federal Art Gallery, 77 Newbury St. Boston /",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05286r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Nason.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98513244/",
+"other_control_numbers": [
+"11719937"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Mar 25 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T09:54:48Z",
+"summary": "Poster announcing WPA exhibition featuring Dorothy Loeb and Blanche Lazzell at the Federal Art Gallery, 77 Newbury St., Boston, Mass., showing an easel and flowers in a vase.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98513244/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05286_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Boston, Ma. : Federal Art Project,] 1939.",
+"title_translation": "",
+"id": "98513244",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - MASS .N38, no. 2b (B size) [P&P]",
+"sort_date": "1939",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Loeb%2C%20Dorothy.",
+"title": "Loeb, Dorothy."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Lazzell%2C%20Blanche.",
+"title": "Lazzell, Blanche."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Massachusetts--Boston--1930-1940.",
+"title": "Art exhibitions--Massachusetts--Boston--1930-1940."
+}
+],
+"source_modified": "2007-11-27T16:17:55Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5286 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05286_150px.jpg",
+"date": "1939.",
+"created": "2016-04-20T09:54:48Z",
+"control_number": "98513244",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Massachusetts--Boston",
+"longitude": "",
+"title": "Massachusetts--Boston"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Nason%2C%20Ben",
+"role": "artist",
+"title": "Nason, Ben"
+}
+],
+"created_published_date": "1939."
+}

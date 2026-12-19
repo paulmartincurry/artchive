@@ -1,0 +1,131 @@
+{
+"source_created": "1998-11-05T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05670"
+],
+"title": "Pennsylvania The little red schoolhouse /",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05600/3f05670r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "Katherine Milhous.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98518751/",
+"other_control_numbers": [
+"11724915"
+],
+"notes": [
+{
+"note": "Signed in pencil by the artist.",
+"label": null
+},
+{
+"note": "No. 106.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2021-08-06T01:40:44Z",
+"summary": "Poster promoting Pennsylvania, showing children from a religious community attending school.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Lithographs--Color--1930-1940.",
+"title": "Lithographs--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Travel%20posters--1930-1940.",
+"title": "Travel posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98518751/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : lithograph, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05600/3f05670_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Pennsylvania] : Pennsylvania Art Project, WPA, [between 1936 and 1940]",
+"title_translation": "",
+"id": "98518751",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - PA .M54, no. 4 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Pennsylvania%20Dutch--1930-1940.",
+"title": "Pennsylvania Dutch--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Tourism--Pennsylvania--1930-1940.",
+"title": "Tourism--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Schools--Pennsylvania--1930-1940.",
+"title": "Schools--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=School%20children--Pennsylvania--1930-1940.",
+"title": "School children--Pennsylvania--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Frakturs%20%28Illumination%29--1930-1940.",
+"title": "Frakturs (Illumination)--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Pennsylvania--1930-1940.",
+"title": "Pennsylvania--1930-1940."
+}
+],
+"source_modified": "2020-12-17T18:53:11Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5670 (color film copy slide)\nLC-USZCN4-206 (color film copy neg.)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05600/3f05670_150px.jpg",
+"date": "[between 1936 and 1940]",
+"created": "2021-08-06T01:40:42Z",
+"control_number": "98518751",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Pennsylvania",
+"longitude": "",
+"title": "Pennsylvania"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Milhous%2C%20Katherine%2C%201894-1977",
+"role": "artist",
+"title": "Milhous, Katherine, 1894-1977"
+}
+],
+"created_published_date": "[between 1936 and 1940]"
+}

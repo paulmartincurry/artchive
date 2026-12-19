@@ -1,0 +1,126 @@
+{
+"source_created": "1998-09-29T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49060"
+],
+"title": "Federal Theatre presents Bernard Shaw's \"On the rocks\"",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49060r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "BL.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98516604/",
+"other_control_numbers": [
+"11722975"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jan 5 1939.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 117",
+"label": null
+}
+],
+"modified": "2016-04-20T04:14:39Z",
+"summary": "Poster for Federal Theatre Project presentation of \"On the Rocks\" at Daly's Theatre, 63rd St. east of Broadway, New York City.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1940.",
+"title": "Exhibition posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98516604/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49060_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Shaw%2C%20Bernard%2C%201856-1950.",
+"role": "",
+"title": "Shaw, Bernard, 1856-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28New%20York%2C%20N.Y.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (New York, N.Y.)"
+}
+],
+"created_published": "N.Y.C. : WPA Federal Art Project, [between 1936 and 1939]",
+"title_translation": "",
+"id": "98516604",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - NY .L37, no. 2 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--New%20York%20%28State%29--New%20York--1930-1940.",
+"title": "Theatrical productions--New York (State)--New York--1930-1940."
+}
+],
+"source_modified": "2007-11-20T11:20:17Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1160 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49060_150px.jpg",
+"date": "[between 1936 and 1939]",
+"created": "2016-04-20T04:14:39Z",
+"control_number": "98516604",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York",
+"longitude": "",
+"title": "New York (State)--New York"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Lassen%2C%20B.",
+"role": "artist",
+"title": "Lassen, B."
+}
+],
+"created_published_date": "[between 1936 and 1939]"
+}

@@ -1,0 +1,119 @@
+{
+"source_created": "1998-10-21T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b49049"
+],
+"title": "Myra Kinch & group \"Festival of modern dance\"",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49049r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517806/",
+"other_control_numbers": [
+"11724088"
+],
+"notes": [
+{
+"note": "Sponsored by Santa Ana Jr. College student loan fund.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-21T06:00:56Z",
+"summary": "Poster for Federal Theatre Project presentation of \"Myra Kinch and Group\" in a concert of modern dance at the Santa Ana High School auditorium, Santa Ana, Calif., showing a dancer flinging her skirt wide.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Dance%20posters--1930-1940.",
+"title": "Dance posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517806/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49049_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "[California : Federal Art Project, 1938]",
+"title_translation": "",
+"id": "98517806",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - CA .01 .M91, no. 1 (C size) [P&P]",
+"sort_date": "1938",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Santa%20Ana%20College--Exhibitions%20%26%20displays--1930-1940.",
+"title": "Santa Ana College--Exhibitions & displays--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Kinch%2C%20Myra--Performances.",
+"title": "Kinch, Myra--Performances."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--California--Santa%20Ana--1930-1940.",
+"title": "Theatrical productions--California--Santa Ana--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Dance--California--Santa%20Ana--1930-1940.",
+"title": "Dance--California--Santa Ana--1930-1940."
+}
+],
+"source_modified": "2007-11-14T10:10:33Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-1149 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b49000/3b49000/3b49049_150px.jpg",
+"date": "1938]",
+"created": "2016-04-21T06:00:56Z",
+"control_number": "98517806",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=California--Santa%20Ana",
+"longitude": "",
+"title": "California--Santa Ana"
+}
+],
+"creators": [],
+"created_published_date": "1938]"
+}

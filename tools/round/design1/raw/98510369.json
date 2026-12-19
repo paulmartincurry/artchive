@@ -1,0 +1,107 @@
+{
+"source_created": "1998-06-30T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05261"
+],
+"title": "John Sharp - exhibition, February 1-15, water colors, Ottumwa Art Center",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05261r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "designed & processed by Iowa Art Program, W.P.A.",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98510369/",
+"other_control_numbers": [
+"11717333"
+],
+"notes": [
+{
+"note": "Date stamped on verso: Jan 13 1941.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:27:20Z",
+"summary": "Poster for exhibition of watercolors by John Sharp.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1930-1950.",
+"title": "Exhibition posters--1930-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1950.",
+"title": "Screen prints--Color--1930-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98510369/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05261_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[Iowa] : Iowa Art Program, W.P.A., [between 1936 and 1941]",
+"title_translation": "",
+"id": "98510369",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - IOWA .01 .J645, no. 1 (B size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Art%20exhibitions--Iowa--Ottumwa--1930-1950.",
+"title": "Art exhibitions--Iowa--Ottumwa--1930-1950."
+}
+],
+"source_modified": "2007-11-05T11:41:22Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5261 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05261_150px.jpg",
+"date": "[between 1936 and 1941]",
+"created": "2016-04-20T14:27:20Z",
+"control_number": "98510369",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Iowa--Ottumwa",
+"longitude": "",
+"title": "Iowa--Ottumwa"
+}
+],
+"creators": [],
+"created_published_date": "[between 1936 and 1941]"
+}

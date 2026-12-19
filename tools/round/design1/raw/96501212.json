@@ -1,0 +1,130 @@
+{
+"source_created": "1996-01-25T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g04164",
+"https://hdl.loc.gov/loc.pnp/cph.3f05557"
+],
+"title": "Visit the Brookfield Zoo free Thursday, Saturday, Sunday",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04164r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/96501212/",
+"other_control_numbers": [
+"11667229"
+],
+"notes": [
+{
+"note": "Hand-written on verso: 10/13/36.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress)",
+"label": null
+},
+{
+"note": "Designed by Carken.",
+"label": null
+}
+],
+"modified": "2016-04-20T04:06:21Z",
+"summary": "Poster for the Brookfield Zoo announcing days when entrance to the Zoo is free, showing a polar bear.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Advertisements--1930-1940.",
+"title": "Advertisements--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/96501212/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04164_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [],
+"created_published": "[Illinois] : Federal Art Project, [1936]",
+"title_translation": "",
+"id": "96501212",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .C37, no. 9 (C size) [P&P]",
+"sort_date": "1936",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Zoos--Illinois--Chicago--1930-1940.",
+"title": "Zoos--Illinois--Chicago--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Polar%20bears--Illinois--1930-1940.",
+"title": "Polar bears--Illinois--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Brookfield%20Zoo%20%28Ill.%29--1930-1940.",
+"title": "Brookfield Zoo (Ill.)--1930-1940."
+}
+],
+"source_modified": "2007-11-15T10:50:46Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-4164 (color film copy transparency)\nLC-USZC2-5557 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g04000/3g04100/3g04164_150px.jpg",
+"date": "[1936]",
+"created": "2016-04-20T04:06:21Z",
+"control_number": "96501212",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Chicago",
+"longitude": "",
+"title": "Illinois--Chicago"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois",
+"longitude": "",
+"title": "Illinois"
+},
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois--Brookfield%20Zoo%20",
+"longitude": "",
+"title": "Illinois--Brookfield Zoo "
+}
+],
+"creators": [],
+"created_published_date": "[1936]"
+}

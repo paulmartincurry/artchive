@@ -1,0 +1,111 @@
+{
+"source_created": "1998-06-19T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3f05218"
+],
+"title": "September - back to work - back to school - back to BOOKS",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05218r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "V. Donaghue",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98509757/",
+"other_control_numbers": [
+"11716757"
+],
+"notes": [
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T08:10:48Z",
+"summary": "Poster promoting reading and library use, showing children near bookshelves.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.",
+"title": "Posters--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98509757/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05218_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "Chicago : Illinois WPA Art Project, [1940]",
+"title_translation": "",
+"id": "98509757",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - ILL .D63, no. 2 (B size) [P&P]",
+"sort_date": "1940",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Children--1930-1940.",
+"title": "Children--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Reading--1930-1940.",
+"title": "Reading--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Books--Illinois--1930-1940.",
+"title": "Books--Illinois--1930-1940."
+}
+],
+"source_modified": "2007-11-14T11:54:50Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-5218 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05200/3f05218_150px.jpg",
+"date": "[1940]",
+"created": "2016-04-20T08:10:44Z",
+"control_number": "98509757",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Illinois",
+"longitude": "",
+"title": "Illinois"
+}
+],
+"creators": [],
+"created_published_date": "[1940]"
+}

@@ -1,0 +1,116 @@
+{
+"source_created": "2000-10-31T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3g08142"
+],
+"title": "Handle with care",
+"related_items": [],
+"medium_brief": "1 print (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g08000/3g08100/3g08142r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/00652398/",
+"other_control_numbers": [
+"12216709"
+],
+"notes": [
+{
+"note": "Jan. 21 '43.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+},
+{
+"note": "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos",
+"label": null
+}
+],
+"modified": "2016-04-21T02:33:34Z",
+"summary": "Poster promoting safe driving showing a traffic signal and a steering wheel.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--1940-1950.",
+"title": "Posters--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.",
+"title": "Screen prints--Color--1940-1950."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/00652398/marc/",
+"mediums": [
+{
+"medium": "1 print (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g08000/3g08100/3g08142_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project",
+"role": "sponsor",
+"title": "Federal Art Project"
+}
+],
+"created_published": "[Missouri] : Missouri W.P.A. Art Project, 1943.",
+"title_translation": "",
+"id": "00652398",
+"contents": "",
+"raw_collections": [
+"diof",
+"flickrwpapos07",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - MO .01 .H23, no. 1 (D size) [P&P]",
+"sort_date": "1943",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Traffic%20signs%20%26%20signals--Missouri--1940-1950.",
+"title": "Traffic signs & signals--Missouri--1940-1950."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Steering%20wheels--1940-1950.",
+"title": "Steering wheels--1940-1950."
+}
+],
+"source_modified": "2011-12-12T17:44:16Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC4-8142 (color film copy transparency)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3g00000/3g08000/3g08100/3g08142_150px.jpg",
+"date": "1943.",
+"created": "2016-04-21T02:33:34Z",
+"control_number": "00652398",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Missouri",
+"longitude": "",
+"title": "Missouri"
+}
+],
+"creators": [],
+"created_published_date": "1943."
+}

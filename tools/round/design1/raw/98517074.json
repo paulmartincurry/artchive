@@ -1,0 +1,122 @@
+{
+"source_created": "1998-10-08T00:00:00Z",
+"restriction": "",
+"other_number": "",
+"resource_links": [
+"https://hdl.loc.gov/loc.pnp/cph.3b48816"
+],
+"title": "Cavalry Guild Presbyterian Church presents Gilbert & Sullivan's \"H.M.S. Pinafore\"",
+"related_items": [],
+"medium_brief": "1 print on board (poster) :",
+"service_medium": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48816r.jpg",
+"collections": [
+{
+"code": "wpapos",
+"link": "https://www.loc.gov/pictures/collection/wpapos/",
+"title": "Posters: WPA Posters"
+},
+{
+"code": "ammem",
+"link": "https://memory.loc.gov/",
+"title": "American Memory"
+}
+],
+"part_of_group": null,
+"stmt_of_responsibility": "",
+"other_titles": "",
+"link": "https://www.loc.gov/pictures/item/98517074/",
+"other_control_numbers": [
+"11723405"
+],
+"notes": [
+{
+"note": "Date stamped on verso: May 18 1939.",
+"label": null
+},
+{
+"note": "Cincinnati Federal Light Opera Group, WPA in Ohio.",
+"label": null
+},
+{
+"note": "Work Projects Administration Poster Collection (Library of Congress).",
+"label": null
+}
+],
+"modified": "2016-04-20T14:28:07Z",
+"summary": "Poster for presentation of \"H.M.S. Pinafore\" at the Hamilton High School auditorium, showing a sailor.",
+"formats": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.",
+"title": "Screen prints--Color--1930-1940."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.",
+"title": "Theatrical posters--1930-1940."
+}
+],
+"marc": "https://www.loc.gov/pictures/item/98517074/marc/",
+"mediums": [
+{
+"medium": "1 print on board (poster) : silkscreen, color.",
+"label": null
+}
+],
+"group_has_items": false,
+"thumb_gallery": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48816_150px.jpg",
+"rights_information": "No known restrictions on publication.",
+"display_offsite": true,
+"related_names": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Sullivan%2C%20Arthur%2C%201842-1900.%20H.M.S.%20Pinafore.",
+"role": "",
+"title": "Sullivan, Arthur, 1842-1900. H.M.S. Pinafore."
+},
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29",
+"role": "sponsor",
+"title": "Federal Theatre Project (U.S.)"
+}
+],
+"created_published": "Ohio : W.P.A. Federal Art Project in Ohio, 1939.",
+"title_translation": "",
+"id": "98517074",
+"contents": "",
+"raw_collections": [
+"diof",
+"pp",
+"wpapos"
+],
+"call_number": "POS - WPA - OH .S35, no. 1 (B size) [P&P]",
+"sort_date": "1939",
+"subjects": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=subject&q=Theatrical%20productions--Ohio--1930-1940.",
+"title": "Theatrical productions--Ohio--1930-1940."
+}
+],
+"source_modified": "2010-03-01T10:42:11Z",
+"part_of": "",
+"terms": [],
+"reproduction_number": "LC-USZC2-916 (color film copy slide)",
+"repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+"service_low": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b48000/3b48800/3b48816_150px.jpg",
+"date": "1939.",
+"created": "2016-04-20T14:28:06Z",
+"control_number": "98517074",
+"place": [
+{
+"latitude": "",
+"link": "https://www.loc.gov/pictures/related/?fi=place&q=Ohio",
+"longitude": "",
+"title": "Ohio"
+}
+],
+"creators": [
+{
+"link": "https://www.loc.gov/pictures/related/?fi=name&q=Schuler%2C%20Earl",
+"role": "artist",
+"title": "Schuler, Earl"
+}
+],
+"created_published_date": "1939."
+}
