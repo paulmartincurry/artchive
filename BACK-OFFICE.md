@@ -39,7 +39,7 @@ Holds the list, takes signups from the site, and sends the emails. It handles th
 
 1. Go to **buttondown.com** and click **Sign up**.
 2. Pick a username, for example `artchive`. Your public page will be `buttondown.com/artchive`.
-3. Name the newsletter (The Artchive) and confirm your email.
+3. Name the newsletter (The Open Letter) and confirm your email.
 4. **Send Claude the username.** That switches on the signup line in the site's welcome card.
 
 Then, so drafts can go straight from the builder to Buttondown:
@@ -53,7 +53,7 @@ Buttondown's free plan has a cap on subscribers (about 100 when this was written
 
 **Dry run, 17 Dec 2026.** Both kinds of letter went to the real account as drafts, with test copies to Paul's inbox. What it showed: Buttondown's default template wraps the letter in its own heading (the subject and the newsletter's name), a white card and its own blue on every link, so drafts now go up with the **classic** template (the letter, then a short unsubscribe footer); the **naked** template, which drops even that, is a paid plan. Link colours are carried in spans, since Buttondown's blue is forced. Uploading the creation works, and signups from the welcome card arrive unconfirmed with the `artchive-site` tag until the person clicks the confirmation email. The newsletter's name shows in the footer of every letter, the confirmation email and the subscribe page.
 
-**Branding, 18 Dec 2026 (Paul's pick).** The newsletter is **Notes from The Open Artchive** (renamed in Buttondown 19 Dec 2026): the arch as its icon, the welcome line as its description, oxblood (#8c2419) for links in the letter's footer, and replies go to curator@openartchive.com. Since 19 Dec 2026 (brand book, Paul's pick) it is sent as **The Open Artchive** ("we"), and its description is the brand line: Iconic art and short, powerful writing for creative people. The Subscribe buttons on Buttondown's own page stay blue: their colour and any custom CSS need a paid plan.
+**Branding, 18 Dec 2026 (Paul's pick).** The newsletter is **The Open Letter** (Paul, 19 Dec 2026; it was Notes from The Artchive): the subject of a Theme, Nation or Year letter reads "The Open Letter: Cats", Color of the Week keeps its own name, the issue line names the letter, and the close signs off "The Artchivist" in small italics. Before that,: the arch as its icon, the welcome line as its description, oxblood (#8c2419) for links in the letter's footer, and replies go to curator@openartchive.com. Since 19 Dec 2026 (brand book, Paul's pick) it was sent as **The Open Artchive**; now as **The Open Letter** ("we"), and its description is the brand line: Iconic art and short, powerful writing for creative people. The Subscribe buttons on Buttondown's own page stay blue: their colour and any custom CSS need a paid plan.
 
 ## Making a newsletter
 

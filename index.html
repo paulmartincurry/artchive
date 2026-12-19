@@ -9269,7 +9269,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const BD = (window.ARTCHIVE || {}).buttondown;
     if (BD) {
       const f = document.createElement('form'); f.className = 'pv-letters'; f.noValidate = true;
-      f.innerHTML = '<label for="pvLetterEmail">Sign up for The Open Artchive newsletter for Color of the Week collections, regional highlights from all around the world, and more.</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p>';
+      f.innerHTML = '<label for="pvLetterEmail">Sign up for The Open Letter for Color of the Week collections, regional highlights from all around the world, and more.</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p>';
       card.querySelector('.pv-welcome-in').appendChild(f);
       ['click', 'wheel', 'touchmove'].forEach(ev => f.addEventListener(ev, e => e.stopPropagation(), { passive: ev !== 'click' }));
       const msg = f.querySelector('.pv-letters-msg'), inp = f.querySelector('input');

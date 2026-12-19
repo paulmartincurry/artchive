@@ -18,7 +18,7 @@ The source for how The Open Artchive looks, sounds and travels. First written 9 
 - **Renamed 19 Dec 2026 (Paul's pick), from The Artchive.** artchive.com (Mark Harden's art site, 1998) and its Wikipedia page, titled "The Artchive", own the old name in search and in what AI assistants know. The name reads as "The Open Art Archive" folded together; animation may show that long form pushing into the name, and nowhere else uses it. The arch favicon stays (the A of Artchive). Code names keep `artchive` (ids, storage keys, events, file names, the repo, GoatCounter and Buttondown usernames, the curator inbox address). **Decided.**
 - Written **The Open Artchive**, capital T, always, mid-sentence too ("Welcome to The Open Artchive", "Not in The Open Artchive"). **Decided.**
 - Never "the Open Artchive", "Open Artchive" or "Artchive" alone in a sentence, "Artchives", or the name in capitals outside the wordmark.
-- The newsletter is **Notes from The Open Artchive**.
+- The newsletter is **The Open Letter** (Paul, 19 Dec 2026). Color of the Week keeps its own name; the rotating letter's subject reads "The Open Letter: Cats". "The Artchivist" appears only as a small italic sign-off under the arch, never as a persona or an "I".
 
 ## 3. The marks
 
@@ -61,7 +61,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## 6. Words
 
-- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent as The Open Artchive. The site itself has no voice beyond the notes; Paul's taste shows in the curation.
+- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent as The Open Letter, and still speaks as "we". The site itself has no voice beyond the notes; Paul's taste shows in the curation.
 - **Spelling:** American, in every word a visitor reads: Color, gray, centered. **Decided.**
 - **Circa** is "ca." (ca. 1818). **Decided.** `tools/design/holders.py` `circa()`.
 - **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. **Decided.** `data/works.js` keeps the full name; `tools/design/holders.py` holds the list and `build_pages.py` applies it. The city stays where the name alone is ambiguous (National Gallery, London).
@@ -134,7 +134,7 @@ The work isn't ours and what people make is theirs, so our name is a signature, 
 
 ## 11. The newsletter
 
-Notes from The Open Artchive, twice a week, sent as The Open Artchive from Buttondown (`classic` template). One template for every letter; built in the back office.
+The Open Letter, twice a week, sent as The Open Letter from Buttondown (`classic` template). One template for every letter; built in the back office.
 
 - **Masthead: journal. Decided.** Wordmark left, issue number right ("No. 12", no date), one hairline under.
 - **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
