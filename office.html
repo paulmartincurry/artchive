@@ -433,7 +433,7 @@ html.locked #gate{display:flex}
   const kNo = () => (store.get('officeKinds', {})[state.kind] || 0) + 1;
   function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj;
     if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
-  function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme || '');
+  function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme ? 'The Open Letter: ' + state.theme : '');   // 19 Dec 2026 (Paul): the rotating letter is The Open Letter
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
   function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
@@ -474,7 +474,7 @@ html.locked #gate{display:flex}
     log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `No. ${kNo()}`; };   // number only: the date is already in the inbox (19 Dec 2026)
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return (state.kind === 'colour' ? 'Color of the Week' : 'The Open Letter') + ` · No. ${kNo()}`; };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
@@ -556,7 +556,8 @@ html.locked #gate{display:flex}
   function endMark() {
     const c = L(), lk = (h, t) => `<a href="${h}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};">${t}</span></a>`;
     return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Open Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
-<div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:22px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
+<div style="font-family:${SERIF};font-style:italic;font-size:14px;color:${c.soft};margin-top:14px;">The Artchivist</div>
+<div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:18px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
   }
   function emailHtml() {
     const c = L();
