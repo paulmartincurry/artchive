@@ -8462,6 +8462,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // plainly a writing search: a form word, or the name of a writer (and of no artist near the top)
     if (words.some(x => FORM_WORDS.has(x))) return list;
     if (window.pvWhoLit && window.pvWhoLit(state.query)) return list;   // who made it: mystics, women sculptors, mexican artists (17 Dec 2026)
+    if (window.pvIsMovement && window.pvIsMovement(state.query)) return list;   // a movement by name: its works, no woven lines (19 Dec 2026)
     const top = list.slice(0, 30), byName = w => { const t = ' ' + normalizeSearchStr(w.artist || '') + ' '; return words.every(x => t.includes(' ' + x + ' ')); };
     if (top.some(w => isW(w) && byName(w)) && !top.some(w => !isW(w) && byName(w))) return list;
     const named = w => {
@@ -9625,6 +9626,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     return { text: k + (wide ? ' (' + wide + ')' : ''), who: true, lit: r === 'l', drop: rw, ok };   // "war artists": "artists" is not a word to find in a title
   }
   window.pvWhoLit = q => { try { const r = rewrite(q); return !!(r && (r.test || r.ok)); } catch (e) { return false; } };
+  // A search that is only a movement or school by name ("art nouveau", "surrealist"): its own works lead and no stray writing is
+  // woven in (the Lord's Prayer under Art Nouveau, 19 Dec 2026). Writing that carries the tag still comes through the search itself.
+  window.pvIsMovement = q => { try {
+    const s = window.__pvMvSet; if (!s) return false;
+    const n = normalizeSearchStr(q || ''); if (!n) return false; if (s.has(n)) return true;
+    const ws = String(widen(normQ(q || ''))).split(',').map(x => normalizeSearchStr(x)).filter(Boolean);
+    return ws.length > 0 && ws.every(x => s.has(x));
+  } catch (e) { return false; } };
   function rewrite(raw) {
     if (!LEX) return null;
     const k = normQ(raw);
