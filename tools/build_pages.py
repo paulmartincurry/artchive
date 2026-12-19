@@ -180,7 +180,7 @@ def main():
         body.append(f'<h1>{esc(title)}</h1>')
         mvs = '' if is_lit else (w.get('movement') or '')
         lab_html = ' · '.join(
-            ' · '.join(f'<a href="../m/{MV[m]["slug"]}.html">{esc(m)}</a>' if m in MV else esc(m) for m in mvs.split(' · ')) if (x == mvs and mvs) else esc(x)
+            ' · '.join(f'<a href="../index.html?q={quote(m)}">{esc(m)}</a>' if m in MV else esc(m) for m in mvs.split(' · ')) if (x == mvs and mvs) else esc(x)
             for x in label)
         body.append(f'<p class="label">{lab_html}</p>')
         if credit:
