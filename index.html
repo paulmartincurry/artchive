@@ -36,6 +36,9 @@
     window.pvCors = function (u) {
       if (!u || typeof u !== 'string') return u;
       if (u.startsWith('https://cdn.loc.gov/service/')) return 'https://tile.loc.gov/storage-services/' + u.slice(20);
+      /* Minneapolis's 4.api shard (CloudFront, no Vary: Origin) has cached most of our files without their CORS header;
+         every shard serves the same files, and 1.api sends the header (19 Dec 2026). */
+      if (u.startsWith('https://4.api.artsmia.org/')) return 'https://1.api.artsmia.org/' + u.slice(26);
       const m = /^https:\/\/([^/]+)\//.exec(u), k = m && MAP[m[1]], b = k && base();
       return b ? b + k + '/' + u.slice(m[0].length) : u;
     };
