@@ -1,0 +1,977 @@
+{
+ "checked": "2026-12-19",
+ "died": 1956,
+ "makers": {
+  "Q1106119": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "C. B. Fry",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 18,
+   "status": "todo",
+   "why": ""
+  },
+  "Q115683": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Michael Arlen",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q123075": {
+   "continent": "Europe",
+   "country": "Switzerland",
+   "name": "Robert Walser",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 50,
+   "status": "todo",
+   "why": ""
+  },
+  "Q124434": {
+   "continent": "Europe",
+   "country": "Switzerland",
+   "name": "Helmar Lerski",
+   "occ": "photographer, writer",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1248688": {
+   "continent": "Europe",
+   "country": "Italy",
+   "name": "Carlo Gnocchi",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 16,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1321778": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Owen Davis",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1371568": {
+   "continent": "Europe",
+   "country": "Kingdom of Denmark",
+   "name": "Johannes Jørgensen",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1392550": {
+   "continent": "Europe",
+   "country": "Sweden",
+   "name": "Gustav Suits",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 26,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1394538": {
+   "continent": "North America",
+   "country": "Nicaragua",
+   "name": "Rigoberto López Pérez",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1399280": {
+   "continent": "North America",
+   "country": "Russian Empire",
+   "name": "Jan Lechoń",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 23,
+   "status": "todo",
+   "why": ""
+  },
+  "Q15133288": {
+   "continent": "Asia",
+   "country": "Israel",
+   "name": "Devorah Baron",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q152788": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Emil Nolde",
+   "occ": "painter, printmaker, photographer, sculptor, writer, graphic artist",
+   "onSite": 0,
+   "sl": 57,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1547340": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Leonora Speyer",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 14,
+   "status": "todo",
+   "why": ""
+  },
+  "Q155270": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Julien Benda",
+   "occ": "writer",
+   "onSite": 2,
+   "sl": 33,
+   "status": "todo",
+   "why": ""
+  },
+  "Q158255": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Lyonel Feininger",
+   "occ": "painter, illustrator, photographer, graphic artist",
+   "onSite": 2,
+   "sl": 42,
+   "status": "todo",
+   "why": ""
+  },
+  "Q161135": {
+   "continent": "Europe",
+   "country": "Poland",
+   "name": "Savielly Tartakower",
+   "occ": "poet",
+   "onSite": 0,
+   "sl": 45,
+   "status": "todo",
+   "why": ""
+  },
+  "Q1646239": {
+   "continent": "Asia",
+   "country": "Japan",
+   "name": "Kōtarō Takamura",
+   "occ": "sculptor, writer, poet",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q164703": {
+   "continent": "Europe",
+   "country": "Austria–Hungary",
+   "name": "Ludvík Kuba",
+   "occ": "painter, writer",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q186561": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Alfred Kinsey",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 61,
+   "status": "todo",
+   "why": ""
+  },
+  "Q196860": {
+   "continent": "Europe",
+   "country": "Sweden",
+   "name": "Zeth Höglund",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q207036": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "A. A. Milne",
+   "occ": "writer, poet",
+   "onSite": 11,
+   "sl": 82,
+   "status": "todo",
+   "why": ""
+  },
+  "Q220980": {
+   "continent": "Europe",
+   "country": "Spain",
+   "name": "Pío Baroja",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 55,
+   "status": "todo",
+   "why": ""
+  },
+  "Q233088": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Marie Laurencin",
+   "occ": "painter, illustrator, printmaker, poet, graphic artist",
+   "onSite": 0,
+   "sl": 43,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2362588": {
+   "continent": "Africa",
+   "country": "Egypt",
+   "name": "Muhammad Husayn Haykal",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 29,
+   "status": "todo",
+   "why": ""
+  },
+  "Q237220": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Hiram Bingham III",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 50,
+   "status": "todo",
+   "why": ""
+  },
+  "Q242876": {
+   "continent": "Europe",
+   "country": "United Kingdom of Great Britain and Ireland",
+   "name": "Princess Marie Louise of Schleswig-Holstein",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 24,
+   "status": "todo",
+   "why": ""
+  },
+  "Q24718637": {
+   "continent": "Europe",
+   "country": "Austria",
+   "name": "Teresa Feoderovna Ries",
+   "occ": "painter, sculptor, writer",
+   "onSite": 0,
+   "sl": 18,
+   "status": "todo",
+   "why": ""
+  },
+  "Q261223": {
+   "continent": "Europe",
+   "country": "Finland",
+   "name": "Aino Kallas",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 32,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2626131": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Pyotr Konchalovsky",
+   "occ": "painter, illustrator, visual artist, graphic artist",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q263067": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Evelyn Beatrice Hall",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 39,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2631374": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Ostap Vyshnia",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 24,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2724714": {
+   "continent": "Europe",
+   "country": "Spain",
+   "name": "Helios Gómez",
+   "occ": "painter, illustrator, writer, poet, graphic artist",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2745779": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Curnonsky",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 14,
+   "status": "todo",
+   "why": ""
+  },
+  "Q291260": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Évariste Lévi-Provençal",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 24,
+   "status": "todo",
+   "why": ""
+  },
+  "Q2933169": {
+   "continent": "Europe",
+   "country": "Turkey",
+   "name": "Cahit Sıtkı Tarancı",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3115772": {
+   "continent": "Asia",
+   "country": "India",
+   "name": "Prabodh Kumar Bandyopadhyay",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 14,
+   "status": "todo",
+   "why": ""
+  },
+  "Q311663": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Gustave Charpentier",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 34,
+   "status": "todo",
+   "why": ""
+  },
+  "Q312631": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Alexander Rodchenko",
+   "occ": "painter, illustrator, photographer, graphic designer, sculptor, visual artist, graphic artist",
+   "onSite": 3,
+   "sl": 46,
+   "status": "todo",
+   "why": ""
+  },
+  "Q313096": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Jean Metzinger",
+   "occ": "painter, illustrator, printmaker, writer, poet",
+   "onSite": 0,
+   "sl": 33,
+   "status": "todo",
+   "why": ""
+  },
+  "Q317202": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Karl Caspar",
+   "occ": "painter, illustrator, graphic artist",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3269478": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Archibald Low",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q334297": {
+   "continent": "Asia",
+   "country": "North Korea",
+   "name": "Park Hon-young",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 51,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3346493": {
+   "continent": "Europe",
+   "country": "Spain",
+   "name": "Zenobia Camprubí",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q359568": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Vladimir A. Obruchev",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 42,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3646436": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Derenik Demirchian",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 16,
+   "status": "todo",
+   "why": ""
+  },
+  "Q371925": {
+   "continent": "Europe",
+   "country": "Italy",
+   "name": "Corrado Alvaro",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 35,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3736180": {
+   "continent": "Europe",
+   "country": "Finland",
+   "name": "Johannes Gabriel Granö",
+   "occ": "photographer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q373784": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Henri Callot",
+   "occ": "painter",
+   "onSite": 0,
+   "sl": 25,
+   "status": "todo",
+   "why": ""
+  },
+  "Q375282": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "David Seymour",
+   "occ": "photographer",
+   "onSite": 0,
+   "sl": 26,
+   "status": "todo",
+   "why": ""
+  },
+  "Q37571": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Jackson Pollock",
+   "occ": "painter, printmaker",
+   "onSite": 0,
+   "sl": 118,
+   "status": "todo",
+   "why": ""
+  },
+  "Q379595": {
+   "continent": "Europe",
+   "country": "Turkey",
+   "name": "Reşat Nuri Güntekin",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 39,
+   "status": "todo",
+   "why": ""
+  },
+  "Q3809247": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "John Emerson",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q38757": {
+   "continent": "Europe",
+   "country": "Austria",
+   "name": "Bertolt Brecht",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 157,
+   "status": "todo",
+   "why": ""
+  },
+  "Q4275586": {
+   "continent": "Europe",
+   "country": "Turkey",
+   "name": "Makbule Atadan",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 14,
+   "status": "todo",
+   "why": ""
+  },
+  "Q449054": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Nina Hamnett",
+   "occ": "painter, sculptor, writer",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q472071": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Max Beerbohm",
+   "occ": "painter, illustrator, writer, poet",
+   "onSite": 2,
+   "sl": 40,
+   "status": "todo",
+   "why": ""
+  },
+  "Q483709": {
+   "continent": "Europe",
+   "country": "Byelorussian Soviet Socialist Republic",
+   "name": "Yakub Kolas",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 77,
+   "status": "todo",
+   "why": ""
+  },
+  "Q485158": {
+   "continent": "South America",
+   "country": "Chile",
+   "name": "Pedro Subercaseaux",
+   "occ": "painter, illustrator",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q500042": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Louis Bromfield",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 28,
+   "status": "todo",
+   "why": ""
+  },
+  "Q5041871": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Carlos Bulosan",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q529858": {
+   "continent": "Europe",
+   "country": "Italy",
+   "name": "Giovanni Papini",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 45,
+   "status": "todo",
+   "why": ""
+  },
+  "Q549496": {
+   "continent": "Europe",
+   "country": "Hungary",
+   "name": "Renée Erdős",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q550391": {
+   "continent": "Europe",
+   "country": "Hungary",
+   "name": "Miklós Nyiszli",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q55198": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Oleksandr Dovzhenko",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 58,
+   "status": "todo",
+   "why": ""
+  },
+  "Q552409": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Paul Renner",
+   "occ": "illustrator, printmaker, graphic designer",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q560115": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Frank Brangwyn",
+   "occ": "painter, illustrator, printmaker, photographer",
+   "onSite": 0,
+   "sl": 22,
+   "status": "todo",
+   "why": ""
+  },
+  "Q561089": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Ernst Robert Curtius",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 22,
+   "status": "todo",
+   "why": ""
+  },
+  "Q563117": {
+   "continent": "Europe",
+   "country": "Greece",
+   "name": "Nikolaos Trikoupis",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q566764": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Nikolaj Velimirović",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 29,
+   "status": "todo",
+   "why": ""
+  },
+  "Q568284": {
+   "continent": "Europe",
+   "country": "Romania",
+   "name": "Theodor Pallady",
+   "occ": "painter",
+   "onSite": 0,
+   "sl": 16,
+   "status": "todo",
+   "why": ""
+  },
+  "Q57277": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Gottfried Benn",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 54,
+   "status": "todo",
+   "why": ""
+  },
+  "Q5729862": {
+   "continent": "Europe",
+   "country": "Spain",
+   "name": "Blanca de los Ríos",
+   "occ": "painter, writer",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q596925": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Edmund Clerihew Bentley",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 20,
+   "status": "todo",
+   "why": ""
+  },
+  "Q60128": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Alexander Fadeyev",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 47,
+   "status": "todo",
+   "why": ""
+  },
+  "Q61028": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Walter Gieseking",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q63213382": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Nino Tkeshelashvili",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q661473": {
+   "continent": "Europe",
+   "country": "Italy",
+   "name": "Filippo De Pisis",
+   "occ": "painter, poet",
+   "onSite": 0,
+   "sl": 14,
+   "status": "todo",
+   "why": ""
+  },
+  "Q68746": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Benno von Arent",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 16,
+   "status": "todo",
+   "why": ""
+  },
+  "Q694849": {
+   "continent": "Europe",
+   "country": "Czechoslovakia",
+   "name": "Jan Šrámek",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 18,
+   "status": "todo",
+   "why": ""
+  },
+  "Q704954": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Leo Baeck",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 19,
+   "status": "todo",
+   "why": ""
+  },
+  "Q705062": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Ivan Puni",
+   "occ": "painter",
+   "onSite": 0,
+   "sl": 16,
+   "status": "todo",
+   "why": ""
+  },
+  "Q713017": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Austin Osman Spare",
+   "occ": "painter, writer",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q774678": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Paul Gadenne",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q77491": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Hans Carossa",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 22,
+   "status": "todo",
+   "why": ""
+  },
+  "Q77845": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Paul Rohrbach",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q78877": {
+   "continent": "Europe",
+   "country": "Austria",
+   "name": "August Kubizek",
+   "occ": "painter, writer",
+   "onSite": 0,
+   "sl": 30,
+   "status": "todo",
+   "why": ""
+  },
+  "Q817511": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Benjamin Glazer",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 23,
+   "status": "todo",
+   "why": ""
+  },
+  "Q84250": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Josef Hoffmann",
+   "occ": "painter, sculptor",
+   "onSite": 0,
+   "sl": 40,
+   "status": "todo",
+   "why": ""
+  },
+  "Q8994469": {
+   "continent": "Unknown",
+   "country": "",
+   "name": "Olena Kysilevska",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 15,
+   "status": "todo",
+   "why": ""
+  },
+  "Q919108": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Lewis Terman",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 23,
+   "status": "todo",
+   "why": ""
+  },
+  "Q919115": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Alex Raymond",
+   "occ": "cartoonist",
+   "onSite": 0,
+   "sl": 23,
+   "status": "todo",
+   "why": ""
+  },
+  "Q929387": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "George Thomas Moore",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 13,
+   "status": "todo",
+   "why": ""
+  },
+  "Q95893": {
+   "continent": "Europe",
+   "country": "Germany",
+   "name": "Julius Lippert",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 12,
+   "status": "todo",
+   "why": ""
+  },
+  "Q960018": {
+   "continent": "Europe",
+   "country": "France",
+   "name": "Paul Léautaud",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 21,
+   "status": "todo",
+   "why": ""
+  },
+  "Q981086": {
+   "continent": "Europe",
+   "country": "United Kingdom",
+   "name": "Walter de la Mare",
+   "occ": "writer, poet",
+   "onSite": 7,
+   "sl": 32,
+   "status": "todo",
+   "why": ""
+  },
+  "Q983356": {
+   "continent": "North America",
+   "country": "United States",
+   "name": "Charles MacArthur",
+   "occ": "writer",
+   "onSite": 0,
+   "sl": 17,
+   "status": "todo",
+   "why": ""
+  },
+  "Q983507": {
+   "continent": "Europe",
+   "country": "Soviet Union",
+   "name": "Samad Vurgun",
+   "occ": "writer, poet",
+   "onSite": 0,
+   "sl": 30,
+   "status": "todo",
+   "why": ""
+  }
+ },
+ "year": 2027
+}

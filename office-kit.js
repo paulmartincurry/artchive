@@ -212,6 +212,10 @@
   $('cwTiles').onclick = e => { const r = e.target.closest('.res'); if (!r) return; const id = r.dataset.id, i = cw.sel.indexOf(id);
     if (i >= 0) cw.sel.splice(i, 1); else if (cw.sel.length < 12) cw.sel.push(id); else { $('cwMsg').textContent = 'Twelve at most.'; return; }
     tilesCw(); drawCw(); };
+  // The Saturday desk: load this week's suggested colour and works (office-desk.js).
+  O.cwLoad = (hex, ids, name) => { if (hexOk(hex)) setHex(hex); if (name) $('cwName').value = name;
+    cw.list = (ids || []).map(i => O.byId[i]).filter(Boolean); cw.sel = cw.list.slice(0, 9).map(w => w.id); tilesCw(); drawCw();
+    $('cwMsg').textContent = "This week's desk. Click to add or drop."; location.hash = 'posts'; };
   $('cwFind').onclick = cwFind; $('cwAuto').onclick = () => { if (!cw.list.length) cwFind(); else autoPick(true); };
   const onBtns = (attr, val) => document.querySelectorAll('[' + attr + ']').forEach(b => b.classList.toggle('on', b.getAttribute(attr) === val));
   document.querySelectorAll('[data-cf]').forEach(b => b.onclick = () => { cw.fmt = b.dataset.cf; store.set('officeCwFmt', cw.fmt); onBtns('data-cf', cw.fmt); drawCw(); });
@@ -303,6 +307,9 @@
     if (lc.w !== w) return;
     if (!im) { $('lcMsg').textContent = 'This holder blocks the file here. Try another work.'; drawStage(); return; }
     lc.im = im; $('lcMsg').textContent = im.naturalWidth + ' × ' + im.naturalHeight + ' px. Drag boxes; each one is a slide.'; drawStage(); };
+  O.lcLoad = id => { const w = O.byId[id]; if (!w) return; location.hash = 'posts';
+    $('lcRes').innerHTML = `<div class="res" data-id="${w.id}"><img loading="lazy" src="${esc(O.img(w))}" alt=""><div class="t">${esc(w.title)}, ${esc(w.artist)}</div></div>`;
+    $('lcRes').querySelector('.res').click(); };
   document.querySelectorAll('[data-lr]').forEach(b => b.onclick = () => { lc.ratio = +b.dataset.lr; store.set('officeLcRatio', lc.ratio); onBtns('data-lr', String(lc.ratio)); drawStage(); });
   onBtns('data-lr', String(lc.ratio));
   function drawStage() { const cv = $('lcStage'), ctx = cv.getContext('2d');
