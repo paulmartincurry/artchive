@@ -1123,6 +1123,7 @@
     }
 
     .lb-movement { display: block; margin-top: 3px; }
+    .lb-mv-go { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--border-rule); text-underline-offset: 3px; } .lb-mv-go:hover { color: var(--text); text-decoration-color: currentColor; }
 
     .lb-note {
       font-size: 0.82rem;
@@ -2503,6 +2504,17 @@
     .pv-pop { border-radius: 2px; border-color: var(--border-rule); box-shadow: 0 24px 60px rgba(0,0,0,.45); padding: 20px 22px; }
     body.light-wall .pv-pop { box-shadow: 0 20px 50px rgba(0,0,0,.12); }
     .pv-pop h3 { font-size: 0.64rem; letter-spacing: 0.2em; }
+    .pv-mv { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 22px 48px; padding: 18px 0 26px; margin: 0 0 18px; border-bottom: 1px solid var(--border); }
+    .pv-mv[hidden] { display: none; }
+    .pv-mv-eb, .pv-mv-sw p { margin: 0; font-size: 0.68rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; color: var(--text-muted); }
+    .pv-mv h2 { margin: 8px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; color: var(--text); }
+    .pv-mv-f { margin: 0; font-size: 0.86rem; line-height: 1.6; color: var(--text-muted); max-width: 760px; }
+    .pv-mv-go { margin: 8px 0 0; font-size: 0.68rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; }
+    .pv-mv-go a { color: var(--text-muted); text-decoration: none; margin-right: 22px; } .pv-mv-go a:hover { color: var(--text); }
+    .pv-mv-sw p { margin-bottom: 8px; } .pv-mv-sw p button { all: unset; cursor: pointer; margin-left: 12px; color: var(--text-faint); } .pv-mv-sw p button:hover { color: var(--text); }
+    .pv-mv-sw div { display: flex; } .pv-mv-sw div button { width: 34px; height: 50px; border: 0; padding: 0; cursor: pointer; }
+    @media (max-width: 640px) { .pv-mv-sw div button { width: 30px; height: 40px; } }
+    .pv-pop h3.pv-subh { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
     .pv-opts { gap: 2px 22px; }
     .pv-opt { height: 34px; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important;
       color: var(--text-muted) !important; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.12rem; gap: 9px; }
@@ -3540,7 +3552,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=c8ea9eebb0"></script>
+  <script src="data/wall.js?v=b09b6f3ad4"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -5901,7 +5913,12 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       if (lbMediumLine) { const ml = w.itemType === 'literature' ? '' : [w.medium, w.dimensions].filter(Boolean).join(' · '); lbMediumLine.textContent = ml;
         // The movement or school, on its own line under the medium, only when the work has one (Paul, 7 Dec 2026): no heading and no placeholder, so a label without it has no gap.
         const mv = w.itemType === 'literature' ? '' : (w.movement || '');
-        if (mv) { const s = document.createElement('span'); s.className = 'lb-movement'; s.textContent = mv; lbMediumLine.appendChild(s); }
+        if (mv) { const s = document.createElement('span'); s.className = 'lb-movement';
+          // each part is a way into its movement: close the work and search for it (19 Dec 2026)
+          mv.split(' · ').forEach((m, k) => { if (k) s.appendChild(document.createTextNode(' · ')); const b = document.createElement('button'); b.type = 'button'; b.className = 'lb-mv-go'; b.textContent = m; b.dataset.tip = 'See the movement';
+            b.addEventListener('click', () => { const q = m; closeLightbox(); const inp = document.getElementById('searchInput'); if (inp) { inp.value = q; inp.dispatchEvent(new Event('input', { bubbles: true })); } if (window.pvSearchSettle) window.pvSearchSettle(q, true); window.scrollTo({ top: 0 }); });
+            s.appendChild(b); });
+          lbMediumLine.appendChild(s); }
         lbMediumLine.style.display = (ml || mv) ? '' : 'none'; }
       const rightsLine = w.itemType === 'literature' ? ({ q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' }[w.wr] || 'Public domain')
         : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
@@ -7987,6 +8004,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // Countries live inside the Region panel, never on the row (13 Dec 2026): field `country`, from tools/countries.py.
     { id: 'country', label: 'Country', field: 'country', opts: [] },
     { id: 'medium', label: 'Medium', field: 'medGroup', only: 'art', opts: MEDGROUPS.map(m => [m, m]) },
+    // For design work (19 Dec 2026, Paul: designers start from what a thing is): shelves inside the Medium panel, never on the row.
+    // A work's shelves are `dshelf`, a list written by tools/build_pages.py from tools/design/shelves.py.
+    { id: 'design', label: 'For design work', get: w => w.dshelf, only: 'art', opts: ['Type & lettering', 'Ornament', 'Pattern', 'Colour plates', 'Labels & packaging', 'Wallpaper', 'Bookplates'].map(m => [m, m]) },
     { id: 'theme', label: 'Theme', field: 'shelf', only: 'writing', opts: ['Love', 'God', 'Earth', 'Death', 'War', 'Art'].map(m => [m, m]) },
     { id: 'form', label: 'Form', get: formOf, only: 'writing', opts: ['Poem', 'Prose', 'Letter', 'Speech', 'Slogan & chant', 'Headline', 'Play', 'Scripture & prayer', 'Aphorism & philosophy', 'Diary & notebook', 'Manifesto'].map(m => [m, m]) },
     { id: 'length', label: 'Length', get: lengthOf, only: 'writing', opts: [['line', 'A line'], ['few', 'A few lines'], ['passage', 'A passage']] }
@@ -8368,6 +8388,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       let v = f.get ? f.get(w) : w[f.field];
       if (f.id === 'tone') { if (isLit(w)) return false; const fl = s.size > 1 ? 4 : CFLOOR; for (const n of s) if (strength(w, n) < fl) return false; continue; }
       if (f.id === 'medium' && isLit(w)) return false;   // a medium choice means art
+      if (f.id === 'design') { if (isLit(w) || !Array.isArray(v) || !v.some(x => s.has(x))) return false; continue; }
       if (!s.has(v)) return false;
     }
     if (skip !== 'region' && !placePass(w)) return false;
@@ -8572,7 +8593,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   function refresh(opts) {
     // a filter that is not on the row any more stops filtering
-    const vis = new Set((show === 'writing' ? ROW_WRITING : ROW_ART).concat('country'));
+    const vis = new Set((show === 'writing' ? ROW_WRITING : ROW_ART.concat('design')).concat('country'));
     FACETS.forEach(f => { if (!vis.has(f.id)) sel[f.id].clear(); });
     if (show === 'writing') { if (shade) { shade = null; scoreShade(); } if (arrange === 'colour') arrange = 'wall'; }
     else if (WRITING_ONLY_ARR.includes(arrange)) arrange = 'wall';
@@ -8639,7 +8660,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function drawTools() {
 
     toolsEl.innerHTML = rowFacets().map(f => {
-      const set = sel[f.id].size > 0 || (f.id === 'region' && sel.country.size > 0) || (f.id === 'tone' && !!shade) || (f.id === 'era' && !!span);
+      const set = sel[f.id].size > 0 || (f.id === 'medium' && sel.design.size > 0) || (f.id === 'region' && sel.country.size > 0) || (f.id === 'tone' && !!shade) || (f.id === 'era' && !!span);
       return `<button type="button" class="pv-tool${openId === f.id ? ' is-open' : ''}${set ? ' is-set' : ''}" data-pv-tool="${f.id}" aria-expanded="${openId === f.id}" aria-label="${esc(f.label)}">${facetLabel(f)}</button>`;
     }).join('');
     // Arrange and More are off the row (Paul, 23 Nov 2026): search and the filters do that work now; the sun icon is light or dark.
@@ -8679,8 +8700,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const f = FACETS.find(x => x.id === openId);
       pop.innerHTML = `<h3>${esc(f.label)} <span style="letter-spacing:0;text-transform:none;opacity:.7">· pick one or more</span></h3><div class="pv-opts">` + f.opts.map(o =>
         `<button type="button" class="pv-opt${sel[f.id].has(o[0]) ? ' is-on' : ''}" data-pv-opt="${esc(o[0])}" aria-pressed="${sel[f.id].has(o[0])}">${o[2] ? `<span class="pv-dot" style="background:${o[2]}"></span>` : ''}${esc(o[1])}</button>`
-      ).join('') + `</div><div class="pv-done"><span>${state.currentList.length.toLocaleString()} works</span>` +
-        (sel[f.id].size ? `<button type="button" data-pv-clear="1">Clear ${esc(f.label.toLowerCase())}</button>` : '') +
+      ).join('') + `</div>` + (openId === 'medium' ? designRow() : '') + `<div class="pv-done"><span>${state.currentList.length.toLocaleString()} works</span>` +
+        (sel[f.id].size || (openId === 'medium' && sel.design.size) ? `<button type="button" data-pv-clear="1">Clear ${esc(f.label.toLowerCase())}</button>` : '') +
         `<button type="button" data-pv-close="1">Done</button></div>`;
     }
     pop.classList.toggle('pv-pop-wide', openId === 'era' || openId === 'region');
@@ -8694,6 +8715,15 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (pop.hidden) { pop.hidden = false; if (!reduce) { pop.classList.remove('pv-pop-in'); void pop.offsetWidth; pop.classList.add('pv-pop-in'); } }
   }
   const rr0 = () => row.getBoundingClientRect();
+  // The Medium panel's second row: shelves for design work, each shown once it holds a dozen works (19 Dec 2026).
+  let shelfN = null, shelfAt = 0;
+  function designRow() {
+    if (!shelfN || shelfAt !== WORKS.length) { shelfN = {}; shelfAt = WORKS.length; WORKS.forEach(w => (w.dshelf || []).forEach(x => shelfN[x] = (shelfN[x] || 0) + 1)); }
+    const f = FACETS.find(x => x.id === 'design'), opts = f.opts.filter(o => (shelfN[o[0]] || 0) >= 12 || sel.design.has(o[0]));
+    if (!opts.length) return '';
+    return `<h3 class="pv-subh">For design work</h3><div class="pv-opts">` + opts.map(o =>
+      `<button type="button" class="pv-opt${sel.design.has(o[0]) ? ' is-on' : ''}" data-pv-dopt="${esc(o[0])}" aria-pressed="${sel.design.has(o[0])}">${esc(o[1])}</button>`).join('') + `</div>`;
+  }
   // Counts for a panel: every work that passes the other choices, ignoring this one.
   const countBase = (skip) => WORKS.filter(w => window.pvPass(w, skip));
 
@@ -8801,6 +8831,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const id = b.dataset.pvTool;
     if (e.target.classList.contains('pv-x')) {
       if (id === 'arrange') arrange = 'wall'; else if (id === 'era') span = null; else if (sel[id]) sel[id].clear();
+      if (id === 'medium') sel.design.clear();
       if (id === 'region') sel.country.clear();
       if (id === 'tone') { shade = null; scoreShade(); }
       openId = ''; refresh(); drawPop(); return;
@@ -8811,6 +8842,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   pop.addEventListener('click', (e) => {
     const o = e.target.closest('[data-pv-opt]');
     const sw = e.target.closest('[data-pv-shade]');
+    const dz = e.target.closest('[data-pv-dopt]');
+    if (dz) { const v = dz.dataset.pvDopt; sel.design.has(v) ? sel.design.delete(v) : sel.design.add(v); Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
     if (e.target.closest('[data-pv-anytoggle]')) { pickOpen = !pickOpen; drawPop(); return; }
     if (sw) { const same = shade && shade.hex === sw.dataset.pvShade.toUpperCase(); setShade(same ? null : sw.dataset.pvShade, sw.dataset.label); return; }
     const ct = e.target.closest('[data-pv-cty]');
@@ -8822,7 +8855,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (openId === 'region' && !s.has(v)) { const rc = regionCountries()[v]; if (rc) rc.forEach(c => { if (![...s].some(r => (regionCountries()[r] || new Set()).has(c))) sel.country.delete(c); }); }
       Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return;
     }
-    if (e.target.closest('[data-pv-clear]')) { sel[openId].clear(); if (openId === 'region') sel.country.clear(); if (openId === 'era') span = null; if (openId === 'tone') { shade = null; scoreShade(); } Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
+    if (e.target.closest('[data-pv-clear]')) { sel[openId].clear(); if (openId === 'medium') sel.design.clear(); if (openId === 'region') sel.country.clear(); if (openId === 'era') span = null; if (openId === 'tone') { shade = null; scoreShade(); } Promise.resolve(refresh({ fade: true })).then(() => { if (openId) drawPop(); }); return; }
     if (e.target.closest('[data-pv-close]')) { close(); return; }
     const a = e.target.closest('[data-pv-arr]');
     if (a) { arrange = a.dataset.pvArr; openId = ''; refresh(); drawPop(); window.scrollTo({ top: 0 }); return; }
@@ -8865,7 +8898,43 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const bar = document.getElementById('wallControlsBar');
   const read = document.createElement('div'); read.className = 'pv-read'; read.id = 'pvRead';
   if (bar) bar.insertBefore(read, bar.firstChild);
+  // ---- the movement header (19 Dec 2026, Paul picked it from the designer mocks): a search that is a movement by name gets its
+  // years, its makers, its colours to copy and a way to its own page. Facts from data/movements.json, written by build_pages
+  // (tools/design/movement_pages.py); nothing in it is written by hand. Never on the plain wall, a board or Saved.
+  const mvEl = document.createElement('div'); mvEl.className = 'pv-mv'; mvEl.hidden = true;
+  if (bar && bar.parentNode) bar.parentNode.insertBefore(mvEl, bar);
+  let MVJ = null, mvP = null, mvFor = '';
+  const loadMv = () => mvP || (mvP = fetch(location.pathname.replace(/[^/]*$/, '') + 'data/movements.json?' + (((document.querySelector('script[src*="data/wall.js"]') || {}).src || '').split('?')[1] || ''))
+    .then(r => r.json()).then(j => (MVJ = j)).catch(() => (MVJ = {})));
+  function drawMv() {
+    const q = (state.query || '').trim();
+    const off = !q || state.onlySaved || sharedBoard || show === 'writing' || (state.spatialView && state.spatialView !== 'wall');
+    if (off || !window.pvIsMovement || !window.pvIsMovement(q)) { mvEl.hidden = true; mvEl.innerHTML = ''; mvFor = ''; return; }
+    if (!MVJ) { loadMv().then(() => drawMv()); return; }
+    const name = window.pvMovementOf(q, Object.keys(MVJ)), m = name && MVJ[name];
+    if (!m) { mvEl.hidden = true; mvEl.innerHTML = ''; mvFor = ''; return; }
+    if (mvFor === name && !mvEl.hidden) return;
+    mvFor = name;
+    const [slug, title, y0, y1, n, makers, pal] = m;
+    const fy = y => y < 0 ? `${-y} BC` : String(y);
+    const facts = [y0 == null ? '' : (y0 === y1 ? fy(y0) : `${fy(y0)}–${fy(y1)}`), `${n.toLocaleString()} works`, makers.join(', ')].filter(Boolean);
+    mvEl.innerHTML = `<div class="pv-mv-l"><p class="pv-mv-eb">Movement</p><h2>${esc(title)}</h2><p class="pv-mv-f">${esc(facts.join(' · '))}</p>` +
+      `<p class="pv-mv-go"><a href="m/${esc(slug)}.html">Its page</a><a href="movements.html">All movements</a></p></div>` +
+      (pal.length ? `<div class="pv-mv-sw"><p>Its colours<button type="button" data-mv-all="1">Copy all</button></p><div>` +
+        pal.map(c => `<button type="button" data-mv-hex="${esc(c)}" style="background:${esc(c)}" title="${esc(c)}" aria-label="Copy ${esc(c)}"></button>`).join('') + `</div></div>` : '');
+    mvEl.hidden = false;
+  }
+  let mvToast = null;
+  const mvSay = t => { if (!mvToast) { mvToast = document.createElement('div'); mvToast.className = 'pv-keytoast'; mvToast.setAttribute('role', 'status'); document.body.appendChild(mvToast); }
+    mvToast.textContent = t; mvToast.classList.add('on'); clearTimeout(mvToast._t); mvToast._t = setTimeout(() => mvToast.classList.remove('on'), 1600); };
+  mvEl.addEventListener('click', e => {
+    const h = e.target.closest('[data-mv-hex]'), a = e.target.closest('[data-mv-all]'); if (!h && !a) return;
+    const txt = h ? h.dataset.mvHex : [...mvEl.querySelectorAll('[data-mv-hex]')].map(b => b.dataset.mvHex).join(' ');
+    const ok = () => mvSay(h ? 'Copied ' + txt : 'Copied all colours');
+    try { navigator.clipboard.writeText(txt).then(ok, () => mvSay(txt)); } catch (er) { mvSay(txt); }
+  });
   function drawRead() {
+    drawMv();
     const parts = [];
     if (sharedBoard) parts.push(['board', '', `Shared board: ${sharedBoard.name}`]);
     if (picQuery) parts.push(['pic', '', 'Like your picture']);
@@ -9634,6 +9703,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const ws = String(widen(normQ(q || ''))).split(',').map(x => normalizeSearchStr(x)).filter(Boolean);
     return ws.length > 0 && ws.every(x => s.has(x));
   } catch (e) { return false; } };
+  // The movement a search names, for the header over its works (19 Dec 2026): the name itself, else the first name the word list gives.
+  window.pvMovementOf = (q, names) => { try {
+    if (!window.pvIsMovement(q)) return null;
+    const by = new Map(names.map(n => [normalizeSearchStr(n), n])), n = normalizeSearchStr(q || '');
+    if (by.has(n)) return by.get(n);
+    for (const x of String(widen(normQ(q || ''))).split(',')) { const k = normalizeSearchStr(x); if (by.has(k)) return by.get(k); }
+    return null;
+  } catch (e) { return null; } };
   function rewrite(raw) {
     if (!LEX) return null;
     const k = normQ(raw);
