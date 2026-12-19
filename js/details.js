@@ -480,7 +480,7 @@
       const fy = Ht - lay.m + 6; x.fillStyle = L.rule; x.fillRect(lay.m, fy - 50, Wd - 2 * lay.m, 1);
       x.fillStyle = L.mute; x.font = '500 20px Inter, sans-serif'; x.textBaseline = 'alphabetic';
       tracked(x, (boardLabel + ' · ' + items.length + (items.length === 1 ? ' work' : ' works')).toUpperCase(), lay.m, fy, 3, 'left');
-      if (!window.pvMark || window.pvMark()) { x.font = '500 27px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', Wd - lay.m, fy, 27 * .3, 'right'); } }
+      if (!window.pvMark || window.pvMark()) { x.font = '500 27px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE OPEN ARTCHIVE', Wd - lay.m, fy, 27 * .3, 'right'); } }
     const notes = []; if (skipped.refused) notes.push(skipped.refused + (skipped.refused > 1 ? ' pictures' : ' picture') + ' left out: the holder doesn’t let the browser draw them.');
     if (skipped.lit) notes.push('Writing is left out.'); if (skipped.extra) notes.push('The first 48 pictures only.');
     cmsg.textContent = ''; const nb = cbody.querySelector('.pv-dx-note'); if (nb) nb.textContent = notes.join(' ');

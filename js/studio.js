@@ -140,8 +140,8 @@
     });
     const y0 = CH - m - 96; x.fillStyle = K.rule; x.fillRect(m, y0 - 40, CW - 2 * m, 1.5);
     x.fillStyle = K.fg; x.font = 'italic 400 44px "Cormorant Garamond", Georgia, serif'; x.fillText(ellipsize(x, w.title, CW - 2 * m - 340), m, y0 + 10);
-    x.fillStyle = K.mute; x.font = '400 24px Inter, sans-serif'; x.fillText(ellipsize(x, [w.artist, yearOf(w), w.museum].filter(Boolean).join(' · '), CW - 2 * m - 340), m, y0 + 56);
-    if (!window.pvMark || window.pvMark()) { x.font = '500 30px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', CW - m, y0 + 56, 30 * 0.3, 'right'); }   // 19 Dec 2026: the wordmark is always Cormorant, and has a switch
+    x.fillStyle = K.mute; x.font = '400 24px Inter, sans-serif'; x.fillText(ellipsize(x, [w.artist, yearOf(w), w.museum].filter(Boolean).join(' · '), CW - 2 * m - 500), m, y0 + 56);
+    if (!window.pvMark || window.pvMark()) { x.font = '500 30px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE OPEN ARTCHIVE', CW - m, y0 + 56, 30 * 0.3, 'right'); }   // 19 Dec 2026: the wordmark is always Cormorant, and has a switch
     return c;
   }
   // Adobe Swatch Exchange: one group named for the work, the colours named by hex and pigment
@@ -160,7 +160,7 @@
   }
   function css(w, hexes) {
     const slug = (String(w.title).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24).replace(/-$/, '')) || 'palette';
-    return `/* ${String(w.title).replace(/\*\//g, '')}${w.artist ? ' — ' + w.artist : ''}${yearOf(w) ? ', ' + yearOf(w) : ''}\n   Colors measured from the picture · The Artchive */\n:root {\n` +
+    return `/* ${String(w.title).replace(/\*\//g, '')}${w.artist ? ' — ' + w.artist : ''}${yearOf(w) ? ', ' + yearOf(w) : ''}\n   Colors measured from the picture · The Open Artchive */\n:root {\n` +
       hexes.map((h, i) => `  --${slug}-${i + 1}: ${h};${near(h) ? ' /* ' + near(h).toLowerCase() + ' */' : ''}`).join('\n') + '\n}\n';
   }
 
@@ -554,7 +554,7 @@
     return new Blob([...parts, ...cen, en.buffer], { type: 'application/zip' });
   }
   async function platesZip(o) {
-    const files = [], { C } = o, lines = ['Plates for ' + W.title + (W.artist ? ' — ' + W.artist : '') + ', ' + o.fx.n + ' look, from The Artchive.', 'Black is where the ink goes. Print each plate in its ink, in the order listed.', ''];
+    const files = [], { C } = o, lines = ['Plates for ' + W.title + (W.artist ? ' — ' + W.artist : '') + ', ' + o.fx.n + ' look, from The Open Artchive.', 'Black is where the ink goes. Print each plate in its ink, in the order listed.', ''];
     for (let k = 0; k < o.r.plates.length; k++) { const pl = o.r.plates[k], c = document.createElement('canvas'); c.width = C.w; c.height = C.h; const x = c.getContext('2d'), im = x.createImageData(C.w, C.h);
       for (let p = 0, i = 0; p < pl.T.length; p++, i += 4) { const v = 255 * (1 - pl.T[p]); im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
       x.putImageData(im, 0, 0); const name = (k + 1) + ' ' + clean(pl.name) + '.png'; files.push({ name, data: new Uint8Array(await (await toBlob(c, 'image/png')).arrayBuffer()) });
@@ -609,7 +609,7 @@
     if (!centre) {
       fit.lines.forEach((ln, i) => x.fillText(ln, m - fit.px * 0.03, m + fit.px * 0.82 + i * fit.px * lead));
       const yb = PH - m; let y = yb;
-      if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE ARTCHIVE', PW - m, yb, fS * 1.3 * 0.3, 'right'); }
+      if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE OPEN ARTCHIVE', PW - m, yb, fS * 1.3 * 0.3, 'right'); }
       x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`;
       if (tr) { x.fillText(ellipsize(x, tr, PW * 0.6), m, y); y -= fS * 2.1; }
       x.fillStyle = K.fg; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.62), m, y); y -= fT * 1.35;
@@ -622,7 +622,7 @@
       x.fillStyle = K.fg; x.font = `500 ${fA}px Inter, sans-serif`; x.textAlign = 'left'; tracked(x, by, PW / 2, y, fA * 0.18, 'center'); y += fT * 1.45;
       x.textAlign = 'center'; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.7), PW / 2, y);
       if (tr) { y += fS * 2.2; x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`; x.fillText(ellipsize(x, tr, PW * 0.7), PW / 2, y); }
-      x.textAlign = 'left'; if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE ARTCHIVE', PW / 2, PH - m, fS * 1.3 * 0.3, 'center'); }
+      x.textAlign = 'left'; if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE OPEN ARTCHIVE', PW / 2, PH - m, fS * 1.3 * 0.3, 'center'); }
     }
     x.textAlign = 'left';
   }
@@ -642,7 +642,7 @@
     obj(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pw.toFixed(2)} ${ph.toFixed(2)}] /TrimBox [0 0 ${pw.toFixed(2)} ${ph.toFixed(2)}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`);
     offs[4] = len; put(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${iw} /Height ${ih} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`); put(jpeg); put('\nendstream\nendobj\n');
     const cs = `q ${pw.toFixed(2)} 0 0 ${ph.toFixed(2)} 0 0 cm /Im0 Do Q`; obj(5, `<< /Length ${cs.length} >>\nstream\n${cs}\nendstream`);
-    obj(6, `<< /Title (${asc(title)}) /Producer (The Artchive) >>`);
+    obj(6, `<< /Title (${asc(title)}) /Producer (The Open Artchive) >>`);
     const xref = len; put(`xref\n0 7\n0000000000 65535 f \n` + offs.slice(1).map(o => String(o).padStart(10, '0') + ' 00000 n \n').join(''));
     put(`trailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
     return new Blob(chunks, { type: 'application/pdf' });

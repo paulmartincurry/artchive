@@ -294,8 +294,8 @@
     // the footer: credits left, the wordmark right
     x.globalAlpha = at(after + 0.2, 0.9);
     const fy = H - m, fs = 17 * u, wm = `500 ${26 * u}px "Cormorant Garamond", Georgia, serif`;
-    x.font = wm; const wmW = tracked(x, '', 0, 0, 0) || [...'THE ARTCHIVE'].reduce((s, ch) => s + x.measureText(ch).width + 3.4 * u, 0);
-    if (!window.pvMark || window.pvMark()) { x.fillStyle = K.fg; tracked(x, 'THE ARTCHIVE', W - m, fy, 3.4 * u, 'right'); }   // the switch: 19 Dec 2026
+    x.font = wm; const wmW = tracked(x, '', 0, 0, 0) || [...'THE OPEN ARTCHIVE'].reduce((s, ch) => s + x.measureText(ch).width + 3.4 * u, 0);
+    if (!window.pvMark || window.pvMark()) { x.fillStyle = K.fg; tracked(x, 'THE OPEN ARTCHIVE', W - m, fy, 3.4 * u, 'right'); }   // the switch: 19 Dec 2026
     x.fillStyle = K.mute; x.fillRect(m, fy - fs * 1.6 * 2 - 10 * u, 28 * u, Math.max(1, u));
     x.font = `400 ${fs}px Inter, -apple-system, sans-serif`;
     const room = W - m * 2 - wmW - 40 * u;
