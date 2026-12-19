@@ -155,7 +155,7 @@
   const loadImg = (src, ms) => timeout(new Promise((ok, no) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.decoding = 'async';
     i.onload = () => ok(i); i.onerror = () => no('error'); i.src = src; }), ms || 20000);
   const fontsReady = () => Promise.all(['400 40px "Cormorant Garamond"', 'italic 400 40px "Cormorant Garamond"', '400 20px Inter', '500 20px Inter'].map(f => document.fonts.load(f).catch(() => {})));
-  const LOOK = { dark: { bg: '#0b0b0c', ink: '#eceae4', soft: '#b9b5ad', faint: '#75716a', rule: '#2a2927' }, paper: { bg: '#f1ece3', ink: '#1b1a18', soft: '#4a4741', faint: '#8a857b', rule: '#d8d1c4' } };
+  const LOOK = { dark: { bg: '#0b0b0c', ink: '#eceae4', soft: '#b9b5ad', faint: '#86827a', rule: '#2a2927' }, paper: { bg: '#f1ece3', ink: '#161514', soft: '#4a4741', faint: '#8a857b', rule: '#d8d1c4' } };
   function wrap(ctx, text, maxW) { const out = []; String(text || '').split(/\n/).forEach(par => { let line = ''; par.split(/\s+/).forEach(w => { const t = line ? line + ' ' + w : w;
     if (ctx.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }); out.push(line); }); return out; }
   function track(ctx, text, x, y, sp, align) { // letter-spaced caps
@@ -193,7 +193,7 @@
       let best = 9; p.slice(0, 5).forEach((h, i) => { const d = dist(h) + 0.012 * i; if (d < best) best = d; });
       return [best - 0.03 * ((w.taste || 0) / 100), w]; }).filter(Boolean).sort((a, b) => a[0] - b[0]);
     cw.list = sc.slice(0, 60).map(x => x[1]); autoPick();
-    $('cwMsg').textContent = cw.list.length ? 'The 60 closest, nine picked. Click to add or drop.' : 'Nothing close. Try another colour.';
+    $('cwMsg').textContent = cw.list.length ? 'The 60 closest, nine picked. Click to add or drop.' : 'Nothing close. Try another color.';
   }
   function autoPick(shuffle) { const seen = new Set(), out = [], src = shuffle ? cw.list.slice().sort(() => Math.random() - 0.5) : cw.list;
     src.forEach(w => { const m = (w.artist || '').toLowerCase(); if (out.length < 9 && !seen.has(m)) { seen.add(m); out.push(w.id); } });
@@ -218,7 +218,7 @@
     // head: a swatch, the name, the hex
     const sw = Math.round(Wd * 0.11); ctx.fillStyle = cw.hex; ctx.fillRect(m, m, sw, sw);
     ctx.fillStyle = L.ink; ctx.textBaseline = 'alphabetic'; ctx.font = `400 ${Math.round(Wd * 0.058)}px "Cormorant Garamond"`;
-    const name = $('cwName').value.trim() || 'Colour of the Week'; ctx.fillText(name, m + sw + Math.round(Wd * 0.03), m + sw * 0.58);
+    const name = $('cwName').value.trim() || 'Color of the Week'; ctx.fillText(name, m + sw + Math.round(Wd * 0.03), m + sw * 0.58);
     ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.018)}px Inter`; track(ctx, cw.hex.toUpperCase() + (($('cwName').value.trim()) ? '  ·  COLOUR OF THE WEEK' : ''), m + sw + Math.round(Wd * 0.03), m + sw * 0.92, 3);
     let top = m + sw + Math.round(Wd * 0.05);
     const cap = $('cwCap').value.trim(); let capLines = [];
@@ -231,7 +231,7 @@
       const gh = rows * ch + (rows - 1) * g; let y = top + (ah - gh) / 2;
       for (let r = 0; r < rows; r++) { const inRow = good.slice(r * cols, r * cols + cols), rw = inRow.length * cwid + (inRow.length - 1) * g; let x = m + (aw - rw) / 2;
         inRow.forEach(([, im]) => { cover(ctx, im, x, y, cwid, ch); x += cwid + g; }); y += ch + g; }
-    } else { ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.02)}px Inter`; ctx.fillText('Pick a colour and find works.', m, top + 60); }
+    } else { ctx.fillStyle = L.faint; ctx.font = `400 ${Math.round(Wd * 0.02)}px Inter`; ctx.fillText('Pick a color and find works.', m, top + 60); }
     if (capLines.length) { ctx.fillStyle = L.soft; ctx.font = `italic 400 ${Math.round(Wd * 0.032)}px "Cormorant Garamond"`;
       capLines.forEach((l, i) => ctx.fillText(l, m, bottom + Math.round(Wd * 0.05) + i * Math.round(Wd * 0.042))); }
     ctx.fillStyle = L.rule; ctx.fillRect(m, Ht - m - foot + Math.round(Wd * 0.02), Wd - 2 * m, 1);
@@ -247,14 +247,14 @@
   $('cwZip').onclick = async () => {
     await drawCw(); const good = cw.good || []; if (!good.length) { $('cwOut').textContent = 'Pick some works first.'; return; }
     $('cwOut').textContent = 'Making the slides…';
-    const [Wd, Ht] = FMT[cw.fmt], L = LOOK[cw.look], files = [], cred = ['Colour of the Week: ' + ($('cwName').value.trim() || cw.hex) + ' (' + cw.hex + ')', O.SITE + '#c=' + cw.hex.slice(1), ''];
+    const [Wd, Ht] = FMT[cw.fmt], L = LOOK[cw.look], files = [], cred = ['Color of the Week: ' + ($('cwName').value.trim() || cw.hex) + ' (' + cw.hex + ')', O.SITE + '#c=' + cw.hex.slice(1), ''];
     try {
       files.push({ name: '00-collage.png', data: await bytes(await blobOf($('cwCanvas'), 'image/png')) });
       const cv = document.createElement('canvas'), ctx = cv.getContext('2d'); cv.width = Wd; cv.height = Ht; const m = Math.round(Wd * 0.065);
       // cover: the colour itself
       ctx.fillStyle = cw.hex; ctx.fillRect(0, 0, Wd, Ht);
-      const lum = (() => { const [r, g, b] = O.rgb(cw.hex); return (0.299 * r + 0.587 * g + 0.114 * b) / 255; })(), ink = lum > 0.55 ? '#1b1a18' : '#f3efe7';
-      ctx.fillStyle = ink; ctx.font = `400 ${Math.round(Wd * 0.085)}px "Cormorant Garamond"`; wrap(ctx, $('cwName').value.trim() || 'Colour of the Week', Wd - 2 * m).forEach((l, i) => ctx.fillText(l, m, Ht * 0.62 + i * Wd * 0.095));
+      const lum = (() => { const [r, g, b] = O.rgb(cw.hex); return (0.299 * r + 0.587 * g + 0.114 * b) / 255; })(), ink = lum > 0.55 ? '#161514' : '#f1ece3';
+      ctx.fillStyle = ink; ctx.font = `400 ${Math.round(Wd * 0.085)}px "Cormorant Garamond"`; wrap(ctx, $('cwName').value.trim() || 'Color of the Week', Wd - 2 * m).forEach((l, i) => ctx.fillText(l, m, Ht * 0.62 + i * Wd * 0.095));
       ctx.font = `400 ${Math.round(Wd * 0.02)}px Inter`; track(ctx, cw.hex.toUpperCase() + '  ·  COLOUR OF THE WEEK', m, Ht * 0.62 - Wd * 0.1, 4);
       ctx.font = `400 ${Math.round(Wd * 0.026)}px "Cormorant Garamond"`; track(ctx, 'THE ARTCHIVE', m, Ht - m, 5);
       files.push({ name: '01-cover.jpg', data: await bytes(await blobOf(cv)) });
@@ -294,7 +294,7 @@
   document.querySelectorAll('[data-lr]').forEach(b => b.onclick = () => { lc.ratio = +b.dataset.lr; store.set('officeLcRatio', lc.ratio); onBtns('data-lr', String(lc.ratio)); drawStage(); });
   onBtns('data-lr', String(lc.ratio));
   function drawStage() { const cv = $('lcStage'), ctx = cv.getContext('2d');
-    if (!lc.im) { cv.width = 800; cv.height = 500; ctx.fillStyle = '#151413'; ctx.fillRect(0, 0, 800, 500); ctx.fillStyle = '#75716a'; ctx.font = '400 16px Inter'; ctx.fillText(lc.w ? '' : 'Pick a work on the left.', 30, 50); return; }
+    if (!lc.im) { cv.width = 800; cv.height = 500; ctx.fillStyle = '#151413'; ctx.fillRect(0, 0, 800, 500); ctx.fillStyle = '#86827a'; ctx.font = '400 16px Inter'; ctx.fillText(lc.w ? '' : 'Pick a work on the left.', 30, 50); return; }
     const s = Math.min(1, 2400 / Math.max(lc.im.naturalWidth, lc.im.naturalHeight)); cv.width = Math.round(lc.im.naturalWidth * s); cv.height = Math.round(lc.im.naturalHeight * s); lc.s = s;
     ctx.drawImage(lc.im, 0, 0, cv.width, cv.height);
     const all = lc.drag ? lc.boxes.concat([lc.drag]) : lc.boxes, lw = Math.max(2, cv.width / 400);
@@ -324,7 +324,7 @@
       // 1: the whole picture on the slide
       cv.width = SW; cv.height = SH; ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, 0, SW, SH); contain(ctx, lc.im, 50, 50, SW - 100, SH - 170);
       ctx.fillStyle = '#eceae4'; ctx.font = '400 34px "Cormorant Garamond"'; ctx.fillText(wrap(ctx, w.title, SW - 100)[0], 50, SH - 70);
-      ctx.fillStyle = '#75716a'; ctx.font = '400 18px Inter'; ctx.fillText([w.artist, w.dateLabel].filter(Boolean).join(' · '), 50, SH - 40);
+      ctx.fillStyle = '#86827a'; ctx.font = '400 18px Inter'; ctx.fillText([w.artist, w.dateLabel].filter(Boolean).join(' · '), 50, SH - 40);
       files.push({ name: '01-the-whole.jpg', data: await bytes(await blobOf(cv)) });
       // the crops, full bleed
       for (let i = 0; i < lc.boxes.length; i++) { const b = lc.boxes[i]; ctx.drawImage(lc.im, b.x, b.y, b.w, b.h, 0, 0, SW, SH);
@@ -336,7 +336,7 @@
       if (w.museum) { ctx.fillText(w.museum, 80, y); y += 30; }
       ctx.fillStyle = '#d8d5ce'; ctx.font = '400 32px "Cormorant Garamond"'; y += 30;
       wrap(ctx, d.note || '', SW - 160).forEach(l => { if (y < SH - 140) { ctx.fillText(l, 80, y); y += 44; } });
-      ctx.fillStyle = '#75716a'; ctx.font = '400 18px Inter'; ctx.fillText(O.page(w).replace(/^https:\/\/(www\.)?/, ''), 80, SH - 70);
+      ctx.fillStyle = '#86827a'; ctx.font = '400 18px Inter'; ctx.fillText(O.page(w).replace(/^https:\/\/(www\.)?/, ''), 80, SH - 70);
       ctx.fillStyle = '#eceae4'; ctx.font = '400 24px "Cormorant Garamond"'; track(ctx, 'THE ARTCHIVE', SW - 80, SH - 70, 5, 'right');
       files.push({ name: pad(lc.boxes.length + 2) + '-card.jpg', data: await bytes(await blobOf(cv)) });
       files.push({ name: 'credits.txt', data: new TextEncoder().encode([w.title, w.artist, w.dateLabel, w.museum, d.photoCredit ? 'Photo: ' + d.photoCredit : '', O.page(w)].filter(Boolean).join('\n') + '\n') });

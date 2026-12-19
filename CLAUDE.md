@@ -34,6 +34,7 @@ Live at https://www.paulmartincurry.com/artchive/ (since 23 Nov 2026). The files
 
 ## Design principles
 
+- **Brand decisions (Paul, 19 Dec 2026), listed in `BRAND.md` under Decisions:** The Artchive with a capital T in a sentence; the one line is "Iconic art and short, powerful writing for creative people."; wordmark tracked wide (0.3em) everywhere; American spelling in everything a visitor reads (Color, gray), while code names keep `colour`; circa is "ca."; holders are shown by short name (The Met, MoMA) through `tools/design/holders.py`, which build_pages applies, and works.js keeps the full name; two papers only (`#f6f4f0` light site, `#f1ece3` for what leaves); the newsletter speaks as "we", The Artchive; no ask to credit us; work and movement pages use Cormorant and Inter.
 - **House style: read `BRAND.md`** (9 Dec 2026): colours and their variables, the accent rule, Cormorant and Inter, the wordmark and favicon, and the icon family (24 grid, stroke 1.6, round caps, `currentColor`, every icon labelled with a tip). A new icon or colour goes in that file.
 
 - Minimal, dark, quiet. Show the work, hide the UI. Less is more everywhere.

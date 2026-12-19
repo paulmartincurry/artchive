@@ -17,7 +17,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 | Behind a picture | `--bg-plate` | #151413 | #efeae0 |
 | Text | `--text` | #eceae4 | #161514 |
 | Quiet text, icons at rest | `--text-muted` | #9e9a92 | #5c5953 |
-| Faintest text | `--text-faint` | #75716a | #7e7a72 |
+| Faintest text | `--text-faint` | #86827a | #6c6862 |
 | Hairline | `--border` | white 9% | black 9% |
 | Rule | `--border-rule` | white 17% | black 18% |
 | Active line | `--border-active` | white 48% | black 52% |
@@ -37,7 +37,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## The mark
 
-- **Wordmark:** THE ARTCHIVE, Cormorant, tracked capitals, plain `--text`. No lockup, no tagline beside it.
+- **Wordmark:** THE ARTCHIVE, Cormorant Garamond 500, capitals tracked wide (`letter-spacing: 0.3em`) everywhere, the site header included, plain `--text`. No lockup, no tagline beside it.
 - **Favicon:** an arch that is also an A, cream (#f1ece3) on oxblood (#7a2420), stroke 5 on a 64 grid. Files: `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`.
 - The arch is the only symbol. Don't put it in the header next to the wordmark; the wordmark is enough.
 
@@ -80,9 +80,25 @@ Adding one: draw it on the same grid and stroke, give it a label and a tip, and 
 
 The diptych's Save & share card is the brand leaving the site, so it carries it quietly: picture, quote in Cormorant italic, writer in Inter tracked caps, one hairline, credits small, THE ARTCHIVE wordmark at the foot. Three looks only: Dark (the site's black), Paper (#f1ece3, warm off-white with ink text) and Full bleed (picture fills the card, a dark fade under the words). No accent colour on exports; oxblood stays an on-state on the site. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
 
+## Decisions, 19 Dec 2026 (Paul's picks from the brand book click-through)
+
+These settle the places where the site disagreed with itself. All are live.
+
+1. **The name in a sentence:** The Artchive, capital T, always ("Welcome to The Artchive", "Not in The Artchive").
+2. **The one line** for bios, press and link previews: "Iconic art and short, powerful writing for creative people." The welcome card keeps its own longer copy.
+3. **Wordmark:** wide, 0.3em, everywhere.
+4. **Papers:** two only. `#f6f4f0` is the light site. `#f1ece3` is Paper for everything that leaves (exports, the newsletter, the back office, the arch's cream). One ink with them: `#161514`.
+5. **Circa** is written "ca." (`tools/design/holders.py` `circa()`; 6,645 date labels were changed). A round writes "ca." from now on.
+6. **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. `data/works.js` keeps the holder's full name and city; `tools/design/holders.py` holds the list and `build_pages.py` applies it to everything a visitor sees. Add a new holder's short form there. The city stays where the name alone is ambiguous (National Gallery, London).
+7. **Crediting us:** the site says nothing about crediting The Artchive. No ask, no line on the Questions page.
+8. **Who speaks:** "we", The Artchive. The newsletter is sent as The Artchive (was The Curator). The site itself still has no voice beyond the notes.
+9. **Spelling:** American. Color, Colors, gray, centered, in every word a visitor reads. Code names keep their old spelling (`colourStrength`, `data/colour.json`, `data-fold="colours"`, the `colour` arrange key): don't rename them.
+10. **Work pages and movement pages** are set in Cormorant and Inter, loaded with `display=swap`.
+11. **Social frames** carry a credit line and the wordmark, like the Pair cards. (The picture-only Frame it download in the open work is a raw crop for creators and stays bare.)
+12. **Faintest text** was lifted to pass 4.5:1: `#86827a` dark, `#6c6862` light.
+
 ## What's left to tidy (small)
 
 - The Saved bookmark is drawn with CSS borders, not an SVG; it matches well enough to leave alone.
-- `w/` pages set their titles in the system serif, not Cormorant (seen 27 Nov 2026).
 
 The design tools' exports follow the same rule (10 Dec 2026). The swatch card is the five colours as tall bands with hex and nearest pigment in Inter, the work's title in Cormorant, THE ARTCHIVE at the foot, Paper or Dark. The type poster has two layouts only: Flush (big upright Cormorant, ranged left) and Centred (Cormorant italic on the middle), Paper or Dark, credits in tracked caps under a hairline, the wordmark at the foot, no accent.

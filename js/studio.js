@@ -88,7 +88,7 @@
     const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
     el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
-    const name = { colours: 'Colours', studio: 'Studio', poster: 'Print', print: 'Print' }[M];
+    const name = { colours: 'Colors', studio: 'Studio', poster: 'Print', print: 'Print' }[M];
     tabs.innerHTML = `<span class="pv-st-mode">${name}</span>`; el.setAttribute('aria-label', name);
     el.classList.toggle('pv-st-isstudio', M === 'studio');
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
@@ -108,9 +108,9 @@
 
   // ================= Palette =================
   function palettePanel() {
-    const sw = pal.length ? pal.map(h => `<button type="button" data-hex="${h}" data-tip="Copy ${h}"><i style="background:${h}"></i><b>${h}</b><em>${esc(near(h).replace(/^Near /, ''))}</em></button>`).join('') : '<div class="pv-dx-note">Reading the colours…</div>';
+    const sw = pal.length ? pal.map(h => `<button type="button" data-hex="${h}" data-tip="Copy ${h}"><i style="background:${h}"></i><b>${h}</b><em>${esc(near(h).replace(/^Near /, ''))}</em></button>`).join('') : '<div class="pv-dx-note">Reading the colors…</div>';
     body.innerHTML = `<div class="pv-dx-h">Palette</div><div class="pv-st-sw">${sw}</div>
-      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="hexall">Copy all hex</button><button type="button" class="pv-dx-quiet" data-a="find">Find works in these colours</button></div>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="hexall">Copy all hex</button><button type="button" class="pv-dx-quiet" data-a="find">Find works in these colors</button></div>
       <div class="pv-dx-h">Card</div><div class="pv-dx-g">${['paper', 'dark'].map(k => `<button type="button" data-look="${k}" class="${S.look === k ? 'on' : ''}">${k === 'paper' ? 'Paper' : 'Dark'}</button>`).join('')}</div>
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="card">Download swatch card</button>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="ase">.ase swatches</button><button type="button" class="pv-dx-quiet" data-a="css">.css file</button></div></div>
@@ -158,7 +158,7 @@
   }
   function css(w, hexes) {
     const slug = (String(w.title).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24).replace(/-$/, '')) || 'palette';
-    return `/* ${String(w.title).replace(/\*\//g, '')}${w.artist ? ' — ' + w.artist : ''}${yearOf(w) ? ', ' + yearOf(w) : ''}\n   Colours measured from the picture · The Artchive */\n:root {\n` +
+    return `/* ${String(w.title).replace(/\*\//g, '')}${w.artist ? ' — ' + w.artist : ''}${yearOf(w) ? ', ' + yearOf(w) : ''}\n   Colors measured from the picture · The Artchive */\n:root {\n` +
       hexes.map((h, i) => `  --${slug}-${i + 1}: ${h};${near(h) ? ' /* ' + near(h).toLowerCase() + ' */' : ''}`).join('\n') + '\n}\n';
   }
 
@@ -253,8 +253,8 @@
   const fmt = (v) => Math.round(v * 10) / 10;
 
   const seg = (k, n, o, d) => ({ k, n, t: 'seg', o, d }), sl = (k, n, min, max, d, u) => ({ k, n, t: 'sl', min, max, d, u: u || '' });
-  const RISONOTE = 'The drum colours are close to common risograph drums. Check your printer’s swatches before you send it.';
-  const PLATENOTE = 'Plates gives one greyscale file per ink, black where the ink goes, ready to print as separate layers.';
+  const RISONOTE = 'The drum colors are close to common risograph drums. Check your printer’s swatches before you send it.';
+  const PLATENOTE = 'Plates gives one grayscale file per ink, black where the ink goes, ready to print as separate layers.';
   const lightInk = (e) => e.onBlack ? LIGHT : DARKINK;
   const scrInks = (e) => { const n = (e.P && e.P.n) || 3; let c = e.byL.filter(v => lum(v) < 0.86).slice(); if (!c.length) c = [DARKINK];
     while (c.length < n) c.push(c.length % 2 ? deep(e.vivid) : lerp3(c[c.length - 1], e.paper, 0.45));
@@ -282,7 +282,7 @@
     for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const col = pal[idx[r * cols + c]], y0 = Math.floor(r * ch), y1 = Math.min(C.h, Math.floor((r + 1) * ch)), x0 = Math.floor(c * cw), x1 = Math.min(C.w, Math.floor((c + 1) * cw));
       for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = (y * C.w + x) * 4; o[i] = col[0]; o[i + 1] = col[1]; o[i + 2] = col[2]; } }
     const name = kind === 'k' ? 'Knitting chart' : 'Cross-stitch chart', unit = kind === 'k' ? 'stitches' : 'stitches';
-    const text = [name + ' — ' + cols + ' × ' + rows + ' ' + unit + ', ' + order.length + ' colours', ...order.map(i => sym[i] + '  ' + hexOf(pal[i]) + '  ' + cnt[i] + ' ' + unit)].join('\n');
+    const text = [name + ' — ' + cols + ' × ' + rows + ' ' + unit + ', ' + order.length + ' colors', ...order.map(i => sym[i] + '  ' + hexOf(pal[i]) + '  ' + cnt[i] + ' ' + unit)].join('\n');
     const keyRows = Math.ceil(order.length / 3), foot = Math.round(Math.max(90, C.w * 0.05) + keyRows * Math.max(34, C.w * 0.03));
     return { out: o, text, foot,
       draw(x) { const showSym = P.sym === 'on' && cw >= 9;
@@ -293,13 +293,13 @@
         if (cw >= 4) { x.strokeStyle = 'rgba(0,0,0,.22)'; x.lineWidth = 1; x.beginPath(); for (let c = 0; c <= cols; c++) { const X = Math.round(c * cw) + 0.5; x.moveTo(X, 0); x.lineTo(X, C.h); } for (let r = 0; r <= rows; r++) { const Y = Math.round(r * ch) + 0.5; x.moveTo(0, Y); x.lineTo(C.w, Y); } x.stroke();
           x.strokeStyle = 'rgba(0,0,0,.6)'; x.lineWidth = Math.max(1.5, cw * 0.09); x.beginPath(); for (let c = 0; c <= cols; c += 10) { const X = Math.round(c * cw); x.moveTo(X, 0); x.lineTo(X, C.h); } for (let r = 0; r <= rows; r += 10) { const Y = Math.round(r * ch); x.moveTo(0, Y); x.lineTo(C.w, Y); } x.stroke(); } },
       drawFoot(x, y0, W2) { const pad = Math.round(W2 * 0.04), rh = Math.max(34, W2 * 0.03), fs = Math.max(13, Math.round(rh * 0.42));
-        x.fillStyle = '#f1ece3'; x.fillRect(0, y0, W2, foot); x.fillStyle = '#1b1a18'; x.textBaseline = 'middle'; x.textAlign = 'left';
-        x.font = `500 ${fs}px Inter, system-ui, sans-serif`; x.fillText(name + ' · ' + cols + ' × ' + rows + ' · ' + order.length + ' colours', pad, y0 + Math.max(45, W2 * 0.025));
+        x.fillStyle = '#f1ece3'; x.fillRect(0, y0, W2, foot); x.fillStyle = '#161514'; x.textBaseline = 'middle'; x.textAlign = 'left';
+        x.font = `500 ${fs}px Inter, system-ui, sans-serif`; x.fillText(name + ' · ' + cols + ' × ' + rows + ' · ' + order.length + ' colors', pad, y0 + Math.max(45, W2 * 0.025));
         const colW = (W2 - pad * 2) / 3, top = y0 + Math.max(90, W2 * 0.05) - rh * 0.1;
         order.forEach((i, k) => { const cx = pad + (k % 3) * colW, cy = top + Math.floor(k / 3) * rh, sz = rh * 0.7, col = pal[i];
           x.fillStyle = hexOf(col); x.fillRect(cx, cy - sz / 2, sz, sz); x.strokeStyle = 'rgba(0,0,0,.3)'; x.lineWidth = 1; x.strokeRect(cx + 0.5, cy - sz / 2 + 0.5, sz - 1, sz - 1);
-          x.fillStyle = lum(col) > 0.55 ? '#1b1a18' : '#fff'; x.textAlign = 'center'; x.font = `600 ${Math.round(sz * 0.6)}px system-ui, sans-serif`; x.fillText(sym[i], cx + sz / 2, cy + 1);
-          x.fillStyle = '#1b1a18'; x.textAlign = 'left'; x.font = `400 ${fs}px Inter, system-ui, sans-serif`; x.fillText(hexOf(col) + '  ·  ' + cnt[i], cx + sz + fs * 0.7, cy); }); } };
+          x.fillStyle = lum(col) > 0.55 ? '#161514' : '#fff'; x.textAlign = 'center'; x.font = `600 ${Math.round(sz * 0.6)}px system-ui, sans-serif`; x.fillText(sym[i], cx + sz / 2, cy + 1);
+          x.fillStyle = '#161514'; x.textAlign = 'left'; x.font = `400 ${fs}px Inter, system-ui, sans-serif`; x.fillText(hexOf(col) + '  ·  ' + cnt[i], cx + sz + fs * 0.7, cy); }); } };
   }
   const FX = [
     { id: 'orig', g: 'tone', n: 'Original', sub: 'As it is', run: (C) => ({ out: fromRGB(C) }) },
@@ -317,13 +317,13 @@
       run(C, e, P) { const a = e.ink('a'), b = e.ink('b'), s0 = a.map(v => v * 0.28), m = P.bal / 100, o = O(C.w, C.h);
         for (let p = 0, i = 0; p < C.L.length; p++, i += 4) { const t = C.L[p], c = t < m ? lerp3(s0, a, t / m) : lerp3(a, b, (t - m) / (1 - m)); o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
         return { out: o }; } },
-    { id: 'grad', g: 'tone', n: 'Gradient map', sub: 'Three colours',
+    { id: 'grad', g: 'tone', n: 'Gradient map', sub: 'Three colors',
       inks: [{ k: 's', n: 'Shadow', d: (e) => deep(e.dark) }, { k: 'm', n: 'Middle', d: (e) => e.vivid }, { k: 'h', n: 'Light', d: (e) => lum(e.light) > 0.7 ? e.light : LIGHT }], p: [sl('mid', 'Midpoint', 20, 80, 50)],
       run(C, e, P) { const s = e.ink('s'), m = e.ink('m'), h = e.ink('h'), md = P.mid / 100, o = O(C.w, C.h);
         for (let p = 0, i = 0; p < C.L.length; p++, i += 4) { const t = C.L[p], c = t < md ? lerp3(s, m, t / md) : lerp3(m, h, (t - md) / (1 - md)); o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
         return { out: o }; } },
     { id: 'post', g: 'tone', n: 'Posterize', sub: 'Flat steps of tone',
-      p: [sl('steps', 'Steps', 2, 8, 4), seg('col', 'Colours', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('edge', 'Edges', [['soft', 'Smoothed'], ['raw', 'Raw']], 'soft')],
+      p: [sl('steps', 'Steps', 2, 8, 4), seg('col', 'Colors', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('edge', 'Edges', [['soft', 'Smoothed'], ['raw', 'Raw']], 'soft')],
       run(C, e, P) { const n = P.steps, r = P.edge === 'soft' ? C.side * 0.003 : 0, R = blur(C.R, C.w, C.h, r), G = blur(C.G, C.w, C.h, r), B = blur(C.B, C.w, C.h, r), o = O(C.w, C.h);
         const q = (v) => Math.round(v * (n - 1)) / (n - 1) * 255;
         let cols = null; if (P.col === 'pal') { const s = e.byL; cols = []; for (let k = 0; k < n; k++) { const f = k / (n - 1) * (s.length - 1), i0 = Math.floor(f); cols.push(lerp3(s[i0], s[Math.min(s.length - 1, i0 + 1)], f - i0)); } }
@@ -400,7 +400,7 @@
 
     { id: 'dith', g: 'pixel', n: 'Dither', sub: 'One bit and friends',
       inks: [{ k: 'a', n: 'Dark', d: () => DARKINK, on: (P) => P.col === 'two' }, { k: 'b', n: 'Light', d: () => LIGHT, on: (P) => P.col === 'two' }],
-      p: [seg('alg', 'Pattern', [['atk', 'Atkinson'], ['fs', 'Floyd–Steinberg'], ['b4', 'Bayer 4'], ['b8', 'Bayer 8']], 'atk'), seg('col', 'Colours', [['two', 'Two'], ['pal', 'The palette']], 'two'), sl('px', 'Pixel size', 1, 8, 2)],
+      p: [seg('alg', 'Pattern', [['atk', 'Atkinson'], ['fs', 'Floyd–Steinberg'], ['b4', 'Bayer 4'], ['b8', 'Bayer 8']], 'atk'), seg('col', 'Colors', [['two', 'Two'], ['pal', 'The palette']], 'two'), sl('px', 'Pixel size', 1, 8, 2)],
       run(C, e, P) { const ps = P.px, w = C.w, h = C.h, sw = Math.ceil(w / ps), sh = Math.ceil(h / ps), n = sw * sh, R = new Float32Array(n), G = new Float32Array(n), B = new Float32Array(n), N = new Float32Array(n);
         for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const q = ((y / ps) | 0) * sw + ((x / ps) | 0), p = y * w + x; R[q] += C.R[p]; G[q] += C.G[p]; B[q] += C.B[p]; N[q]++; }
         for (let q = 0; q < n; q++) { R[q] = R[q] / N[q] * 255; G[q] = G[q] / N[q] * 255; B[q] = B[q] / N[q] * 255; }
@@ -418,7 +418,7 @@
         const o = O(w, h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const c = cols[idx[((y / ps) | 0) * sw + ((x / ps) | 0)]], i = (y * w + x) * 4; o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
         return { out: o }; } },
     { id: 'pix', g: 'pixel', n: 'Pixel', sub: 'Big blocks', svg: true,
-      p: [sl('n', 'Blocks', 12, 200, 60), seg('col', 'Colours', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('grid', 'Grid', [['off', 'Off'], ['on', 'On']], 'off')],
+      p: [sl('n', 'Blocks', 12, 200, 60), seg('col', 'Colors', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('grid', 'Grid', [['off', 'Off'], ['on', 'On']], 'off')],
       blocks(C, e, P) { const cell = C.side / P.n, bw = Math.ceil(C.w / cell), bh = Math.ceil(C.h / cell), n = bw * bh, S3 = new Float32Array(n * 3), N = new Float32Array(n);
         for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const q = Math.min(bh - 1, (y / cell) | 0) * bw + Math.min(bw - 1, (x / cell) | 0), p = y * C.w + x; S3[q * 3] += C.R[p]; S3[q * 3 + 1] += C.G[p]; S3[q * 3 + 2] += C.B[p]; N[q]++; }
         const nr = P.col === 'pal' ? nearestOf(e.p) : null, cols = [];
@@ -432,7 +432,7 @@
         for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) parts.push(`<rect x="${fmt(x * cell)}" y="${fmt(y * cell)}" width="${fmt(cell + 0.3)}" height="${fmt(cell + 0.3)}" fill="${hexOf(cols[y * bw + x])}"${P.grid === 'on' ? ' stroke="rgba(0,0,0,.18)" stroke-width="1"' : ''}/>`);
         return `<svg xmlns="http://www.w3.org/2000/svg" width="${C.w}" height="${C.h}" viewBox="0 0 ${C.w} ${C.h}" shape-rendering="crispEdges">${parts.join('')}</svg>`; } },
     { id: 'ascii', g: 'pixel', n: 'ASCII', sub: 'Made of type', paper: true, blackOk: true, text: true,
-      inks: [{ k: 'a', n: 'Type', d: lightInk, on: (P) => P.col === 'ink' }], p: [sl('cols', 'Columns', 40, 200, 100), seg('col', 'Colour', [['ink', 'One ink'], ['own', 'Its own']], 'ink')],
+      inks: [{ k: 'a', n: 'Type', d: lightInk, on: (P) => P.col === 'ink' }], p: [sl('cols', 'Columns', 40, 200, 100), seg('col', 'Color', [['ink', 'One ink'], ['own', 'Its own']], 'ink')],
       run(C, e, P) { const ramp = ' .:-=+*#%@', cols = P.cols, cw = C.w / cols, rows = Math.max(1, Math.floor(C.h / (cw * 1.8))), ch = C.h / rows, cells = [];
         for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { let l = 0, R = 0, G = 0, B = 0, n = 0;
           for (let y = Math.floor(r * ch); y < Math.min(C.h, Math.floor((r + 1) * ch)); y++) for (let x = Math.floor(c * cw); x < Math.min(C.w, Math.floor((c + 1) * cw)); x++) { const p = y * C.w + x; l += C.L[p]; R += C.R[p]; G += C.G[p]; B += C.B[p]; n++; }
@@ -455,7 +455,7 @@
         const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
     { id: 'tattoo', g: 'make', n: 'Tattoo stencil', sub: 'Linework for transfer', paper: true, blackOk: true,
       inks: [{ k: 'a', n: 'Ink', d: (e) => e.onBlack ? LIGHT : [66, 44, 124] }], p: [sl('det', 'Detail', 1, 10, 5), sl('wt', 'Line weight', 1, 10, 4), seg('sh', 'Shading', [['none', 'None'], ['dots', 'Dots'], ['hatch', 'Hatch']], 'none'), sl('dk', 'Shade level', 10, 90, 40)],
-      note: 'Purple is the colour of thermal transfer paper. Pick black or any ink for a plain line drawing.',
+      note: 'Purple is the color of thermal transfer paper. Pick black or any ink for a plain line drawing.',
       run(C, e, P) { const sm = Math.max(1, C.side / 600), r1 = Math.max(0.6, sm * (0.9 + (10 - P.det) * 0.28)), A = blur(C.L, C.w, C.h, r1), B = blur(C.L, C.w, C.h, r1 * 2.4), th = 0.006 + (10 - P.det) * 0.003, n = C.L.length;
         let T = new Float32Array(n); for (let p = 0; p < n; p++) { const d = e.onBlack ? A[p] - B[p] : B[p] - A[p]; T[p] = clamp01((d - th) / 0.01); }
         const rw = sm * P.wt * 0.3; if (rw >= 0.5) { const Tb = blur(T, C.w, C.h, rw); for (let p = 0; p < n; p++) T[p] = clamp01((Tb[p] - 0.12) * 3.5); }
@@ -466,11 +466,11 @@
             if (c > T[p]) T[p] = c; } }
         const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
     { id: 'xst', g: 'make', n: 'Cross-stitch', sub: 'A chart with a key', chart: 1, text: true, textLabel: 'Copy key',
-      p: [sl('st', 'Stitches across', 30, 150, 70), sl('nc', 'Colours', 2, 12, 8), seg('src', 'Colours from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'on')],
-      note: 'Colours are given as hex. Match them to your own threads.',
+      p: [sl('st', 'Stitches across', 30, 150, 70), sl('nc', 'Colors', 2, 12, 8), seg('src', 'Colors from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'on')],
+      note: 'Colors are given as hex. Match them to your own threads.',
       run(C, e, P) { return chartRun(C, e, P, 'x'); } },
-    { id: 'knit', g: 'make', n: 'Knitting chart', sub: 'Colourwork by the stitch', chart: 1, text: true, textLabel: 'Copy key',
-      p: [sl('st', 'Stitches across', 30, 150, 60), sl('nc', 'Colours', 2, 12, 5), seg('src', 'Colours from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'off')],
+    { id: 'knit', g: 'make', n: 'Knitting chart', sub: 'Colorwork by the stitch', chart: 1, text: true, textLabel: 'Copy key',
+      p: [sl('st', 'Stitches across', 30, 150, 60), sl('nc', 'Colors', 2, 12, 5), seg('src', 'Colors from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'off')],
       note: 'Each cell is one stitch, drawn a little wider than tall, as knit stitches are. Read right to left on knit rows.',
       run(C, e, P) { return chartRun(C, e, P, 'k'); } },
   ];
@@ -511,7 +511,7 @@
     const inkH = slots.length ? `<div class="pv-st-lab">${slots.length > 1 ? 'Inks' : 'Ink'}</div><div class="pv-st-inks">${slots.map(s => `<button type="button" class="pv-st-ink ${pick === s.k ? 'on' : ''}" data-slot="${s.k}"><i style="background:${hexOf(e.ink(s.k))}"></i>${esc(s.n)}</button>`).join('')}</div>` +
       (pick && slots.some(s => s.k === pick) ? `<div class="pv-st-pick">${pal.length ? `<div class="pv-st-lab">From the picture</div><div class="pv-st-sws">${pal.map(h => `<button type="button" data-ink="${h}" style="background:${h}" data-tip="${h}" aria-label="${h}"></button>`).join('')}</div>` : ''}
         <div class="pv-st-lab">Riso drums</div><div class="pv-st-sws">${RISO.map(([n, h]) => `<button type="button" data-ink="${h}" style="background:${h}" data-tip="${esc(n)}" data-tip2="${h}" aria-label="${esc(n)}"></button>`).join('')}</div>
-        <div class="pv-st-any"><label>Any colour <input type="color" data-inkc value="${hexOf(e.ink(pick)).toLowerCase()}"></label><button type="button" class="pv-dx-quiet" data-ink="">Back to auto</button></div></div>` : '') : '';
+        <div class="pv-st-any"><label>Any color <input type="color" data-inkc value="${hexOf(e.ink(pick)).toLowerCase()}"></label><button type="button" class="pv-dx-quiet" data-ink="">Back to auto</button></div></div>` : '') : '';
     const papH = fx.paper ? `<div class="pv-st-lab">Paper</div>${segH('data-paper', Object.keys(PAPERS).filter(k => k !== 'black' || fx.blackOk).map(k => [k, PAPERS[k][0]]), e.pk)}` : '';
     const adjH = [['bri', 'Brightness', -50, 50, ''], ['con', 'Contrast', 50, 150, '%'], ['sat', 'Saturation', 0, 200, '%'], ['warm', 'Warmth', -50, 50, ''], ['grain', 'Grain', 0, 100, '']]
       .map(([k, n, a, b, u]) => `<label class="pv-st-sl">${n}<input type="range" min="${a}" max="${b}" step="1" value="${A[k]}" data-adj="${k}" data-u="${u}"><output>${A[k]}${u}</output></label>`).join('');
@@ -563,7 +563,7 @@
   }
 
   // ================= Poster =================
-  const LAYS = { flush: ['Flush', 'Big, left, upright'], centre: ['Centred', 'Italic, on the middle'] };
+  const LAYS = { flush: ['Flush', 'Big, left, upright'], centre: ['Centered', 'Italic, on the middle'] };
   function ncNote(w) {
     if (w.nc) return 'This line is free for non-commercial use only. Print it for your own wall; don’t sell it.';
     if (w.audit === 'quoted') return 'This line is quoted from a book still in copyright. Print it for your own wall; don’t sell it.';
@@ -701,7 +701,7 @@
     const credNote = (w => (S.mat === 'none' || S.cap === 'off') && w.photoCredit ? `<br><br>The photograph asks for a credit: Photo: ${esc(w.photoCredit)}. Keep the caption on, or credit it beside the frame.` : '')(W);
     body.innerHTML = `${sizePick(false)}
       <div class="pv-dx-h">Mat</div><div class="pv-dx-g">${btns('mat', Object.keys(MATS), S.mat, id => MATS[id][0], id => MATS[id][1])}</div>
-      ${S.mat === 'none' ? '' : `<div class="pv-dx-h">Mat colour</div><div class="pv-dx-g">${btns('matc', Object.keys(MATC), S.matc, id => MATC[id].n, id => id === 'black' ? 'Light caption' : 'Dark caption')}</div>`}
+      ${S.mat === 'none' ? '' : `<div class="pv-dx-h">Mat color</div><div class="pv-dx-g">${btns('matc', Object.keys(MATC), S.matc, id => MATC[id].n, id => id === 'black' ? 'Light caption' : 'Dark caption')}</div>`}
       ${capRow}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="rpdf">Download print PDF</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="rjpg">JPEG</button></div></div>
       <div class="pv-dx-note">${picErr ? 'This holder won’t let the picture be redrawn in the browser, so it can’t be set as a print here. The Download card in the open work hands over the full file.' : !pic ? 'Loading the picture…' : esc(`Trim size ${psub(S.psz)}, no bleed, ${d} dpi (${Math.round(wIn * d)} × ${Math.round(hIn * d)} px). ` + sharpNote())}${credNote}</div>`;
