@@ -363,7 +363,7 @@
     if (!boxes.length) return; const w = W, list = boxes.map((c, i) => [c, rel(i)]); flash(b, 'Cutting…');
     const pic = await source(w); if (W !== w) return;
     if (!pic) { note = 'This holder doesn’t let the browser cut its files. Saving still works where it can.'; side(); return; }
-    const nw = pic.naturalWidth, nh = pic.naturalHeight, base = (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 80);
+    const nw = pic.naturalWidth, nh = pic.naturalHeight, base = [clean(w.title), /^maker unknown$/i.test(w.artist || '') ? '' : clean(w.artist), clean(w.dateLabel)].filter(Boolean).join(', ').slice(0, 110);   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
     const files = [];
     for (let i = 0; i < list.length; i++) { const [c, s] = list[i], sw = (c[2] - c[0]) * nw, sh = (c[3] - c[1]) * nh, k = Math.min(1, 2400 / Math.max(sw, sh));
       const cv = document.createElement('canvas'); cv.width = Math.max(1, Math.round(sw * k)); cv.height = Math.max(1, Math.round(sh * k)); const x = cv.getContext('2d');

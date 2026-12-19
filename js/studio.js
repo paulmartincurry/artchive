@@ -14,7 +14,7 @@
   const yearOf = (w) => { const d = String(w.dateLabel || w.date || ''); if (/uncertain/i.test(d)) return ''; return d.split(/[;(]/)[0].replace(/^(Printed|Translated)\s+/i, '').replace(/^By\b/, 'by').trim(); };
   // file names stay plain ASCII: some browsers drop a name with accents or dashes and save it as "download"
   const clean = (s) => String(s || '').replace(/\u00d7/g, 'x').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const fname = (w, tag, ext) => (clean(w.title) + (w.artist ? ' - ' + clean(w.artist) : '')).slice(0, 90) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;
+  const fname = (w, tag, ext) => [clean(w.title), /^maker unknown$/i.test(w.artist || '') ? '' : clean(w.artist), clean(w.dateLabel)].filter(Boolean).join(', ').slice(0, 110) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
   const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   const LOOK = { dark: { bg: '#0b0b0c', fg: '#eceae4', mute: 'rgba(236,234,228,.56)', rule: 'rgba(236,234,228,.28)' },
                  paper: { bg: '#f1ece3', fg: '#161514', mute: 'rgba(22,21,20,.56)', rule: 'rgba(22,21,20,.3)' } };
@@ -107,11 +107,13 @@
   }
 
   // ================= Palette =================
+  document.addEventListener('artchive:mark', () => { try { if (typeof drawTab === 'function' && W) drawTab(); } catch (e) {} });
   function palettePanel() {
     const sw = pal.length ? pal.map(h => `<button type="button" data-hex="${h}" data-tip="Copy ${h}"><i style="background:${h}"></i><b>${h}</b><em>${esc(near(h).replace(/^Near /, ''))}</em></button>`).join('') : '<div class="pv-dx-note">Reading the colors…</div>';
     body.innerHTML = `<div class="pv-dx-h">Palette</div><div class="pv-st-sw">${sw}</div>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="hexall">Copy all hex</button><button type="button" class="pv-dx-quiet" data-a="find">Find works in these colors</button></div>
       <div class="pv-dx-h">Card</div><div class="pv-dx-g">${['paper', 'dark'].map(k => `<button type="button" data-look="${k}" class="${S.look === k ? 'on' : ''}">${k === 'paper' ? 'Paper' : 'Dark'}</button>`).join('')}</div>
+      ${window.pvMarkHtml ? window.pvMarkHtml() : ''}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="card">Download swatch card</button>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="ase">.ase swatches</button><button type="button" class="pv-dx-quiet" data-a="css">.css file</button></div></div>
       <div class="pv-dx-note">The .ase file opens as a swatch group in Illustrator, Photoshop and InDesign.</div>`;
@@ -139,7 +141,7 @@
     const y0 = CH - m - 96; x.fillStyle = K.rule; x.fillRect(m, y0 - 40, CW - 2 * m, 1.5);
     x.fillStyle = K.fg; x.font = 'italic 400 44px "Cormorant Garamond", Georgia, serif'; x.fillText(ellipsize(x, w.title, CW - 2 * m - 340), m, y0 + 10);
     x.fillStyle = K.mute; x.font = '400 24px Inter, sans-serif'; x.fillText(ellipsize(x, [w.artist, yearOf(w), w.museum].filter(Boolean).join(' · '), CW - 2 * m - 340), m, y0 + 56);
-    x.font = '500 22px Inter, sans-serif'; tracked(x, 'THE ARTCHIVE', CW - m, y0 + 56, 22 * 0.22, 'right');
+    if (!window.pvMark || window.pvMark()) { x.font = '500 30px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE ARTCHIVE', CW - m, y0 + 56, 30 * 0.3, 'right'); }   // 19 Dec 2026: the wordmark is always Cormorant, and has a switch
     return c;
   }
   // Adobe Swatch Exchange: one group named for the work, the colours named by hex and pigment
@@ -585,6 +587,7 @@
     body.innerHTML = `${sizePick(true)}
       <div class="pv-dx-h">Layout</div><div class="pv-dx-g">${grp('lay', LAYS, S.lay)}</div>
       <div class="pv-dx-h">Look</div><div class="pv-dx-g">${grp('plook', { paper: ['Paper', 'Black on cream'], dark: ['Dark', 'Light on black'] }, S.plook)}</div>
+      ${window.pvMarkHtml ? window.pvMarkHtml() : ''}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="pdf">Download print PDF</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="pjpg">JPEG</button></div></div>
       <div class="pv-dx-note">${esc(dpiNote())}${nc ? '<br><br>' + esc(nc) : ''}</div>`;
     const F = pF(), pw = touch ? 900 : 1200; setAr(F.wIn / F.hIn);
@@ -606,8 +609,8 @@
     if (!centre) {
       fit.lines.forEach((ln, i) => x.fillText(ln, m - fit.px * 0.03, m + fit.px * 0.82 + i * fit.px * lead));
       const yb = PH - m; let y = yb;
+      if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE ARTCHIVE', PW - m, yb, fS * 1.3 * 0.3, 'right'); }
       x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`;
-      tracked(x, 'THE ARTCHIVE', PW - m, yb, fS * 0.24, 'right');
       if (tr) { x.fillText(ellipsize(x, tr, PW * 0.6), m, y); y -= fS * 2.1; }
       x.fillStyle = K.fg; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.62), m, y); y -= fT * 1.35;
       x.font = `500 ${fA}px Inter, sans-serif`; tracked(x, by, m, y, fA * 0.18); y -= fA * 2.2;
@@ -619,7 +622,7 @@
       x.fillStyle = K.fg; x.font = `500 ${fA}px Inter, sans-serif`; x.textAlign = 'left'; tracked(x, by, PW / 2, y, fA * 0.18, 'center'); y += fT * 1.45;
       x.textAlign = 'center'; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, tl, PW * 0.7), PW / 2, y);
       if (tr) { y += fS * 2.2; x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`; x.fillText(ellipsize(x, tr, PW * 0.7), PW / 2, y); }
-      x.textAlign = 'left'; x.fillStyle = K.mute; x.font = `400 ${fS}px Inter, sans-serif`; tracked(x, 'THE ARTCHIVE', PW / 2, PH - m, fS * 0.24, 'center');
+      x.textAlign = 'left'; if (!window.pvMark || window.pvMark()) { x.fillStyle = K.mute; x.font = `500 ${fS * 1.3}px "Cormorant Garamond", Georgia, serif`; tracked(x, 'THE ARTCHIVE', PW / 2, PH - m, fS * 1.3 * 0.3, 'center'); }
     }
     x.textAlign = 'left';
   }
@@ -678,8 +681,7 @@
     if (!L.cap) return;
     const fT = L.sh * 0.021, fS = L.sh * 0.0105, cw = Math.max(L.w, PW * 0.3), X0 = L.x;
     let y = L.y + L.h + L.sh * 0.02 + fT;
-    x.fillStyle = C.mute; x.font = `400 ${fS}px Inter, sans-serif`; const wm = tracked(x, 'THE ARTCHIVE', -1e5, -1e5, fS * 0.24);
-    tracked(x, 'THE ARTCHIVE', X0 + L.w, y, fS * 0.24, 'right');
+    const wm = 0;   // 19 Dec 2026 (Paul): nothing of ours on a print; the caption is the work's own label
     x.fillStyle = C.fg; x.font = `italic 400 ${fT}px "Cormorant Garamond", Georgia, serif`; x.fillText(ellipsize(x, w.title || '', Math.max(cw - wm - fS * 3, cw * 0.4)), X0, y);
     y += fS * 1.9; x.font = `400 ${fS}px Inter, sans-serif`; x.fillText(ellipsize(x, [w.artist, yearOf(w)].filter(Boolean).join(', '), cw), X0, y);
     const l3 = [w.museum, w.photoCredit ? 'Photo: ' + w.photoCredit : ''].filter(Boolean).join(' · ');

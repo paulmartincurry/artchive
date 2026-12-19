@@ -2796,7 +2796,7 @@
     .pv-dip-bar { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; justify-content: center; padding: 12px 20px 18px; border-top: 1px solid var(--border); }
     .pv-dip-bar button { background: none; border: 0; color: var(--text-muted); font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; cursor: pointer; padding: 6px 2px; }
     .pv-dip-bar button:hover { color: var(--text); }
-    .pv-dip-bar .on { color: var(--accent); }
+    .pv-dip-bar .on { color: var(--text); box-shadow: inset 0 -1px 0 var(--accent); }   /* 19 Dec 2026, one button family: a choice that is on gets the oxblood line, never oxblood words */
     .pv-dip-sep { width: 1px; height: 14px; background: var(--border); }
     .pv-dip-bar .pv-dip-spin { border: 1px solid var(--text); color: var(--text); padding: 10px 26px; font-size: 0.78rem; }
     .pv-dip-bar .pv-dip-spin:hover { background: var(--text); color: var(--bg, #0b0b0c); }
@@ -2911,6 +2911,23 @@
     /* the tools get their own row at the top of the footer, above Download (Paul, 12 Dec 2026: six in the Share row felt crowded) */
     .aside-footer .pv-icrow { justify-content: flex-start; gap: 16px; margin: -6px 0 6px -6px; }
     #lbStudioBtn.pv-pair-ic svg, #lbDetailBtn.pv-pair-ic svg, #lbPrintBtn.pv-pair-ic svg { width: 24px; height: 24px; }
+    /* the tool row and the action row (Paul, 19 Dec 2026, design explore picks 2 and 3): each icon carries its name,
+       Download is the one filled button on the screen, Share is outlined, Source record is a text link */
+    .aside-footer .pv-icrow .pv-pair-ic { flex-direction: column; gap: 7px; width: auto !important; height: auto !important; min-width: 44px; padding: 6px 4px !important; }
+    .pv-ic-l { font-size: .56rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; margin-right: calc(var(--ui-track, .16em) * -1); }
+    .aside-footer .pv-icrow { gap: 10px; margin: -6px 0 12px -4px; }
+    .aside-footer { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px 0; }
+    .aside-footer .footer-row { margin: 0; }
+    #lbHighResLink, #lbShareBtn { margin-right: 8px; }
+    .aside-footer .footer-row { gap: 0; }
+    .aside-footer .pv-icrow { flex: 0 0 100%; }
+    #lbHighResLink, #lbShareBtn { display: inline-block; font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; padding: 10px 16px; border: 1px solid var(--line-strong, rgba(255,255,255,.4)); color: var(--text); text-decoration: none; line-height: 1.2; }
+    #lbHighResLink { background: var(--text); color: var(--bg); border-color: var(--text); }
+    #lbHighResLink:hover { opacity: .88; }
+    #lbShareBtn:hover { border-color: var(--text); }
+    #lbSourceLink { font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; padding: 10px 6px; }
+    .pv-mark-tg { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-size: .62rem; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; color: var(--text-muted); cursor: pointer; }
+    .pv-mark-tg input { accent-color: var(--accent); margin: 0; }
     .pv-studio .pv-dx { animation: none; }
     .pv-st-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
     .pv-st-tabs button { background: none; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; color: var(--text-muted); font: 500 0.7rem/1 Inter, sans-serif; letter-spacing: var(--ui-track); text-transform: uppercase; padding: 10px 0; cursor: pointer; }
@@ -4605,7 +4622,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         seriesSpan.textContent = ((window.pvFormOf && window.pvFormOf(w)) || w.graphicForm || 'Verse').split('&')[0].trim();
         if (window.pvLengthOf) cover.dataset.len = window.pvLengthOf(w);
         const moodSpan = document.createElement('span');
-        moodSpan.textContent = w.emotionShort;
+        moodSpan.textContent = '';   // 19 Dec 2026 (Paul): the card says what it is (the form), not what to feel; the mood still works behind search (cover.dataset.mood)
         topBar.appendChild(seriesSpan);
         topBar.appendChild(moodSpan);
 
@@ -5782,7 +5799,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         // the reader's top line matches the wall card: the Form on the left, the mood on the right (23 Nov 2026)
         chapbookSeriesNo.textContent = (window.pvFormOf ? window.pvFormOf(w) : '') || '';
         stageReadingWrap.classList.toggle('prose-layout', w.graphicForm === 'Fever Prose & Monologue');
-        chapbookMoodSubj.textContent = w.emotionShort || '';
+        chapbookMoodSubj.textContent = '';   // no mood on the card (19 Dec 2026)
         chapbookTitle.textContent = w.title;
         chapbookAuthor.textContent = `${w.artist} (${w.dateLabel || 'historic'})`;
         // the pull quote first, as on the wall; the longer passage under it, unless it is the same words
@@ -5908,25 +5925,30 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       }
 
       lbTitle.textContent = w.title;
-      lbArtist.textContent = w.dateLabel ? `${w.artist} · ${w.dateLabel}` : w.artist;
+      // The label (Paul, 19 Dec 2026, design explore pick 1): two lines. Maker, date, medium; then the holder and the short rights line.
+      // Size, place and the movement (still a button that searches it) are in the Credit fold.
+      const isLitLb = w.itemType === 'literature';
+      lbArtist.textContent = [w.artist, w.dateLabel, isLitLb ? '' : w.medium].filter(Boolean).join(' · ');
+      const rightsLine = w.itemType === 'literature' ? ({ q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' }[w.wr] || 'Public domain')
+        : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
+        : w.rightsTier === 'free' ? (w.euFree ? (w.photoCredit ? `Free to use in the US, with credit. Photo: ${w.photoCredit}. In Europe, free from ${w.euFree}` : `Free to use in the US. In Europe, free from ${w.euFree}`) : w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
+      lbOrigin.textContent = [w.region, w.museum, w.audit === 'unconfirmed' ? 'details not yet verified' : '', rightsLine].filter(Boolean).join(' · ');
       const lbMediumLine = document.getElementById('lbMediumLine');
-      if (lbMediumLine) { const ml = w.itemType === 'literature' ? '' : [w.medium, w.dimensions].filter(Boolean).join(' · '); lbMediumLine.textContent = ml;
-        // The movement or school, on its own line under the medium, only when the work has one (Paul, 7 Dec 2026): no heading and no placeholder, so a label without it has no gap.
-        const mv = w.itemType === 'literature' ? '' : (w.movement || '');
+      if (lbMediumLine) {
+        const shortRights = isLitLb || w.fairUse || w.rightsTier !== 'free' ? '' : w.euFree ? 'Free to use in the US' : w.photoCredit ? 'Free to use with credit' : 'Free to use';
+        const l2 = isLitLb || w.fairUse || w.rightsTier === 'look' ? '' : [w.museum, shortRights].filter(Boolean).join(' · ');   // look-and-learn works show the whole credit line here instead (placeCredit)
+        lbMediumLine.textContent = l2; lbMediumLine.style.display = l2 ? '' : 'none';
+        const mv = isLitLb ? '' : (w.movement || '');
         if (mv) { const s = document.createElement('span'); s.className = 'lb-movement';
           // each part is a way into its movement: close the work and search for it (19 Dec 2026)
           mv.split(' · ').forEach((m, k) => { if (k) s.appendChild(document.createTextNode(' · ')); const b = document.createElement('button'); b.type = 'button'; b.className = 'lb-mv-go'; b.textContent = m; b.dataset.tip = 'See the movement';
             b.addEventListener('click', () => { const q = m; closeLightbox(); const inp = document.getElementById('searchInput'); if (inp) { inp.value = q; inp.dispatchEvent(new Event('input', { bubbles: true })); } if (window.pvSearchSettle) window.pvSearchSettle(q, true); window.scrollTo({ top: 0 }); });
             s.appendChild(b); });
-          lbMediumLine.appendChild(s); }
-        lbMediumLine.style.display = (ml || mv) ? '' : 'none'; }
-      const rightsLine = w.itemType === 'literature' ? ({ q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' }[w.wr] || 'Public domain')
-        : w.fairUse ? [w.rights || 'In copyright. Look and learn: shown for study, not for download.', w.photoCredit ? `Photo: ${w.photoCredit}` : ''].filter(Boolean).join(' · ')
-        : w.rightsTier === 'free' ? (w.euFree ? (w.photoCredit ? `Free to use in the US, with credit. Photo: ${w.photoCredit}. In Europe, free from ${w.euFree}` : `Free to use in the US. In Europe, free from ${w.euFree}`) : w.photoCredit ? `Free to use with credit. Photo: ${w.photoCredit}` : 'Free to use') : '';
-      lbOrigin.textContent = [w.region, w.museum, w.audit === 'unconfirmed' ? 'details not yet verified' : '', rightsLine].filter(Boolean).join(' · ');
+          lbOrigin.appendChild(s); }
+      }
       lbNote.textContent = w.note || '';
 
-      document.getElementById('specMedium').textContent = w.medium || '—';
+      document.getElementById('specMedium').textContent = [w.medium, w.dimensions].filter(Boolean).join(' · ') || '—';
       document.getElementById('specForm').textContent = `${w.graphicForm || 'Standard'} · ${w.emotionShort} / ${w.subjectShort}`;
       document.getElementById('specEra').textContent = `${w.region} (${w.eraBucket || w.dateLabel || 'Historic'})`;
       document.getElementById('specHex').textContent = `${w.colorFamily || 'Archive Tone'} — ${(state.activePalette || []).join(' · ')}`;
@@ -6200,7 +6222,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const board = state.activeStack !== 'ALL' ? state.activeStack : 'saved';
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `artchive-${safeName(board).toLowerCase().replace(/\s+/g, '-')}${mode === 'deck' ? '-deck' : ''}.zip`;
+      a.download = `${safeName(board).replace(/^saved$/, 'Saved')} board${mode === 'deck' ? ' (deck)' : ''}.zip`;   // 19 Dec 2026: named for what it is, nothing of ours
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 60000);
       const parts = [nImg ? `${nImg} ${nImg === 1 ? 'file' : 'files'}` : '', missed.length ? `${missed.length} as links` : '', lines.length ? `${lines.length} ${lines.length === 1 ? 'line' : 'lines'}` : ''].filter(Boolean);
@@ -6896,7 +6918,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const a = document.createElement('a');
       a.href = url;
       const slug = state.activeStack === 'ALL' ? 'all-saved' : state.activeStack.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-      a.download = `the-artchive-stack-${slug}.json`;
+      a.download = `${slug} board.json`;
       a.click();
       URL.revokeObjectURL(url);
       const btn = e.currentTarget;
@@ -10268,7 +10290,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   if (hi) {
     const host = hi.parentNode; host.style.position = 'relative';
     const card = document.createElement('div'); card.className = 'pv-savecard pv-tcard pv-up pv-dl'; card.hidden = true; host.appendChild(card);
-    const nameOf = (w) => [w.artist, w.title].filter(Boolean).join(' - ').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140) || 'artchive';
+    const nameOf = (w) => [w.title, /^maker unknown$/i.test(w.artist || '') ? '' : w.artist, w.dateLabel].filter(Boolean).join(', ').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140) || 'artchive';
     const big = (w, n) => { try { return window.pvBigSrc ? window.pvBigSrc(w, n) : null; } catch (e) { return null; } };
     const iiifBase = (u) => { const m = String(u || '').match(/^(.*?\/iiif\/.*?)\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/[^/]+\/0\/(?:default|native)\.\w+$/); return m ? m[1] : null; };
     function sizes(w) {
@@ -10283,7 +10305,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     function creditLine(w) {
       const head = [w.title, w.artist && !/^maker unknown$/i.test(w.artist) ? w.artist : '', w.dateLabel].filter(Boolean).join(', ');
       const link = w.slug ? 'https://www.paulmartincurry.com/artchive/w/' + w.slug + '.html' : '';
-      return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Via The Artchive' + (link ? ' ' + link : '') + (w.sourceUrl && /^https?:/.test(w.sourceUrl) ? '. Source record: ' + w.sourceUrl : '')].filter(Boolean).join(' ');   // 11 Dec 2026: the holder's record, for creators who need proof
+      return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', (w.sourceUrl && /^https?:/.test(w.sourceUrl) ? 'Source record: ' + w.sourceUrl : '')].filter(Boolean).join(' ');   // 19 Dec 2026 (Paul): the credit names the work and the holder only, nothing of ours   // 11 Dec 2026: the holder's record, for creators who need proof
     }
     window.pvCreditLine = creditLine;
     function draw() {
@@ -10542,7 +10564,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="595585eb0d">
+<script id="pvDoors" data-jsv="91506f2741">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -10560,6 +10582,15 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     });
     return loads[name];
   };
+  // The wordmark on what leaves (Paul, 19 Dec 2026, design explore pick 14): on by default on Pair cards, posters, swatch cards and
+  // collages, with one quiet switch to take it off. One setting for every room (localStorage pvMark = '0' is off). A room puts
+  // window.pvMarkHtml() in its export panel and redraws on the document event artchive:mark. Prints never carry our name.
+  window.pvMark = function () { try { return localStorage.getItem('pvMark') !== '0'; } catch (e) { return true; } };
+  window.pvMarkHtml = function () { return '<label class="pv-mark-tg"><input type="checkbox" data-pvmark' + (window.pvMark() ? ' checked' : '') + '> Show \u201cThe Artchive\u201d</label>'; };
+  document.addEventListener('change', (e) => { const t = e.target; if (!t || !t.matches || !t.matches('[data-pvmark]')) return;
+    try { localStorage.setItem('pvMark', t.checked ? '1' : '0'); } catch (er) {}
+    document.querySelectorAll('[data-pvmark]').forEach(c => { c.checked = t.checked; });
+    document.dispatchEvent(new CustomEvent('artchive:mark')); });
   const lb = document.getElementById('lightbox'), shareBtn = document.getElementById('lbShareBtn');
   const isLit = (w) => w && w.itemType === 'literature';
   const cur = () => (lb && lb.classList.contains('open') ? state.currentList[state.activeWorkIndex] : null);
@@ -10585,7 +10616,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const foot = shareBtn.closest('.aside-footer'); foot.insertBefore(row, foot.firstChild);
     for (const [id, svg, art, lit, go] of ICONS) {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'quiet-link pv-pair-ic'; b.id = id;
-      b.innerHTML = SVGA + svg + '</svg>';
+      b.innerHTML = SVGA + svg + '</svg><span class="pv-ic-l"></span>';   // 19 Dec 2026 (Paul): every tool is named under its icon
       row.appendChild(b);
       b.addEventListener('click', (e) => { e.stopPropagation(); const w = cur(); if (w) go(w).catch(() => {}); });
       btns.push([b, art, lit]);
@@ -10595,7 +10626,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       for (const [b, art, lit] of btns) {
         const t = isLit(w) ? lit : art;
         if (!w || w.isDetail || !t || (b.id === 'lbPrintBtn' && w.noPrint)) { b.style.display = 'none'; continue; }   // noPrint: 15 Dec 2026, the Māori ancestor portraits stay off Print
-        b.style.display = ''; b.setAttribute('aria-label', t[0]); b.dataset.tip = t[0]; b.dataset.tip2 = t[1];
+        b.style.display = ''; b.setAttribute('aria-label', t[0]); b.dataset.tip = t[0]; b.dataset.tip2 = t[1]; b.lastChild.textContent = t[0].split(' ')[0];
       }
       row.style.display = btns.some(([b]) => b.style.display !== 'none') ? '' : 'none';
     };
