@@ -7,7 +7,7 @@
   const O = window.OFF; if (!O) return;
   const $ = id => document.getElementById(id), esc = O.esc;
   const RAW = 'desk/';
-  const KIND = { colour: 'Color of the Week', theme: 'The Open Letter: Theme', nation: 'The Open Letter: Nation', year: 'The Open Letter: Year' };
+  const KIND = { colour: 'Open Letter: Color', theme: 'Open Letter: Theme', nation: 'Open Letter: Nation', year: 'Open Letter: Year' };
   const t = (w) => w ? `${esc(w.title)}, ${esc(w.artist)}` : '';
   const page = id => O.byId[id] ? O.page(O.byId[id]) : '#';
   let D = null;

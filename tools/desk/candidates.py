@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Candidate pools for the Saturday desk, for Claude to choose from by eye (titles, makers, notes, pictures).
 
-  python3 tools/desk/candidates.py colour '#6b1f1a' [--n 60]
+  python3 tools/desk/candidates.py colour '#6b1f1a' [--n 60] [--name 'Oxblood']
   python3 tools/desk/candidates.py nation Japan
   python3 tools/desk/candidates.py year 1889 1889
   python3 tools/desk/candidates.py pins [--n 200]          strong, unpinned artworks for Pinterest
@@ -32,6 +32,15 @@ if a[0] == 'colour':
         p = w.get('palette') or []
         return min((math.dist(rgb(x), c) + 6 * i for i, x in enumerate(p[:4])), default=1e9) - t(w) * 0.5
     out(sorted((w for w in art if w.get('palette')), key=d))
+    # Writing only when the line names the color or a close one (Paul, 19 Dec 2026); --name adds the color's own words.
+    import re
+    cw = {k: v for k, v in json.load(open(HERE + '/colour_words.json')).items() if k != '_'}
+    named = set(a[a.index('--name') + 1].lower().split()) if '--name' in a else set()
+    ws = [k for k, v in cw.items() if k in named or math.dist(rgb(v), c) < 60]
+    if ws:
+        rx = re.compile(r'\b(' + '|'.join(ws) + r')\b', re.I)
+        lines = sorted((w for w in W if w.get('itemType') == 'literature' and w['id'] not in used and rx.search(w.get('hook') or '')), key=lambda w: -t(w))
+        print(f'-- lines that name it ({", ".join(ws)}):'); n_left[0] = 12; out(lines)
 elif a[0] == 'nation':
     out(sorted((w for w in W if (w.get('country') or '') == a[1] and w['id'] not in used and not w.get('isDetail')), key=lambda w: -t(w)))
 elif a[0] == 'year':
