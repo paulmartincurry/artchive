@@ -2,6 +2,22 @@
 <html lang="en">
 <head>
   <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
+  <script id="pvDataHost">
+    // Heavy data off the Vercel path (19 Dec 2026, launch plan). On www.paulmartincurry.com every byte passes through the
+    // homepage's free Vercel plan (100 GB a month, then paused). Data files other than wall.js are fetched straight from
+    // GitHub Pages instead: same files, same deploy, same ?v= stamps, CORS open. Pages and pictures stay where they are.
+    (function () {
+      window.pvDataUrl = function (u) { return u; };
+      if (!/(^|\.)paulmartincurry\.com$/.test(location.hostname)) return;
+      var O = 'https://paulmartincurry.github.io', P = /^\/artchive\/data\//, K = /\/data\/wall\.js$/, f = window.fetch;
+      window.pvDataUrl = function (u) {
+        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname) && !K.test(a.pathname)) return O + a.pathname + a.search; } catch (e) {}
+        return u;
+      };
+      window.fetch = function (u, o) { if (typeof u === 'string' || u instanceof URL) u = window.pvDataUrl(String(u)); return f.call(this, u, o); };
+    })();
+  </script>
+  <link rel="preconnect" href="https://paulmartincurry.github.io" crossorigin>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Artchive</title>
@@ -3593,7 +3609,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
     // A #w/, #b= or ?q= arrival needs the whole library before the app starts, so it loads both now, as before.
     (function () {
-      var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = 'data/rest.js?' + v;
+      var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = window.pvDataUrl('data/rest.js?' + v);
       if (/^#(w\/|b=|c=|cut$)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
       else window.__pvRestSrc = u;
     })();
