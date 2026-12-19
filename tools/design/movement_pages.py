@@ -1,20 +1,18 @@
 """Movement pages (19 Dec 2026, Paul picked "all three" from the designer mocks).
 
-A door for people who start from design and art history: movements.html lists every movement with a dozen works or
-more, grouped, and m/<slug>.html shows one movement's works, its years, its makers and its colours. The site
-calls them movements, never schools (Paul read "school" as a building). Everything on these pages comes from the
-works' own records: the years are the middle 80% of its dated works, the colours are drawn from its best-known
-pictures' measured palettes, and "Around the same time" lists movements in the same group whose years overlap. No
-written description: nothing here is authored, so nothing can be a wrong fact.
+Movements (19 Dec 2026, Paul picked "all three" from the designer mocks). pick() finds every movement with a dozen
+artworks or more; the site calls them movements, never schools (Paul read "school" as a building). Everything comes from
+the works' own records: the years are the middle 80% of its dated works, the colours are drawn from its best-known
+pictures' measured palettes. No written description: nothing here is authored, so nothing can be a wrong fact.
 
-build_pages calls pick() before it writes the work pages (so a work's movement line can link to its page) and
-write() after. data/movements.json carries the same facts for the in-app header on a movement search.
+build_pages calls pick() before it writes the work pages (a work's movement line runs the wall search) and write()
+after. data/movements.json carries the facts for the in-app header on a movement search; llms.txt lists each
+movement with its wall search.
 
-Since 19 Dec 2026 (Paul: quality over quantity) the pages themselves are gone: m/<slug>.html and movements.html are
-plain redirects to the wall with the movement searched (instant meta refresh plus canonical, which Google reads as a
-permanent move), kept so old links land, and left out of the sitemap. Pages that showed crawlers text and sent people
-elsewhere risked reading as sneaky redirects or doorway pages. pick() still feeds data/movements.json, the w/ pages'
-movement links and llms.txt."""
+There are no movement pages. They were landing pages for search, then crawler-only pages with a script redirect,
+then plain redirects, and on 19 Dec 2026 Paul had them deleted before launch (quality over quantity; pages that show
+crawlers one thing and people another risk Google's sneaky-redirect and doorway-page rules). Take them from git
+history before that date if ever wanted."""
 import json, os, re, unicodedata
 from collections import Counter
 
@@ -92,41 +90,10 @@ def span(i):
     return f(a) if a == b else f'{f(a)}–{f(b)}'
 
 
-def redirect(to, title, esc):
-    """A plain, honest redirect (Paul, 19 Dec 2026): an instant meta refresh, which Google reads as a permanent move,
-    a canonical naming the same address, and a link for anything that follows neither. Nothing else on the page, so it
-    can't read as a doorway page or a sneaky redirect. GitHub Pages can't send a server 301, so this is the next best."""
-    return f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8">
-<title>{esc(title) if title == 'The Artchive' else esc(title) + ' · The Artchive'}</title>
-<meta http-equiv="refresh" content="0; url={esc(to)}">
-<link rel="canonical" href="{esc(to)}">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-</head><body><p>Moved to <a href="{esc(to)}">{esc(title)} on The Artchive</a>.</p></body></html>
-'''
-
-
 def write(info, root, site, move, thumb, esc):
-    """Movement pages were search landing pages; since 19 Dec 2026 each m/<slug>.html and movements.html is only a
-    redirect to the wall (with the movement searched), kept so old links still land. None of them is in the sitemap."""
+    """Writes llms.txt and data/movements.json. There are no movement pages: the m/ pages and movements.html were
+    deleted on 19 Dec 2026 (Paul: before launch, no old links to keep). Movements live in search on the wall."""
     from urllib.parse import quote
-    out = os.path.join(root, 'm')
-    os.makedirs(out, exist_ok=True)
-    keep = set()
-    for i in info.values():
-        fn = f'{i["slug"]}.html'
-        keep.add(fn)
-        page = redirect(f'{site}?q={quote(i["name"])}', i['show'], esc)
-        p = os.path.join(out, fn)
-        if not os.path.exists(p) or open(p, encoding='utf-8').read() != page:
-            open(p, 'w', encoding='utf-8').write(page)
-    for fn in os.listdir(out):
-        if fn.endswith('.html') and fn not in keep:
-            os.remove(os.path.join(out, fn))
-    page = redirect(site, 'The Artchive', esc)
-    p = os.path.join(root, 'movements.html')
-    if not os.path.exists(p) or open(p, encoding='utf-8').read() != page:
-        open(p, 'w', encoding='utf-8').write(page)
     urls = []
 
     # llms.txt (19 Dec 2026, Paul: be smart for AI search too): what the site is and where its pages are, facts only
