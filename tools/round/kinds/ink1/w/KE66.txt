@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_70.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Justinus_Kerner (fetched 19 Dec 2026):
+sing through my heart. :When soon, in earth's still bosom, :Thy hours of rest begin, :This wood shall form the chamber :Whose walls shall close thee in. :Four planks—I saw and shuddered— :Dropped in that busy mill; :Then, as I tried to answer, :At once the wheel was still. ==Cultural references== * Robert Schumann set Kerner's poems in his Opus 35, 12 Gedichte von Justinus Kerner, composed in 1840 and dedicated to “Dr. Friedrich Weber in London.” Schumann called the set a Liederreihe, or "row of songs." * The poet Thomas Medwin stayed with him during 1848 to 1849 and later wrote a poem in his honour, To Justinus Kerner: With a Painted Wreath
+
+From https://en.wikipedia.org/wiki/Justinus_Kerner (fetched 19 Dec 2026):
+ :This wood shall form the chamber :Whose walls shall close thee in. :Four planks—I saw and shuddered— :Dropped in that busy mill; :Then, as I tried to answer, :At once the wheel was still. ==Cultural references== * Robert Schumann set Kerner's poems in his Opus 35, 12 Gedichte von Justinus Kerner, composed in 1840 and dedicated to “Dr. Friedrich Weber in London.” Schumann called the set a Liederreihe, or "row of songs." * The poet Thomas Medwin stayed with him during 1848 to 1849 and later wrote a poem in his honour, To Justinus Kerner: With a Painted Wreath of Bay-Leaves, published in London in 1854. * Comp
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+Robert Schumann set Kerner's poems in his Opus 35
+composed in 1840

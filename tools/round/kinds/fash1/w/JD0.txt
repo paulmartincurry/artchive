@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:1798-balloon-henri.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=An illustration of ballooning, from the ''Journal des Dames et des Modes'', 1797-1798.
+
+The writing on the falling pieces of paper reads: "Rapport sur le premier voyage aërien du Citoyen Garnerin avec la Citoyenne Henri" (Andre-Jacques Garnerin was one of the most famous balloonists of the time).
+
+According to French Wikipedia, the original caption to this illustration was "Ascension en Montgolfière par le physicien Garnerin et la Citoyenne Henri".
+
+The lady is wearing a classic late 1790's "Grecian" [[:en:1795-1820 in fashion|Directoire gown]] -- which doesn't seem like very warm attire for a balloon journey!
+
+Note the variant version of the French tricolor.
+
+For another early female balloonist, see [[:Image:Sophieblanchard-milan.jpg]]
+
+|Source=''Journal des Dames et des Modes''
+|Date=Year VI of the French revolutionary calendar (apparently 1798)
+|Author=unknown ''Journal des Dames et des Modes'' artist
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:Fashion in 1798]]
+[[Category:Females with white dresses in art]]
+[[Category:Gas balloons]]
+[[Category:People with flags in art]]
+[[Category:Queues (hair fashion)]]
+[[Category:Illustrations of top hats]]
+[[Category:Men and women in art]]
+[[Category:André-Jacques Garnerin]]
+[[Category:Journal des dames et des modes]]
+[[Category:Fashion plates depicting men]]
+[[Category:1790s fashion plates]]
+[[Category:1790s dresses]]
+[[Category:Gas balloons in art]]
+[[Category:Historical hot air balloons]]
+
+From https://en.wikipedia.org/wiki/Journal_des_dames_et_des_modes (fetched 19 Dec 2026):
+t of its existence, it had near monopoly in the fashion world as the channel of French fashion in France as well as internationally, particularly during the Napoleonic age. The magazine was edited by Pierre de la Mesangere [<nowiki/>fr], who was its main journalist for most of its existence. It was issued every five days, with eight pages of text and one or two coloured copperplates (fashion plates). It also contained descriptions of society life, poetry, theatre reviews and fiction. During the French Revolution (1789–1799), the Journal des dames et des modes featured “political clothing”, among them a tunic called juive, named after Jews who were granted equal rights in Franc
+
+Evidence strings:
+Rapport sur le premier voyage aërien du Citoyen Garnerin avec la Citoyenne Henri
+Directoire gown
+apparently 1798
+issued every five days, with eight pages of text and one or two coloured copperplates

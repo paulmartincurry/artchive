@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Hyakki_Yako_1.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Hyakki Yako-- Night Parade With One Hundred Demons scroll.  Yokai, youkai.}}
+|Source=Japan
+|Author={{unknown|Author}}
+|Date={{complex date|or|16|17|precision1=century|precision2=century}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+
+[[Category:Hyakki Yagyō Emaki (International Research Center for Japanese Studies)]]
+
+From https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D (fetched 19 Dec 2026):
+s parade of supernatural creatures}} {{Title language|ja-Latn}} thumb|upright=1.5|"Hyakki Yagyō" by [[Kawanabe Kyōsai ]] Hyakki Yagyō (百鬼夜行, "Night Parade of One Hundred Demons"), also transliterated Hyakki Yakō, is an idiom in Japanese folklore. Sometimes an orderly procession, other times a riot, it refers to a parade of thousands of supernatural creatures known as oni and yōkai that march through the streets of Japan at night. As a terrifying eruption of the supernatural into the real world, it is similar (though not precisely equivalent) to the concept of pandemonium in English. ==Various legends== Over more than one thousand years of history, and its role as a popular theme in traditional storytelling and art, a great
+
+Evidence strings:
+Night Parade With One Hundred Demons scroll
+precision1=century
+it refers to a parade of thousands of supernatural creatures known as oni and yōkai that march through the streets of Japan at night

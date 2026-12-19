@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Lion_devouring_the_sun.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Woodcut of a lion devouring the sun from ''[[:en:Rosary of the Philosophers|Rosary of the Philosophers]]'' (Frankfurt, 1550)}}
+|date=1550
+|source=https://www.flickr.com/photos/52243770@N06/9089717078
+|author={{unknown|Author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Rosarium philosophorum]]
+[[Category:Alchemical symbols]]
+
+From https://en.wikipedia.org/wiki/Rosary_of_the_Philosophers (fetched 19 Dec 2026):
+a 16th-century alchemical treatise. It was published in 1550 as part II of De Alchimia Opuscula complura veterum philosophorum (Frankfurt). The term rosary in the title is unrelated to the Catholic prayer beads; it refers to a "rose garden", metaphoric of an anthology or collection of wise sayings. The 1550 print includes a series of 20 woodcuts with German-language captions, plus a title page showing a group of philosophers disputing about the production of the lapis philosophorum. Some of the woodcut images have precedents in earlier (15th-century) German alchemical literature, especially in the Buch der heiligen Dreifaltigkeit (ca. 1410) which has the direct precede
+
+From https://en.wikipedia.org/wiki/Rosary_of_the_Philosophers (fetched 19 Dec 2026):
+he Rosary of the Philosophers (Rosarium philosophorum sive pretiosissimum donum Dei) is a 16th-century alchemical treatise. It was published in 1550 as part II of De Alchimia Opuscula complura veterum philosophorum (Frankfurt). The term rosary in the title is unrelated to the Catholic prayer beads; it refers to a "rose garden", metaphoric of an anthology or collection of wise sayings. The 1550 print includes a series of 20 woodcuts with German-language captions, plus a title page showing a group of philosophers disputing about the production of the lapis philosophorum. Some of the woodcut images have precedents in earlier (15th-century) German alchemical literature, especially 
+
+Evidence strings:
+lion devouring the sun
+1550
+The 1550 print includes a series of 20 woodcuts with German-language captions
+it refers to a "rose garden", metaphoric of an anthology or collection of wise sayings

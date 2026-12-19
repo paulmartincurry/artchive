@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{ja|1=清姫 李冠光賢 画 、[[:ja:鍋田玉英|鍋田玉英]] 模写 『怪物画本』（1881年）、16葉裏}}
+{{en|1=Kiyohime,  in ''Kaibutsu Gahon'' 怪物画本 (1881) , fol. 16b, original drawing by Rikan Mistsukata  李冠光賢 copied by [[:ja:鍋田玉英|Nabeta Gyokuei]]『}}
+|date=1881
+|source={{cite book|author1= Rikan Mitsukata illustr. |author1-link=<!--李冠光賢-->|author2=Nabeta Gyokuei, copyist |author2-link=:ja:鍋田玉英  |chapter=狐火、へび婆々、清姫、庫裏婆々化、生りょう、くわしゃ |title=怪物画本 |publisher=和田茂十郎 |date=1881 |url=https://dl.ndl.go.jp/pid/12984890/1/19 |at=15裏–16表、 16裏–17表、19裏–20表 |id={{NDLDC|12984890|format=NDLJP}}}}
+|author={{creator:Nabeta Gyokuei}} 鍋田玉英 (b. 1847 ‐ d. ?)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Kiyohime (Princess)]]

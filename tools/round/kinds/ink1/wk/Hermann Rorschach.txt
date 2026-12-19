@@ -1,0 +1,82 @@
+{{Short description|Swiss Freudian psychiatrist and psychoanalyst (1884–1922)}}
+{{Use dmy dates|date=November 2024}}
+{{other uses|Rorschach (disambiguation)}}
+{{Infobox scientist
+| name              = Hermann Rorschach
+| image             = Hermann Rorschach c.1910.JPG
+| caption           = Rorschach in 1910
+| birth_date        = {{Birth date|1884|11|8|df=yes}}
+| birth_place       = [[Canton of Zürich|Zürich]], Switzerland
+| death_date        = {{Death date and age|1922|4|2|1884|11|8|df=yes}}
+| death_place       = [[Herisau]], [[Appenzell Ausserrhoden]], Switzerland
+| residence         = 
+| citizenship       = 
+| ethnicity         = 
+| field             = [[Psychiatry]], [[psychometrics]]
+| workplaces        = 
+| doctoral_advisor  = 
+| doctoral_students = 
+| known_for         = [[Rorschach test]]
+| awards            = 
+| spouse            = {{Nowrap|Olga Stempelin ({{abbr|m.|married}} 1913)}}
+| children          = 2
+}}
+'''Hermann Rorschach''' ({{IPA|de-CH|ˈhɛrman ˈroːrʃaχ|lang}}; 8 November 1884 – 2 April 1922) was a [[Switzerland|Swiss]] [[psychiatrist]] and [[psychoanalyst]]. His education in art helped to spur the development of a set of inkblots that were used experimentally to measure various unconscious parts of the subject's [[personality]]. His method has come to be referred to as the [[Rorschach test]], iterations of which have continued to be used over the years to help identify [[Personality disorder|personality]], [[Psychosis|psychotic]], and [[neurological disorder]]s. Rorschach continued to refine the test until his premature death at age 37.<ref>Huffman, K. (2008), ''Psychology in Action'', John Wiley & Sons, 9th Edition, {{ISBN|0-470-37911-1}}</ref><ref name=Schwarz1996>{{cite journal |last1=Schwarz |first1=W |date=1996 |title=Hermann Rorschach, MD: His life and work |journal=Rorschachiana |volume=21 |issue=1 |pages=6–17|doi=10.1027/1192-5604.21.1.6 }}</ref>
+
+==Early life==
+Rorschach was born in [[Zurich|Zurich, Switzerland]], the eldest of three children born to Ulrich and Philippine Rorschach.<ref>{{cite book |editor-last1=Exner|editor-first1=John E.|editor-last2=O'Roark|editor-first2=Ann M.|date=2013 |title=History and Directory: Society for Personality Assessment Fiftieth Anniversary |url=https://books.google.com/books?id=kTyhD3D4d8QC&pg=PA65 |publisher=[[Routledge]] |page=65 |isbn= 978-0805805697|access-date=16 January 2015}}</ref> He had one sister, Anna, and one brother, Paul. He spent his childhood and youth in [[Schaffhausen]], in northern Switzerland. He was known to his school friends and in his fraternity ({{Interlanguage link|Scaphusia Schaffhausen|lt=Scaphusia|de|Scaphusia Schaffhausen}}) as ''Klex'', or "inkblot" since he enjoyed [[klecksography]], the making of fanciful inkblot "pictures".<ref name=Searls2017>{{cite book|last1=Searls |first1=Damion |date=2017 |title= ''The Inkblots: Hermann Rorschach, His Iconic Test, and the Power of Seeing'' |url=https://books.google.com/books?id=0WKIDAAAQBAJ&q=the+inkblots |location=New York |publisher=[[Crown Publishing Group|Crown]] |isbn= 978-080-4-1365-49}}</ref> By the time of Rorschach's youth, consideration of the projective significance of inkblots already had some historical context. For example, in 1857, German doctor [[Justinus Kerner]] had published a popular book of poems, each of which was inspired by an accidental inkblot. It has been speculated that the book was known to Rorschach.<ref name="pichot">{{Cite journal | doi=10.1207/s15327752jpa4806_3| pmid=6394738| title=Centenary of the Birth of Hermann Rorschach| journal=Journal of Personality Assessment| volume=48| issue=6| pages=591–596| year=1984| last1=Pichot| first1=Pierre}}</ref> French psychologist [[Alfred Binet]] had also experimented with inkblots as a [[Psychometrics|creativity test]].<ref name="mhhe"/>
+
+Rorschach's father, an art teacher, encouraged him to express himself creatively<ref>{{cite web|title=Hermann Roschach.Biography|url=http://www.biography.com/people/hermann-rorschach-20821095|work=Biography.com|access-date=8 November 2013}}</ref> through painting and drawing conventional pictures. As the time of Rorschach's high-school graduation approached, he could not decide between a career in art and one in science. He wrote a letter to the [[Germany|German]] biologist [[Ernst Haeckel]] asking his advice. A major factor that led Rorschach to differ from his father and not pursue art was that his father died while he was still trying to decide what to study.<ref name="pichot"/>
+
+==Education and career==
+[[File:Rorschach blot 04.jpg|thumb|An inkblot used in Rorschach testing]]
+Rorschach, in  his early years, attended Schaffhausen [[Gymnasium (school)|Cantonal School]]<ref>{{Cite web|title=Herrmann Rorschach|url=http://www.stadtarchiv-schaffhausen.ch/fileadmin/Redaktoren/Dokumente/Rorschach_Hermann|website=Stadtarchiv Schaffhausen|language=de}}</ref> in [[Schaffhausen]], Switzerland. Rorschach was a bright student from the beginning, and he often tutored other students at his school. After [[Ernst Haeckel]] suggested a career in science, Rorschach attended [[Neuchâtel|Académie de Neuchâtel]] in 1904 studying [[geology]] and [[botany]]. After just a single term, he transferred to the [[University of Burgundy|Université de Dijon]] to take [[French language|French]] classes.<ref>{{Cite web|url=https://www.famousscientists.org/hermann-rorschach/|title=Hermann Rorschach - Biography, Facts and Pictures}}</ref> The same year he enrolled in medical school at the [[University of Zurich]].<ref name=Searls2017 /><ref name=Schwarz1996/> While studying, Rorschach began learning [[Russian language|Russian]], and in 1906, while studying in [[Berlin]], he traveled to [[Russian Empire|Russia]] for a holiday.<ref name="pichot"/>
+
+Travel was a large part of his life after medical school. On a trip to [[Dijon]], in [[France]], he met a man who taught him about [[Culture of Russia|Russian culture]]. Torn by the decision of whether to stay in Switzerland or move to Russia, he eventually took a job as first assistant at a Cantonal [[Psychiatric hospital|Mental Hospital]]. His work as a psychiatrist and stay at the Mental Hospital led to his development of the Rorschach test and his categorization of mental states. While working at the hospital, Rorschach finished his [[Thesis|doctoral dissertation]] in 1912 under the psychiatrist [[Eugen Bleuler]], who had taught [[Carl Jung]]. The excitement in intellectual circles over [[psychoanalysis]] constantly reminded Rorschach of his childhood inkblots. Wondering why different people often saw entirely different things in the same inkblots, he began, while still a medical student, showing inkblots to schoolchildren and analyzing their responses.<ref name="pichot"/> This dissertation contained the origins for his [[ink blot]] experiment.<ref name=Schwarz1996 />
+
+All the while, Rorschach remained fascinated by Russian culture. In 1913, he obtained a [[Fellowship (medicine)|fellowship]] opportunity in Russia, where he continued to study contemporary psychiatric methods.<ref name=Searls2017 /> Rorschach spent some time in the village of [[Kryukovo District|Kryukovo]] outside of [[Moscow]], and in 1914 he returned to Switzerland to work at the Waldau University Hospital in [[Bern]], part of the {{Interlanguage link|University Psychiatric Services Bern|lt=|de|Universitäre Psychiatrische Dienste Bern}}.<ref name=Schwarz1996 /> In 1915, Rorschach took the position of assistant director at the regional psychiatric hospital at [[Herisau]],<ref name = mhhe/> and in 1921 he wrote his book ''[[Psychodiagnostik]]'', which was to form the basis of the inkblot test.<ref name=Schwarz1996 />
+
+==Personal life==
+[[File:Rorschachs.jpg|thumb|Olga and Hermann Rorschach]]
+Rorschach graduated in medicine at Zurich in 1909 and at the same time became engaged to Olga Stempelin, a woman from [[Kazan]] (in present-day Russia). The couple were married in 1913 and lived in Russia until their return to Switzerland, for Rorschach's work, in 1915.<ref name = mhhe>{{Cite web|url=https://www.mheducation.com/highered/contact.html|title=Higher Education Support &#124; McGraw Hill Higher Education|website=McGraw Hill}}</ref> They had two children, a daughter Elizabeth (called "Lisa", 1917–2006) and a son, Ulrich Wadin (called "Wadim", 1919–2010). Neither Lisa nor Wadim had children.<ref name = Blots>{{Citation | last= Searls | first = Damion | author-link=Damion Searls | year = 2017| title = The Inkblots: Hermann Rorschach, His Iconic Test, and the Power of Seeing| publisher = [[Crown Publishing Group|Crown]] | location = New York| page = 318 |isbn = 978-080-4-1365-49}}</ref>
+
+One year after writing ''Psychodiagnostik'', Rorschach died of [[peritonitis]], probably resulting from a [[appendicitis|ruptured appendix]].<ref name='SwissInfo'>{{cite web |url=http://www.swissinfo.ch/eng/front/A_blot_on_the_scientific_landscape.html?siteSect=107&sid=8615517&cKey=1200300859000&ty=st |title=A blot on the scientific landscape |access-date=4 July 2009 |date=11 January 2008 |publisher=SwissInfo.ch |archive-date=12 November 2013 |archive-url=https://web.archive.org/web/20131112185011/http://www.swissinfo.ch/eng/archive/A_blot_on_the_scientific_landscape.html?cid=6358258 |url-status=dead }}</ref> He was still associate director of the Herisau Hospital when he died, aged 37, on 2 April 1922.<ref>{{Cite web|url=https://www.britannica.com/biography/Hermann-Rorschach|title=Hermann Rorschach &#124; Swiss psychiatrist|website=Encyclopedia Britannica}}</ref><ref>{{cite book |url= https://books.google.com/books?id=Njh9KgwSjs0C&dq=%22hermann+rorschach%22+died&pg=PA24 |title=The Cult of Personality Testing: How Personality Tests Are Leading Us to Miseducate Our Children, Mismanage Our Companies, and Misunderstand Ourselves |first=Annie Murphy |last=Paul |publisher=[[Simon & Schuster]] |date=15 June 2010 |page=24 |isbn= 978-0743280723}}</ref>
+
+==Legacy==
+In 2001 the inkblot test was criticised as [[pseudoscience]] and its use was declared [[Rorschach test#Controversy|controversial]] by ''[[Scientific American]]'', as different psychologists drew different findings from the same data, suggesting their results were subjective rather than objective.<ref name=sciam01>Scott O. Lilienfeld, James M. Wood and Howard N. Garb: [http://www.psychologicalscience.org/newsresearch/publications/journals/sa1_2.pdf What's wrong with this picture?] {{Webarchive|url=https://web.archive.org/web/20101224025816/http://www.psychologicalscience.org/newsresearch/publications/journals/sa1_2.pdf |date=24 December 2010 }} ''[[Scientific American]]'', May 2001</ref> In 2013 and 2015 two systematic reviews and meta-analyses were published that resulted in the criticism as pseudoscience being lifted.<ref>{{Cite journal |doi = 10.1037/a0029406|pmid = 22925137|title = The validity of individual Rorschach variables: Systematic reviews and meta-analyses of the comprehensive system|journal = Psychological Bulletin|volume = 139|issue = 3|pages = 548–605|year = 2013|last1 = Mihura|first1 = Joni L.|last2 = Meyer|first2 = Gregory J.|last3 = Dumitrascu|first3 = Nicolae|last4 = Bombel|first4 = George}}</ref><ref>{{Cite journal | doi=10.1037/a0038445| pmid=25581288| title=Standards, accuracy, and questions of bias in Rorschach meta-analyses: Reply to Wood, Garb, Nezworski, Lilienfeld, and Duke (2015)| journal=Psychological Bulletin| volume=141| pages=250–260| year=2015| last1=Mihura| first1=Joni L.| last2=Meyer| first2=Gregory J.| last3=Bombel| first3=George| last4=Dumitrascu| first4=Nicolae| issue=1}}</ref> In November 2013, [[Google]] celebrated the 129th anniversary of Rorschach's birth with a [[Google Doodle]] showing an interpretation of his inkblot test.<ref>{{cite web |url=https://www.theguardian.com/technology/2013/nov/08/hermann-rorschach-google-doodle-inkblot-test |title=Hermann Rorschach Google doodle asks users to interpret inkblot test|publisher=theguardian.com |date=8 November 2013<!-- 10.52 GMT--> |access-date=9 December 2013}}</ref><ref>{{cite web|title=Inkblot Doodle on Google marks Hermann Rorschach's Birthday|url=http://news.biharprabha.com/2013/11/inkblot-doodle-on-google-marks-hermann-rorschachs-birthday/|work=Biharprabha News|access-date=7 November 2013}}</ref> Aside from the [[Minnesota Multiphasic Personality Inventory|MMPI]], the Rorschach Inkblot Method has generated more published research than any other psychological personality measure.{{citation needed|date=May 2018}}
+
+The cover of ''The Essentials of Psycho-analysis'' by [[Sigmund Freud]], published in the "Vintage Freud" series by [[Vintage Books]] in 2005, features artwork by Michael Salu based on a Rorschach Inkblot.<ref>{{Cite book | url=https://books.google.com/books?id=FI0XtY0LQUsC |title = The Essentials of Psycho-analysis|isbn = 9780099483649|last1 = Freud|first1 = Sigmund|year = 2005| publisher=Vintage }}</ref>
+
+==Publications==
+* Rorschach, H. (1924). ''Manual for Rorschach Ink-blot Test''. Chicago, IL: [[Stoelting]]
+* Rorschach, H., Oberholzer, E. (1924). ''The Application of the Interpretation of Form to Psychoanalysis''. Chicago.
+* Rorschach, H., Beck, S.J. (1932). ''The Rorschach Test as Applied to a Feeble-minded Group''. New York.
+* Rorschach, H., Klopfer, B. (1938). ''Rorschach Research Exchange''. New York.
+* Rorschach, H. (1942). ''Psychodiagnostics: A diagnostic test based on perception'' (P. Lemkau & B. Kronenberg, Trans.). Berne, Switzerland: [[Hogrefe Publishing Group|Hans Huber]].
+* Rorschach, H. (1948). ''Psychodiagnostik (tafeln): Psychodiagnostics (plates)''. Bern: Hans Huber; distributors for the United States: Grune and Stratton, New York, N.Y.
+
+==See also==
+* [[Emil Oberholzer]]
+
+==References==
+{{reflist|30em}}
+
+==External links==
+{{Commons category}}
+{{wikiquote}}
+* [https://web.archive.org/web/20020319194922/http://www.whonamedit.com/doctor.cfm/1232.html Biography from WhoNamedIt.com]
+* [http://www.img.unibe.ch/dienstleistungen/rorschach_archiv/index_ger.html The Hermann Rorschach Archives and Museum], sponsored by the University Library of Bern, the International Society of the Rorschach and the publishing company Hans Huber Hogrefe AG.
+* [http://www.swissinfo.ch/eng/front/A_blot_on_the_scientific_landscape.html?siteSect=107&sid=8615517&cKey=1200300859000&ty=st Swiss Info bio] {{Webarchive|url=https://web.archive.org/web/20131112185011/http://www.swissinfo.ch/eng/archive/A_blot_on_the_scientific_landscape.html?cid=6358258 |date=12 November 2013 }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Rorschach, Hermann}}
+[[Category:1884 births]]
+[[Category:1922 deaths]]
+[[Category:Deaths from peritonitis]]
+[[Category:History of psychiatry]]
+[[Category:People associated with the University of Zurich]]
+[[Category:Scientists from Zurich]]
+[[Category:People from Schaffhausen]]
+[[Category:Swiss psychoanalysts]]
+[[Category:Swiss psychiatrists]]

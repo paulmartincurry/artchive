@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Harley_3469,_f.2.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scene titled Arma Artis "Weapons of the Art": Two golden suns with man-like faces, one displayed on a shield. The borders are adorned with two monkeys, one of whom plays the lute, birds, and flowers.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]
+
+From https://en.wikipedia.org/wiki/Splendor_Solis (fetched 19 Dec 2026):
+he later copies in London, Kassel, Paris and Nuremberg are equally fine. Twenty versions exist worldwide.{{cn|date=August 2026}} The original of Splendor Solis, which contained seven chapters, appeared in Augsburg. In miniatures the works of Albrecht Dürer, Hans Holbein and Lucas Cranach were used. The author of the manuscript was considered to be the legendary Salomon Trismosin, allegedly the teacher of Paracelsus, though the name is believed to be a pseudonym. The work consists of a sequence of 22 elaborate images, set in ornamental borders and niches. The symbolic process shows the classical alchemical death and rebirth of the king, and incorporates a series of seven flasks, each associated with one of the then-known planets. Within the flasks a process
+
+Evidence strings:
+Harley 3469
+1582
+Arma Artis
+monkeys, one of whom plays the lute
+The author of the manuscript was considered to be the legendary Salomon Trismosin, allegedly the teacher of Paracelsus, though the name is believed to be a pseudonym.

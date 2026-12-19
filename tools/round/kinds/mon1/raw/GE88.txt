@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sea-monster (''monstum marinum''), in Gesner (1558) ''Historiae animalium'', from a pictorial representation printed in  Germany according to Gesner's caption.}}
+|date=1558
+|source=Gesner, Konrad (1558) ''Historiae animalium'' [https://gdz.sub.uni-goettingen.de/id/PPN472755935 Liber IIII], p. 522 via [[:en:SUB Göttingen|SUB Göttingen]]; cf. (1604 ed.) [https://books.google.com/books?id=AA0NvxYDpDQC&pg=PA441 p. 441]
+|author=Konrad Gesner (1516 – 1565)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Mermen]]

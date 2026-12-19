@@ -1,0 +1,9 @@
+{{Information
+|Description={{en|1=Otoroshi (a hairy creature that perches on the gates to shrines and temples) from the [[Wikipedia:Hyakkai-Zukan|Hyakkai-Zukan]]}}
+{{ja|1=『百怪図巻』より「[[Wikipedia:ja:おとろし|おとろし]]」}}
+|Source=scanned from {{ISBN|4-3360-4187-3}}.
+|Author=Sawaki Suushi (佐脇嵩之, Japanese, *1707, †1772)
+|Date={{other date|ca|1737}}
+|Permission={{PD-Japan}}
+}}
+[[Category:Hyakkai-Zukan]]

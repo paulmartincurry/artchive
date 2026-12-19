@@ -1,0 +1,54 @@
+Record (https://commons.wikimedia.org/wiki/File:Ad%C3%A8le-Ana%C3%AFs_Toudouze_-_3491.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             =   {{Creator:Adèle-Anaïs Toudouze}}
+ |author             =
+ |title              = Toilettes de femmes et d'enfants
+ |description        =
+ |depicted people    =
+ |date               =     1864
+ |medium             =  {{engraving}} / coloration à la main
+ |dimensions         ={{Size|unit=cm|width=27.5|height=37}}
+ |institution        =    {{Institution:Rijksmuseum Amsterdam}}
+ |department         =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              = Revue ''La Mode illustrée''
+ |accession number   =  RP-P-2009-3491
+ |place of creation  =
+ |source             =   [https://www.rijksmuseum.nl/nl/collectie/RP-P-2009-3491 Rijksmuseum]
+ |permission         =   {{PD-Art|PD-old-100-1923}}
+ |other_versions     =<gallery>File:La Mode Illustrée, 1864, No. 26 Toilettes de femmes, RP-P-2009-3491.jpg</gallery>
+ |references         =
+ |depicted place     =
+ |wikidata           =
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Adèle-Anaïs Toudouze]]
+[[Category:Female fashion in the 1860s]]
+[[Category:French prints in the Rijksmuseum Amsterdam]]
+[[Category:1864 fashion plates]]
+
+[[Category:1860s fashion plates depicting children]]
+[[Category:Ostrich plumes in art]]
+[[Category:Fringed clothing in art]]
+[[Category:Bishop sleeves]]
+
+From https://en.wikipedia.org/wiki/Adele-Ana%C3%AFs_Toudouze (fetched 19 Dec 2026):
+ption|Ukraine-born French fashion plate illustrator}} {{Use dmy dates|date=March 2024}} {{More citations needed|date=May 2018}} thumb|Photograph portrait of Anaïs Toudouze by Paul Berthier Anaïs Toudouze ({{nee}} Adèle-Anaïs Colin; 1822–1899) was a French fashion plate illustrator, born in Ukraine. She was born to a painter and lithographer, Alexandre-Marie Colin and his wife, who was also a painter. == Biography == thumb|left|Self-portrait of Héloïse and Anaïs Colin, 1836. Each of the sisters painted the portrait of the other. Anaïs was the second oldest sister of the Colin family. She had an older sister, Héloïse, and two younger si
+
+From https://en.wikipedia.org/wiki/Adele-Ana%C3%AFs_Toudouze (fetched 19 Dec 2026):
+r techniques although they did not receive official academic training.{{cn|date=March 2024}} Anaïs went to marry an architect and aquafortist engraver named Gabriel Toudouze in 1845. They were only married for 9 years before he died in 1854, leaving Anaïs to take care of their three young children. To provide for her family, Anaïs worked and produced many fashion illustration plates for fashion magazines, journals, and books. Anaïs' daughter, Isabelle, followed in her mother's footsteps and became a fashion illustrator and painter. Her oldest son Gustave became a novelist, and his son Georges-Gustave wrote a book about his family's fashion illustration and artistic history tit
+
+Evidence strings:
+Toilettes de femmes et d
+La Mode illustrée
+RP-P-2009-3491
+She was born to a painter and lithographer
+To provide for her family, Anaïs worked and produced many fashion illustration plates

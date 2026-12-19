@@ -1,0 +1,100 @@
+Record (https://commons.wikimedia.org/wiki/File:The_Fallen_Tree_MET_569.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Alexander Cozens}}
+ |author             = 
+ |title              = The Fallen Tree
+ |description        = Print
+ |object type        = Plate 1 (‘blot’ landscapes: plates 1-16) for ‘A New Method of Assisting the Invention in Drawing Original Compositions of Landscape’
+ |date               = {{other date|~|1785}}
+ |medium             = Aquatint on paper
+ |dimensions         = sheet: 9 x 12 in. (22.8 x 30.5 cm) (trimmed to picture line)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Drawings and Prints
+ |accession number   = 06.1042.17
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Rogers Fund, 1906
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/375872{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = The Fallen Tree MET 569
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/dp/original/569.jpg
+}}
+
+<!-- <metadata_mapped_json>{"accession number":"06.1042.17","artist":"Alexander Cozens","author":null,"credit line":"Rogers Fund, 1906","date":"ca. 1785","demo":null,"department":"Drawings and Prints","description":"; Print; Prints","dimensions":"sheet: 9 x 12 in. (22.8 x 30.5 cm) (trimmed to picture line)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Etching and aquatint","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/375872","strict":null,"title":"The Fallen Tree","wikidata":"","wikidata_cat":null,"gwtoolset-title":"The Fallen Tree MET 569","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/dp\/original\/569.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;sheet: 9 x 12 in. (22.8 x 30.5 cm) (trimmed to picture line)&lt;/Dimensions&gt;
+    &lt;Title&gt;The Fallen Tree&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;06.1042.17&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1790&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Drawings and Prints&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Etching and aquatint&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1780&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Print&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Alexander Cozens&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;ca. 1785&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1786      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;British, Russia 1717–1786 London&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;British&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Cozens, Alexander&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Rogers Fund, 1906&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Prints&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/375872&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1717      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;375872&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/dp/original/569.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;The Fallen Tree MET 569&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+[[Category:Alexander Cozens]]
+[[Category:Department of Drawings and Prints, Metropolitan Museum of Art]]
+[[Category:Fallen trees in art]]
+[[Category:Rogers Fund]]
+
+From https://en.wikipedia.org/wiki/Alexander_Cozens (fetched 19 Dec 2026):
+ and waterfalls. Blue and gray blots, formed the mountains, clouds, and skies.... An improvement was incorporated on these first principles, I recollect, which was in splashing the bottoms of earthen-plates with these blots, and to stamp impressions therefrom on sheets of damped paper.</blockquote> In 1785 Cozens published a pamphlet on this manner of drawing landscapes from blots, called A New Method of Assisting the Invention in Drawing Original Compositions of Landscape. Cozens defined a blot as "a production of chance with a small degree of design" and acknowledged the influence on his ideas of a passage in Leonardo da Vinci's Treatise on Painting, which recommends that 
+
+Evidence strings:
+The Fallen Tree
+Plate 1 (‘blot’ landscapes: plates 1-16)
+In 1785 Cozens published a pamphlet on this manner of drawing landscapes from blots

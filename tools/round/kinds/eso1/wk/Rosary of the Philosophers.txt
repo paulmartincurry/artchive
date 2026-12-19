@@ -1,0 +1,67 @@
+{{Short description|16th-century alchemical treatise}}
+{{italic title}}
+[[File:Winged Sun alchemical.jpg|thumb|Woodcut illustrating the ''illuminatio'' stage, captioned "Here Sol plainly dies again, And is drowned with the Mercury of the Philosophers."]]
+
+'''''The Rosary of the Philosophers''''' ('''''Rosarium philosophorum sive pretiosissimum donum Dei''''') is a [[16th-century]] [[alchemical]] [[treatise]]. It was published in 1550 as part II of ''De Alchimia Opuscula complura veterum philosophorum'' ([[Frankfurt]]). The term ''rosary'' in the title is unrelated to the [[Catholic Church|Catholic]] [[rosary|prayer beads]]; it refers to a "[[rose]] garden", metaphoric of an [[anthology]] or collection of wise sayings.
+
+The 1550 print includes a series of 20 [[woodcut]]s with [[German-language]] captions, plus a [[title page]] showing a group of [[philosopher]]s disputing about the production of the ''[[lapis philosophorum]]''. Some of the woodcut images have precedents in earlier (15th-century) German alchemical literature, especially in the ''[[Buch der heiligen Dreifaltigkeit]]'' (ca. 1410) which has the direct precedents of woodcuts 10, 17 and 19, allegorical of the complete ''[[hieros gamos]]''; nrs. 10 and 17 in the form of the ''[[hermeticism|hermetic]] [[androgyne]]''; and nr. 19 in terms of Christian [[iconography]], showing [[Blessed Virgin Mary|Mary]] flanked by the [[God the Father|Father]], [[God the Son|Son]] and [[Holy Spirit]].<ref>{{cite magazine|first=Karen-Claire|last=Voss|url=http://www.istanbul-yes-istanbul.co.uk/alchemy/Rosariumfinal.htm|title=The Hierosgamos Theme in the Images of the Rosarium Philosophorum|magazine=Proceedings of the International Conference on the History of Alchemy|editor=Z.R.W.M. von Martels|publisher=E.J. Brill|location=Leiden|year=1990}} See also [http://dtm.bbaw.de/HSA/berlin_700281090000.html  Cod. 78 A 11 (1410s)] and [http://mdz10.bib-bvb.de/~db/0001/bsb00016775/images/index.html Cgm 598]</ref>
+
+The ''Artis auriferae'', printed in 1572 in [[Basel]], reproduced the 20 [[illustration]]s as re-cut woodcuts. [[Johann Daniel Mylius]]' 1622 ''Philosophia reformata'' also includes the twenty ''Rosarium'' images, re-designed in early [[17th-century]] style by Balthazar Swan.
+
+==Manuscripts==
+The [[Latin]] text also survives in numerous manuscripts, none of them predating the 1550 print edition.
+ 
+* late 16th century
+** [[Glasgow University Library]] MS. Ferguson 6.
+** [[British Library]] Sloane MS 2560.
+** British Library Add MS 29895.
+** [[Bodleian Library]] MS. Ashmole 1487.
+** [[Paris]], [[Bibliothèque Nationale]] MS. Lat. 7171.
+** [[Biblioteca Apostolica Vaticana]] MS. Reg. Lat. 1278.
+** [[Gotha]], [[University of Erfurt|Forschungsbibliothek]] MS. Chart. B. 365.
+** [[Darmstadt]], [[University and State Library Darmstadt|Hessische Landesbibliothek]] MS. 1049.
+** [[Kassel]], Landesbibliothek MS. 2° Chym. 21.
+** Kassel, Landesbibliothek MS. 4° Chym. 81.
+** [[Nürnberg]], [[Germanisches Nationalmuseum]] MS. 16752. [8vo. NW 1482.]
+** [[Leiden]] MS. Vossianus Chym. F. 12. (dated 1575)
+** [[Rome]], Biblioteca dell'[[Accademia dei Lincei]]. MS. Verginelli-Rota 6 (dated 1597)
+** [[Marburg]] MS. 101. (c. 1600)
+* 17th century
+** Glasgow University Library MS. Ferguson 96.
+** Glasgow University Library MS. Ferguson 149.
+** [[Getty Center]]. [[Manly Palmer Hall]] MS. 232.
+** [[St. Gallen]], Bibliothek [[Vadian]]a MS. 394 a.
+** St. Gallen, Bibliothek Vadiana MS. 394 b.
+* 18th century
+** Glasgow University Library MS. Ferguson 210.
+** Glasgow University Library MS. Ferguson 29.
+** Glasgow University Library MS. Ferguson 74.
+** Getty Center. Manly Palmer Hall MS. 49.
+** [[Bibliotheca Philosophica Hermetica]] MS. 86.
+* 19th century
+** Bibliotheca Philosophica Hermetica MS. 219.
+** Bibliotheca Philosophica Hermetica MS. 303.
+* [[London]], [[Wellcome Library]] MS. 1091.
+* London, Wellcome Library MS. 4256.
+
+==Translations==
+Two excerpts from the ''Rosary'' were translated into English by a pseudonymous woman—likely [[Jeanne du Port]]—in the early 17th century.<ref name="bayer">{{cite thesis |url=https://wrap.warwick.ac.uk/id/eprint/71980/ |title=Women's Alchemical Literature 1560–1616 in Italy, France, the Swiss Cantons and England, and Its Diffusion to 1660 |last=Bayer |first=Penny |year=2003 |degree=PhD |publisher=University of Warwick |page=39}}</ref>
+
+The text of MS Ferguson 210, in [[Glasgow University Library]], is the basis of an English translation that was published in the 18th century. The English translation reproduces the coloured drawings of the Ferguson MS as woodcuts.
+
+There is also a Czech translation, dated to 1578, by [[Jaroš Griemiller]], kept in the National Library of [[Prague]], [[Czech Republic]]. The Czech manuscript reproduces the illustrations as line drawings.
+
+==References==
+{{Reflist}}
+
+==External links==
+* [http://special.lib.gla.ac.uk/exhibns/month/april2009.html ''The Rosarium Philosophorum'']. [[University of Glasgow]].
+* [https://www.alchemywebsite.com/rosary0.html Text at The Alchemy Website]
+* [http://www.alchemywebsite.com/virtual_museum/rosarium_philosophorum_room.html Woodcuts at The Alchemy Website]
+* [https://books.google.com/books?id=ob76mCHji08C ''De alchimia opuscula - Rosarium philosophorum'' (1550)] Google Books
+
+{{Alchemy|state=expanded}}
+{{Authority control}}
+
+[[Category:Alchemical documents]]
+[[Category:1550 books]]

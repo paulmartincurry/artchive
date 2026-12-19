@@ -1,0 +1,43 @@
+{{Short description|Japanese artist (1712–1788)}}
+[[image:SekienMikoshi.jpg|thumb|200px|A {{Lang|ja-latn|[[Mikoshi-nyūdō]]|italic=no}}, specifically a [[Miage-nyūdō]], as portrayed by Toriyama]]
+{{nihongo|'''Toriyama Sekien'''|鳥山 石燕|extra=1712 &ndash; September 22, 1788}}, real name {{Nihongo|'''Sano Toyofusa'''|佐野 豊房}}, was a scholar, ''[[kyōka]]'' poet, and ''[[ukiyo-e]]'' artist of [[Japanese folklore]]. 
+
+== Early life ==
+Born to a family of high-ranking servants to the [[Tokugawa shogunate]], Sekien was trained by [[Kanō school]] artists Kanō Gyokuen and Kanō Chikanobu, although he was never officially recognized as a Kanō school painter.<ref>{{cite book | last = Davis | first = Julie | title = Partners in Print: Artistic Collaboration and the Ukiyo-e Market | publisher = University of Hawaii Press | year = 2015 | page = 25 | url=http://www.uhpress.hawaii.edu/p-9337-9780824839383.aspx | isbn = 978-0-8248-3938-3 }}</ref>
+
+==Art career==
+After retiring from service to the shogunate, Sekien became a teacher to numerous apprentices in poetry and painting. He was among the first to apply Kanō techniques to ''[[ukiyo-e]]'' printmaking, inventing key new techniques along the way, such as ''fuki-bokashi'', which allowed for replicating color gradations.<ref>{{cite book | last = Davis | first = Julie | title = Utamaro and the Spectacle of Beauty | publisher = University of Hawaii Press | year = 2007 | page = 33 | url=https://books.google.com/books?id=oZTrAAAAMAAJ&q=fuki-bokashi+sekien | isbn = 978-0-8248-3199-8 }}</ref> Most famously, he was the teacher of [[Kitagawa Utamaro]] and [[Utagawa Toyoharu]].<ref>{{cite book | last1 = Yoda | first1 = Hiroko | last2 = Alt | first2 = Matt |title = Japandemonium Illustrated: The Yokai Encyclopedias of Toriyama Sekien | publisher = Dover Publications | year = 2017 | page = vii | url=https://books.google.com/books?id=Hj9-rgEACAAJ | isbn = 978-0-4868-0035-6 }}</ref> One of the seals used by Toyoharu reads "Toriyama Sekien Toyofusa monjin" ("pupil of Toriyama Sekien Toyofusa"), suggesting that Sekien granted his student permission to incorporate the character "Toyo" from his own personal name, Toyofusa, into his art name.<ref name="MiloneUkiyoe2022p200">{{cite book |last=Milone |first=Marco |title=Ukiyo-e |publisher=L'Erudita |year=2022 |isbn=9788867707270 |page=200 |language=it}}</ref>
+
+Sekien is best known for his mass-produced illustrated books of [[yōkai]] that had appeared in ''[[Hyakki Yagyō]]'' monster parade scrolls. The first book proved popular enough to spawn three sequels, the last of which features yōkai mainly out of Sekien's imagination. Although sometimes described as a "demonologist," his work is better described as a literary parody of encyclopedias such as the Japanese ''[[Wakan Sansai Zue]]'' or the Chinese ''[[Classic of Mountains and Seas]]'', which were popular in Japan at the time.<ref>{{cite book | last1 = Yoda | first1 = Hiroko | last2 = Alt | first2 = Matt | title = Japandemonium Illustrated: The Yokai Encyclopedias of Toriyama Sekien | publisher = Dover Publications | year = 2017 | pages = viii-ix| url=https://books.google.com/books?id=Hj9-rgEACAAJ | isbn = 978-0-4868-0035-6 }}</ref> His portrayals of these creatures from folklore essentially established their visual portrayals in the public's mind and deeply inspired other Japanese artists in his own and later eras, including ukiyo-e artists [[Tsukioka Yoshitoshi]], [[Kawanabe Kyōsai]], and [[manga]] artist [[Mizuki Shigeru]].<ref>{{cite book | last1 = Yoda | first1 = Hiroko | last2 = Alt | first2 = Matt | title = Japandemonium Illustrated: The Yokai Encyclopedias of Toriyama Sekien | publisher = Dover Publications | year = 2017 | page = ix | url=https://books.google.com/books?id=Hj9-rgEACAAJ | isbn = 978-0-4868-0035-6 }}</ref>
+
+==Notable works==
+*{{nihongo|''[[Toriyamabiko]]''|鳥山彦|extra=published in 1773}}
+*{{nihongo|''[[Sekien Gafu|Sekien's Picture Album]]''|石燕画譜|extra=published in 1774}} 
+*{{nihongo|''[[Gazu Hyakki Yagyō|The Illustrated Demon Horde's Night Parade]]''|画図百鬼夜行|extra=published in 1776}}
+*{{nihongo|''[[Konjaku Gazu Zoku Hyakki|The Illustrated Demon Horde from Past and Present, Continued]]''|今昔画図続百鬼|extra=published in 1779}}
+*{{nihongo|''[[Konjaku Hyakki Shūi|More of the Demon Horde from Past and Present]]''|今昔百鬼拾遺|extra=published in 1780}} 
+*Kawataro 河太郎
+*Kawako 河腰
+*Yamawaro 山和露
+*Ushi no koku mairi 牛の国参り
+*{{nihongo|''[[Gazu Hyakki Tsurezure Bukuro|A Horde of Haunted Housewares]]''|画図百鬼徒然袋|extra=published in 1784}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.mfa.org/collections/object/toriyamabiko-528443 Toriyamabiko], a copy of his first book, in the collection of the Museum of Fine Arts, Boston
+*[http://libmma.contentdm.oclc.org/cdm/compoundobject/collection/p15324coll10/id/153737 Bridge of dreams: the Mary Griggs Burke collection of Japanese art], a catalog from The Metropolitan Museum of Art Libraries (fully available online as PDF), which contains material on Toriyama Sekien (see index)
+
+{{commons category|Toriyama Sekien}}
+{{Ukiyo-e artists}}
+{{Authority control}}
+
+{{DEFAULTSORT:Toriyama, Sekien}}
+[[Category:1712 births]]
+[[Category:1788 deaths]]
+[[Category:Ukiyo-e artists]]
+[[Category:18th-century Japanese writers]]
+[[Category:18th-century Japanese poets]]
+[[Category:18th-century Japanese artists]]
+[[Category:Artists from Tokyo Metropolis]]

@@ -1,0 +1,23 @@
+=={{int:filedesc}}==
+{{Book
+ |Author           = 
+ |Illustrator      =  {{Creator:Charles Martin (artist)}}
+ |Title            = Sports et divertissements
+ |Subtitle       = Water chute
+ |Publisher        = L. Vogel
+ |Printer          =
+ |Publication date =  1914
+ |City             =  {{Paris}}
+ |Language         = fr
+ |Description      = 
+ |institution        = {{Institution:BNF}}
+ |Source           = {{Gallica|bpt6k310981r/f63.item}}
+ |Permission       = {{PD-Art|PD-old-auto-expired|deathyear=1934}}
+ |BNF              = cb43256622p
+ |wikidata         = 
+ }}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:Images from Sports et divertissements by Charles Martin]]

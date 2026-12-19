@@ -1,0 +1,21 @@
+Record (https://commons.wikimedia.org/wiki/File:Harley_3469,_f.19v.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fifth Parable: a winged figure with two heads, one male, one female, grasps an egg and a highly reflective shield. The male head radiates gold, the female head silver. The borders are adorned with birds and flowers.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]
+
+Evidence strings:
+Harley 3469
+1582
+a winged figure with two heads, one male, one female
+The male head radiates gold, the female head silver.

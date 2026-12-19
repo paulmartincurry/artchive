@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Harley_3469,_f.15.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Other Parable: a man ascends a ladder propped against a gold tree, around whose root a crown is entwined. Below, nude women are shown bathing.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]
+
+From https://en.wikipedia.org/wiki/Splendor_Solis (fetched 19 Dec 2026):
+uscript}} {{italic title}} {{about|the alchemical work|the album by The Tea Party|Splendor Solis (album)}} thumb|The peacock in a crowned flask associated with Venus Splendor Solis (English: "The Splendour of the Sun") is a version of the illuminated alchemical text attributed to Salomon Trismosin. The earliest version, written in Central German, is dated 1532–1535 and is part of the Kupferstichkabinett Berlin collection at the State Museums in Berlin. It is illuminated on vellum, with decorative borders like a book of hours, meticulously painted and highlighted with gold. The later copies in London, Kassel, Paris and Nuremberg are equally fine. Twenty versions exist worldwide.{{cn|date=August 2026}} The original o
+
+Evidence strings:
+Harley 3469
+1582
+a man ascends a ladder propped against a gold tree
+nude women are shown bathing
+The earliest version, written in Central German, is dated 1532–1535 and is part of the Kupferstichkabinett Berlin collection

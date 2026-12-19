@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Smaragdtafel_-_Amphitheatrum_sapientiae_aeternae.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|1=Smaragdtafel in [[Heinrich Khunrath]]s Buch ''[[Amphitheatrum sapientiae aeternae]]''.}}
+|Source={{en|Own book scan of Alexander Roob: ''Alchemie & Mystik'', Taschen, 2007, Köln u.a.: TASCHEN, {{ISBN|978-3-8228-5035-0}}, p. 9}} 
+|Date=1606 or earlier
+|Author=scanned by [[User:Mattes]]
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-art|PD-old-100}}
+
+[[Category:Tabula Smaragdina]]
+[[Category:Amphitheatrum sapientiae aeternae]]
+[[Category:Scans by Mattes]]
+[[Category:Scanned with HP PhotoSmart C5280]]
+[[Category:Location not applicable]]
+[[Category:Work by Mattes 2008]]
+[[Category:File uploads by User:Mattes (flat)]]
+[[Category:Mercurius in Pimandro]]
+
+From https://en.wikipedia.org/wiki/Heinrich_Khunrath (fetched 19 Dec 2026):
+ntitled "The First Stage of the Great Work", better-known as the "Alchemist's Laboratory". The book was first published at Hamburg in 1595, with four circular elaborate, hand-colored, engraved plates heightened with gold and silver which Khunrath designed and were engraved by Paullus van der Doort. The book was then made more widely available in an expanded edition with the addition of other plates published posthumously in Hanau in 1609. Amphitheatrum Sapientiae Aeternae is an alchemical classic, combining both Christianity and magic. In it, Khunrath showed himself to be an adept of spiritual alchemy and illustrated the many-staged and intricate path to spiritual perfection. Khunrath's work was important in Lutheran circles. John W
+
+Evidence strings:
+Smaragdtafel
+The book was then made more widely available in an expanded edition with the addition of other plates published posthumously in Hanau in 1609.

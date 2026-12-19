@@ -1,0 +1,9 @@
+{{Information
+|Description={{en|1=Waira from the [[Wikipedia:Hyakkai-Zukan|Hyakkai-Zukan]]}}
+{{ja|1=『[[Wikipedia:ja:百怪図巻|百怪図巻]]』より「[[Wikipedia:ja:わいら|わいら]]」}}
+|Source=scanned from {{ISBN|978-4-336-04187-6}}
+|Author=Sawaki Suushi (佐脇嵩之, Japanese, *1707, †1772)
+|Date={{other date|ca|1737}}
+|Permission={{PD-Japan}}
+}}
+[[Category:Hyakkai-Zukan]]

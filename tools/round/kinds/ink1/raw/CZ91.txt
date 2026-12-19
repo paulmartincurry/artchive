@@ -1,0 +1,86 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date={{other date|~|1770}}
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_place = Russia
+|artist_birth_year = 1717
+|artist_death_place = London
+|artist_death_year = 1786
+|artist_first_name = Alexander
+|artist_gender = male
+|artist_id = 2325736
+|artist_last_name = Cozens
+|artist_nationality = British
+|artist_pretty_display_date = (1717 - 1786)
+|absolute_url = /collection/yale-center-for-british-art/artwork/river-and-boat-alexander-cozens/2430946/
+|artist_display_name = Alexander Cozens
+|artist_role = Artist
+|canonical_artist_detail_url = /artist/alexander-cozens/4127613/
+|canonical_artist_id = 4127613
+|collection_detail_url = /collection/yale-center-for-british-art/
+|collection_display_name = Yale Center for British Art
+|collection_id = 2305845
+|collection_website = http://britishart.yale.edu/
+|created = 2/24/2012 12:32:35 AM
+|detail_url = /collection/yale-center-for-british-art/artwork/river-and-boat-alexander-cozens/2430946/
+|earliest_date = 1765
+|earliest_date_display = ca. 1770
+|facet_cultural = hills, trees, sailboat, flag
+|facet_medium = "Brushed black ink, pen and black ink, graphite, light brown ground and varnish on thin, slightly textured, cream laid paper, mounted on medium, slightly textured, cream laid paper"
+|height = 156
+|id = 2430946
+|in_streetview = False
+|latest_date = 1775
+|modified = 3/24/2012 8:45:17 PM
+|museum_internal_id = YCBA/lido-TMS-8710
+|object_link = http://collections.britishart.yale.edu/vufind/Record/1671348
+|object_rights = Yale Center for British Art, Paul Mellon Collection
+|object_work_type = drawing
+|pivot_earliest_decade = 1760
+|pivot_latest_decade = 1780
+|place_name = London
+|place_type = Creation
+|pretty_dimensions = w197 x h156 cm
+|pretty_display_date = ca. 1770
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.2518337408313
+|record_type = Item
+|slug = river-and-boat-alexander-cozens
+|title = River and Boat
+|title_firstletter = r
+|width = 197
+|Inscription = {{en|Inscribed on back on mount in graphite center: "1/2 [ . . . ] | 53 | G. W. Girtin" in graphite lower right: "COZENS, Alexander | River and boat"}}
+|Inscription:_Signed_and_Dated = {{en|Signed on mount in pen and brown ink lower left: "Alexr. Cozens"}}
+|Location = {{en|Not on View}}
+|Materials_Technique = {{en|"Brushed black ink, pen and black ink, graphite, light brown ground and varnish on thin, slightly textured, cream laid paper, mounted on medium, slightly textured, cream laid paper"}}
+|Subject = {{en|hills, trees, sailboat, flag}}
+|special:url_id = ZgF7xIeSP5n-6A
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1786}}
+
+[[Category:Alexander Cozens]]
+[[Category:Google Art Project works by Alexander Cozens]]
+
+
+[[Category:Drawings of boats]]
+[[Category:Landscape drawings in the Yale Center for British Art]]

@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_17.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Justinus_Kerner (fetched 19 Dec 2026):
+{{Short description|German poet and medical writer (1786–1862)}} {{more citations needed|date=April 2014}} thumb|right|Justinus Kerner in old age, c. 1860 Justinus Andreas Christian Kerner (18 September 1786, in Ludwigsburg, Baden-Württemberg, Germany – 21 February 1862, in Weinsberg, Baden-Württemberg) was a German poet, practicing physician, and medical writer. He gave the first detailed description of botulism. ==Life== He was born at Ludwigsburg in Württemberg. After attending the classical schools of Ludwigsburg and Maulbronn, he was apprenticed in a cloth fa
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+21 February 1862

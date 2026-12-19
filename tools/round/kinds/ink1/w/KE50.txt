@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_05.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Klecksography (fetched 19 Dec 2026):
+ page of poetry and art from [[Justinus Kerner's Klecksographien (1890)]] Justinus Kerner invented this technique when he started accidentally dropping blots of ink onto paper due to failing eyesight. Instead of throwing them away, he found that intriguing shapes appeared if he unfolded the papers. He elaborated these shapes into intricate cartoons and used them to illustrate his poems. Kerner began a collection of klecksographs and poetry in 1857 titled Klecksographien (and reproduced in several later editions). In 1896, a similar game was described in the United States by Ruth McEnery Stuart and Albert Bigelow Paine in a book titled Gobolinks, or Shadow-Pictures for Young and O
+
+From https://en.wikipedia.org/wiki/Justinus_Kerner (fetched 19 Dec 2026):
+as confirmation of the approaching millennium and of their religious views.[http://www.esoteric.msu.edu/Versluis.html] ==Evaluations== * "Kerner was one of the most inspired poets of the Swabian school. His poems, which largely deal with natural phenomena, are characterized by a deep melancholy and a leaning towards the supernatural, which, however, is balanced by a quaint humour, reminiscent of the Volkslied." — 1911 Encyclopædia Britannica * "The poems and dramatic scenes of his Reiseschatten are characterized by a dreamy fancy and a peculiar fantastic humor." — New International Encyclopedia * "He was at times morbid, fanci
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+He elaborated these shapes into intricate cartoons and used them to illustrate his poems
+a leaning towards the supernatural

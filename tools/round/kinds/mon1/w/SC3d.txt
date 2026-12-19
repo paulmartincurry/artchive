@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Hyakki_Yako_1.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Hyakki Yako-- Night Parade With One Hundred Demons scroll.  Yokai, youkai.}}
+|Source=Japan
+|Author={{unknown|Author}}
+|Date={{complex date|or|16|17|precision1=century|precision2=century}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+
+[[Category:Hyakki Yagyō Emaki (International Research Center for Japanese Studies)]]
+
+From https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D (fetched 19 Dec 2026):
+direction of the main street. Since his attire had the sonjoushi{{clarification needed|date=May 2019}} written on it, the demons who noticed it ran away. *Ōkagami (大鏡) *Gōdanshō (江談抄) *Kohon Setsuwashū (古本説話集) *Hōbutsushū (宝物集) ==In art== The night parade was a popular theme in Japanese visual art. One of the oldest and most famous examples is the 16th-century handscroll Hyakki Yagyō Zu (百鬼夜行図), erroneously attributed to Tosa Mitsunobu, located in the Shinju-an of Daitoku-ji, Kyoto. For other picture scrolls, the Hyakki Yagyō Emaki (百鬼夜行絵巻), contains the details of each member in the parade from the Muromachi period. Other notable works in this motif include those by Toriyama Seki
+
+Evidence strings:
+Night Parade With One Hundred Demons scroll
+precision1=century
+One of the oldest and most famous examples is the 16th-century handscroll Hyakki Yagyō Zu

@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_65.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Klecksography (fetched 19 Dec 2026):
+work was pioneered by Justinus Kerner, who included klecksographs in his books of poetry. Since the 1890s, psychologists have used it as a tool for studying the subconscious, most famously Hermann Rorschach in his Rorschach inkblot test. ==Method== Spots of ink are dropped onto a piece of paper and the paper is folded in half, so that the ink will smudge and form a mirror reflection in the two halves. The piece of paper is then unfolded so that the ink can dry, after which someone can guess the resemblance of the print to other objects. The inkblots tend to resemble images because of apophenia, the human tendency to see patterns in nature. ==History== 150px|thumbnail|right|A page of poetry and 
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+the paper is folded in half, so that the ink will smudge and form a mirror reflection in the two halves

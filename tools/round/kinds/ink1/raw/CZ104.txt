@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Artwork
+|medium = Brush and brown wash on medium, slightly textured, cream laid paper
+|references = * [https://collections.britishart.yale.edu/catalog/tms:10197 https://collections.britishart.yale.edu/catalog/tms:10197]
+* [https://smartify.org/artworks/an-arch-in-the-vault-of-an-overgrown-ruin https://smartify.org/artworks/an-arch-in-the-vault-of-an-overgrown-ruin]
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Landscape drawings in the Yale Center for British Art]]
+[[Category:Alexander Cozens]]

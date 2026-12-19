@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Rikan-copiedby-Nabeta1881-kan1-19b_-_ikiryo.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{ja|1=生霊 李冠光賢 画 、[[:ja:鍋田玉英|鍋田玉英]] 模写 『怪物画本』（1881年）、19葉裏}}
+{{en|1=an ''ikiryō'' in ''Kaibutsu Gahon'' 怪物画本 (1881) , fol. 19b, original drawing by Rikan Mistsukata  李冠光賢 copied by [[:ja:鍋田玉英|Nabeta Gyokuei]]『}}
+|date=1881
+|source={{cite book|author1= Rikan Mitsukata illustr. |author1-link=<!--李冠光賢-->|author2=Nabeta Gyokuei, copyist |author2-link=:ja:鍋田玉英  |chapter=狐火、へび婆々、清姫、庫裏婆々化、生りょう、くわしゃ |title=怪物画本 |publisher=和田茂十郎 |date=1881 |url=https://dl.ndl.go.jp/pid/12984890/1/19 |at=15裏–16表、 16裏–17表、19裏–20表 |id={{NDLDC|12984890|format=NDLJP}}}}
+|author={{creator:Nabeta Gyokuei}} 鍋田玉英 (b. 1847 ‐ d. ?)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Ikiryō]]
+
+From https://en.wikipedia.org/wiki/Ikiry%C5%8D (fetched 19 Dec 2026):
+al and fictional writings. {{nihongo|Vengeful spirits|怨霊|onryō}} of the living are said to inflict {{nihongo|curses|祟り|tatari}} upon the subject or subjects of their vengeance by means of transforming into their {{Transliteration|ja|ikiryō}} form. It is believed that if a sufficient grudge is held, all or part of the perpetrator's soul leaves the body, appearing in front of the victim to harm or curse them, a concept not so dissimilar from the evil eye. The {{Transliteration|ja|ikiryō}} has even made its way into Buddhist scriptures, where they are described as "living spirits" who, if angered, might bring about curses, even just before their death. Possession is another means by which the Ikiryō are
+
+Evidence strings:
+Kaibutsu Gahon
+1881
+fol. 19b
+ikiryō
+all or part of the perpetrator's soul leaves the body, appearing in front of the victim to harm or curse them
