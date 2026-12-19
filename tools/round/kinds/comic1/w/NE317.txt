@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1911-03-26.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]]
+
+|Source=archive.org
+|Date=1911-03-26
+|Author=[[Winsor McCay]]
+|Permission={{PD-1923}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1911]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+tic dreams that were interrupted by his awakening in the final panel. The strip is considered McCay's masterpiece for its experiments with the form of the comics page, its use of color and perspective, its timing and pacing, the size and shape of its panels, and its architectural and other details. Little Nemo in Slumberland ran in the New York Herald from October 15, 1905 until July 23, 1911. The strip was renamed In the Land of Wonderful Dreams when McCay brought it to William Randolph Hearst's New York American, where it ran from September 3, 1911 until July 26, 1914. When McCay returned to the Herald in 1924, he revived the strip, and it ran under its original title from August 3, 19
+
+Evidence strings:
+Date=1911-03-26
+Little Nemo in Slumberland ran in the New York Herald from October 15, 1905 until July 23, 1911.

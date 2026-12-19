@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1908-02-23.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1908-02-23
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1908]]
+
+From https://en.wikipedia.org/wiki/Winsor_McCay (fetched 19 Dec 2026):
+draw; crowds of people would gather around to watch him paint billboards.{{sfn|Taylor|2005|loc=Introduction}} thumb|upright=1.3|alt=|Pages from Images Enphantines displayed the same sort of formal playfulness as in McCay's work<br />Rip, "Un projet téméraire", 1888 McCay had a taste for the ornate. The architecture he drew was inspired by that of carnivals, the 1893 World's Columbian Exposition in Chicago and the detailed illustrations in British illustrated newspapers The Illustrated London News and The Graphic. The {{Interlanguage link|Maison Quantin|fr}} of Paris published a series of illustrated books called Images Enphantines, whose pages bear a striking resemblance to McCay's early Little Nemo
+
+Evidence strings:
+Date=1908-02-23
+The architecture he drew was inspired by that of carnivals, the 1893 World's Columbian Exposition in Chicago

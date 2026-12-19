@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Lib_howard_1803_1.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{uk|1=Ілюстрація  з "Про модифікацію хмар" Люка Говарда}}
+{{en|1=Luke Howard. On the modification of clouds: a) cirrus, b) cumulus, c) stratus.}}
+|date=1803
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:On the modification of clouds 1803]]
+
+From https://en.wikipedia.org/wiki/Luke_Howard_%28meteorologist%29 (fetched 19 Dec 2026):
+ture | author_abbrev_bot = | author_abbrev_zoo = | influences = | influenced = | awards = | signature = | footnotes = }} Luke Howard {{post-nominals|country=GBR|FRS}} (28 November 1772 – 21 March 1864) was a British manufacturing chemist and an amateur meteorologist with broad interests in science. His lasting contribution to science is a nomenclature system for clouds, which he proposed in an 1802 presentation to the Askesian Society. Because of this, Howard is referred to as "The Godfather of Clouds", the "namer of the clouds", and the "father of meteorology".{{sfn|Hamblyn|2011|p=62}} == Personal life == Luke Howard was born on 28 November 1772 in London to tin-plate manufacturer Robert Howard (1738–1812) and Elizabeth née Leat
+
+Evidence strings:
+a) cirrus, b) cumulus, c) stratus
+His lasting contribution to science is a nomenclature system for clouds, which he proposed in an 1802 presentation to the Askesian Society.

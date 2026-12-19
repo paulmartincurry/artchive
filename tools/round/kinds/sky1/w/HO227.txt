@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Lib_howard_1803_2.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{uk|1=Ілюстрація  з "Про модифікацію хмар" Люка Говарда}}
+{{en|1=Luke Howard. On the modification of clouds: а) cirro-cumulus, b) cirro-stratus
+c) cumulostratus}}
+|date=1803
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:On the modification of clouds 1803]]
+
+From https://en.wikipedia.org/wiki/Luke_Howard_%28meteorologist%29 (fetched 19 Dec 2026):
+oud drawings to supplement the written descriptions of his classifications. The drawings of clouds were Howard's own, taken from the rigorous notes and watercolor sketches in Howard's sketchbook. However, the landscapes were done by painter Edward Kennion, as Howard had no formal artistic training. The engravings done by Thomas Milton for the publishing of Howard's essay slightly altered the depictions of the clouds. thumb|A depiction of a cumulostratus cloud, included in Howard's 'On the modification of clouds' Howard also emphasized the importance of clouds in meteorology: <blockquote>"Clouds are subject to certain distinct modifications, produced by the general causes which affect all the variations of the a
+
+Evidence strings:
+1803
+The engravings done by Thomas Milton for the publishing of Howard's essay slightly altered the depictions of the clouds.

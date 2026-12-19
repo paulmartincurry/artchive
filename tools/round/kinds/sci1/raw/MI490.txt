@@ -1,0 +1,65 @@
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=<br>
+'''Identifier''': nouveaularoussei05laro ([https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fnouveaularoussei05laro%2F find matches])<br>
+'''Title''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidnouveaularoussei05laro Nouveau Larousse illustré : dictionnaire universel encyclopédique]<br>
+'''Year''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1898 1898] ([https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1890 1890s])<br>
+'''Authors''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorLarousse__Pierre__1817_1875 Larousse, Pierre, 1817-1875] [https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorAug____Claude__1854_1924 Augé, Claude, 1854-1924]<br>
+'''Subjects''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectEncyclopedias_and_dictionaries__French Encyclopedias and dictionaries, French]<br>
+'''Publisher''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherParis_Larousse Paris Larousse]<br>
+'''Contributing Library''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorRobarts___University_of_Toronto Robarts - University of Toronto]<br>
+'''Digitizing Sponsor''':  [https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorUniversity_of_Ottawa University of Ottawa]<br>
+<br>
+'''View Book Page''': [https://archive.org/stream/nouveaularoussei05laro/nouveaularoussei05laro#page/n900/mode/1up Book Viewer]<br>
+'''About This Book''': [https://archive.org/details/nouveaularoussei05laro Catalog Entry]<br>
+'''View All Images''': [https://www.flickr.com/photos/internetarchivebookimages/tags/bookidnouveaularoussei05laro All Images From Book]<br>
+Click here to [https://archive.org/stream/nouveaularoussei05laro/nouveaularoussei05laro#page/n900/mode/1up '''view book online'''] to see this illustration in context in a browseable online version of this book.<br>
+<br>
+'''Text Appearing Before Image:'''<br>
+''if correspondentdes particularités non moins variées, et dans la confor-mation de la langue, et dans celle des dents, du tubodigestif tout entier. Le passage entre les mammifères etles oiseaux est fait par lo curieux ornithorynque au crânosans sutures apparentes, au bec de canard, et dont lafemelle produit une sorte doeuf. La distribution géographique des mammifères ne solaisse pas réduire à des formules nettes. On dirait que,dans lancien et le nouveau monde, des représentants desmêmes groupes forment des séries parallèles : marsupiaux,grands chats, tapirs, singes. La faune tropicale de lan-cien monde se caractérise par les rhinocéros et les élé-phants, manquant en Amérique tout comme los singesanthropoïdes. Mais, parmi les herbivores, les formes lesplus remarquables appartiennent souvent à lhémisphèreboréal : grands cerfs, élans, bisons. Quand on étudie la série paléontologique, on voit parcontre que, suivant les époques, tous los types ont clé MAMMIFÈRES''<br>
+'''Text Appearing After Image:'''<br>
+''•io . Oian&lt;-outan — 2. GiMion agile, — 3, Semnopilhêqiie nftsique. —Tamarin. — 10. Maki. — II. Kousscue. — la. Ei.omophore. — 13. Tanrec,21. Puma. — 2i. Serval - 23. Oeoelte. — 24. Uivclte. - 25. Ratoa laveur. - .. Cercopithèque (Ascagoe,^-^ ^7^\TlÂZT-,\ S^?S^£l^e.^^U-^ ^^^^^^^li^l =2rètal!°-^Vou;rbW.-2rSu«&lt;lTs?rie.-2S: Ou«\uu=. - A B..C..-.1. M.«e. - .2. He™.oe. MAMMIFÈRES''<br>
+<br>
+'''Note About Images'''<br>
+''Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.''
+}}
+|date=1898
+|author=Larousse, Pierre, 1817-1875;
+Augé, Claude, 1854-1924
+|source=https://www.flickr.com/photos/internetarchivebookimages/14782229745/
+* Source book page: https://archive.org/stream/nouveaularoussei05laro/nouveaularoussei05laro#page/n900/mode/1up
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Volume|value=05}}{{Information field|name=Flickr tags|value={{flatlist|1=
+*bookid:nouveaularoussei05laro
+*bookyear:1898
+*bookdecade:1890
+*bookcentury:1800
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Larousse__Pierre__1817_1875%2F bookauthor:Larousse__Pierre__1817_1875]
+*[https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&profile=default&fulltext=Search&search=insource%3A%2Fbookauthor:Aug____Claude__1854_1924%2F bookauthor:Aug____Claude__1854_1924]
+*booksubject:Encyclopedias_and_dictionaries__French
+*bookpublisher:Paris_Larousse
+*bookcontributor:Robarts___University_of_Toronto
+*booksponsor:University_of_Ottawa
+*bookleafnumber:900
+*bookcollection:robarts
+*bookcollection:universityofottawa
+*bookcollection:toronto
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-30}}}}
+}}
+
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|Internet Archive Book Images|https://flickr.com/photos/126377022@N07/14782229745|2015-08-29 07:57:23|No known copyright restrictions|}}
+
+
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Illustrations for Larousse]]
+[[Category:Files from Internet Archive Book Images Flickr stream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:Illustrations of mammals]]
+[[Category:Montages of Mammalia]]
+[[Category:Comparisons of objects]]
+[[Category:Educational wall pictures]]
+[[Category:Educational posters]]

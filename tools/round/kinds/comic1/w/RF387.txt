@@ -1,0 +1,41 @@
+Record (https://commons.wikimedia.org/wiki/File:Dream_of_the_Rarebit_Fiend_1905-01-28.jpg), fetched 19 Dec 2026:
+{{Compressed version
+|file       = Dream of the Rarebit Fiend 1905-01-28.png
+|filetype   = PNG
+|thumb      =
+|thumblimit = 25}}
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-01-28 by [[w:Winsor McCay|Winsor McCay]]}}
+|date=1905-01-28
+|source=''The Complete Dream of the Rarebit Fiend (1904-1913)''  (2007 {{ISBN|978-3000207518}}) edited by Ulrich Merkl (on included CD)
+|author=Winsor McCay
+|permission=
+|other_versions={{Image extracted|1=Dream of the Rarebit Fiend 1905-01-28 (cropped).jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Nightmares in art]]
+[[Category:People in bed in art]]
+[[Category:1905-01-28]]
+[[Category:Dutch angle]]
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+ newspaper published by the Herald. For contractual reasons, McCay signed the strip with the pen name "Silas". The strip had no continuity or recurring characters, but a recurring theme: a character has a nightmare or other bizarre dream, usually after eating a Welsh rarebit—a cheese-on-toast dish. The character awakens in the closing panel and regrets having eaten the rarebit. The dreams often reveal unflattering sides of the dreamers' psyches—their phobias, hypocrisies, discomforts, and dark fantasies. This was in great contrast to the colorful fantasy dreams in McCay's signature strip Little Nemo, which he began in 1905. Whereas children were Nemo{{'}}s target audience
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+ork Herald. Rarebit Fiend appeared in the Evening Telegram, a newspaper published by the Herald. For contractual reasons, McCay signed the strip with the pen name "Silas". The strip had no continuity or recurring characters, but a recurring theme: a character has a nightmare or other bizarre dream, usually after eating a Welsh rarebit—a cheese-on-toast dish. The character awakens in the closing panel and regrets having eaten the rarebit. The dreams often reveal unflattering sides of the dreamers' psyches—their phobias, hypocrisies, discomforts, and dark fantasies. This was in great contrast to the colorful fantasy dreams in McCay's signature strip Lit
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+alt=Musical notation|Main theme of "Dream of the Rarebit Fiend" by Thomas W. Thurban (1907){{sfn|Dover Publications|1973|p=xiii}} ==Legacy== thumb|right|upright=.6|alt=Poster of King King standing on the Empire State Building|Giants damaging cities and other ideas have become a part of pop culture. Rarebit Fiend set up a formula which McCay was to use in the better-known Little Nemo. A large number of the Nemo strips used ideas recycled from Rarebit Fiend, such as the October 31, 1907, "walking bed" episode, which was used in the July 26, 1908, episode of Little Nemo.{{sfn|Merkl|2007b|pp=495–496}} Comics scholar Jeet Heer called Rarebit Fiend "perhaps the most bizarre newspaper
+
+Evidence strings:
+date=1905-01-28
+The character awakens in the closing panel and regrets having eaten the rarebit.
+usually after eating a Welsh rarebit—a cheese-on-toast dish
+Rarebit Fiend set up a formula which McCay was to use in the better-known Little Nemo.

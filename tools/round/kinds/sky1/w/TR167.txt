@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Trouvelot_-_Star_Cluster_in_Hercules.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Information
+|description={{en|1=Trouvelot - Star Cluster in Hercules}}
+|date=1882
+|source=https://www.raremaps.com/gallery/detail/68388/star-cluster-in-hercules-trouvelot
+|author={{Creator:Étienne Léopold Trouvelot}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:The Trouvelot Astronomical Drawings]]
+[[Category:Images from Barry Lawrence Ruderman Antique Maps Inc.]]
+[[Category:Messier 13]]
+
+From https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot (fetched 19 Dec 2026):
+onomy. In this field he could put his skills as an artist to good use by illustrating his observations. His interest in astronomy was apparently aroused in 1870 when he witnessed several auroras. When Joseph Winlock, the director of Harvard College Observatory, saw the quality of his illustrations, he invited Trouvelot to join the staff there in 1872. In 1875, he was invited to use the U. S. Naval Observatory to use the 26-inch refractor for a year. During the course of his life he produced about 7,000 quality astronomical illustrations. He first produced pastel illustrations and then fifteen of his most superb works were published as chromolit
+
+Evidence strings:
+Star Cluster in Hercules
+he invited Trouvelot to join the staff there in 1872

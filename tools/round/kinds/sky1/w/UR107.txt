@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Virgo.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Virgo (constellation)|Virgo]]",  plate 21 in ''[[:en:Urania's Mirror|Urania's Mirror]]'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10067}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Virgo.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Virgo.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Virgo - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=A great big moon is always flaring|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Virgo (constellation) in art]]
+[[Category:Urania's Mirror]]
+[[Category:Barley]]
+[[Category:Featured pictures in the public domain]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+minent female astronomers such as Caroline Herschel and Mary Somerville, others credited the engraver Sidney Hall. The designer's identity remained unknown for 170 years. In 1994, while archiving early election certificates used to propose people to be admitted to the Royal Astronomical Society, P. D. Hingley found one proposing the Reverend Richard Rouse Bloxam and naming him as "Author of Urania's Mirror". While he had several notable sons, he has no other known publications, his main distinction being to have served as assistant master at Rugby School for 38 years. The reasons for the disguise are unknown. Hingley notes that many contemporary publications attempted to suggest women had played a role
+
+Evidence strings:
+plate 21
+D. Hingley found one proposing the Reverend Richard Rouse Bloxam and naming him as "Author of Urania's Mirror".

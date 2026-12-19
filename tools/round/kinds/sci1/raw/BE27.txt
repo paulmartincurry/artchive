@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Artist: Wilson A. Bentley
+Artist Bio: American, 1865 - 1931
+Creation Date: c. 1905
+Process: gelatin silver photomicrograph print
+Credit Line: Museum purchase with funds provided by MoPA Photo Forum
+Accession Number: 2010.010.001
+|Source=[https://www.flickr.com/photos/mopa1/5711526202/ Untitled (Snowflake)]
+|Date=2010-12-01 02:35
+|Author={{Creator:Wilson Bentley}}
+
+([https://www.flickr.com/people/61498590@N03 Museum of Photographic Arts] from San Diego, USA)
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass-change|Museum of Photographic Arts Collections|https://www.flickr.com/photos/61498590@N03/5711526202|2012-02-17 16:50:33|No known copyright restrictions|}}
+
+
+[[Category:Wilson Bentley Snow Crystals]]
+[[Category:Taken with Canon EOS 20D]]

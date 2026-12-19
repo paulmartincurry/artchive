@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Adolphe_Millot_fruits_B.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Adolphe Millot illustrations of fruits for [https://archive.org/stream/nouveaularoussei04laro#page/n7/mode/2up ''
+Nouveau Larousse illustré'']}}
+|date=2014-09-29 20:09:43
+|source=[https://archive.org/stream/nouveaularoussei04laro#page/n7/mode/2up ''
+Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Fruit in art]]
+[[Category:Botanical illustrations]]
+[[Category:Educational wall pictures]]
+[[Category:Educational posters]]
+[[Category:Comparisons of objects]]
+[[Category:Montages of plants]]
+
+From https://en.wikipedia.org/wiki/Nouveau_Larousse_illustr%C3%A9 (fetched 19 Dec 2026):
+g|fr|Grand dictionnaire universel du XIXe siècle}} (Great universal dictionary of the 19th century) of Pierre Larousse, but updated and written in a more neutral, scientific style under the editorship of Claude Augé (1854−1924). The encyclopedia consisted of 7,600 pages containing 237,000 articles, with 49,000 black and white illustrations, over 500 maps and 89 colour plates. == See also == *Éditions Larousse *{{Lang|fr|Grand dictionnaire universel du XIXe siècle}}, 1866–1876 encyclopedia with 1877 and 1890 supplements *Grand Larousse encyclopédique, 1960-1964 encyclopedia with later supplements == References == {{Reflist}} == External links == * {{commons category-inl
+
+Evidence strings:
+with 49,000 black and white illustrations, over 500 maps and 89 colour plates

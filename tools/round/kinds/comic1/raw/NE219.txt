@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=A panel from the ''[[:en:Little Nemo|Little Nemo]]'' episode of 1908-12-20}}
+|date=1908-12-20
+|source=[http://handmadebymother.blogspot.jp/2009/12/he-sees-you-when-youre-sleeping.html Handmade by Mother]
+|author=[[Winsor McCay]]
+|permission=
+|other versions=[[File:Little Nemo 1908-12-20.jpg|200px]]
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1908]]
+[[Category:Santa Claus in cartoons]]

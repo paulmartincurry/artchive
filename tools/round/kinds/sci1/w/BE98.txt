@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Bentley_Snowflake_785.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Image 785 of "Studies among the Snow Crystals ... " by Wilson Bentley, "The Snowflake Man." From Annual Summary of the "Monthly Weather Review" for 1902. Bentley was a bachelor farmer whose hobby was photographing snow flakes.}}
+|date=1902-12-31
+|source=http://www.photolib.noaa.gov/brs/nwind45.htm
+|author={{Creator:Wilson Bentley}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Wilson Bentley Snow Crystals]]
+
+From https://en.wikipedia.org/wiki/Wilson_Bentley (fetched 19 Dec 2026):
+ before they melted, so he attached a bellows camera to a compound microscope and, after much experimentation, photographed his first snowflake on January 15, 1885. He captured more than 5,000 images of crystals. Each crystal was caught on a blackboard and transferred rapidly to a microscope slide. Even at subzero temperatures, snowflakes are ephemeral because they sublimate. Bentley described snowflakes as "tiny miracles of beauty" and snow crystals as "ice flowers." Despite these poetic descriptions, Bentley brought an empirical method to his work. In collaboration with George Henry Perkins, professor of natural history at the University of Vermont, Bentley published 
+
+Evidence strings:
+Image 785 of
+Monthly Weather Review
+Even at subzero temperatures, snowflakes are ephemeral because they sublimate.

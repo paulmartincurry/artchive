@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=OCÉANOGRAPHIE : 1. Spinosella. — 2. Philosiphonia. — 3. Hyaloneme. — 4. Dicymba. — 5. Agalme. — 6. Cristallodes. — 7. Arethusa. — 8. Physalia. — 9. Atolla. — 10. Cépheé. — 11. Sanderia. — 12. Periphyla. — 13. Halicreas. — 14. Chryssora. — 15. Rhizostoma. — 16. Aglisera. — 17. Colononema. — 18. Equoree. — 19. Liriope. — 20. Disconalia. — 21. La même. jeune. — 22. Beré. — 23. Actinia flagellifera. — 24. Actinia elematis. — 25. Actinia graminea. — 26. Dendrophyllia. — 27. Pieroides. — 28. Melithea rubrum. — 29. Melithea retifera. — 30. Astrophyton. — 31. Pentaceros. — 32. Pentacrine. — 33. Heterocentrotus. — 34. Encope. — 35. Rotule. — 36. Trochosoma. — 37. Holotrurie. — 38. Arenicole. — 39. Branchioma. — 40. Ampharete. — 41. Aphrodite. — 42. Phyllodoce. — 43. Cynthia. — 44. Botrylle.}}
+|date=2014-09-29 01:27:03
+|source=[https://archive.org/stream/nouveaularoussei00laro#page/14/mode/1up ''Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+}}
+{{Extract image}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Biological oceanography]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Scyphozoa illustrations]]

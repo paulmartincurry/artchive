@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1916-08-06_original.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1916-08-06}}
+|date=1916-08-06
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+
+From https://en.wikipedia.org/wiki/George_Herriman (fetched 19 Dec 2026):
+omic strip. The Comics Journal placed the strip first on its list of the greatest comics of the 20th century. Herriman's work has been a primary influence on cartoonists such as Elzie C. Segar, Will Eisner, Walt Kelly, Charles M. Schulz, Robert Crumb, Art Spiegelman, Bill Watterson, and Chris Ware. Herriman was born in New Orleans, Louisiana, to mixed-race Creole parents, and grew up in Los Angeles. After he graduated from high school in 1897, he worked in the newspaper industry as an illustrator and engraver. He moved on to cartooning and comic strips—a medium then in its infancy—and drew a variety of strips until he introduced his most famous character, Krazy Kat, in his strip The Dingbat Fa
+
+Evidence strings:
+date=1916-08-06
+original art
+Herriman was born in New Orleans, Louisiana, to mixed-race Creole parents, and grew up in Los Angeles.

@@ -1,0 +1,36 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Scorpio.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1="[[:en:Scorpio (constellation)|Scorpio]]",  plate 23 in ''[[:en:Urania's Mirror|Urania's Mirror]]'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.}}
+{{uk|1=Картка із зображенням знака зодіаку {{wu|Скорпіон (знак зодіаку)|Скорпіон}} із «{{wu|Дзеркало Уранії|Дзеркала Уранії}}», набору з 32 карток астрономічної зіркової діаграми, опублікованих в 1824 році. Пробиті на картці отвори дозволяли глядачам побачити зображення зірок сузір’я, коли тримати її перед джерелом світла.}}
+{{ru|Карточка №23 с зодиакальным знаком {{wr|Скорпион (созвездие)|Скорпион}} из «{{wr|Зеркало Урании|Зеркала Урании}}», набора из 32 астрономических карт звёздного неба, опубликованных в 1824 году. Отверстия, пробитые в карточке, позволяли зрителям увидеть изображение звёзд созвездия, если держать её перед источником света.}}
+|Source={{LOC-image|id=cph.3g10069}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Scorpio.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Scorpio.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Scorpio - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=A great big moon is always flaring|featured=1|com-nom=Urania's Mirror (partial)}}
+{{Picture of the day|year=2024|month=10|day=23}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Scorpius (constellation) in art]]
+[[Category:Urania's Mirror]]
+[[Category:Featured pictures in the public domain]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+ia's Mirror; or, a view<!-- ** sic, see File:Advertisement for Urania's Mirror.png. ** --> of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.<!--Sometimes given as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designed by "a lady", but have since been identified as the work of the Reverend Richard Rouse Bloxam, an assistant master at Rugby School. The cover of the box-set depicts Urania, the muse of astronomy. It originally came with a book entitled
+
+Evidence strings:
+plate 23
+the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars

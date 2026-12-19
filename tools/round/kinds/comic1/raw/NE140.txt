@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=''[[w:Little Nemo|Little Nemo]]'' comic strip by [[Winsor McCay]].
+
+|Source=http://www.luxsure.fr/wp-content/uploads/2010/08/MCCAY-b.jpg
+|Date=1907-09-29
+|Author=[[Winsor McCay]]
+|Permission=
+|other_versions={{Extracted from|1=Little Nemo 1907-09-29.jpg}}
+}}
+
+
+== {{int:license-header}} ==
+{{PD-Art|PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1907]]

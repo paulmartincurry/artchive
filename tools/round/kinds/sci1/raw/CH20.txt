@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cross section of flower of Viola odorata.}}
+|date=1908
+|source=Types of Floral Mechanism – A Selection of Diagram and and Descriptions of Common Flowers
+Book published in 1908
+Biodiversity Heritage Library
+https://bibdigital.rjb.csic.es/viewer/15993/
+|author=Arthur Harry Church
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Viola odorata - botanical illustrations]]

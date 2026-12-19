@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1909-07-04.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]]
+
+|Source=archive.org
+|Date=1909-07-04
+|Author=[[Winsor McCay]]
+|Permission={{PD-1923}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1909]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+ out of bed, Nemo suddenly waking up, or by his parents forcing him to wake up. On July 12, 1908, McCay made a major change of direction: Flip visits Nemo and tells him that he has had his uncle destroy Slumberland (it had been dissolved before, into day, but this time it appeared to be permanent). After this, Nemo's dreams take place in his home town, though Flip—and a curious-looking boy named the Professor—accompany him. These adventures range from the down-to-earth to Rarebit-fiend type fantasy; one very commonplace dream had the Professor pelting people with snowballs. The famous "walking bed" story was in this period. Slumberland continued
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+lace in his home town, though Flip—and a curious-looking boy named the Professor—accompany him. These adventures range from the down-to-earth to Rarebit-fiend type fantasy; one very commonplace dream had the Professor pelting people with snowballs. The famous "walking bed" story was in this period. Slumberland continued to make sporadic appearances until it returned for good on December 26, 1909. Story-arcs included Befuddle Hall, a voyage to Mars (with a well-realized Martian civilization), and a trip around the world (including a tour of New York City). ==Style== McCay experimented with the form of the comics page, its timing and pacing, the size and shape of its panels, perspective, and 
+
+Evidence strings:
+Date=1909-07-04
+After this, Nemo's dreams take place in his home town
+Slumberland continued to make sporadic appearances until it returned for good on December 26, 1909.

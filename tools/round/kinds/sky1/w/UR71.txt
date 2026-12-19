@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Hercules_and_Corona_Borealis.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Hercules (constellation)|Hercules]] and [[:en:Corona Borealis|Corona Borealis]]",  plate 11 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10060}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis - Original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Hercules (constellation) in art]]
+[[Category:Corona Borealis in art]]
+[[Category:Urania's Mirror]]
+[[Category:Adam Cuerden's restorations]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+stmas present. }} Advertisements for Urania's Mirror, as well as the introduction to its companion book A Familiar Treatise on Astronomy, credit the design of the cards simply to a "lady", who is described in the introduction of the book as being "young". This led to speculation as to her identity. Some proposed prominent female astronomers such as Caroline Herschel and Mary Somerville, others credited the engraver Sidney Hall. The designer's identity remained unknown for 170 years. In 1994, while archiving early election certificates used to propose people to be admitted to the Royal Astronomical Society, P. D. Hingley found one proposing the Reverend Richard Rouse Bloxam and naming him as "Author of Urania's Mirror". Wh
+
+Evidence strings:
+plate 11
+Some proposed prominent female astronomers such as Caroline Herschel and Mary Somerville, others credited the engraver Sidney Hall.

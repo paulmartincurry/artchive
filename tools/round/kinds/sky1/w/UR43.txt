@@ -1,0 +1,39 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Auriga.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=
+{{en|[[:en:Auriga (constellation)|Auriga]], plate 7 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.}}
+{{fr|Représentation artistique de la [[:fr:Cocher (constellation)|constellation du Cocher]]. L'[[:fr:Liste d'étoiles par magnitude apparente|étoile brillante]] [[:fr:Capella (étoile)|Capella]] matérialise la chevrette (d'où son nom) et [[:fr:Beta Aurigae|Menkalinan]] l'épaule droite. Le pied droit est [[:fr:Beta Tauri|Elnath]] qui, dans la [[:fr:Constellation#Les constellations aujourd'hui|délimitation moderne]], appartient à la [[:fr:Taureau (constellation)|constellation du Taureau]].}}
+|Source={{LOC-image|id=cph.3g10076}}
+
+|Date=1825
+|Author={{Creator:Sidney Hall}} Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Auriga.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Auriga.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Auriga - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=We shall resume our occupations|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Auriga in art]]
+[[Category:Adam Cuerden's restorations]]
+[[Category:Urania's Mirror]]
+[[Category:Featured pictures in the public domain]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+tronomical star chart cards, first published in November 1824.<!--Sometimes given as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designed by "a lady", but have since been identified as the work of the Reverend Richard Rouse Bloxam, an assistant master at Rugby School. The cover of the box-set depicts Urania, the muse of astronomy. It originally came with a book entitled A Familiar Treatise on Astronomy... written as an accompaniment. Peter Hingl
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+ as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designed by "a lady", but have since been identified as the work of the Reverend Richard Rouse Bloxam, an assistant master at Rugby School. The cover of the box-set depicts Urania, the muse of astronomy. It originally came with a book entitled A Familiar Treatise on Astronomy... written as an accompaniment. Peter Hingley, the researcher who solved the mystery of who designed the cards a hundred and seventy years after their publicatio
+
+Evidence strings:
+plate 7
+They were engraved by Sidney Hall, and were said to be designed by "a lady"
+have since been identified as the work of the Reverend Richard Rouse Bloxam, an assistant master at Rugby School

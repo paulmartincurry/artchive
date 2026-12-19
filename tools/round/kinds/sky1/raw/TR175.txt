@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=The planet Mars. Observed September 3, 1877, at 11h. 55m. P.M. (Plate VIII from ''The Trouvelot Astronomical Drawings'' 1881-1882) The drawing features are described in the following work:<br>{{citation | first1=Étienne Léopold | last1=Trouvelot | title=The Trouvelot astronomical drawings manual | publisher=Charles Scribner's sons | location=New York | year=1882 | page=64 | url=https://books.google.com/books?id=rjisAAAAIAAJ&pg=PA64 | postscript=. }}
+|Source=http://digitalgallery.nypl.org/nypldigital/id?TROUVELOT_008
+|Author={{Creator:Étienne Léopold Trouvelot}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:The Trouvelot Astronomical Drawings]]
+[[Category:Old maps of Mars]]

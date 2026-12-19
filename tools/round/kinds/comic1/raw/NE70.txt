@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=''[[w:Little Nemo|Little Nemo]]'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1906-07-29
+|Author=[[Winsor McCay]]
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1906]]
+[[Category:Prints of dragons]]
+[[Category:Fictional princesses]]

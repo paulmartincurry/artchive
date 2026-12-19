@@ -1,0 +1,32 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Normal lunar crater / J. Nasmyth.
+''Abstract/medium:'' 1 print : woodburytype ; image 15 x 10.5 cm in book 29 cm high.}}
+|date=1874
+|author=Nasmyth, James, 1808-1890, photographer
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2001700463
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3g00000/3g09000/3g09600/3g09603v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2001700463/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3g09603}}
+|other_versions=<gallery>
+Normal lunar crater - J. Nasmyth. LCCN2001700463.tif|<div style="text-align:center">tif<br>4,521 × 3,650</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Miscellaneous Items in High Demand, PPOC, Library of Congress}}
+{{Information field|name=Notes|value=
+*Illus. in: The moon : considered as a planet, a world, and a satellite / By James Nasmyth, C.E. and James Carpenter, F.R.A.S [...]. 2nd. ed. London : J. Murray, 1874, plate XXI, facing p. 156.
+*Title from item.
+*Initials on the print: J.N.
+*Printed below image:  "(Woodbury)."}}
+{{Information field|name=Part of|value=prints and photographs division}}
+{{Information field|name=Subject|value=moon · craters · book illustrations · woodburytypes}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Craters on the Moon]]
+[[Category:Woodburytype]]

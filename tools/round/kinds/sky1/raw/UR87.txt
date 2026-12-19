@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Orion (constellation)|Orion]]",  plate 29 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source= [http://home.comcast.net/~jedolby/Page53.html John Dolby] ([http://home.comcast.net/~jedolby/Pictures/Plate29_Orion_2013Dec27_7021.jpg Direct link]
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Orion (best currently available version - 2014).jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Orion (best currently available version - 2014).png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Orion (best currently available version - 2014) - original.jpg]] - Original (JPEG)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Orion in art]]
+[[Category:Eridanus in art]]
+[[Category:Urania's Mirror]]

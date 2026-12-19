@@ -1,0 +1,27 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1918-12-17_original.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1918-12-17}}
+|date=1918-12-17
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions={{extracted|1=Krazy Kat 1.png}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|deathyear=1944}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:Birthday cakes in art]]
+[[Category:1918 political cartoons of the United States]]
+[[Category:Original art of comic strips]]
+
+From https://en.wikipedia.org/wiki/George_Herriman (fetched 19 Dec 2026):
+ove. As the strip progressed, a love triangle developed between Krazy, Ignatz, and Offisa Pupp. Pupp made it his mission to prevent Ignatz from throwing bricks at Krazy, or to jail him for having done so, but his efforts were perpetually impeded because Krazy wished to be struck by Ignatz's bricks. Herriman lived most of his life in Los Angeles, but made frequent trips to the Navajo deserts in the Southwestern United States. He was drawn to the landscapes of Monument Valley and the Enchanted Mesa, and made Coconino County the location of his Krazy Kat strips. His artwork made much use of Navajo and Mexican themes and motifs against shifting desert backgrounds. He was a prolific cartoonist who produced a large number of
+
+Evidence strings:
+date=1918-12-17
+original
+Herriman lived most of his life in Los Angeles, but made frequent trips to the Navajo deserts in the Southwestern United States.

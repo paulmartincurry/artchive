@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Trouvelot_-_Group_of_sun_spots_-_1875.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=Group of sun spots and veiled spots. Observed on June 17th 1875 at 7 h. 30 m. A.M. (Plate I from ''The Trouvelot Astronomical Drawings'' 1881) 
+|Source=http://digitalgallery.nypl.org/nypldigital/id?TROUVELOT_001
+|Date=1881
+|Author={{Creator:Étienne Léopold Trouvelot}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1895}}
+
+[[Category:The Trouvelot Astronomical Drawings]]
+[[Category:Sunspots]]
+[[Category:Affinities (2022 book)]]
+
+From https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot (fetched 19 Dec 2026):
+val Observatory to use the 26-inch refractor for a year. During the course of his life he produced about 7,000 quality astronomical illustrations. He first produced pastel illustrations and then fifteen of his most superb works were published as chromolithographs by Charles Scribner's Sons in 1881. He was particularly interested in the Sun, and discovered "veiled spots" in 1875. He was elected a fellow of the American Academy of Arts and Sciences in 1877. Besides his illustrations, he published about 50 scientific papers. By 1882, Trouvelot had returned to France and joined the Meudon Observatory where he worked with photography and became engaged in a bitter rivalry with 
+
+From https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot (fetched 19 Dec 2026):
+ations, he invited Trouvelot to join the staff there in 1872. In 1875, he was invited to use the U. S. Naval Observatory to use the 26-inch refractor for a year. During the course of his life he produced about 7,000 quality astronomical illustrations. He first produced pastel illustrations and then fifteen of his most superb works were published as chromolithographs by Charles Scribner's Sons in 1881. He was particularly interested in the Sun, and discovered "veiled spots" in 1875. He was elected a fellow of the American Academy of Arts and Sciences in 1877. Besides his illustrations, he published about 50 scientific papers. By 1882, Trouvelot had returned to France and joined the Meudon Observ
+
+Evidence strings:
+Group of sun spots
+He was particularly interested in the Sun, and discovered "veiled spots" in 1875.
+fifteen of his most superb works were published as chromolithographs by Charles Scribner's Sons in 1881

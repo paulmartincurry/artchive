@@ -1,0 +1,15 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1908-02-02.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1908-02-02
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1908]]
+
+Evidence strings:
+Date=1908-02-02

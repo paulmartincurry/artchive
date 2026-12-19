@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Leo_Major_and_Leo_Minor.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Leo (constellation)|Leo Major]] and [[:en:Leo Minor|Leo Minor]]",  plate 20 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=ds.00241}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor - original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Leo (constellation) in art]]
+[[Category:Leo Minor]]
+[[Category:Urania's Mirror]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+, Sextans [here Sextans Uraniæ], Hydra, Lupus, Centaurus, Antlia [here Antlia Pneumatica], and Pyxis [here Pyxis Nautica]), the now-subdivided Argo Navis, and the former constellations Noctua and Felis.]] Urania's Mirror; or, a view<!-- ** sic, see File:Advertisement for Urania's Mirror.png. ** --> of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.<!--Sometimes given as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designe
+
+Evidence strings:
+plate 20
+of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.

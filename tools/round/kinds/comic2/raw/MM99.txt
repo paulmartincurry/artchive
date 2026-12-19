@@ -1,0 +1,10 @@
+{{Information
+|Description= Tinted illustration from [[:en:Wilhelm Busch|Wilhelm Busch's]] [[:en:Max und Moritz|''Max und Moritz'']]
+|Source=[http://www.gutenberg.org/files/17161/17161-pdf.pdf?session_id=c7e368a6ca3ec82ece60c9aed83b5738660eb711 Digitised book], Gutenberg Project
+|Date= 1865
+|Author= {{Creator:Wilhelm Busch}}
+|Permission={{PD-Art|PD-old-auto-expired|deathyear=1908}}
+|other_versions=
+}}
+
+[[Category:Max und Moritz| ]]

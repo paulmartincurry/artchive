@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{en|Drawing of [[:en:Purkinje cell|Purkinje cells]] (A) and [[:en:Granule cell|granule cells]] (B) from pigeon [[:en:Cerebellum|cerebellum]] by [[:en:Santiago Ramón y Cajal|Santiago Ramón y Cajal]], 1899; ''Instituto Cajal'', Madrid, Spain.}}
+{{de|Darstellung zweier [[:de:Purkinjezelle|Purkinje-]] (A) und [[:de:Körnerzelle|Körnerzellen]] (B) aus dem [[:de:Kleinhirn|Kleinhirn]] der Taube, gezeichnet von [[:de:Santiago Ramón y Cajal|Santiago Ramón y Cajal]], 1899; ''Instituto Cajal'', Madrid.}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|deathyear=1934}}
+
+[[Category:Scientific works by Santiago Ramón y Cajal]]
+[[Category:Purkinje cells]]
+[[Category:Neuroanatomy of humans]]
+[[Category:Media missing infobox template]]
+[[Category:History of science in Spain]]

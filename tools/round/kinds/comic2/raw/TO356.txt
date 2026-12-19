@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Bande dessinée de [[Rodolphe Töpffer]], datant de 1831, sur laquelle on peut voir un télégraphe [[Claude Chappe|Chappe]].}}
+|date=2013-08-07 18:59:03
+|source="Monsieur Pencil" (1831)
+|author={{Creator:Rodolphe Töpffer}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1846}}
+
+
+
+[[Category:Signal towers]]
+[[Category:Rodolphe Töpffer]]

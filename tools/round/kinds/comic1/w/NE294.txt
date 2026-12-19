@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1910-10-30.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]]
+
+|Source=archive.org
+|Date=1910-10-30
+|Author=[[Winsor McCay]]
+|Permission={{PD-1923}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1910]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+lace in his home town, though Flip—and a curious-looking boy named the Professor—accompany him. These adventures range from the down-to-earth to Rarebit-fiend type fantasy; one very commonplace dream had the Professor pelting people with snowballs. The famous "walking bed" story was in this period. Slumberland continued to make sporadic appearances until it returned for good on December 26, 1909. Story-arcs included Befuddle Hall, a voyage to Mars (with a well-realized Martian civilization), and a trip around the world (including a tour of New York City). ==Style== McCay experimented with the form of the comics page, its timing and pacing, the size and shape of its panels, perspective, and 
+
+Evidence strings:
+Date=1910-10-30
+Slumberland continued to make sporadic appearances until it returned for good on December 26, 1909.

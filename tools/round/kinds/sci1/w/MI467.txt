@@ -1,0 +1,43 @@
+Record (https://commons.wikimedia.org/wiki/File:Adolphe_Millot_mollusques.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Adolphe Millot illustraions for [https://archive.org/stream/nouveaularoussei04laro#page/n7/mode/2up ''Nouveau Larousse illustré'']}}
+|date=2014-09-29 20:40:30
+|source=[https://archive.org/stream/nouveaularoussei06laro ''Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+{{Image extracted|
+1=Adolphe Millot mollusques (cropped-01).jpg|
+2=Adolphe Millot mollusques (cropped-02).jpg|
+3=Adolphe_Millot_mollusques_(cropped-03)_01.jpg|
+4=Adolphe_Millot_mollusques_(cropped-03)_02.jpg|
+5=Adolphe_Millot_mollusques_(cropped-03)_03.jpg|
+6=Adolphe_Millot_mollusques_(cropped-03)_04.jpg|
+7=Adolphe_Millot_mollusques_(cropped-03)_05.jpg|
+8=Adolphe_Millot_mollusques_(cropped-03)_06.jpg|
+9=Adolphe_Millot_mollusques_(cropped-03)_07.jpg|
+10=Adolphe_Millot_mollusques_(cropped-03)_08.jpg|
+11=Adolphe_Millot_mollusques_(cropped-03)_09.jpg|
+12=Adolphe_Millot_mollusques_(cropped-03)_10.jpg|
+13=Adolphe_Millot_mollusques_(cropped-03)_11.jpg|
+14=Adolphe_Millot_mollusques_(cropped-03)_12.jpg|
+15=Adolphe_Millot_mollusques_(cropped-03)_13.jpg|
+16=Adolphe_Millot_mollusques_(cropped-03)_14.jpg|
+17=Adolphe_Millot_mollusques_(cropped-03)_15.jpg
+}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Illustrations of shells]]
+
+From https://en.wikipedia.org/wiki/Adolphe_Philippe_Millot (fetched 19 Dec 2026):
+ource|date=December 2026}} {{Use dmy dates|date=January 2021}} Adolphe Philippe Millot ({{IPAc-en|lang|m|iː|ˈ|j|oʊ}} {{Respell|mee-YOH}}, {{IPA|fr|adɔlf filip mijo|lang}}; 1 May 1857, Paris – 18 December 1921, also Paris) was a French painter, lithographer and entomologist. Adolphe Philippe Millot, who illustrated many of the natural history sections of Petit Larousse, was the senior illustrator at Muséum national d'histoire naturelle. He was a member of the Salon des Artistes Francaise (honourable mention, 1891) and the Société entomologique de France. == Gallery == <gallery mode=packed heights=160px> File:Adolphe Philippe Millot Portrait.jpg|Portrait of a girl File:Adolphe_Millot_oeufs-fixed.jpg|Oeufs, Nouveau Larousse Illustr
+
+Evidence strings:
+who illustrated many of the natural history sections of Petit Larousse, was the senior illustrator at Muséum national d'histoire naturelle

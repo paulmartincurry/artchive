@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=[[Snow]] flakes by [[Wilson Bentley]]. Bentley was a bachelor farmer whose hobby was photographing snow flakes. ; Image ID: wea02087, Historic NWS Collection ; Location: Jericho, Vermont ; Photo Date: 1902 Winter}}
+{{de|1=[[Schnee]]flocken von [[Wilson Bentley]]. Bentley war ein junger Landwirt, dessen Hobby das Fotografieren von Schneeflocken war.; Bild-ID: wea02087, Historische NWS-Sammlung; Ort: Jericho, Vermont; Fotodatum: Winter 1902}}
+|Source=[http://www.photolib.noaa.gov/htmls/wea02087.htm Plate XIX] of "Studies among the Snow Crystals ... " by Wilson Bentley, "The Snowflake Man." From Annual Summary of the "Monthly Weather Review" for 1902.
+|Author=Wilson Bentley
+|Date=1902
+|Permission={{PD-old-auto-1923|deathyear=1931}}
+|other_versions=
+}}
+{{Assessments|enwiki=1|trwiki=1}}
+
+[[Category:Wilson Bentley Snow Crystals]]

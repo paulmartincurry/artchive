@@ -1,0 +1,27 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=
+{{en|[[:en:Auriga (constellation)|Auriga]], plate 7 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.}}
+{{fr|Représentation artistique de la [[:fr:Cocher (constellation)|constellation du Cocher]]. L'[[:fr:Liste d'étoiles par magnitude apparente|étoile brillante]] [[:fr:Capella (étoile)|Capella]] matérialise la chevrette (d'où son nom) et [[:fr:Beta Aurigae|Menkalinan]] l'épaule droite. Le pied droit est [[:fr:Beta Tauri|Elnath]] qui, dans la [[:fr:Constellation#Les constellations aujourd'hui|délimitation moderne]], appartient à la [[:fr:Taureau (constellation)|constellation du Taureau]].}}
+|Source={{LOC-image|id=cph.3g10076}}
+
+|Date=1825
+|Author={{Creator:Sidney Hall}} Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Auriga.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Auriga.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Auriga - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=We shall resume our occupations|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Auriga in art]]
+[[Category:Adam Cuerden's restorations]]
+[[Category:Urania's Mirror]]
+[[Category:Featured pictures in the public domain]]

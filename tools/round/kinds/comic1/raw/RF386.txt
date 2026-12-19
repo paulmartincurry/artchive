@@ -1,0 +1,25 @@
+{{Compressed version
+|file       = Dream of the Rarebit Fiend 1905-01-28.png
+|filetype   = PNG
+|thumb      =
+|thumblimit = 25}}
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-01-28 by [[w:Winsor McCay|Winsor McCay]]}}
+|date=1905-01-28
+|source=''The Complete Dream of the Rarebit Fiend (1904-1913)''  (2007 {{ISBN|978-3000207518}}) edited by Ulrich Merkl (on included CD)
+|author=Winsor McCay
+|permission=
+|other_versions={{Extracted from|1=Dream of the Rarebit Fiend 1905-01-28.jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Nightmares in art]]
+[[Category:People in bed in art]]
+[[Category:1905-01-28]]
+[[Category:Dutch angle]]

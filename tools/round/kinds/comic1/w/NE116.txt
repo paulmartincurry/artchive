@@ -1,0 +1,20 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1907-04-14.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1907-04-14
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1907]]
+[[Category:Cannons in art]]
+
+From https://en.wikipedia.org/wiki/Winsor_McCay (fetched 19 Dec 2026):
+ posters and performing for dime museums, and in 1898 began illustrating newspapers and magazines. In 1903 he joined the New York Herald, where he created popular comic strips such as Little Sammy Sneeze and Dream of the Rarebit Fiend. In 1905, his signature strip Little Nemo in Slumberland debuted—a fantasy strip in an Art Nouveau style about a young boy and his adventurous dreams. The strip demonstrated McCay's strong graphic sense and mastery of color and linear perspective. McCay experimented with the formal elements of the comic strip page, arranging and sizing panels to increase impact and enhance the narrative. McCay also produced numerous detailed editorial cartoons a
+
+Evidence strings:
+Date=1907-04-14
+a fantasy strip in an Art Nouveau style about a young boy and his adventurous dreams

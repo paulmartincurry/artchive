@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description    = {{en|1=Detail of ''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-02-25 by [[w:Winsor McCay|Winsor McCay]]}}
+|date           = 2012-10-06 06:21:46
+|source         = [[:File:Dream of the Rarebit Fiend 1905-02-25.jpg]]
+|author         = Winsor McCay
+|permission     = Public domain
+|other_versions =
+|other_fields   =
+}}
+Cropped and touched up from:
+
+[[File:Dream of the Rarebit Fiend 1905-02-25.jpg|400px]]
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Funerals in art]]
+[[Category:Views from below]]

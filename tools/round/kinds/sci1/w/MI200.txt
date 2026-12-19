@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Adolphe_Millot_insectes_A.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Adolphe Millot' Illustrations of insects for ''Nouveau Larousse illustré''}}
+|date=2014-09-29 02:21:55
+|source=[https://archive.org/stream/nouveaularoussei05laro#page/n7/mode/2up ''Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Insects in art]]
+[[Category:Educational wall pictures]]
+[[Category:Educational posters]]
+[[Category:Comparisons of objects]]
+[[Category:Montages of insects]]
+
+From https://en.wikipedia.org/wiki/Adolphe_Philippe_Millot (fetched 19 Dec 2026):
+s) was a French painter, lithographer and entomologist. Adolphe Philippe Millot, who illustrated many of the natural history sections of Petit Larousse, was the senior illustrator at Muséum national d'histoire naturelle. He was a member of the Salon des Artistes Francaise (honourable mention, 1891) and the Société entomologique de France. == Gallery == <gallery mode=packed heights=160px> File:Adolphe Philippe Millot Portrait.jpg|Portrait of a girl File:Adolphe_Millot_oeufs-fixed.jpg|Oeufs, Nouveau Larousse Illustré 1897-1904 File:Papillons (Larousse pour tous,1907-1910).jpg|Papillons Larousse pour tous 1907–1910 File:Types de plume
+
+Evidence strings:
+and the Société entomologique de France

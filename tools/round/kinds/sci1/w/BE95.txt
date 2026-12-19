@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Bentley_Snowflake_890.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Image 890 of "Studies among the Snow Crystals ... " by Wilson Bentley, "The Snowflake Man." From Annual Summary of the "Monthly Weather Review" for 1902. Bentley was a bachelor farmer whose hobby was photographing snow flakes.}}
+|date=1902-12-31
+|source=http://www.photolib.noaa.gov/brs/nwind45.htm
+|author={{Creator:Wilson Bentley}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Wilson Bentley Snow Crystals]]
+
+From https://en.wikipedia.org/wiki/Wilson_Bentley (fetched 19 Dec 2026):
+as born on February 9, 1865, in Jericho, Vermont. He first became interested in snow crystals as a teenager on his family farm. “Always, right from the beginning it was the snowflakes that fascinated me most,” he said. “The farm folks up in this country dread the winter, but I was supremely happy.” He tried to draw what he saw through an old microscope given to him by his mother when he was fifteen. The snowflakes were too complex to record before they melted, so he attached a bellows camera to a compound microscope and, after much experimentation, photographed his first snowflake on January 15, 1885. He captured more than 5,000 images of crystals. Each crystal was caught on a blackboard and t
+
+Evidence strings:
+Image 890 of
+Monthly Weather Review
+He tried to draw what he saw through an old microscope given to him by his mother when he was fifteen.

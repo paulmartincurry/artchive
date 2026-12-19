@@ -1,0 +1,58 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=three drawings by Santiago Ramon y Cajal, taken from the book "Comparative study of the sensory areas of the human cortex", pages 314, 361, and 363.  Left:  Nissl-stained visual cortex of a human adult.  Middle: Nissl-stained motor cortex of a human adult.  Right: Golgi-stained cortex of a 1 1/2 month old infant.
+
+==Related images==
+<gallery>
+Image:Visual cortex - low mag.jpg|[[w:micrograph|Micrograph]] of the visual cortex.
+Image:Nissl-stained_visual_cortex_of_a_human_adult.png|Annotated visual cortex
+
+</gallery>
+
+}}
+|Source="Comparative study of the sensory areas of the human cortex" by Santiago Ramon y Cajal, published 1899, {{ISBN|9781458821898}}
+|Author=User:Looie496 created file, Santiago Ramon y Cajal created artwork
+|Date=2009-11-20 for image, 1899 for original artwork
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-US}}
+{{ImageNote|id=1|x=22|y=13|w=171|h=40|dimx=672|dimy=777|style=2}}
+Molecular layer.
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=22|y=54|w=171|h=193|dimx=672|dimy=777|style=2}}
+Outer granular layer.
+{{ImageNoteEnd|id=2}}
+{{ImageNote|id=3|x=22|y=248|w=171|h=67|dimx=672|dimy=777|style=2}}
+Outer pyramidal layer.
+{{ImageNoteEnd|id=3}}
+{{ImageNote|id=4|x=22|y=315|w=171|h=100|dimx=672|dimy=777|style=2}}
+Inner granular layer.
+{{ImageNoteEnd|id=4}}
+{{ImageNote|id=5|x=22|y=415|w=171|h=84|dimx=672|dimy=777|style=2}}
+Inner pyramidal layer.
+{{ImageNoteEnd|id=5}}
+{{ImageNote|id=6|x=22|y=501|w=170|h=96|dimx=672|dimy=777|style=2}}
+Polymorphic layer.
+{{ImageNoteEnd|id=6}}
+{{ImageNote|id=7|x=22|y=599|w=170|h=157|dimx=672|dimy=777|style=2}}
+White matter.
+{{ImageNoteEnd|id=7}}
+{{ImageNote|id=8|x=206|y=10|w=193|h=45|dimx=672|dimy=777|style=2}}
+Molecular layer.
+{{ImageNoteEnd|id=8}}
+{{ImageNote|id=9|x=205|y=54|w=195|h=83|dimx=672|dimy=777|style=2}}
+Outer granular layer.
+{{ImageNoteEnd|id=9}}
+{{ImageNote|id=10|x=206|y=136|w=193|h=143|dimx=672|dimy=777|style=2}}
+Outer pyramidal layer.
+{{ImageNoteEnd|id=10}}
+{{ImageNote|id=11|x=206|y=278|w=195|h=80|dimx=672|dimy=777|style=2}}
+Inner granular layer.
+{{ImageNoteEnd|id=11}}
+
+[[Category:Cortex layers]]
+[[Category:Scientific works by Santiago Ramón y Cajal]]
+[[Category:Human visual cortex]]

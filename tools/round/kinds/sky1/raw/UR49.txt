@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Cancer (constellation)|Cancer]]",  plate 19 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=ds.00242}}
+
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (1765-1840)
+'''Restored by:''' {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Cancer.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Cancer.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Cancer - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=A great big moon is always flaring|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Cancer (constellation) in art]]
+[[Category:Urania's Mirror]]
+[[Category:Featured pictures in the public domain]]

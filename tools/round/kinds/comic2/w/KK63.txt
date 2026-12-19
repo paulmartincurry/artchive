@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1916-05-14.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Krazy Kat - Sunday comic strip by George Herriman from 1916-05-14.  Mention of unlucky 13, Krazy Kat meets Krazy Katfish...}}
+|date=1916-05-14
+|source=[http://ignatz.palmdrive.net/archives/kk/ http://ignatz.palmdrive.net/archives/kk/]
+|author = {{Creator:George Herriman}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:1916 in comics]]
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1916 cartoons of the United States]]
+
+From https://en.wikipedia.org/wiki/Krazy_Kat (fetched 19 Dec 2026):
+s. The descriptive passages mix whimsical, often alliterative language with phonetically-spelled dialogue and a strong poetic sensibility ("Agathla, centuries aslumber, shivers in its sleep with splenetic splendor, and spreads abroad a seismic spasm with the supreme suavity of a vagabond volcano"). Herriman was also fond of experimenting with unconventional page layouts in his Sunday strips, including panels of various shapes and sizes, arranged in whatever fashion he thought would best tell the story. Though the basic concept of the strip is simple, Herriman always found ways to tweak the formula. Ignatz's plans to surreptitiously lob a brick at Krazy's head sometimes succeed; other 
+
+Evidence strings:
+date=1916-05-14
+Herriman was also fond of experimenting with unconventional page layouts in his Sunday strips

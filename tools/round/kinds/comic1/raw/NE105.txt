@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=''[[w:Little Nemo|Little Nemo]]'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1907-01-27
+|Author=[[Winsor McCay]]
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1907]]
+[[Category:Stairs in art]]
+[[Category:Jack Frost]]

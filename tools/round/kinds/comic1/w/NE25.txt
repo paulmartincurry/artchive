@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1905-12-17_panel_nine.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Panel nine of the 1905-12-17 episode of the comics strip ''{{w|Little Nemo|Little Nemo in Slumberland}}'' by American cartoonist [[Winsor McCay]]}}
+|date=1905-12-17
+|source=[[:File:Little Nemo 1905-12-17.jpg]]
+|author=[[Winsor McCay]]
+|permission=
+|other_versions=[[File:Little Nemo 1905-12-17.jpg|200px]]
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1905]]
+[[Category:Christmas elves]]
+[[Category:Snowshoes in art]]
+[[Category:Christmas in art]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+emo 1905-11-19.jpg|this strip (November 11, 1905)}}}}{{sfn|Canemaker|2005|p=113}} thumb|alt=|Nemo and the Little Imp explore the city as giants, September 9, 1907. The strip began October 15, 1905, with King Morpheus, ruler of Slumberland, making his first attempt to bring Little Nemo to his realm. However, Nemo did not get into Slumberland until March 4, 1906. Due to Flip's interfering, Nemo did not get to see the Princess until July 8. His dream quest is always interrupted, either by his falling out of bed, Nemo suddenly waking up, or by his parents forcing him to wake up. On July 12, 1908, McCay made a major change of direction: Flip visits Nemo and te
+
+Evidence strings:
+date=1905-12-17
+However, Nemo did not get into Slumberland until March 4, 1906.

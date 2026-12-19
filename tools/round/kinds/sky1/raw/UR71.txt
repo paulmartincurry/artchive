@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Hercules (constellation)|Hercules]] and [[:en:Corona Borealis|Corona Borealis]]",  plate 11 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10060}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Hercules and Corona Borealis - Original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Hercules (constellation) in art]]
+[[Category:Corona Borealis in art]]
+[[Category:Urania's Mirror]]
+[[Category:Adam Cuerden's restorations]]

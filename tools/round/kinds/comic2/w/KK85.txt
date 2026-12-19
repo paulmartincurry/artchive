@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1922-06-25_hand-colored.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Hand-colored original of ''[[w:Krazy Kat|Krazy Kat]] comic strip from 1922-06-25 by [[George Herriman]]}}
+|date=1922-06-25
+|source=[http://geokat.tripod.com/webonmediacontents/kat-6-25-22.jpg]
+|author=[[w:George Herriman|George Herriman]]
+|permission=
+|other_versions={{Image extracted|1=Ignatz Mouse in a 1922 Krazy Kat hand-colored panel "AH-H LITTLE FLOWER MAYBE YOU CAN HELP ME" dated 1 July 1922 (cropped).jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1922-07-01]]
+
+From https://en.wikipedia.org/wiki/Krazy_Kat (fetched 19 Dec 2026):
+rview == thumb|400px|right|alt=Cartoon page of Krazy Kat as Krazy tries to understand why Door Mouse is carrying a door from January 21, 1922.|This January 21, 1922 page demonstrates the strip's characteristic ever-changing backgrounds as Krazy tries to understand why Door Mouse is carrying a door. Krazy Kat takes place in a heavily stylized version of Coconino County, Arizona, with Herriman filling the page with caricatured flora and fauna, and rock formation landscapes typical of the Painted Desert. These backgrounds tend to change dramatically between panels, even while the characters remain stationary. While the local geography is fluid, certain sites were stable—and
+
+Evidence strings:
+date=1922-06-25
+Hand-colored original
+Krazy Kat takes place in a heavily stylized version of Coconino County, Arizona

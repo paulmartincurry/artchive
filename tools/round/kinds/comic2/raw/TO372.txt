@@ -1,0 +1,18 @@
+{{Book
+ | Author           = Rodolphe Töpffer
+ | Title            = Autour de la table : histoire de M. Cryptogame : 201 dessins
+ | Edition          = 5e éd.
+ | Publisher        = Paulin et Lechevalier
+ | Publication date = 1849
+ | City             = Paris
+ | Language         = fr
+ | Description      = {{pl|1=''Adres wydawniczy'': Paris : Paulin et Lechevalier, [1849]<br>''Opis fizyczny'': [2] s, 1, [66] s. tabl., [1] s. : il. ; 18 cm}}
+ | Source           = {{Polona|url=https://polona.pl/item/autour-de-la-table-histoire-de-m-cryptogame-201-dessins,ODA5NjY3OQ/19/}}
+ | Permission       = {{PD-old-auto-expired|deathyear=1846}}
+ | Pageoverview     = 14
+ | Institution      = {{Institution:National Library, Warsaw}}
+ | Accession number = A.3046/G.XIX/I-67
+}}
+{{Template:National Library in Warsaw partnership}}
+
+[[Category:Autour de la table - histoire de M. Cryptogame (1849)]]
