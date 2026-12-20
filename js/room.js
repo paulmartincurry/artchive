@@ -99,7 +99,7 @@
     msgEl = root.querySelector('.pv-rm-msg'); document.body.appendChild(msgEl); backEl = root.querySelector('.pv-rm-bk'); qEl = root.querySelector('.pv-rm-q');
     putBtns = [...root.querySelectorAll('.pv-rm-put')]; countEls = [...root.querySelectorAll('.pv-rm-tg b')];
     root.addEventListener('click', onClick);
-    let qt = 0; qEl.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { R.q = qEl.value.trim(); drawTray(); }, 200); });
+    let qt = 0; qEl.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { R.q = qEl.value.trim(); drawTray(); const q = R.q; try { const S = window.pvSem; if (q.length >= 3 && S && S.embedQuery) Promise.resolve(S.embedQuery(q, true)).then(() => { if (R.q === q && R.open) drawTray(); }).catch(() => {}); } catch (e) {} }, 200); });
     qEl.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); if (qEl.value) { qEl.value = ''; R.q = ''; drawTray(); } else qEl.blur(); } });
   }
 
@@ -267,6 +267,7 @@
   }
   function search(q) {
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean); if (!terms.length) return [];
+    try { if (typeof runFiveStageArchiveSearch === 'function') { const pool = []; for (const w of byId().values()) if (isArt(w) && !w.isDetail) pool.push(w); return runFiveStageArchiveSearch(pool, q).items.slice(0, 36); } } catch (e) {}   // the wall's own search (20 Dec 2026)
     const out = [];
     for (const w of byId().values()) {
       if (!isArt(w) || w.isDetail) continue;

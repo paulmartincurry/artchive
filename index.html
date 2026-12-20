@@ -3060,6 +3060,12 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 .pv-cut-q{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid rgba(236,234,228,.3);color:inherit;font:400 13px Inter,sans-serif;padding:7px 0;outline:none;margin-top:4px}
 .pv-cut-q:focus{border-bottom-color:rgba(236,234,228,.7)}
 .pv-cut-res,.pv-cut-kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:4px;margin-top:8px}
+.pv-cut-res{grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:5px;max-height:280px;overflow-y:auto}
+.pv-cut-res button img{width:100%;height:100%;object-fit:cover;display:block}
+.pv-cut-res button{overflow:hidden}
+.pv-cut-qm{margin-top:8px;background:none;border:0;color:var(--text-muted);font:500 0.66rem/1 Inter,sans-serif;letter-spacing:var(--ui-track);text-transform:uppercase;padding:6px 0;cursor:pointer}
+.pv-cut-qm:hover{color:var(--text,#eceae4)}
+.pv-cut.pv-cut-away{display:none}
 .pv-cut-res:empty,.pv-cut-kit:empty{display:none}
 .pv-cut-res button,.pv-cut-kit button{position:relative;aspect-ratio:1;padding:0;border:1px solid transparent;background:#1a1a1a center/cover no-repeat;cursor:pointer}
 .pv-cut-res button:hover,.pv-cut-kit button:hover{border-color:rgba(236,234,228,.5)}
@@ -7391,7 +7397,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const low = normalizeSearchStr(`${w.craftSpec || ''} ${w.note || ''} ${w.hook || ''} ${w.excerpt || ''} ${w.fullText || ''} ${w.olderText || ''} ${w.translator || ''} ${w.olderTranslator || ''} ${w.searchTags || ''} ${w.museum || ''} ${w.themes || ''}`);
       const vocab = Array.from(new Set(`${high} ${mid}`.split(' ').filter(t => t.length >= 4)));
       const yNum = typeof w.yearNum === 'number' ? w.yearNum : parseYearNumJs(null, w.dateLabel);
-      w._searchIdx = { high, mid, low, highWords: high.split(' '), midWords: mid.split(' '), vocab, yNum };
+      w._searchIdx = { high, mid, low: ' ' + low + ' ', highWords: high.split(' '), midWords: mid.split(' '), vocab, yNum };   // low is padded so a whole word can be told from letters inside one (20 Dec 2026)
       return w._searchIdx;
     }
 
@@ -7444,9 +7450,13 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 
       let best = 0;
       // High-weight fields (4.0x - 5.0x): Artist, Title, Mood Tag, Subject Tag
+      // 20 Dec 2026 (Paul: "hats" led with Hatshepsut): a word that only starts with the letters typed counts in full when it is
+      // that word with an ending (hat, hats), and below a whole word in the hidden description when it is a longer, other word;
+      // letters in the middle of a word count for little, and not at all for a three-letter search (hat in what, chat).
       if (idx.highWords.includes(term)) best = Math.max(best, 5.0);
-      else if (idx.highWords.some(hw => hw.startsWith(term))) best = Math.max(best, 4.2);
-      else if (term.length >= 3 && idx.high.includes(term)) best = Math.max(best, 3.6);
+      else if (idx.highWords.some(hw => hw.startsWith(term) && hw.length <= term.length + 2)) best = Math.max(best, 4.2);
+      else if (idx.highWords.some(hw => hw.startsWith(term))) best = Math.max(best, 2.2);
+      else if (term.length >= 4 && idx.high.includes(term)) best = Math.max(best, 1.2);
 
       // Mid-weight fields (2.5x - 3.0x): Region, Medium, Color Family, Graphic Form
       if (best < 3.2) {
@@ -7456,21 +7466,32 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       }
 
       // Low-weight fields (1.0x - 1.3x): Poem text, Craft Spec, Curatorial Note
-      if (best === 0 && idx.low.includes(term)) {
-        best = 1.15;
+      // The text, the note and the hidden description of what the picture shows: a whole word there is a real find
+      if (best < 2.6) {
+        if (idx.low.includes(' ' + term + ' ')) best = 2.6;
+        else if (best < 1.9 && term.length >= 3 && idx.low.includes(' ' + term)) best = 1.9;
+        else if (best === 0 && term.length >= 5 && idx.low.includes(term)) best = 1.0;
       }
 
       return best;
     }
 
+    function singularsOf(t) {
+      if (t.length < 4 || !/s$/.test(t) || /(ss|us|is)$/.test(t)) return [];
+      if (/ies$/.test(t)) return [t.slice(0, -3) + 'y'];
+      if (/ves$/.test(t)) return [t.slice(0, -3) + 'f', t.slice(0, -3) + 'fe', t.slice(0, -1)];
+      if (/(ches|shes|xes|zes|ses|oes)$/.test(t)) return [t.slice(0, -2), t.slice(0, -1)];
+      return [t.slice(0, -1)];
+    }
     function scoreTokenWithExpansionAndTypo(work, rawToken, fullNormQ = '') {
       const idx = getWorkSearchIndex(work);
       const mapped = CREATIVE_SYNONYM_MAP[rawToken];
       const isStrictFormat = mapped && (mapped[0] === 'lit_item_only' || (mapped[0] === 'art_item_only' && !fullNormQ.includes('art of')));
-      const candidates = isStrictFormat ? mapped : [rawToken, ...(mapped || [])];
+      const single = isStrictFormat ? [] : singularsOf(rawToken);   // hats also asks for hat, wolves for wolf (20 Dec 2026)
+      const candidates = isStrictFormat ? mapped : [rawToken, ...single, ...(mapped || [])];
       let maxScore = 0;
       for (let i = 0; i < candidates.length; i++) {
-        const synWeight = i === 0 ? 1.0 : 0.88;
+        const synWeight = i === 0 ? 1.0 : i <= single.length ? 0.97 : 0.88;
         const s = scoreSingleTerm(idx, work, candidates[i]) * synWeight;
         if (s > maxScore) maxScore = s;
       }
@@ -10737,7 +10758,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="f83fcaf05e">
+<script id="pvDoors" data-jsv="e895a096cb">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
