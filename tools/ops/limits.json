@@ -88,7 +88,7 @@
   },
   {
    "id": "vercel_bw",
-   "name": "Vercel Hobby: data transfer (estimate)",
+   "name": "Vercel Hobby: data transfer",
    "how": "weekly",
    "limit": 100,
    "unit": "GB/month",
@@ -97,11 +97,15 @@
    "checked": "2026-12-20",
    "src": "https://vercel.com/docs/plans/hobby",
    "perVisitMB": 0.19,
-   "note": "Over it, Hobby pauses the project for up to 30 days: the site goes dark. Hobby has no usage API, so this is GoatCounter pageviews x perVisitMB (the page and site-config.js, measured 20 Dec 2026). The real number is on Vercel's Usage page."
+   "note": "Over it, Hobby pauses the project for up to 30 days: the site goes dark. The limit is on the last 30 days, rolling, across every project on Paul's Vercel team (the homepage too). Hobby has no usage API (the connector's billing and observability calls need Pro), so the number is a reading taken from Vercel's Usage page through Paul's browser, kept in reading; between readings it is estimated as GoatCounter pageviews x perVisitMB, which misses bots and our own tools (20 Dec 2026: the estimate said under 1 GB, the page said 33).",
+   "reading": {
+    "at": "2026-12-20",
+    "used": 33
+   }
   },
   {
    "id": "vercel_req",
-   "name": "Vercel Hobby: requests (estimate)",
+   "name": "Vercel Hobby: requests",
    "how": "weekly",
    "limit": 1000000,
    "unit": "requests/month",
@@ -110,7 +114,11 @@
    "checked": "2026-12-20",
    "src": "https://vercel.com/docs/plans/hobby",
    "perVisit": 4,
-   "note": "Estimated as pageviews x perVisit (the page, site-config.js, a picture or two through /img/)."
+   "note": "First 1,000,000 CDN requests in the last 30 days. A reading from the Usage page, as above; the estimate between readings is pageviews x perVisit and undercounts.",
+   "reading": {
+    "at": "2026-12-20",
+    "used": 504000
+   }
   },
   {
    "id": "r2_size",
@@ -237,8 +245,8 @@
    "domain": "paulmartincurry.com",
    "limit": 30,
    "unit": "days notice",
-   "bill": "Squarespace (Paul's own)",
-   "note": "Old links (/artchive/) redirect through it, and the room pass-through history lives in its repo."
+   "bill": "Squarespace, auto-renew, $20 a year",
+   "note": "Old links (/artchive/) redirect through it. Auto-renew is on and Squarespace charges $20 on 1 Apr 2027 (read from Paul's Squarespace account, 20 Dec 2026); domain lock and WHOIS privacy are on."
   },
   {
    "id": "zoho",
@@ -252,7 +260,7 @@
   }
  ],
  "notWatched": [
-  "Real Vercel and GitHub Pages bandwidth (no API on free plans; estimated from GoatCounter instead)",
+  "Live Vercel bandwidth (Hobby has no usage API: a reading from the Usage page through Paul's browser, estimated between readings) and GitHub Pages bandwidth (estimated from GoatCounter)",
   "R2 operation counts (needs a Cloudflare analytics token)",
   "Zoho mailbox size (5 GB) and the old curator.theartchive@gmail.com",
   "Pinterest (we upload a CSV by hand; no account limits apply at our size)",

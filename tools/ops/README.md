@@ -46,4 +46,12 @@ The Guard separately fails a pull request that makes the published site bigger w
    him (they sit in `told.json`, by row id and state) are not repeated; add what you tell him to that file in the
    same pull request, and drop a row from it when it goes back to ok.
 
+**Vercel's real usage** has no API on the Hobby plan (the connector's billing and observability calls answer "Pro required"). The only source is
+https://vercel.com/paulmartincurry-1545s-projects/~/usage read through Paul's browser (Fast Data Transfer of 100 GB,
+CDN Requests of 1M, both over the last 30 days, rolling, for every project on the team). A thread with his browser
+writes what it reads into the `reading` of the two Vercel rows in `limits.json` (`at`, `used`); a reading up to 30
+days old beats the visitor estimate, which undercounts badly (20 Dec 2026: estimate under 1 GB, page 33 GB). The
+weekly task has no browser: when the reading is over 14 days old, or the estimate has doubled since it was taken,
+say so in the message and ask Paul for a fresh look.
+
 Never spend money, change a plan, or touch DNS from this task. Those are Paul's calls.
