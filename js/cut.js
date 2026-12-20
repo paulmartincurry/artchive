@@ -130,6 +130,7 @@
   function relayAll() { const [, W, H] = FMT[K.fmt]; const S = slots(K.pieces.length, K.layout, W, H); K.pieces.forEach((p, i) => Object.assign(p, S[i])); }
 
   let busy = 0;
+  const KNOB = 30;   // how far above the box the turn knob sits, in CSS px
   /* Deal adds pieces to the canvas without touching what is already there: only earlier dealt pieces that were not kept or locked are replaced */
   async function deal() {
     if (busy) return; busy = 1; root.querySelector('.pv-dx').classList.add('pv-busy');
@@ -179,7 +180,12 @@
       }
       if (opt && opt.sel === i) {
         x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); x.setLineDash([6 * (opt.dpr || 1), 5 * (opt.dpr || 1)]); x.lineWidth = 1.2 * (opt.dpr || 1); x.strokeStyle = dark ? 'rgba(236,234,228,.8)' : 'rgba(22,21,20,.7)';
-        x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8); x.restore();
+        x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8);
+        /* handles: a square on each corner sizes the piece, the knob above it turns it */
+        const d = opt.dpr || 1, hw = dw / 2 + 4, hh = dh / 2 + 4, q = 5 * d; x.setLineDash([]); x.fillStyle = dark ? '#161514' : '#fff'; x.strokeStyle = dark ? '#eceae4' : '#161514'; x.lineWidth = 1.4 * d;
+        [[-hw, -hh], [hw, -hh], [hw, hh], [-hw, hh]].forEach(([cx, cy]) => { x.fillRect(cx - q, cy - q, 2 * q, 2 * q); x.strokeRect(cx - q, cy - q, 2 * q, 2 * q); });
+        x.beginPath(); x.moveTo(0, -hh); x.lineTo(0, -hh - KNOB * d + q); x.stroke(); x.beginPath(); x.arc(0, -hh - KNOB * d, q * 1.2, 0, Math.PI * 2); x.fill(); x.stroke();
+        x.restore();
       }
     }
     if (opt && opt.mark && (!window.pvMark || window.pvMark())) { x.save(); x.fillStyle = fg; x.globalAlpha = .5; x.font = '500 ' + Math.round(short * .015) + 'px "Cormorant Garamond", Georgia, serif'; x.textBaseline = 'alphabetic'; tracked(x, 'THE OPEN ARTCHIVE', W - short * .03, H - short * .028, short * .0045, 'right'); x.restore(); }
@@ -215,20 +221,30 @@
     return -1;
   }
 
+  /* is the pointer on a handle of the selected piece? 'size' for a corner, 'turn' for the knob */
+  async function handleAt(px, py) {
+    const p = K.pieces[sel]; if (!p) return null; const sp = await spr(p); if (!sp) return null;
+    const W = cv.width, H = cv.height, short = Math.min(W, H), d = W / Math.max(1, cv.getBoundingClientRect().width);
+    const L = p.s * short, hw = (sp.ar >= 1 ? L : L * sp.ar) / 2 + 4, hh = (sp.ar >= 1 ? L / sp.ar : L) / 2 + 4;
+    const dx = px - p.x * W, dy = py - p.y * H, a = -(p.r || 0) * Math.PI / 180, rx = dx * Math.cos(a) - dy * Math.sin(a), ry = dx * Math.sin(a) + dy * Math.cos(a);
+    const reach = (TOUCH ? 22 : 12) * d;
+    if (Math.hypot(rx, ry + hh + KNOB * d) <= reach) return 'turn';
+    if (Math.abs(Math.abs(rx) - hw) <= reach && Math.abs(Math.abs(ry) - hh) <= reach) return 'size';
+    return null;
+  }
+
   /* side panel */
+  const EMPTY = 'Tap a work on the table below to add it.';
   function side() {
     if (!root || root.hidden) return;
+    if (!K.pieces.length && !busy && cmsg.hidden) msg(EMPTY); else if (K.pieces.length && cmsg.textContent === EMPTY) msg('');
     root.querySelector('.pv-cut-board').textContent = boardName();
     const counts = THEMES.map(() => 0); Object.values(CUTS || {}).forEach(c => (c.t || []).forEach(i => counts[i] = (counts[i] || 0) + 1));
     cbody.querySelector('.pv-cut-chips').innerHTML = THEMES.map((t, i) => `<button type="button" class="pv-cut-chip${K.themes[i] === 1 ? ' on' : K.themes[i] === -1 ? ' no' : ''}" data-t="${i}"${counts[i] ? '' : ' disabled'}>${esc(t)}<i>${counts[i] || 0}</i></button>`).join('');
     cbody.querySelector('.pv-cut-dn').innerHTML = COUNTS.map(n => `<button type="button" class="${K.count === n ? 'on' : ''}" data-o="count" data-v="${n}">${n}</button>`).join('');
-    const ids = boardIds(), onC = new Set(K.pieces.map(p => p.id)), kit = cbody.querySelector('.pv-cut-kit'), bn = cbody.querySelector('.pv-cut-bnote');
-    kit.innerHTML = ids.slice(0, 80).map(id => { const w = byId().get(id) || {}; const s = K.pieces.findIndex(p => p.id === id);
-      return `<button type="button" data-bk="${esc(id)}" class="${onC.has(id) ? 'on' : ''}${s >= 0 && s === sel ? ' sel' : ''}${CUTS && CUTS[id] ? ' cx' : ''}" style="background-image:url('${esc(w.smallImageUrl || w.thumbUrl || w.imageUrl || '')}')${w.shape && window.pvShapeClip ? ';clip-path:' + window.pvShapeClip(w.shape) : ''}" data-tip="${esc((w.title || '') + (onC.has(id) ? ' · on the canvas' : ' · tap to add'))}" aria-label="${esc(w.title || 'work')}"></button>`; }).join('');
-    bn.hidden = !!ids.length; bn.textContent = ids.length ? '' : 'Nothing on this board yet. Save works or cut details with the Details tool, or deal pieces from the drawer below.';
     const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
     cbody.querySelector('.pv-cut-opts').innerHTML =
-      `<div class="pv-dx-h">Arrange</div><div class="pv-dx-g">${g('layout', LAYOUTS)}</div>` +
+      (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1">Rearrange</button><div class="pv-dx-note">Lays the pieces out for you. Tap again for another way.</div>` : '') +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
       `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colors</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
@@ -236,7 +252,7 @@
     if (p) {
       const w = byId().get(p.id) || {};
       pc.hidden = false;
-      const A = [['big', 'Bigger'], ['small', 'Smaller'], ['turn', 'Turn'], ['flip', 'Flip'], ['front', 'Front'], ['back', 'Back'], ['lock', p.lock ? 'Unlock' : 'Lock']];
+      const A = [['flip', 'Flip'], ['front', 'Forward'], ['back', 'Back']];   // size and turn are the handles on the piece (19 Dec 2026)
       if (CUTS && CUTS[p.id] && !w.isDetail) A.push(['cutw', p.whole ? 'Cut out' : 'Whole picture']);
       if (!inBoard(p.id)) A.push(['keep', 'Keep on board']);
       if (p.dealt) A.push(['swap', 'Swap']);
@@ -246,26 +262,8 @@
     } else pc.hidden = true;
   }
 
-  /* search to add */
-  let qT = 0;
-  function search(q) {
-    const res = cbody.querySelector('.pv-cut-res'); q = String(q || '').toLowerCase().trim();
-    if (q.length < 2) { res.innerHTML = ''; return; }
-    const toks = q.split(/\s+/).filter(Boolean); const out = [];
-    for (const w of byId().values()) {
-      if (!isArt(w) || BAD.has(w.id)) continue;
-      const hay = ((w.title || '') + ' ' + (w.artist || '') + ' ' + (w.movements || '') + ' ' + (w.searchTags || '') + ' ' + (w.emotionShort || '')).toLowerCase();
-      if (toks.every(t => hay.includes(t))) out.push(w);
-    }
-    out.sort((a, b) => (!!CUTS[b.id] - !!CUTS[a.id]) || ((b.taste || 0) - (a.taste || 0)));
-    res.innerHTML = out.slice(0, 12).map(w => `<button type="button" data-add="${esc(w.id)}" class="${CUTS[w.id] ? 'cx' : ''}" style="background-image:url('${esc(w.smallImageUrl || w.thumbUrl || w.imageUrl)}')" data-tip="${esc(w.title + (CUTS[w.id] ? ' · cut out' : ' · whole picture') + ' · adds it to the board')}" aria-label="${esc(w.title)}"></button>`).join('') || '';
-    if (!out.length) res.innerHTML = '';
-    msgQ(out.length ? '' : 'Nothing found.');
-  }
-  const msgQ = (t) => { const n = cbody.querySelector('.pv-cut-qn'); n.textContent = t; n.hidden = !t; };
   async function add(id, whole, toBoard) {
-    const b = cbody.querySelector(`[data-add="${CSS.escape(id)}"], [data-bk="${CSS.escape(id)}"]`);
-    if (!(await sprite(id, whole))) { if (b && b.dataset.add) b.remove(); const t = 'That picture’s host won’t let the browser cut it.'; if (b && b.dataset.bk) msg(t); else msgQ(t); return; }
+    if (!(await sprite(id, whole))) { msg('That picture’s host won’t let the browser cut it.'); return; }
     if (toBoard && !inBoard(id)) keep(id);
     K.pieces.push({ id, x: rnd(.4, .6), y: rnd(.4, .6), s: .42, r: 0, f: 0, whole: whole ? 1 : 0 }); sel = K.pieces.length - 1; save(); draw(); side();
   }
@@ -315,21 +313,19 @@
     root = document.createElement('div'); root.className = 'pv-dip pv-studio pv-cut'; root.hidden = true;
     root.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas aria-label="Board canvas"></canvas><div class="pv-dx-msg" hidden></div></div>
       <div class="pv-dx-side"><div class="pv-st-title">Collage</div><div class="pv-st-tabs"><span class="pv-st-mode pv-cut-board"></span></div><div class="pv-st-body">
-        <div class="pv-dx-note">${TOUCH ? 'Tap a work below to put it on the canvas. Drag to move; pinch to size and turn.' : 'Tap a work below to put it on the canvas. Drag to move; scroll or pinch to size; [ and ] turn.'}</div>
+        <div class="pv-dx-note">${TOUCH ? 'Tap a work on the table to add it. Drag to move. Drag a corner to size it and the knob to turn it, or pinch.' : 'Tap a work on the table to add it. Drag to move. Drag a corner to size it, the knob on top to turn it.'}</div>
         <div class="pv-cut-piece" hidden></div>
-        <div class="pv-dx-h">On this board</div><div class="pv-cut-kit"></div><div class="pv-dx-note pv-cut-bnote" hidden></div>
-        <details class="pv-cut-more"><summary>Add pieces</summary>
-          <div class="pv-dx-note">Ready-cut pieces from the archive. Deal${TOUCH ? '' : ' (or space)'} adds a handful; deal again to swap them. Keep the ones you want on the board.</div>
+        <details class="pv-cut-more"><summary>Ready-cut pieces</summary>
+          <div class="pv-dx-note">Figures, animals and objects already cut from their backgrounds. Deal adds a handful; deal again to swap them.</div>
           <button type="button" class="pv-cut-spin" data-deal="1">Deal</button>
           <div class="pv-dx-g pv-cut-dn" style="grid-template-columns:repeat(4,1fr)"></div>
           <div class="pv-dx-h">Themes</div><div class="pv-dx-note">Tap to pick, tap again to cross out.</div><div class="pv-cut-chips"></div>
-          <div class="pv-dx-h">Search the archive</div><input class="pv-cut-q" type="search" placeholder="Search" aria-label="Search the archive to add a piece" autocomplete="off"><div class="pv-cut-res"></div><div class="pv-dx-note pv-cut-qn" hidden></div>
         </details>
         <div class="pv-cut-opts"></div>
-        <div class="pv-dx-h">Save the collage</div>
-        <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-r="png">Download PNG</button>
-          <button type="button" class="pv-dx-quiet" data-r="jpg">JPEG</button><button type="button" class="pv-dx-quiet" data-r="zip">Pieces .zip</button><button type="button" class="pv-dx-quiet" data-r="pdf">Cut sheet PDF</button><button type="button" class="pv-dx-quiet" data-r="copy">Copy credits</button></div>
-        <div class="pv-dx-note">Pieces come with transparent backgrounds and a credits file. Every picture is free to use.</div>
+                <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-r="png">Download</button></div>
+        <details class="pv-st-fold"><summary>More ways to save</summary><div class="pv-dx-acts"><button type="button" class="pv-dx-quiet" data-r="jpg">JPEG</button><button type="button" class="pv-dx-quiet" data-r="zip">Pieces .zip</button><button type="button" class="pv-dx-quiet" data-r="pdf">Cut sheet PDF</button><button type="button" class="pv-dx-quiet" data-r="copy">Copy credits</button></div>
+        <div class="pv-dx-note">Pieces come with transparent backgrounds and a credits file.</div></details>
+        <div class="pv-dx-note">Every picture is free to use.</div>
       </div></div></div></div><button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
     document.body.appendChild(root);
     cv = root.querySelector('canvas'); cbody = root.querySelector('.pv-st-body'); cmsg = root.querySelector('.pv-dx-msg');
@@ -339,16 +335,15 @@
     cbody.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.deal) return deal();
+      if (b.dataset.re) { const ks = Object.keys(LAYOUTS); K.layout = K.arranged ? ks[(ks.indexOf(K.layout) + 1) % ks.length] : (LAYOUTS[K.layout] ? K.layout : 'hero'); K.arranged = 1; relayAll(); save(); draw(); side(); return; }
       if (b.dataset.t != null) { const i = b.dataset.t, v = K.themes[i]; if (v === 1) K.themes[i] = -1; else if (v === -1) delete K.themes[i]; else K.themes[i] = 1; save(); side(); return deal(); }
-      if (b.dataset.bk) { const i = K.pieces.findIndex(p => p.id === b.dataset.bk); if (i >= 0) { sel = i; draw(); side(); return; } return add(b.dataset.bk, true, false); }
-      if (b.dataset.add) { const id = b.dataset.add; return add(id, !(CUTS && CUTS[id]), true); }
       if (b.dataset.r) return room(b.dataset.r, b);
       if (b.dataset.o) { const k = b.dataset.o, v = b.dataset.v; K[k] = k === 'count' ? +v : v; save();
         if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else if (k === 'count') deal(); else { draw(); side(); } return; }
       if (b.dataset.a) return act(b.dataset.a);
     });
     cbody.addEventListener('change', (e) => { const c = e.target.dataset && e.target.dataset.c; if (c) { K[c] = e.target.checked; save(); draw(); } });
-    const q = cbody.querySelector('.pv-cut-q'); q.addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(() => search(q.value), 220); });
+
 
     /* pointers: drag, wheel, pinch */
     const pts = new Map(); let drag = null;
@@ -356,7 +351,11 @@
     cv.addEventListener('pointerdown', async (e) => {
       cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, at(e));
       if (pts.size === 2 && drag && drag.i >= 0) { const [a, b2] = [...pts.values()]; drag.pinch = { d: Math.hypot(a[0] - b2[0], a[1] - b2[1]), a: Math.atan2(b2[1] - a[1], b2[0] - a[0]), s: K.pieces[drag.i].s, r: K.pieces[drag.i].r || 0 }; return; }
-      const [px, py] = at(e); const i = await hitAt(px, py); sel = i;
+      const [px, py] = at(e);
+      const h = await handleAt(px, py);
+      if (h) { const p = K.pieces[sel], cx = p.x * cv.width, cy = p.y * cv.height; cv.classList.add('pv-cut-drag');
+        drag = h === 'turn' ? { i: sel, turn: { a: Math.atan2(py - cy, px - cx), r: p.r || 0 } } : { i: sel, size: { d: Math.max(1, Math.hypot(px - cx, py - cy)), s: p.s } }; return; }
+      const i = await hitAt(px, py); sel = i;
       if (i >= 0) { const p = K.pieces[i]; drag = { i, ox: px / cv.width - p.x, oy: py / cv.height - p.y }; cv.classList.add('pv-cut-drag'); } else drag = null;
       draw(); side();
     });
@@ -364,6 +363,9 @@
       if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, at(e)); if (!drag || drag.i < 0) return; const p = K.pieces[drag.i]; if (!p) return;
       if (drag.pinch && pts.size >= 2) { const [a, b2] = [...pts.values()]; const d = Math.hypot(a[0] - b2[0], a[1] - b2[1]), an = Math.atan2(b2[1] - a[1], b2[0] - a[0]);
         p.s = clamp(drag.pinch.s * d / drag.pinch.d, .05, 2); p.r = drag.pinch.r + (an - drag.pinch.a) * 180 / Math.PI; }
+      else if (drag.size) { const [px, py] = at(e); p.s = clamp(drag.size.s * Math.hypot(px - p.x * cv.width, py - p.y * cv.height) / drag.size.d, .05, 2); }
+      else if (drag.turn) { const [px, py] = at(e); let r = drag.turn.r + (Math.atan2(py - p.y * cv.height, px - p.x * cv.width) - drag.turn.a) * 180 / Math.PI; r = ((r + 180) % 360 + 360) % 360 - 180;
+        const n = Math.round(r / 45) * 45; p.r = Math.abs(r - n) < 2.5 ? n : r; }   // settles on the straight and the diagonals
       else if (!drag.pinch) { const [px, py] = at(e); p.x = clamp(px / cv.width - drag.ox, -.2, 1.2); p.y = clamp(py / cv.height - drag.oy, -.2, 1.2); }
       draw();
     });
@@ -377,7 +379,6 @@
       if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); e.target.blur(); } return; }
       const p = K.pieces[sel]; let h = true;
       if (e.key === 'Escape') { if (sel >= 0) { sel = -1; draw(); side(); } else close(); }
-      else if (e.key === ' ') deal();
       else if (p && (e.key === '[' || e.key === ']')) { p.r = (p.r || 0) + (e.key === '[' ? -5 : 5); }
       else if (p && (e.key === '+' || e.key === '=')) p.s = clamp(p.s * 1.08, .05, 2);
       else if (p && (e.key === '-' || e.key === '_')) p.s = clamp(p.s / 1.08, .05, 2);
@@ -392,8 +393,7 @@
   }
   async function act(a) {
     const p = K.pieces[sel]; if (!p) return;
-    if (a === 'big') p.s = clamp(p.s * 1.15, .05, 2); else if (a === 'small') p.s = clamp(p.s / 1.15, .05, 2);
-    else if (a === 'turn') p.r = (p.r || 0) + 15; else if (a === 'flip') p.f = !p.f; else if (a === 'lock') p.lock = !p.lock;
+    if (a === 'flip') p.f = !p.f;
     else if (a === 'front') { K.pieces.splice(sel, 1); K.pieces.push(p); sel = K.pieces.length - 1; }
     else if (a === 'back') { K.pieces.splice(sel, 1); K.pieces.unshift(p); sel = 0; }
     else if (a === 'del') { K.pieces.splice(sel, 1); sel = -1; }
@@ -425,11 +425,11 @@
     BY = null; msg(''); side();
     const ok = []; for (const p of K.pieces) { if (byId().get(p.id) && await spr(p)) ok.push(p); }
     K.pieces = ok;
-    if (!K.pieces.length) {   /* a first visit lays the board's own works out; an empty board gets a deal to start from */
+    if (!K.pieces.length) {   /* a first visit lays the board's own works out */
       const ids = boardIds();
       for (const id of ids) { if (K.pieces.length >= 9) break; if (await sprite(id, true)) K.pieces.push({ id, whole: 1, f: 0, r: 0 }); }
-      if (K.pieces.length) { relayAll(); save(); draw(); side(); }
-      else await deal();
+      if (K.pieces.length) { relayAll(); save(); }
+      draw(); side();   // 19 Dec 2026 (Paul: "why are there random things precut out?"): an empty board stays empty, ready-cut pieces come only when asked for
     } else { draw(); side(); }
   }
   function close() {
