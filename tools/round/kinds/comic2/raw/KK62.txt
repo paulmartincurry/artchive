@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Krazy Kat - Sunday comic strip by George Herriman for 1916-04-30}}
+|date=1916-04-30
+|source=[http://ignatz.palmdrive.net/archives/kk/images/1916-04-30-b.jpg http://ignatz.palmdrive.net/archives/kk/images/1916-04-30-b.jpg]
+|author = {{Creator:George Herriman}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-1923|deathyear=1944}}
+
+[[Category:1916 in comics]]
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:Toy balloons in art]]
+[[Category:Sleeping people in engravings]]
+[[Category:Drawings of dreaming]]
+[[Category:1916 cartoons of the United States]]

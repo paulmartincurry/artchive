@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Scherenschnitt «Alpaufzug» von Johann Jakob Hauswirth}}{{en|1=Paper cutting representing the ascent to the alp and cheesemaking. It also represents altitudinal zonation, with deciduous trees, like oaks, on the bottom, and coniferous trees, like firs, on the top.}}
+|date=1867
+|source=Heft 1-3, Band 22, Zeitschrift für schweizerische Archäologie und Kunstgeschichte
+|author=Johann Jakob Hauswirth
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-100-1923}}
+
+[[Category:Paper cutting]]
+[[Category:1867 works in Switzerland]]
+[[Category:Art of Switzerland]]
+[[Category:Transhumance in Switzerland]]
+[[Category:Cheesemaking in art]]
+[[Category:Altitudinal vegetation zones]]

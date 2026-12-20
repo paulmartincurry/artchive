@@ -1,0 +1,45 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Hadol, Paul (1835-1875). Graveur
+Marchandeau (18..-18.. ; graveur). Auteur du texte
+ |title              = Nouvelle carte d'Europe dressée pour 1870 : carte drôlatique d'Europe pour 1870. : [estampe] / dressée par Hadol ; Marchandeau 305, rue S¦t¦ Denis
+ |description        = {{fr|1=Sujet : Europe -- Cartes et plans
+Europe -- Présidents et chefs d'état
+Caricatures et dessins humoristiques -- 19e siècle
+Référence bibliographique : De Vinck, 20021
+Appartient à l’ensemble documentaire : Est19Vinck
+Éditeur : Imprimerie Vallée (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1870
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=24,5|height=38,7}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb387931712<br />
+Appartient à : [Recueil. Collection de Vinck. Un siècle d'histoire de France par l'estampe, 1770-1870. Vol. 167 (pièces 19968-20071), Guerre de 1870, Siège de Paris]<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402789580}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FT 4-QB-370 (167)}}
+{{ARK-BNF|ark:/12148/btv1b53028721h}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1875}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1870)]]

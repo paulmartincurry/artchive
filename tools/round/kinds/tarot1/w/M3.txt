@@ -1,0 +1,47 @@
+Record (https://www.metmuseum.org/art/collection/search/360015), fetched 19 Dec 2026:
+objectID: 360015
+isHighlight: False
+accessionNumber: 1995.160.2
+accessionYear: 1995
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP837810.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP837810.jpg
+constituents.constituentID: 179145
+constituents.role: Artist
+constituents.name: Master of the E-Series Tarocchi
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500336262
+department: Drawings and Prints
+objectName: Print
+title: Arithmetic
+artistRole: Artist
+artistDisplayName: Master of the E-Series Tarocchi
+artistDisplayBio: Italian, active Ferrara, 1460's
+artistAlphaSort: Master of the E-Series Tarocchi
+artistNationality: Italian
+artistBeginDate: 1460
+artistEndDate: 1475
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500336262
+objectDate: 1460–70
+objectBeginDate: 1460
+objectEndDate: 1470
+medium: Engraving with gold hand coloring
+dimensions: Sheet: 7 in. × 3 7/8 in. (17.8 × 9.8 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 17.780035
+measurements.elementMeasurements.Width: 9.84252
+creditLine: The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1995
+classification: Prints
+metadataDate: 2025-09-27T04:50:39.59Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/360015
+tags.term: Women
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025943
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q467
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Mantegna_Tarocchi (fetched 19 Dec 2026):
+and later versions. Despite their name, they are educational visual aids, showing personifications of social classes or abstractions. ==Name a misnomer== The name appears to be a mistaken confusion by later writers with the contemporary card-game of Tarocco, which includes many extra picture-cards. Mantegna Tarrochi were not used for card games or divination, but were likely educational tools for upper-class children, although no documentation of their use survives. Some sets bound up in book form at early dates survive (e.g. BNF, Paris, and Pavia), and all examples are printed on single sheets of thin paper. Examples in Cincinnati and New York have traces of hand-colouring in gold, which is very rare in prints
+
+Evidence strings:
+Mantegna Tarrochi were not used for card games or divination, but were likely educational tools for upper-class children
+Engraving with gold hand coloring

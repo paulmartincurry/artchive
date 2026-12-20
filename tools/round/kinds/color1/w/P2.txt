@@ -1,0 +1,95 @@
+Record (https://www.loc.gov/pictures/item/2018678762/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03966
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20882
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10882
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00882
+title: Pinkhus Karlinsk  . 84 goda. 66 li e t na sluzhbi e . Nadsmotrshchik Chernigovskago vodospuska. [Rossi skai a  imperii a ]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018678762/
+other_control_numbers: 20757244
+other_control_numbers: prk2000000019
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Transportation: Portrait of Pinkhus Karlinsky, 84 Years Old. Pinkhus Karlinskii, the supervisor of the Chernigov floodgate, stands by a ferry dock along the Mariinskii Canal system in the northern part of European Russia. In the photo album of his tour of the canal system, Prokudin-Gorskii noted that Karlinskii was eighty-four years old and had served for sixty-six years. The canal system, known today as the Volga-Baltic Waterway, was constructed to link the extensive river system of the Volga and its tributaries to provide access from the interior of European Russia to the Baltic Sea.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Mariinskii Canal and river system, Russian Empire, LOT 10332-A, no. 26.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:58:20Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018678762/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1909]
+title_translation: Pinkhus Karlinskii. Eighty-four years [old]. Sixty-six years of service. Supervisor of Chernigov floodgate. [Russian Empire]
+id: 2018678762
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 5006 [P&P] LOT 10332-A,
+sort_date: 1909
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Older%20people.
+subjects.title: Older people.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Government%20employees.
+subjects.title: Government employees.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Waterways.
+subjects.title: Waterways.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga-Baltic%20Waterway.
+subjects.title: Russia (Federation)--Volga-Baltic Waterway.
+source_modified: 2020-09-21T21:33:51Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03966 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20882 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10882 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00882 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966_150px.jpg
+date: [1909]
+created: 2020-10-06T07:58:14Z
+control_number: 2018678762
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga-Baltic%20Waterway
+place.title: Russia (Federation)--Volga-Baltic Waterway
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1909]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03966
+resource.medium_s: 108826
+resource.small_s: 12700
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966v.jpg
+resource.item: 03966
+resource.larger_s: 29040402
+resource.large_s: 231738
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03966u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03966_150px.jpg
+resource.id: ppmsc.03966
+resource.
+
+Evidence strings:
+Prokudin-Gorskii noted that Karlinskii was eighty-four years old and had served for sixty-six years
+to link the extensive river system of the Volga

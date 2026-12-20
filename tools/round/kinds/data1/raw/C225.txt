@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Planche de ''La Houille et l'exportation de la houille anglaise''.
+|Source={{gallica|btv1b53074833c/f14}}
+|Date=1866
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]

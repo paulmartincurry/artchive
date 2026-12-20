@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Qom,_Persia,_One_of_the_gates_of_the_Fatima_Masoumeh_shrine_(A52903S).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{fa|1=قم در ۱۹۲۷ میلادی}}
+|date=1927-07
+|source=https://collections.albert-kahn.hauts-de-seine.fr/
+|author={{Creator:Frédéric Gadmer}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:1927 in Qom]]
+[[Category:Minarets of Fatima Masumeh Shrine]]
+[[Category:Fatima Masumeh Shrine in 1927]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+
+From https://en.wikipedia.org/wiki/Fatima_Masumeh_Shrine (fetched 19 Dec 2026):
+ Twelve Imams. In Shia Islam, women are often revered as saints if they are close relatives to even one of the Twelve Imams. Having close connections to four of the Imams, Fatima Masumeh is therefore honored as a saint, and her shrine is considered one of the most significant shrines in Shia Islam. Every year, millions of Shia Muslims travel to Qom to honor Fatima Masumeh and seek her intercession with God. Also buried within the shrine are three daughters of the ninth Imam Muhammad al-Taqi, Persian poet Parvin Etesami, six members of the Safavid dynasty, eleven members of the Qajar dynasty, and many other notable political figures, scholars, and clerics. The shrine
+
+Evidence strings:
+Every year, millions of Shia Muslims travel to Qom to honor Fatima Masumeh

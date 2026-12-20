@@ -1,0 +1,89 @@
+{{Short description|Medieval collection of Galician songs}}
+{{Title language|pt}}
+
+{{Use dmy dates|date=October 2025}}
+[[File:Anafil players, Cantigas de Santa Maria, Bl-2 286R cropped with music.jpg|thumb|Illumination with [[buisine]] players from the E Codex (Bl-2, fol. 286R)]]
+
+The '''{{lang|pt|Cantigas de Santa Maria}}''' ({{IPA|gl|kanˈtiɣɐz ðɪ ˈsantɐ maˈɾi.ɐ|lang}}, {{IPA|pt|kɐ̃ˈtiɣɐʒ ðɨ ˈsɐ̃tɐ mɐˈɾi.ɐ|lang}}; "Canticles of Holy Mary") are 420 poems with musical notation, written in the medieval [[Galician-Portuguese language]] during the reign of [[Alfonso X of Castile|Alfonso X of Castile ''El Sabio'']] (1221–1284)<ref>Parkinson, S. (Ed.). (2015). Alfonso X, the Learned, “Cantigas de Santa Maria”: An Anthology (Vol. 40). Modern Humanities Research Association. http://www.jstor.org/stable/j.ctt15zc985</ref>. Traditionally, they are all attributed to Alfonso, though scholars have since established that the musicians and poets of his court were responsible for most of them, with Alfonso being credited with a few as well.{{sfn|Fassler|2014|pp=163–164}}
+
+It is one of the largest collections of monophonic (solo) songs from the [[Middle Ages]] and is characterized by the mention of the [[Mary, the mother of Jesus|Virgin Mary]] in every song, while every tenth song is a hymn.
+
+The {{lang|pt|Cantigas}} have survived in four manuscript [[Codex|codices]]: two at [[El Escorial]], one at [[Madrid's National Library]], and one in [[Florence, Italy]]. The E codex from El Escorial is illuminated with colored [[Miniature (illuminated manuscript)|miniatures]] showing pairs of musicians playing a wide variety of [[musical instrument|instruments]]. The {{lang|es|Códice Rico}} (T) from El Escorial and the one in the Biblioteca Nazionale Centrale of Florence (F) are richly illuminated with narrative vignettes.
+
+==Description==
+[[File:CantigasDeSantaMariaPanPipes.jpg|thumb|200px|left|An illustration from the E Codex, ''Codex of the musicians, Cantigas de Santa Maria''.]]
+{{Listen|filename=Santa Maria.ogg|title="Santa Maria, strela do dia"|description=Cantiga 100, "{{lang|gl|Santa Maria, strela do dia|italic=unset}}"|format=[[Ogg]]}}
+The Cantigas are written in the early Medieval Galician variety<ref>{{cite journal|last1=Rübecamp|first1=Rudolf|title=A linguagem das Cantigas de Santa Maria, de Afonso X o Sábio|journal=Boletim de Filologia|date=1932|volume=I|pages=273–356}}</ref><ref>{{cite journal|last1=Vaz Leão|first1=Ângela|title=Questões de linguagem nas Cantigas de Santa Maria, de Afonso X|journal=Scripta|date=2000|volume=4|issue=7|pages=11–24|doi=10.5752/P.2358-3428|url=https://periodicos.pucminas.br/index.php/scripta/article/view/10371/pdf|access-date=16 November 2017|doi-access=free}}</ref> of [[Galician-Portuguese]], using Galician spelling; this was because of Galician-Portuguese being fashionable as a lyrical language in [[Crown of Castile|Castile]] at the time, as well as Alfonso X having passed part of his early years in Galicia and so probably being a fluent speaker since his childhood.
+
+The Cantigas are a collection of 420 poems, 356 of which are in a narrative format relating to Marian miracles; the rest of them, except an introduction and two prologues, are of songs of praise or involve Marian festivities. The Cantigas depict the Virgin Mary in a very humanized way, often having her play a role in earthly episodes.
+[[File:Jaume I, Cantigas de Santa Maria, s.XIII.jpg|thumb|The [[Moors]] request permission from [[James I of Aragón]], ''Cantigas de Santa Maria'']]
+The authors are unknown, although several studies have suggested that [[Galician people|Galician]] poet [[Airas Nunes]] might have been the author of a large number of the Cantiga poems. King Alfonso X &mdash; named as Affonso in the Cantigas &mdash; is also believed to be an author of some of them as he refers to himself in the first person. Support for this theory can be found in the prologue of the Cantigas. Also, many sources credit Alfonso owing to his influence on other works within the poetic tradition, including his introduction on religious song. Although King Alfonso X's authorship is debatable, his influence is not. While the other major works that came out of Alfonso's workshops, including histories and other prose texts, were in [[Castilian language|Castilian]], the Cantigas are in Galician-Portuguese, and reflect the popularity in the Castilian court of other poetic corpuses such as the {{lang|pt|[[cantigas d'amigo]]}} and {{lang|pt|[[cantigas d'amor]]}}.
+
+The metrics are extraordinarily diverse: 280 different formats for the 420 Cantigas. The most common are the ''[[virelai]]'' and the ''[[Rondeau (music)|rondeau]]''<ref>DRUMMOND, H. T. (2019). Linear Narratives in Cyclical Form: the Hunt for Reason in the Cantigas de Santa Maria. Music Analysis, 38(1/2), 80–108. https://www.jstor.org/stable/48554790</ref><ref>Touma, H. H. (1987). INDICATIONS OF ARABIAN MUSICAL INFLUENCE ON THE IBERIAN PENINSULA FROM THE 8TH TO THE 13TH CENTURY. Revista de Musicología, 10(1), 137–150. https://doi.org/10.2307/20795088</ref>. The length of the lines varies between two and 24 syllables. The narrative voice in many of the songs describes an erotic relationship, in the troubadour fashion, with the Divine.
+The music is written in notation which is similar to that used for chant, but also contains some information about the length of the notes. Several transcriptions exist.<ref>{{cite journal |last1=Ferreira |first1=Manuel Pedro |title=Rhythmic paradigms in the Cantigas de Santa Maria: French versus Arabic precedent |journal=Plainsong and Medieval Music |date=2015 |volume=24 |issue=1 |pages=1–24 |doi=10.1017/S0961137115000017 |s2cid=163583685 }}</ref> The Cantigas are frequently recorded and performed by [[early music]] groups, and quite a few CDs featuring music from the Cantigas are available.
+
+===Codices===
+[[File:13th-century unknown painters - Cantigas de Alfonso el Sabio - WGA16031.jpg|thumb|left|Miniatures, {{lang|es|Codex Rico}}, Cantiga #35]]
+The Cantigas are preserved in four manuscripts:<ref name="mettmann">Walter Mettmann, ''Alfonso X. el Sabio: Cantigas de Santa Maria'', Clásicos Castalia, Madrid 1986–1989.</ref>
+
+* ''To'' ({{lang|es|códice de Toledo}}, Biblioteca Nacional de España, MS 10069, [http://bdh-rd.bne.es/viewer.vm?id=0000018650 link to manuscript])
+* ''T'' ({{lang|es|códice rico}}, Biblioteca de [[El Escorial]], MS T.I.1, [https://rbdigital.realbiblioteca.es/s/rbme-expo/item/11337 link to manuscript])
+* ''F'' ({{lang|es|códice de Florencia}}, [[Florence]], Biblioteca Nazionale, MS b.r. 20, [https://archive.org/details/b.-r.-20/page/n11/mode/thumb link to manuscript])
+* ''E'' ({{lang|es|códice de los músicos}}, Biblioteca de [[El Escorial]] MS B.I.2, [https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-2152%2C-246%2C7482%2C4917 link to manuscript])
+
+''E'' contains the largest number of songs (406 Cantigas, plus the Introduction and the Prologue); it contains 41 carefully detailed miniatures and many illuminated letters. ''To'' is the earliest collection and contains 129 songs. Although not illustrated, it is richly decorated with pen flourished initials, and great care has been taken over its construction. The ''T'' and ''F'' manuscripts are sister volumes. ''T'' contains 195 surviving cantigas (8 are missing due to loss of folios) which roughly correspond in order to the first two hundred in ''E'', each song being illustrated with either 6 or 12 miniatures that depict scenes from the cantiga. ''F'' follows the same format but has only 111 cantigas, of which 7 have no text, only miniatures. These are basically a subset of those found in the second half of ''E'', but are presented here in a radically different order. ''F'' was never finished, and so no music was ever added. Only the empty staves display the intention to add musical notation to the codex at a later date. It is generally thought that the codices were constructed during Alfonso's lifetime, ''To'' perhaps in the 1270s, and ''T''/''F'' and ''E'' in the early 1280s up until the time of his death in 1284.
+
+==The music==
+
+The musical forms within the Cantigas, and there are many, are still being studied. There have been many false leads, and there is little beyond pitch value that is very reliable. Mensuration is a particular problem in the Cantigas, and most attempts at determining meaningful rhythmic schemes have tended, with some exceptions, to be unsatisfactory. This remains a lively topic of debate and study. Progress, while on-going, has nevertheless been significant over the course of the last 20 years.
+
+===Modern recordings===
+
+There have been a number of modern recordings of the ''Cantigas'' by musicians interested in historical music, such as that of [[Eduardo Paniagua]] and Música Antigua, that of [[Federico Bardazzi]] and Ensemble San Felice, that of [[Esther Lamandier]],
+and that of [[Jordi Savall]]. Due to the ambiguity of the original notation and each conductor's particular genius, these recordings greatly differ from one another.
+
+== See also ==
+[[Image:B-I-2 162R lute.jpg|right|thumb|200px|A [[lute]] player.]]
+*[[Martin Codax]]
+*[[The Legend of Ero of Armenteira]]
+*[[Literature of Alfonso X]]
+*[[Llibre Vermell de Montserrat]]
+*[[Pergaminho Sharrer]]
+
+== References ==
+{{Reflist}}
+
+== Bibliography ==
+* Drummond, Henry T., ''The Cantigas de Santa Maria: Power and Persuasion at the Alfonsine Court,'' New Cultural History of Music. Oxford University Press, New York, 2024. {{ISBN|9780197670590}}
+* {{cite book |last=Fassler |first=Margot |author-link=Margot Fassler |editor-last=Frisch |editor-first=Walter |year=2014 |title=Music in the Medieval West |series=Western Music in Context: A Norton History |edition=1st |publisher=[[W. W. Norton & Company]] |location=New York |isbn=978-0-393-92915-7 }}
+* {{cite journal |last=Ferreira |first=Manuel Pedro |date=Summer 2016 |title=The Medieval Fate of the Cantigas de Santa Maria: Iberian Politics Meets Song |journal=[[Journal of the American Musicological Society]] |volume=69 |issue=2 |pages=295–353 |doi=10.1525/jams.2016.69.2.295 }}
+* Katz, Israel J. and John E. Keller, ''Studies on the "Cantigas de Santa Maria": Art, Music, and Poetry: Proceedings of the International Symposium on the "Cantigas de Santa Maria" of Alfonso X, el Sabio (1221–1284) in Commemoration of Its 700th Anniversary Year–1981''. Associate Editors Samuel G. Armistead & Joseph T. Snow. Hispanic Seminary of Medieval Studies, Madison, 1987. {{ISBN|0-942260-75-9}}
+* Kulp-Hill, Kathleen, ed., ''The Songs of Holy Mary by Alfonso X, the Wise: A Translation of the Cantigas de Santa Maria.'' Arizona Center for Medieval and Renaissance Studies, Tempe 2000. {{ISBN|0-86698-213-2}}
+* Parkinson, Stephen, ed., ''Cobras e Son: Papers on the Text Music and Manuscripts of the "Cantigas de Santa Maria".'' European Humanities Research Centre, University of Oxford, Modern Humanities Research Association, 2000. {{ISBN|1-900755-12-2}}
+* Pena, Xosé Ramón, "Historia da litratura medieval galego-portuguesa", Santiago de Compostela, 2002, 199–210.
+
+== External links ==
+{{Commons}}
+* ''Cantigas de Santa María'', Códice rico, Real Biblioteca del Monasterio de San Lorenzo de El Escorial, Ms. T-I-1, [https://rbdigital.realbiblioteca.es/s/rbme/item/11337#?c=&m=&s=&cv=&xywh=-3673%2C-313%2C11089%2C6240/ link to manuscript]
+* http://www.pbm.com/~lindahl/cantigas/ (facsimiles, illuminations, links to transcriptions)
+* [http://www.cantigasdesantamaria.com/ Cantigas de Santa Maria for Singers] (full text with syllable marks, pronunciation guide and concordance)
+* ''[https://www.academia.edu/50870774/Cantigas_de_Santa_Maria_Texto_cr%C3%ADtico_completo_2021_ Cantigas de Santa Maria (Texto crítico completo)]'' (full text, ed. José-Martinho Montero Santalha)
+* http://www.medieval.org/emfaq/composers/cantigas.html (a comprehensive database of the released Cantigas recordings)
+* http://csm.mml.ox.ac.uk/ (the Centre for the Study of the Cantigas de Santa Maria of Oxford University)
+* https://web.archive.org/web/20041013090228/http://perso.club-internet.fr/brassy/PartMed/Cantigas/CSMIDI.html (French site: MIDI files based on Anglés transcriptions; also texts but with many OCR errors and thousands of missing letters.)
+* [http://pt.wikisource.org/wiki/Cantigas_de_Santa_Maria Portuguese wikisource] (the same inaccurate texts as the French site above).
+* {{IMSLP|Alfonso X of Castile|Alfonso X of Castile}}
+* {{ChoralWiki|prep=from}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Cantigas De Santa Maria}}
+[[Category:13th-century books]]
+[[Category:13th-century illuminated manuscripts]]
+[[Category:Music illuminated manuscripts]]
+[[Category:Music of Spain]]
+[[Category:Galician language]]
+[[Category:Galician-Portuguese]]
+[[Category:Chansonniers (books)]]
+[[Category:Marian devotions]]
+[[Category:Alfonso X of Castile]]

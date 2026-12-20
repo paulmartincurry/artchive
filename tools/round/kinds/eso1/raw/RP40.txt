@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{it|1=Il Rebis Androgino o Ermafrodita}}
+|date=2023-04-07 23:59:24
+|source=''Rosarium Philosophorum'' (ancient treatise on alchemy)
+|author={{unknown}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old}}
+{{PD-US}}
+
+[[Category:Alchemy in art]]
+[[Category:Androgyny in art]]
+[[Category:Crescent moon with faces]]
+[[Category:Rosarium philosophorum]]
+[[Category:Rebis]]

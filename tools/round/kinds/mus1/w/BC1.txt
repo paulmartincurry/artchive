@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Baude_cordier_-_chantilly.jpg), fetched 19 Dec 2026:
+
+== {{int:filedesc}} ==
+{{Information
+|description={{fr|1=Codex Chantilly}}
+|date=2018-11-05
+|source=[https://imslp.org/wiki/Codex_Chantilly_(Various)]
+|author=Baude Cordier
+}}
+
+== {{int:license-header}} ==
+{{PD-Scan|PD-old-100-1923}}
+
+[[Category:Codex Chantilly]]
+[[Category:Baude Cordier]]
+
+From https://en.wikipedia.org/wiki/Baude_Cordier (fetched 19 Dec 2026):
+rs identify him with Baude Fresnel, a harpist and organist in the court of Philip the Bold, though other scholars have rejected this.{{sfn|Reaney|2001|loc=§ para. 1}} He is best known for his unique and experimental notational methods, often with shapes relating to the subject matter. These include a heart-shaped staff in Belle, Bonne, Sage, a rondeau about love, and numerous circles in the Tout par compas suy composés rondeau. Such an approach is thought to have inspired later composers, ranging from Gilles Binchois to Karlheinz Stockhausen. {{TOC limit|2}} ==Identity== It has been suggested that Cordier was the pen name of Baude Fresnel.{{sfn|Wright|1973}}{{sfn|Reaney|2001|loc=§ para. 1}}{{sfn|Grove|2001}}{{sfn|Bergero
+
+From https://en.wikipedia.org/wiki/Chantilly_Codex (fetched 19 Dec 2026):
+ightly later date at the front of the manuscript, and use unusual shapes to reflect their musical contents. The piece "Belle, Bonne, Sage, Plaisant" (image right) was written to a special lady for the New Year, and reflects the shape of the notation with the text (Lovely, good, wise, and pleasant). The graphic layout of the notation is a play on words on the "Cor" ("heart") in "Cordier". The Chantilly Codex is known to contain music from the composers Johannes Symonis, Jehan Suzay, P. des Molins, Goscalch, Solage, Baude Cordier, Grimace, Guido, Guillaume de Machaut, Jehan Vaillant, F. Andrieu, Magister Franciscus, Johannes Cuvelier, Rodericus, Trebor, and Jacob Senleches. == Editi
+
+From https://en.wikipedia.org/wiki/Baude_Cordier (fetched 19 Dec 2026):
+{{Short description|French composer (fl. early 15th century)}} {{Use dmy dates|date=May 2022}} thumb|right|Cordier's rondeau about love, Belle, Bonne, Sage, is in a heart shape, with red notes indicating rhythmic alterations. Baude Cordier ({{fl|early 15th century}}) was a French composer in the ars subtilior style of late medieval music. Virtually nothing is known of Cordier's life, aside from an inscription on one of his works which indicates he was born in Rheims and had a Master of Arts. Some scholars identify him 
+
+Evidence strings:
+Codex Chantilly
+Baude Cordier
+a heart-shaped staff in Belle, Bonne, Sage, a rondeau about love, and numerous circles in the Tout par compas suy composés rondeau
+The graphic layout of the notation is a play on words on the "Cor" ("heart") in "Cordier"
+with red notes indicating rhythmic alterations

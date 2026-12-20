@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Chart of all the import and exports to and from England from the year 1700 to 1782}}
+|date=1786
+|source=The Commercial and Political Atlas, 1786
+|author=William Playfair
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+
+
+[[Category:The Commercial and Political Atlas, 1786]]
+[[Category:Charts uploaded by User:Mdd]]

@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Elias_Howe_Jr._Sewing_Machine_-_NARA_-_102278482.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Elias Howe Jr. Sewing Machine
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 102278482
+ | Local identifier        = 241-PATENTUT-4750
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1846-09-10
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Howe Sewing Machine]]
+
+From https://en.wikipedia.org/wiki/Elias_Howe (fetched 19 Dec 2026):
+th of his wife, Howe returned nearly penniless to the United States. His wife Elizabeth, who preceded Elias back to the United States, died in Cambridge, Massachusetts shortly after his return in 1849. Despite his efforts to sell his machine, other entrepreneurs began manufacturing sewing machines. Howe was forced to defend his patent in a court case that lasted from 1849 to 1854 because he found that Isaac Singer with cooperation from Walter Hunt had perfected a facsimile of his machine and was selling it with the same lockstitch that Howe had invented and patented. He won the dispute and earned considerable royalties from Singer and others for sales of his invention. Howe
+
+From https://en.wikipedia.org/wiki/Elias_Howe (fetched 19 Dec 2026):
+acturing sewing machines. Howe was forced to defend his patent in a court case that lasted from 1849 to 1854 because he found that Isaac Singer with cooperation from Walter Hunt had perfected a facsimile of his machine and was selling it with the same lockstitch that Howe had invented and patented. He won the dispute and earned considerable royalties from Singer and others for sales of his invention. Howe contributed much of the money he earned to providing equipment for the 17th Connecticut Volunteer Infantry of the Union Army during the Civil War, in which Howe served as a private in Company D. Due to his fal
+
+Evidence strings:
+Date = 1846-09-10
+Howe was forced to defend his patent in a court case that lasted from 1849 to 1854
+He won the dispute

@@ -1,0 +1,83 @@
+=={{int:filedesc}}==
+{{Google Art Project
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date={{other date|~|1750}}
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_place = Russia
+|artist_birth_year = 1717
+|artist_death_place = London
+|artist_death_year = 1786
+|artist_first_name = Alexander
+|artist_gender = male
+|artist_id = 2325736
+|artist_last_name = Cozens
+|artist_nationality = British
+|artist_pretty_display_date = (1717 - 1786)
+|absolute_url = /collection/yale-center-for-british-art/artwork/the-glade-alexander-cozens/2468234/
+|artist_display_name = Alexander Cozens
+|artist_role = Artist
+|canonical_artist_detail_url = /artist/alexander-cozens/4127613/
+|canonical_artist_id = 4127613
+|collection_detail_url = /collection/yale-center-for-british-art/
+|collection_display_name = Yale Center for British Art
+|collection_id = 2305845
+|collection_website = http://britishart.yale.edu/
+|created = 2/24/2012 12:33:58 AM
+|detail_url = /collection/yale-center-for-british-art/artwork/the-glade-alexander-cozens/2468234/
+|earliest_date = 1745
+|earliest_date_display = ca. 1750
+|facet_cultural = mountains, hills, trees, landscape
+|facet_medium = "Brushed black ink and orange-brown ground on medium, slightly textured, cream laid paper, mounted on thick, moderately textured, wove paper"
+|height = 279
+|id = 2468234
+|in_streetview = False
+|latest_date = 1755
+|modified = 3/25/2012 1:06:28 AM
+|museum_internal_id = YCBA/lido-TMS-8806
+|object_link = http://collections.britishart.yale.edu/vufind/Record/1671409
+|object_rights = Yale Center for British Art, Paul Mellon Collection
+|object_work_type = landscape
+|pivot_earliest_decade = 1740
+|pivot_latest_decade = 1760
+|place_name = London
+|place_type = Creation
+|pretty_dimensions = w362 x h279 cm
+|pretty_display_date = ca. 1750
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.35809018567639
+|record_type = Item
+|slug = the-glade-alexander-cozens
+|title = The Glade
+|title_firstletter = g
+|width = 362
+|Inscription = {{en|Inscribed in graphite center: "10 | 8"; inscribed on back on mount in graphite lower right: "COZENS, Alexander | The Glade"}}
+|Inscription:_Signed_and_Dated = {{en|Signed on mount in pen and gray ink: "Alexr. Cozens."}}
+|Location = {{en|Not on View}}
+|Materials_Technique = {{en|"Brushed black ink and orange-brown ground on medium, slightly textured, cream laid paper, mounted on thick, moderately textured, wove paper"}}
+|Subject = {{en|mountains, hills, trees, landscape}}
+|special:url_id = gQG07E8bOqj9aw
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1786}}
+
+[[Category:Alexander Cozens]]
+[[Category:Landscape drawings in the Yale Center for British Art]]
+[[Category:Google Art Project works by Alexander Cozens]]

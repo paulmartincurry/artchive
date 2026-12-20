@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Scherenschnitt_-_Der_Botaniker_-_H_C_Andersen.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Scherenschnitt - Der Botaniker - H C Andersen}}
+|date=-
+|source=https://www.ad-magazin.de/article/hans-christian-andersen-scherenschnitte
+|author=Hans Christian Andersen
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Paper cuts by Hans Christian Andersen]]
+
+From https://en.wikipedia.org/wiki/Hans_Christian_Andersen (fetched 19 Dec 2026):
+ocer" (1852) * "It's Quite True" (1852) * "Blockhead Hans" (1855) * "The Philosopher's Stone" (1858) * "The Snowman" (1861) * "What the Old Man Does is Always Right" (1861) * "The Ice-Maiden" (1861) * "The Teapot" (1863) * "Golden Treasure" (1865) * "The Most Incredible Thing" (1870){{div col end}} The Hans Christian Andersen Museum in Odense has a large digital collection of Hans Christian Andersen papercuts, drawings, and portraits. ==See also== * Brothers Grimm * Kjøbenhavnsposten, a Danish newspaper in which Andersen published one of his first poems * Pleated Christmas hearts, invented by Andersen * Vasili Eroshenko * Vilhelm Pedersen, the first illustrator of Andersen's fairy tales * Mary Louisa St
+
+Evidence strings:
+Andersen
+Der Botaniker
+The Hans Christian Andersen Museum in Odense has a large digital collection of Hans Christian Andersen papercuts

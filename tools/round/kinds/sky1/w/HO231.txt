@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Lib_howard_1803-11_2.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cloud study by Luke Howard, c1803-1811: Cumulus and nimbus rainfall, diagram lettered a to d. Pen and brown wash, 13x19cm.  Inscribed in pencil on verso: Bring the converging line of the (..) nearer to the dotted lines in (...) and lowr the top of it over one half beginning to (work) in (...) without altering the character
+Part of a collection of 51 drawings with 1 engraving, studies of clouds c1803-1811, by the meteorologist Luke Howard FRS (1772-1864).  Mainly pencil and wash, 19x28cm. or smaller with conservation paper backs or edging.  - Collection assembled in 1923 by Howard's granddaughter Mariabella Fry from 'loose scraps among family papers, without note or comment' and subsequently deposited by the Royal Meteorological Society. - Some sketches are inscribed, only two dated. Showing observations of cloud formations while adopting the nomenclature presented in Howard's paper 'On the modifications of clouds' 1803.  Six drawings have highly finished landscapes probably by an assistant, Silvanus Bevan. Some are originals for engravings of cloud formations in editions of the classification promulgated in Philosophical Magazine 1803, Rees's Cyclopedia and other, later publications. For specific details of each drawing please see 1981-862/1 to 1981-862/52.}}
+|date={{between|1803|1811}}
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Some cloud studies]]
+
+From https://en.wikipedia.org/wiki/Luke_Howard_%28meteorologist%29 (fetched 19 Dec 2026):
+sible indicators of the operation of these causes, as is the countenance of the state of a person's mind or body".{{sfn|Thornes|1999|p=36}}</blockquote> Howard strongly believed that "cloud formation and destruction were visible signs of atmospheric processes and were based on the laws of physics". Howard referred to cloud formation as "nubification", a term that was never popularized. Howard had the same elementary knowledge of cloud physics as many other researchers at the time, including his close friend and chemist John Dalton. Some of this knowledge was generally correct, like Howard and Dalton's belief that clouds were formations of water particles, that the slow speed of t
+
+Evidence strings:
+Cumulus and nimbus rainfall, diagram lettered a to d
+Pen and brown wash
+Howard referred to cloud formation as "nubification", a term that was never popularized.

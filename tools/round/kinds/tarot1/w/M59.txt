@@ -1,0 +1,63 @@
+Record (https://www.metmuseum.org/art/collection/search/364585), fetched 19 Dec 2026:
+objectID: 364585
+isHighlight: False
+accessionNumber: 22.83.16
+accessionYear: 1922
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP279841.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP279841.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/51792.jpg
+constituents.constituentID: 164107
+constituents.role: Artist
+constituents.name: Master ES
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500009114
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q70783
+department: Drawings and Prints
+objectName: Print
+title: Playing Card, with Wild Woman and Unicorn
+artistRole: Artist
+artistDisplayName: Master ES
+artistDisplayBio: German, active ca. 1450–67
+artistAlphaSort: Master ES
+artistNationality: German
+artistBeginDate: 1445
+artistEndDate: 1467
+artistWikidata_URL: https://www.wikidata.org/wiki/Q70783
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500009114
+objectDate: 15th century
+objectBeginDate: 1445
+objectEndDate: 1467
+medium: Engraving; second state
+dimensions: Sheet: 4 1/8 x 2 7/8 in. (10.5 x 7.3 cm)
+Plate: 3 7/8 x 2 11/16 in. (9.8 x 6.8 cm)
+measurements.elementName: Plate
+measurements.elementMeasurements.Height: 9.8425
+measurements.elementMeasurements.Width: 6.8263
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 10.4775
+measurements.elementMeasurements.Width: 7.3025
+creditLine: Harris Brisbane Dick Fund, 1922
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/364585
+tags.term: Women
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025943
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q467
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Unicorns
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300379595
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q7246
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Master_E._S. (fetched 19 Dec 2026):
+ old master prints and was greatly copied and imitated. The name assigned to him by art historians, Master E. S., is derived from the monogram, E. S., which appears on eighteen of his prints (variants appear on others). The title, Master, is used for unidentified artists who operated independently. He was probably the first printmaker to place his initials on his work. Remaining signed works by E. S. indicate that he was active in printmaking from 1450 to 1467, the latest date to appear on one of his prints. After this date, he is presumed to have died. He was the most distinguished German engraver before Martin Schongauer. == Life == thumb|right|250px|Lovers on 
+
+From https://en.wikipedia.org/wiki/Master_E._S. (fetched 19 Dec 2026):
+tempts to match documented persons with his initials have met with general acceptance. The term master meant someone who had completed an apprenticeship and ran his own workshop, as E. S. clearly did. Marriage and employing apprentices to learn the skills could sometimes also be requirements. E. S. probably came from a background and training as a goldsmith, rather than as a painter. He sometimes used goldsmith punches in his prints (for example, to make the circles on the borders of the clothes in the Delilah print above) and some works are clearly designs for metalwork. He was the first printmaker to sign his prints with an engraved monogram, which 
+
+Evidence strings:
+He was probably the first printmaker to place his initials on his work.
+probably came from a background and training as a goldsmith

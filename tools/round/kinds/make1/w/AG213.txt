@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-100.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ted to the surface. If this is not possible, treadmills will be installed underground. Instead of lifting weights, similar machines use chains of buckets to lift water. Agricola also describes several designs of piston force pumps, which are either man or animal-powered, or powered by water wheels. Because these pumps can only lift water about 24 feet, batteries of pumps are required for the deepest mines. Water pipe designs are also covered in this section. Designs of wind scoop for ventilating shafts or forced air using fans or bellows are also described. Finally, ladders and lifts using wicker cages are used to get miners up and down shafts. ===Book VII: On the assaying of ore=== thumb|left|uprigh
+
+Evidence strings:
+De re metallica
+1556
+Because these pumps can only lift water about 24 feet, batteries of pumps are required for the deepest mines.

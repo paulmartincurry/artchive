@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Hyakki_Yako_1.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Hyakki Yako-- Night Parade With One Hundred Demons scroll.  Yokai, youkai.}}
+|Source=Japan
+|Author={{unknown|Author}}
+|Date={{complex date|or|16|17|precision1=century|precision2=century}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+
+[[Category:Hyakki Yagyō Emaki (International Research Center for Japanese Studies)]]
+
+From https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D (fetched 19 Dec 2026):
+ling and art, a great deal of folklore has developed around the concept, making it difficult if not impossible to isolate any canonical meanings. One legend of recent vintage states that "every year the yōkai Nurarihyon, will lead all of the yōkai through the streets of Japan during summer nights." Anyone who comes across the procession would perish or be spirited away by the yōkai, unless protected by exorcism scrolls handwritten by Onmyōji spell-casters. It is said that only an onmyōji clan head is strong enough to pass Nurarihyon's Hyakki Yagyō unharmed. According to another account in the Shūgaishō (拾芥抄), a medieval Japanese encyclopedia, the only way to be kept safe from
+
+Evidence strings:
+Night Parade With One Hundred Demons scroll
+precision1=century
+Anyone who comes across the procession would perish or be spirited away by the yōkai

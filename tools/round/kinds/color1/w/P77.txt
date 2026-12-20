@@ -1,0 +1,100 @@
+Record (https://www.loc.gov/pictures/item/2018680727/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03988
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21286
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11286
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01286
+title: Panag i. V riznit s i e  Ipat evskago monastyri a . Kostroma
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680727/
+other_control_numbers: 20770920
+other_control_numbers: prk2000001993
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, between Yaroslavl, Vladimir, and Kostroma, Russian Empire, LOT 10341, no. 510.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:41:26Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680727/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: Panagias [enkolpia]. In the vestry of the Ipatevskii Monastery. Kostroma
+id: 2018680727
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6510 [P&P] LOT 10341,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Ipat%20evski%20%20monastyr%20%20%28Kostroma%2C%20Kostromskai%20a%20%20oblast%20%2C%20Russia%29--Exhibitions%20%26%20displays.
+subjects.title: Ipat evski  monastyr  (Kostroma, Kostromskai a  oblast , Russia)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Enkolpia.
+subjects.title: Enkolpia.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Kostroma%20%28Kostromskai%20a%20%20oblast%20%29
+subjects.title: Russia (Federation)--Kostroma (Kostromskai a  oblast )
+source_modified: 2020-09-21T21:34:36Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03988 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21286 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11286 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01286 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988_150px.jpg
+date: 1911.
+created: 2020-10-06T05:41:19Z
+control_number: 2018680727
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Kostroma%20%28Kostromskai%20a%20%20oblast%20%29
+place.title: Russia (Federation)--Kostroma (Kostromskai a  oblast )
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03988
+resource.medium_s: 75704
+resource.small_s: 8896
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988v.jpg
+resource.item: 03988
+resource.larger_s: 25315420
+resource.large_s: 191484
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03988u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03988_150px.jpg
+resource.id: ppmsc.03988
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03988/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21200/21286r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21286
+resource.medium_s: 140075
+resource.small_s: 75697
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok
+
+Evidence strings:
+Panagias [enkolpia]. In the vestry of the Ipatevskii Monastery. Kostroma

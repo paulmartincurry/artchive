@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Johann_Jakob_Hauswirth_Alpaufzug.png), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Scherenschnitt «Alpaufzug» von Johann Jakob Hauswirth}}{{en|1=Paper cutting representing the ascent to the alp and cheesemaking. It also represents altitudinal zonation, with deciduous trees, like oaks, on the bottom, and coniferous trees, like firs, on the top.}}
+|date=1867
+|source=Heft 1-3, Band 22, Zeitschrift für schweizerische Archäologie und Kunstgeschichte
+|author=Johann Jakob Hauswirth
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-100-1923}}
+
+[[Category:Paper cutting]]
+[[Category:1867 works in Switzerland]]
+[[Category:Art of Switzerland]]
+[[Category:Transhumance in Switzerland]]
+[[Category:Cheesemaking in art]]
+[[Category:Altitudinal vegetation zones]]
+
+From https://en.wikipedia.org/wiki/de_Johann_Jakob_Hauswirth (fetched 19 Dec 2026):
+ Die Alpauffahrt ist ein immer wiederkehrendes Motiv, welches er meistens als symmetrischen Faltschnitt darstellt. Hauswirth benützte ausser dem schwarzen Glanzpapier auch farbige Papiere aller Art. Seine Werke verkaufte, verschenkte und tauschte er im Pays d’Enhaut an Dorfbewohner und Arbeitgeber. Die Entdeckung von Hauswirths Werk verdankt man Théodore Delachaux. Dieser verbrachte am Anfang des 20. Jahrhunderts einige Zeit im Pays d’Enhaut. Dort war auch sein Bruder Constant Delachaux (1875–1952) als Arzt tätig und Mitbegründer eines 1907 erbauten Kurhotels in Château-d’Oex. Die Brüder kauften Werke von Hauswirth, meistens von privaten Besitzern, um eigene
+
+From https://en.wikipedia.org/wiki/Scherenschnitte (fetched 19 Dec 2026):
+e play by Paul Pörtner|Shear Madness}} thumb| thumb| Scherenschnitte ({{IPA|de|ˈʃeːʁənˌʃnɪtə}}), which means "scissor cuts" in German, is the art of paper cutting design. The artwork often has rotational symmetry within the design, and common forms include silhouettes, valentines, and love letters. The art tradition was founded in Switzerland and Germany in the 16th century and was brought to Colonial America in the 18th century by Swiss and German immigrants who settled primarily in Pennsylvania. == See also == * Jewish paper cutting * Chinese paper cutting * Kurpie paper cutout * Papel picado ==Further reading== *Gilpin, Sandra. "Scherenschnitte and Fraktur." Pennsy
+
+Evidence strings:
+Alpaufzug
+deciduous trees, like oaks, on the bottom, and coniferous trees, like firs, on the top
+Die Entdeckung von Hauswirths Werk verdankt man Théodore Delachaux
+The art tradition was founded in Switzerland and Germany in the 16th century

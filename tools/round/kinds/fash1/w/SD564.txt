@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Houghton_Typ_915.14.7700_-_Sports_%26_divertisements,_Tango.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sheet music from ''Sports & divertisements'', 1914, a collaborative art and music project by Charles Martin (1884-1934) and Erik Satie (1866-1925). [http://id.lib.harvard.edu/aleph/006050264/catalog Houghton Typ 915.14.7700, Houghton Library, Harvard University]}}
+|date=1914
+|source=[http://id.lib.harvard.edu/aleph/006050264/catalog Houghton Typ 915.14.7700, Houghton Library], Harvard University<br />
+{{institution:Houghton Library}}
+|author=Erik Satie (composer)
+|permission=This is a media file that Houghton Library believes to be in the public domain of the United States. This applies to a work published before January 1, 1923, or the unpublished work of an author who died more than 70 years ago. Houghton Library and Harvard University claim no rights in this photographic reproduction of the work, and the image is free to download and reproduce for any use, commercial or non-commercial, without any further permission required. We request that where these media files are used, the Houghton Library is credited as the source of the materials. '''Please include this citation''': "Typ 915.14.7700, Houghton Library, Harvard University" as its source. In the event that any of the media files infringes your rights or the rights of any third parties, or file is not properly identified or acknowledged, we would like to hear from you so we may make any necessary alterations. In this event, please contact: Houghton_Library@harvard.edu.
+|other_versions={{Image extracted|1=Satie sports tango score.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old}}
+
+[[Category:Sports et Divertissements]]
+[[Category:Musical autographs by Erik Satie]]
+[[Category:Media in the Houghton Library, Harvard University]]
+
+From https://en.wikipedia.org/wiki/Sports_et_divertissements (fetched 19 Dec 2026):
+ing plunging scales. The squeamish one feels sick afterwards but is told, "That proves you needed to have some fun." thumb|Satie's score for Le Tango === 17. Le Tango (perpétuel) (The [Perpetual] Tango) === Marked Modéré & très ennuyé (Moderately & with great boredom). Satie's satirical look at the tango craze that swept Western Europe in the pre-World War I era. On January 10, 1914, Archbishop of Paris Léon-Adolphe Amette denounced the dance as immoral and forbade it to practicing Catholics. In his text Satie appears to agree with the cleric's ruling by calling the tango "the Dance of the Devil", but th
+
+From https://en.wikipedia.org/wiki/Sports_et_divertissements (fetched 19 Dec 2026):
+ed a copy of the program. Patrick Gowers, writing for The New Grove Dictionary of Music and Musicians in 1980, described the multi-faceted yet intimate nature of Sports et divertissements as "a private art that tends to resist public performance." Steven Moore Whiting elaborated on this, citing the eternally self-repeating Le Tango as proof of the impossibility of performing Sports as literally written. He argued: "The music can be played, but not the pictures or narratives. The 'work' is the composite of (or contrapuntal interplay between) verbal preface, musical preamble, drawings, illustrative piano pieces (which seldom ag
+
+From https://en.wikipedia.org/wiki/Sports_et_divertissements (fetched 19 Dec 2026):
+e work's release was further delayed as Vogel worked out a settlement with La Sirène. thumb|Charles Martin, La Pêche (Fishing), 1923 edition A decade after its conception, Sports et divertissements was finally published in late 1923 in an edition of 900 numbered portfolio copies, on handmade paper. Facsimiles of Satie's scores (in black and red ink) appeared in all, but Martin's artwork was presented in three different print runs. The very rare first set, copies 1 to 10, included both Martin's original 1914 illustrations and his 1922 pochoir prints, his engraved Table of Contents and individual title pages, and cameos decorating the latter. These bibliophile 
+
+Evidence strings:
+Sheet music from
+Erik Satie (composer)
+tango craze
+eternally self-repeating Le Tango
+Facsimiles of Satie's scores (in black and red ink) appeared in all

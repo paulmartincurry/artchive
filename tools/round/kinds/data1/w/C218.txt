@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_relative_aux_choix_de_l'emplacement_d'un_nouvel_H%C3%B4tel_des_Postes_de_Paris.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Figurative map concerning the choice of the location of a new Paris Post Office Hotel
+|Source={{gallica|btv1b53099759v}}
+|Date=1865
+|Author={{Creator:Charles Joseph Minard}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired |deathyear= 1870}}
+
+[[Category:Charles Joseph Minard]]
+
+From https://en.wikipedia.org/wiki/Charles_Joseph_Minard (fetched 19 Dec 2026):
+endent of the School of Bridges and Roads, where he continued to serve through 1836. While there he was awarded the cross of the Legion of Honor. From 1839 he was inspector of the Corps of Bridges, and from 1846 inspector general and a permanent member of the Conseil général des ponts et chaussées. He retired in 1851 at the mandatory retirement age of 70, after which he dedicated himself to private research, including most famously the creation of a comprehensive body of statistical maps.{{rp|11}} === Information graphics === Minard created 51 thematic maps during his lifetime and is considered "a cartographic pioneer in many respects". ====Early works==== {{multiple image | align = right | width = 22
+
+Evidence strings:
+Figurative map concerning the choice of the location of a new Paris Post Office Hotel
+Date=1865
+He retired in 1851 at the mandatory retirement age of 70, after which he dedicated himself to private research

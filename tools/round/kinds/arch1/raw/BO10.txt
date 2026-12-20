@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{artwork
+|title= Cénotaphe de style égyptien
+|Date = {{other date|~|1786}}
+|artist = {{Creator:Étienne-Louis Boullée}}
+|institution = {{Institution:Bibliothèque nationale de France}}
+|source = http://expositions.bnf.fr/boullee/arret/d6/index.htm
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1799}}
+
+[[Category:Étienne-Louis Boullée|Cenotaphe egyptien]]
+[[Category:Architectural drawings from France]]
+[[Category:Egyptian Revival architecture in France]]

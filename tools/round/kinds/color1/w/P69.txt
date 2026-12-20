@@ -1,0 +1,106 @@
+Record (https://www.loc.gov/pictures/item/2018680364/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03942
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21217
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11217
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01217
+title: Sushka si e te  na oz. Seliger
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680364/
+other_control_numbers: 20770545
+other_control_numbers: prk2000001628
+notes.note: In album "No. 31" is crossed out and changed to "Catalog 47." Russian note means: 3D 1/3=2B/3. Catalog 31, to this catalog D. Other numbers above print: 3D 3/3 and 1A/5.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, from its source in the Valdai Hills to Kalyazin, Russian Empire, LOT 10339, no. 32.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:48:14Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680364/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Drying nets on Lake Seliger
+id: 2018680364
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6206 [P&P] LOT 10339,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Lakes%20%26%20ponds.
+subjects.title: Lakes & ponds.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Fishing%20nets.
+subjects.title: Fishing nets.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Seliger%2C%20Lake.
+subjects.title: Russia (Federation)--Seliger, Lake.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+source_modified: 2020-09-21T21:29:39Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03942 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21217 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11217 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01217 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942_150px.jpg
+date: [1910]
+created: 2020-10-06T07:48:07Z
+control_number: 2018680364
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Seliger%2C%20Lake
+place.title: Russia (Federation)--Seliger, Lake
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03942
+resource.medium_s: 75005
+resource.small_s: 8694
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942v.jpg
+resource.item: 03942
+resource.larger_s: 28470264
+resource.large_s: 179035
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03942u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03942_150px.jpg
+resource.id: ppmsc.03942
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03942/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21200/21217r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21217
+resource.medium_s: 126086
+resource.small_s: 75159
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21200/21217v.jpg
+resource.item: 21217
+resource.larger_s: 42545654
+resource.large_s: 620025
+resource.larger: https://tile.loc.gov/storage-services/maste
+
+Evidence strings:
+Drying nets on Lake Seliger
+Views along the upper Volga River

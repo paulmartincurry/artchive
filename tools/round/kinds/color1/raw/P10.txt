@@ -1,0 +1,145 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03954
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21043
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11043
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01043
+title: Krest i a nsk i a  di e vushki. [Rossi skai a  imperii a ]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018678943/
+other_control_numbers: 20765069
+other_control_numbers: prk2000000200
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Mariinskii Canal and river system, Russian Empire, LOT 10332-A, no. 227.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+notes.note: Published in: "The World and Its Cultures" chapter of the ebook Great Photographs from the Library of Congress, 2013.
+modified: 2020-10-06T07:58:33Z
+summary: Three young women offer berries to visitors to their izba, a traditional wooden house, in a rural area along the Sheksna River, near the town of Kirillov.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018678943/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1909]
+title_translation: Peasant girls. [Russian Empire]
+id: 2018678943
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 5251 [P&P] LOT 10332-A,
+sort_date: 1909
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Girls.
+subjects.title: Girls.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Clothing%20%26%20dress.
+subjects.title: Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Peasants.
+subjects.title: Peasants.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Berries.
+subjects.title: Berries.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga-Baltic%20Waterway.
+subjects.title: Russia (Federation)--Volga-Baltic Waterway.
+source_modified: 2020-09-21T21:16:49Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03954 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21043 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11043 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01043 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954_150px.jpg
+date: [1909]
+created: 2020-10-06T07:58:27Z
+control_number: 2018678943
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga-Baltic%20Waterway
+place.title: Russia (Federation)--Volga-Baltic Waterway
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1909]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03954
+resource.medium_s: 145036
+resource.small_s: 13780
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954v.jpg
+resource.item: 03954
+resource.larger_s: 28621310
+resource.large_s: 322894
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03954u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03954_150px.jpg
+resource.id: ppmsc.03954
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03954/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21000/21043r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21043
+resource.medium_s: 179107
+resource.small_s: 79059
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21000/21043v.jpg
+resource.item: 21043
+resource.larger_s: 41112054
+resource.large_s: 1042184
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21000/21043u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21000/21043_150px.jpg
+resource.id: prokc.21043
+resource.link: https://www.loc.gov/pictures/resource/prokc.21043/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11000/11043r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11043
+resource.medium_s: 97698
+resource.small_s: 6860
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11000/11043v.jpg
+resource.item: 11043
+resource.larger_s: 12300536
+resource.large_s: 478753
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11000/11043u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11000/11043_150px.jpg
+resource.id: prok.11043
+resource.link: https://www.loc.gov/pictures/resource/prok.11043/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01000/01043r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01000/01043a.tif
+resource.largest_s: 71332302
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01043
+resource.medium_s: 47841
+resource.small_s: 3529
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01000/01043v.jpg
+resource.item: 01043
+resource.larger_s: 35700066
+resource.large_s: 240903
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01000/01043u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01000/01043_150px.jpg
+resource.id: prok.01043
+resource.link: https://www.loc.gov/pictures/resource/prok.01043/

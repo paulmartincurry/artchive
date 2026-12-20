@@ -1,0 +1,112 @@
+Record (https://www.loc.gov/pictures/item/2018679518/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03971
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20540
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10540
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00540
+title: Stoli a rny  t s ekh dli a  vydi e lki nozhen pri Zlatoustovskom zavodi e
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679518/
+other_control_numbers: 20769667
+other_control_numbers: prk2000000780
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-A, no. 256.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:28:02Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018679518/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Joining shop for the production of scabbards at the Zlatoust plant
+id: 2018679518
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4238 [P&P] LOT 10335-A,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Workshops.
+subjects.title: Workshops.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Machinery.
+subjects.title: Machinery.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Factories.
+subjects.title: Factories.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region.
+subjects.title: Russia (Federation)--Ural Mountains Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Zlatoust.
+subjects.title: Russia (Federation)--Zlatoust.
+source_modified: 2020-09-21T21:30:05Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03971 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20540 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10540 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00540 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971_150px.jpg
+date: [1910]
+created: 2020-10-06T07:27:55Z
+control_number: 2018679518
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region
+place.title: Russia (Federation)--Ural Mountains Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Zlatoust
+place.title: Russia (Federation)--Zlatoust
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03971
+resource.medium_s: 102610
+resource.small_s: 13272
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971v.jpg
+resource.item: 03971
+resource.larger_s: 27888826
+resource.large_s: 213974
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03971u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03971_150px.jpg
+resource.id: ppmsc.03971
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03971/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20500/20540r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20540
+resource.medium_s: 155854
+resource.small_s: 78487
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20500/20540v.jpg
+resource.item: 20540
+resource.larger_s: 42342438
+resource.large_s: 725924
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20500/20540u.tif
+resource.aggregate: prokc
+
+
+From https://en.wikipedia.org/wiki/Sergey_Prokudin-Gorsky (fetched 19 Dec 2026):
+s and factories of an emerging industrial power, to the daily life and work of Russia's diverse population. It has been estimated from Prokudin-Gorsky's personal inventory that before leaving Russia, he had about 3,500 negatives. Upon leaving the country and exporting all his photographic material, about half of the photos were confiscated by Russian authorities for containing material they deemed strategically sensitive for war-time Russia. According to Prokudin-Gorsky's notes, the photos left behind were not of interest to the general public. Some of Prokudin-Gorsky's negatives were given away, and some he hid on his departure. Outside the Library of Congress collection, none has yet been found. By the time of Pr
+
+Evidence strings:
+Joining shop for the production of scabbards at the Zlatoust plant
+about half of the photos were confiscated by Russian authorities for containing material they deemed strategically sensitive

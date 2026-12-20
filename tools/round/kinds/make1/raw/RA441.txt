@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Ramelli windlass well}}
+|Source=[https://books.google.com/books?id=DzgBU0-Y7a0C&pg=PA22&dq=Taccola+China&as_brr=3&hl=en#PPA24,M1]
+|Author=Ramelli, 1588
+|Date=1588
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:16th-century technical drawings]]
+[[Category:Historical cutaway drawings]]
+[[Category:1588 drawings]]
+[[Category:Technology in the 1580s]]
+[[Category:Paintings from Italy]]
+[[Category:Windlasses]]
+[[Category:Agostino Ramelli]]

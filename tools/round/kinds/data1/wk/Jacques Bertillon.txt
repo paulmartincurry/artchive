@@ -1,0 +1,61 @@
+{{Short description|French demographer (1851–1922)}}
+{{Use dmy dates|date=January 2020}}
+{{Infobox person
+| name            = Jacques Bertillon
+| image           = Jacques Bertillon.png
+| alt             = 
+| caption         = 
+| birth_name      = 
+| birth_date      = {{Birth date|1851|11|11|df=yes}}
+| birth_place     = [[Paris]], France
+| death_date      = {{Death date and age|1922|07|04|1851|11|11|df=yes}}
+| death_place     = Paris, France
+| death_cause     = 
+| other_names     = 
+| occupation      = Statistician, demographer
+| employer        = 
+| years_active    = 
+| known_for       = 
+| notable_works   = 
+| spouse          = [[Caroline Schultze]]
+| children        = 2, including [[Suzanne Bertillon]]
+| father          = [[Louis Bertillon]]
+| relatives       = [[Alphonse Bertillon]] (brother)
+| awards          = 
+| alma_mater      = 
+}}
+'''Jacques Bertillon''' (11 November 1851 &ndash; 4 July 1922) was a French [[statistician]] and [[demography|demographer]].<ref>{{Cite journal |last=D. |first=D. R. |date=1897 |editor-last=Bertillon |editor-first=Jacques |title=Bertillon's Treatise |url=https://www.jstor.org/stable/2276591 |journal=Publications of the American Statistical Association |volume=5 |issue=37 |pages=226–227 |doi=10.2307/2276591 |issn=1522-5437|url-access=subscription }}</ref>
+ 
+Born in [[Paris]], Bertillon was the son of statistician [[Louis Bertillon]] and the older brother of [[Alphonse Bertillon]]. He was educated as a [[physician]] but turned to [[statistical analysis]]. In 1880 he wrote ''La Statistique humaine en France''. In 1891-93 he chaired a committee that introduced the Bertillon Classification of Causes of Death, which was adopted by several countries; it was the precursor to today's [[International Statistical Classification of Diseases and Related Health Problems|International Statistical Classification of Diseases (ICD)]]<ref>{{cite web|url=https://www.who.int/classifications/icd/en/HistoryOfICD.pdf |archive-url=https://web.archive.org/web/20041017011548/http://www.who.int/classifications/icd/en/HistoryOfICD.pdf |url-status=dead |archive-date=17 October 2004 |title=History of ICD|website=WHO}} </ref> which continues to be published by the [[World Health Organization]]. By comparing statistics from different European countries he discovered the correlation between suicide rates and divorces, claiming that both phenomena were associated with social disequilibrium, ideas influencing [[Émile Durkheim]] in his work ''[[Suicide (Durkheim book)|Suicide]]''.
+
+Bertillon married the physician [[Caroline Schultze]]; they had two daughters.<ref name=Offen>{{citation|last=Offen|first=Karen M.|title=European Feminisms, 1700–1950: A Political History|location=Stanford, CA|publisher=Stanford University Press|year=2000|page=177|isbn=9780804734202|url=https://books.google.com/books?id=snlkEXmo_mYC&pg=PA177}}</ref>
+
+He died in Paris on 4 July 1922. Anticipating his death, he prepared a letter to several newspaper editors which stated "When you receive this I will no longer exist," and respectfully requested an obituary for himself.<ref>{{Cite news |url=https://www.newspapers.com/clip/41563685/bertillon_is_buried/ |title=Bertillon is Buried |work=[[Brooklyn Daily Eagle]] |location=Paris |page=6 |date=1922-07-08 |access-date=2020-01-02 |via=Newspapers.com}}</ref><ref>{{Cite news |url=https://www.newspapers.com/clip/41563395/foreign_news/ |title=Foreign News |work=[[New York Daily News]] |page=3 |date=1922-07-08 |access-date=2020-01-02 |via=Newspapers.com}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Internet Archive author |sname=Jacques Bertillon}}
+* {{cite news
+ | first = Jacques
+ | last = Bertillon
+ | title = New analysis of French crime.
+ | url = https://timesmachine.nytimes.com/timesmachine/1913/11/30/100079367.pdf
+ | work = New York Times
+ | page = XX10
+ | date = 1913-11-30
+ | access-date = 2007-09-20
+ 
+ }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Bertillon, Jacques}}
+[[Category:1851 births]]
+[[Category:1922 deaths]]
+[[Category:French statisticians]]
+[[Category:French demographers]]
+
+
+{{france-mathematician-stub}}

@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{artwork
+|title= Projet pour l'Opéra de Paris
+|Date = 1781
+|artist = {{Creator:Étienne-Louis Boullée}}
+|institution = {{Institution:Bibliothèque nationale de France}}
+|source = http://passerelles.bnf.fr/batiments/boullee_planche.php
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-auto-expired|deathyear=1799}}
+
+[[Category:Étienne-Louis Boullée|Opera]]
+[[Category:Opera house elevations]]
+[[Category:1781 in Paris]]
+[[Category:Architectural drawings of Paris]]
+[[Category:Unexecuted projects for Opéra de Paris]]

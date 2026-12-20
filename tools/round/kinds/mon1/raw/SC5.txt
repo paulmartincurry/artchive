@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Yokai, youkai
+|Source= Japan
+|Date= {{other date|between|1700|1899}}
+|Author= {{unknown|author}}|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|1=PD-old-auto-expired|deathyear=|country=Japan}}
+
+[[Category:Bakemono Zukushi Emaki (International Research Center for Japanese Studies)]]

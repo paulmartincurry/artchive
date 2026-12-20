@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Psalteries from the Cantigas de Santa Maria, Musician's Codex, page Bl-2 096V}}
+|date=1280 A.D.
+|source=Cantigas de Santa Maria, Musician's Codex
+ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+original manuscript: [https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=203 Page 096V of the Codex of the musicians]
+|author=Original from The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Psalteries in paintings]]
+[[Category:Box zithers]]
+[[Category:Codex of the musicians]]

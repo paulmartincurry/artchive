@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scene titled Arma Artis "Weapons of the Art": Two golden suns with man-like faces, one displayed on a shield. The borders are adorned with two monkeys, one of whom plays the lute, birds, and flowers.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

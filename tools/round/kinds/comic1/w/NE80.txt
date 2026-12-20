@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1906-10-07.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''[[w:Little Nemo|Little Nemo]]'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1906-10-07
+|Author=[[Winsor McCay]]
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1906]]
+[[Category:Comics of elephants]]
+[[Category:Automobiles in art]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+Peter Newell (The Naps of Polly Sleepyhead), Frank King (Bobby Make-Believe), Clare Briggs (Danny Dreamer) or George McManus (Nibsy the Newsboy in Funny Fairyland). Through the Paris edition of the New York Herald, his influence reached France and other European countries. In children's literature, Maurice Sendak said that this strip inspired his book In the Night Kitchen, and William Joyce included several elements from Little Nemo in his children's book Santa Calls, including appearances by Flip and the walking bed. Another tribute to Little Nemo is the comic, then made into a short film, Little Remo in Pinchmeland, by Ellen Duthie and Daniela Martagón. The charac
+
+Evidence strings:
+Date=1906-10-07
+Maurice Sendak said that this strip inspired his book In the Night Kitchen

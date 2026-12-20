@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Draco_and_Ursa_Minor.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Draco (constellation)|Draco]] and [[:en:Ursa Minor|Ursa Minor]]",  plate 1 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10050}}
+|Date=1825
+|Author={{Creator:Sidney Hall}} Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Draco and Ursa Minor.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Draco and Ursa Minor.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Draco and Ursa Minor - Original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Draco (constellation) in art]]
+[[Category:Ursa Minor in art]]
+[[Category:Urania's Mirror]]
+[[Category:Adam Cuerden's restorations]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+, Sextans [here Sextans Uraniæ], Hydra, Lupus, Centaurus, Antlia [here Antlia Pneumatica], and Pyxis [here Pyxis Nautica]), the now-subdivided Argo Navis, and the former constellations Noctua and Felis.]] Urania's Mirror; or, a view<!-- ** sic, see File:Advertisement for Urania's Mirror.png. ** --> of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.<!--Sometimes given as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designe
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+ia's Mirror; or, a view<!-- ** sic, see File:Advertisement for Urania's Mirror.png. ** --> of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.<!--Sometimes given as "circa 1825"--> They are illustrations based on Alexander Jamieson's A Celestial Atlas, but the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars. They were engraved by Sidney Hall, and were said to be designed by "a lady", but have since been identified as the work of the Reverend Richard Rouse Bloxam, an assistant master at Rugby School. The cover of the box-set depicts Urania, the muse of astronomy. It originally came with a book entitled
+
+Evidence strings:
+plate 1
+of the Heavens is a set of 32 astronomical star chart cards, first published in November 1824.
+the addition of holes punched in them allow them to be held up to a light to see a depiction of the constellation's stars

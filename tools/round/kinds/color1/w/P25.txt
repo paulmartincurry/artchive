@@ -1,0 +1,99 @@
+Record (https://www.loc.gov/pictures/item/2018679475/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04425
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20507
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10507
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00507
+title: Formovka khudozhestvennago lit i a . [Kasli]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04425r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679475/
+other_control_numbers: 20769624
+other_control_numbers: prk2000000737
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Production of Artistic Casting. Founded in 1747, the Kasli Iron Works, was located in the heart of the Ural Mountains between the cities of Ekaterinburg and Cheliabinsk a region rich in iron ore. The plant was known for the high quality of its cast iron products and for its highly-skilled work force, which numbered over three thousand persons at the time this photograph was taken.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-A, no. 212.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:27:55Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679475/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04425_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Molding of an artistic casting. [Kasli Iron Works]
+id: 2018679475
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4207 [P&P] LOT 10335-A,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Men--Employment.
+subjects.title: Men--Employment.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=molds%20%28shaping%20tools%29
+subjects.title: molds (shaping tools)
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Interiors.
+subjects.title: Interiors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Iron%20industry.
+subjects.title: Iron industry.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Factories.
+subjects.title: Factories.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region.
+subjects.title: Russia (Federation)--Ural Mountains Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Kasli.
+subjects.title: Russia (Federation)--Kasli.
+source_modified: 2020-09-21T21:22:06Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04425 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20507 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10507 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00507 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04425_150px.jpg
+date: [1910]
+created: 2020-10-06T07:27:47Z
+control_number: 2018679475
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region
+place.title: Russia (Federation)--Ural Mountains Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Kasli
+place.title: Russia (Federation)--Kasli
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04425r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04425
+resource.medium_s: 56367
+resource.small_s: 9030
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04425v.jpg
+resource.item: 04425
+resource.larger_s: 28296566
+resource.large_s: 122337
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04425u.tif
+resource.aggr
+
+Evidence strings:
+Founded in 1747, the Kasli Iron Works
+which numbered over three thousand persons at the time this photograph was taken

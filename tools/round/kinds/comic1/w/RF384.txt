@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Dream_of_the_Rarebit_Fiend_1905-01-07.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-01-07 by [[w:Winsor McCay|Winsor McCay]]}}
+|date=1905-01-07
+|source=''The Complete Dream of the Rarebit Fiend (1904-1913)''  (2007 {{ISBN|978-3000207518}}) edited by Ulrich Merkl (on included CD)
+|author=Winsor McCay
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Gigantism in art]]
+[[Category:Statue of Liberty in art]]
+[[Category:Illustrations of New York City]]
+[[Category:Flatiron Building (New York City) in art]]
+[[Category:New York City Subway in art]]
+[[Category:Wall Street in art]]
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+paper comic strip by American cartoonist Winsor McCay, begun September 10, 1904. It was McCay's second successful strip, after Little Sammy Sneeze secured him a position on the cartoon staff of the New York Herald. Rarebit Fiend appeared in the Evening Telegram, a newspaper published by the Herald. For contractual reasons, McCay signed the strip with the pen name "Silas". The strip had no continuity or recurring characters, but a recurring theme: a character has a nightmare or other bizarre dream, usually after eating a Welsh rarebit—a cheese-on-toast dish. The character awakens in the closing panel and regrets having eaten the rarebit. The dreams often reveal unfla
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+ittle Sammy Sneeze |followed by = Little Nemo }} Dream of the Rarebit Fiend is a newspaper comic strip by American cartoonist Winsor McCay, begun September 10, 1904. It was McCay's second successful strip, after Little Sammy Sneeze secured him a position on the cartoon staff of the New York Herald. Rarebit Fiend appeared in the Evening Telegram, a newspaper published by the Herald. For contractual reasons, McCay signed the strip with the pen name "Silas". The strip had no continuity or recurring characters, but a recurring theme: a character has a nightmare or other bizarre dream, usually after eating a Welsh rarebit—a cheese-on-toast dish. The character awakens in the closin
+
+Evidence strings:
+date=1905-01-07
+For contractual reasons, McCay signed the strip with the pen name "Silas".
+Rarebit Fiend appeared in the Evening Telegram, a newspaper published by the Herald.

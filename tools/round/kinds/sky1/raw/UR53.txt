@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Crop of "[[:en:Canis Major|Canis Major]], [[:en:Lepus (constellation)|Lepus]], [[:en:Columba Noachi|Columba Noachi]] & [[:en:Cela Sculptoris|Cela Sculptoris]]",  plate 30 in ''[[:en:Urania's Mirror|Urania's Mirror]]'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10075}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+*Restoration by [[User:Adam Cuerden|Adam Cuerden]]
+*Crop by [[User:Crisco 1492|Crisco 1492]]
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris - original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100}}
+
+[[Category:Canis Major in art]]
+[[Category:Lepus (constellation) in art]]
+[[Category:Columba in art]]
+[[Category:Caelum (constellation)]]
+[[Category:Urania's Mirror]]

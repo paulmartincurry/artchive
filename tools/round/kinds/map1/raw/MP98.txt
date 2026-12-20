@@ -1,0 +1,44 @@
+
+{{Assessments|featured=1}}
+=={{int:filedesc}}==
+{{Artwork
+ |artist             =Ohara, Kisaburō 
+ |author             =
+ |title              ='''Europe and Asia ''' <br> Full TItle: A Humorous Diplomatic Atlas of Europe and Asia 
+ |description        =
+{{en|1=An anti-Russian satirical map produced by a Japanese student at Keio University during the Russo-Japanese War. Manturia / China / Tibet / Turkestan / Formosa}}
+ |date               =1904
+ |medium             =
+|dimensions         =(cm, H x W) 42 x 57 
+ |institution        ={{Institution:Cornell University Library}}
+ |department         = Division of Rare & Manuscript Collections:[https://persuasivemaps.library.cornell.edu/ Persuasive Cartography: The PJ Mode Collection]
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =[https://digital.library.cornell.edu/catalog/ss:3293791 See the Collector's Notes]. 
+ |accession number   =1145.01 
+ |place of creation  =
+ |source             =Harmon 2004, 116-17<br>[https://persuasivemaps.library.cornell.edu/ Cornell University: Persuasive Cartography: The PJ Mode Collection]
+
+
+ |permission         =
+ |other_versions     ={{Image extracted|1=Kisaburō Ohara, Europe and Asia Octopus Map, 1904 Cornell CUL PJM 1145 01 (cropped).jpg}}
+ |references         =For full details, see PJ. Mode, [http://persuasivemaps.library.cornell.edu/content/references "References"]
+ |wikidata           =
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-100-expired}}
+[[Category:Images from Cornell University Library]]
+[[Category:Cornell: Persuasive Cartography: The PJ Mode Collection]]
+[[Category:A Humorous Diplomatic Atlas of Europe and Asia]]
+
+[[Category:Featured pictures of Japan]]
+[[Category:Featured pictures of New York (state)]]
+[[Category:Featured maps of Russia]]
+[[Category:Featured Pictures by EVDiam]]
+[[Category:Featured pictures in the public domain]]
+[[Category:Maps in political cartoons]]

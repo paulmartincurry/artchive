@@ -1,0 +1,27 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1919-12-21_original.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1919-12-21}}
+|date=1919-12-21
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1919 in comics]]
+[[Category:1919 cartoons of the United States]]
+[[Category:Original art of comic strips]]
+
+From https://en.wikipedia.org/wiki/Krazy_Kat (fetched 19 Dec 2026):
+y and a short-tempered mouse named Ignatz. Krazy nurses an unrequited love for the mouse, but Ignatz despises Krazy and constantly throws bricks at Krazy's head, which Krazy misinterprets as a sign of affection while uttering grateful replies such as "Li'l dollink, allus f'etful", or "Li'l ainjil". A third principal character, Officer Bull Pupp, often appears and attempts to protect Krazy by thwarting Ignatz's attempts and imprisoning him. Later on, Officer Pupp falls in love with Krazy. Despite the slapstick simplicity of the general premise, Krazy Kat was one of the first comics to be widely praised by intellectuals and treated as "serious" art, because of Herriman's detailed characterization, combined with visual and verbal creati
+
+Evidence strings:
+date=1919-12-21
+original
+A third principal character, Officer Bull Pupp, often appears and attempts to protect Krazy by thwarting Ignatz's attempts and imprisoning him.

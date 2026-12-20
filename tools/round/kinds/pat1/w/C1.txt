@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:A._Malsin's_Amusement_Apparatus_-_NARA_-_109181711.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = A. Malsin's Amusement Apparatus
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 109181711
+ | Local identifier        = 889472
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1908-06-02
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Technical drawings from the US National Archives and Records Administration]]
+
+Evidence strings:
+Date = 1908-06-02

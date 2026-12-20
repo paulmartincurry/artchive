@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Pentacles_09.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Nine of Pentacles card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Pamela_Colman_Smith (fetched 19 Dec 2026):
+h artist, illustrator, writer, publisher, and occultist. She is best-known for illustrating the Rider–Waite Tarot (also known as the Rider–Waite–Smith or Waite–Smith Tarot) for Arthur Edward Waite. This tarot deck became the standard among tarot card readers, and remains the most widely used today. Smith also illustrated over 20 books, wrote two collections of Jamaican folklore, edited two magazines, and ran the Green Sheaf Press, a small press focused on women writers. ==Biography== Smith was born at 28 Belgrave Road in Pimlico, then in the county of Middlesex but now in the City of Westminster within central London. She was th
+
+Evidence strings:
+Smith also illustrated over 20 books

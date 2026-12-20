@@ -1,0 +1,157 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04849
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21890
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11890
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01890
+title: Nazar Magomet. Golodnai a  step
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680301/
+other_control_numbers: 20770479
+other_control_numbers: prk2000001565
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in Central Asia, Russian Empire, LOT 10338, no. 206.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:28:41Z
+summary: Man on horseback, posed, next to adobe structure with a dog and another horse nearby.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018680301/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Nazar Magomet. Golodnaia Steppe
+id: 2018680301
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 8090 [P&P] LOT 10338,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Men.
+subjects.title: Men.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Adobe%20buildings.
+subjects.title: Adobe buildings.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Horses.
+subjects.title: Horses.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Kazakhstan--Betpak-Dala.
+subjects.title: Kazakhstan--Betpak-Dala.
+source_modified: 2020-09-21T21:25:27Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04849 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21890 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11890 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01890 (digital file from glass neg.)
+LC-USZ62-36601 (b&w film copy neg. of print in album)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T07:28:32Z
+control_number: 2018680301
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Kazakhstan--Betpak-Dala
+place.title: Kazakhstan--Betpak-Dala
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04849
+resource.medium_s: 88454
+resource.small_s: 8996
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849v.jpg
+resource.item: 04849
+resource.larger_s: 27235924
+resource.large_s: 204857
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04800/04849u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04849_150px.jpg
+resource.id: ppmsc.04849
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04849/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21890r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21890
+resource.medium_s: 144671
+resource.small_s: 75532
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21890v.jpg
+resource.item: 21890
+resource.larger_s: 41289910
+resource.large_s: 738603
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21800/21890u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21890_150px.jpg
+resource.id: prokc.21890
+resource.link: https://www.loc.gov/pictures/resource/prokc.21890/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11890r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11890
+resource.medium_s: 72608
+resource.small_s: 5304
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11890v.jpg
+resource.item: 11890
+resource.larger_s: 12327512
+resource.large_s: 399424
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11800/11890u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11800/11890_150px.jpg
+resource.id: prok.11890
+resource.link: https://www.loc.gov/pictures/resource/prok.11890/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01890r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01800/01890a.tif
+resource.largest_s: 71673346
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01890
+resource.medium_s: 32618
+resource.small_s: 2975
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01890v.jpg
+resource.item: 01890
+resource.larger_s: 35870656
+resource.large_s: 171778
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01800/01890u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01800/01890_150px.jpg
+resource.id: prok.01890
+resource.link: https://www.loc.gov/pictures/resource/prok.01890/
+resource.note: b&w film copy neg. of print in album
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37000/3a37005r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.medium_s: 35629
+resource.small_s: 3742
+resource.large: https://memory.loc.gov/pp/notdig.gif
+resource.item: 3a37005
+resource.larger_s: 2003946
+resource.large_s: 0
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/cph/3a30000/3a37000/3a37000/3a37005u.tif
+resource.aggregate: cph
+resource.small: https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37000/3a37005_150px.jpg
+resource.id: cph.3a37005
+resource.link: https://www.loc.gov/pictures/resource/cph.3a37005/

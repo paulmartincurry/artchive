@@ -1,0 +1,35 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist             =
+ |author             = {{Creator:Charles Booth}}
+ |object type        = map
+ |description        = {{en|1=Maps Descriptive of London Poverty, Sheet 7: Inner Western District. Covering Pimlico, Westminster, Brompton, Chelsea, Mayfair, Marylebone, Paddington, Bayswater, Notting Hill, Kensington, Knightsbridge, and Belgravia.}}
+ |depicted people    =
+ |depicted place     = {{city|London}}
+ |date               = {{circa|1898–1899}}
+ |dimensions         =
+ |institution        = {{Institution:London School of Economics}}
+ |department         = [[:en:British Library of Political and Economic Science|LSE Library]]
+ |accession number   = [https://archives.lse.ac.uk/records/BOOTH/E/1/7 BOOTH/E/1/7]
+ |credit line        =
+ |inscriptions       =
+ |references         =
+ |source             = [https://www.flickr.com/photos/lselibrary/22128467044/ Flickr Commons]
+ |other_versions     =
+ |wikidata           =
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass
+ |LSE Library
+ |https://www.flickr.com/photos/35128489@N07/22128467044
+ |2016-10-02 14:50:52
+ |No known copyright restrictions
+}}
+
+[[Category:Poverty maps of the United Kingdom]]
+[[Category:Images from the LSE Library]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+[[Category:1890s maps of London]]
+[[Category:Kensington]]

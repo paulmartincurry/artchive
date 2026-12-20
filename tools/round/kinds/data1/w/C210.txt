@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:1786_Playfair_-_Chart_of_import_and_exports_of_England_to_and_from_all_North_America_from_the_year_1770_to_1782.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Chart of import and exports of England to and from all North America from the year 1770 to 1782}}
+|date=1786
+|source=The Commercial and Political Atlas, 1786 (3th ed. edition 1801)
+|author=William Playfair
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-1923}}
+
+
+
+[[Category:The Commercial and Political Atlas, 1786]]
+[[Category:Charts uploaded by User:Mdd]]
+
+From https://en.wikipedia.org/wiki/William_Playfair (fetched 19 Dec 2026):
+estment broker, economist, statistician, pamphleteer, translator, publicist, land speculator, banker, ardent royalist, de facto intelligence officer, convict, editor, blackmailer and journalist. On leaving Watt's company in 1782, he set up a silversmithing business and shop in London, which failed. In 1787 he moved to Paris, being present for the storming of the Bastille two years later. During the French Revolution, as many Frenchmen were seeking safety and opportunity, Playfair played a role in the Scioto Land sale to French settlers in the Ohio River Valley. In 1793, after earning the ire of Republican leaders, he escaped to London. In 1797 he opened "The Original Security Bank
+
+Evidence strings:
+Chart of import and exports of England to and from all North America from the year 1770 to 1782
+In 1787 he moved to Paris, being present for the storming of the Bastille two years later

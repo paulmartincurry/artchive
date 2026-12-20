@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Vierkante_gekleurde_toverlantaarnplaat,_objectnr_61368.JPG), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=
+<br><br><big>'''Objectgegevens'''</big> <br>'''Titel: ''' 	Vierkante gekleurde toverlantaarnplaat <br>'''Beschrijving:'''  	Vierkante plaat voor een toverlantaarn, glas met gekleurde afbeelding. De plaat bestaat uit twee lagen, aan elkaar bevestigd met zwart papieren plakband. Afbeelding van reus in narrenpak en vluchtende man bij appelboom. <br>'''Trefwoorden:'''  	lantaarnplaat, diapositief, 	 <br>'''Opschrift / merk:'''  	Linksboven: "14". <br>'''Datering:'''  	1900 - 1915 <br>'''Technieken:'''  	decalcomanie	 <br>'''Materiaal:'''  	glas, papier	 <br>'''Afmetingen:'''  (cm) 	hg 8,2 / br 8,2 / dp 0,4 <br>'''Associatie:'''  	optica, toverlantaarn, toverlantaarnplaatje, speelgoed, sprookje, projecteren	 <br>'''Vorm & decoratie:'''  	figuur, man, reus, boom, appel, vrucht	 <br>'''Inventarisnr:''' 	Museum Rotterdam 61368  }}
+|Date= 	{{between|1900|1915}} 
+|Source=https://museumrotterdam.nl/collectie/item/61368
+|Author=Museum Rotterdam
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-3.0}}
+
+[[Category:Magic lantern images in Museum Rotterdam]]
+
+From https://en.wikipedia.org/wiki/Magic_lantern (fetched 19 Dec 2026):
+ an early type of image projector that uses pictures—paintings, prints, or photographs—on transparent plates, usually made of glass, one or more lenses, and a light source. Because a single lens inverts an image projected through it, as in the phenomenon which inverts the image of a camera obscura, slides are inserted upside down in the magic lantern, rendering the projected image correctly oriented. It was mostly developed in the 17th century and commonly used for entertainment purposes. It was increasingly used for education during the 19th century. Since the late 19th century, smaller versions were also mass-produced as toys. The magic lante
+
+Evidence strings:
+Vierkante gekleurde toverlantaarnplaat
+1900 - 1915
+reus in narrenpak en vluchtende man bij appelboom
+slides are inserted upside down in the magic lantern

@@ -1,0 +1,142 @@
+source_created: 2000-09-11T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03980
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20131
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10131
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00131
+title: [Turkmen man posing with camel loaded with sacks, probably of grain or cotton, Central Asia]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681297/
+other_control_numbers: 20771520
+other_control_numbers: prk2000002574
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Turkmen Camel Driver. Wearing traditional dress and headgear, a Turkmen camel driver poses with his camel, laden with what is most likely grain or cotton. Camel caravans remained the most common means of transporting food, raw materials, and manufactured goods in Central Asia well into the railroad era.
+notes.note: Title devised by Library staff.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:57:40Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018681297/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018681297
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+raw_collections: wdl
+raw_collections: wdl1
+call_number: LC-P87- 151x [P&P]
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Turkmen--Men.
+subjects.title: Turkmen--Men.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Camels.
+subjects.title: Camels.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Pack%20animals.
+subjects.title: Pack animals.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Bags.
+subjects.title: Bags.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+source_modified: 2020-09-21T21:42:12Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03980 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20131 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10131 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00131 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:57:34Z
+control_number: 2018681297
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03980
+resource.medium_s: 115159
+resource.small_s: 12919
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980v.jpg
+resource.item: 03980
+resource.larger_s: 25456934
+resource.large_s: 243885
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03980u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03980_150px.jpg
+resource.id: ppmsc.03980
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03980/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20131r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20131
+resource.medium_s: 155671
+resource.small_s: 78117
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20131v.jpg
+resource.item: 20131
+resource.larger_s: 41732470
+resource.large_s: 781418
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20100/20131u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20100/20131_150px.jpg
+resource.id: prokc.20131
+resource.link: https://www.loc.gov/pictures/resource/prokc.20131/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10131r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10131
+resource.medium_s: 75807
+resource.small_s: 6716
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10131v.jpg
+resource.item: 10131
+resource.larger_s: 12537742
+resource.large_s: 384660
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10100/10131u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10100/10131_150px.jpg
+resource.id: prok.10131
+resource.link: https://www.loc.gov/pictures/resource/prok.10131/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00131r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00100/00131a.tif
+resource.largest_s: 72443506
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00131
+resource.medium_s: 41429
+resource.small_s: 3746
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00131v.jpg
+resource.item: 00131
+resource.larger_s: 36255736
+resource.large_s: 202089
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00100/00131u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00100/00131_150px.jpg
+resource.id: prok.00131
+resource.link: https://www.loc.gov/pictures/resource/prok.00131/

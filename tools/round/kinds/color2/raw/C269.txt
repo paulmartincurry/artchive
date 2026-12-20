@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Autochrome: "France , Paris , Portraits , Mr Rabindranath Tagore et Comtesse de Noailles"}}
+|date=1920-09-16
+|source=[https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-rabindranth-tagore-et-la-comtesse-anna-de-noailles/617a7a44cf8b8968b3383175?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=1853&pgn=122 collections.albert-kahn.hauts-de-seine.fr]
+|author={{creator:Auguste Léon}}
+|permission=
+|other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired
+ |deathyear=1940
+}}
+
+[[Category:Portraits of Anna de Noailles]]
+[[Category:Rabindranath Tagore in 1920]]
+[[Category:Rabindranath Tagore with long beard]]
+[[Category:1920 portrait photographs]]
+[[Category:Autochromes by Auguste Léon]]

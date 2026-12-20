@@ -1,0 +1,233 @@
+{{Short description|964 astronomical text by Abd-al-Rahman Al Sufi}}
+{{Infobox book
+| name              = The Book of Fixed Stars
+| original_title    = صور الكواكب الثمانية والأربعين
+| translator        = 
+| image             = Unknown, Iraq - The Book of Fixed Stars - Google Art Project (cropped).jpg
+| caption           = Two pages from an Iraqi 12th-century manuscript of the ''Book of Fixed Stars'' in the [[Museum of Islamic Art, Doha]]
+| author            = [[Abd al-Rahman al-Sufi]]
+| publication_place = [[Abbasid Caliphate]]
+| language          = Arabic
+| series            = 
+| subject           = [[Astronomy]]
+| genre             = Non-fiction
+| publisher         = Various (modern editions)
+| publication_date  = 964
+| english_publication_date = 
+| media_type        = Manuscript, Print
+| pages             = 
+| isbn              = 
+| oclc              = 
+| preceded_by       = 
+| followed_by       = 
+}}
+
+'''''The Book of Fixed Stars''''' ({{langx|ar|كتاب صور الكواكب|italic=}} ''{{Transliteration|ar|kitāb suwar al-kawākib}}'', literally ''The Book of the Shapes of Stars'') is an [[Astronomy|astronomical]] text written by [[Abd al-Rahman al-Sufi]] (Azophi) around 964.<ref>[http://hdl.loc.gov/loc.wdl/wdl.2484 {{lang|ar|صور الكواكب}} or ''Book of the Constellations, or Fixed Stars''] [[Library of Congress]]. [[World Digital Library]].</ref> Following the [[Graeco-Arabic translation movement]] in the 9th century AD, the book was written in [[Arabic language|Arabic]], the common language of scholars across the vast Islamic territories, although the author himself was [[Persian people|Persian]].<ref>{{Cite journal|last=Hoffman|first=Eva R.|date=2000|title=The Beginnings of the Illustrated Arabic Book: An Intersection between Art and Scholarship|url=https://www.jstor.org/stable/1523289|journal=Muqarnas|volume=17|pages=48|doi=10.2307/1523289|jstor=1523289|url-access=subscription}}</ref> It was an attempt to create a synthesis of the comprehensive star catalogue in [[Ptolemy]]'s ''[[Almagest]]'' (Books VII and VIII) with indigenous Arabic astronomical traditions on the [[constellation]]s (notably the Arabic constellation system of the ''Anwā''').<ref name="Dolan">{{cite book |last1=Dolan |first1=Marion |title=Astronomical Knowledge Transmission Through Illustrated Aratea Manuscripts |date=22 August 2017 |publisher=Springer |isbn=978-3-319-56784-6 |pages=178–179 |url=https://books.google.com/books?id=AqYyDwAAQBAJ&pg=PA178 |language=en}}</ref> The original [[manuscript]] no longer survives as an [[Autograph (manuscript)|autograph]]; however, the importance of tradition and the practice of diligence, central to Islamic manuscript culture, have ensured the survival of the ''Book of Fixed Stars'' in later copies.<ref>{{Cite journal|last=Hoffman|first=Eva R.|date=2000|title=The Beginnings of the Illustrated Arabic Book: An Intersection between Art and Scholarship|url=https://www.jstor.org/stable/1523289|journal=Muqarnas|volume=17|pages=46|doi=10.2307/1523289|jstor=1523289|url-access=subscription}}</ref>
+
+== Historical context ==
+[[File:Book of Fixed Stars (Kitāb suwar al-kawākib al-ṯābita) by ‛Abd al-Rahman ibn ‛Umar al-Ṣūfī, dated 1125 CE - manuscript Doha Museum of Islamic Art MS.2.1998.jpg|thumb|''[[Book of Fixed Stars]]'' (Kitāb suwar al-kawākib al-ṯābita), by ‛Abd al-Rahman ibn ‛Umar al-Ṣūfī, dated 1125''&nbsp;''CE, Baghdad (controlled by the [[Seljuk Empire|Seljuks]] from 1055 to 1135). Doha Museum of Islamic Art [[:Commons:Category:Kitāb Ṣuwar al-kawākib (al-thābitah) (DMIA, MS 2.1198)|MS 2.1998]].{{sfn|Canby|Beyazit|Rugiadi|Peacock |2016|p=196, Fig.78}} Now thought to be the oldest surviving copy.<ref name="Dolan"/>]]
+[[File:Al Sufi - Book of Fixed Stars - Ursa Major (The Great Bear) - Bodleian Library - Marsh 144.jpg|thumb|right|[[Ursa Major|''The Great Bear'']]. The familiar seven stars of the "[[Big Dipper]]", recorded by [[Ptolemy]], are visible in the rump and tail, but notice they occur as a mirror-image of what we actually see because Al Sufi provided two images of each constellation, one as we see it in the night sky and one as seen here on a celestial globe. The image is from the copy in the [[Bodleian Library]], end of 12th century CE. (Bodleian Library MS. Marsh 144).<ref>The 1009 CE date is challenged by Soudavar 1999, who claimed that the colophon is a later addition. He suggests an early 13th century date instead. See {{cite book |last1=Contadini |first1=Anna |title=Arab Painting: Text and Image in Illustrated Arabic Manuscripts |date=15 July 2010 |publisher=BRILL |isbn=978-90-04-23661-5 |page=66, note 6 |url=https://books.google.com/books?id=mt8zDwAAQBAJ&pg=PA66 |language=en}} and {{cite book |title=Chapter 7, date and provenance |page=148, note 4 |url=https://brill.com/previewpdf/book/9789004222656/B9789004222656_008.xml}}</ref><ref name="Dolan"/>]]
+[[File:Book of the Fixed Stars Auv0333 Orion.jpg|thumb|right|[[Orion (constellation)|Orion]], also as a mirror image. Copy from the [[Bodleian Library]], end of 12th century CE. (Bodleian Library MS. Marsh 144).<ref name="books.google.com">Re-dated to the end of the 12th century. {{cite book |last1=Dolan |first1=Marion |title=Astronomical Knowledge Transmission Through Illustrated Aratea Manuscripts |date=22 August 2017 |publisher=Springer |isbn=978-3-319-56784-6 |pages=176–178 |url=https://books.google.com/books?id=AqYyDwAAQBAJ&pg=PA176 |language=en}}</ref>]]
+The [[treatise]] was written in the Persian city of [[Shiraz]], for the [[Patronage|patron]] and [[Buyid dynasty|Buyid]] emir [['Adud al-Dawla]].<ref name="Savage-Smith">{{Cite book|last=Savage-Smith|first=Emilie|author-link=Emilie Savage-Smith|title=God Is Beautiful and Loves Beauty: the object in Islamic art and culture|publisher=Yale University Press|year=2013|isbn=9780300196665|editor-last=Blair|editor-first=Sheila|location=New Haven|pages=147|chapter="The Most Authoritative Copy of ʿAbd Al- Rahman Al-Sufi's Tenth-Century Guide to the Constellations"|editor-last2=Bloom|editor-first2=Jonathan}}</ref> Although al-Sufi made his [[Longitude|longitudinal]] calculations correct for the year 964 only,<ref name="Savage-Smith"/> the work remained highly influential, functioning as the standard text on Arabic astronomy to be consulted in all Islamic territories and faithfully copied for many centuries after its production.<ref name="Dolan"/> Since it was only correct for the single year of 964, the ''Book of Fixed Stars'' was intended to serve a broader educational purpose, rather than being concerned with the mathematical technicalities of astronomy.<ref name="Savage-Smith"/>
+
+The ''Book of Fixed Stars'' is representative of the concerns of Islamic scholars during the late-9th to 11th centuries, where following the translation of [[Hellenistic period|Hellenistic]] texts from [[Greek language|Greek]] to Arabic, "Islamic astronomers and astrologers concentrated on analyzing, criticizing, and perfecting the geometrical models of Ptolemy".<ref name="Dolan"/> Medieval Islamic astronomers also drew from [[Sanskrit]] and [[Middle Persian]] sources to learn "methods for calculating the position of heavenly bodies, and for creating tables recording the movement of the sun, the moon, and the five known planets."<ref name="Sardar">{{Cite web|last=Sardar|first=Marika|date=August 2011|title=Astronomy and Astrology in the Medieval Islamic World|url=https://www.metmuseum.org/toah/hd/astr/hd_astr.htm|website=Metropolitan Museum of Art}}</ref> In the context of this shift to [[Observational astronomy|observational]] and [[theoretical astronomy]] set in motion by the translation movement, and with al-Sufi himself being an observational astronomer, the ''Book of Fixed Stars'' comprises an important organisation and revision of classical knowledge from [[Classical antiquity|antiquity]] (the first of its kind), and some of the earliest surviving examples of visual documentation of celestial bodies observable by the naked eye.<ref name="Dolan"/>
+
+The interest in cataloging the stars also stems from the nature of worship in Islam. The religion requires that its members are able to locate [[Mecca]] so that they may pray in the right direction, and to also be able to determine the correct times for prayer. In addition to the daily requirements, during the festival of [[Ramadan]] they must also know the moments of sunrise and sunset for fasting, and the location of the moon for the start of each month.<ref name="Sardar"/>
+
+The ''Book of Fixed Stars'' also follows a trend of increased production of illustrated manuscripts, as it is one of the oldest surviving treatises of its kind. This is not to say that this text was the first illustrated manuscript ever created, as there are many illustrated fragments that have been found and studied, most notably the [[Fustat]] fragments. The Fustat fragments are illustrated scraps of parchment that were found during excavations in Fustat, or Old Cairo. These fragments can be stylistically attributed to the [[Fatimid Caliphate|Fatimid period]] (969-1171), therefore dating the existence of astronomical illustrations to many years before the creation of the ''Book of Fixed Stars''.<ref name="Hoffman">Hoffman, Eva R. "The Beginnings of the Illustrated Arabic Book: An Intersection between Art and Scholarship". ''Muqarnas'', vol. 17, 2000, pp. 37–52. {{jstor|1523289}}. Accessed 17 Oct. 2020.</ref>
+
+The increase in illustrated manuscripts is also related to the advent of paper in the Islamic world in the tenth century. The increased availability of paper, which was much cheaper than parchment, drove the production of books in the Islamic world.<ref name="Bloom">Bloom, Jonathan M. "The Introduction of Paper to the Islamic Lands and the Development of the Illustrated Manuscript." ''Muqarnas'' 17 (2000): 17-23. Accessed October 25, 2020. doi:10.2307/1523287.</ref>
+
+== Contents ==
+The book was thoroughly illustrated along with observations and descriptions of the [[star]]s, their positions (copied from Ptolemy's ''[[Almagest]]'' with the longitudes increased by 12° 42' to account for the [[precession]]), their [[Apparent magnitude|magnitudes]] (brightness) and their color. Notably, al-Sufi improved upon Ptolemy's system for measuring star brightness. Instead of two brightness categories ('more bright' and 'less bright'), al-Sufi employed three: AṢghareh ('less'), Akbareh ('greater'), and A'ẓameh ('much-greater').<ref name="Hafez2011">{{Cite book|last1=Hafez|first1=Ihsan|url=https://www.researchgate.net/publication/319184174|title=New Insights From Recent Studies in Historical Astronomy: Following in the Footsteps of F. Richard Stephenson A Meeting to Honor F. Richard Stephenson on His 70th Birthday|last2=Stephenson|first2=F.|last3=Orchiston|first3=Wayne|publisher=Springer Press|year=2011|editor-last=Green|editor-first=David A.|pages=143–168|chapter=The Investigation of stars, star clusters and nebulae in Abd al-Rahman al-Sufi's Book of the Fixed Stars|editor-last2=Orchiston|editor-first2=Wayne|editor-last3=Strom|editor-first3=Richard}}</ref> Ihsan Hafez has recorded 132 stars in al-Sufi's work not mentioned by Ptolemy.<ref name="Hafez2011" />
+
+Al-Sufi's results, as in Ptolemy's ''Almagest'', were set out [[constellation]] by constellation. For each constellation, he provided two drawings, one from the outside of a [[celestial globe]], and the other from the inside. Al-Sufi's reasoning for this was that 'the beholder might be confused if he saw the figure on the globe differing from what he sees in the sky', demonstrating the book's use as a teaching device.<ref>{{Cite journal|last=Wellesz|first=Emmy|date=1959|title=An Early al-Sufi Manuscript in the Bodleian Library in Oxford: A Study in Islamic Constellation Images|url=http://www.islamicmanuscripts.info/reference/articles/Wellesz-1959-Sufi-Suwar-al-Kawakib-ars_orientalis_3_1-x.pdf|journal=Ars Orientalis|volume=3|pages=1–26}}</ref> Persis Berkelamp argues that each paired constellation was drawn slightly differently to encourage students to study the manuscript closely.<ref>{{Cite journal|last=Berlekamp|first=Persis|date=Aug 2013|title=Visible Art, Invisible Knowledge|url=https://www.cambridge.org/core/product/identifier/S0020743813000482/type/journal_article|journal=International Journal of Middle East Studies|language=en|volume=45|issue=3|pages=563–565|doi=10.1017/S0020743813000482|s2cid=162469841 |issn=0020-7438|url-access=subscription}}</ref>
+{| class="wikitable"
+|+A list of constellations featured:<ref name="Hafez2010">{{Cite thesis|last=Hafez|first=Ihsan|date=October 2010|title=Abd al-Rahman al-Sufi and his book of the fixed stars: a journey of re-discovery|url=https://researchonline.jcu.edu.au/28854/|journal=James Cook University|pages=2–4|type=phd }}</ref>
+!Northern constellations
+!Zodiac
+!Southern Constellations
+|-
+|[[Ursa Minor]]
+|[[Aries (constellation)|Aries]]
+|[[Cetus (constellation)|Cetus]]
+|-
+|[[Ursa Major]]
+|[[Taurus (constellation)|Taurus]]
+|[[Orion (constellation)|Orion]]
+|-
+|[[Draco (constellation)|Draco]]
+|[[Gemini (constellation)|Gemini]]
+|[[Eridanus]]
+|-
+|[[Cepheus (constellation)|Cepheus]]
+|[[Cancer (constellation)|Cancer]]
+|[[Lepus (constellation)|Lepus]]
+|-
+|[[Boötes]]
+|[[Leo (constellation)|Leo]]
+|[[Canis Major]]
+|-
+|[[Corona Borealis]]
+|[[Virgo (constellation)|Virgo]]
+|[[Canis Minor]]
+|-
+|[[Hercules (constellation)|Hercules]]
+|[[Libra (constellation)|Libra]]
+|[[Argo Navis]]
+|-
+|[[Lyra]]
+|[[Scorpius (constellation)|Scorpius]]
+|[[Hydra (constellation)|Hydra]]
+|-
+|[[Cygnus (constellation)|Cygnus]]
+|[[Sagittarius (constellation)|Sagittarius]]
+|[[Crater (constellation)|Crater]]
+|-
+|[[Cassiopeia (constellation)|Cassiopeia]]
+|[[Capricorn (constellation)|Capricorn]]
+|[[Corvus (constellation)|Corvus]]
+|-
+|[[Perseus (constellation)|Perseus]]
+|[[Aquarius (constellation)|Aquarius]]
+|[[Centaurus (constellation)|Centaurus]]
+|-
+|[[Auriga (constellation)|Auriga]]
+|[[Pisces (constellation)|Pisces]]
+|[[Lupus (constellation)|Lupus]]
+|-
+|[[Ophiuchus]] and [[Serpens]]
+|rowspan="8"|
+|[[Ara (constellation)|Ara]]
+|-
+|[[Sagitta]]
+|[[Corona Australis]]
+|-
+|[[Aquila (constellation)|Aquila]]
+|[[Piscis Austrinus]]
+|-
+|[[Delphinus]]
+|rowspan="5"|
+|-
+|[[Pegasus (constellation)|Pegasus]]
+|-
+|[[Equuleus]]
+|-
+|[[Andromeda (constellation)|Andromeda]]
+|-
+|[[Triangulum]]
+|}
+
+== Composition ==
+=== Introduction ===
+[[File:“Sign of Sagittarius” by al-Sufi in his book Ṣuwar al-kawākib al-thābita, calligrapher Wathiq b. ʿAli b. ʿUmar b. al-Husayn al-maʿrūf bi-Shawqi, Artuqid Mardin, 1131, TSMK, A. 3493, fol. 91b. (Topkapı Palace Museum Library).jpg|thumb|"Sign of Sagittarius" by [[al-Sufi]] in ''The Book of Fixed Stars'', [[Artuqid]] [[Mardin]], 1131''&nbsp;''CE (TSMK, A. 3493)<ref>{{cite book |last1=Atbaş |first1=Zeynep |title=Artistic Aspects of Sultan Bayezid II's Book Treasury Collection: Extant Volumes Preserved at the Topkapı Palace Museum Library (Treasures of Knowledge: An Inventory of the Ottoman Palace Library (1502/3-1503/4) (2 vols)) |date=1 August 2019 |publisher= Brill |pages=161–211 |doi=10.1163/9789004402508_005}} Manuscript "Ahmet III 3493"</ref>]]
+In his introduction, al-Sufi dedicates the work to his patron 'Adud al-Dawla and outlines the sources he has used to write the book.<ref name="Savage-Smith"/> These sources, including a number of treatises and objects which are now lost, serve as important indicators and records of the knowledge ([[Ilm (Arabic)|'''ilm'']]) production at the time. For instance, the introduction lists the names of 3 authors (Ibn Kunasa, [[Ibn al-Aʽrabi|Ibn al-'Arabi]], [[Abu Hanifa Dinawari|Abu Hanifa al-Dinawari]]) and their treatises concerning pre-Islamic Bedouin traditions, all of which are now lost.<ref name="Savage-Smith"/><ref name="Dolan"/>
+
+=== Chapters ===
+''The Book of Fixed Stars'' follows the 48 Ptolemaic constellations described in the ''Almagest'', with a chapter dedicated to each individual constellation. Each chapter is split into 4 subsections.<ref name="Savage-Smith"/>
+
+==== Ptolemaic constellations ====
+Each chapter begins with a description of the specified constellation and the stars that make up each grouping, thus departing from the ''Almagest'' and its concern for describing the iconographical origins of each constellation outline in [[Greek mythology]]. Here, al-Sufi is often critical of Ptolemy for seemingly prioritising the constellation outline over the actual stars in a constellation grouping, with some stars being overlooked.<ref name="Savage-Smith"/> In making these revisions, al-Sufi was able to determine the boundaries for each constellation's star grouping.<ref name="Dolan"/>
+
+==== Indigenous Arabic constellations ====
+Al-Sufi continues his description of the specified constellation in terms of the Pre-Islamic Bedouin constellations and star groupings, noting their positions and distance to the Ptolemaic constellation stars.<ref name="Savage-Smith"/>
+
+==== Illustrations ====
+In this section, al-Sufi presents two different views/illustrations of the specified Ptolemaic constellations: the constellation viewed in the sky from the ground and the constellation as viewed on top of a globe.<ref name="Savage-Smith"/> The latter view can be explained by accounts of al-Sufi's drawing process, whereby the author carefully fitted a thin sheet of paper on top of a celestial globe and then directly copied the constellation outlines and star positions from the engravings.<ref name="Dolan"/><ref name="Savage-Smith"/> The inclusion of this globe view of each constellation also suggests that the ''Books of Fixed Stars'' was intended to be used by owners of celestial globes, and many surviving globes from the 13th and 14th centuries include statements attesting to the treatise as an influential source.<ref name="Savage-Smith"/>
+
+Although al-Sufi names several sources in his introduction which contributed to the book's illustrations, none of these treatises nor celestial globes survive. These illustrations represent another important departure from the ''Almagest'' which does not include any illustrations.<ref name="Savage-Smith"/>
+
+==== Star Catalogue ====
+The book includes a comprehensive catalogue of the individual stars, modified and extended from that of the ''Almagest'', and including revised star magnitude values.<ref name="Savage-Smith"/><ref>{{Cite journal|last=Carey|first=Moya|date=2009|title=Al-Sufi And Son: Ibn Al-Sufi'S Poem On The Stars And Its Prose Parent|url=https://www.jstor.org/stable/27811140|journal=Muqarnas|volume=26|pages=186|jstor=27811140 }}</ref>
+
+== Influence ==
+The work was highly influential and survives in numerous manuscripts and translations. The oldest manuscript was thought to be [[:Commons:Category:Kitāb Ṣuwar al-kawākib (al-thābitah) (Bodleian Library MS. Marsh 144)|MS. Marsh 144]] in the [[Bodleian Library]], with a date of 1009''&nbsp;''CE, and allegedly the work of the author's son, but this is now disputed, and has been re-dated to the end of the 12th century.<ref name="Savage-Smith" /><ref name="Dolan"/> Manuscript [[:Commons:Category:Kitāb Ṣuwar al-kawākib (al-thābitah) (DMIA, MS 2.1198)|MS 2.1198]] in the Doha Museum is now considered the oldest, dated to 1125''&nbsp;''CE.<ref name="Dolan" />
+
+There is a thirteenth-century copy in the [[British Library]] (Or. 5323). It has the earliest known descriptions and illustrations of what he called "a little cloud", which is actually the [[Andromeda Galaxy]]. He mentions it as lying before the mouth of a Big Fish, an Arabic [[constellation]]. This "cloud" was apparently commonly known to the [[Isfahan (city)|Isfahan]] astronomers, very probably before 905, and al-Sufi attributes their discoveries in the text.<ref name="Hafez2011" /><ref name="NSOG">{{cite book
+ | last= Kepple
+ | first= George Robert
+ |author2=Glen W. Sanner
+ | title= The Night Sky Observer's Guide, Volume 1
+ | publisher= Willmann-Bell, Inc.
+ | year= 1998
+ | isbn= 0-943396-58-1
+ | page=18
+}}</ref><ref name="ridpath">{{cite book
+ | last= Ridpath
+ | first= Ian
+ | title= Star Tales – al-Sufi's nebulae
+ | publisher= Online edition
+ | url=http://www.ianridpath.com/startales/alsufi.html#nebulae
+ | access-date=2021-09-15
+}}</ref> This was the first [[galaxy]] to be observed, as distinct from a [[star cluster]].<ref name=Jones>{{citation|title=Messier's nebulae and star clusters|author=Kenneth Glyn Jones| publisher=[[Cambridge University Press]]| year=1991| isbn=0-521-37079-5|page=1}}</ref>
+
+It has been claimed that the first recorded mention of the [[Large Magellanic Cloud]] was given in the ''Book of Fixed Stars''<ref name="obspm">{{cite web
+ | title=Observatoire de Paris (Abd-al-Rahman Al Sufi)
+ | url=http://messier.obspm.fr/xtra/Bios/alsufi.html
+ | access-date=2007-04-19 }}</ref><ref name="obspm2">{{cite web
+ | title=Observatoire de Paris (LMC)
+ | url=http://messier.obspm.fr/xtra/ngc/lmc.html
+ | access-date=2007-04-19 }}</ref> but this seems to be a misunderstanding of a reference to some stars south of Canopus which he admits he has not seen.<ref name="Hafez2010" />
+
+He probably also cataloged the [[Omicron Velorum]] [[star cluster]] as a "nebulous star", and an additional "nebulous object" in [[Vulpecula]], a cluster now variously known as Al-Sufi's Cluster, the "Coathanger [[Asterism (astronomy)|asterism]]", [[Brocchi's Cluster]] or Collinder 399.<ref name=Jones/>
+
+The book has been translated into French by [[Hans Schjellerup]] in 1874<ref name="HafezEtAl2011">{{cite book|author1=Hafez, Ihsan |author2=Stephenson, F. Richard |author3=Orchiston, Wayne |title=Highlighting the history of astronomy in the Asia-Pacific region: proceedings of the ICOA-6 conference. Astrophysics and Space Science Proceedings| editor=Orchiston, Wayne| publisher=Springer|location=New York| year=2011| pages=121–138| chapter=Άbdul-Ramān al-Şūfī and his Book of the Fixed Stars: a journey of re-discovery| isbn=978-1-4419-8161-5| chapter-url=https://books.google.com/books?id=vOUWfhBheDIC&pg=PA121 }}</ref> and partially into English by Ihsan Hafez.<ref>Hafez, Ihsan (2010) [https://researchonline.jcu.edu.au/28854/ Abd al-Rahman al-Sufi and his book of the fixed stars: a journey of re-discovery]. PhD thesis, James Cook University.</ref>
+
+==Editions==
+* Text and French translation of Ṣūfī's introduction by J. J. A. Caussin de Perceval in ''Notices et extraits des manuscrits'' XII, Paris, 1831, pp.&nbsp;236f.
+* H.C.F.C. Schjellerup, [https://menadoc.bibliothek.uni-halle.de/content/titleinfo/459362 ''Description des étoiles fixes par Abd-al-Rahman al-Sûfi''], St. Petersburg, 1874. Complete French translation from two late mss., with selected portions in Arabic.
+* ''Ketāb ṣowar al-kawākeb al-ṯābeta'', edited from five mss., and accompanied by the ''Orǰūza'' of Ebn al-Ṣūfī, Hyderabad, India, 1954 (introduction by H. J. J. Winter).
+* Facsimile edition of the Persian translation by Naṣīr-al-dīn Ṭūsī (Ayasofya 2595, autograph, from Uluḡ Beg's library), Tehran, 1348 Š./1969.
+* Critical edition of Ṭūsī's translation by Sayyed Moʿezz-al-dīn Mahdavī, Tehran, 1351 Š./1972.
+* The star nomenclature of the Castilian version, and of an Italian translation made from Castilian, was critically edited by O. J. Tallgren, "Los nombres árabes de las estrelas y la transcripción alfonsina", in ''Homenaje a R. Menéndez Pidal'' II, Madrid, 1925, with 'Correcciones y adiciones' in ''Revista de filología española'' 12, 1925, pp.&nbsp;52f.
+* The Italian translation was edited by P. Knecht, ''I libri astronomici di Alfonso&nbsp;X in una versione fiorentina del trecento'', Saragossa, 1965.
+* Partial English translation; Hafez, Ihsan (2010) [https://researchonline.jcu.edu.au/28854/ Abd al-Rahman al-Sufi and his book of the fixed stars: a journey of re-discovery]. PhD thesis, James Cook University.
+
+==Gallery==
+<gallery class="center">
+File:Constellation Taureau - al-Sufi.jpg|Constellation [[Taurus (constellation)|Taurus]]
+File:Constellation Crabe - al-Sufi.jpg|Constellation [[Cancer (constellation)|Cancer]]
+File:Constellation lièvre - al-Sufi.jpg|Constellation [[Lepus (constellation)|Lepus]]
+File:Constellation Gemeaux - al-Sufi.jpg|Constellation [[Gemini (constellation)|Gemini]]
+File:Folio 165 from manuscript of as-Sufi treatese on the fixed stars. 1009-10. Bodleian Library, Oxford..jpg|Constellation [[Andromeda (constellation)|Andromeda]]
+File:Azophi Ophiuchus.jpg|Constellation [[Ophiuchus]]
+</gallery>
+
+== References ==
+{{reflist}}
+
+==Sources==
+* {{cite book |last1=Canby |first1=Sheila R. |last2=Beyazit |first2=Deniz |last3=Rugiadi |first3=Martina |last4=Peacock |first4=A. C. S. |title=Court and Cosmos: The Great Age of the Seljuqs |date=27 April 2016 |publisher=Metropolitan Museum of Art |isbn=978-1-58839-589-4  |url=https://books.google.com/books?id=BPrjCwAAQBAJ&pg=PA60 |language=en}}
+* Paul Kunitzsch, ''The Arabs and the Stars: Texts and Traditions on the Fixed Stars, and Their Influence in Medieval Europe'' (Variorum Reprint, Cs307)
+* Paul Kunitzsch, ''Arabische Sternnamen in Europa'', Wiesbaden, 1959, pp.&nbsp;230f.
+* Paul Kunitzsch, "Ṣūfī Latinus", ''Zeitschrift der Deutschen Morgenländische Gesellschaft'', 115, 1965, pp.&nbsp;65–74.
+* Paul Kunitzsch, "Al-Ṣūfī" in: ''Dictionary of Scientific Biography'', XIII, New York, 1976, pp.&nbsp;149–50.
+* J. Upton, "A Manuscript of "The Book of the Fixed Stars" by ʿAbd ar-Raḥmān aṣ-Ṣūfī", ''Metropolitan Museum Studies'', 4, 1933, pp.&nbsp;179–97.
+* E. Wellesz, ''An Islamic Book of Constellations'', Oxford, 1965.
+* H. J. J. Winter, "Notes on al-Kitab Suwar Al-Kawakib", ''Archives Internationales d'Histoire des Sciences'', 8, 1955, pp.&nbsp;126–33.
+
+==External links==
+{{Commons category|Kitāb Ṣuwar al-kawākib (al-thābitah)}}
+* [https://digital.bodleian.ox.ac.uk/inquire/p/22eeaaae-5081-4e87-b559-7111e74c2a26 Bodleian copy of ''Suwar al-Kawakib al-Thabitah'' (''Book of fixed Stars'')]
+* [http://messier.seds.org/xtra/Bios/alsufi.html Biography of Al Sufi]
+* [http://www.wdl.org/en/item/2484/ Copy (dated ''c''. 1730) of al-Sufi's ''Book of the Fixed Stars'']
+* [http://www.atlascoelestis.com/ulug%201436%20Pagina.htm Ulugh Beg in www.atlascoelestis.com]
+* [http://www.atlascoelestis.com/Sufi%201730%20Pagina.htm Liber locis stellarum fixarum, 964, manoscritto del 1417 riprodotto il 1730 in www.atlascoelestis.com]
+* [http://www.atlascoelestis.com/alsufi%20pagina.htm Pergamenthandschrift M II 141 in www.atlascoelestis.com]
+* [http://www.muslimheritage.com/topics/default.cfm?ArticleID=232 A page about Muslim Astronomers]
+* [http://www.ianridpath.com/startales/alsufi.html Al-Sufi's constellations]
+* [https://webspace.science.uu.nl/~gent0113/alsufi/alsufi.htm Al-Ṣūfī's ''Book of the Constellations of the Fixed Stars and its Influence on Islamic and Western Celestial Cartography''] - includes a detailed bibliography and a list of all known manuscripts of al-Ṣūfī's ''Book of the Fixed Stars''.
+* [https://baheyeldin.com/astronomy/presentation-forgotten-history-al-sufis-book-fixed-stars.html ''Forgotten History: Al-Sufi's Book Of Fixed Stars''] Slides and audio recording from a presentation on the book, with images and quotations from many different manuscripts.
+* [http://warfare.tk/al-Sufi.htm Illustrations from ''Book of Fixed Stars'' (Kitāb suwar al-kawākib al-ṯābita) by ‛Abd al-Rahman ibn ‛Umar al-Ṣūfī.]
+* [http://www.atlascoelestis.com/Zagrebelsky/Tesi%20inglese%20al%20sufi%201367524_1.pdf Moya Carey, ''Painting the Stars in a Century of Change: A thirteenth-century copy of al-Sufi's "Treatise on the Fixed Stars" - British Library Or.5323'']
+
+{{Islamic astronomy}}
+{{Arabic manuscripts}}
+
+{{DEFAULTSORT:Book Of Fixed Stars}}
+[[Category:10th-century Arabic-language books]]
+[[Category:Astronomical catalogues of stars]]
+[[Category:Astronomical works of the medieval Islamic world]]
+[[Category:Scientific works of the Abbasid Caliphate]]
+[[Category:Classical star atlases]]
+[[Category:964]]

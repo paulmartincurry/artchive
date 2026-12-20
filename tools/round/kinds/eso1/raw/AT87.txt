@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 3
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/20/mode/2up
+
+p.21 text: Emblema III. De secretis Natura
+
+Vade ad mulierem lavantem pannos, tu fac similiter.
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 3]]
+[[Category:Pouring in paintings]]
+[[Category:Mist]]

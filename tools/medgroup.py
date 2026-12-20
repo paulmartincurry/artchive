@@ -23,6 +23,10 @@ def group(w):
     mm = w.get('macroMedium') or ''; med = (w.get('medium') or '') + ' ' + (w.get('mediumUnchecked') or ''); t = w.get('title') or ''; both = med + ' ' + t
     pl = w.get('place') or ''
     if w.get('grow') in ('countries12','countries13','countries14','countries15','storybook1','shelf1','design4','design5','pd2027') and w.get('mgHint'): return w['mgHint']   # every-nation rounds twelve and thirteen (15 Dec 2026): set in build
+    if str(w.get('grow','')).startswith('kinds-'):   # new kinds of work (19 Dec 2026): data art and maps are charts; patents, imagined buildings, blots and cut paper are works on paper
+        k = w['grow'][6:]
+        if k in ('data1', 'map1'): return 'Map & Chart'
+        if k in ('pat1', 'arch1', 'cut1') or (k in ('ink1', 'comic2') and not re.search(PRINT, med, re.I)): return 'Drawing & Watercolour'
     if w.get('id') in R11: return R11[w['id']]   # every-nation round eleven (15 Dec 2026): rock art, mosaics and three objects set by hand
     if re.search(r'^(oil )?pastel on (silk|parchment)', (w.get('medium') or '').lower()): return 'Drawing & Watercolour'   # translated German and Swedish medium lines (1 Dec 2026)
     if re.match(r'parchment on (lime|oak|wood)', (w.get('medium') or '').lower()): return 'Painting'   # a painting on parchment laid on a panel, not a manuscript

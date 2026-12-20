@@ -4,8 +4,8 @@
 
 Iconic art and short, powerful writing for creative people.
 
-- 23,234 artworks held by 740 museums, libraries, archives and collections, from 208 countries and territories, and 5,060 pieces of writing.
-- Each artwork carries its holder's label (title, maker, date, medium, holder); 18,965 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- 23,864 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,060 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,595 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://openartchive.com/?q=<words> opens the collection with that search.
 - Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
 - What you may do with the pictures and the words: https://openartchive.com/rights.html

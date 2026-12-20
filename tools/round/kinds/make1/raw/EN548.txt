@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Pin maker's factory, as depicted in Diderot's Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers 1762: Epinglier, Plate II }}
+|Source=http://www.artoftheprint.com/artistpages/defehrt_epinglier_pl2.htm
+|Author=) Engraver: Defehrt Designer: Goussier
+|Date=1762
+|Permission=[[User:Olaf Simons|Olaf Simons]] ([[User talk:Olaf Simons|<span class="signature-talk">talk</span>]]) 21:15, 15 September 2010 (UTC)
+|other_versions= [[File:Defehrt epinglier pl2.jpg|thumb|left| [[:File:Defehrt epinglier pl2.jpg]] ]] 
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers|pin maker]]
+[[Category:1762 in art]]
+[[Category:Pins]]

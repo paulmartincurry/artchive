@@ -1,0 +1,167 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04428
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20636
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10636
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00636
+resource_links: https://hdl.loc.gov/loc.pnp/cph.3a37002
+title: Rabota na Bakal skom rudniki e
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679624/
+other_control_numbers: 20769777
+other_control_numbers: prk2000000886
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: The Bakalskii Mine. The Ural Mountain region is noted for the richness of its iron deposits and ores. The Bakaly hills, in the area outside the city of Ekaterinburg, provide the locale for a small-scale family mining operation.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-B, no. 368.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:41:03Z
+summary: A family, with shovels and horse-drawn carts, working at the iron mines in the Bakaly hills.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679624/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Work at the Bakalskii mine
+id: 2018679624
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4363 [P&P] LOT 10335-B,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Families.
+subjects.title: Families.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Mining.
+subjects.title: Mining.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Miners.
+subjects.title: Miners.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Carts%20%26%20wagons.
+subjects.title: Carts & wagons.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Horses.
+subjects.title: Horses.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region.
+subjects.title: Russia (Federation)--Ural Mountains Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Bakal.
+subjects.title: Russia (Federation)--Bakal.
+source_modified: 2020-09-21T21:33:21Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04428 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20636 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10636 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00636 (digital file from glass neg.)
+LC-USZ62-36597 (b&w film copy neg. of photographic print)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428_150px.jpg
+date: [1910]
+created: 2020-10-06T05:40:54Z
+control_number: 2018679624
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region
+place.title: Russia (Federation)--Ural Mountains Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Bakal
+place.title: Russia (Federation)--Bakal
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04428
+resource.medium_s: 167404
+resource.small_s: 13938
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428v.jpg
+resource.item: 04428
+resource.larger_s: 24484342
+resource.large_s: 397974
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04428u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04428_150px.jpg
+resource.id: ppmsc.04428
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04428/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20636r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20636
+resource.medium_s: 190085
+resource.small_s: 79115
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20636v.jpg
+resource.item: 20636
+resource.larger_s: 41289910
+resource.large_s: 1050241
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20600/20636u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20600/20636_150px.jpg
+resource.id: prokc.20636
+resource.link: https://www.loc.gov/pictures/resource/prokc.20636/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10636r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10636
+resource.medium_s: 113938
+resource.small_s: 7546
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10636v.jpg
+resource.item: 10636
+resource.larger_s: 12393162
+resource.large_s: 538216
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10600/10636u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10600/10636_150px.jpg
+resource.id: prok.10636
+resource.link: https://www.loc.gov/pictures/resource/prok.10636/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00636r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00600/00636a.tif
+resource.largest_s: 71625578
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00636
+resource.medium_s: 48705
+resource.small_s: 3544
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00636v.jpg
+resource.item: 00636
+resource.larger_s: 35846736
+resource.large_s: 240939
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00600/00636u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00600/00636_150px.jpg
+resource.id: prok.00636
+resource.link: https://www.loc.gov/pictures/resource/prok.00636/
+resource.note: b&w film copy neg. of photographic print
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37000/3a37002r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/cph.3a37002
+resource.medium_s: 67846
+resource.small_s: 4799
+resource.large: https://memory.loc.gov/pp/notdig.gif
+resource.item: 3a37002
+resource.larger_s: 1947074
+resource.large_s: 0
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/cph/3a30000/3a37000/3a37000/3a37002u.tif
+resource.aggregate: cph
+resource.small: https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37000/3a37002_150px.jpg
+resource.id: cph.3a37002
+resource.link: https://www.loc.gov/pictures/resource/cph.3a37002/

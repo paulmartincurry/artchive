@@ -1,0 +1,31 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Drawing of a Velocipede
+ | Scope and content       = This patent was designed by R. Tragardh.
+ | General notes           = 
+ | NAID                    = 1126989
+ | Local identifier        = Utility 264374
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1882-09-12
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+[[Category:History of cycling in the Netherlands]]
+[[Category:Dandy horses]]

@@ -1,0 +1,37 @@
+Record (https://commons.wikimedia.org/wiki/File:Edna_St._Vincent_Millay_at_Mitchell_Kennerley's_house.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Photograph
+|title={{en|1=Edna St. Vincent Millay }}
+|description={{en|1=Edna St. Vincent Millay at Mitchell Kennerley's house in Mamaroneck, New York  }}
+|photographer = {{Creator:Arnold Genthe}}
+|date =  [1914]
+|medium= 1 photograph : autochrome, color ; 5 x 7 in.
+|accession number = 
+*LC-G41-CT-0341 (dup. color transparency)
+*LC-G41-0341 <P&P>[P&P]
+|institution = {{Institution:Library of Congress}} 
+|source= {{LOC-image|agc.7a18029}}
+|author=
+|permission=Rights Advisory: No known restrictions on publication.
+|other_versions=
+<gallery>
+Edna St. Vincent Millay at Mitchell Kennerley's house in Mamaroneck, New York LOC agc.7a18029.jpg|<div style="text-align:center">jpg<br>731 × 1,024</div>
+Edna St. Vincent Millay at Mitchell Kennerley's house.tif|tif
+Millay magn.jpg|black and white
+</gallery>
+|other_fields=
+}}
+
+== {{int:license-header}} ==
+{{PD-1923}}
+
+[[Category:Autochromes by Arnold Genthe]]
+[[Category:Portrait photographs by Arnold Genthe]]
+[[Category:Edna St. Vincent Millay]]
+
+From https://en.wikipedia.org/wiki/Edna_St._Vincent_Millay (fetched 19 Dec 2026):
+) was an American lyrical poet and playwright. Millay was a renowned social figure and noted feminist in New York City during the Roaring Twenties and beyond. She also wrote prose under the pseudonym Nancy Boyd. Millay won the 1923 Pulitzer Prize for Poetry for her poem "Ballad of the Harp-Weaver"; she was the first woman and second person to win the award. In 1943, Millay was the sixth person and the second woman to be awarded the Frost Medal for her lifetime contribution to American poetry. Millay was highly regarded during much of her lifetime, with the prominent literary critic Edmund Wilson calling her "one of the only poets writing in English i
+
+Evidence strings:
+Edna St. Vincent Millay at Mitchell Kennerley's house
+she was the first woman and second person to win the award

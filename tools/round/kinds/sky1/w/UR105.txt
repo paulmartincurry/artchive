@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Ursa_Major.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Ursa Major|Ursa Major]]",  plate 9 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10076}}
+|Date=1825
+|Author={{Creator:Sidney Hall}} Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Ursa Major.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Ursa Major.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Ursa Major - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=delist/Ursa Major|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Ursa Major in art]]
+[[Category:Urania's Mirror]]
+[[Category:Featured pictures in the public domain]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+P.D. Hingley calls Urania's Mirror "one of the most charming and visually attractive of the many aids to astronomical self-instruction produced in the early nineteenth century". On its main gimmick, the holes in the stars meant to show the constellation when held in front of a light, he notes that, as the size of the holes marked correspond to the magnitude of the stars, a quite realistic depiction of the constellation is provided. Ian Ridpath mostly concurs. He describes the device as an "attractive feature", but notes that, due to the light at the time being provided primarily by candles, many cards likely burned up due to carelessness when trying to hold them in front of the flame. He notes three other attempts to use the
+
+Evidence strings:
+plate 9
+as the size of the holes marked correspond to the magnitude of the stars, a quite realistic depiction of the constellation is provided

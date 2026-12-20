@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{uk|1=Ілюстрація  з "Про модифікацію хмар" Люка Говарда}}
+{{en|1=Luke Howard. On the modification of clouds: a) cirrus, b) cumulus, c) stratus.}}
+|date=1803
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:On the modification of clouds 1803]]

@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1910-10-09.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1910-10-09
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1910]]
+
+From https://en.wikipedia.org/wiki/Winsor_McCay (fetched 19 Dec 2026):
+mercial success as the earlier films, and McCay's later movies attracted little attention. His animation, vaudeville, and comic strip work was gradually curtailed as newspaper magnate William Randolph Hearst, his employer since 1911, expected McCay to devote his energies to editorial illustrations. In his drawing, McCay made bold, prodigious use of linear perspective, particularly in detailed architecture and cityscapes. He textured his editorial cartoons with copious fine hatching, and made color a central element in Little Nemo. His comic strip work has influenced generations of cartoonists and illustrators. The technical level of McCay's animation—its naturalism, smoothness, and scale—was unmatched until the wor
+
+Evidence strings:
+Date=1910-10-09
+In his drawing, McCay made bold, prodigious use of linear perspective, particularly in detailed architecture and cityscapes.

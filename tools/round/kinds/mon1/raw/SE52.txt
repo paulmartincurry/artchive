@@ -1,0 +1,13 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Yuki-onna(雪女) from the Gazu Hyakki Yakō
+| Source = scanned from {{ISBN|4-0440-5101-1}}.
+| Date = {{other date|ca|1781}}
+| Author = Toriyama Sekien
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Gazu Hyakki Yagyō]]
+[[Category:Yuki-onna]]

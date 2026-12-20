@@ -1,0 +1,66 @@
+objectID: 349560
+isHighlight: False
+accessionNumber: 25.7
+accessionYear: 1925
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP108978.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP108978.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP108979.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP108980.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP108981.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP155744.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP155745.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP155746.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP155745r1M_50EE.jpg
+constituents.constituentID: 80776
+constituents.role: Author
+constituents.name: Sigismundo Fanti
+constituents.constituentID: 80780
+constituents.role: Printer
+constituents.name: Agostino da Portese
+constituents.constituentID: 80779
+constituents.role: Publisher
+constituents.name: Giacomo Giunta
+department: Drawings and Prints
+objectName: Book
+title: Triompho di Fortuna
+artistRole: Author
+artistDisplayName: Sigismundo Fanti
+artistDisplayBio: Italian, born Ferrara, active Venice 16th century
+artistAlphaSort: Fanti, Sigismundo
+artistNationality: Italian
+artistBeginDate: 1500
+artistEndDate: 1550
+objectDate: January 1526
+objectBeginDate: 1526
+objectEndDate: 1526
+medium: Printed book with woodcut illustrations
+dimensions: Overall: 13 3/4 x 9 7/16 x 1 in. (35 x 24 x 2.5 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Depth: 2.5
+measurements.elementMeasurements.Height: 35
+measurements.elementMeasurements.Width: 24
+creditLine: Gift of Paul Sachs, 1925
+geographyType: Published in
+city: Venice
+country: Italy
+classification: Books
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/349560
+tags.term: Male Nudes
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300189568
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q40446
+tags.term: Dice
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211084
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q45089
+tags.term: Angels
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300379004
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q235113
+tags.term: Devil
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300379005
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q6674
+tags.term: Astronomy
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300054534
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q333
+isTimelineWork: True

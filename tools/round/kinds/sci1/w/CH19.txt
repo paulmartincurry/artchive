@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Nerium_Oleander_flower_cross_section.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cross section of flower of Nerium Oleander.}}
+|date=1908
+|source=Types of Floral Mechanism – A Selection of Diagram and and Descriptions of Common Flowers
+Book published in 1908
+Biodiversity Heritage Library
+https://bibdigital.rjb.csic.es/viewer/15993/
+|author=Arthur Harry Church
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Nerium oleander - botanical illustrations]]
+
+From https://en.wikipedia.org/wiki/Arthur_Harry_Church (fetched 19 Dec 2026):
+illustrator and photographer, sometimes illustrating his own publications. He was also known for his abilities in preparing microscopic specimens, illustration, and above all inspiring lectures. His publishing was quite limited. He married Emma Palmer Pratt of Aberystwyth. They had three daughters. Each daughter was given as her middle name the name of a plant in flower at the time of her birth: Audrey Althea (hollyhock), Rosemary Doronica (Doronicum orientale) and Grace Coryla (hazel). == Publications == * {{cite book|last1=Church|first1=Arthur Harry|title=Types of floral mechanism; a selection of diagrams and descriptions of common flowers arranged as an introduction to the systematic s
+
+From https://en.wikipedia.org/wiki/Arthur_Harry_Church (fetched 19 Dec 2026):
+s abilities in preparing microscopic specimens, illustration, and above all inspiring lectures. His publishing was quite limited. He married Emma Palmer Pratt of Aberystwyth. They had three daughters. Each daughter was given as her middle name the name of a plant in flower at the time of her birth: Audrey Althea (hollyhock), Rosemary Doronica (Doronicum orientale) and Grace Coryla (hazel). == Publications == * {{cite book|last1=Church|first1=Arthur Harry|title=Types of floral mechanism; a selection of diagrams and descriptions of common flowers arranged as an introduction to the systematic study of angiosperms|date=19
+
+Evidence strings:
+Types of Floral Mechanism
+Each daughter was given as her middle name the name of a plant in flower at the time of her birth
+Audrey Althea (hollyhock)

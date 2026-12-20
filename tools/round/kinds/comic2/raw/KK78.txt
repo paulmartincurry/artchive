@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1918-12-17}}
+|date=1918-12-17
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions={{extracted|1=Krazy Kat 1.png}}
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-expired|deathyear=1944}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:Birthday cakes in art]]
+[[Category:1918 political cartoons of the United States]]
+[[Category:Original art of comic strips]]

@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=This is the Paleontological Chart in the publication 'Elementary Geology'
+(1840) by Edward Hitchcock. It shows two trees: one for plants, one for animals.}}
+|Source=Edward Hitchcock 1840 'Elementary Geology'
+|Author=drawing from Edward Hitchcock (1763–1864) scanned by J. David Archibald.
+|Date=1840
+|Permission={{PD-old}} 
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-1923}}
+
+[[Category:1840 in paleontology]]
+[[Category:Classification charts]]
+[[Category:Edward Hitchcock]]

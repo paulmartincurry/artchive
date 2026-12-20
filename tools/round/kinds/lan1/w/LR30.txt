@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Vierkante_gekleurde_toverlantaarnplaat,_objectnr_61371.JPG), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=
+<br><br><big>'''Objectgegevens'''</big> <br>'''Titel: ''' 	Vierkante gekleurde toverlantaarnplaat <br>'''Beschrijving:'''  	Vierkante plaat voor een toverlantaarn, glas met gekleurde afbeelding. De platen bestaan gewoonlijk uit twee lagen, aan elkaar bevestigd met zwart papieren plakband. Afbeelding van oosterse tuin met pauw en rozen, waarin man met fez wordt aangevallen door een beer. <br>'''Trefwoorden:'''  	lantaarnplaat, diapositief, 	 <br>'''Opschrift / merk:'''  	Linksboven: "5". <br>'''Datering:'''  	1900 - 1915 <br>'''Technieken:'''  	decalcomanie	 <br>'''Materiaal:'''  	glas	 <br>'''Afmetingen:'''  (cm) 	hg 8,2 / br 8,2 / dp 0,2 <br>'''Associatie:'''  	optica, toverlantaarn, toverlantaarnplaatje, speelgoed, sprookje, projecteren	 <br>'''Vorm & decoratie:'''  	figuur, man, dier, beer	 <br>'''Inventarisnr:''' 	Museum Rotterdam 61371  }}
+|Date= 	{{between|1900|1915}} 
+|Source=https://museumrotterdam.nl/collectie/item/61371
+|Author=Museum Rotterdam
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-3.0}}
+
+[[Category:Magic lantern images in Museum Rotterdam]]
+
+From https://en.wikipedia.org/wiki/Magic_lantern (fetched 19 Dec 2026):
+e magic lantern, rendering the projected image correctly oriented. It was mostly developed in the 17th century and commonly used for entertainment purposes. It was increasingly used for education during the 19th century. Since the late 19th century, smaller versions were also mass-produced as toys. The magic lantern was in wide use from the 18th century until the mid-20th century when it was superseded by a compact version that could hold many 35 mm photographic slides: the slide projector. ==Technology== thumb|A page of [[Willem 's Gravesande's 1720 book Physices Elementa Mathematica with Jan van Musschenbroek's magic lantern projecting a monster. The depicted lantern is o
+
+Evidence strings:
+Vierkante gekleurde toverlantaarnplaat
+1900 - 1915
+man met fez wordt aangevallen door een beer
+The magic lantern was in wide use from the 18th century until the mid-20th century

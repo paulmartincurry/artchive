@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|Ein Blatt aus einem Konvolut von 23 Karikaturen. Überwiegend Feder in Braun, wenige mit schwarze Feder, teils leicht aquarelliert. Teilsweise mit brauner Feder betitelt. Diverse Formate. Von ca. 5,5 x 8,5 cm bis ca. 11,5 x 16,5 cm.}}
+|Source=[https://www.kollerauktionen.ch/de/355356-0003-1212-RODOLPHE-TOeEPFFER.-Konvolut-vo-1212_539643.html kollerauktionen.ch]
+|Date={{other date|before|1846}}
+|Author={{Creator:Rodolphe Töpffer}}
+|Permission=
+|other_versions=
+}}
+{{PD-art|PD-old-auto-expired|deathyear=1846}}
+
+[[Category:Images from Koller Auktionen]]
+[[Category:Rodolphe Töpffer]]
+[[Category:19th-century caricatures of Switzerland]]

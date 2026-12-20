@@ -1,0 +1,35 @@
+=={{int:filedesc}}==
+{{Map
+|author             = Charles Booth
+|title              = Descriptive map of London poverty, 1889
+|description        = South-Western sheet, comprising the Parish of Chelsea, and Parts of Fulham, Kensington, St. George's Havover Square, Strand, Lambeth, and the Battersea Portion of Wandsworth.
+Charles Booth, Life and labour of the people.
+<p>General Collections</p>
+Keywords: Social Conditions; Charles Booth; LABOUR; Poverty; Population Characteristics
+|date               =
+|medium             =
+|dimensions         =
+|institution        =
+|department         =
+|references         = 
+* Photo number: L0074438
+* Full Bibliographic Record: http://catalogue.wellcomelibrary.org/record=b1285789
+|object history     =
+|exhibition history =
+|credit line        = {{Wellcome Images}}
+|other_versions     =[[File:Charles Booth, Life and labour of the people Wellcome L0027741.jpg|300px]][[File:Charles Booth, Life and labour of the people in London Wellcome L0027742.jpg|300px]][[File:Charles Booth, Life and labour in the people of London Wellcome L0027749.jpg|300px]][[File:Charles Booth, Life and labour of the people in London Wellcome L0027750.jpg|300px]][[File:Descriptive map of London poverty, 1889 Wellcome L0027751.jpg|300px]]
+|source             = https://wellcomeimages.org/indexplus/obf_images/b9/56/01907e8106a189df5b80f1190837.jpg
+* Gallery: https://wellcomeimages.org/indexplus/image/L0074438.html
+|inscriptions       =
+|notes              =
+|permission         =
+|accession number   =
+|warped             = 1
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:Images uploaded by Fæ|Wellcome L0074438.jpg]]
+[[Category:Charles Booth's Descriptive Map of London Poverty]]
+[[Category:Life and Labour of the People in London]]

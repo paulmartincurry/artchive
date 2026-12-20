@@ -1,0 +1,18 @@
+{{LargeImage}}
+{{Book
+ | Author           = Heinrich Karl Wilhelm Berghaus
+ | Title            = Heinrich Berghaus' Physikalischer Atlas oder Sammlung von Karten, auf denen die hauptsächlichsten Erscheinungen der anorganischen und organischen Natur nach ihrer geographischen Verbreitung und Vertheilung bildlich dargestellt sind. 1 Band.
+ | Publisher        = Justus Perthes (Gotha). Wydawca
+ | Publication date = 1849
+ | City             = Gotha
+ | Language         = de
+ | Description      = {{pl|1=''Adres wydawniczy'': Gotha : Verlag von Justus Perthes, [1849]<br>''Współtwórcy'': Justus Perthes (Gotha) Wydawca pbl<br>''Opis fizyczny'': 1 atlas ([4], 8, 18, 139, [2] strony, 13, 16, 15, 5, 6 tablic z mapami) : miedzioryt ; 38x27 cm}}
+ | Source           = {{Polona|url=https://polona.pl/item/heinrich-berghaus-physikalischer-atlas-oder-sammlung-von-karten-auf-denen-die,MTI4NTY4MzI1/287/}}
+ | Permission       = {{PD-old-auto-expired|deathyear=1884}}
+ | Pageoverview     = tabl. 52
+ | Institution      = {{Institution:National Library, Warsaw}}
+ | Accession number = ZZK 0.264
+}}
+{{Template:National Library in Warsaw partnership}}
+[[Category:Patrimonium 2 (project)]]
+[[Category:Heinrich Berghaus - Physikalischer Atlas (1845)]]

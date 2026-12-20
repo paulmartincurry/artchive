@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Interior of the municipal theatre of [[Besançon]] (built by Ledoux in 1784), seen in the mirror of an eye.}}
+{{de|1=Innenraum des städtischen Theaters von [[Besançon]] (erbaut von Ledoux 1784), gesehen im Spiegel eines Auges.}}
+|Source=Scanned from exposition catalogue ''Revolutionsarchitektur. Boullée, Ledoux, Lequeu'', ed. by Günter Metken and Klaus Gallwitz, Baden-Baden: Staatliche Kunsthalle 1970
+|Author={{Creator:Claude Nicolas Ledoux}}
+|Date={{other date|~|1800}}
+|Permission=
+|other_versions=
+}}
+
+[[Category:Théâtre municipal de Besançon]]
+[[Category:Scanned by Aristeas]]
+[[Category:Human eyes in art]]
+[[Category:L'architecture considérée sous le rapport de l'art, des mœurs et de la législation]]
+[[Category:Affinities (2022 book)]]
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100|1806}}

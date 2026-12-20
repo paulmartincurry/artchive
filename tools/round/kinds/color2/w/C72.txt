@@ -1,0 +1,35 @@
+Record (https://commons.wikimedia.org/wiki/File:Kyoto-JaponTheatreNoshite(acteurprincipal)delapieceMochizuki-incarnantOzawa-no-Tomofusa_A6591.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Kyoto, Japan Noh Theater: shite (main actor) of the play Mochizuki, playing Ozawa-no-Tomofusa}}
+{{fr|1=Kyôto , Japon Théâtre Nô : shite ( acteur principal ) de la pièce Mochizuki , incarnant Ozawa-no-Tomofusa}}
+|date=1912-10-30
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/kyoto-japon-theatre-no-shite-acteur-principal-de-la-piece-mochizuki-incarnant-ozawa-no-tomofusa/617a7a3ecf8b8968b335cfb1?pos=1
+|author={{Creator:Stéphane Passet}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Nō actors]]
+[[Category:Nō performances]]
+[[Category:Mochizuki (Nō play)]]
+[[Category:Stéphane Passet]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1912 - Japon - Stéphane Passet - (octobre)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habillement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Animal]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme HD]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Divertissement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Art]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Etres humains]]
+
+From https://en.wikipedia.org/wiki/Noh (fetched 19 Dec 2026):
+ional literature featuring a supernatural being transformed into a human hero who narrates the story. Noh integrates masks, costumes and various props in a dance-based performance, requiring highly trained actors and musicians. Emotions are primarily conveyed by stylized conventional gestures while the iconic masks represent specific roles such as ghosts, women, deities, and demons. Having a strong emphasis on tradition rather than innovation, Noh is highly codified and regulated by the iemoto system. Although the terms Noh and nōgaku are sometimes used interchangeably, nōgaku encompasses both Noh and kyōgen. Traditionally, a full nōgaku program included several Noh plays wit
+
+Evidence strings:
+shite (main actor) of the play Mochizuki, playing Ozawa-no-Tomofusa
+the iconic masks represent specific roles such as ghosts, women, deities, and demons

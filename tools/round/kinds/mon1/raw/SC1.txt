@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Yokai/" Night March of a Hundred Demons" scroll by Tosa Mitsuoki.
+
+Tosa Mitsuoki (Japanese: 土佐 光起; 1617–November 14, 1691) was a Japanese painter.
+
+Tosa was born in Sakai, Osaka, the son of Tosa Mitsunori (1583–1638), also a painter. His original name was Tosa Fujimitsu, also called Tsuneaki. Tosa lived in the early Edo period (1603–1867). He revived the Tosa school of painting, recapturing the title of official court artist. He died in Kyoto.}}
+|Source=Japan
+|Author=Tosa Mitsuki
+|Date={{other date|s|1600}}
+|Permission=
+|other_versions=
+}}
+
+
+== {{int:license-header}} ==
+{{PD-Art}}
+
+[[Category:Tosa Mitsuoki Hyakki Yagyō no Zu]]

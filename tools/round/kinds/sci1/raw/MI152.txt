@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{fr|1=illustration larousse de champignon Adolphe Millot}}
+|Source=larousse
+|Author={{creator:Adolphe Millot}}
+|Date={{other date|century|19}}
+|Permission=
+|other_versions=
+<gallery mode=nolines>
+File:Larousse illustré Augé-planche-champignons.jpg|Champignons (Adolphe Millot, Larousse 1898)
+File:Adolphe Millot champignons-pour tous.jpg|Champignons (Adolphe Millot, Larousse)
+File:Adolphe Millot champignons-pour tous-fixed.jpg|Champignons (Adolphe Millot, Larousse)
+File:Champignons-couleurs 1 - Mushrooms colour plate 01 - Public domain illustration from Larousse du XXème siècle 1932.jpg|Champignons (Adolphe Millot, Larousse 1932)
+File:Adolphe Millot champignon.jpg|Champignons (Adolphe Millot, Larousse)
+File:Champignons-couleurs 2 - Mushrooms colour plate 02 - Public domain illustration from Larousse du XXème siècle 1932.jpg|Champignons (Adolphe Millot, Larousse 1932)
+File:Champignons NB - Mushrooms black-and-white plate - Public domain illustration from Larousse du XXème siècle 1932.jpg|Champignons (Larousse 1932)
+File:Champignons-Larousse-Medica.jpg|(Larousse Médical 1912)
+</gallery>
+}}
+{{Extract image}}
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Illustrations of fungi]]
+[[Category:Comparisons of objects]]
+[[Category:Educational posters]]

@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Christian_and_Muslim_playing_ouds}}
+|Source="Islam in Europe" by Jack Goody, cover page. Original: Cantigas de Santa Maria, by Alfonso X, "The Wise"
+|Author=Alfonso X, "The Wise" (13th century)
+|Date={{other date|century|13}}
+|Permission=
+|other_versions=
+;Comparison
+<gallery>
+File:Christian and Muslim playing ouds Catinas de Santa Maria by king Alfonso X.jpg|Christian and Muslim playing ouds - Catinas de Santa Maria by king Alfonso X
+File:Guitar latina morisca.jpg|Guitarra Latina (left) and Guitarra Morisca (right)
+File:Prim tambura.png|Prim tambura from Hungary.
+</gallery>
+[[File:European and Islamic musicians in 13th century playing stringed instruments.jpg|120px]]
+}}
+
+== {{int:license-header}} ==
+{{PD-Art}}
+
+[[Category:Codex of the musicians]]
+[[Category:Islam in Spain]]
+[[Category:Lutes in art]]
+[[Category:Male musicians in art]]
+[[Category:Drawings of musicians]]
+[[Category:Unidentified plucked string instruments]]
+[[Category:Long-necked lutes on Cantigas de Santa María]]
+[[Category:Ouds in art]]
+[[Category:Taken with Sony DSC-T10]]

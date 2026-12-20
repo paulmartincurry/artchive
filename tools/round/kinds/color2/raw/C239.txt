@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=Zakho Kurds by Albert Kahn, 1910s}}
+|date={{other date|s|1910}}
+|source=[[:File:Zakho Kurds by Albert Kahn.jpg]] and Archives of the Planet by Albert Kahn
+|author=Albert Kahn
+|permission=
+|other versions=
+}}
+{{retouched image|color and brightness correction|JayCubby}}
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+
+[[Category:History of Kurdish people]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Zakho]]
+[[Category:Files by JayCubby]]
+[[Category:Kurdish traditional clothing]]

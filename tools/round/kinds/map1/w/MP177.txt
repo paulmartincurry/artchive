@@ -1,0 +1,37 @@
+Record (https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|Description = {{en|1=''Theatrum Orbis Terrarum'', by Abraham Ortelius, ''Typus Orbis Terrarum'', 1572.}}
+|Source      = https://www.raremaps.com/gallery/detail/99250/world-continents-typus-orbis-terrarum-americae-s-ortelius
+|Date        = 1572 
+|Author      = {{Creator:Abraham Ortelius}}
+|Permission  = 
+|other_versions = <gallery>
+File:Theatrum Orbis Terrarum, by Abraham Ortelius, America, 1572.jpg
+File:Theatrum Orbis Terrarum, by Abraham Ortelius, Europe, 1572.jpg
+File:Theatrum Orbis Terrarum, by Abraham Ortelius, Asia, 1572.jpg
+File:Theatrum Orbis Terrarum, by Abraham Ortelius, Africa, 1572.jpg
+File:Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg
+</gallery>
+}}
+{{Assessments|featured=1|com-nom=World Maps by Abraham Ortelius, 1572|enwiki=1|enwiki-nom=Theatrum Orbis Terrarum}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Theatrum Orbis Terrarum (1572 RAR)]]
+[[Category:Files uploaded by Yann Forget]]
+[[Category:Typus Orbis Terrarum|1572 maps]]
+[[Category:Featured pictures by others nominated by Yann Forget]]
+
+From https://en.wikipedia.org/wiki/Abraham_Ortelius (fetched 19 Dec 2026):
+ Gemma Frisius and Gerardus Mercator, Ortelius is generally considered one of the founders of the Netherlandish school of cartography and geography. He was a notable figure of this school in its golden age (approximately 1570s–1670s) and an important geographer of Spain during the age of discovery. The publication of his atlas in 1570 is often considered as the official beginning of the Golden Age of Netherlandish cartography. He was the first person proposing that the continents were joined before drifting to their present positions. ==Life== Abraham Ortelius was born on either 4 April or 14 April 1527 in the city of Antwerp, which was then in the Spanish Netherlands. The Ortels or Wortels (latinized as Orthellius and O
+
+From https://en.wikipedia.org/wiki/Abraham_Ortelius (fetched 19 Dec 2026):
+ers. A map he made of North and South America is also included in the world's largest commercially available jigsaw puzzle, which is of four world maps. This puzzle is made by Ravensburger, measures {{convert|6|ft|m}} × {{convert|9|ft|m}}, and has over 18,000 pieces. ==Imagining continental drift== Ortelius was the first to underline the geometrical similarity between the coasts of America and Europe-Africa and to propose continental drift as an explanation. Kious describes Ortelius's thoughts in this way: {{quote|Abraham Ortelius in his work Thesaurus Geographicus [...] suggested that the Americas were "torn away from Europe and Africa [...] by earthquakes and floods" and went on to say: "The vestige
+
+Evidence strings:
+Typus Orbis Terrarum
+1572
+The publication of his atlas in 1570 is often considered as the official beginning of the Golden Age of Netherlandish cartography.
+Ortelius was the first to underline the geometrical similarity between the coasts of America and Europe-Africa

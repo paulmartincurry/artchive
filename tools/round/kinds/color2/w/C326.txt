@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Egypt,_Giza.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+| Description    = {{en|The great pyramid and the Sphinx in Gizeh, Egypt in 1914. Autochrome of Auguste Léon from Albert Kahn's Archives de la planète.}}
+| Date           = 1914-01-06
+| Source         = [https://artblart.files.wordpress.com/2014/10/1914_10_cheopspyramide_und_sphinx-web.jpg Artblat.com]
+| Author         = {{Creator:Auguste Léon}}
+| Permission     = {{PD-old-70-expired}}
+| Other_versions = 
+}}
+
+[[Category:Autochromes by Auguste Léon]]
+[[Category:Great Sphinx in the 20th century|1914]]
+[[Category:Historical images of Great Pyramid|1914]]
+[[Category:1914 in Egypt]]
+[[Category:Great Sphinx and Great Pyramid|1914]]
+
+From https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza (fetched 19 Dec 2026):
+=on}} high from the base to the top of the head, and {{Convert|19|m|ft|0|abbr=on}} wide at its rear haunches. The circumstances of the destruction of the Sphinx's nose are unknown, but examinations of the face have shown evidence of a deliberate act with rods or chisels. Contrary to a popular myth, the nose was not destroyed by cannonfire from Napoleon's troops during his 1798 Egyptian campaign. == Names == The original name the Old Kingdom creators gave the Sphinx is unknown, as the Sphinx temple, enclosure, and possibly the Sphinx itself were not completed at the time, and thus little is known about the statue's cultural context.{{Sfn|Lehner|1991|p=96}}
+
+Evidence strings:
+The great pyramid and the Sphinx in Gizeh
+the nose was not destroyed by cannonfire from Napoleon's troops

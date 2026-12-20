@@ -1,0 +1,32 @@
+{{Short description|Inkblot art}}
+[[File:KernerKlecksographie.png|200px|thumbnail|right|A klecksograph by [[Justinus Kerner]], published 1879]]
+'''Klecksography''' is the art of making images from [[inkblot]]s ({{Langx|de|Tinten-Klecks}}).<ref name="Lee1999">{{cite book|author=Laura Lee|title=The Name's Familiar: Mr. Leotard, Barbie, and Chef Boy-Ar-Dee|url=https://books.google.com/books?id=C-tNsbAhFiIC&pg=PA232|accessdate=26 June 2013|year=1999|publisher=Pelican Publishing|isbn=978-1-4556-0918-5|pages=232–}}</ref> The work was pioneered by [[Justinus Kerner]], who included klecksographs in his books of poetry.<ref name="Richardson2011">{{cite book|author=John T. E. Richardson|title=Howard Andrew Knox: Pioneer of Intelligence Testing at Ellis Island|url=https://books.google.com/books?id=toArWzNbBUAC&pg=PA134|accessdate=26 June 2013|year=2011|publisher=Columbia University Press|isbn=978-0-231-51211-4|pages=134–}}</ref> Since the 1890s, [[psychologist]]s have used it as a tool for studying the subconscious, most famously [[Hermann Rorschach]] in his [[Rorschach inkblot test]].
+
+==Method==
+Spots of ink are dropped onto a piece of paper and the paper is folded in half, so that the ink will smudge and form a mirror reflection in the two halves. The piece of paper is then unfolded so that the ink can dry, after which someone can guess the resemblance of the print to other objects. The inkblots tend to resemble images because of [[apophenia]], the human tendency to see patterns in nature.<ref name="Geary2011">{{cite book|author=James Geary|title=I Is an Other: The Secret Life of Metaphor and How it Shapes the Way We See the World|url=https://books.google.com/books?id=nALGZMTeN1oC&pg=PA63|accessdate=26 June 2013|date=8 February 2011|publisher=HarperCollins|isbn=978-0-06-204177-7|pages=63–}}</ref>
+
+==History==
+[[File:Kerner Kleksographien 07.jpg|150px|thumbnail|right|A page of poetry and art from [[Justinus Kerner]]'s ''Klecksographien'' (1890)]]
+Justinus Kerner invented this technique when he started accidentally dropping blots of ink onto paper due to failing eyesight. Instead of throwing them away, he found that intriguing shapes appeared if he unfolded the papers. He elaborated these shapes into intricate cartoons and used them to illustrate his poems. Kerner began a collection of klecksographs and poetry in 1857 titled ''Klecksographien'' (and reproduced in several later editions).
+
+In 1896, a similar game was described in the United States by Ruth McEnery Stuart and Albert Bigelow Paine in a book titled ''Gobolinks, or Shadow-Pictures for Young and Old''. The book explained how to make inkblot monsters ("gobolinks") and use them as prompts for writing imaginative verse.<ref>{{cite book|title=Book News|url=https://books.google.com/books?id=q-MRAAAAYAAJ&pg=PA143|accessdate=26 June 2013|year=1897|pages=143–}}</ref>
+
+==Use in psychology==
+
+===Binet and Henri===
+As early as 1895, [[Alfred Binet]] and his associate [[Victor Henri]] first suggested that inkblots might be used in psychological research, arguing that the interpretation of inkblots could be used to study variations in 'involuntary imagination'.<ref name="Richardson2011"/>
+
+===Rorschach===
+As a child in Switzerland, [[Hermann Rorschach]] enjoyed klecksography so much that his friends nicknamed him "Klecks", meaning "inkblot".<ref name="Lee1999" /> As a medical student, Rorschach studied under psychiatrist [[Eugen Bleuler]], who had taught [[Carl Jung]]. In studying [[Sigmund Freud|Freud's]] work on [[Dream_symbolism#Freud|dream symbolism]], Rorschach was reminded of his youthful inkblot hobby. He then created his Rorschach test to see if people's reactions to inkblots could be used as a tool to uncover unconscious desires.<ref name="Lee1999" /> The test is essentially a visual variation on Freud's verbal technique.<ref name="Geary2011" />
+
+==See also==
+* [[Holtzman Inkblot Test]]
+* [[Active imagination]]
+* [[Pareidolia]]
+* [[Talking cure]]
+
+==References==
+{{reflist}}
+
+[[Category:Paper art]]
+[[Category:Artistic techniques]]

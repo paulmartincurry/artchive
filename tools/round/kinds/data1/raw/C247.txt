@@ -1,0 +1,23 @@
+{{superseded|File:Woodbridge isothermal chart3.jpg}}
+
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Isothermal chart, or, View of climates & productions / drawn from the accounts of Humboldt & others, by W.C. Woodbridge.<br>Notes: Relief shown by hachures. Note 2.) "Entered according to Act of Congress the 15th day of January, 1823, by William C. Woodbridge of the state of Connecticut." Note 3.) Covers most of the world; does not cover northwestern North America, northeastern Asia, Australia, polar regions, or most of the Pacific Ocean. Note 4.) Includes notes. Note 5.) National Endowment for the Humanities Grant for Access to Early Maps of the Middle Atlantic Seaboard. Note 6.) Prime meridian: London. }}
+|Source={{NYPL-image-DigitalID|465012}}
+|Author=William Channing Woodbridge (Cartographer), Alexander von Humboldt (Author)
+|Date=1823
+|Permission=
+|other_versions=[[:File:Woodbridge isothermal chart2.jpg]], [[:File:Woodbridge isothermal chart3.jpg]] , [[:File:Woodbridge isothermal chart3.jpg (section)]] 
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+[[Category:1823 maps]]
+[[Category:1820s maps of the world]]
+[[Category:Global maps centered Greenwich]]
+[[Category:Global maps of climate zones]]
+[[Category:Old weather and climate maps]]
+[[Category:Maps of global mean temperature|1820]]
+[[Category:Maps of weather and climate in the 19th century]]
+[[Category:William Channing Woodbridge]]

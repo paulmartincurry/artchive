@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Willard's English Chronographer published 1849}}
+|date=1849
+|source=https://www.worthpoint.com/worthopedia/cronographer-book-great-britain-ny-1924804275
+|author=Emma Willard (February 23, 1787 – April 15, 1870)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Works by Emma Willard]]

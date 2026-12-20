@@ -1,0 +1,11 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Rokurokubi (飛頭蛮) from the Gazu Hyakki Yakō
+| Source = [http://www.linet.gr.jp/~kojima/Kyogokudou/Sekien/rokurokubi.jpg source URL]
+| Date = {{other date|~|1781}}
+| Author = Toriyama Sekien
+}}
+[[Category:Gazu Hyakki Yagyō]]
+[[Category:Rokurokubi]]
+== {{int:license-header}} ==
+{{PD-old}}

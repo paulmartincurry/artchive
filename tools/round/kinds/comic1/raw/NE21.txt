@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Crop of the middle five panels of the 1905-11-26 episode of the comic strip ''{{w|Little Nemo|Little Nemo in Slumberland}}'' by American cartoonist [[Winsor McCay]]}}
+|date=1905-11-26
+|source=[[:File:Little Nemo 1905-11-26.jpg]]
+|author=[[Winsor McCay]]
+|permission=
+|other_versions=[[File:Little Nemo 1905-11-26.jpg|200px]]
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1905]]
+[[Category:Illustrations of turkeys]]

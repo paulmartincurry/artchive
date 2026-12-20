@@ -1,0 +1,47 @@
+Record (https://commons.wikimedia.org/wiki/File:Album_de_statistique_graphique_-_Jacques_Bertillon_-_btv1b52505495j_(07_of_12).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Bertillon, Jacques (1851-1922). Auteur du texte
+ |title              = Album de statistique graphique / Jacques Bertillon
+ |description        = {{fr|1=Sujet : Paris -- Statistique
+Couverture : France – Île-de-France – Paris
+Langue : français
+Éditeur : [s.n.]}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|millennium|2}}
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40734119z}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE DD-819}}
+{{ARK-BNF|ark:/12148/btv1b52505495j}} (7/12)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Album de statistique graphique - Jacques Bertillon - btv1b52505495j]]
+
+From https://en.wikipedia.org/wiki/Jacques_Bertillon (fetched 19 Dec 2026):
+ards = | alma_mater = }} Jacques Bertillon (11 November 1851 – 4 July 1922) was a French statistician and demographer. Born in Paris, Bertillon was the son of statistician Louis Bertillon and the older brother of Alphonse Bertillon. He was educated as a physician but turned to statistical analysis. In 1880 he wrote La Statistique humaine en France. In 1891-93 he chaired a committee that introduced the Bertillon Classification of Causes of Death, which was adopted by several countries; it was the precursor to today's International Statistical Classification of Diseases (ICD) which continues to be published by the World Health Organization. By
+
+Evidence strings:
+Album de statistique graphique / Jacques Bertillon
+In 1880 he wrote La Statistique humaine en France

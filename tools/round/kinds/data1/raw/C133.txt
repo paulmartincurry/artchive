@@ -1,0 +1,34 @@
+{{LargeImage}}
+=={{int:filedesc}}==
+{{Artwork     
+  |artist           = Bonpland, Aimé, Arzt, Naturforscher, Entdeckungsreisender, Frankreich, 1773 - 1858
+  |title            = 
+  |description      = {{de|1=Ideen zu einer Geographie der Pflanzen nebst einem Naturgemälde der Tropenländer}} 
+                      {{fr|1={{title|Tableau physique}} de Humbold. Ce diagramme, publié dans ''Essai sur la géographie des plantes'', 1807, présente une vue en coupe des volcans [[Chimborazo (Ecuador)|Chimborazo]] et [[Cotopaxi (Ecuador)|Cotopaxi]] avec la répartition selon l'altitude de leur végétation. Humbold a par la suite apporté plusieurs corrections à ce travail. Après réanalyse des échantillons, il s'avère que la végétation décrite était celle du mont Antisana [Pierre Moret ''et al.'', 2019].}}
+  |date             = 1807
+  |medium           = 
+  |dimensions       = 
+  |institution      = {{institution:Zentralbibliothek Zürich}}
+  |location         = <!-- location within the gallery/museum -->
+  |references       =
+  |object history   =
+  |credit line      = Entworfen von A. von Humbold, gezeichnet 1805 in Paris von Schönberger und Turpin, gestochen von Bouquet, die Schrift von L. Aubert, gedruckt von Langlois
+  |inscriptions     =
+  |notes            = 
+  |accession number =
+  |source           = {{Zentralbibliothek_Zürich_backlink|003538628}}
+  |permission       = Public domain
+  |other_versions   = [[:File:Zentralbibliothek_Zürich_-_Ideen_zu_einer_Geographie_der_Planzen_nebst_einem_Naturgemälde_der_Tropenländer_-_000012142.tif]]
+    }}
+{{Zentralbibliothek_Zürich}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Tropical climate]]
+[[Category:Andes in art]]
+[[Category:Alexander von Humboldt]]
+[[Category:Aimé Bonpland]]
+[[Category:1807 engravings]]
+[[Category:Classification charts]]
+[[Category:Comparison diagrams]]

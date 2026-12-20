@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Boutonnier,_Passementier._(titel_op_object)_Encyclop%C3%A9die_de_Diderot_et_d'Alembert_1751-1772,_RP-P-2009-2091-5.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Boutonnier, Passementier. (titel op object). Encyclopédie de Diderot et d'Alembert 1751-1772<br>'''Objecttype:''' prent boekillustratie <br>'''Objectnummer:''' RP-P-2009-2091-5<br>'''Omschrijving:''' Over het maken van knopen en passementen: draaiwielen om garens te draaien. Uit Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers door Denis Diderot en Jean Le Rond d'Alembert, Parijs, 1751-1772.<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' prentmaker: le Canu (vermeld op object), naar tekening van: Goussier (vermeld op object)<br>'''Datering:''' 1751 - 1772<br>'''Fysieke kenmerken:''' gravure en tekst in boekdruk<br>'''Materiaal:''' papier <br>'''Techniek:''' graveren (drukprocedé) / boekdruk<br>'''Afmetingen:''' plaatrand: h 357 mm × b 228 mm<br><br><big>'''Onderwerp'''</big><br>'''Wat: '''fashion plates<br>'''Wanneer:''' 1775 - 1799<br><br><big>'''Verwerving en rechten'''</big><br>'''Credit line:''' Aankoop uit het F.G. Waller-Fonds<br>'''Verwerving:''' aankoop 2009<br>'''Copyright:''' Publiek domein}}
+|Date= {{between|1751|1772}}
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.499954
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Prints about fashion in the Rijksmuseum Amsterdam]]
+[[Category:Ropemaking]]
+
+From https://en.wikipedia.org/wiki/Louis-Jacques_Goussier (fetched 19 Dec 2026):
+re and science.<br /> Denis Diderot made a portrait of Goussier in Jacques le fataliste et son maître, where he stands as La Gousse. == Diderot's encyclopedia == Louis-Jacques Goussier is famous for his work on Diderot's encyclopedia. He was the first drawer to be hired on that project, in 1747 and he did himself more than 900 plates and directed the drawing of the others. Some call Goussier the third encyclopedist, after Diderot and d'Alembert.<br/> Goussier spent ten years visiting people of all arts and techniques (textile, smith, mill, glass, etc.), and twenty-five years drawing. He also wrote sixty-one articles. {{commons category|Louis-Jacques Goussier}} ==Ref
+
+Evidence strings:
+draaiwielen om garens te draaien
+le Canu
+he did himself more than 900 plates and directed the drawing of the others

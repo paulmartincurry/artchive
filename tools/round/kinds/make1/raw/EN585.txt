@@ -1,0 +1,80 @@
+== {{int:filedesc}} ==
+
+{{Information
+|Description=<!-- {{fr| -->
+
+{{{!}} class="wikitable unsortable" 
+{{!}}-
+! Auteur(s):
+{{!!}}Goussier, dessinateur
+Bénard, Robert (Paris, en 1734 - en 1777), graveur
+{{!}}-
+! Autre titre:
+{{!!}}Imprimeurs, graveurs, relieurs (Titre de la série)
+Datation en siècle: 
+18e siècle
+{{!}}-
+! Type(s) d'objet(s):
+{{!!}}Estampe, Arts graphiques
+{{!}}-
+! Dénomination(s):
+{{!!}}Estampe
+{{!}}-
+! Matériaux et techniques:
+{{!!}}Eau-forte
+Dimensions - Trait carré:
+
+    Hauteur : 31.5 cm
+    Largeur : 20 cm
+
+{{!}}-
+! Dimensions - Coup de planche:
+{{!!}}
+    Hauteur : 35.5 cm
+    Largeur : 22.5 cm
+
+{{!}}-
+! Dimensions - Oeuvre:
+{{!!}}
+    Hauteur : 41.5 cm
+    Largeur : 26.5 cm
+
+{{!}}-
+! Description:
+{{!!}}
+Estampe fixée sur un montage.
+{{!}}-
+! Marques, inscriptions, poinçons:
+{{!!}}Lettre - "Pl. I." "Imprimerie en Lettres, L'Operation de la casse."
+"CARNAVALET"
+{{!}}-
+! Description iconographique:
+{{!!}}
+Planche représentant des ouvriers Imprimeurs au travail dans leur atelier ainsi que quelques caractères d'imprimeriecaractère d'imprimerie ; marteau ; atelier d'Imprimeur ; casse à caractères
+{{!}}-
+! Mode d'acquisition:
+{{!!}}Mode d'acquisition inconnu
+{{!}}-
+! Institution:
+{{!!}}Musée Carnavalet, Histoire de Paris
+{{!}}-
+! Numéro d’inventaire:
+{{!!}}G.33153
+{{!}}-
+! IIIF Manifest:
+{{!!}}https://apicollections.parismusees.paris.fr/iiif/320052648/manifest
+
+{{!}}}
+
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/planche-de-l-encyclopedie-de-diderot-et-d-alembert-pl-1-imprimerie-en#infos-principales
+|Date=Unknown
+|Author=Goussier, dessinateur
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{CC-0}}
+
+[[Category:Images from Paris Musées]]
+[[Category:Prints in Musée Carnavalet]]

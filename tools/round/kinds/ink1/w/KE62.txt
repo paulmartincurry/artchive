@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_03.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Justinus_Kerner (fetched 19 Dec 2026):
+d and its healing waters, Das Wildbad im Königreich Württemberg (1813). He also gave a vivid account of his youthful years in Bilderbuch aus meiner Knabenzeit (1859) and, in Die Bestürmung der württembergischen Stadt Weinsberg im Jahre 1525 (1820), showed considerable skill in historical narrative. In 1851 he was compelled, owing to increasing blindness, to retire from his medical practice, but he lived, carefully tended by his daughters, at Weinsberg until his death. He was buried beside his wife, who had died in 1854, in the graveyard of Weinsberg, and the grave is marked by a stone slab with an inscription he himself had chosen: Friederike Kerner und ihr Justinus. ==Association wi
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+In 1851 he was compelled, owing to increasing blindness, to retire from his medical practice

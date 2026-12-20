@@ -1,0 +1,54 @@
+== {{int:filedesc}} ==
+
+{{information
+|description={{en|1='''Beskrivelse / Description:''' Bildet er fra Hanna Resvoll-Holmsens forskningsreise i Troms 1912.<br>
+Autochrome is an early color photography process. Patented in 1903 by the Lumière brothers in France and first marketed in 1907, it was the principal color photography process in use before the advent of subtractive color film in the mid-1930s (wikipedia).<br>
+'''Dato / Date:''' 1912<br>
+'''Sted / Place:''' Troms, Målselv<br>
+'''Fotograf / Photographer:''' Hanna Resvoll-Holmsen (1873-1943)<br>
+'''Digital kopi av original  / Digital copy of original:''' autochrome, 8x8 glass<br>
+'''Eier / Owner Institution:''' Nasjonalbiblioteket / National Library of Norway<br>
+'''Lenke / Link:''' [http://www.nb.no www.nb.no]<br>
+'''Bildesignatur / Image Number:''' bldsa_RH_00035
+}}
+|date=1912
+|author=[https://www.flickr.com/people/48220291@N04 National Library of Norway]
+|source=https://www.flickr.com/photos/national_library_of_norway/14794295953/
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr sets|value={{flatlist|
+*Autochromes
+}}}}{{Information field|name=Flickr pools|value={{flatlist|
+*Unidentified flowers and plants
+}}}}{{Information field|name=Flickr tags|value={{flatlist|
+*Nasjonalbiblioteket
+*National Library of Norway
+*Hanna Resvoll-Holmsen
+*autokromer
+*autochrome
+*autochromes
+*fargefotografi
+*color photograhpy
+*autochromer
+*blomster
+*flowers
+*naturfotografi
+*Troms
+*Målselv
+*national library of norway
+*hanna resvoll-holmsen
+}}}}{{Information field|name=Flickr posted date|value={{ISOdate|1=2014-07-29}}}}
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass|National Library of Norway|https://flickr.com/photos/48220291@N04/14794295953|2015-07-24 23:54:46|No known copyright restrictions|}}
+
+
+[[Category:Unidentified Asteraceae in Norway]]
+[[Category:Asteraceae in Troms]]
+[[Category:Images from Nasjonalbiblioteket]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:Autochromes by Hanna Marie Resvoll-Holmsen]]
+[[Category:History of Målselv]]
+[[Category:Nature of Målselv]]

@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1922-04-02_original.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1922-04-02}}
+|date=1922-04-02
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+
+From https://en.wikipedia.org/wiki/Krazy_Kat (fetched 19 Dec 2026):
+ential humor is evident—in one strip, Officer Pupp, having arrested Ignatz, berates Herriman for not having finished drawing the jailhouse. Public reaction at the time was mixed; many were puzzled by its iconoclastic refusal to conform to linear comic strip conventions and straightforward gags, but publishing magnate William Randolph Hearst loved Krazy Kat, and it continued to appear in his papers throughout its run, sometimes only by his direct order. == Cast of characters == {{Infobox comics character | character_name = Krazy Kat | debut = 1910 | creators = George Herriman | voiced_by = Jack Carr (1930-1933)<br>Billy Bletcher (1937)<br/>Mel Blanc (1937-1938)<br/>Leone Ledoux (1938)<br>Danny Webb (1938-1940)<br>Penny Phillips (1962-1964) | spec
+
+Evidence strings:
+date=1922-04-02
+original
+publishing magnate William Randolph Hearst loved Krazy Kat, and it continued to appear in his papers throughout its run, sometimes only by his direct order

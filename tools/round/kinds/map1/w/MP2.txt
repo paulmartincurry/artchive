@@ -1,0 +1,31 @@
+Record (https://commons.wikimedia.org/wiki/File:..Serio-comic_war_map_for_the_year_1877_LCCN2003677957.jpg), fetched 19 Dec 2026:
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''Title:'' ..Serio-comic war map for the year 1877
+''Physical description:'' 1 print.
+''Notes:'' Associated name on shelflist card: Waldstein.; This record contains unverified data from PGA shelflist card.}}
+|date=
+|author=Popular Graphic Arts
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2003677957
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3b20000/3b24000/3b24800/3b24888r.jpg
+* ''Original url:'' https://hdl.loc.gov/loc.pnp/pga.02974
+|permission=No known restrictions on publication.{{LOC-image|id=pga.02974}}
+|other_versions=
+<gallery>
+..Serio-comic war map for the year 1877 LCCN2003677957.tif|<div style="text-align:center">tif<br>7,471 × 5,818</div>
+</gallery>}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Popular Graphic Arts]]
+[[Category:1877 political cartoons]]
+[[Category:1877 maps of Europe]]
+[[Category:Octopuses in propaganda]]
+
+Evidence strings:
+Serio-comic war map for the year 1877
+Waldstein

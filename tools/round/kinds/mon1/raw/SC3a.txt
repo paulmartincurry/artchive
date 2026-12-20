@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Hyakki Yako-- Night Parade With One Hundred Demons scroll.  Yokai, youkai.}}
+|Source=Japan
+|Author={{unknown|Author}}
+|Date={{complex date|or|16|17|precision1=century|precision2=century}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+
+[[Category:Hyakki Yagyō Emaki (International Research Center for Japanese Studies)]]

@@ -1,0 +1,143 @@
+source_created: 2000-09-11T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04412
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20006
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10006
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00006
+title: [Full-length profile portrait of a woman, possibly Turkman or Kirgiz, standing on a carpet at the entrance to a yurt, dressed in traditional clothing and jewelry]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681175/
+other_control_numbers: 20771391
+other_control_numbers: prk2000002449
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Ethnic Diversity: Profile of a Nomad. In this portrait, Prokudin-Gorksii captures the traditional dress, jewelry, and hairstyle of an Uzbek woman standing on a richly decorated carpet at the entrance to a yurt, a portable tent used for housing by the nomadic peoples of Central Asia. After conquering Turkestan in the mid 1800s, the Russian government exerted strong pressure on the nomadic peoples to adopt a sedentary lifestyle and settle permanently in villages, towns, and cities.
+notes.note: Title devised by Library staff.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T05:41:45Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018681175/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018681175
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6x [P&P]
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Yurts.
+subjects.title: Yurts.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbeks--Clothing%20%26%20dress.
+subjects.title: Uzbeks--Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbeks--Women.
+subjects.title: Uzbeks--Women.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Uzbeks--Structures.
+subjects.title: Uzbeks--Structures.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rugs.
+subjects.title: Rugs.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+source_modified: 2020-09-21T21:20:30Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04412 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20006 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10006 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00006 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T05:41:37Z
+control_number: 2018681175
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04412
+resource.medium_s: 160354
+resource.small_s: 13443
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412v.jpg
+resource.item: 04412
+resource.larger_s: 25053802
+resource.large_s: 381855
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04412u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04412_150px.jpg
+resource.id: ppmsc.04412
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04412/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20006r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20006
+resource.medium_s: 186287
+resource.small_s: 79570
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20006v.jpg
+resource.item: 20006
+resource.larger_s: 41000374
+resource.large_s: 1071576
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20000/20006u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20006_150px.jpg
+resource.id: prokc.20006
+resource.link: https://www.loc.gov/pictures/resource/prokc.20006/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10006r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10006
+resource.medium_s: 102601
+resource.small_s: 6804
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10006v.jpg
+resource.item: 10006
+resource.larger_s: 12482004
+resource.large_s: 495120
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10000/10006u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10006_150px.jpg
+resource.id: prok.10006
+resource.link: https://www.loc.gov/pictures/resource/prok.10006/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00006r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00006a.tif
+resource.largest_s: 71061862
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00006
+resource.medium_s: 48076
+resource.small_s: 3444
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00006v.jpg
+resource.item: 00006
+resource.larger_s: 35564706
+resource.large_s: 236907
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00006u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00006_150px.jpg
+resource.id: prok.00006
+resource.link: https://www.loc.gov/pictures/resource/prok.00006/

@@ -1,0 +1,85 @@
+Record (https://www.loc.gov/pictures/item/2013650427/), fetched 19 Dec 2026:
+source_created: 2014-01-29T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33870
+title: [The Georgia Negro] Migration of Negroes. 1890.
+medium_brief: 1 drawing :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+link: https://www.loc.gov/pictures/item/2013650427/
+other_control_numbers: 18023429
+notes.note: Title from LOT 11931, no. 1; part title from item.
+notes.note: Chart prepared by Du Bois for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+notes.note: Exhibited: "Charting Modern Design at the 1900 Paris World's Fair" at the Cooper Hewitt, Smithsonian Design Museum (CHSDM), 2 E 91ST Street, New York, NY 10128, November 17, 2022 - May 29, 2023.
+notes.note: Original materials filed in PR 12 under LOT 11931.
+modified: 2021-11-23T05:59:00Z
+summary: Diagram shows two maps of the United States, one showing state in which African Americans born in Georgia reside in 1890 and the other showing where African Americans living in Georgia in 1890 were born.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Diagrams--1890-1900.
+formats.title: Diagrams--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Maps--1890-1900.
+formats.title: Maps--1890-1900.
+marc: https://www.loc.gov/pictures/item/2013650427/marc/
+mediums.medium: 1 drawing : ink and watercolor ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+created_published: [ca. 1900]
+id: 2013650427
+raw_collections: 3
+raw_collections: anedub
+raw_collections: diof
+raw_collections: exh
+raw_collections: l5260
+raw_collections: pp
+call_number: LOT 11931, no. 8 [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--Georgia--1890-1900.
+subjects.title: African Americans--Economic & social conditions--Georgia--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1890-1900.
+subjects.title: Demography--1890-1900.
+source_modified: 2021-11-22T09:06:32Z
+reproduction_number: LC-DIG-ppmsca-33870 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870_150px.jpg
+date: [ca. 1900]
+created: 2021-11-23T05:58:59Z
+control_number: 2013650427
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Georgia
+place.title: Georgia
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963.
+creators.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963.
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33800/33870a.tif
+resource.largest_s: 53241648
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33870
+resource.medium_s: 51118
+resource.small_s: 16084
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870v.jpg
+resource.item: 33870
+resource.larger_s: 26641950
+resource.large_s: 243630
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33800/33870u.tif
+resource.aggregate: ppmsca
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33870_150px.jpg
+resource.id: ppmsca.33870
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33870/
+
+From https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes (fetched 19 Dec 2026):
+sses and the interiors of homes. The exhibit was separate from United States national building, within the shared space of the Palace of Social Economy and Congresses with maps detailing U.S. resources, New York City tenement models, and information on labor unions, railroad pensions and libraries. It was displayed from April to November 1900 and over 50 million people passed through. Mainstream American newspapers generally ignored the existence of the Negro Exhibit, and the U.S. commissioner-general failed to mention the Negro Exhibit in his comprehensive article published in the North American Review. Still, the Negro Exhibit occupied one fourth of the total exhibition space
+
+Evidence strings:
+Diagram shows two maps of the United States
+It was displayed from April to November 1900 and over 50 million people passed through

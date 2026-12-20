@@ -1,0 +1,69 @@
+{{Short description|19th-century American industrialist and inventor of the Otis Elevator}}
+{{Use mdy dates|date=September 2014}}
+{{multiple issues|
+{{More citations needed|date=October  2018}}
+{{original research|date=March 2024}}
+}}
+{{Use American English|date=August 2026}}
+{{Infobox engineer
+| image = Otis.jpg
+| image_size = 
+| caption = Elisha Graves Otis
+| name = Elisha Graves Otis
+| birth_date = {{birth date|1811|08|03}}
+| birth_place = [[Montpelier, Vermont]], United States
+| death_date = {{death date and age|1861|04|08|1811|08|03}}
+| death_place = [[Yonkers, New York]], United States
+| education = 
+| spouse = {{plainlist|
+* {{marriage|Susan Houghton|1832|1842|end=d.}}
+* {{marriage|Elizabeth Boyd|1845|}}
+}}
+| parents = 
+| children = 2, including [[Norton P. Otis|Norton]]
+| discipline = 
+| institutions = 
+| practice_name = 
+| significant_projects = [[Elevator]]s
+| significant_design = 
+| significant_advance = 
+| significant_awards = 
+| known_for = Founder of the [[Otis Elevator Company]]
+}}
+
+'''Elisha Graves Otis''' (August 3, 1811 – April 8, 1861) was an American industrialist and founder of the [[Otis Elevator Company]].<ref>[http://www.otis.com/en/us/ Otis Elevator Company]</ref> In 1853, he invented a safety device that prevents [[elevator]]s from falling if the hoisting cable fails.<ref name="Invent.org Article">{{cite web|url=https://www.invent.org/inductees/elisha-graves-otis|title=Elisha Graves Otis|access-date=March 3, 2024|work=Invent Now}}</ref><ref>{{Cite magazine|url=https://www.newyorker.com/magazine/2008/04/21/up-and-then-down|title = Up and then Down| magazine=The New Yorker |date = April 21, 2008 | last1=Paumgarten | first1=Nick }}</ref> On March 23, 1857, he installed the first safety elevator for passenger service in the store of E.V. Haughwout & Co. in New York City.<ref name=":1">{{Cite web |date=July 30, 2024 |title=Elisha Otis |url=https://www.britannica.com/biography/Elisha-Otis |access-date=September 23, 2024 |website=Britannica}}</ref>
+
+==Biography==
+Otis was born on August 3, 1811, in [[Halifax, Vermont]], to Stephen Otis and Phoebe Glynn.<ref name="Invent.org Article"/><ref name=":0">{{Cite web |date=September 7, 2024 |title=Elisha Otis |url=https://www.pbs.org/wgbh/theymadeamerica/whomade/otis_hi.html |access-date=September 7, 2024 |website=PBS}}</ref> He moved away from home at the age of 19, eventually settling in [[Troy, New York]], where he lived for five years employed as a wagon driver. In 1834, he married Susan A. Houghton. They had two children, Charles and Norton. Later that year, Otis suffered a terrible case of [[pneumonia]] which nearly killed him, but he earned enough money to move his wife and three-year-old son to the Vermont Hills on the [[Green River (Deerfield River)|Green River]]. He designed and built his own [[gristmill]], but did not earn enough money from it, so he converted it into a [[sawmill]], yet still did not attract customers. Now having a second son, Otis started building wagons and carriages, at which he was fairly skilled. His wife died in 1842<ref name=":2">{{Cite web |title=Elisha Graves Otis {{!}} Biography {{!}} Research Starters {{!}} EBSCO Research |url=https://www.ebsco.com/ |access-date=2026-06-13 |website=EBSCO |language=en}}</ref>, leaving him with two sons, one age eight and the other in infancy.
+[[File:Elisha OTIS 1854.jpg|235px|thumb|Otis free-fall safety demonstration in 1854|left]]
+
+In 1845, Otis married Elizabeth Boyd<ref name=":2" /> and moved to [[Albany, New York]]. There, he worked as a master mechanic in a [[bedstead]] factory and invented an automatic turner to make bed posts four times faster than by hand. In 1848, Otis started his business, Hudson Manufactory, to produce and market his invention.  During this period, he also invented a railway safety brake, however the business only lasted two years<ref name=":2" /><ref>{{Cite web |title=Elisha Graves Otis |url=https://www.asme.org/topics-resources/content/Elisha-Graves-Otis |access-date=2026-06-13 |website=www.asme.org |language=en}}</ref><ref>{{Cite book |last=Goodwin |first=Jason |title=Otis: giving rise to the modern city |date=2001 |publisher=Ivan R. Dee |isbn=978-1-56663-385-7 |location=Chicago}}</ref>. By 1852, he had moved to [[Yonkers, New York]] to work at the Maize & Burns bedstead factory installing machinery.<ref name=":0" /> The factory needed a hoist to lift heavy equipment to the upper floor, but this posed serious safety issues. In response, Otis invented the safety elevator, which automatically comes to a halt if the hoisting rope breaks. The following year, he left the factory and started his own company, the [[Otis Worldwide|Otis Elevator Company]].<ref name=":1" /> After giving a public demonstration of his new invention at the [[New York Crystal Palace]] in 1854, demand for the safety elevator began to rise.<ref name=":1" /> He installed the first safety elevator for passenger service at the [[E. V. Haughwout Building]] in New York City in 1857.<ref name="Encyclopædia Britannica Article on Elisha Otis">{{cite encyclopedia|url=http://www.britannica.com/eb/article-9057648/Elisha-Graves-Otis|title=Elisha Otis|access-date=December 18, 2007|encyclopedia=[[Encyclopædia Britannica]]}}</ref><ref name="Invent.org Article"/><ref name=":0" />
+
+In his spare time, Otis designed and experimented with his old designs of bread-baking ovens and train brakes, and patented a steam plow in 1857, a rotary oven in 1858, and, with Charles, the [[oscillating steam engine]] in 1860. The plow was not commercially successful.<ref name=Burton38>{{cite book |last=Burton |first=Anthony |date=2000 |title=Traction Engines Two Centuries of Steam Power| publisher=Silverdale Books |page=38 |isbn=1856055337}} </ref> 
+
+Otis contracted [[diphtheria]] and died on April 8, 1861; he was 49 years old.<ref name="Invent.org Article"/> He was buried in [[Oakland Cemetery (Yonkers, New York)|Oakland Cemetery]] in [[Yonkers, New York]].
+
+==Legacy==
+[[File:ElevatorPatentOtis1861.jpg|thumb|250px|Otis Elevator Patent]]
+An [[Otis Elevator Company]] worker coined the term "[[escalator]]" to refer to continuous-loop moving staircases that could either ascend or descend. The company was acquired by [[United Technologies]] in 1976. In April 2020, Otis Elevators Company was spun off from United technology to be an independent elevator company.<ref name=":0" />
+
+The World War II U.S. [[Liberty ship]] SS ''Elisha Graves Otis'' was named after him.<ref>{{Cite web |title=Elisha Graves Otis |url=https://vesselhistory.marad.dot.gov/ShipHistory/Detail/1408 |access-date=2023-08-28 |website=[[U.S. Department of Transportation]]}}</ref>
+
+==References==
+{{Reflist}}
+{{UTC Building and Industrial Systems}}{{Otis Worldwide|state=collapsed}}
+{{Authority control}}
+
+{{DEFAULTSORT:Otis, Elisha}}
+[[Category:1811 births]]
+[[Category:1861 deaths]]
+
+[[Category:American industrialists]]
+[[Category:People from Halifax, Vermont]]
+[[Category:Otis family|Elisha]]
+[[Category:19th-century American inventors]]
+[[Category:Otis Worldwide]]
+[[Category:19th-century American businesspeople]]
+
+[[Category:Deaths from diphtheria]]
+[[Category:Transport pioneers]]

@@ -1,0 +1,30 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Complex machine using water-wheel, bellows, and turbine action
+''Abstract/medium:'' 1 print : engraving.}}
+|date=1588
+|author=Miscellaneous Items in High Demand, PPOC, Library of Congress
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2007681122
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3a40000/3a44000/3a44800/3a44843r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2007681122/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3a44843}}
+|other_versions=<gallery>
+Complex machine using water-wheel, bellows, and turbine action LCCN2007681122.tif|<div style="text-align:center">tif<br>1,116 × 1,536</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Notes|value=
+*Engraving by Agostino Ramelli.
+*Illus. in: Le diverse et artificiose machine, Paris, 1588.
+*Reference copy may be in LOT 7007.
+*This record contains unverified, old data from caption card.
+*Caption card tracings: Shelf.}}
+{{Information field|name=Part of|value=rare book and special collections division · prints and photographs division}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Agostino Ramelli]]

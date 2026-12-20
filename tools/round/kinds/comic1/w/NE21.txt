@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Little_Nemo_1905-11-26_middle_five_panels.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Crop of the middle five panels of the 1905-11-26 episode of the comic strip ''{{w|Little Nemo|Little Nemo in Slumberland}}'' by American cartoonist [[Winsor McCay]]}}
+|date=1905-11-26
+|source=[[:File:Little Nemo 1905-11-26.jpg]]
+|author=[[Winsor McCay]]
+|permission=
+|other_versions=[[File:Little Nemo 1905-11-26.jpg|200px]]
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-US}}
+
+[[Category:Little Nemo in Slumberland, 1905]]
+[[Category:Illustrations of turkeys]]
+
+From https://en.wikipedia.org/wiki/Little_Nemo (fetched 19 Dec 2026):
+tic dreams that were interrupted by his awakening in the final panel. The strip is considered McCay's masterpiece for its experiments with the form of the comics page, its use of color and perspective, its timing and pacing, the size and shape of its panels, and its architectural and other details. Little Nemo in Slumberland ran in the New York Herald from October 15, 1905 until July 23, 1911. The strip was renamed In the Land of Wonderful Dreams when McCay brought it to William Randolph Hearst's New York American, where it ran from September 3, 1911 until July 26, 1914. When McCay returned to the Herald in 1924, he revived the strip, and it ran under its original title from August 3, 19
+
+Evidence strings:
+date=1905-11-26
+Little Nemo in Slumberland ran in the New York Herald from October 15, 1905 until July 23, 1911.

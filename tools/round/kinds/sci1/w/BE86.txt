@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=[[Snow]] flakes by [[Wilson Bentley]]. Bentley was a bachelor farmer whose hobby was photographing snow flakes. ; Image ID: wea02087, Historic NWS Collection ; Location: Jericho, Vermont ; Photo Date: 1902 Winter}}
+{{de|1=[[Schnee]]flocken von [[Wilson Bentley]]. Bentley war ein junger Landwirt, dessen Hobby das Fotografieren von Schneeflocken war.; Bild-ID: wea02087, Historische NWS-Sammlung; Ort: Jericho, Vermont; Fotodatum: Winter 1902}}
+|Source=[http://www.photolib.noaa.gov/htmls/wea02087.htm Plate XIX] of "Studies among the Snow Crystals ... " by Wilson Bentley, "The Snowflake Man." From Annual Summary of the "Monthly Weather Review" for 1902.
+|Author=Wilson Bentley
+|Date=1902
+|Permission={{PD-old-auto-1923|deathyear=1931}}
+|other_versions=
+}}
+{{Assessments|enwiki=1|trwiki=1}}
+
+[[Category:Wilson Bentley Snow Crystals]]
+
+From https://en.wikipedia.org/wiki/Wilson_Bentley (fetched 19 Dec 2026):
+= | website = <!-- {{URL|Example.com}} --> | module = }} Wilson Alwyn Bentley (February 9, 1865 – December 23, 1931), also known as Snowflake Bentley, was an American meteorologist and photographer, who was the first known person to take detailed photographs of snowflakes and record their features. He perfected a process of catching flakes on black velvet such that their images could be captured before they either melted or sublimated, and elaborated the theory that no two snowflakes are identical. Kenneth G. Libbrecht notes that the techniques used by Bentley to photograph snowflakes are essentially the same as those used today, and that while the quality of his photographs reflects the technical limitations of the equipment of
+
+From https://en.wikipedia.org/wiki/Wilson_Bentley (fetched 19 Dec 2026):
+to draw what he saw through an old microscope given to him by his mother when he was fifteen. The snowflakes were too complex to record before they melted, so he attached a bellows camera to a compound microscope and, after much experimentation, photographed his first snowflake on January 15, 1885. He captured more than 5,000 images of crystals. Each crystal was caught on a blackboard and transferred rapidly to a microscope slide. Even at subzero temperatures, snowflakes are ephemeral because they sublimate. Bentley described snowflakes as "tiny miracles of beauty" and snow crystals as "ice flowers." Despite these poetic descriptions, Bent
+
+Evidence strings:
+Monthly Weather Review
+He perfected a process of catching flakes on black velvet such that their images could be captured before they either melted or sublimated
+He captured more than 5,000 images of crystals.

@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1918-10-13}}
+|date=1918-10-13
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other versions=
+|other fields 1=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1918 in comics]]
+[[Category:1918 political cartoons of the United States]]

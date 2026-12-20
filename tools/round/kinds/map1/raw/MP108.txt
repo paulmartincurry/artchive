@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+| Description    = {{en|1859 Emrik & Binger Satirical Map of Europe. Engraved by J. J. van Brederode and published by Emrik & Binger.}}
+| Date           = 1859
+| Source         = https://www.geographicus.com/P/AntiqueMap/KaartvanEuropa1859-emrikbinger-1859
+| Author         = James Johannes van Brederode (1847-1883)
+| Permission     = 
+| Other_versions = 
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Emrik & Binger]]
+[[Category:James Johannes van Brederode]]
+[[Category:Personifications of nations]]
+[[Category:19th-century satirical maps]]
+[[Category:1859 maps of Europe]]

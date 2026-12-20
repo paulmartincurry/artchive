@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Figure CLXXXVIII in ''Le diverse et artificiose machine del Capitano Agostino Ramelli'', an illustration of a bookwheel}}
+|date=1588
+|source=[http://echo.mpiwg-berlin.mpg.de/ECHOdocuViewfull?pn=686&ws=3&ww=1&wh=1&start=681&viewMode=images&mode=imagepath&url=/mpiwg/online/permanent/library/A0QMGXBK/pageimg ''Le diverse et artificiose machine del Capitano Agostino Ramelli'']
+|author=Agostino Ramelli
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-old-100-expired |deathyear=1600 }}
+
+[[Category:Agostino Ramelli]]
+[[Category:Bookwheel]]

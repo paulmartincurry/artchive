@@ -1,0 +1,34 @@
+Record (https://commons.wikimedia.org/wiki/File:Rikan-copiedby-Nabeta1881-kan1-16b_-_kiyohime.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{ja|1=清姫 李冠光賢 画 、[[:ja:鍋田玉英|鍋田玉英]] 模写 『怪物画本』（1881年）、16葉裏}}
+{{en|1=Kiyohime,  in ''Kaibutsu Gahon'' 怪物画本 (1881) , fol. 16b, original drawing by Rikan Mistsukata  李冠光賢 copied by [[:ja:鍋田玉英|Nabeta Gyokuei]]『}}
+|date=1881
+|source={{cite book|author1= Rikan Mitsukata illustr. |author1-link=<!--李冠光賢-->|author2=Nabeta Gyokuei, copyist |author2-link=:ja:鍋田玉英  |chapter=狐火、へび婆々、清姫、庫裏婆々化、生りょう、くわしゃ |title=怪物画本 |publisher=和田茂十郎 |date=1881 |url=https://dl.ndl.go.jp/pid/12984890/1/19 |at=15裏–16表、 16裏–17表、19裏–20表 |id={{NDLDC|12984890|format=NDLJP}}}}
+|author={{creator:Nabeta Gyokuei}} 鍋田玉英 (b. 1847 ‐ d. ?)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70}}
+
+[[Category:Kiyohime (Princess)]]
+
+From https://en.wikipedia.org/wiki/Kiyohime (fetched 19 Dec 2026):
+890){{small| Print by [[Tsukioka Yoshitoshi, {{nihongo|Shingata sanjūrokkaisen|『新形三十六怪撰』|extra2="New Forms of Thirty-Six Ghosts"}}}}]] {{nihongo|Kiyohime|清姫}} (or just Kiyo) in Japanese folklore is a character in the story of Anchin and Kiyohime, which dates back to the 11th century. In this story, she fell in love with a Buddhist monk named Anchin, but after her interest in the monk was rejected, she chased after him and transformed into a serpent in a rage, before killing him in a bell where he had hidden in the Dōjō-ji temple. == Overview == thumb|upright=1.2|Kiyohime on the banks of Hidaka River The so-called "Anchin-Kiyohime" legend may 
+
+From https://en.wikipedia.org/wiki/Kiyohime (fetched 19 Dec 2026):
+e river and started to swim after him. While swimming in the torrent of the Hidaka river, she transformed into a serpent or dragon because of her rage. When Anchin saw her coming after him in her monstrous new form, he ran into the temple called Dōjō-ji. He asked the priests of Dōjō-ji for help and they hid him under the bonshō bell of the temple. However, the serpent smelled him hiding inside the bell and started to coil around it. She banged the bell loudly several times with her tail, then gave a great belch of fire so powerful that it melted the bell and killed Anchin. === Variants === {{citation needed span|In some versions, he fell in
+
+From https://en.wikipedia.org/wiki/Kiyohime (fetched 19 Dec 2026):
+ a serpent or dragon because of her rage. When Anchin saw her coming after him in her monstrous new form, he ran into the temple called Dōjō-ji. He asked the priests of Dōjō-ji for help and they hid him under the bonshō bell of the temple. However, the serpent smelled him hiding inside the bell and started to coil around it. She banged the bell loudly several times with her tail, then gave a great belch of fire so powerful that it melted the bell and killed Anchin. === Variants === {{citation needed span|In some versions, he fell in love with the beautiful Kiyohime, but after a time he overcame his passions and refrai
+
+Evidence strings:
+Kaibutsu Gahon
+1881
+fol. 16b
+Kiyohime
+she fell in love with a Buddhist monk named Anchin
+they hid him under the bonshō bell of the temple
+started to coil around it

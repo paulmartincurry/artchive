@@ -1,0 +1,9 @@
+{{Information
+| Description = [[:en:Uwan|Uwan]] ([[:ja:うわん|うわん]], a spirit named for the sound it shouts when surprising people) from the [[:en:Hyakkai-Zukan|Hyakkai-Zukan]] ([[:ja:百怪図巻|百怪図巻]])
+| Source = scanned from {{ISBN|978-4-336-04187-6}}.
+| Date = 1737
+| Author = Sawaki Sūshi (佐脇嵩之, Japanase, *1707, †1772)
+| Permission={{PD-Japan}}
+}}
+[[Category:Hyakkai-Zukan]]
+[[Category:uwan]]

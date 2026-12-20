@@ -1,0 +1,66 @@
+Record (https://www.metmuseum.org/art/collection/search/825684), fetched 19 Dec 2026:
+objectID: 825684
+isHighlight: False
+accessionNumber: 50.602.210
+accessionYear: 1950
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP886301.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP886301.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/dp/original/DP886302.jpg
+constituents.constituentID: 76051
+constituents.role: Artist
+constituents.name: Francois-Charles Oberthür
+constituents.constituentULAN_URL: (not assigned)
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q3083324
+constituents.constituentID: 163227
+constituents.role: Subject
+constituents.name: Napoléon Bonaparte
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500434783
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q517
+department: Drawings and Prints
+objectName: Print
+title: Napoleon's tomb with a hidden silhouette
+artistRole: Artist
+artistDisplayName: Francois-Charles Oberthür
+artistDisplayBio: French, Strasbourg 1818–1893
+artistAlphaSort: Oberthür, Francois-Charles
+artistNationality: French
+artistBeginDate: 1818
+artistEndDate: 1893
+artistWikidata_URL: https://www.wikidata.org/wiki/Q3083324
+artistULAN_URL: (not assigned)
+objectDate: 1838–93
+objectBeginDate: 1838
+objectEndDate: 1893
+medium: Hand-colored lithograph
+dimensions: Image: 4 5/8 × 3 15/16 in. (11.8 × 10 cm)
+Sheet: 8 15/16 × 6 3/4 in. (22.7 × 17.2 cm)
+measurements.elementName: Image
+measurements.elementMeasurements.Height: 11.8
+measurements.elementMeasurements.Width: 10
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 22.7
+measurements.elementMeasurements.Width: 17.2
+creditLine: The Glenn Tilley Morse Collection, Bequest of Glenn Tilley Morse, 1950
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/825684
+tags.term: Eagles
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300250049
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q2092297
+tags.term: Tombs
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300005926
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q381885
+tags.term: Napoleon I
+tags.AAT_URL: http://vocab.getty.edu/page/ulan/500122388
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q517
+tags.term: Trees
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300132410
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q10884
+objectWikidata_URL: https://www.wikidata.org/wiki/Q105693355
+isTimelineWork: False
+
+Evidence strings:
+Napoleon's tomb with a hidden silhouette
+Hand-colored lithograph

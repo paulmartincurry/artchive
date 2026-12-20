@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Viola_odorata_flower_cross_section.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cross section of flower of Viola odorata.}}
+|date=1908
+|source=Types of Floral Mechanism – A Selection of Diagram and and Descriptions of Common Flowers
+Book published in 1908
+Biodiversity Heritage Library
+https://bibdigital.rjb.csic.es/viewer/15993/
+|author=Arthur Harry Church
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Viola odorata - botanical illustrations]]
+
+From https://en.wikipedia.org/wiki/Arthur_Harry_Church (fetched 19 Dec 2026):
+axy, the development and arrangement of parts of the flower and one-celled sea plants. Church was chiefly interested in morphology and did not take much interest in evolutionary trees although he wrote on the adaptations involved in evolution of land plants in his work on the Thalassiophyta (1919). He was a fine illustrator and photographer, sometimes illustrating his own publications. He was also known for his abilities in preparing microscopic specimens, illustration, and above all inspiring lectures. His publishing was quite limited. He married Emma Palmer Pratt of Aberystwyth. They had three daughters. Each daughter was given as her middle name the name of a plant in flower a
+
+Evidence strings:
+Types of Floral Mechanism
+He was a fine illustrator and photographer, sometimes illustrating his own publications.

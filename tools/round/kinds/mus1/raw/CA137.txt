@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Anafil players, Cantigas de Santa Maria, Bl-2 286R}}
+|date=circa 1280 A.D.
+|source=ATTRIBUTION: Royal Library of the Monastery of El Escorial (RBME). National Heritage.
+Page 286R of the Codex of the musicians
+https://rbme.patrimonionacional.es/s/rbme/item/11338#?xywh=-4561%2C-1%2C12865%2C5616&cv=582
+|author=The court of Alfonso X (1251-1284)
+
+From the Patrimonio Nacional website:" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner"..."
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-Art}}{{PD-1996}}
+
+[[Category:Buisine]]
+[[Category:Codex of the musicians]]

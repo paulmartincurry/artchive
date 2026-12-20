@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Lib_howard_1803-11_1.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cirrocumulus, cloud study, c 1803-1811.}}
+|date={{between|1803|1811}}
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Some cloud studies]]
+
+From https://en.wikipedia.org/wiki/Luke_Howard_%28meteorologist%29 (fetched 19 Dec 2026):
+ classification. By applying these principles to phenomena as short-lived as clouds, Howard arrived at an elegant solution to the problem of naming transitional forms in nature. In his 1803 Essay, Howard included detailed cloud drawings to supplement the written descriptions of his classifications. The drawings of clouds were Howard's own, taken from the rigorous notes and watercolor sketches in Howard's sketchbook. However, the landscapes were done by painter Edward Kennion, as Howard had no formal artistic training. The engravings done by Thomas Milton for the publishing of Howard's essay slightly altered the depictions of the clouds. thumb|A depiction of a cumulostratus cloud, included in Howard's 'On the m
+
+Evidence strings:
+Cirrocumulus, cloud study, c 1803-1811
+The drawings of clouds were Howard's own, taken from the rigorous notes and watercolor sketches in Howard's sketchbook.

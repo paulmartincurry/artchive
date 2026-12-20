@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Wands_01.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Ace of Wands card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Pamela_Colman_Smith (fetched 19 Dec 2026):
+Golden Dawn (or Holy Order of the Golden Dawn). In 1909, Waite commissioned Smith to produce a tarot deck with appeal to the world of art, and the result was the unique Waite–Smith tarot deck. Published by William Rider & Son of London, it has endured as the world's most popular 78-card tarot deck. The innovative cards depict full scenes with figures and symbols on all of the cards including the pips, and Smith's distinctive drawings have become the basis for the design of many subsequent packs. Apart from book illustration projects and the tarot deck, her art found little in the way of commercial outlets after her early success with Stieglitz in New York. Several examples of her works done in 
+
+Evidence strings:
+The innovative cards depict full scenes with figures and symbols on all of the cards including the pips

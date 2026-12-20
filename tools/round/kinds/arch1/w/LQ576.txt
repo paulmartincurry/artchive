@@ -1,0 +1,50 @@
+Record (https://commons.wikimedia.org/wiki/File:69.Le_c%C3%A9notaphe_du_valon_des_pasteurs_(A_Nicolas_Poussin)_%3B_Ce_monument_honorable_est_pr%C3%A8s_le_pont_des_philosophes_(A_Pierre_Corneille)_-_figures_167_et_168_-_dessin_-_Jn_Jques_Lequeu_inv._et_delin._-_btv1b53165892q_(1_of_2).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 69.Le cénotaphe du valon des pasteurs [A Nicolas Poussin] ; Ce monument honorable est près le pont des philosophes [A Pierre Corneille] : [figures 167 et 168] : [dessin] / Jn Jques Lequeu inv. et delin.
+ |description        = {{fr|1=Sujet : Poussin, Nicolas (1594-1665) -- Monuments
+Corneille, Pierre (1606-1684) -- Tombes
+Vues d'architecture -- 1800-1869}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1801|1802}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,7|height=35,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 69<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402908644}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165892q}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Drawings of buildings from Gallica]]
+[[Category:Jean-Jacques Lequeu]]
+
+From https://en.wikipedia.org/wiki/Jean-Jacques_Lequeu (fetched 19 Dec 2026):
+ldings which had little connection with the real world and remained "paper architecture". Architects of this genre include Claude-Nicolas Ledoux, Étienne-Louis Boullée, and Antoine Vaudoyer; most of these, like Lequeu, are more famous for their unbuilt works than for buildings actually constructed. Most of his drawings can be found at the Bibliothèque nationale de France. Some of them are pornographic and are kept in the Enfer of the library. They include a cow barn in the shape of an Assyrian bovine; an erotic garden folly called the Hammock of Love, replete with a copulating couple; a priapic fountain in a Gothic tabernacle and two self-portraits in drag. Most of 
+
+Evidence strings:
+Le cénotaphe du valon des pasteurs
+A Nicolas Poussin
+A Pierre Corneille
+Most of his drawings can be found at the Bibliothèque nationale de France.

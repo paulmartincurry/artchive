@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1916-04-30.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Krazy Kat - Sunday comic strip by George Herriman for 1916-04-30}}
+|date=1916-04-30
+|source=[http://ignatz.palmdrive.net/archives/kk/images/1916-04-30-b.jpg http://ignatz.palmdrive.net/archives/kk/images/1916-04-30-b.jpg]
+|author = {{Creator:George Herriman}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-old-auto-1923|deathyear=1944}}
+
+[[Category:1916 in comics]]
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:Toy balloons in art]]
+[[Category:Sleeping people in engravings]]
+[[Category:Drawings of dreaming]]
+[[Category:1916 cartoons of the United States]]
+
+From https://en.wikipedia.org/wiki/George_Herriman (fetched 19 Dec 2026):
+uated from high school in 1897, he worked in the newspaper industry as an illustrator and engraver. He moved on to cartooning and comic strips—a medium then in its infancy—and drew a variety of strips until he introduced his most famous character, Krazy Kat, in his strip The Dingbat Family in 1910. A Krazy Kat daily strip began in 1913, and from 1916 the strip also appeared on Sundays. It was noted for its poetic, dialect-heavy dialogue; its fantastic, shifting backgrounds; and its bold, experimental page layouts. In the strip's main motif and dynamic, Ignatz Mouse pelted Krazy with bricks, which the naïve, androgynous Kat interpreted as symbols of love. As the strip progressed, 
+
+Evidence strings:
+date=1916-04-30
+A Krazy Kat daily strip began in 1913, and from 1916 the strip also appeared on Sundays.

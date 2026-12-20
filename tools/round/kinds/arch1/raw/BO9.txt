@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description = {{en|Architectural drawing of a church for the Cult of the Supreme Being, named ''Métropole''.}}
+{{fr|Projet d’une basilique à l’Être Suprême intitulée "Métropole"; vue particulière du portail de la Métropole, coupe géométrale.}}
+|Source = https://expositions.bnf.fr/boullee/grand/5.htm
+|Date = 1781/82
+|Author = {{Creator:Étienne-Louis Boullée}}
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-art-100}}
+
+[[Category:Étienne-Louis Boullée]]
+[[Category:Churches in art]]
+[[Category:Architectural drawings from France]]
+[[Category:Cult of the Supreme Being]]

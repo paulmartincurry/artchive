@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Krazy_Kat_1922-10-08_original.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Scan of original art from ''[[w:Krazy Kat|Krazy Kat]]'' strip by [[George Herriman]] for 1922-10-08}}
+|date=1922-10-08
+|source=[http://geokat.tripod.com/webonmediacontents/index.htm]
+|author=[[George Herriman]]
+|permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+
+From https://en.wikipedia.org/wiki/Krazy_Kat (fetched 19 Dec 2026):
+ive New Orleans dialect, Yat. Often singing and dancing to express the Kat's eternal joy, Krazy is hopelessly in love with Ignatz and thinks that the mouse's brick-tossing is his way of returning that love. Krazy is also completely unaware of the bitter rivalry between Ignatz and "Offissa" Pupp and mistakes the dog's frequent imprisonment of the mouse for an innocent game of tag ("Ever times I see them two playing games togedda, Ignatz seems to be It"). On those occasions when Ignatz is caught before he can launch his brick, Krazy is left pining for the "l'il ainjil" and wonders where the beloved mouse has gone. Krazy's own gender is never made clear and appears to be flui
+
+Evidence strings:
+date=1922-10-08
+original
+mistakes the dog's frequent imprisonment of the mouse for an innocent game of tag

@@ -1,0 +1,25 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Titian and Rembrandt Peale by Auguste Edouart, 1842, ink, pencil, and cut paper on paper, from the National Portrait Gallery which has explicitly released this digital image under the CC0 license. (https://npg.si.edu/object/npg_NPG.91.126.82.B)}}
+|date=1842
+|source=National Portrait Gallery
+|author=Auguste Edouart
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-zero}}
+
+[[Category:Titian Ramsay Peale]]
+[[Category:Rembrandt Peale in art]]
+[[Category:August Edouart]]
+[[Category:Silhouette portraits of families]]
+[[Category:19th-century silhouette portraits of men]]
+[[Category:1842 portraits of men]]
+[[Category:Philadelphia Museum]]
+[[Category:1842-12-15]]
+[[Category:1842-12-12]]
+[[Category:Silhouettes in the National Portrait Gallery (United States)]]
+[[Category:1842 in Philadelphia]]
+[[Category:Men of the United States in the 1840s]]

@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Wands_10.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Ten of Wands card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+ola-Busca's plain suits has led some scholars to suggest that artist Pamela Colman Smith drew inspiration from the earlier work. Smith created the art for her deck two years after the acquisition of photographs of the Sola-Busca deck by the British Museum, and likely saw the cards on display there. Notable similarities include the Three of Swords and the Ten of Wands in the Rider deck, which is very similar to the Ten of Swords in the Sola-Busca deck. It also adopted the same idiosyncratic position for Strength, in its Major Arcana. ==Research== In 1938, Arthur Mayger Hind described the Sola Busca Tarot in his Early Italian Engravings and supposed that the deck was engraved arou
+
+Evidence strings:
+Notable similarities include the Three of Swords and the Ten of Wands in the Rider deck

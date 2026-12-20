@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:True-colour_photograph_-_Lahore,_India_(now_Pakistan)_Hanuman,_the_General_of_the_Monkey_Army_in_the_Ramayana,_photo_taken_in_1914.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=True-colour photograph -  Lahore, India (now Pakistan) Hanuman, the General of the Monkey Army in the Ramayana, photo taken in 1914.}}
+|date={{other date|~|1914}}
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/n-c/617a7a3dcf8b8968b3355b81?page=accueil&q=lahore&pos=12
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:Punjab region]]
+[[Category:1914 in Lahore]]
+[[Category:Hindu temples in Pakistan]]
+[[Category:Hanuman in art]]
+[[Category:Hindu sculptures in India]]
+[[Category:Culture of the Punjab region]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+ photographed through the filter grains.{{Citation needed|date=February 2021}}thumb|The colored starch grains in an Autochrome plate, greatly enlarged. == Manufacturing techniques == To create the Autochrome color filter mosaic, a thin glass plate was first coated with a transparent adhesive layer. The dyed starch grains were graded to between 5 and 10 micrometers in size and the three colors were thoroughly intermingled in proportions which made the mixture appear gray to the unaided eye. They were then spread onto the adhesive, creating a layer with approximately 4,000,000 grains per square inch but only one grain thick. The exact means by which significant gaps a
+
+Evidence strings:
+Hanuman, the General of the Monkey Army in the Ramayana
+The dyed starch grains were graded to between 5 and 10 micrometers in size

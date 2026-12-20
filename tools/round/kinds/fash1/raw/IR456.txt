@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|description= {{en|Fashon Designs by Paul Poiret, 1908. illustrated by Paul Iribe. ''Les Robes de Paul Poiret'', p.17}} {{de|Modezeichnung von Paul Poiret, 1908}}
+|source=[https://archive.org/stream/robesdePaulPoir00Irib#page/n16/mode/1up Internet Archive]
+|date=1908
+|author=Paul Iribe
+|permission=
+|other_versions=
+|other_fields=
+}} 
+
+== {{int:license-header}} ==
+{{PD-old-80-expired}}
+
+[[Category:Les Robes de Paul Poiret by Iribe, 1908]]

@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Krazy Kat - Sunday comic strip by George Herriman from 1916-05-14.  Mention of unlucky 13, Krazy Kat meets Krazy Katfish...}}
+|date=1916-05-14
+|source=[http://ignatz.palmdrive.net/archives/kk/ http://ignatz.palmdrive.net/archives/kk/]
+|author = {{Creator:George Herriman}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:1916 in comics]]
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1916 cartoons of the United States]]

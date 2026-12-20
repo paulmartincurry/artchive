@@ -1,0 +1,36 @@
+== {{int:filedesc}} ==
+{{Book
+|author = 
+:Mitchell, Samuel Augustus
+:Knight, J.
+:Young, J.H.
+:Holmes, W.H.
+:Herline & Hensel
+:Humphrys, F.
+:Hazzard, J.L.
+:Yeager, E.
+|illustrator = 
+|title = Lengths of the Principal Rivers in the World. Heights of the Principal Mountains in the World. F. Humphrys, Sculpt. Entered according to Act of Congress in the year 1856 by Charles Desilver in the Clerk's office if the District Court of the Eastern District of Pennsylvania. (to accompany) A New Universal Atlas Containing Maps of the various Empires, Kingdoms, States and Republics Of The World. 1859.
+|volume = 
+|publisher = Charles Desilver, Philadelphia
+|source = 
+:{{Internet Archive link|dr_lengths-of-the-principal-rivers-in-the-world-heights-of-the-principal-moun-8065002}}
+:https://archive.org/download/dr_lengths-of-the-principal-rivers-in-the-world-heights-of-the-principal-moun-8065002/8065002.jpg
+|accession number = dr_lengths-of-the-principal-rivers-in-the-world-heights-of-the-principal-moun-8065002
+|series title = 
+|language = 
+|description = <p>Zoomable full resolution image available at [https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~267012~90041183 davidrumsey.com].</p><p>This image [//www.davidrumsey.com/luna/servlet/view/search?q=list_no=%228065.002%22 8065.002] is a part of image group [https://www.davidrumsey.com/luna/servlet/view/search?q=pub_list_no=%228065.000%22 8065.000].</p><p>Full color view, showing length of rivers and receiving water bodies, and comparative height of mountains in the world. Includes list of relative mountain heights as grouped by continent, given with corresponding number on mountain ranges.</p><p>This 1859 edition was published by Charles Desilver, copyright dates have been updated to 1859 or 1860, and was most likely issued in late 1859 or early 1860, as opposed to the previous 1859 edition that was published by Cushing & Bailey of 362 Market Street in Baltimore, with almost all copyrights dated 1856 (see: #4557.000). The maps bear the copyright and imprint of Charles Desilver 714 Chesnut Street. Changes from the 1859 edition includes a new map of Pennsylvania, two double page maps - map of Kansas by W.H. Holmes, and map of Mexico, with no pagination, as well as a double page map of Northern Italy which replaces map of Sardinia (Pl. 63), also various updates to individual maps. Maps in full color. Title page includes the vignette of the "First Landing of Columbus in the New World". Atlas includes 78 plates, some double page. Bound in half red leather brown paper covered boards.</p><p>P6135.</p>
+<br>Subjects: Data Visualization; Mountains; Rivers
+|permission = Images may be downloaded and used following Creative Commons CC BY-NC-SA 3.0 license. Image credit should be given to "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries."  Please contact the David Rumsey Map Collection for commercial use. [https://www.davidrumsey.com/about/copyright-and-permissions https://www.davidrumsey.com/about/copyright-and-permissions]
+|publication date = 1860
+|notes = 
+|department = IA Collections: david-rumsey-map-collection
+|noimage = 1
+}}
+== {{int:license-header}} ==
+{{PD-old-100-expired}}
+
+{{DEFAULTSORT:lengths-of-the-principal-rivers-in-the-world-heights-of-the-principal-moun-8065002}}
+[[Category:David Rumsey Historical Map Collection]]
+[[Category:Books uploaded by Fæ]]
+[[Category:Images dezoomed by Fæ]]

@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Firmament (1913) by Wenzel Hablik, National M. K. Čiurlionis Museum of Art, Kaunas, Lithuania.}}
+|date={{Taken on|2025-09-11 15:33:42|location=Lithuania}}
+|source=https://www.flickr.com/photos/105105658@N03/55019046228/
+|author=Rob Oo [OFF]
+|permission=
+|other versions=
+}}
+{{Location|54.900236|23.911874}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+{{FlickreviewR|status=passed|author=<nowiki>Rob Oo [OFF]</nowiki>|sourceurl=https://flickr.com/photos/105105658@N03/55019046228|archive=|reviewdate=2026-05-25 15:51:15|reviewlicense=cc-by-4.0|reviewer=FlickreviewR 2}}
+
+[[Category:Wenzel Hablik]]
+[[Category:Collections of the M. K. Čiurlionis National Museum of Art]]
+[[Category:Photographs by Rob Oo]]
+[[Category:Flickr transfer files uploaded by Acabashi]]

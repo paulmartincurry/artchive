@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Mural_of_Krishna_and_Radha_at_a_Lahore_temple_in_1914,_a_true-colour_photograph_taken_by_Albert_Kahn.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Mural of Krishna and Radha at a Lahore temple in 1914, a true-colour photograph taken by Albert Kahn (correction: the photographer was actually a Frenchman by the name of Stéphane Passet). The structure that has the mural painted on it has been identified as a section of Chhaju da Chubara, a syncretic shrine just outside Lahore’s Shahalmi Gate dedicated to Bhagat Chhaju/Chajju Bhagat. The structure captured in this photograph might be one of the samadhs of Chajju’s disciples.}}
+|date={{other date|~|1914}}
+|source=1) https://photochronograph.ru/2022/06/19/arhiv-planety-alberta-kana-indija/
+
+2) https://humus.livejournal.com/3483177.html
+
+3) https://collections.albert-kahn.hauts-de-seine.fr/document/lahore-indes-actuel-pakistan-peinture-d-un-dicule-extrieur-de-temple-hindou-reprsentant-krishna-et-rdh/617a7a3dcf8b8968b3355b85?page=accueil&q=lahore&pos=16&pgn=1
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:1914 in Lahore]]
+[[Category:Punjab region]]
+[[Category:Hindu art]]
+[[Category:Hinduism in Pakistan]]
+[[Category:Krishna]]
+[[Category:Rādhā]]
+[[Category:Radha Krishna]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+
+From https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re (fetched 19 Dec 2026):
+wer in Paris photographed in 1914 using the Autochrome process.]] thumb|A box of Autochrome plates, expiration date 1923 == Structure and use == Autochrome is an additive color "mosaic screen plate" process. The medium consists of a glass plate coated on one side with a random mosaic of microscopic grains of potato starch dyed red-orange, green, and blue-violet (a variant of the standard red, green, and blue additive colors); the grains of starch act as color filters. Lampblack fills the spaces between grains, and a black-and-white panchromatic silver halide emulsion is coated on top of the filter layer.{{Citation needed|date=February 2021}} Unlike ordina
+
+Evidence strings:
+grains of potato starch dyed red-orange, green, and blue-violet

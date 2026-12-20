@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the First Treatise: a philosopher holding an alchemical flask from the top of which ascends a black scroll, standing in a natural landscape. The scroll reads Latin: Eamus quesitum quatuor Elementorum naturas; "Let us seek the natures of the four elements". The decorative border features flowers and birds—including an owl and a peacock—with a stag and a deer positioned at the bottom}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

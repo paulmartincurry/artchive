@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Photograph of the Golden Temple at Amritsar in 1914, a true-colour photograph taken by Albert Kahn (correction: the photographer was actually a Frenchman by the name of Stéphane Passet). ‘The Darbar Sahib (court of the Lord) or Hari Mandir (temple of God), called the “Golden Temple” of the Sikhs’, 15 January 1914.}}
+|date={{other date|~|1914}}
+|source=1) https://photochronograph.ru/2022/06/19/arhiv-planety-alberta-kana-indija/ (initial upload)
+
+2) https://humus.livejournal.com/3483177.html
+
+3) https://collections.albert-kahn.hauts-de-seine.fr/document/amritsar-indes-le-temple-d-or-se-refltant-dans-le-la-de-l-immortalit-amrita-sagar/617a7a3dcf8b8968b3355b6f?page=accueil&q=darbar%20sahib&pos=6&pgn=0 (re-upload)
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:Golden Temple in 1914]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:India photographs taken on 1914-01-15]]

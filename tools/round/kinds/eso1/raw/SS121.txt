@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Treatise: three birds engage in ground combat within a glass vessel. Scene occurs below a silver heavenly chariot drawn by peacocks and driven by a man showing the signs for Sagittarius and Pieces on its wheels. Outside the niche, the Pope crowns a king, and figures are shown counting money.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

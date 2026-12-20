@@ -1,0 +1,30 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Zoom into [http://maps.bpl.org/id/M8795/ this map] at [http://maps.bpl.org maps.bpl.org].
+'''Author:''' Bèunting, Heinrich
+'''Publisher:''' [s.n.]
+'''Date:''' 1581.
+
+
+'''Scale:''' Scale not given.
+'''Call Number:''' G3200 1581.B8
+
+Depicting the world as a cloverleaf, this cartographic curiosity reflects the traditional Medieval world view of three continents. Since it was published in the late-16th century long after the New World discoveries had gained wide acceptance, its primary appeal would have been to readers who cherished the past. It was one of several whimsical diagrams included in a book, which was essentially the Bible rewritten as an illustrated travel book. The author, a professor of theology in Hannover, used the trefoil or cloverleaf arms of his native city to represent the world, making this map more a statement of civic pride than a serious attempt at cartography. Each of the three leaves represents one of the continents -- Asia, Europe, and Africa. At the intersection of the leaves, Jerusalem is clearly marked. In recognition of the New World discoveries, America is shown almost as an afterthought in the lower left hand corner.
+|Source=[https://www.flickr.com/photos/normanbleventhalmapcenter/2709979633/ Die gantze Welt in ein Kleberblat, welches in der Stadt Hannover, meines lieben Vaterlandes Wapen]
+|Date=2007-11-06 12:12
+|Author=[https://www.flickr.com/people/24528911@N05 http://maps.bpl.org]
+|Permission=
+|other_versions=
+<gallery>
+File:Die gantze Welt in ein Kleberblat, welches in der Stadt Hannover, meines lieben Vaterlandes Wapen - Norman B. Leventhal Map Center at the BPL.jpg
+File:OldWorldMapNearJerusalemCityCouncil.JPG
+</gallery>
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{User:FlickreviewR/reviewed-pass|Norman B. Leventhal Map Center at the BPL|https://www.flickr.com/photos/24528911@N05/2709979633|2012-07-02 02:54:47|cc-by-2.0|}}
+
+[[Category:Old maps of the world from the Norman B. Leventhal Map Center]]
+[[Category:Bünting Clover Leaf Map|1581 maps]]
+[[Category:BPL-LMC maps with invalid call number]]

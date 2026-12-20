@@ -1,0 +1,134 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03961
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20344
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10344
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00344
+title: Vid Solovet s kago m-ri a  s sushi. [Solovet s kie ostrova]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679275/
+other_control_numbers: 20769420
+other_control_numbers: prk2000000537
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: View of the Solovetskii Monastery, founded in the early fifteenth century on an island in the White Sea in the far north of European Russia, was for centuries one of the most important monastic and cultural institutions in Russia. The thick walls shown in this photo protected the monastery from foreign invaders on several occasions. The monastery was partially destroyed in the early Soviet period and became the site of the first major concentration camp of the Gulag system. In the post-Soviet era it was returned to the Orthodox Church and is once again a functioning monastery.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Murmansk Railway, Russian Empire, LOT 10334, no. 163.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:39:02Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018679275/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1915]
+title_translation: View of the Solovetskii Monastery from land. [Solovetski Islands]
+id: 2018679275
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 2156 [P&P] LOT 10334,
+sort_date: 1915
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Solovet%20s%20ki%20%20monastyr%20.
+subjects.title: Solovet s ki  monastyr .
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Monasteries.
+subjects.title: Monasteries.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Solovetski%20Islands.
+subjects.title: Russia (Federation)--Solovetski Islands.
+source_modified: 2020-09-21T21:38:29Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03961 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20344 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10344 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00344 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961_150px.jpg
+date: [1915]
+created: 2020-10-06T07:38:54Z
+control_number: 2018679275
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Solovetski%20Islands
+place.title: Russia (Federation)--Solovetski Islands
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03961
+resource.medium_s: 74023
+resource.small_s: 9037
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961v.jpg
+resource.item: 03961
+resource.larger_s: 27576208
+resource.large_s: 165184
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03961u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03961_150px.jpg
+resource.id: ppmsc.03961
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03961/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20344r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20344
+resource.medium_s: 134700
+resource.small_s: 76303
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20344v.jpg
+resource.item: 20344
+resource.larger_s: 42815222
+resource.large_s: 693475
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20300/20344u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20300/20344_150px.jpg
+resource.id: prokc.20344
+resource.link: https://www.loc.gov/pictures/resource/prokc.20344/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10344r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10344
+resource.medium_s: 58837
+resource.small_s: 4861
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10344v.jpg
+resource.item: 10344
+resource.larger_s: 12077562
+resource.large_s: 319262
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10300/10344u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10300/10344_150px.jpg
+resource.id: prok.10344
+resource.link: https://www.loc.gov/pictures/resource/prok.10344/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00344r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00300/00344a.tif
+resource.largest_s: 74353310
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00344
+resource.medium_s: 30231
+resource.small_s: 2986
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00344v.jpg
+resource.item: 00344
+resource.larger_s: 37211178
+resource.large_s: 154424
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00300/00344u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00300/00344_150px.jpg
+resource.id: prok.00344
+resource.link: https://www.loc.gov/pictures/resource/prok.00344/

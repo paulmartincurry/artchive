@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 20
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/88/mode/2up
+
+p.89 text: Emblema XX. De secretis Natura
+
+Naturam natura docet, debellet ut ignem.
+
+Flamma vorat quacuncta velut Draco, gnaviter ursit. Virginis eximium visuperare decus: Hinc lachrymis suffusa viro dum forte videtur, Ille fuit miser a ferre paratus opem. Protinus hanc clypeo velans contendit in hostem, Et docuit tant as spernere mente minas.
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 20]]
+[[Category:Nude people in art]]

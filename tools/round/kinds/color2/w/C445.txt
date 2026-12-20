@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:1926_Philippus_Zhao_Huaiyi.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome: "France , Boulogne , Monseignr Philippe Tchao ( Evêque chinois )". Cropped, color corrected.}}
+|date=1926-12-14
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-monseigneur-tchao-huai-yi-philippe/617a7a3fcf8b8968b3369d0b?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=2011&pgn=133
+|author={{Creator:Georges Chevalier}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:Philippus Zhao Huaiyi]]
+[[Category:1926 portrait photographs of men]]
+[[Category:Autochromes by Georges Chevalier]]
+
+From https://en.wikipedia.org/wiki/Albert_Kahn_%28banker%29 (fetched 19 Dec 2026):
+ne-Billancourt, Hauts-de-Seine, France on 14 November 1940 during the Nazi occupation of France. == Gardens of the World == The Gardens of the World (links=no) was a garden Kahn created. In 1893 he acquired a large property in Boulogne-Billancourt, where he established this unique garden containing a variety of garden styles including English, Japanese, a rose garden and a conifer wood. This became a meeting place for French and European intelligentsia until the 1930s when, due to the Crash of 1929, Kahn became bankrupt. At that time the garden was turned into a public park in which Kahn would still take walks. The garden brings together distinct traditions (French, English and J
+
+Evidence strings:
+Monseignr Philippe Tchao ( Evêque chinois )
+a variety of garden styles including English, Japanese, a rose garden and a conifer wood

@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=One example of a Guidonian hand drawing, including a human whose magnified fingers provides the "diagram". Note how the solmization sequence ut-re-mi-fa-sol-la appears both on the enclosing circle and on the hand itself.}}
+|date=2011-06-08
+|source=[http://213.21.172.25/0b02da82801be074 Manuscript from 1274. Biblioteca Ambrosiana, Milan, Italy. MS D.75 inf, fol. 6r]
+|author={{unknown|author}}
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100}}
+
+[[Category:13th-century art]]
+[[Category:Biblioteca Ambrosiana manuscripts]]
+[[Category:Guidonian hands]]

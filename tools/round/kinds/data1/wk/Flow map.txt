@@ -1,0 +1,95 @@
+{{short description|Thematic map visualizing linear flow}}
+[[File:Minard.png|thumb|right|350px|Charles Joseph Minard map of the [[French invasion of Russia (1812)|1812 French invasion of Russia]].]]
+A '''flow map''' is a type of [[thematic map]] that uses linear [[Map symbol|symbols]] to represent movement between locations.<ref name="Koylu2023">{{cite journal |last1=Koylu |first1=Caglar |last2=Tian |first2=Geng |last3=Windsor |first3=Mary |title=Flowmapper.org: a web-based framework for designing origin–destination flow maps |journal=Journal of Maps |date=2023 |volume=19 |issue=1 |doi=10.1080/17445647.2021.1996479 |url=https://www.tandfonline.com/doi/full/10.1080/17445647.2021.1996479 |access-date=14 February 2024|arxiv=2110.03662 }}</ref> It may thus be considered a hybrid of a [[map]] and a [[flow diagram]]. The movement being mapped may be that of anything, including people, highway traffic, trade goods, water, ideas, telecommunications data, etc.<ref name="phan">{{cite book | last1=Phan | first1=Doantam | last2=Xiao | first2=Ling | last3=Yeh | first3=Ron | last4=Hanrahan | first4=Pat | last5=Winograd | first5=Terry | title=IEEE Symposium on Information Visualization, 2005. INFOVIS 2005 | chapter=Flow map layout | date=2005 | chapter-url=http://graphics.stanford.edu/papers/flow_map_layout/ | pages=219–224 | doi=10.1109/INFVIS.2005.1532150| isbn=0-7803-9464-X }}</ref> The wide variety of moving material, and the variety of geographic networks through they move, has led to many different design strategies. Some cartographers have expanded this term to any thematic map of a [[Transport network|linear network]], while others restrict its use to maps that specifically show movement of some kind.
+
+Many flow maps use line width proportional to the amount of flow, making them similar to other maps that use proportional [[Visual variable|size]], including [[cartogram]]s (altering region area), and [[Proportional symbol map|proportional point symbols.]]
+
+== History ==
+[[File:Harness Ireland Railroad Map 1838.png|thumb|right|250px|1838 map of pre-railroad cargo traffic in Ireland, one of the first thematic maps to use proportional symbols.]]
+The earliest known map to visually represent the volume of flow were two maps by engineer Henry Drury Harness, published in 1838 as part of a report on the [[History of rail transport in Ireland|potential for railroad construction in Ireland]], showing the quantity of cargo traffic by road and canal.<ref name="robinson1955">{{cite journal |last1=Robinson |first1=Arthur H. |title=The 1837 Maps of Henry Drury Harness |journal=The Geographical Journal |date=Dec 1955 |volume=121 |issue=4 |pages=440–450 |doi=10.2307/1791753 |jstor=1791753 |url=https://www.jstor.org/stable/1791753|url-access=subscription }}</ref><ref name="harness1837">{{cite book |last1=Griffith |first1=Richard John |last2=Harness |first2=Henry Drury |title=Atlas to Accompany 2nd Report of the Railway Commissioners |date=1838 |location=Ireland |url=http://digital.ucd.ie/view/ivrla:45724 |archive-date=2020-11-09 |access-date=2020-11-13 |archive-url=https://web.archive.org/web/20201109092923/https://digital.ucd.ie/view/ivrla:45724 |url-status=dead }}</ref> In subsequent years, others experimented with the technique in Europe, until it was mastered by [[Charles Joseph Minard]].<ref name="robinson1982">{{cite book |last1=Robinson |first1=Arthur H. |title=Early Thematic Mapping in the History of Cartography |date=1982 |publisher=University of Chicago Press|pages=147–154}}</ref>
+
+During the 1850s and 1860s, Minard published forty-two flow maps on a wide variety of topics among his ''cartes figuratives''. Among these is his 1869 map of the [[French invasion of Russia (1812)|French invasion of Russia in 1812-1813]], which has been called "the best statistical graphic ever drawn."<ref name="tufte2006">{{cite book |last1=Tufte |first1=Edward |title=Beautiful Evidence |date=2006 |publisher=Graphics Press|bibcode=2006beev.book.....T }}</ref><ref name="jacobs">{{cite web |last1=Jacobs |first1=Frank |title=The Minard Map - "The best statistical graphic ever drawn" |url=https://bigthink.com/strange-maps/229-vital-statistics-of-a-deadly-campaign-the-minard-map |website=Big Think |date=23 July 2010 |accessdate=13 November 2020}}</ref> Many of Minard's maps use design techniques that have yet to be improved upon, even in the age of computer graphics.
+
+During the 1980s, [[Waldo R. Tobler|Waldo Tobler]] conducted experiments to create flow maps by computer.<ref name="tobler1981">{{cite journal |last1=Tobler |first1=Waldo R. |title=A Model of Geographic Movement |journal=Geographical Analysis |date=January 1981 |volume=13 |issue=1 |pages=1–20 |doi=10.1111/j.1538-4632.1981.tb00711.x|doi-access=free }}</ref><ref name="tobler1987">{{cite journal |last1=Tobler |first1=Waldo R. |title=Experiments in Migration Mapping by Computer |journal=The American Cartographer |date=1987 |volume=14 |issue=2 |pages=155–163 |doi=10.1559/152304087783875273|s2cid=1363699 }}</ref> Early computer-generated maps were not up to Minard standards, but [[Geographic information system]] (GIS) and [[graphics software]] has improved in the ability to design flow maps.{{Citation needed|date=April 2024}}
+
+== Flow phenomena ==
+A wide variety of flow maps have been created since the 1830s, showing movement in many forms. According to [[Eduard Imhof]], a flow map may represent several different aspects of the phenomena that are moving and the networks along which they move; he listed the following:<ref name="imhof1972">{{cite book |last1=Imhof |first1=Eduard |title=Thematische Kartographie |date=1972 |publisher=De Gruyter |location=Berlin}}</ref>{{rp|94–95}}
+* '''Origin and Destination''': "from where and to where is something moving?"
+* '''Route''': "Along which line does the movement take place?" This may be represented precisely, generalized, or only in the schematic form of straight lines<ref name="robinson1960">Robinson, Arthur H., ''Elements of Cartography'', 2nd Edition, New York: Wiley, 1960.</ref>
+* '''Type of movement''': "what is moved?" This [[nominal category]] could include variables such as the product being shipped from one point to another, the vehicular mode of transport, or the water temperature in an ocean current.
+* '''Amount of movement''': "how much is moved? Is the quantity of the transported item changing steadily (gradually) or in stages?" This will be a non-negative [[Level of measurement|ratio variable]], such as vehicles per day, the total number of migrants, or water flow in cubic feet per second. Some flow maps represent flow capacity rather than actual movement volume, such as telecommunications bandwidth. 
+* '''Direction of movement''': "in which direction, or in both directions, is something moved?" This is often shown by arrows.<ref name="torguson2009">{{cite book |last1=Dent |first1=Borden D. |last2=Torguson |first2=Jeffrey S. |last3=Hodler |first3=Thomas W. |title=Cartography: Thematic Map Design |date=2009 |publisher=McGraw-Hill |edition=6th|pages=188–201}}</ref>
+* '''Flow velocity''': "At what speed or in how much time is something moved?" This is a ratio variable that is similar to, but distinct from the amount of movement. An example would be representing highway traffic levels using mean vehicle speed, or wind velocity.
+
+These are not distinct types of maps; a flow map may portray any of all of these aspects simultaneously.
+
+The types of phenomena that have been the subject of flow maps are varied. Topics relating to [[human geography]] include: [[Human migration|migration]], [[travel]], [[international trade]], [[logistics]], [[Public utility|public utilities]] (water, sewer, electricity, telecommunications), and [[traffic]], among others. Others relate to [[physical geography]]: [[Environmental flow|streamflow]], [[wind]], [[Animal migration|wildlife migration]], etc.
+
+== Types of flow maps ==
+[[File:World Air Routes.png|thumb|right|300px|Origin-destination flow map of all commercial passenger airline routes as of 2014. Brighter yellow represents higher density of air routes.]]
+The variance of flow maps in subject matter, and the relative importance of Imhof's aspects of flow, has led to a number of design strategies. In a 1987 thesis, Mary Parks identified several distinct types of flow maps,<ref name="parks1987">{{cite book |last1=Parks |first1=Mary J. |title=American flow mapping: A survey of the flow maps found in twentieth century geography textbooks, including a classification of the various flow map designs |date=1987 |publisher=Unpublished M.A. thesis |location=Georgia State University}}</ref> which has been widely cited although her list was not comprehensive and more are included here. These types are prototypical; actual maps can combine some aspects of several types.
+
+=== Origin-destination map===
+In this type, the primary intent is to show the existence of a connection between two places, often accompanied by a representation of the volume of flow and/or direction.<ref name="torguson2009" /> The route is generally not important to the audience, so connecting lines are often straight or slightly curved. A common example of this form is the airline route map. Parks distinguished ''radial'' maps (emanating from a single origin or destination) from ''network'' maps (interconnecting a number of nodes), but this is a difference in the geographic pattern; the design is very similar for both types.
+
+Origin-destination maps have a unique design focus on the schematic shape of the connecting lines. Straight lines are easy to draw, but can cause issues, especially when longer lines and shorter lines are collinear, obscuring each other and their destinations. They can also have a haphazard look. For these reasons, curved lines, typically circular arcs, are preferred as more aesthetically pleasing. They also have the ability to be adjusted to avoid intervening lines and points.<ref name="jenny2018">{{cite journal |last1=Jenny |first1=Bernhard |last2=Stephen |first2=Daniel M. |last3=Muehlenhaus |first3=Ian |last4=Marston |first4=Brook E. |last5=Sharma |first5=Ritesh |last6=Zhang |first6=Eugene |last7=Jenny |first7=Helen |title=Design principles for origin-destination flow maps |journal=Cartography and Geographic Information Science |date=2018 |volume=45 |issue=1 |pages=62–75 |doi=10.1080/15230406.2016.1262280|s2cid=36668445 }}</ref> Early automated line generation algorithms were typically straight lines,<ref name="tobler1987" /> but recent algorithms have been successful at creating curved lines.<ref name="jenny2017">{{cite journal |last1=Jenny |first1=Bernhard |last2=Stephen |first2=Daniel M. |last3=Muehlenhaus |first3=Ian |last4=Marston |first4=Brooke E. |last5=Sharma |first5=Ritesh |last6=Zhang |first6=Eugene |last7=Jenny |first7=Helen |title=Force-directed layout of origin-destination flow maps |journal=International Journal of Geographical Information Science |date=2017 |volume=31 |issue=8 |pages=1521–1540 |doi=10.1080/13658816.2017.1307378|s2cid=205794904 }}</ref>
+
+=== Distribution map ===
+[[Image:Minard’s map of French wine exports for 1864.jpg|thumb|300px|[[Charles Joseph Minard]]’s map of [[History of French wine|French wine]] exports for 1864, an early example of a distribution flow map.]]
+This type is exemplified by a balanced focus on origin-destination nodes, the routes of travel between them (usually highly generalized), and the volume of flow. The most common example, dating back to Minard, is a map showing shipping between a set of node regions or port cities, along common [[sea lane]]s. In a distribution map, paths leave the origin with a width proportional to the total of several destinations, then divide as routes "distribute" toward each destination.
+
+Designing distribution maps requires some care and craft in drafting the flow lines so they divide with proper widths, and at smooth curving angles. Computation experiments have shown the potential for generating these automatically,<ref name="phan"/> but today most are drawn semi-manually using GIS and graphics software.<ref name="torguson2009" />
+
+=== Network route map ===
+[[File:Wash-dc-metro-map.png | thumb|left|200px|A typical schematic [[transit map]] is a simple form of network route map, with the focus on the highly generalized transit routes]]
+This type of flow map originally dates back to the Harness map of Ireland.<ref name="harness1837" /> It focuses more on the routes of the network than its origin/destination nodes. The routes may be precise or highly generalized (as in many [[transit map]]s), and may or may not represent amount or speed of flow. A common example is a [[Traffic congestion map|map of highway traffic]].
+
+=== Continuous/Mass flow map ===
+[[File:Ocean currents 1943 (borderless)3.png|thumb|300px|A 1943 map of ocean currents using the streamline technique. Note the use of color to distinguish hot and cold currents.]]
+Not all flow occurs along linear networks; two- and three-dimensional masses can also flow, especially water (e.g., [[ocean current]]) and air ([[wind]]). Their movement can be modeled as a [[vector field]], in which the magnitude and direction of movement could be measured at any point in space.<ref name="imhof1972" />{{rp|149}} In Imhof's list above, a map that visualizes this, often called a ''mass flow map'' or ''continuous flow map'',<ref name="slocum2009">T. Slocum, R. McMaster, F. Kessler, H. Howard (2009). Thematic Cartography and Geovisualization, Third Edn, page 252. Pearson Prentice Hall: Upper Saddle River, NJ., pp.360-369.</ref> focuses on direction and speed of flow, while other aspects such as origin/destination and route of travel are largely meaningless.
+
+In 1688, [[Edmond Halley|Edmund Halley]] mapped the [[trade winds]] using an array of short line segments oriented in the direction of air flow.<ref name="robinson1982" />{{rp|69}} In early 20th Century [[weather map]]s, this technique was elaborated into ''wind barbs'', complex symbols used to indicate wind speed as well as direction. ''Unit vectors'' and ''streamlets'' have been proposed as a general term for point-based flow symbols, but neither is in wide usage.<ref name="turk1996">{{cite book |last1=Turk |first1=G. |last2=Banks |first2=D. |title=Proceedings of the 23rd annual conference on Computer graphics and interactive techniques |chapter=Image-guided streamline placement |date=August 1996 |pages=453–460 |doi=10.1145/237170.237285|isbn=0897917464 |s2cid=2310527 |doi-access=free }}</ref> These can be readily generated by computer algorithms, especially using [[Raster graphics|raster]] GIS data or sample point data (e.g., weather stations).<ref>{{cite journal |last1=Lavin |first1=S.J. |last2=Cerveny |first2=R.S. |title=Unit-vector density mapping |journal=The Cartographic Journal |date=1987 |volume=24 |issue=2 |pages=131–141 |doi=10.1179/caj.1987.24.2.131}}</ref> This approach is more akin to [[Proportional symbol map|proportional point symbols]] than a typical flow map.
+
+Another visualization option for vector fields is to draw ''streamlines'', which connect points that would flow into each other; this has been commonly used to represent ocean currents since the early 19th Century.<ref name="robinson1982" />{{rp|82}} Among [[Waldo R. Tobler|Tobler's]] 1981 computer algorithms were models of vector fields to generate "streaklines," and subsequent work has improved results.<ref name="tobler1981" /><ref name="turk1996" />
+
+== Weight scaling ==
+The most common technique to visualize the amount or speed of flow is through the [[visual variable]] of size, specifically line weight (usually measured in [[Point (typography)|points]] or millimeters). That said, size is much more intuitive for total amount, so other visual variables (such as [[Hue|color hue]] or [[Lightness|color value]]) may also be considered for speed. The following methods for determining line weights is very similar to the scaling methods for [[proportional symbol map]]s.<ref name="torguson2009" />
+
+The most common method is to calculate the weight of a given line ''w'' in direct proportion to amount value ''v'', based on an arbitrarily selected weight ''w''<sub>0</sub> for a selected base value ''v''<sub>0</sub> (often but not necessarily the minimum value):
+
+<math>\frac{w}{w_0} = \frac{v}{v_0}</math>
+
+This helps readers make intuitive judgements about relative value ratios based on relative weights; a line that is twice as thick as another represents twice the value. However, when there is a very high level of variation between the highest and lowest values (generally, more than 25:1, although this depends on the geography of the [[flow network]] and the design), the resultant map can be problematic, with overwhelming thick lines and almost invisible thin lines. An alternative in this case is to set the minimum and maximum weights (''w''<sub>max</sub> and ''w''<sub>min</sub>) and perform linear interpolation between them, even though this eliminates the ability to intuitively judge weight ratios:
+<math>\frac{w - w_{min}}{w_{max} - w_{min}} = \frac{v - v_{min}}{v_{max} - v_{min}}</math>
+
+A third alternative is to simply use ordinal weights (thick, medium, thin, etc.) to represent an ordinal variable or a quantitative variable that has been classified (often called ''range grading'' in this context). This also loses the ability of readers to intuitively judge value differences, but has the advantage of overall simplicity.
+
+For all of these types of scaling, the legend typically shows a sample set of line weights with their respective values, in a fashion similar to the legend of a [[proportional symbol map]].
+
+== Other types of flow diagrams ==
+{{main|Flow diagram}}
+[[File:Sankey_diagram_human_circulatory_system.svg|thumb|150px|A non-cartographic flow map showing the relative percentages of cardiac output delivered to major organ systems]]
+Beside the flow maps in [[cartography]] there are several other methods for visualizing non-geographic flow:
+* Baker flow map of fluid flows 
+* Blood flow maps, see [[history of neuroimaging]] 
+* Flow map or ''solution operator'', see [[random dynamical system]]
+* Process flow map of a manufacturing process
+* [[Sankey diagram]]
+* XSL flow maps, see [[XSL Formatting Objects]]
+
+== See also ==
+* [[Flow diagram]] (disambiguation)
+* [[Thematic map]]
+
+== References ==
+{{reflist}}
+
+ 
+== External links ==
+{{Commons category|Flow maps}}
+* [http://csiss.ncgia.ucsb.edu/clearinghouse/FlowMapper/ CSISS/Flow Mapper Software] {{Webarchive|url=https://web.archive.org/web/20080517154255/http://csiss.ncgia.ucsb.edu/clearinghouse/FlowMapper |date=2008-05-17 }} from [[Waldo R. Tobler]]
+* [https://web.archive.org/web/20090426090822/http://flowmap.geog.uu.nl/ Flowmap 7.3]
+* [http://plugins.qgis.org/plugins/FlowMapper/ FlowMapper QGIS flowmapping plugin]
+
+[[Category:Charts]]
+[[Category:Thematic maps]]

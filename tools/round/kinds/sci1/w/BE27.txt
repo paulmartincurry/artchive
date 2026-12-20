@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Snowflake_-_By_Wilson_Bentley_ca._1905_-_MoPA.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=Artist: Wilson A. Bentley
+Artist Bio: American, 1865 - 1931
+Creation Date: c. 1905
+Process: gelatin silver photomicrograph print
+Credit Line: Museum purchase with funds provided by MoPA Photo Forum
+Accession Number: 2010.010.001
+|Source=[https://www.flickr.com/photos/mopa1/5711526202/ Untitled (Snowflake)]
+|Date=2010-12-01 02:35
+|Author={{Creator:Wilson Bentley}}
+
+([https://www.flickr.com/people/61498590@N03 Museum of Photographic Arts] from San Diego, USA)
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{Flickr-no known copyright restrictions}}
+{{User:FlickreviewR/reviewed-pass-change|Museum of Photographic Arts Collections|https://www.flickr.com/photos/61498590@N03/5711526202|2012-02-17 16:50:33|No known copyright restrictions|}}
+
+
+[[Category:Wilson Bentley Snow Crystals]]
+[[Category:Taken with Canon EOS 20D]]
+
+From https://en.wikipedia.org/wiki/Wilson_Bentley (fetched 19 Dec 2026):
+se they sublimate. Bentley described snowflakes as "tiny miracles of beauty" and snow crystals as "ice flowers." Despite these poetic descriptions, Bentley brought an empirical method to his work. In collaboration with George Henry Perkins, professor of natural history at the University of Vermont, Bentley published an article in which he argued that no two snow crystals were alike. This concept caught the public imagination and he published other articles in magazines, including National Geographic, Nature, Popular Science, and Scientific American. His photographs have been requested by academic institutions worldwide.thumb|right|Snowflake photos by Bentley, {{Circa|1902}}In 
+
+Evidence strings:
+Process: gelatin silver photomicrograph print
+Creation Date: c. 1905
+Bentley published an article in which he argued that no two snow crystals were alike.

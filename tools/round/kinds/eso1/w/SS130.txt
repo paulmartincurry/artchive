@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Harley_3469,_f.18.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Parable: a queen offers a robe to a man with a jet black body except for his bright red head and right arm, as well as his white left arm. The man is rising from a dirty pond, his head partially enclosed by a glass globe. The borders are decorated with stags, monkeys, birds, and flowers.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]
+
+From https://en.wikipedia.org/wiki/Splendor_Solis (fetched 19 Dec 2026):
+s Holbein and Lucas Cranach were used. The author of the manuscript was considered to be the legendary Salomon Trismosin, allegedly the teacher of Paracelsus, though the name is believed to be a pseudonym. The work consists of a sequence of 22 elaborate images, set in ornamental borders and niches. The symbolic process shows the classical alchemical death and rebirth of the king, and incorporates a series of seven flasks, each associated with one of the then-known planets. Within the flasks a process is shown involving the transformation of bird and animal symbols into the Queen and King, the white and the red tincture. Although the style of the Splendor Solis illumination
+
+Evidence strings:
+Harley 3469
+1582
+a queen offers a robe to a man with a jet black body
+his head partially enclosed by a glass globe
+The symbolic process shows the classical alchemical death and rebirth of the king

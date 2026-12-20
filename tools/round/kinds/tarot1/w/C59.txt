@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Cups_05.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Five of Cups card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Pamela_Colman_Smith (fetched 19 Dec 2026):
+ she was unable to find publishers for her work, probably due to changes in public taste following the First World War. Smith died in her apartment at the Bencoolen House in Bude on 18 September 1951. Her possessions were auctioned off to pay her debts. The location of her gravesite is unknown, but it is likely that she was buried in an unmarked grave in St. Michael's Cemetery in Bude. <gallery> File:Shakespeare's Heroines Calendar.jpg|Poster by Smith advertising the "Shakespeare's Heroines" calendar (1899) File:Sheaf-7.png|Cover of The Green Sheaf, issue 1, a literary magazine edited and published by Smith File:Pamela Colman Smith - Overture. "
+
+Evidence strings:
+it is likely that she was buried in an unmarked grave

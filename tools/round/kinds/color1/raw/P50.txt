@@ -1,0 +1,145 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03945
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21479
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11479
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01479
+title: Tipy Dagestana
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679953/
+other_control_numbers: 20770118
+other_control_numbers: prk2000001216
+notes.note: Credit line: Prokudin-Gorskiĭ photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Caucasus and Black Sea area, Russian Empire, LOT 10336, no. 340.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Agüera y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorskiĭ photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorskiĭ photograph collection (Library of Congress).
+notes.note: Published in: "The World and Its Cultures" chapter of the ebook Great Photographs from the Library of Congress, 2013.
+notes.note: Published as a postcard by the Library of Congress, Winter, 1986, as "Mountaineers near Dagestan."
+modified: 2023-02-14T06:11:09Z
+summary: Man and woman posed outdoors.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679953/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Dagestani types
+id: 2018679953
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 7012 [P&P] LOT 10336,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Couples.
+subjects.title: Couples.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Mountains.
+subjects.title: Mountains.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Caucasus.
+subjects.title: Caucasus.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Dagestan.
+subjects.title: Russia (Federation)--Dagestan.
+source_modified: 2023-02-08T18:16:14Z
+part_of: Prokudin-Gorskiĭ, Sergeĭ Mikhaĭlovich, 1863-1944. Prokudin-Gorskiĭ Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03945 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21479 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11479 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01479 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945_150px.jpg
+date: [between 1905 and 1915]
+created: 2023-02-14T06:11:07Z
+control_number: 2018679953
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Caucasus
+place.title: Caucasus
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Dagestan
+place.title: Russia (Federation)--Dagestan
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%C4%AD%2C%20Serge%C4%AD%20Mikha%C4%ADlovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorskiĭ, Sergeĭ Mikhaĭlovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03945
+resource.medium_s: 80520
+resource.small_s: 11185
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945v.jpg
+resource.item: 03945
+resource.larger_s: 29469094
+resource.large_s: 170970
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03945u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03945_150px.jpg
+resource.id: ppmsc.03945
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03945/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21479r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21479
+resource.medium_s: 126605
+resource.small_s: 75277
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21479v.jpg
+resource.item: 21479
+resource.larger_s: 41603286
+resource.large_s: 556658
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21400/21479u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21479_150px.jpg
+resource.id: prokc.21479
+resource.link: https://www.loc.gov/pictures/resource/prokc.21479/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11479r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11479
+resource.medium_s: 48924
+resource.small_s: 5019
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11479v.jpg
+resource.item: 11479
+resource.larger_s: 12478790
+resource.large_s: 277623
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11400/11479u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11479_150px.jpg
+resource.id: prok.11479
+resource.link: https://www.loc.gov/pictures/resource/prok.11479/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01479r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01479a.tif
+resource.largest_s: 72179602
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01479
+resource.medium_s: 29810
+resource.small_s: 2847
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01479v.jpg
+resource.item: 01479
+resource.larger_s: 36124024
+resource.large_s: 154508
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01479u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01479_150px.jpg
+resource.id: prok.01479
+resource.link: https://www.loc.gov/pictures/resource/prok.01479/

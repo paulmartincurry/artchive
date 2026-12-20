@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=
+<br><br><big>'''Objectgegevens'''</big> <br>'''Titel: ''' 	Vierkante gekleurde toverlantaarnplaat <br>'''Beschrijving:'''  	Vierkante plaat voor een toverlantaarn, glas met gekleurde afbeelding. De plaat bestaat uit twee lagen, aan elkaar bevestigd met zwart papieren plakband. Afbeelding van vrouw die zich afkeert van eigen spiegelbeeld, in rijk ingerichte kamer ('spiegeltje aan de wand'). <br>'''Trefwoorden:'''  	lantaarnplaat, diapositief, 	 <br>'''Opschrift / merk:'''  	Linksboven: "1". <br>'''Datering:'''  	1900 - 1915 <br>'''Technieken:'''  	decalcomanie	 <br>'''Materiaal:'''  	glas, papier	 <br>'''Afmetingen:'''  (cm) 	hg 8,3 / br 8,3 / dp 0,4 <br>'''Associatie:'''  	optica, toverlantaarn, toverlantaarnplaatje, speelgoed, sprookje, Assepoester, projecteren	 <br>'''Vorm & decoratie:'''  	figuur, vrouw, wandspiegel, spiegel, toiletartikel	 <br>'''Inventarisnr:''' 	Museum Rotterdam 61370  }}
+|Date= 	{{between|1900|1915}} 
+|Source=https://museumrotterdam.nl/collectie/item/61370
+|Author=Museum Rotterdam
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-3.0}}
+
+[[Category:Magic lantern images in Museum Rotterdam]]
+[[Category:Cinderella]]

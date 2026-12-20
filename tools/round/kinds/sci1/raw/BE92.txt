@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Image 872 of "Studies among the Snow Crystals ... " by Wilson Bentley, "The Snowflake Man." From Annual Summary of the "Monthly Weather Review" for 1902. Bentley was a bachelor farmer whose hobby was photographing snow flakes.}}
+|date=1902-12-31
+|source=http://www.photolib.noaa.gov/brs/nwind45.htm
+|author=Wilson Bentley
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Wilson Bentley Snow Crystals]]

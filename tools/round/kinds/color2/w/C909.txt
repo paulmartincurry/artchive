@@ -1,0 +1,105 @@
+Record (https://commons.wikimedia.org/wiki/File:Stieglitz_and_Emmy_MET_DP170659.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = {{Creator:Frank Eugene}}
+ |author             = 
+ |title              = Stieglitz and Emmy
+ |description        = ; Autochrome; Transparencies
+ |object type        = 
+ |date               = 1907
+ |medium             = Autochrome
+ |dimensions         = 13.2 x 18 cm
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Photographs
+ |accession number   = 55.635.12
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Alfred Stieglitz Collection, 1955
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/271737{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Stieglitz and Emmy MET DP170659
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/ph/original/DP170659.jpg
+}}
+
+
+
+<!-- <metadata_mapped_json>{"accession number":"55.635.12","artist":"Frank Eugene","author":null,"credit line":"Alfred Stieglitz Collection, 1955","date":"1907","demo":null,"department":"Photographs","description":"; Autochrome; Transparencies","dimensions":"13.2 x 18 cm","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Autochrome","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/271737","strict":null,"title":"Stieglitz and Emmy","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Stieglitz and Emmy MET DP170659","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/ph\/original\/DP170659.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;13.2 x 18 cm&lt;/Dimensions&gt;
+    &lt;Title&gt;Stieglitz and Emmy&lt;/Title&gt;
+    &lt;Artist_Role&gt;Artist&lt;/Artist_Role&gt;
+    &lt;Object_Number&gt;55.635.12&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;1907&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Photographs&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Autochrome &lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture/&gt;
+    &lt;Object_Begin_Date&gt;1907&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Autochrome&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name&gt;Frank Eugene&lt;/Artist_Display_Name&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;1907&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region/&gt;
+    &lt;Artist_End_Date&gt;1936      &lt;/Artist_End_Date&gt;
+    &lt;Artist_Display_Bio&gt;American, New York 1865–1936 Munich&lt;/Artist_Display_Bio&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality&gt;American&lt;/Artist_Nationality&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort&gt;Eugene, Frank&lt;/Artist_Alpha_Sort&gt;
+    &lt;Credit_Line&gt;Alfred Stieglitz Collection, 1955&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Transparencies&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period/&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/271737&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date&gt;1865      &lt;/Artist_Begin_Date&gt;
+    &lt;Object_ID&gt;271737&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/ph/original/DP170659.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Stieglitz and Emmy MET DP170659&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+
+
+[[Category:Autochromes by Frank Eugene]]
+[[Category:Department of Photographs, Metropolitan Museum of Art]]
+[[Category:Photographs of Alfred Stieglitz]]
+[[Category:Alfred Stieglitz Collection]]
+[[Category:Emmeline Stieglitz]]
+
+From https://en.wikipedia.org/wiki/Alfred_Stieglitz (fetched 19 Dec 2026):
+ his close friend and business associate Joe Obermeyer and granddaughter of brewer Samuel Liebmann. They were married in New York City. Stieglitz later wrote that he did not love Emmy, as she was commonly known, when they were married and that their marriage was not consummated for at least a year. Daughter of a wealthy brewery owner, she had inherited money from her father. Stieglitz came to regret his decision to marry Emmy, as she did not share his artistic and cultural interests. Stieglitz biographer Richard Whelan summed up their relationship by saying Stieglitz "resented her bitterly for not becoming his twin." Throughout his life Stieglitz maintained a desire fo
+
+Evidence strings:
+Stieglitz and Emmy
+Daughter of a wealthy brewery owner, she had inherited money from her father.

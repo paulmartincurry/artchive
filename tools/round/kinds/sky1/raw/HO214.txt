@@ -1,0 +1,8 @@
+[[Category:Media missing infobox template]]
+<!--This file was moved here using FileImporter from https://en.wikipedia.org/wiki/File:Cumulostratus_Etching-_Luke_Howard.png-->
+== {{int:filedesc}} ==
+A depiction of a cumulostratus cloud, included in Luke Howard's 'On the modification of clouds,' cloud drawn by Luke Howard, landscape done by Edward Kennion, and engraving for print done by Thomas Milton. 
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Essay on the Modification of Clouds 1865]]

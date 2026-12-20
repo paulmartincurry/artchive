@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{artwork
+|wikidata = 
+|title = {{title|lang=de|Große bunte utopische Bauten}}
+|date = 1922
+|object type = painting  
+|medium = {{Oil on canvas}}
+|Gallery = Wenzel-Hablik-Museum, {{city|Itzehoe}}
+|id = catalogue no. 13
+|author = {{Creator:Wenzel Hablik}}
+|Source = http://www.ifg.uni-kiel.de/eckenundkanten/tafel29.html
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1934}}
+
+[[Category:Wenzel Hablik]]
+[[Category:Architecture in art]]
+[[Category:Wenzel-Hablik-Museum]]
+[[Category:1922 paintings in Germany]]
+[[Category:1920s paintings from the Czech Republic]]
+[[Category:Utopia]]

@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Rorschach_blot_08.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description= the eighth blot of the [[w:Rorschach inkblot test]]
+|Source=https://web.archive.org/web/20070820233339/http://ar.geocities.com/test_de_rorschach/
+|Date= 1921
+|Author= Hermann Rorschach (died 1922)
+|Permission= Public domain since author died in 1922
+|other_versions={{DerivativeVersions|Normalized Rorschach blot 08.jpg}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+{{Assessments|hewiki=1|hewiki-nom=ארכיון 101 # מבחן רורשאך}}
+
+[[Category:Rorschach inkblots]]
+
+From https://en.wikipedia.org/wiki/Rorschach_test (fetched 19 Dec 2026):
+ align=right | Dana (France): | four-legged animal {{small|(93%, pink)}} |} | People often express relief about card VIII, which lets them relax and respond effectively. Similar to card V, it represents a "change of pace"; however, the card introduces new elaboration difficulties, being complex and the first multi-colored card in the set. Therefore, people who find processing complex situations or emotional stimuli distressing or difficult may be uncomfortable with this card. |- | 160px | {| |- ! align=right | Beck: | human {{small|(orange)}} |- ! align=right | Piotrowski: | none |- ! align=right | Dana (France): | none |} | Charac
+
+From https://en.wikipedia.org/wiki/Rorschach_test (fetched 19 Dec 2026):
+ral to a game, Gobolinks, from the late 19th century. The Rorschach test, however, was the first systematic approach of this kind. After studying 300 mental patients and 100 control subjects, in 1921 Hermann Rorschach wrote his book Psychodiagnostik, which was to form the basis of the inkblot test. After experimenting with several hundred inkblots which he drew himself, he selected a set of ten for their diagnostic value. Although he had served as Vice President of the Swiss Psychoanalytic Society, Rorschach had difficulty in publishing the book and it attracted little attention when it first appeared. Rorschach died the following year. It has been suggested that Rorschach's use of inkblo
+
+Evidence strings:
+Rorschach inkblot test
+1921
+Hermann Rorschach (died 1922)
+the first multi-colored card in the set
+After experimenting with several hundred inkblots which he drew himself, he selected a set of ten

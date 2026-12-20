@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{fr|''Carte générale des environs de la Saline de Chaux'' – Plan de la saline. Le bâtiment de graduation et le canal y sont figurés au sud-est de celle-ci.}}
+|Source={{fr|Planche 14 de « L'architecture considérée sous le rapport de l'art, des moeurs et de la législation », Paris, 1804}}
+|Date={{other date|<|1805}}
+|Author={{unknown|author}} (cf. bottom right corner of the map)
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+{{ImageNote|id=1|x=1983|y=1412|w=305|h=293|dimx=3123|dimy=2441|style=2}}
+{{en|[[:Category:Royal Saltworks graduation, Arc-et-Senans|Arc-et-Senans graduation tower]]}}
+{{fr|[[:Category:Royal Saltworks graduation, Arc-et-Senans|Bâtiment de graduation]]}}
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=2952|y=2238|w=163|h=69|dimx=3123|dimy=2441|style=2}}
+can someone read/identify this part? Dupuit? Sadpoit? (likely the cartographers' name)
+{{ImageNoteEnd|id=2}}
+
+[[Category:Drawings of Royal Saltworks of Arc-et-Senans]]
+[[Category:Loue]]
+[[Category:L'architecture considérée sous le rapport de l'art, des mœurs et de la législation]]

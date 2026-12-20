@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome: "France , Boulogne , Monseignr Philippe Tchao ( Evêque chinois )". Cropped, color corrected.}}
+|date=1926-12-14
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-monseigneur-tchao-huai-yi-philippe/617a7a3fcf8b8968b3369d0b?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=2011&pgn=133
+|author={{Creator:Georges Chevalier}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:Philippus Zhao Huaiyi]]
+[[Category:1926 portrait photographs of men]]
+[[Category:Autochromes by Georges Chevalier]]

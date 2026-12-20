@@ -1,0 +1,200 @@
+{{Short description|German composer}}
+[[File:Codex Manesse Neidhart.jpg|thumb|Neidhart portrayed in the ''[[Codex Manesse]]'', about 1300]]
+'''Neidhart''' ([[Middle High German]] {{lang|gmh|Nîthart}}) {{circa|1190|1240}}{{sfn|Shields|2001}} (later often called '''Neidhart von Reuental'''){{sfn|Schweikle|1990|p=63}} was one of the most famous {{lang|de|[[Minnesang|Minnesänger]]}}. With around 1500 documented [[strophes]] of his songs surviving, Neidhart has the largest corpus of surviving lyrics of any {{lang|de|Minnesänger}}, suggesting the great popularity of the songs.{{sfn|Schweikle|1990|p=1}} In addition, and quite unlike any of his contemporaries, many melodies to his songs have been preserved: [[manuscripts]] have almost 70 melodies to 55 of his songs.{{sfn|Schweikle|1990|pp=45–46|ps=. Some songs have different melodies in different manuscripts.}}
+
+Neidhart's lyrics are highly innovative: into the courtly genre of Minnesang, he introduced [[peasant]] characters, who are often shown in conflict with the knightly class. Both classes are sometimes treated as objects of satire. His songs are traditionally divided into summer and winter songs ({{lang|de|Sommerlieder, Winterlieder}}), each group opening with a piece of seasonal description  of nature.{{sfn|Schweikle|1990|p=8}} But there are also songs which fall outside these categories and which in the past were often regarded as the work of later imitators.{{sfn|Müller|Bennewitz|Spechtler|2007|loc=Vol 3, pp 545–548}}
+
+Neidhart's works continued to enjoy great popularity long after his death. He was transformed into the legendary, peasant-hating "Neidhart Fuchs" in late 15th century comical stories (German {{lang|de|Schwänke}}),{{sfn|Schweikle|1990|pp=138–139}}{{sfn|Hasty|2006|p=157}} and he also had a legacy in the visual arts, with [[woodcuts]], [[frescos]] and carved [[reliefs]] portraying scenes from his songs.{{sfn|Schweikle|1990|pp=140–141}}
+
+==Life==
+In spite of the enduring popularity of his songs, there are no documentary sources for Neidhart's life.{{sfn|Bennewitz|2018|p=31}} While the songs seem to offer a great deal of biographical, geographical, and historical information, this material relates to a poetic [[persona]] — a biographical basis cannot be assumed.{{sfn|Schulze|2017|p=77}}
+
+The song collections consistently give his name as ''Nîthart'' or, in its later [[Early New High German]] form, ''Neidhart''.{{sfn|Schweikle|1990|p=52}} While the songs mention a knight ''von Riuwental'', the identification of the poet with this knight is not found until the 15th century, and then in texts geographically remote from Neidhart's sphere of activity in [[Bavaria]] and [[Austria]].{{sfn|Schweikle|1990|pp=55–56}} However, this identification of the poet as "Neidhart von Reuental" was adopted by [[Moriz Haupt]] in his first critical edition of the songs in 1858{{sfn|Haupt|1858}} and was widely taken up until recently.{{sfn|Schweikle|1990|p=50}}{{sfn|Bennewitz|2018|p=36}}
+
+Attempts to locate a geographically plausible Reuental have not succeeded,{{sfn|Schweikle|1990|p=53}} and the name has in any case an emblematic quality — it means literally "Vale of Regret" — which supports the conclusion that it is a fictional location appropriate for songs of the unsuccessful pursuit of love.{{sfn|Schweikle|1990|p=53}}{{sfn|Bennewitz|2018|p=37}} Indeed, the name Neidhart might be a [[pen name]], as it was also used as a general term for an envious person and as a name for the devil.{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 538, footnote 2}}{{sfn|Bennewitz|2018|p=37}}
+
+There are only the most approximate dates for Neidhart's life. He is mentioned in [[Wolfram von Eschenbach]]'s [[Willehalm]], which would indicate that he was active in the 1210s, and born, therefore, perhaps in the 1190s. He is mentioned as deceased by {{ill|Wernher der Gartenaere|de}} in {{ill|Meier Helmbrecht|de}}, ({{circa|1250}}). Neidhart names [[Frederick II, Duke of Austria]] as his patron — since Frederick died in 1246 and there is no lament for him in Neidhart's surviving songs, it is assumed that Neidhart must already have died by that date.{{sfn|Beyschlag|1987|loc=col. 874}}{{sfn|Bennewitz|2018|p=31}}
+
+While there is no certainty that apparently biographical details in the songs are correct, the evidence suggests that Neidhart spent the early part of his career in [[Bavaria]] and, possibly as a result of loss of patronage or political events surrounding the murder of [[Louis I, Duke of Bavaria|Ludwig I of Bavaria]], moved in the 1230s to the court of Duke Frederick II in [[Vienna]].{{sfn|Schweikle|1990|p=58}} The songs mention not only Bavaria and Austria, but many individual places, including [[Landshut]] (the seat of the Bavarian dukes), Vienna, and locations in the vicinity of Vienna, which indicate detailed local knowledge.{{sfn|Bennewitz|2018|p=37}} His [https://upload.wikimedia.org/wikipedia/commons/1/10/Wien.Stephansdom11.jpg tomb], probably erected at the behest of Duke [[Rudolf IV, Duke of Austria|Rudolf IV of Austria]] (1339–1365), is preserved on the south side of [[St. Stephen's Cathedral, Vienna|St. Stephen's Cathedral]].{{sfn|Hatto|Taylor|1958}}
+
+==The Songs==
+Neidhart's songs fall, both lyrically and musically, into two main categories, Summer Songs ({{lang|de|Sommerlieder}}) and Winter Songs ({{lang|de|Winterlieder}}). Although the terms themselves were first proposed in 1848 by [[Rochus von Liliencron]],{{sfn|Liliencron|1848}} the distinction is already apparent in the way the songs are grouped in the 15th-century MS c.,{{sfn|Schulze|2017|p=80}} and the two types of song contrast both thematically and in structure.{{sfn|Sayce|1982|p=221}}
+
+===Lyrics===
+In their lyrics, Neidhart's songs represent a break with the tradition of Minnesang.{{sfn|Palmer|1997|p=71}} While his protagonist in the songs is a knight unable to attain the reward from his beloved that he believes he merits for his service to her — a standard Minnesang theme — instead of the court, the setting is that of the medieval village. The impoverished knight, often named as "von Riuewental", is enamored of a village maiden whose love he is unable to attain, but the reason is either the interference of the girl's mother or the competition from the upstart village males, who ape courtly dress and manners to impress the girl. The effect is essentially humorous, even satirical, contrasting court and village, and mocking both the courtly conventions and the social pretentions of the villagers.{{sfn|Starkey|Wenzel|2016|pp=12-15}}
+
+====Summer songs====
+The Summer Songs use a simple strophic form, the "dance strophe" (German {{lang|de|Reienstrophe}}, from MHG {{lang|de|reie}}, "[[circle dance]]", "[[Medieval dance#Carole|carole]]"){{sfn|Starkey| Wenzel|2016|p=18}} characterised by simple couplet and triple rhymes, e.g. AAABBB.{{sfn|Sayce|1982|p=232}} Such forms are not common in Minnesang and are probably based on a native tradition of dance songs.{{sfn|Sayce|1982|p=233}}
+
+The Summer Songs all start with one or more strophes of natural description (German {{lang|de|Natureingang}}) welcoming the coming of summer, sometimes contrasting it with the winter that has gone.{{sfn|Schweikle|1990|p=116}} A village girl is then introduced and she announces her intention to attend the country dance in amorous pursuit of the knight of her affections. This gives rise to a dialogue with her mother, who warns against seeking a partner of a higher station, or a girlfriend, who shares the girl's aims.{{sfn|Schweikle|1990|pp=74-76}}
+
+====Winter songs====
+The Winter Songs use the three-part [[canzone]] form common in earlier Minnesang and generally have longer stanzas.{{sfn|Starkey|Wenzel|2016|p=14}} The opening natural description is often a lament for the passing of summer.{{sfn|Schweikle|1990|p=80}} This is often followed by a lover's complaint about how the love of his "lady", herself in fact a village maiden, has been alienated by the pretentions of the villagers at the dance.{{sfn|Peters|2000|p=449}}
+
+===Music===
+[[File:Neidhart MS c fol 31r.jpg|thumb|Melody and text of Neidhart's song "Der schwarze dorn" (MS c)]]
+[[Melody|Melodies]] to 57 of Neidhart's songs are preserved, with several recorded in more than one manuscript. This is more than survive for all the other 12th- and 13th-century {{lang|de|Minnesänger}} combined, a clear indication of their popularity.{{sfn|Lewon|2018|p=169}} There are five melodies in the Frankfurt Fragment (MS O) from {{circa|1300}}, but otherwise the bulk of the melodies are in 15th-century MSS, the largest collection being in MS c.{{sfn|Schweikle|1990|p=45}} While many scholars have regarded the songs in MS c as being by Neidhart's imitators (and therefore reduce the number of "authentic" melodies to 17),  [[musicologists]] have found no basis for differentiating between "authentic" and "inauthentic" songs.{{sfn|Schweikle|1990|p=45}}{{sfn|Simon|1968|p=108–110|ps=. "Die überlieferten Melodietypen ähneln sich derartig, daß von musikalischer Seite aus kein Anlaß bestehe, die Melodien in echte und unechte einzuteilen."}} The melodic similarities between songs in MS O and their equivalents in MS c, roughly 160 years later, suggest that 15th-century melodies cannot simply be dismissed as later compositions.{{sfn|Lewon|2018|p=170}}
+
+All the songs are [[Monophony|monophonic]] and the [[Neume|notation]] rarely indicates rhythm.{{sfn|Lewon|2018|p=171}} However, many of Neidhart's lyrics describe dances or call on listeners to dance,{{sfn|Lewon|2018|p=224}} and the melodies show features associated with dance songs.{{sfn|Hatto|Taylor|1958|p=51}} These include limited [[vocal range]] (an [[octave]] or a [[Ninth (interval)|ninth]]),{{sfn|Lewon|2018|p=219}} rapid movement between high and low notes, and a syllabic structure (i.e. one note per syllable).{{sfn|Simon|1968|p=116}} Hatto and Taylor note a contrast between the Summer and Winter songs, the former being more "exuberant and carefree" in their melodies.{{sfn|Hatto|Taylor|1958|p=51}} Lewon remarks that the melodies in the Frankfurt manuscript demand considerable virtuosity from the singer.{{sfn|Lewon|2002|p=106}}
+
+The main [[Mode (music)|modes]] are the [[Dorian mode]] and the [[Major scale|major mode]].{{sfn|Hatto|Taylor|1958|p=51}}
+
+==The Manuscript tradition==
+The earliest recorded lyric of Neidhart's is a single strophe "Nu gruonet aber diu heide" (R 12), in the [[Carmina Burana]] manuscript, {{circa|1230}}.{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 100}} But the main manuscripts are:
+* '''R''' — [[Berlin State Library|Staatsbibliothek zu Berlin]] - [[Prussian Cultural Heritage Foundation|Preußischer Kulturbesitz]], mgf. 1062 (also called the "Riedegg MS", from its previous location in [[Alberndorf in der Riedmark|Schloss Riedegg]] in [[Upper Austria]]). Compiled in the late 13th century, probably in [[Lower Austria]], it contains 58 song texts (383 strophes).{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 513}}
+* '''C''' — Universitätsbibliothek Heidelberg cpg 848 ([[Codex Manesse|Manesse Codex]]) contains 209 strophes under Neidhart's name and, under various names, a further 48 which are attributed to Neidhart in other sources. It was probably compiled in [[Zürich]] in the first half of the 14th century. It contains a full-page illustration of Neidhart surrounded by peasants.{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 501}}
+* '''c''' — Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, mgf 779 (also called the "Ried MS" after an 18th-century owner), compiled probably in [[Nürnberg]] in the second half of the 15th century.{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 518}} It is the largest Neidhart collection, containing 131 songs (1098 strophes), along with 45 melodies (and space left for others), and is the largest single-author collection for any {{lang|de|Minnesänger}}.{{sfn|Schweikle|1990|p=22}}  In contrast to earlier manuscripts, each song here has a heading (a title or a genre description).{{sfn|Schweikle|1990|pp=22–23}} Uniquely, the songs are grouped into Summer and Winter Songs.{{sfn|Schweikle|1990|p=8}}
+
+All but a handful of Neidhart's songs are found in one or more of these three manuscripts. In addition, there are a further 28 manuscripts and fragments with song lyrics, including both the [[Kleine Heidelberger Liederhandschrift]] (Minnesang MS A, 14 songs){{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 3, p. 498}} and the [[Weingarten Manuscript|Weingarten MS]] (Minnesang MS B, 13 songs).{{sfn|Schweikle|1990|p=3}}{{sfn|Müller|Bennewitz|Spechtler| 2007|loc=Vol. 1, pp. XI–XII}}
+
+==Reception==
+[[File:Umschlag des Buches "Neithart Fuchs".tif|thumb|Cover of 1566 "Neithart Fuchs" print.]]
+Neidhart's songs had a significant influence on later {{lang|de|Minnesang}}. In particular the simple rhyming scheme of the {{lang|de|Reienstrophe}} and the motif of the dialogue between two villagers ({{lang|gmh|dörper}}), mother and daughter or two girlfriends, are taken up by later Minnesänger.{{sfn|Schweikle|1990|pp=134-135}}
+
+The conflict between court and village found in Neidhart's comic tales ({{lang|de|Schwänke}}) finds its way into narrative verse works, as in, for example, Wernher der Gartenære's ''Meier Helmbrecht''.{{sfn|Schweikle|1990|p=135}}
+
+===Neidhartspiele===
+In the 14th and 15th centuries the comic tales, particularly "The Tale of the Violet" ({{lang|de|Veilchenschwank}}), formed the basis of five plays ({{lang|de|Neidhartspiele}}).{{sfn|Schweikle|1990|pp=136–137}} The earliest known performance of such a play is recorded in [[Arnhem]] on 23 February 1395 with a cast of apprentices.{{sfn|Grafetstätter|2018|p=358}}
+
+===''Neithart Fuchs''===
+The Neidhart persona of the songs was taken up by later generations and perpetuated as the figure of ''Neithart Fuchs'' (''Fuchs''= "fox"), the fictional knightly hero of a comic tale surviving in three printed editions, 1491–1566. The tale begins with the {{lang|de|Veilchenschwank}} ("The Tale of the Violet"), after which the hero repeatedly bests the peasants with pranks and combat.{{sfn|Starkey|Wenzel|2016|p=20}}
+
+===Frescoes===
+[[File:Spiegelraub.jpg|thumb|"Theft of the mirror" ("Spiegelraub") in the Neidhart frescos from the house at Tuchlauben 19, [[Vienna]]. This motif occurs in several of Neidhart's songs]]
+In about 1407, Viennese cloth merchant Michel Menschein commissioned a series of four murals for his private dance-hall based on songs by Neidhart. Each fresco depicts scenes from one of the four seasons of the year. The frescoes are remarkable as one of the few surviving works of the kind on a secular subject from so early a date. They were discovered during redevelopment in 1979 and are exhibited ''in situ'' by the [[Vienna Museum|City of Vienna Museum]], which undertook an extensive restoration.{{sfn|Wien Museum}}
+
+==Editions==
+*{{cite book |editor1-last=Haupt |editor1-first=Moriz |title=Neidhart von Reuenthal |date=1858 |publisher=Hirzel |location=Leipzig |url=https://archive.org/details/neidhartvonreue00haupgoog |access-date=1 April 2021}}
+*{{cite book |editor1-last=Haupt |editor1-first=Moriz |editor2-last=Wiessner| editor2-first=Edmund| title=Neidharts Lieder |date=1923 | edition=2 | publisher=Hirzel |location=Leipzig |url=https://archive.org/details/neidhartslieder02neiduoft |access-date=1 April 2021}}
+*{{cite book |editor1-last=Wießner |editor1-first=Edmund |editor2-last=Fischer |editor2-first=Hanns |editor3-last=Sappler |editor3-first=Paul |title=Die Lieder Neidharts |date=1999 |publisher=Niemeyer |location=Tübingen |isbn=3-484-20144-4 |edition=5 |series=Altdeutsche Textbibliothek| volume=44}}
+*{{cite book |editor1-last=Beyschlag |editor1-first=Siegfried |title=Die Lieder Neidharts: der Textbestand der Pergament-Handschriften und der Melodien |date=1975 |publisher=Wissenschafliche Buchgesellschaft |location=Darmstadt |isbn=3-534-03592-5}}
+*{{cite book |editor1-last=Wachinger |editor1-first=Burghart |title=Deutsche Lyrik des späten Mittelalters |date=2006 |publisher=Deutsche Klassiker Verlag |location=Frankfurt am Main |isbn=3-618-66220-3 |pages=18–95 |url=https://mdz-nbn-resolving.de/details:bsb00059925 |access-date=30 April 2021}} (21 songs with German translation and commentary.)
+*{{cite book |editor1-last=Müller |editor1-first=Ulrich |editor2-last=Bennewitz |editor2-first=Ingrid |editor3-last=Spechtler |editor3-first=Franz Viktor |title=Neidhart-Lieder. Texte und Melodien sämtlicher Handschriften und Drucke |date=2007 |publisher=de Gruyter |location=Berlin, New York | volume=3 volumes | isbn=978-3-11-019136-3}} (Salzburger Neidhart-Edition)
+
+===English===
+*{{cite book |author-last1=Hatto |author-first1=A.T. |author1-link=Arthur Thomas Hatto|author-last2=Taylor |author-first2=R.J.|title=The Songs of Neithart von Reuental. 17 Summer and Winter Songs Set to Their Original Melodies with Translations and a Musical and Metrical Canon| publisher=Manchester University |year=1958 |location=Manchester }}
+*{{cite book |last1=Sayce |first1=Olive |title=Poets of the Minnesang | chapter=Nîthart (Neidhart von Reuental) |pages=128–147 |date=1967 |publisher=Oxford University Press |location=Oxford |url=https://archive.org/details/poetsofminnesang0000unse}} (Nine songs with notes in English.)
+* {{cite book |editor1-last=Starkey |editor1-first=Kathryn |editor2-last=Wenzel |editor2-first=Edith |title=Neidhart: Selected Songs from the Riedegg Manuscript (Staatsbibliothek Zu Berlin--Preussischer Kulturbesitz, Ms. Germ. Fol. 1062) |date=2016 |publisher=ISD International |location=Kalamazoo |isbn=9781580442244}} With English translation and commentary.
+
+===Neidhartspiele===
+*{{cite book |editor1-last=Margetts |editor1-first=John |title=Neidhartspiele. |date=1982 |publisher=Akademische Druck- u. Verlagsanstalt |location=Graz |isbn=3-201-01180-0 |url=http://www.literature.at/viewer.alo?objid=14925 |access-date=12 April 2021}}
+
+===Neithart Fuchs===
+*{{cite book |editor1-last=Bobertag |editor1-first=Felix |title=Narrenbuch: Kalenberger, Peter Leu, Neithart Fuchs, Markolf, Bruder Rausch |date=1884 |publisher=Spermann |location=Berlin, Stuttgart |pages=141–292 |url=https://archive.org/details/narrenbuchkalenb00bobe |access-date=20 April 2021 |chapter=Neithart Fuchs}}
+*{{cite book |editor1-last=Jöst |editor1-first=Erhard |title=Die Historien des Neithart Fuchs nach dem Frankfurter Druck von 1566 |date=1980 |publisher=Kümmerle |location=Göppingen |series=Litterae | isbn=978-3874523547}}
+
+==Texts==
+The first strophe of a Summer and a Winter Song.
+
+'''Sommerlied'''
+{{Verse translation|
+Nu ist der küele winder gar zergangen,
+diu naht ist kurz, der tac beginnet langen;
+sich hebet ein wünneclîchiu zît,
+diu al der werlde vreude gît;
+baz gesungen nie die vögele ê noch sît.
+|Now the cold winter has quite gone,
+the night is short, the day begins to grow long.
+A joyful time begins,
+which brings happiness to the whole world;
+the birds never sang better before or since.
+|attr1=SL 21{{sfn|Wießner|Fischer|Sappler|1999|p=34}}
+|attr2=Trans. Olive Sayce {{sfn|Sayce|1982|p=223}}
+}}
+[[Rhyme scheme]]: AABBB
+
+'''Winterlied'''
+{{Verse translation|
+Owê dirre nôt!
+wie hânt sich verwandelôt
+dise liehten sumertage!
+von sô senelîcher klage
+trûret manic herze, daz in hôhem muote was.
+deist ab elliu jâr,
+daz der winder offenbâr
+uns beroubet âne wer
+mit gewalticlîchem her.
+er benimt uns vil der schœnen bluomen unde gras,
+alsô hât ein wîp
+mich beroubet gar der sinne,
+an den triuwen, unde ich sî sô herzenlîchen minne.
+wie wart ungenædic ie sô minniclîcher lîp?
+|Oh, the pity of it!
+How changed
+are those bright summer days!
+Hearing such sad complaints
+many a heart that had been in high-spirited desponds.
+But it happens every year
+that Winter 
+robs us, defenceless, in broad daylight
+with a might host.
+He deprives us of many lovely flowers and grasses.
+In the same way a lady
+has robbed me of my senses altogether,
+believe me, and I love her so dearly!
+How did so charming a person ever become so cruel.
+|attr1=WL 35{{sfn|Wießner|Fischer|Sappler|1999|p=176}}
+|attr2=Trans. A.T.Hatto & R.J.Taylor {{sfn|Hatto|Taylor|1958|p=38}}
+}}
+[[Rhyme scheme]]: AABBC DDEEC FGGF
+
+== See also ==
+
+* [[List of Austrian writers]]
+
+==Notes==
+{{Reflist|20em}}
+
+==References==
+{{commons category|Neidhart von Reuental}}
+*{{cite book |author-last=Bennewitz| author-first=Ingrid |chapter= Neidhart: Ein Autor und seine Geschichte(n)  | pages=31–41 | editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2018 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+* {{cite encyclopedia | author-last=Beyschlag | author-first=Siegfried | veditors=Ruh K, Keil G, Schröder W  | encyclopedia=[[Verfasserlexikon|Die deutsche Literatur des Mittelalters. Verfasserlexikon]] | title=Neithart und Neidhartianer  | year=1987 | publisher=Walter De Gruyter| location=Berlin, New York | volume=6|pages=871–893|isbn=3-11-010754-6}}
+*{{cite book |author-last=Grafetstätter| author-first=Andrea |chapter= Die Neidhartspiele | pages=353–373| editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2018 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+*{{cite book |editor1-last=Hasty|editor1-first=Will |title=German Literature of the High Middle Ages |series=The Camden House History of German Literature| volume =3| date=2006 |publisher=Camden House |location=New York, Woodbridge |isbn=978-1571131737}}
+*{{cite book |last1=Heinzle |first1=Joachim |title=Wandlungen und Neuansätze im 13. Jarhrhundert (1220/30-1280/90) |date=1994|publisher=Niemeyer| location=Tübingen| doi=10.1515/9783110946871| edition=2| isbn=3-484-10704-9 | series=Geschichte der deutschen Literatur von den Anfängen bis zum Beginn der Neuzeit |volume=II/2}}
+*{{cite book |author-last=Jöst| author-first=Erhard|chapter= Das Schwankbuch ''Neithart Fuchs'' | pages=337–348| editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2018 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+*{{cite thesis |last=Lewon |first=Mark |date=2002 |title=Untersuchungen zu den Melodien Neidharts. Eine musikalische Analyse zur Handschrift O |type=MA thesis |publisher=[[Heidelberg University]]|url= http://www.lewon.de/magisterarbeit.html|access-date=12 April 2021}}
+*{{cite web |last1=Lewon |first1=Marc |title=Das Phänomen "Neidhart" |url=https://musical-life.net/essays/das-phaenomen-neidhart |website=Musikleben des Spätmittelalters in der Region Österreich |date=2017|access-date=13 April 2021}}
+*{{cite book |author-last=Lewon| author-first=Marc|chapter= Die Melodieüberlieferung zu Neidhart| pages=169–240| editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2018 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+*{{cite journal |last1=Liliencron |first1=Rochus von |title=Über Neidharts höfische Dorfpoesie |journal=[[ZfdA]] |date=1848 |volume=6 |pages=69–117}}
+*{{cite book |last1=Palmer |first1=Nigel F |editor1-last=Watanabe-O'Kelly |editor1-first=H |title=The Cambridge History of German Literature |date=1997 |publisher=Cambridge University Press |location=Cambridge |pages=40–91 |chapter=The high and later Middle Ages (1100-1450)|doi=10.1017/CHOL9780521434171.003| isbn=978-0521785730}}
+*{{cite book |last1=Peters |first1=Ursula |editor1-last=Huber |editor1-first=Martin |editor2-last=Lauer |editor2-first=Gerhard |title=Nach der Sozialgeschichte |date=2000 |publisher=Niemeyer |location=Berlin, New York |isbn=9783484108295 |pages=445–460 |chapter=Neidharts Dörperwelt. Mittelalterphilologie zwischen Gesellschaftsgeschichte und Kulturanthropologie|doi=10.1515/9783110918465.445}}
+*{{cite book |first=Olive |last=Sayce |title=The medieval German lyric, 1150-1300: the development of its themes and forms in their European context| chapter=Neidhart| pages=217–233| publisher=Oxford University Press| date=1982 |location=Oxford | isbn=0-19-815772-X}}
+*{{cite book |author-last=Schulze| author-first=Ursula| chapter=Neidhart: Grundzüge der Forschung| pages=77–93| editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2017 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+* {{cite book |author-first=Günther |author-last=Schweikle |title=Neidhart | series=Sammlung Metzler |volume=253 |location= Stuttgart| publisher=Metzler| date=1990 |isbn=978-3-476-10253-9}}
+*{{cite book |last1=Schweikle |first1=Günther |title=Minnesang in neuer Sicht |date=1994 |publisher=Metzler |location=Stuttgart, Weimar |isbn=978-3-476-00981-4 |pages=161–181 |doi=10.1007/978-3-476-03515-8 |chapter=Pseudo-Neidharte?}}
+*{{cite web |last1=Shields |first1=Michael |title=Neidhart [Nîthart] 'von Reuental' |url=https://www.oxfordmusiconline.com/grovemusic/view/10.1093/gmo/9781561592630.001.0001/omo-9781561592630-e-0000019697 |website=Grove Music Online |access-date=27 March 2021 |doi=10.1093/gmo/9781561592630.article.19697 |date=2001|isbn=978-1-56159-263-0 }}
+*{{cite book |last1=Simon |first1=Eckehard |title=Neidhart von Reuenetal. Geschichte der Forschung und Bibliographie |date=1968 |publisher=Harvard University |location=Cambridge, MA}}
+*{{cite book |last1=SImon |first1=Eckehard |title=Neidhart von Reuental |date=1975 |publisher=Twayne |location=Boston, MA | series=Twayne's world authors series| volume=364 | isbn=978-0805762150}}
+*{{cite book |editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2017 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+*{{cite web |author=Wien Museum |title=Neidhart Festsaal |url=https://www.wienmuseum.at/de/standorte/neidhart-festsaal |website=Wien Museum |access-date=27 March 2021 |archive-date=16 October 2023 |archive-url=https://web.archive.org/web/20231016111105/https://www.wienmuseum.at/de/standorte/neidhart-festsaal |url-status=dead }}
+
+==Recordings==
+Among the many recordings of Neidhart's songs, the following have his work as their main focus:
+*{{cite AV media |people=[[Ensemble für frühe Musik Augsburg|Augsburg Early Music Ensemble]] |date=1990 |title=Neidhart von Reuental: Vocal Music |medium=CD |publisher=Christophorus}}
+*{{cite AV media |people=Ensemble Tourdion, Manfred Kamfert |date=1998 |title=Her Nîthart hât gesungen. Lieder von Liebe und Spott |medium=CD |publisher=Tourdion }}
+*{{cite AV media |people=Augsburg Early Music Ensemble |date=2004|title=Minnesang. Die Spätzeit |medium=CD |publisher=Christophorus}}
+*{{cite AV media |people=Ensemble Leones |date=2012 |title=Neidhart (c. 1185–c.1240). A Minnesinger and his 'Vale of Tears': Songs and Interludes. |medium=CD |publisher=Naxos }}
+
+===Discography===
+
+*{{cite book |author-last=Weichselbaumer| author-first=Ruth| chapter=Diskografie | editor1-last=Müller |editor1-first=Ulrich |editor2-last=Bennewitz |editor2-first=Ingrid |editor3-last=Spechtler |editor3-first=Franz Viktor |title=Neidhart-Lieder. Texte und Melodien sämtlicher Handschriften und Drucke |date=2007 |publisher=de Gruyter |location=Berlin, New York | volume=III|pages=609–613 | isbn=978-3-11-019136-3}}
+*{{cite book |author-last=Schubert| author-first=Martin|chapter= Diskografie | pages=517–523| editor1-last=Springeth |editor1-first=Margarete |editor2-last=Spechtler |editor2-first=Franz-Viktor |title=Neidhart und die Neidhart-Lieder. Ein Handbuch |date=2018 |publisher=de Gruyter |location=Berlin, New York |isbn=9783110334067}}
+
+==External links==
+===Manuscripts===
+* M: München, Staatsbibliothek, Clm 4660, fol 68r (Carmina Burana)  [https://handschriftencensus.de/1671 Description] — [https://daten.digitale-sammlungen.de/0008/bsb00085130/images/index.html?id=00085130&groesser=&fip=193.174.98.30&no=&seite=139 Digital facsimile] ([[Bavarian State Library]], Munich).
+* R: Berlin, Staatsbibliothek, mgf 1062 (Riedegg MS) [https://handschriftencensus.de/1222 Description] — [http://resolver.staatsbibliothek-berlin.de/SBB00009B3C00000000 Digital facsimile] ([[Berlin State Library]]).
+* C: Große Heidelberger Liederhandschrift (Manesse Codex): [http://www.handschriftencensus.de/4957 Description] — {{Deprecated archive|url=https://archive.today/20130106061515/http://diglit.ub.uni-heidelberg.de/diglit/cpg848/0243?sid=2ca57572f3a56b452183db0e210ba44e|title=Digital facsimile|sec=el}} ([[Heidelberg University Library]]).
+* c: Berlin, Staatsbibliothek, mgf 779 (Ried MS) [https://handschriftencensus.de/7032 Description] — [http://resolver.staatsbibliothek-berlin.de/SBB00009B3900000000 Digital facsimile] (Berlin State Library).
+
+{{Authority control}}
+
+{{DEFAULTSORT:Neidhart von Reuental}}
+[[Category:1190s births]]
+[[Category:1240s deaths]]
+[[Category:13th-century German composers]]
+[[Category:13th-century German poets]]
+[[Category:Minnesingers]]
+[[Category:Musicians from Bavaria]]
+[[Category:People from the Duchy of Bavaria]]

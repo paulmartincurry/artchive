@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 41
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/172/mode/2up
+
+p.173 text: Emblema XLI. De secretis Natura
+
+Adonis ab apro occiditur, cui Venus accurrens tinxit Rosas sanguine.
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 41]]

@@ -1,0 +1,29 @@
+=={{int:filedesc}}==
+{{Information
+| Description = {{fr|Ascète (sadhu) et brahmane devant un templion dédié à Krishna, Lahore (aujourd'hui au Pakistan), 12/01/1914. Photographie d'un autochrome, Exposition "Infiniment Indes", Musée Albert-Khan, Boulogne-Billancourt. Portraits, scènes de vie, architecture… : les "Archives de la planète" représentent un témoignage photographique et cinématographique unique du quotidien des habitants du monde au début du XXe siècle. Les missions financées par Albert Kahn dans plus de 50 pays ont permis de réunir une collection exceptionnelle d’autochromes et de films en noir et blanc.}}
+| Source      = [https://www.flickr.com/photos/dalbera/2792132351/ "Infiniment Indes" (Musée Albert-Khan)]
+
+| Date        = Original photograph: {{Date|1914|01|12}}<br />Reproduction: {{Date|2008|08|24}} 13:10
+| Author      = Original photograph: Stéphane Passet (1975-1942)<br />Reproduction: [https://www.flickr.com/people/72746018@N00 dalbera] from Paris, France
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|48.841686|2.226855|source:Flickr}}
+
+=={{int:license-header}}==
+===Original photograph:===
+{{PD-old-70-1923}}
+===Reproduction:===
+{{cc-by-2.0}}
+{{flickrreview|File Upload Bot (Magnus Manske)|2013-02-15}}
+
+[[Category:Hinduism in Pakistan]]
+[[Category:1914 in Lahore]]
+[[Category:Asceticism]]
+[[Category:Krishna]]
+[[Category:Autochromes by Stéphane Passet]]
+[[Category:1914 portrait photographs of men]]
+[[Category:Photographs by Jean-Pierre Dalbéra]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Taken with Sony DSC-H5]]
+[[Category:Pakistan photographs taken on 1914-01-12]]

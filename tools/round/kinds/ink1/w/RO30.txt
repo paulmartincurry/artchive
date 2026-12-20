@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Rorschach_blot_10.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description= the tenth blot of the [[w:Rorschach inkblot test]]
+|Source=https://web.archive.org/web/20070820233339/http://ar.geocities.com/test_de_rorschach/
+|Date= 1921
+|Author= Hermann Rorschach (died 1922)
+|Permission= Public domain since author died in 1922
+|other_versions={{DerivativeVersions|Normalized Rorschach blot 10.jpg}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Rorschach inkblots]]
+
+From https://en.wikipedia.org/wiki/Rorschach_test (fetched 19 Dec 2026):
+all|(28%, deep green)}} |- ! align=right | Dana (France): | none |} | Card X is structurally similar to card VIII, but its uncertainty and complexity are reminiscent of card IX: people who find it difficult to deal with many concurrent stimuli may not particularly like this otherwise pleasant card. Being the last card, it may provide an opportunity for the subject to "sign out" by indicating what they feel their situation is like, or what they desire to know. |} ==Controversy== Some skeptics consider the Rorschach inkblot test pseudoscience, as several studies suggested that conclusions reached by test administr
+
+From https://en.wikipedia.org/wiki/Rorschach_test (fetched 19 Dec 2026):
+n the United States, while in Europe other methods sometimes dominate, such as that described in the textbook by {{Interlanguage link|Ewald Bohm|de}}, which is closer to the original Rorschach system and rooted more deeply in the original psychoanalysis principles.{{Citation needed|date=July 2009}} Rorschach never intended the inkblots to be used as a general personality test, but developed them as a tool for the diagnosis of schizophrenia. It was not until 1939 that the test was used as a projective test of personality, a use of which Rorschach had always been skeptical. Interviewed in 2012 for a BBC Radio 4 documentary, Rita Signer, curator of the Rorschach Archives in Bern, Switzerland, suggested that the blots selected by Rorscha
+
+Evidence strings:
+Rorschach inkblot test
+1921
+Hermann Rorschach (died 1922)
+Being the last card
+Rorschach never intended the inkblots to be used as a general personality test, but developed them as a tool for the diagnosis of schizophrenia

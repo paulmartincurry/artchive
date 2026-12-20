@@ -1,0 +1,38 @@
+Record (https://commons.wikimedia.org/wiki/File:Cut-away_view_of_water-powered_mill_showing_horizontal_wheel_with_paddles,_cog_and_shafts,_and_housing_LCCN2006680147.jpg), fetched 19 Dec 2026:
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Cut-away view of water-powered mill showing horizontal wheel with paddles, cog and shafts, and housing
+''Abstract/medium:'' 1 print : engraving.}}
+|date=1588
+|author=Ramelli, Agostino, 1531-approximately 1600.
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2006680147
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3c10000/3c10000/3c10300/3c10305v.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2006680147/
+|permission=No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see "Copyright and Other Restrictions ...," https://www.loc.gov/rr/print/195_copr.html{{LOC-image|id=cph.3c10305}}
+|other_versions=<gallery>
+Cut-away view of water-powered mill showing horizontal wheel with paddles, cog and shafts, and housing LCCN2006680147.tif|<div style="text-align:center">tif<br>3,282 × 4,096</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Collection|value=Miscellaneous Items in High Demand, PPOC, Library of Congress}}
+{{Information field|name=Notes|value=
+*Title devised by Library staff.
+*Illus. in: Le diverse et artificiose machine del capitano Agostino Ramelli. Parigi : 1588.
+*Published in: The tradition of technology : Landmarks of Western technology ... / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1995, p. 39.}}
+{{Information field|name=Part of|value=rare book and special collections division · prints and photographs division}}
+{{Information field|name=Subject|value=mills · milling machines · book illustrations · engravings}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Agostino Ramelli]]
+
+From https://en.wikipedia.org/wiki/Agostino_Ramelli (fetched 19 Dec 2026):
+ith his commander, Henri d'Anjou, who later became King Henri III of France. In 1588, Ramelli published Le diverse et artificiose machine del Capitano Agostino Ramelli, or The various and ingenious machines of Captain Agostino Ramelli. Belonging to the popular Renaissance genre theatre of machines, the book contains 195 designs, over 100 of which are water-raising machines, such as water pumps or wells. Other designs include bridges, mills, and a possible forerunner to the Wankel engine. Some of his pump mechanisms feature early rotary and multi-piston concepts that conceptually resemble modern axial piston pumps (for example, those used today in car air conditioning
+
+Evidence strings:
+Cut-away view of water-powered mill showing horizontal wheel with paddles
+the book contains 195 designs, over 100 of which are water-raising machines

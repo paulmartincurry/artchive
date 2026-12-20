@@ -1,0 +1,39 @@
+Record (https://commons.wikimedia.org/wiki/File:Pictorial_map_of_Italy_1868.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{information
+|description={{en|1=Zoom into http://maps.bpl.org/id/16825 at http://maps.bpl.org.<br>
+Author: Harvey, William<br>
+Publisher: Hodder and Stoughton<br>
+Date: 1868<br>
+Location: Italy<br>
+Dimensions: 24 x 20 cm.<br>
+Scale: [ca. 1:5,800,000]<br>
+Call Number: G1046.A6 H378 1868
+}}
+|date=2012-12-03 17:09:50
+|author=[https://www.flickr.com/people/24528911@N05 Norman B. Leventhal Map Center at the BPL]
+|source=https://www.flickr.com/photos/normanbleventhalmapcenter/8250972344/
+|permission={{User:Fæ/Flickr API}}
+|other_versions=
+|other_fields={{Information field|name=Flickr sets|value={{flatlist|
+*Pictorial Maps
+}}}}
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+{{CC-BY-2.0}}
+{{User:FlickreviewR/reviewed-pass|Norman B. Leventhal Map Center at the BPL|https://flickr.com/photos/24528911@N05/8250972344|2017-07-26 20:44:09|cc-by-2.0|}}
+
+[[Category:Photos from Norman B. Leventhal Map Center at the BPL's photostream]]
+[[Category:Photos uploaded from Flickr by Fæ using a script]]
+[[Category:1868 maps of Italy]]
+[[Category:Pictorial maps of Italy]]
+[[Category:19th-century satirical maps]]
+[[Category:19th-century caricatures of Italy]]
+
+Evidence strings:
+Harvey, William
+Hodder and Stoughton
+1868
+Location: Italy

@@ -1,0 +1,136 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03990
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21435
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11435
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01435
+title: Pelena s izobrazhen em Prep. Evfrosin i. [Prepodobensk   monastyr , Suzdal ]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681164/
+other_control_numbers: 20771379
+other_control_numbers: prk2000002433
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Oka River and Suzdal, Russian Empire, LOT 10343, no. 801.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:37:57Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681164/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1912.
+title_translation: Shroud with image of the Venerable Evfrosiniia. [Venerable Monastery, Suzdal]
+id: 2018681164
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6737 [P&P] LOT 10343,
+sort_date: 1912
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Efrasinni%20a%20%2C--Polatskai%20a%20%2C%20Saint%2C--approximately%201105-1167--Commemoration.
+subjects.title: Efrasinni a ,--Polatskai a , Saint,--approximately 1105-1167--Commemoration.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Shrouds.
+subjects.title: Shrouds.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Suzdal%20.
+subjects.title: Russia (Federation)--Suzdal .
+source_modified: 2020-09-21T21:34:06Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03990 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21435 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11435 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01435 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990_150px.jpg
+date: 1912.
+created: 2020-10-06T06:37:50Z
+control_number: 2018681164
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Suzdal
+place.title: Russia (Federation)--Suzdal
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1912.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03990
+resource.medium_s: 103466
+resource.small_s: 12372
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990v.jpg
+resource.item: 03990
+resource.larger_s: 31882666
+resource.large_s: 221968
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03990u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03990_150px.jpg
+resource.id: ppmsc.03990
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03990/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21435r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21435
+resource.medium_s: 151640
+resource.small_s: 78566
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21435v.jpg
+resource.item: 21435
+resource.larger_s: 41135574
+resource.large_s: 744270
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21400/21435u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21400/21435_150px.jpg
+resource.id: prokc.21435
+resource.link: https://www.loc.gov/pictures/resource/prokc.21435/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11435r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11435
+resource.medium_s: 73411
+resource.small_s: 6784
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11435v.jpg
+resource.item: 11435
+resource.larger_s: 11979784
+resource.large_s: 380491
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11400/11435u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11400/11435_150px.jpg
+resource.id: prok.11435
+resource.link: https://www.loc.gov/pictures/resource/prok.11435/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01435r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01435a.tif
+resource.largest_s: 71569658
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01435
+resource.medium_s: 38644
+resource.small_s: 3431
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01435v.jpg
+resource.item: 01435
+resource.larger_s: 35818944
+resource.large_s: 191986
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01400/01435u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01400/01435_150px.jpg
+resource.id: prok.01435
+resource.link: https://www.loc.gov/pictures/resource/prok.01435/

@@ -1,0 +1,42 @@
+objectID: 785991
+isHighlight: False
+accessionNumber: 38.145.405
+accessionYear: 1938
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP889529.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP889529.jpg
+constituents.constituentID: 161861
+constituents.role: Artist
+constituents.name: Auguste Edouart
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+department: Drawings and Prints
+objectName: Cut paper; drawing
+title: Roslyn Chapel
+artistRole: Artist
+artistDisplayName: Auguste Edouart
+artistDisplayBio: French, 1789–1861
+artistAlphaSort: Edouart, Auguste
+artistNationality: French
+artistBeginDate: 1789
+artistEndDate: 1861
+artistWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+objectDate: 1832
+objectBeginDate: 1832
+objectEndDate: 1832
+medium: Cut paper silhouette, graphite, and brush and brown wash
+dimensions: Image: 9 in. × 12 1/2 in. (22.9 × 31.7 cm)
+Sheet: 10 1/2 × 13 1/2 in. (26.7 × 34.3 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 26.7
+measurements.elementMeasurements.Width: 34.3
+measurements.elementName: Image
+measurements.elementMeasurements.Height: 22.9
+measurements.elementMeasurements.Width: 31.7
+creditLine: Bequest of Mary Martin, 1938
+classification: Cut Paper
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/785991
+isTimelineWork: False

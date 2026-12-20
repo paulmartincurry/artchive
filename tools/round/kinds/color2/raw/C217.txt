@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=True-colour photograph - Peshawar, Punjab, India. A street in 1914.}}
+|date={{other date|~|1914}}
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/peshawar-punjab-indes-une-rue/617a7a3ecf8b8968b3357b8a?page=accueil&q=punjab&pos=18&pgn=1
+|author=Stéphane Passet
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-scan}}
+
+[[Category:Punjab region]]
+[[Category:History of Lahore]]
+[[Category:Peshawar District]]
+[[Category:Peshawar]]
+[[Category:Culture of the Punjab region]]
+[[Category:Autochromes in the musée départemental Albert-Kahn]]

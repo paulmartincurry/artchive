@@ -1,0 +1,58 @@
+Record (https://commons.wikimedia.org/wiki/File:Septentrionalium_terrarum_descriptio_11-c.170-1595-r.png), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Map
+ |title             = Septentrionalium terrarum descriptio
+ |description       = 
+ |legend            = 
+ |author            = {{Creator:Gerardus Mercator}}
+ |date              = 1595
+ |source            = {{Institution:Bibliothèque de l'Université Laval}}
+ [https://kalos.bibl.ulaval.ca/digital/collection/p22018coll1/id/13/rec/3 11-c.170-1595-r]
+ |permission        = {{PD-old-70-1923}}
+ |map date          = 
+ |location          = {{fr|Arctique}}
+ |wikidata location = Q25322
+ |projection        = {{fr|Projection polaire équidistante}}
+ |scale             = 1:20 000 000
+ |zoom              = 
+ |heading           = 
+ |latitude          = 
+ |longitude         = 
+ |warp status       = 
+ |warp url          = 
+ |set               = 
+ |sheet             = 
+ |book author       = 
+ |book title        = 
+ |volume            = 
+ |page              = 
+ |type              = 
+ |language          = 
+ |publication place = {{fr|Duisburg (Belgique)}}
+ |publisher         = 
+ |printer           = 
+ |print date        = 
+ |institution       = {{Institution:Université Laval}}
+ |accession number  = 11-c.170-1595-r
+ |dimensions        = {{Size|unit=cm|width=48|height=41}} 
+ |scan resolution   = 
+ |medium            = 
+ |inscriptions      = 
+ |notes             = {{fr|1 carte : couleur; 33.5 cm de diamètre sur feuille de 41 cm x 48 cm. Exemplaire original de la première carte imprimée consacrée aux régions polaires dans l’histoire de la cartographie. Carte provenant de l'Atlas sive cosmographicae meditationes de fabrica mundia et fabrica figura de Gérard Mercator. Carte entourée d'une bordure décorative avec 3 cartons circulaires illustrant les îles suivantes: Frislant insula. 6 cm de diam., Farre Insule. 6 cm de diam. et Insula Scetland. 6 cm de diam.}}
+(W 180°--E 180°/N 90°--N 60°)
+ |other versions    = 
+}}
+=={{int:license-header}}==
+
+
+[[Category:Maps of the Arctic by Gerardus Mercator|1595 maps]]
+[[Category:Old maps from Université Laval library]]
+
+From https://en.wikipedia.org/wiki/Gerardus_Mercator (fetched 19 Dec 2026):
+ 1595 atlas in the collection of the [[Royal Library of Belgium]]The Mercator 1595 Atlas was published posthumously by his son, Rumold Mercator. It was the first time that the name Atlas was used as a title of a collection of maps. The atlas includes further 28 maps: 16 of Britain, 4 of Denmark and one each of the polar regions, Iceland, Norway with Sweden, Prussia, Livonia, Russia, Lithuania, Transylvania and Crimea. The full atlas included all the maps of the previous two collections, making in all 102 new maps by Mercator. His heirs added 5 introductory maps before publication: world map and Europe by Rumold, Africa an
+
+Evidence strings:
+Septentrionalium terrarum descriptio
+1595
+première carte imprimée consacrée aux régions polaires
+one each of the polar regions

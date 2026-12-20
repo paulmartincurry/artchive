@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_79.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Klecksography (fetched 19 Dec 2026):
+invented this technique when he started accidentally dropping blots of ink onto paper due to failing eyesight. Instead of throwing them away, he found that intriguing shapes appeared if he unfolded the papers. He elaborated these shapes into intricate cartoons and used them to illustrate his poems. Kerner began a collection of klecksographs and poetry in 1857 titled Klecksographien (and reproduced in several later editions). In 1896, a similar game was described in the United States by Ruth McEnery Stuart and Albert Bigelow Paine in a book titled Gobolinks, or Shadow-Pictures for Young and Old. The book explained how to make inkblot monsters ("gobolinks
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+Kerner began a collection of klecksographs and poetry in 1857

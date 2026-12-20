@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sheet music from ''Sports & divertisements'', 1914, a collaborative art and music project by Charles Martin (1884-1934) and Erik Satie (1866-1925). [http://id.lib.harvard.edu/aleph/006050264/catalog Houghton Typ 915.14.7700, Houghton Library, Harvard University]}}
+|date=1914
+|source=[http://id.lib.harvard.edu/aleph/006050264/catalog Houghton Typ 915.14.7700, Houghton Library], Harvard University<br />
+{{institution:Houghton Library}}
+|author=Erik Satie (composer)
+|permission=This is a media file that Houghton Library believes to be in the public domain of the United States. This applies to a work published before January 1, 1923, or the unpublished work of an author who died more than 70 years ago. Houghton Library and Harvard University claim no rights in this photographic reproduction of the work, and the image is free to download and reproduce for any use, commercial or non-commercial, without any further permission required. We request that where these media files are used, the Houghton Library is credited as the source of the materials. '''Please include this citation''': "Typ 915.14.7700, Houghton Library, Harvard University" as its source. In the event that any of the media files infringes your rights or the rights of any third parties, or file is not properly identified or acknowledged, we would like to hear from you so we may make any necessary alterations. In this event, please contact: Houghton_Library@harvard.edu.
+|other_versions={{Image extracted|1=Satie sports tango score.jpg}}
+}}
+
+=={{int:license-header}}==
+{{PD-old}}
+
+[[Category:Sports et Divertissements]]
+[[Category:Musical autographs by Erik Satie]]
+[[Category:Media in the Houghton Library, Harvard University]]

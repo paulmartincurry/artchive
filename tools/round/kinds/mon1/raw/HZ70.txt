@@ -1,0 +1,11 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = WauWau ([[:ja:苧うに|わうわう]], the hairy hag) from the [[:en:Hyakkai Zukan|Hyakkai Zukan]] ([[:ja:百怪図巻|百怪図巻]])
+| Source = scanned from {{ISBN|4-3360-4187-3}}.
+| Date = 1737
+| Author = Sawaki Suushi (佐脇嵩之, Japanese, *1707, †1772)
+}}
+== {{int:license-header}} ==
+{{PD-Japan}}
+[[Category:Hyakkai-Zukan]]
+[[Category:Yama-uba]]

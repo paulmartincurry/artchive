@@ -1,0 +1,37 @@
+objectID: 359079
+isHighlight: False
+accessionNumber: 1978.643.26(13)
+accessionYear: 1978
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP875724.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP875724.jpg
+constituents.constituentID: 70651
+constituents.role: Publisher
+constituents.name: Juan Llorens
+department: Drawings and Prints
+objectName: Print
+title: Sheet of playing cards for children
+artistRole: Publisher
+artistDisplayName: Juan Llorens
+artistDisplayBio: Spanish, active Barcelona, ca. 1855–70
+artistAlphaSort: Llorens, Juan
+artistNationality: Spanish
+artistBeginDate: 1800
+artistEndDate: 1900
+objectDate: ca. 1860–70
+objectBeginDate: 1855
+objectEndDate: 1865
+medium: Wood engraving and letterpress
+dimensions: sheet: 17 1/8 x 12 5/8 in. (43.5 x 32.1 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 43.5
+measurements.elementMeasurements.Width: 32.1
+creditLine: Max G. Wildnauer Fund, 1978
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/359079
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+isTimelineWork: False

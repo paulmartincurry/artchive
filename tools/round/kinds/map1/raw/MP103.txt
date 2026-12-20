@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=1882 satirical map - L'Europe animale - physiologie comique}}
+|date=1882
+|source=https://theme.npm.edu.tw/exh108/Animal/common/images/selection/2-0/img4.jpg
+|author= A. Belloquet; published
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:19th-century satirical maps]]
+[[Category:1882 maps of Europe]]
+[[Category:Animals on maps]]
+[[Category:French-language maps of Europe]]
+[[Category:Achille Belloguet]]

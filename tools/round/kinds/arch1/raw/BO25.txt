@@ -1,0 +1,48 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Boullée, Etienne-Louis (1728-1799). Dessinateur
+ |title              = Cénotaphe dans le genre égyptien : [élévation perspective] : [projet n° 17] : [planche n° 26] : [dessin] / Boullée [sig.]
+ |description        = {{fr|1=Sujet : Monuments commémoratifs
+Pyramides
+Monuments commémoratifs militaires
+Architecture fantastique
+[Cénotaphe dans le genre égyptien]
+Référence bibliographique : Pérouse de Montclos, 4-II
+Référence bibliographique : Rosenau, HA-55-26
+Appartient à l’ensemble documentaire : Des18Boull}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1793}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=111|height=45}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d’oeuvre : http://catalogue.bnf.fr/ark:/12148/cb170895261
+Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb40349104n
+Appartient à : [Recueil. Oeuvre d'Étienne-Louis Boullée. Oeuvre de Réserve. Pièce(s) de grand format]
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb451666987}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE BOITE FT 7-AG-74}}
+{{ARK-BNF|ark:/12148/btv1b531720652}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1780-1800)]]
+[[Category:Étienne-Louis Boullée]]

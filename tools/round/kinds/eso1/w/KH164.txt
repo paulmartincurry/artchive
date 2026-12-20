@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_The_cosmic_rose.png), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The cosmic rose
+
+Engraving pictured in the book Amphitheatrum sapientiae aeternae written by Heinrich Khunrath.
+The triangle near the top contains a tetractys of the Tetragrammaton (Hebrew name of God). The five large Hebrew letters near the red jagged outline form the "Pentagrammaton".}}
+|date=2013-02-14 17:57:54
+|source=commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_The_cosmic_rose.jpg
+|author=Hans Vredman de Vries?
+|permission=
+|other_versions=
+|other_fields=
+}}
+{{Retouched picture|1=background made transparent|editor=|orig= Amphitheatrum_sapientiae_aeternae_-_The_cosmic_rose.jpg|origoff=}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Amphitheatrum sapientiae aeternae]]
+[[Category:Pentagrammaton]]
+[[Category:Template:artwork possible]]
+[[Category:Book illustrations]]
+[[Category:Round pictures]]
+
+From https://en.wikipedia.org/wiki/Heinrich_Khunrath (fetched 19 Dec 2026):
+tural philosopher. His most famous work on alchemy is the Amphitheatrum Sapientiae Aeternae (Amphitheater of Eternal Wisdom), a work on the mystical aspects of that art, which contains the oft-seen engraving entitled "The First Stage of the Great Work", better-known as the "Alchemist's Laboratory". The book was first published at Hamburg in 1595, with four circular elaborate, hand-colored, engraved plates heightened with gold and silver which Khunrath designed and were engraved by Paullus van der Doort. The book was then made more widely available in an expanded edition with the addition of other plates published posthumously in Hanau in 1609. Amphitheatrum Sapientiae Aeternae is an alchemical classic, combining both Christianity and magic. In it, Khunrath showed himself to be an adept of spiritua
+
+Evidence strings:
+The cosmic rose
+tetractys of the Tetragrammaton
+The book was first published at Hamburg in 1595, with four circular elaborate, hand-colored, engraved plates heightened with gold and silver which Khunrath designed and were engraved by Paullus van der Doort.

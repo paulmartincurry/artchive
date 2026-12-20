@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=Photo couleur de l'Exposition coloniale, illumination nocturne du temple d’Angkor Vat et du pavillon de l’A.O.F. réalisée par les Établissements Jacopozzi, 22 juillet 1931, Paris, Léon Gimpel (1873–1948), verre autochrome, 9 x 12 cm.}}
+|date=2014-02-11 11:57:50
+|source=Collection Société française de photographie, https://sfp.asso.fr/
+|author=Léon Gimpel (1873–1948)
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{cc-by-sa-4.0}}
+
+[[Category:Fernand Jacopozzi]]
+[[Category:Autochromes by Léon Gimpel]]
+[[Category:Illuminated buildings in France]]
+[[Category:Model of Angkor Wat at the exposition coloniale of 1931]]
+[[Category:Paris photographs taken on 1931-07-22]]

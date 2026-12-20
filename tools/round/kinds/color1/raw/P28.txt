@@ -1,0 +1,163 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03952
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20542
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10542
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00542
+resource_links: https://hdl.loc.gov/loc.pnp/cph.3c28462
+title: Tri pokoli e n i a . A.P. Kalganov s synom i vnuchko . Dvoe posli e dnikh rabotai u t v masterskikh Zlatoustovskago zavoda
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679520/
+other_control_numbers: 20769669
+other_control_numbers: prk2000000782
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Study of Three Generations, Zlatoust. A. P. Kalganov poses with his son and granddaughter for a portrait in the industrial town of Zlatoust in the Ural Mountain region of Russia. The son and granddaughter are employed at the Zlatoust Arms Plant a major supplier of armaments to the Russian military since the early 1800s. Kalganov displays traditional Russian dress and beard styles, while the two younger generations have more Westernized, modern dress and hair styles.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Ural Mountains, survey of industrial area, Russian Empire, LOT 10335-A, no. 258.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: Also available in a copy photograph (LC-USZ62-128462) showing the negative as a negative.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T08:18:40Z
+summary: Two men and a woman posed outdoors at the Zlatoust arms plant.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679520/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: Three generations. A.P. Kalganov with son and granddaughter. The last two work in the shops of the Zlatoust plant
+id: 2018679520
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 4240 [P&P] LOT 10335-A,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Government%20employees.
+subjects.title: Government employees.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Families.
+subjects.title: Families.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Factories.
+subjects.title: Factories.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Ural%20Mountains%20Region.
+subjects.title: Russia (Federation)--Ural Mountains Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Zlatoust.
+subjects.title: Russia (Federation)--Zlatoust.
+source_modified: 2020-09-21T21:43:32Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03952 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20542 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10542 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00542 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952_150px.jpg
+date: [1910]
+created: 2020-10-06T08:18:32Z
+control_number: 2018679520
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Ural%20Mountains%20Region
+place.title: Russia (Federation)--Ural Mountains Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Zlatoust
+place.title: Russia (Federation)--Zlatoust
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03952
+resource.medium_s: 101982
+resource.small_s: 13119
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952v.jpg
+resource.item: 03952
+resource.larger_s: 28163086
+resource.large_s: 214423
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03952u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03952_150px.jpg
+resource.id: ppmsc.03952
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03952/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20500/20542r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20542
+resource.medium_s: 148469
+resource.small_s: 77648
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20500/20542v.jpg
+resource.item: 20542
+resource.larger_s: 41201398
+resource.large_s: 674566
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20500/20542u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20500/20542_150px.jpg
+resource.id: prokc.20542
+resource.link: https://www.loc.gov/pictures/resource/prokc.20542/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10500/10542r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10542
+resource.medium_s: 74998
+resource.small_s: 6945
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10500/10542v.jpg
+resource.item: 10542
+resource.larger_s: 12397690
+resource.large_s: 371585
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10500/10542u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10500/10542_150px.jpg
+resource.id: prok.10542
+resource.link: https://www.loc.gov/pictures/resource/prok.10542/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00500/00542r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00500/00542a.tif
+resource.largest_s: 71534170
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00542
+resource.medium_s: 39911
+resource.small_s: 3480
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00500/00542v.jpg
+resource.item: 00542
+resource.larger_s: 35801076
+resource.large_s: 187761
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00500/00542u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00500/00542_150px.jpg
+resource.id: prok.00542
+resource.link: https://www.loc.gov/pictures/resource/prok.00542/
+resource.note: b&w film neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28400/3c28462r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/cph.3c28462
+resource.medium_s: 28624
+resource.small_s: 4343
+resource.large: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28400/3c28462v.jpg
+resource.item: 3c28462
+resource.larger_s: 13690852
+resource.large_s: 80238
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/cph/3c20000/3c28000/3c28400/3c28462u.tif
+resource.aggregate: cph
+resource.small: https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c28000/3c28400/3c28462_150px.jpg
+resource.id: cph.3c28462
+resource.link: https://www.loc.gov/pictures/resource/cph.3c28462/

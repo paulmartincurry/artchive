@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = [[:en:Inugami|Inugami]] ([[:ja:犬神|犬神]], a dog-spirit) from the [[:en:Hyakkai Zukan|Hyakkai Zukan]] ([[:ja:百怪図巻|百怪図巻]])
+| Source = scanned from {{ISBN|4-3360-4187-3}}.
+| Date = 1737
+| Author = Sawaki Suushi (佐脇嵩之, Japanese, *1707, †1772)
+|other versions=<Gallery>
+File:22.Nukekubi.jpg|Other version
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-Japan}}
+
+[[Category:Hyakkai-Zukan]]
+[[Category:Mythological dogs]]
+[[Category:inugami]]

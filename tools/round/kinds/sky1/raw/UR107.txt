@@ -1,0 +1,26 @@
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Virgo (constellation)|Virgo]]",  plate 21 in ''[[:en:Urania's Mirror|Urania's Mirror]]'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10067}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Virgo.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Virgo.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Virgo - original.tif]] - Original (TIFF)
+}}
+
+== {{Assessment}} ==
+{{Assessments|enwiki=1|enwiki-nom=A great big moon is always flaring|featured=1|com-nom=Urania's Mirror (partial)}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Virgo (constellation) in art]]
+[[Category:Urania's Mirror]]
+[[Category:Barley]]
+[[Category:Featured pictures in the public domain]]

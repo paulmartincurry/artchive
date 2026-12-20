@@ -1,0 +1,54 @@
+Record (https://www.metmuseum.org/art/collection/search/720453), fetched 19 Dec 2026:
+objectID: 720453
+isHighlight: False
+accessionNumber: 59.654.14(2)
+accessionYear: 1959
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP861990.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP861990.jpg
+constituents.constituentID: 73905
+constituents.role: Artist
+constituents.name: Anonymous, French, 18th century
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500397994
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q4233718
+department: Drawings and Prints
+objectName: Print
+title: L'Asie from playing cards "Jeu d'Or"
+portfolio: Jeu d'Or
+artistRole: Artist
+artistDisplayName: Anonymous, French, 18th century
+artistAlphaSort: Anonymous, French, 18th century
+artistNationality: French
+artistBeginDate: 1700
+artistEndDate: 1800
+artistWikidata_URL: https://www.wikidata.org/wiki/Q4233718
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500397994
+objectDate: 1700–99
+objectBeginDate: 1700
+objectEndDate: 1799
+medium: Etching and hand coloring (watercolor)
+dimensions: 3 3/16 × 2 1/16 in. (8.1 × 5.3 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 8.1
+measurements.elementMeasurements.Width: 5.3
+creditLine: Gift of the Estate of James Hazen Hyde, 1959
+classification: Prints
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/720453
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Profiles
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300123319
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q4382010
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Camels
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300250139
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q7375
+isTimelineWork: False
+
+Evidence strings:
+Etching and hand coloring (watercolor)

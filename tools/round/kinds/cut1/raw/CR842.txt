@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{de|1=[[:de:Philipp Otto Runge|Philipp Otto Runge]]: Lilie und Levkoje, weißer [[:de:Scherenschnitt|Faltscherenschnitt]] auf schwarzem Papier, 41,7 x 32,3 cm, Entstehungsjahr 1804-1806, München, [[:de:Sammlung Lothar Schirmer|Sammlung Schirmer]].}}
+|Source=Marion =Ackermann, Claudia Denk, Helmut Friedel (Hrsg.): ''SchattenRisse. Silhouetten und Cutouts'', Ostfildern-Ruit 2001, S. 104
+|Author={{Creator:Philipp Otto Runge}}
+|Date={{other date|between|1804|1806}}
+|Permission=
+|other_versions=<gallery>Philipp_Otto_Runge_Scherenschnitte.jpg</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-art|PD-old-auto-expired|deathyear=1810}}
+
+[[Category:Philipp Otto Runge]]
+[[Category:Paper silhouettes]]

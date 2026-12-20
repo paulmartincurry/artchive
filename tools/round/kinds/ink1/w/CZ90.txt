@@ -1,0 +1,96 @@
+Record (https://commons.wikimedia.org/wiki/File:Alexander_Cozens_-_Tree_and_Distant_Hills_-_Google_Art_Project.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Google Art Project
+|commons_artist=
+|commons_title=
+|commons_description=
+|commons_date=
+|commons_medium=
+|commons_dimensions=
+|commons_institution=
+|commons_location=
+|commons_references=
+|commons_object_history=
+|commons_exhibition_history=
+|commons_credit_line=
+|commons_inscriptions=
+|commons_notes=
+|commons_accession_number=
+|commons_source=
+|commons_permission=
+|commons_other_versions=
+|commons_zoom=
+
+|artist_birth_place = Russia
+|artist_birth_year = 1717
+|artist_death_place = London
+|artist_death_year = 1786
+|artist_first_name = Alexander
+|artist_gender = male
+|artist_id = 2325736
+|artist_last_name = Cozens
+|artist_nationality = British
+|artist_pretty_display_date = (1717 - 1786)
+|absolute_url = /collection/yale-center-for-british-art/artwork/tree-and-distant-hills-alexander-cozens/2430961/
+|artist_display_name = Alexander Cozens
+|artist_role = Artist
+|canonical_artist_detail_url = /artist/alexander-cozens/4127613/
+|canonical_artist_id = 4127613
+|collection_detail_url = /collection/yale-center-for-british-art/
+|collection_display_name = Yale Center for British Art
+|collection_id = 2305845
+|collection_website = http://britishart.yale.edu/
+|created = 2/24/2012 12:33:17 AM
+|detail_url = /collection/yale-center-for-british-art/artwork/tree-and-distant-hills-alexander-cozens/2430961/
+|earliest_date = 1750
+|earliest_date_display = between 1750 and 1755
+|facet_cultural = bushes, mountains, hills, trees, buildings, landscape
+|facet_medium = "Brushed black ink and brown wash on thin, slightly textured, cream laid paper, mounted on moderately thick, slightly textured, laid paper"
+|height = 178
+|id = 2430961
+|in_streetview = False
+|latest_date = 1755
+|modified = 3/25/2012 7:37:58 PM
+|museum_internal_id = YCBA/lido-TMS-8760
+|object_link = http://collections.britishart.yale.edu/vufind/Record/1671379
+|object_rights = Yale Center for British Art, Paul Mellon Collection
+|object_work_type = landscape
+|pivot_earliest_decade = 1750
+|pivot_latest_decade = 1760
+|place_name = London
+|place_type = Creation
+|pretty_dimensions = w219 x h178 cm
+|pretty_display_date = between 1750 and 1755
+|primary_asset_is_gigapixel = False
+|primary_image_aspect_ratio = 1.23671497584541
+|record_type = Item
+|slug = tree-and-distant-hills-alexander-cozens
+|title = Tree and Distant Hills
+|title_firstletter = t
+|width = 219
+|Inscription = {{en|Inscribed on back in graphite upper left: "45" in graphite lower right: "D. 1494"}}
+|Inscription:_Signed_and_Dated = {{en|Signed on mount in pen and gray ink lower left: "Alex.r Cozens."}}
+|Location = {{en|Not on View}}
+|Materials_Technique = {{en|"Brushed black ink and brown wash on thin, slightly textured, cream laid paper, mounted on moderately thick, slightly textured, laid paper"}}
+|Subject = {{en|bushes, mountains, hills, trees, buildings, landscape}}
+|special:url_id = 3wGRhzLg5AkQMg
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-1923|deathyear=1786}}
+
+[[Category:Alexander Cozens]]
+[[Category:Landscape drawings in the Yale Center for British Art]]
+[[Category:Google Art Project works by Alexander Cozens]]
+
+From https://en.wikipedia.org/wiki/Alexander_Cozens (fetched 19 Dec 2026):
+seph Vernet. Between 1750 and 1754, Cozens was drawing-master at Christ's Hospital, and in the same decade also began to take private pupils. In 1751, he was nominated to serve as Rouge Croix Pursuivant at the College of Arms but never received his Letters Patent enabling him to take up the office. From 1763 to 1768 he was drawing-master at Eton College. He gave lessons to the Prince of Wales, Sir George Beaumont, and William Beckford, arguably the three most important British art patrons and collectors of their generation. Beckford continued to correspond with him for some years. He also practised at Bath, Somerset. In 1760, he was among the cont
+
+From https://en.wikipedia.org/wiki/Alexander_Cozens (fetched 19 Dec 2026):
+|Matlock ]] Alexander Cozens (1717 – 23 April 1786) was a British landscape painter in watercolours, born in Saint Petersburg, Russia. He taught drawing and wrote treatises on the subject, evolving a method in which imaginative drawings of landscapes could be worked up from abstract blots on paper. His son was John Robert Cozens, regarded as one of the greatest of English watercolourists. Although in his lifetime Alexander Cozens was famous, and slightly notorious as "the Blotmaster to the town", he was not very highly regarded in the 19th century, until interest in him and his writings revived in the 1920s. Partly for rea
+
+Evidence strings:
+Tree and Distant Hills
+between 1750 and 1755
+From 1763 to 1768 he was drawing-master at Eton College
+His son was John Robert Cozens

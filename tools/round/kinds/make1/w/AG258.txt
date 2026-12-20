@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-145.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ use of a touchstone to assay gold and silver is discussed. Finally detailed arithmetical examples show the calculations needed to give the yield from the assay. ===Book VIII: Roasting, crushing and washing ore=== In this book Agricola provides a detailed account of beneficiation of different ores. He describes the processes involved in ore sorting, roasting and crushing. The use of water for washing ores is discussed in great detail, e.g. the use of launders and washing tables. Several different types of machinery for crushing ore and washing it are illustrated and different techniques for different metals and different regions are described. thumb|left|Smelting or
+
+From https://en.wikipedia.org/wiki/Georgius_Agricola (fetched 19 Dec 2026):
+volumes on Galen until 1526. ==Professional life== ===Town physician and pharmacist=== thumb|right|A water mill used for raising ore thumb|Fire-setting underground Agricola returned to Zwickau in 1527 and to Chemnitz in autumn of the same year, where he married Anna Meyner, a widow from Schneeberg. Upon his search for employment as town physician and pharmacist in the Ore Mountains, preferably a place where he could satisfy his ardent longings for the studies on mining, he settled in the suitable little town Joachimsthal in the Bohemian Erzgebirge, where in 1516 significant silver ore deposits were found. The 15,000 inhabitants made Joachimsthal a busy, booming centre of mini
+
+Evidence strings:
+De re metallica
+1556
+He describes the processes involved in ore sorting, roasting and crushing.
+Upon his search for employment as town physician and pharmacist in the Ore Mountains

@@ -1,0 +1,47 @@
+Record (https://commons.wikimedia.org/wiki/File:Album_de_statistique_graphique_-_Jacques_Bertillon_-_btv1b52505495j_(02_of_12).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Bertillon, Jacques (1851-1922). Auteur du texte
+ |title              = Album de statistique graphique / Jacques Bertillon
+ |description        = {{fr|1=Sujet : Paris -- Statistique
+Couverture : France – Île-de-France – Paris
+Langue : français
+Éditeur : [s.n.]}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|millennium|2}}
+ |medium             = 
+ |dimensions         = 
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40734119z}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Cartes et plans, GE DD-819}}
+{{ARK-BNF|ark:/12148/btv1b52505495j}} (2/12)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+
+[[Category:Maps from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Album de statistique graphique - Jacques Bertillon - btv1b52505495j]]
+
+From https://en.wikipedia.org/wiki/Jacques_Bertillon (fetched 19 Dec 2026):
+tion between suicide rates and divorces, claiming that both phenomena were associated with social disequilibrium, ideas influencing Émile Durkheim in his work Suicide. Bertillon married the physician Caroline Schultze; they had two daughters. He died in Paris on 4 July 1922. Anticipating his death, he prepared a letter to several newspaper editors which stated "When you receive this I will no longer exist," and respectfully requested an obituary for himself. ==References== {{reflist}} ==External links== * {{Internet Archive author |sname=Jacques Bertillon}} * {{cite news | first = Jacques | last = Bertillon | title = New analysis of French c
+
+Evidence strings:
+Album de statistique graphique / Jacques Bertillon
+he prepared a letter to several newspaper editors

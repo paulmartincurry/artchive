@@ -1,0 +1,11 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=''{{w|Little Nemo}}'' comic strip by [[Winsor McCay]].
+
+|Source=archive.org
+|Date=1910-09-25
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1910]]

@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Boutonnier, Passementier. (titel op object). Encyclopédie de Diderot et d'Alembert 1751-1772<br>'''Objecttype:''' prent boekillustratie <br>'''Objectnummer:''' RP-P-2009-2091-6<br>'''Omschrijving:''' Over het maken van knopen en passementen: verschillende soorten knopen en passementen. Uit Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers door Denis Diderot en Jean Le Rond d'Alembert, Parijs, 1751-1772.<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' prentmaker: A.J. Defehrt (vermeld op object), naar tekening van: Goussier (vermeld op object)<br>'''Datering:''' 1751 - 1772<br>'''Fysieke kenmerken:''' gravure en tekst in boekdruk<br>'''Materiaal:''' papier <br>'''Techniek:''' graveren (drukprocedé) / boekdruk<br>'''Afmetingen:''' plaatrand: h 357 mm × b 228 mm<br><br><big>'''Onderwerp'''</big><br>'''Wat: '''fashion plates<br>'''Wanneer:''' 1775 - 1799<br><br><big>'''Verwerving en rechten'''</big><br>'''Credit line:''' Aankoop uit het F.G. Waller-Fonds<br>'''Verwerving:''' aankoop 2009<br>'''Copyright:''' Publiek domein}}
+|Date= {{between|1751|1772}}
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.499955
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Prints about fashion in the Rijksmuseum Amsterdam]]

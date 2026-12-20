@@ -1,0 +1,143 @@
+source_created: 2000-09-21T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03973
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21114
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11114
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01114
+title: Vid na monastyr  ot Svi e tlit s y. [Monastyri a  Pr. Nila Stolbenskago, ozero Seliger]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681339/
+other_control_numbers: 20771564
+other_control_numbers: prk2000002624
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: View of the Nilova Monastery.  The Monastery of St. Nil' on Stolobnyi Island in Lake Seliger in Tver' Province, northwest of Moscow, illustrates the fate of church institutions during the course of Russian history. St. Nil (d. 1554) established a small monastic settlement on the island around 1528. In the early 1600s his disciples built what was to become one of the largest, wealthiest, monasteries in the Russian Empire. The monastery was closed by the Soviet regime in 1927, and the structure was used for various secular purposes, including a concentration camp and orphanage. In 1990 the property was returned to the Russian Orthodox Church and is now a functioning monastic community once more.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, from its source in the Valdai Hills to Kalyazin, Russian Empire, LOT 10339, no. 40.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+notes.note: Published in: "Architecture ..." chapter of the ebook Great Photographs from the Library of Congress, 2013.
+modified: 2020-10-06T06:57:47Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681339/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [1910]
+title_translation: View of the monastery from Svetlitsa [Island, Saint Nil Stolbenskii Monastery, Lake Seliger]
+id: 2018681339
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6040-2 [P&P] LOT 10339,
+sort_date: 1910
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Monasteries.
+subjects.title: Monasteries.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Domes.
+subjects.title: Domes.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Bridges.
+subjects.title: Bridges.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Lakes%20%26%20ponds.
+subjects.title: Lakes & ponds.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Seliger%2C%20Lake.
+subjects.title: Russia (Federation)--Seliger, Lake.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+source_modified: 2020-09-21T21:38:58Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03973 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21114 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11114 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01114 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973_150px.jpg
+date: [1910]
+created: 2020-10-06T06:57:40Z
+control_number: 2018681339
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Seliger%2C%20Lake
+place.title: Russia (Federation)--Seliger, Lake
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [1910]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03973
+resource.medium_s: 93320
+resource.small_s: 10063
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973v.jpg
+resource.item: 03973
+resource.larger_s: 29541476
+resource.large_s: 230644
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03973u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03973_150px.jpg
+resource.id: ppmsc.03973
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03973/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21100/21114r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21114
+resource.medium_s: 135243
+resource.small_s: 75965
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21100/21114v.jpg
+resource.item: 21114
+resource.larger_s: 41135590
+resource.large_s: 719936
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21100/21114u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21100/21114_150px.jpg
+resource.id: prokc.21114
+resource.link: https://www.loc.gov/pictures/resource/prokc.21114/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11100/11114r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11114
+resource.medium_s: 57388
+resource.small_s: 4979
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11100/11114v.jpg
+resource.item: 11114
+resource.larger_s: 11843624
+resource.large_s: 323931
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11100/11114u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11100/11114_150px.jpg
+resource.id: prok.11114
+resource.link: https://www.loc.gov/pictures/resource/prok.11114/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01100/01114r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01100/01114a.tif
+resource.largest_s: 71476942
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01114
+resource.medium_s: 30786
+resource.small_s: 2928
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01100/01114v.jpg
+resource.item: 01114
+resource.larger_s: 35772622
+resource.large_s: 155558
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01100/01114u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01100/01114_150px.jpg
+resource.id: prok.01114
+resource.link: https://www.loc.gov/pictures/resource/prok.01114/

@@ -1,0 +1,40 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 69.Le cénotaphe du valon des pasteurs [A Nicolas Poussin] ; Ce monument honorable est près le pont des philosophes [A Pierre Corneille] : [figures 167 et 168] : [dessin] / Jn Jques Lequeu inv. et delin.
+ |description        = {{fr|1=Sujet : Poussin, Nicolas (1594-1665) -- Monuments
+Corneille, Pierre (1606-1684) -- Tombes
+Vues d'architecture -- 1800-1869}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1801|1802}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,7|height=35,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 69<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402908644}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165892q}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Drawings of buildings from Gallica]]
+[[Category:Jean-Jacques Lequeu]]

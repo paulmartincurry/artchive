@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Sola_Busca_74_-_Page_of_Swords.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Card from the [[:en:Sola Busca tarot|Sola Busca tarot deck]], created in Italy during the late 15th century, housed at the Albertina Museum in Vienna
+|date = 1491
+|source = https://sammlungenonline.albertina.at/#/query/e3e27560-95e2-4051-99b0-347170d8af89
+|author = {{unknown|author}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sola-Busca tarot cards in the Albertina]]
+[[Category:Uploaded with VicuñaUploader]]
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+s and the Ten of Wands in the Rider deck, which is very similar to the Ten of Swords in the Sola-Busca deck. It also adopted the same idiosyncratic position for Strength, in its Major Arcana. ==Research== In 1938, Arthur Mayger Hind described the Sola Busca Tarot in his Early Italian Engravings and supposed that the deck was engraved around 1490 and then hand-painted in 1491, as a result of reading some of the inscriptions on the cards. He also supposed that the deck was created for a Venetian client by Mattia Serrati da Cosandola, a miniaturist operating in Ferrara (the center of Tarot card production at the time). In fact, many inscriptions on the cards refer without
+
+Evidence strings:
+supposed that the deck was engraved around 1490 and then hand-painted in 1491

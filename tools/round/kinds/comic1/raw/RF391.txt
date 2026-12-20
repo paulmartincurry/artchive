@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Two panels from a ''[[Dream of the Rarebit Fiend]]'' episode from 1905-02-25 by American cartoonist [[Winsor McCay]]}}
+|Source         =[[:File:Dream_of_the_Rarebit_Fiend_1905-02-25.jpg]]
+|Author         =[[Winsor McCay]]
+|Date           =1905-02-25
+|Permission     ={{PD-1923}}
+|other_versions =[[:File:Dream of the Rarebit Fiend 1905-02-25.jpg]]
+}}
+
+== {{int:license-header}} ==
+{{PD-US}}
+
+
+[[Category:Dream of the Rarebit Fiend, 1905]]

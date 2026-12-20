@@ -1,0 +1,90 @@
+Record (https://commons.wikimedia.org/wiki/File:Planche_de_l%E2%80%99Encyclop%C3%A9die_de_Diderot_et_d%E2%80%99Alembert._Pl._1._Imprimerie_en_Lettres,_L%E2%80%99Op%C3%A9ration_de_la_casse,_G.33153.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+
+{{Information
+|Description=<!-- {{fr| -->
+
+{{{!}} class="wikitable unsortable" 
+{{!}}-
+! Auteur(s):
+{{!!}}Goussier, dessinateur
+Bénard, Robert (Paris, en 1734 - en 1777), graveur
+{{!}}-
+! Autre titre:
+{{!!}}Imprimeurs, graveurs, relieurs (Titre de la série)
+Datation en siècle: 
+18e siècle
+{{!}}-
+! Type(s) d'objet(s):
+{{!!}}Estampe, Arts graphiques
+{{!}}-
+! Dénomination(s):
+{{!!}}Estampe
+{{!}}-
+! Matériaux et techniques:
+{{!!}}Eau-forte
+Dimensions - Trait carré:
+
+    Hauteur : 31.5 cm
+    Largeur : 20 cm
+
+{{!}}-
+! Dimensions - Coup de planche:
+{{!!}}
+    Hauteur : 35.5 cm
+    Largeur : 22.5 cm
+
+{{!}}-
+! Dimensions - Oeuvre:
+{{!!}}
+    Hauteur : 41.5 cm
+    Largeur : 26.5 cm
+
+{{!}}-
+! Description:
+{{!!}}
+Estampe fixée sur un montage.
+{{!}}-
+! Marques, inscriptions, poinçons:
+{{!!}}Lettre - "Pl. I." "Imprimerie en Lettres, L'Operation de la casse."
+"CARNAVALET"
+{{!}}-
+! Description iconographique:
+{{!!}}
+Planche représentant des ouvriers Imprimeurs au travail dans leur atelier ainsi que quelques caractères d'imprimeriecaractère d'imprimerie ; marteau ; atelier d'Imprimeur ; casse à caractères
+{{!}}-
+! Mode d'acquisition:
+{{!!}}Mode d'acquisition inconnu
+{{!}}-
+! Institution:
+{{!!}}Musée Carnavalet, Histoire de Paris
+{{!}}-
+! Numéro d’inventaire:
+{{!!}}G.33153
+{{!}}-
+! IIIF Manifest:
+{{!!}}https://apicollections.parismusees.paris.fr/iiif/320052648/manifest
+
+{{!}}}
+
+|Source=https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/planche-de-l-encyclopedie-de-diderot-et-d-alembert-pl-1-imprimerie-en#infos-principales
+|Date=Unknown
+|Author=Goussier, dessinateur
+|Permission=
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{CC-0}}
+
+[[Category:Images from Paris Musées]]
+[[Category:Prints in Musée Carnavalet]]
+
+From https://en.wikipedia.org/wiki/Encyclop%C3%A9die (fetched 19 Dec 2026):
+contributors proposed extending laissez-faire principles beyond traditional markets, allowing, for example, schools to be privatized and careers opened to anyone. ===Technology=== The Encyclopédie was a vast compendium of knowledge, notably on the period's technology, the so-called mechanical arts. At the start of the project, Diderot had hoped to collect information on the mechanical arts by visiting workshops and interviewing artisans. Sometimes he did so, but in the end, much of the work's information on technology was taken from experts and books, notably the Descriptions des Arts et Métiers. Appearing as it did in the dawning Industrial Revolution, the Encyclopédie may come across as dated in its appreciation of technology, bu
+
+Evidence strings:
+L'Operation de la casse
+Goussier
+Bénard, Robert
+At the start of the project, Diderot had hoped to collect information on the mechanical arts by visiting workshops and interviewing artisans.

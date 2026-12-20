@@ -1,0 +1,35 @@
+Record (https://commons.wikimedia.org/wiki/File:Kyoto-JaponTheatreNoshite(acteurprincipal)incarnantlepersonnaged'InaridanslapieceintituleeKokaji_A6590.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Kyoto, Japan Noh Theater: shite (main actor) playing the character of Inari in the play Kokaji}}
+{{fr|1=Kyôto , Japon Théâtre Nô : shite ( acteur principal ) incarnant le personnage d' Inari dans la pièce intitulée Kokaji}}
+|date=1912-10-30
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/kyoto-japon-theatre-no-shite-acteur-principal-incarnant-le-personnage-d-inari-dans-la-piece-intitulee-kokaji/617a7a3ecf8b8968b335cfb0
+|author={{Creator:Stéphane Passet}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes in the musée départemental Albert-Kahn]]
+[[Category:Nō performances]]
+[[Category:Kokaji (Nō play)]]
+[[Category:Stéphane Passet]]
+[[Category:Collections of the musée départemental Albert-Kahn, operator Passet Stéphane]]
+[[Category:Collections of the musée départemental Albert-Kahn, mission "1912 - Japon - Stéphane Passet - (octobre)"]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Religion]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Habillement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Animal]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme HD]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Divertissement]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Etres humains]]
+[[Category:Collections of the musée départemental Albert-Kahn, theme Art]]
+
+From https://en.wikipedia.org/wiki/Noh (fetched 19 Dec 2026):
+forming arts in this context. The word Noh may be used alone or with gaku (Wikt:楽#Japanese; entertainment, music) to form the word nōgaku. Noh is a classical tradition that is highly valued by many today. When used alone, Noh refers to the historical genre of theatre that originated from [[sarugaku in the mid 14th century and continues to be performed today. One of the oldest forerunners of Noh and kyōgen is {{ill|sangaku (performance)|ja|散楽|lt=sangaku}}, which was introduced to Japan from China in the 8th century. At the time, the term sangaku referred to various types of performance featuring acrobats, song and dance as well as comic sketches. Its s
+
+Evidence strings:
+shite (main actor) playing the character of Inari in the play Kokaji
+in the mid 14th century and continues to be performed today

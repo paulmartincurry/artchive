@@ -1,0 +1,115 @@
+Record (https://www.loc.gov/pictures/item/2018679883/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03968
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21598
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11598
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01598
+title: Gruzinki
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679883/
+other_control_numbers: 20770047
+other_control_numbers: prk2000001145
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Caucasus and Black Sea area, Russian Empire, LOT 10336, no. 259.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:57:09Z
+summary: Woman standing on a carpet, outside, near a tree.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Ethnographic%20photographs.
+formats.title: Ethnographic photographs.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679883/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Georgian women [i.e. woman]
+id: 2018679883
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 7234 [P&P] LOT 10336,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Georgians--Women.
+subjects.title: Georgians--Women.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Women--Clothing%20%26%20dress.
+subjects.title: Women--Clothing & dress.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Rugs.
+subjects.title: Rugs.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Caucasus.
+subjects.title: Caucasus.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Georgia%20%28Republic%29
+subjects.title: Georgia (Republic)
+source_modified: 2020-09-21T21:18:37Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03968 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21598 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11598 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01598 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:57:02Z
+control_number: 2018679883
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Caucasus
+place.title: Caucasus
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Georgia%20%28Republic%29
+place.title: Georgia (Republic)
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03968
+resource.medium_s: 130178
+resource.small_s: 13226
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968v.jpg
+resource.item: 03968
+resource.larger_s: 27526968
+resource.large_s: 291233
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03968u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03968_150px.jpg
+resource.id: ppmsc.03968
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03968/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21598r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21598
+resource.medium_s: 162760
+resource.small_s: 78862
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21598v.jpg
+resource.item: 21598
+resource.larger_s: 41894358
+resource.large_s: 901034
+resource.larger: https://tile.loc
+
+From https://en.wikipedia.org/wiki/Sergey_Prokudin-Gorsky (fetched 19 Dec 2026):
+ng holder for the plates and filters that allowed each in turn to be efficiently shifted into position for exposure—an operation sometimes partly or even entirely automated with a pneumatic mechanism or spring-powered motor. When the three color-filtered photographs were not taken at the same time, anything in the scene that did not hold steady during the entire operation would exhibit colored "fringes" around its edges in the resulting color image. If it moved continuously across the scene, three separate strongly-colored "ghost" images could result. Such color artifacts are plainly visible in ordinary color composites of many of Prokudin-Gorsky's photographs, but special digital image processing software was use
+
+Evidence strings:
+Georgian women [i.e. woman]
+anything in the scene that did not hold steady during the entire operation would exhibit colored "fringes" around its edges

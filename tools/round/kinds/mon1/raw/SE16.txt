@@ -1,0 +1,11 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Kasha ([[:ja:火車 (妖怪)|火車]]) from the [[:en:Gazu Hyakki Yakō|Gazu Hyakki Yakō]]
+| Source = scanned from {{ISBN|4-0440-5101-1}}.
+| Date = {{other date|~|1781}}
+| Author = [[:en:Toriyama Sekien|Toriyama Sekien]]
+}}
+[[Category:Gazu Hyakki Yagyō]]
+[[Category:Kasha (folklore)]]
+== {{int:license-header}} ==
+{{PD-old}}

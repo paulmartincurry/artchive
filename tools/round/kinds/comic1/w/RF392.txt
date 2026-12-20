@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Dream_of_the_Rarebit_Fiend_1905-02-25.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-02-25 by [[w:Winsor McCay|Winsor McCay]]}}
+|date=1905-02-25
+|source=''The Complete Dream of the Rarebit Fiend (1904-1913)'' (2007, {{ISBN|978-3000207518}}) edited by Ulrich Merkl
+|author=[[w:Winsor McCay|Winsor McCay]]
+|permission=
+|other_versions={{Image extracted|1=Dream of the Rarebit Fiend 1905-02-25 (cropped).jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Nightmares in art]]
+[[Category:Funerals in art]]
+[[Category:Views from below]]
+
+From https://en.wikipedia.org/wiki/Dream_of_the_Rarebit_Fiend (fetched 19 Dec 2026):
+y Payne and Robert Gilbert Welch.{{sfn|Canemaker|2005|p=78}} ===Film=== ====Dream of a Rarebit Fiend (1906)==== {{main article|Dream of a Rarebit Fiend (1906 film)}} thumb|alt= Edwin Stanton's live-action film Rarebit Fiend|[[Edwin S. Porter's Dream of a Rarebit Fiend (1906)]] Film pioneer Edwin S. Porter produced a seven-minute live-action film adaptation called The Dream of a Rarebit Fiend in 1906 for the Edison Company. The Fiend was played by John P. Brawn, who is tormented by imps in his bed, which flies through the air and leaves him hanging from a steeple—a scene similar to that of an early strip{{sfn|Dover Publications|1973|pp=xii–xiii}} that ran on January 28, 1905.{{sfn|Canemaker|2005|p=78}} ====Animation b
+
+Evidence strings:
+date=1905-02-25
+Porter produced a seven-minute live-action film adaptation called The Dream of a Rarebit Fiend in 1906 for the Edison Company.

@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:Ca._1581_pictorial_map_by_Heinrich_B%C3%BCnting,_depicting_Asia_as_Pegasus.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=ca. 1581 pictorial map by Heinrich Bünting, depicting Asia as Pegasus}}
+|date={{circa|1581}}
+|source=https://www.raremaps.com/gallery/detail/57140/asia-secunda-pars-terrae-in-forma-pegasir-asia-in-the-form-bunting
+|author={{Creator:Heinrich Bünting}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Asia Secunda Pars Terrae in Forma Pegasir]]
+[[Category:1580s maps of Asia]]
+[[Category:Maps from Barry Lawrence Ruderman Antique Maps Inc. (Raremaps.com)]]
+[[Category:Old cartoon maps of Asia]]
+
+From https://en.wikipedia.org/wiki/Heinrich_B%C3%BCnting (fetched 19 Dec 2026):
+rich Bünting (1545 – 30 December 1606) was a German Protestant pastor and theologian. He is best known for his book of woodcut maps titled {{Lang|la|Itinerarium Sacrae Scripturae}} (Travel book through Holy Scripture) first published in 1581. ==Life== Bünting was born in Hannover, Germany, in 1545. He studied theology at the University of Wittenberg graduating in 1569 and became a Protestant pastor in Lemgo. He was dismissed in 1575 and moved to Gronau an der Leine. In 1591 he was appointed superintendent in Goslar. When a dispute arose over his teachings in 1600 he was dismissed and retired from the ministry. He spent the rest of his life as a private citizen in Hannover. Bünting died on 30 December 1
+
+Evidence strings:
+Pegasus
+Heinrich Bünting
+He studied theology at the University of Wittenberg graduating in 1569 and became a Protestant pastor in Lemgo.

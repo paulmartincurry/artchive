@@ -1,0 +1,139 @@
+source_created: 2000-09-11T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04415
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20093
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10093
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00093
+title: [Cotton textile mill interior with machines producing cotton thread, probably in Tashkent]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681259/
+other_control_numbers: 20771482
+other_control_numbers: prk2000002536
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) People at Work: Textile Mill Interior. Shown here is the interior of a textile mill that produces thread from locally grown cotton. The location, though unidentified, is most likely in Tashkent which is known for textile production. Because of the warm, dry climate, Central Asia and particularly Uzbekistan was an ideal location for growing and processing cotton for the entire empire.
+notes.note: Title devised by library staff.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:48:20Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681259/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+id: 2018681259
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 111x [P&P]
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Cotton%20industry.
+subjects.title: Cotton industry.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Machinery.
+subjects.title: Machinery.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Mills.
+subjects.title: Mills.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Interiors.
+subjects.title: Interiors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Tile%20floors.
+subjects.title: Tile floors.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Asia%2C%20Central.
+subjects.title: Asia, Central.
+source_modified: 2020-09-21T21:04:47Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04415 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20093 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10093 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00093 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:48:12Z
+control_number: 2018681259
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Asia%2C%20Central
+place.title: Asia, Central
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04415
+resource.medium_s: 97330
+resource.small_s: 12425
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415v.jpg
+resource.item: 04415
+resource.larger_s: 27931416
+resource.large_s: 201769
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04415u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04415_150px.jpg
+resource.id: ppmsc.04415
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04415/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20093r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20093
+resource.medium_s: 142554
+resource.small_s: 77387
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20093v.jpg
+resource.item: 20093
+resource.larger_s: 41845590
+resource.large_s: 623527
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20000/20093u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20000/20093_150px.jpg
+resource.id: prokc.20093
+resource.link: https://www.loc.gov/pictures/resource/prokc.20093/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10093r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10093
+resource.medium_s: 64042
+resource.small_s: 6144
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10093v.jpg
+resource.item: 10093
+resource.larger_s: 12482004
+resource.large_s: 318756
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10000/10093u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10000/10093_150px.jpg
+resource.id: prok.10093
+resource.link: https://www.loc.gov/pictures/resource/prok.10093/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00093r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00093a.tif
+resource.largest_s: 72661726
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00093
+resource.medium_s: 36821
+resource.small_s: 3248
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00093v.jpg
+resource.item: 00093
+resource.larger_s: 36364946
+resource.large_s: 178713
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00000/00093u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00000/00093_150px.jpg
+resource.id: prok.00093
+resource.link: https://www.loc.gov/pictures/resource/prok.00093/

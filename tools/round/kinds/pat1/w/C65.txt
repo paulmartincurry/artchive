@@ -1,0 +1,36 @@
+Record (https://commons.wikimedia.org/wiki/File:E._Prescott's_Roller_Coaster_-_NARA_-_109183010.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = E. Prescott's Roller Coaster
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 109183010
+ | Local identifier        = 609164
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1898-08-16
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Roller coasters]]
+
+From https://en.wikipedia.org/wiki/Roller_coaster (fetched 19 Dec 2026):
+ound in amusement parks around the world but can also be located in zoos. The Roller Coaster DataBase records over 6,000 extant roller coasters {{as of|January 2026|lc=y}}. The earliest progenitors to the modern roller coasters were the "Russian Mountains", which first appeared in the 17th century. LaMarcus Adna Thompson obtained one of the first known patents for a track-based roller coaster design in 1885, based on the Switchback Railway which opened a year earlier at Coney Island. Today, most roller coasters are built out of steel, which can allow for more intense forces and inversions, although modernized versions of wooden coasters still exist. ==History== <!-- This section should be kept compact
+
+Evidence strings:
+Date = 1898-08-16
+LaMarcus Adna Thompson obtained one of the first known patents for a track-based roller coaster design in 1885

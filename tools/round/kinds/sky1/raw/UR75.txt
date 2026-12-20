@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description="[[:en:Leo (constellation)|Leo Major]] and [[:en:Leo Minor|Leo Minor]]",  plate 20 in ''Urania's Mirror'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=ds.00241}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+Restored by {{Creator:Adam Cuerden}}
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Leo Major and Leo Minor - original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100-expired}}
+
+[[Category:Leo (constellation) in art]]
+[[Category:Leo Minor]]
+[[Category:Urania's Mirror]]

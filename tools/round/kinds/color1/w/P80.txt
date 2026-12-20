@@ -1,0 +1,98 @@
+Record (https://www.loc.gov/pictures/item/2018680846/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.03943
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21230
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11230
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01230
+title: Izrazt s ovai a  pech  v Kni a zh em teremi e . Rostov Velik
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018680846/
+other_control_numbers: 20771044
+other_control_numbers: prk2000002112
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Tiled Porcelain Stove in the Prince's Palace. This photograph of the interior of the Prince's Palace shows a ceramic tile heating stove surrounded by brightly painted furnishings and walls with decorative frescoes. The palace was built in the fifteenth century in Rostov the Great, an old Russian town northeast of Moscow.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the upper Volga River, between Yaroslavl, Vladimir, and Kostroma, Russian Empire, LOT 10341, no. 632.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:01:56Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018680846/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1911.
+title_translation: Tiled stove in the Kniazhii [Prince's] chamber. Rostov Velikii
+id: 2018680846
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 6219 [P&P] LOT 10341,
+sort_date: 1911
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Furnaces.
+subjects.title: Furnaces.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Clocks%20%26%20watches.
+subjects.title: Clocks & watches.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Tiles.
+subjects.title: Tiles.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Rostov.
+subjects.title: Russia (Federation)--Rostov.
+source_modified: 2020-09-21T21:17:52Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-03943 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21230 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11230 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01230 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943_150px.jpg
+date: 1911.
+created: 2020-10-06T06:01:49Z
+control_number: 2018680846
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Rostov
+place.title: Russia (Federation)--Rostov
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1911.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.03943
+resource.medium_s: 163048
+resource.small_s: 14820
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943v.jpg
+resource.item: 03943
+resource.larger_s: 29076324
+resource.large_s: 368049
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/03900/03943u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/03900/03943_150px.jpg
+resource.id: ppmsc.03943
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.03943/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21200/21230r.jpg
+resource.largest: https://memory.loc.gov
+
+Evidence strings:
+The palace was built in the fifteenth century in Rostov the Great

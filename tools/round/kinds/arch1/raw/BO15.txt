@@ -1,0 +1,50 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Boullée, Etienne-Louis (1728-1799). Dessinateur
+ |title              = Cirque 1er projet : [élévation géométrale] : [projet n° 12] : [planche n° 17] : [dessin] / [Étienne-Louis Boullée]
+ |description        = {{fr|1=Sujet : Architecture fantastique
+Amphithéâtres romains
+Colonnes trajanes
+[Cirque]
+Référence bibliographique : Pérouse de Montclos, 4-I/II
+Référence bibliographique : Rosenau, HA-55-17
+Appartient à l’ensemble documentaire : Des18Boull
+Élévation}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1793}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=125|height=42}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice d'ensemble : https://catalogue.bnf.fr/ark:/12148/cb451642750<br />
+Notice d’oeuvre : https://catalogue.bnf.fr/ark:/12148/cb17088685k<br />
+Notice de recueil : https://catalogue.bnf.fr/ark:/12148/cb40349104n<br />
+Appartient à : [Recueil. Oeuvre d'Étienne-Louis Boullée. Oeuvre de Réserve. Pièce(s) de grand format]<br />
+Notice du catalogue : https://catalogue.bnf.fr/ark:/12148/cb45164673d}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE AG-66-PENDERIE}}
+{{ARK-BNF|ark:/12148/btv1b52512679j}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1799}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1780-1800)]]
+[[Category:Étienne-Louis Boullée]]

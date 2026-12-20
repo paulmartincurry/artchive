@@ -1,0 +1,32 @@
+Record (https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_J._H._L._Tuck's_Submarine_Vessel_-_NARA_-_6277779.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for J. H. L. Tuck's Submarine Vessel
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6277779
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1884-04-29
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Agency-Assigned Identifier: 297,647 Sht. 1
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:1880s submarines]]
+
+Evidence strings:
+Date = 1884-04-29

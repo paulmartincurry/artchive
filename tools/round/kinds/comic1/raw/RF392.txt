@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=''[[w:Dream of the Rarebit Fiend|Dream of the Rarebit Fiend]]'' episode from 1905-02-25 by [[w:Winsor McCay|Winsor McCay]]}}
+|date=1905-02-25
+|source=''The Complete Dream of the Rarebit Fiend (1904-1913)'' (2007, {{ISBN|978-3000207518}}) edited by Ulrich Merkl
+|author=[[w:Winsor McCay|Winsor McCay]]
+|permission=
+|other_versions={{Image extracted|1=Dream of the Rarebit Fiend 1905-02-25 (cropped).jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Dream of the Rarebit Fiend, 1905]]
+[[Category:Nightmares in art]]
+[[Category:Funerals in art]]
+[[Category:Views from below]]

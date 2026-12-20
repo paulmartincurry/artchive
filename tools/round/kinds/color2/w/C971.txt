@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Stieglitz_1907c_autochrome_self-portrait.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=c. 1907 self-portrait autochrome by Alfred Stieglitz}}
+|date=1907
+|source=https://www.nga.gov/collection/art-object-page.35446.html
+|author={{Creator:Alfred Stieglitz}}
+|permission=
+|other versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired|1946}}
+
+[[Category:Autochromes by Alfred Stieglitz]]
+[[Category:Photographs in the National Gallery of Art (Washington, D.C.)]]
+[[Category:1900s self-portrait photographs]]
+[[Category:Photographs of Alfred Stieglitz]]
+[[Category:1907 portrait photographs of men]]
+
+From https://en.wikipedia.org/wiki/Alfred_Stieglitz (fetched 19 Dec 2026):
+umptuous of photographic publications". The first issue was printed four months later, in December 1902, and like all of the subsequent issues it contained hand-pulled photogravures, critical writings on photography, aesthetics and art, and reviews and commentaries on photographers and exhibitions. Camera Work was "the first photographic journal to be visual in focus." Stieglitz was a perfectionist, and it showed in every aspect of Camera Work. He advanced the art of photogravure printing by demanding unprecedentedly high standards for the prints in Camera Work. The visual quality of the gravures was so high that when a set of prints failed to arrive for a Photo-
+
+Evidence strings:
+Camera Work was "the first photographic journal to be visual in focus."

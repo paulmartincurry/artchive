@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description = Card from the [[:en:Sola Busca tarot|Sola Busca tarot deck]], created in Italy during the late 15th century, housed at the Albertina Museum in Vienna
+|date = 
+|source = https://sammlungenonline.albertina.at/#/query/e3e27560-95e2-4051-99b0-347170d8af89
+|author = {{unknown|author}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sola-Busca tarot cards in the Albertina]]
+[[Category:Uploaded with VicuñaUploader]]

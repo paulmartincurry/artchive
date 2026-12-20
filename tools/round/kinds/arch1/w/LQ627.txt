@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:Aspect_de_l'entr%C3%A9e_principale_et_de_l'int%C3%A9rieur_de_l'%C3%A9glise_conventuelle..._-_dessin_-_Jn_Jques_Lequeu,_inv._et_delin._1788_-_btv1b53166064p.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = Aspect de l'entrée principale et de l'intérieur de l'église conventuelle... : [dessin] / Jn Jques Lequeu, inv. et delin. 1788
+ |description        = {{fr|1=Sujet : Architecture fantastique
+Architecture -- Projets (18e siècle)
+Couvents -- Vues d'intérieur
+Marseille (Bouches-du-Rhône) -- Eglise conventuelle des Filles de la Passion
+Vues d'architecture -- 18e siècle
+Appartient à l’ensemble documentaire : PACA1
+Élévation}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1788
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=50,9|height=38,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40291017n}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (A, 3)}}
+{{ARK-BNF|ark:/12148/btv1b53166064p}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Jean-Jacques Lequeu]]
+
+Evidence strings:
+Aspect de l'entrée principale et de l'intérieur de l'église conventuelle
+1788

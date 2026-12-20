@@ -1,0 +1,140 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04450
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.20943
+resource_links: https://hdl.loc.gov/loc.pnp/prok.10943
+resource_links: https://hdl.loc.gov/loc.pnp/prok.00943
+title: Suzdal . Sobor Rozhdestva Khristova [t.e. Kafedral ny  Sobor Rozhdestva Presviato  Bogoroditsy]
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018681152/
+other_control_numbers: 20771367
+other_control_numbers: prk2000002421
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Architecture: Cathedral of the Nativity of the Virgin. The Cathedral of the Nativity of the Virgin is the oldest church building in Suzdal'. It is located in the Suzdal' kremlin, the original walled, fortress-like part of the city. The cathedral, which dates to the twelfth century, was rebuilt many times over the years and displays the onion domes so characteristic of Russian church architecture.
+notes.note: Identified as Cathedral of Nativity of the Virgin by H. Leich, 2001.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views along the Oka River and Suzdal, Russian Empire, LOT 10343, no. 789.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:29:05Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+marc: https://www.loc.gov/pictures/item/2018681152/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: 1912.
+title_translation: Suzdal. The Cathedral of the Nativity of Christ [i.e. the Cathedral of the Nativity of the Virgin]
+id: 2018681152
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 5067 [P&P] LOT 10343,
+sort_date: 1912
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Churches.
+subjects.title: Churches.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Bell%20towers.
+subjects.title: Bell towers.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Onion%20domes.
+subjects.title: Onion domes.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Volga%20River%20Region.
+subjects.title: Russia (Federation)--Volga River Region.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Russia%20%28Federation%29--Suzdal%20.
+subjects.title: Russia (Federation)--Suzdal .
+source_modified: 2020-09-21T21:29:25Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04450 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-20943 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-10943 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-00943 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450_150px.jpg
+date: 1912.
+created: 2020-10-06T06:28:57Z
+control_number: 2018681152
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Volga%20River%20Region
+place.title: Russia (Federation)--Volga River Region
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Russia%20%28Federation%29--Suzdal
+place.title: Russia (Federation)--Suzdal
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: 1912.
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04450
+resource.medium_s: 78709
+resource.small_s: 10298
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450v.jpg
+resource.item: 04450
+resource.larger_s: 27032164
+resource.large_s: 182217
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04450u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04450_150px.jpg
+resource.id: ppmsc.04450
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04450/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/20900/20943r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.20943
+resource.medium_s: 131487
+resource.small_s: 75125
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/20900/20943v.jpg
+resource.item: 20943
+resource.larger_s: 40493814
+resource.large_s: 627970
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/20900/20943u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/20900/20943_150px.jpg
+resource.id: prokc.20943
+resource.link: https://www.loc.gov/pictures/resource/prokc.20943/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/10900/10943r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.10943
+resource.medium_s: 56001
+resource.small_s: 5397
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/10900/10943v.jpg
+resource.item: 10943
+resource.larger_s: 12174336
+resource.large_s: 324100
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/10900/10943u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/10900/10943_150px.jpg
+resource.id: prok.10943
+resource.link: https://www.loc.gov/pictures/resource/prok.10943/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/00900/00943r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/00900/00943a.tif
+resource.largest_s: 70317548
+resource.url: https://hdl.loc.gov/loc.pnp/prok.00943
+resource.medium_s: 31219
+resource.small_s: 3130
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/00900/00943v.jpg
+resource.item: 00943
+resource.larger_s: 35192654
+resource.large_s: 155196
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/00900/00943u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/00900/00943_150px.jpg
+resource.id: prok.00943
+resource.link: https://www.loc.gov/pictures/resource/prok.00943/

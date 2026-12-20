@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Information
+|description={{en|1=Trouvelot - Star Cluster in Hercules}}
+|date=1882
+|source=https://www.raremaps.com/gallery/detail/68388/star-cluster-in-hercules-trouvelot
+|author={{Creator:Étienne Léopold Trouvelot}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:The Trouvelot Astronomical Drawings]]
+[[Category:Images from Barry Lawrence Ruderman Antique Maps Inc.]]
+[[Category:Messier 13]]

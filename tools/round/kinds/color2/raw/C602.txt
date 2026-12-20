@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{nl|1=<br><br><big>'''Identificatie'''</big><br>'''Titel(s): '''Bloemstudie<br>'''Objecttype:''' foto <br>'''Objectnummer:''' RP-F-2014-68<br><br><big>'''Vervaardiging'''</big><br>'''Vervaardiger:''' fotograaf: anoniem<br>'''Plaats vervaardiging:''' Frankrijk (mogelijk)<br>'''Datering:''' 1907 - 1935<br>'''Fysieke kenmerken:''' autochrome<br>'''Techniek:''' autochrome<br>'''Afmetingen:''' h 161 mm × b 119 mm<br><br><big>'''Verwerving en rechten'''</big><br>'''Verwerving:''' aankoop 12-feb-2015<br>'''Copyright:''' Publiek domein}}
+|Date= {{between|1907|1935}}
+|Source=http://hdl.handle.net/10934/RM0001.COLLECT.575422
+
+|Author=Rijksmuseum
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{CC-zero}}
+
+[[Category:Autochromes in the Rijksmuseum Amsterdam]]

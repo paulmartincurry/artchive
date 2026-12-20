@@ -1,0 +1,91 @@
+Record (https://www.loc.gov/pictures/item/2014645377/), fetched 19 Dec 2026:
+source_created: 2014-02-12T00:00:00Z
+restriction: Access advisory: Use digital images. Originals are too fragile to be served.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsca.33923
+title: [A series of statistical charts illustrating the condition of the descendants of former African slaves now in residence in the United States of America] American Negro newspapers and periodicals.
+medium_brief: 1 drawing :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923r.jpg
+collections.code: anedub
+collections.link: https://www.loc.gov/pictures/collection/anedub/
+collections.title: African American Photographs Assembled for 1900 Paris Exposition
+link: https://www.loc.gov/pictures/item/2014645377/
+other_control_numbers: 18041946
+notes.note: Title from LOT 11931, no. 37; part title from item.
+notes.note: Chart prepared by Atlanta University students for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900 to show the economic and social progress of African Americans since emancipation.
+notes.note: Text in English and French.
+notes.note: Drawn on opposite side of LOT 11931, no. 60.
+notes.note: The microfilm surrogate is available in the Prints & Photographs Reading Room.
+notes.note: Forms part of: Daniel Murray collection (Library of Congress).
+notes.note: Exhibited: "Charting Modern Design at the 1900 Paris World's Fair" at the Cooper Hewitt, Smithsonian Design Museum (CHSDM), 2 E 91ST Street, New York, NY 10128, November 17, 2022 - May 29, 2023.
+modified: 2021-11-23T05:59:03Z
+summary: Diagram shows number of magazines and newspapers published by African Americans.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Diagrams--1890-1900.
+formats.title: Diagrams--1890-1900.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Drawings--Color--1890-1900.
+formats.title: Drawings--Color--1890-1900.
+marc: https://www.loc.gov/pictures/item/2014645377/marc/
+mediums.medium: 1 drawing : ink and watercolor ; 710 x 560 mm (board)
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923_150px.jpg
+rights_information: No known restrictions on publication.
+display_offsite: True
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Du%20Bois%2C%20W.%20E.%20B.%20%28William%20Edward%20Burghardt%29%2C%201868-1963
+related_names.role: collector
+related_names.title: Du Bois, W. E. B. (William Edward Burghardt), 1868-1963
+related_names.link: https://www.loc.gov/pictures/related/?fi=name&q=Atlanta%20University.
+related_names.title: Atlanta University.
+created_published: [ca. 1900]
+id: 2014645377
+raw_collections: 21
+raw_collections: anedub
+raw_collections: diof
+raw_collections: exh
+raw_collections: l5260
+raw_collections: pp
+call_number: LOT 11931, no. 61 (M) [P&P]
+sort_date: 1900
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Exposition%20universelle--%281900%20%3A--Paris%2C%20France%29--Exhibitions%20%26%20displays.
+subjects.title: Exposition universelle--(1900 :--Paris, France)--Exhibitions & displays.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Economic%20%26%20social%20conditions--1890-1900.
+subjects.title: African Americans--Economic & social conditions--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Employment--1890-1900.
+subjects.title: African Americans--Employment--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Publishers--1890-1900.
+subjects.title: Publishers--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Periodicals--1890-1900.
+subjects.title: Periodicals--1890-1900.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Demography--1890-1900.
+subjects.title: Demography--1890-1900.
+source_modified: 2021-11-22T14:57:37Z
+reproduction_number: LC-DIG-ppmsca-33923 (digital file from original item)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923_150px.jpg
+date: [ca. 1900]
+created: 2021-11-23T05:59:01Z
+control_number: 2014645377
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Paris%2C%20France%29
+place.title: Paris, France)
+created_published_date: [ca. 1900]
+resource.note: digital file from original item
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33900/33923a.tif
+resource.largest_s: 22894044
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsca.33923
+resource.medium_s: 32204
+resource.small_s: 12209
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923v.jpg
+resource.item: 33923
+resource.larger_s: 11460694
+resource.large_s: 159177
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsca/33900/33923u.tif
+resource.aggregate: ppmsca
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsca/33900/33923_150px.jpg
+resource.id: ppmsca.33923
+resource.link: https://www.loc.gov/pictures/resource/ppmsca.33923/
+
+From https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes (fetched 19 Dec 2026):
+and the U.S. commissioner-general failed to mention the Negro Exhibit in his comprehensive article published in the North American Review. Still, the Negro Exhibit occupied one fourth of the total exhibition space allocated to the US in the multinational Palace of Social Economy and Congresses, and Black periodicals like The Colored American wrote extensively about the project. ;Current location Today the Exhibit of American Negroes is housed at the Library of Congress. == Context == === Influence of the 1889 "Exposition Universelle" === During the 1889 Paris Exposition eleven years prior, buildings were built to represent different counties during the World Fair, and th
+
+Evidence strings:
+Diagram shows number of magazines and newspapers published by African Americans.
+Black periodicals like The Colored American wrote extensively about the project

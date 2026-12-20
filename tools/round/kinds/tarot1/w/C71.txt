@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_Pentacles_03.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Three of Pentacles card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+nd no longer features a Papal tiara. The Lovers, previously depicting a medieval scene of a clothed man and woman receiving a blessing from a noble or cleric, was changed to a depiction of the naked Adam and Eve in the Garden of Eden, and the ace of cups featuring a dove carrying Sacramental bread. The Minor Arcana are illustrated with allegorical scenes by Smith, where earlier decks, with a few rare exceptions, had simple designs for the Minor Arcana. The symbols and imagery used in the deck were influenced by the 19th-century magician and occultist Eliphas Levi, as well as by the teachings of the Hermetic Order of the Golden Dawn. In order to accommodate the astrological correspondences taught by the Golden Dawn, Waite introduced several innova
+
+Evidence strings:
+The Minor Arcana are illustrated with allegorical scenes by Smith, where earlier decks, with a few rare exceptions, had simple designs for the Minor Arcana.

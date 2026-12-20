@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Sola_Busca_01_-_Panfilio.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Card from the [[:en:Sola Busca tarot|Sola Busca tarot deck]], created in Italy during the late 15th century, housed at the Albertina Museum in Vienna
+|date = 1491
+|source = https://sammlungenonline.albertina.at/#/query/e3e27560-95e2-4051-99b0-347170d8af89
+|author = {{unknown|author}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sola-Busca tarot cards in the Albertina]]
+[[Category:Uploaded with VicuñaUploader]]
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+{{Short description|15th-century Italian tarot deck}} thumb|The Queen of Batons ("PALAS") from the Sola-Busca Tarot Deck, now in the [[Pinacoteca di Brera|Brera Museum]] The Sola Busca tarot is the earliest completely extant example of a 78-card tarot deck. It is also the earliest tarot deck in which all the plain suit cards are illustrated and it is also the earliest tarot deck in which the trump card illustrations deviate from the classic tarot iconography. Unlike the earlier Visconti-Sforza tarot decks, the cards of the Sola Busca are numbered. The trump cards have Roman numerals while the pips of the plain suits have Arabic numera
+
+Evidence strings:
+It is also the earliest tarot deck in which all the plain suit cards are illustrated

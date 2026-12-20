@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Illustration from the Fourth Treatise: a peacock enclosed within a crowned alchemical flask, symbolizing the 'stage of the peacock's tail' or the appearance of the rainbow—an alchemical sign preceding the attainment of the white elixir. The scene occurs below a golden heavenly chariot driven by a woman and drawn by birds bearing the image of Libra on one wheel and Taurus on the other. The historiated border depicts scenes of figures feasting, reading, making music, bathing and dancing within a pastoral landscape.}}
+|date=1582
+|source=MS Harley 3469
+|author={{Unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}{{PD-old-70}}
+
+[[Category:Splendor Solis (1582) - BL Harley MS 3469]]

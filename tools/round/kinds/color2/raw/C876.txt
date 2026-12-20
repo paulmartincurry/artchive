@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Photograph in ''The Book of Dance''
+|Source=[https://archive.org/stream/bookofthedance00gent#page/183/mode/1up Internet Archive]
+|Date=1916
+|Author={{Creator:Arnold Genthe}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-70-1923}}
+
+[[Category:Autochromes by Arnold Genthe]]
+[[Category:20th-century photographs of female dancers|1916]]
+[[Category:Illustrations for The Book of the Dance|182]]
+[[Category:Ocelot (clothing)]]
+[[Category:Females wearing fur]]
+[[Category:Fur fashion in 1916]]
+[[Category:1910s photographs]]

@@ -1,0 +1,100 @@
+Record (https://www.loc.gov/pictures/item/2018679912/), fetched 19 Dec 2026:
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04435
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21602
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11602
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01602
+title: Mugan . Sem i a  poselent s a. Pos. Grafovka
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679912/
+other_control_numbers: 20770076
+other_control_numbers: prk2000001174
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Ethnic Diversity: Russian Settlers in the Borderlands. Ethnic Russian settlers to the Mugan Steppe region, south of the Caucasus Mountains and west of the Caspian Sea, established a small settlement named Grafovka. The region is immediately north of the border with Persia. Settlement of Russians in non-European parts of the empire, and particularly in border regions, was encouraged by official government policy and accounts for much of the Russian migration to Siberia, the Far East, and the Caucasus regions.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Caucasus and Black Sea area, Russian Empire, LOT 10336, no. 298.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T06:28:10Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits.
+formats.title: Group portraits.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679912/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Mugan. Settler's family. Settlement of Grafovka
+id: 2018679912
+raw_collections: diof
+raw_collections: flickrprok
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 7238 [P&P] LOT 10336,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Settlers.
+subjects.title: Settlers.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Families.
+subjects.title: Families.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Azerbaijan--Mugan%20Steppe--Grafovka.
+subjects.title: Azerbaijan--Mugan Steppe--Grafovka.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Caucasus.
+subjects.title: Caucasus.
+source_modified: 2020-09-21T21:27:07Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04435 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21602 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11602 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01602 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T06:28:03Z
+control_number: 2018679912
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Azerbaijan--Mugan%20Steppe--Grafovka
+place.title: Azerbaijan--Mugan Steppe--Grafovka
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Caucasus
+place.title: Caucasus
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04435
+resource.medium_s: 85355
+resource.small_s: 11662
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435v.jpg
+resource.item: 04435
+resource.larger_s: 22015296
+resource.large_s: 189909
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04435u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04435_150px.jpg
+resource.id: ppmsc.04435
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04435/
+resource.note:
+
+Evidence strings:
+Ethnic Russian settlers to the Mugan Steppe region
+The region is immediately north of the border with Persia

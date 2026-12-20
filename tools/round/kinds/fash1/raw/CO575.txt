@@ -1,0 +1,40 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist             =   {{Creator:Adèle-Anaïs Toudouze}}
+ |author             =
+ |title              = Toilettes de femmes et d'enfants
+ |description        =
+ |depicted people    =
+ |date               =     1864
+ |medium             =  {{engraving}} / coloration à la main
+ |dimensions         ={{Size|unit=cm|width=27.5|height=37}}
+ |institution        =    {{Institution:Rijksmuseum Amsterdam}}
+ |department         =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              = Revue ''La Mode illustrée''
+ |accession number   =  RP-P-2009-3491
+ |place of creation  =
+ |source             =   [https://www.rijksmuseum.nl/nl/collectie/RP-P-2009-3491 Rijksmuseum]
+ |permission         =   {{PD-Art|PD-old-100-1923}}
+ |other_versions     =<gallery>File:La Mode Illustrée, 1864, No. 26 Toilettes de femmes, RP-P-2009-3491.jpg</gallery>
+ |references         =
+ |depicted place     =
+ |wikidata           =
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Adèle-Anaïs Toudouze]]
+[[Category:Female fashion in the 1860s]]
+[[Category:French prints in the Rijksmuseum Amsterdam]]
+[[Category:1864 fashion plates]]
+
+[[Category:1860s fashion plates depicting children]]
+[[Category:Ostrich plumes in art]]
+[[Category:Fringed clothing in art]]
+[[Category:Bishop sleeves]]

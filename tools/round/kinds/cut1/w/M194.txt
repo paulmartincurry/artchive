@@ -1,0 +1,61 @@
+Record (https://www.metmuseum.org/art/collection/search/785974), fetched 19 Dec 2026:
+objectID: 785974
+isHighlight: False
+accessionNumber: 38.145.398
+accessionYear: 1938
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP889528.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP889528.jpg
+constituents.constituentID: 161861
+constituents.role: Artist
+constituents.name: Auguste Edouart
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+constituents.constituentID: 166229
+constituents.role: Sitter
+constituents.name: Sir Walter Scott
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500069589
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q79025
+department: Drawings and Prints
+objectName: Cut paper; drawing
+title: Sir Walter Scott
+artistRole: Artist
+artistDisplayName: Auguste Edouart
+artistDisplayBio: French, 1789–1861
+artistAlphaSort: Edouart, Auguste
+artistNationality: French
+artistBeginDate: 1789
+artistEndDate: 1861
+artistWikidata_URL: https://www.wikidata.org/wiki/Q2870949
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500119964
+objectDate: 1830
+objectBeginDate: 1830
+objectEndDate: 1830
+medium: Cut paper silhouette, brush and brown wash background
+dimensions: Sheet: 11 11/16 × 9 3/16 in. (29.7 × 23.3 cm)
+measurements.elementName: Sheet
+measurements.elementMeasurements.Height: 29.7
+measurements.elementMeasurements.Width: 23.3
+creditLine: Bequest of Mary Martin, 1938
+classification: Cut Paper
+metadataDate: 2025-03-06T04:54:30Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/785974
+tags.term: Men
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025928
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q8441
+tags.term: Writing
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300054698
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q37260
+tags.term: Tables
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300039548
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q14748
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Auguste_Edouart (fetched 19 Dec 2026):
+houette portraits. ==Biography== Born in Dunkerque, he left France in 1814, and established himself in London, where he began his career making portraits from hair. In 1825, he began work as a silhouette portraitist, taking full-length likenesses in profile by cutting out black paper with scissors. Edouart spent fifteen years touring England and in 1829 arrived in Edinburgh. He remained there for three years, during which time he produced some 5,000 likenesses. Edouart travelled in the United States in about 1839–49, visiting New York, Boston and other locales. He later returned to France, where he worked on smaller silhouettes. They included one of the most notable w
+
+Evidence strings:
+Sir Walter Scott
+1830
+Edouart spent fifteen years touring England and in 1829 arrived in Edinburgh

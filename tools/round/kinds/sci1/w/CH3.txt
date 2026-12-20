@@ -1,0 +1,25 @@
+Record (https://commons.wikimedia.org/wiki/File:Galanthus_nivalis_flower_cross_section.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Cross section of flower of Galanthus nivalis.}}
+|date=1908
+|source=Types of Floral Mechanism – A Selection of Diagram and and Descriptions of Common Flowers
+Book published in 1908
+Biodiversity Heritage Library
+https://bibdigital.rjb.csic.es/viewer/15993/
+|author=Arthur Harry Church
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-US-expired}}
+
+[[Category:Galanthus nivalis - botanical illustrations]]
+
+From https://en.wikipedia.org/wiki/Arthur_Harry_Church (fetched 19 Dec 2026):
+l) degree in Botany he won in 1891 a scholarship to Jesus College, Oxford, obtaining a first-class Oxford degree in botany in 1894. He was a research fellow of Jesus College from 1908 to 1912 and University Reader in Botany from 1910 to 1930. He was elected as a Fellow of the Royal Society in 1921. His particular fields of interest were phyllotaxy, the development and arrangement of parts of the flower and one-celled sea plants. Church was chiefly interested in morphology and did not take much interest in evolutionary trees although he wrote on the adaptations involved in evolution of land plants in his work on the Thalassiophyta (1919). He was a fine illustrator and photographer, sometimes illus
+
+Evidence strings:
+Types of Floral Mechanism
+His particular fields of interest were phyllotaxy, the development and arrangement of parts of the flower

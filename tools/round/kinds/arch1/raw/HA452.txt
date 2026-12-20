@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{artwork
+|wikidata = 
+|title = {{title|lang=de|Der Weg des Genius}}
+|date = 1918
+|object type = painting  
+|medium = {{Oil on canvas}}
+|Gallery = Wenzel-Hablik-Museum, {{city|Itzehoe}}
+|id = catalogue no. 17
+|author = {{Creator:Wenzel Hablik}}
+|Source = http://www.ifg.uni-kiel.de/eckenundkanten/tafel28.html
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-auto-expired|deathyear=1934}}
+
+[[Category:Wenzel Hablik]]
+[[Category:Wenzel-Hablik-Museum]]

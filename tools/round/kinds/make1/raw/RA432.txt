@@ -1,0 +1,28 @@
+
+=={{int:Filedesc}}==
+{{Information
+|description={{en|1=''Title:'' Cutaway view of water-powered saw mill
+''Abstract/medium:'' 1 print : engraving.}}
+|date=1588
+|author=Miscellaneous Items in High Demand, PPOC, Library of Congress
+|source=Library of Congress
+* ''Catalog:'' https://lccn.loc.gov/2004671870
+* ''Image download:'' https://cdn.loc.gov/service/pnp/cph/3b10000/3b16000/3b16700/3b16706r.jpg
+* ''Original url:'' https://www.loc.gov/pictures/item/2004671870/
+|permission=No known restrictions on publication.{{LOC-image|id=cph.3b16706}}
+|other_versions=<gallery>
+Cutaway view of water-powered saw mill LCCN2004671870.tif|<div style="text-align:center">tif<br>1,244 × 1,536</div>
+</gallery>
+| other_fields = 
+{{Information field|name=Notes|value=
+*Illus. in: Le Diverse et Artificose Machine del Capitano Agostino Ramelli, 1588, oppos. p. 212.
+*This record contains unverified, old data from caption card.
+*Caption card tracings: B.I.; Incun.; Sawmills.}}
+{{Information field|name=Part of|value=prints and photographs division}}}}
+
+=={{int:License-header}}==
+{{PD-old-100-1923}}
+
+[[Category:Images uploaded by Fæ]]
+[[Category:Miscellaneous Items in High Demand, PPOC, Library of Congress]]
+[[Category:Agostino Ramelli]]

@@ -1,0 +1,151 @@
+=={{int:filedesc}}==
+{{Information
+|description='''Title''': {{fr|''L'Europe en ce moment – fantaisie politico-géographique'' (1872)}}
+{{en|{{space|2}}''Europe at the Moment – A Politico-Geographical Fantasy''}}
+<div style="margin-left:6em">
+{{fr|{{flagicon|France}} La carte satirique offre une vision critique de la situation politique en Europe à l'époque. En utilisant des représentations exagérées et des caricatures, la carte se moque des tensions politiques et des rivalités entre les nations européennes post-[[:fr:Guerre franco-allemande de 1870|guerre franco-prussienne]]. Chaque pays est dessiné sous forme de figures anthropomorphiques ou d'animaux symbolisant leurs caractéristiques nationales, leurs ambitions ou leurs faiblesses. Cette carte joue sur les stéréotypes et les préjugés pour refléter les alliances, les conflits, et l'instabilité de l'Europe, tout en soulignant l'absurdité des querelles géopolitiques de l'époque.}}
+
+{{en|{{space|3}}{{flagicon|UK}}The satirical map offers a critical view of the political situation in Europe at the time. Using exaggerated depictions and caricatures, the map pokes fun at the political tensions and rivalries between European nations after the [[:en:Franco-Prussian War|Franco-Prussian War]]. Each country is drawn as anthropomorphic figures or animals symbolizing their national characteristics, ambitions, or weaknesses. The map plays on stereotypes and prejudices to reflect Europe's alliances, conflicts, and instability, while highlighting the absurdity of the geopolitical quarrels of the time.}}</div>
+----
+'''Transcription:'''<br>
+<div style="margin-left:6em">
+{{fr|'''L'Europe''' — Cinquième partie du monde à laquelle les équilibristes font toujours perdre son équilibre. Très-menace en ce moment cet équilibre ! Comme toujours.}}
+
+{{en|{{space|2}}'''Europe''' — The fifth part of the world, whose balance is constantly upset by tightrope walkers. This balance is very threatened at the moment! As always.
+
+:::(''This passage satirically critiques the fragile state of political equilibrium in Europe, suggesting that those in charge of maintaining stability (the "tightrope walkers") are continuously destabilizing it. The remark, "the balance is always threatened", reflects the recurring state of tension and instability in European politics during that era.'')}}
+----
+{{fr|'''La Grèce''' — Pays de Périclès, de Socrate, de Platon, de Xénophon, de Sophocle et de Thémistocle {{nowrap| ... }} Ils ont un roi venu du Danemark à cause de la conformité du langage et des mœurs ! C'est le troisième successeur de Codrus ; second nœud de la question d'Orient ! Ils recommencent leur histoire par Hercule et Thésée, qui purgèrent le pays de brigands. Dieu veuille qu'ils reviennent à Périclès {{nowrap| ... }} nous en avons grand besoin.}}
+
+{{en|{{space|2}}'''Greece''' — The country of [[:en:Pericles|Pericles]], [[:en:Socrates|Socrates]], [[:en:Plato|Plato]], [[:en:Xenophon|Xenophon]], [[:en:Sophocles|Sophocles]], and [[:en:Themistocles|Themistocles]] {{nowrap| ... }} They have a king from Denmark, due to the similarity in language and customs! He is the third successor of [[:en:Codrus|Codrus]]; the second knot in the Eastern Question! They are restarting their history with [[:en:Hercules|Hercules]] and [[:en:Theseus|Theseus]], who rid the land of bandits. God willing, they will return to Pericles {{nowrap| ... }} we are in great need of him.
+
+:::(''This passage mixes satire and historical reference, highlighting Greece’s ancient cultural and philosophical legacy while satirizing the contemporary monarchy ([[:en:George I of Greece|King George I]], originally from Denmark). It reflects on the Eastern Question, which involved the decline of the Ottoman Empire and the strategic interests of European powers in the region. The wish to "return to Pericles" invokes a desire for a return to the golden age of leadership and democracy.'')}}
+----
+{{fr|'''Le Danemark''' — Mur mitoyen avec la Prusse qui l'accuse d'empiétement {{nowrap| ... }} et de troubler son eau.}}
+
+{{en|{{space|2}}'''Denmark''' — A shared wall with Prussia, which accuses it of encroachment {{nowrap| ... }} and of muddying its waters.
+
+:::(''This passage seems to satirically reference the tensions between Denmark and Prussia, possibly alluding to territorial disputes such as the Schleswig wars, where Prussia accused Denmark of overstepping its boundaries.'')
+----
+{{fr|'''La Prusse''' {{nowrap| ... }} — C'est l'Allemagne maintenant — L'Allemagne – C'est la Prusse {{nowrap| ... }} un peu la Bavière… tant soit peu le Wurtemberg {{nowrap| ... }} la Saxe à demi {{nowrap| ... }} Bade et les provinces rhénanes tout à fait {{nowrap| ... }} et ce qui viendra… L'Allemagne c'est toute la terre, elle met 365 jours à faire sa révolution autour du soleil qui est allemand, elle a une lune qui est allemande ; M. Bismark lui en promet une autre. On y mange du civet de lièvre à la compote de fraises, ses vinaigres sont très estimés et remplacent avantageusement le vin.}} }}
+
+{{en|{{space|2}}'''Prussia''' {{nowrap| ... }} — It is now Germany — Germany is [[:en:Prussia|Prussia]] {{nowrap| ... }} a little bit of [[:en:Bavaria|Bavaria]] {{nowrap| ... }} somewhat [[:en:Württemberg|Württemberg]] {{nowrap| ... }} half of [[:en:Saxony|Saxony]] {{nowrap| ... }} [[:en:Baden|Baden]] and the [[:en:Rhineland|Rhineland]] provinces entirely {{nowrap| ... }} and whatever else may come. Germany is the whole world; it takes 365 days to make its revolution around the sun, which is German, and it has a moon that is German; [[:en:Otto von Bismarck|Bismark]] (1815–1898) promises it another. They eat hare stew with strawberry compote there, and their vinegars are highly esteemed, making an excellent substitute for wine.
+
+:::(''This passage satirizes the dominance of Prussia within the newly unified Germany, underlining how the identity of "Germany" was largely subsumed by Prussian influence. It satirically exaggerates Germany's growing power under Bismarck, including a playful critique of German cuisine and its pragmatism, using vinegars instead of wine.'')}}
+----
+{{fr|'''La Russie''' — C'est aussi la Première Nation de l'Europe et du monde, puisque le czar le veut. Les Russes sont très-heureux, puisque le czar le veut, très civilisées, puisque le czar le veut  {{nowrap| ... }} et ils conquerront toute la terre, puisque le czar le veut, pour y répandre la civilisation et l'orthodoxie, puisque le czar le veut {{nowrap| ... }} }}
+
+{{en|{{space|2}}'''Russia''' — It is also the First Nation of Europe and the world, because the czar wills it. The Russians are very happy, because the czar wills it, very civilized, because the czar wills it  {{nowrap| ... }} and they will conquer the whole earth, because the czar wills it, to spread civilization and Orthodoxy, because the czar wills it {{nowrap| ... }}
+
+:::(''This passage uses irony to mock the autocratic power of the Russian Czar, [[:en:Alexander II of Russia|Alexander II]] (ruled from 1855 until his assassination in 1881), suggesting that everything in Russia, from happiness to civilization and even conquest, happens solely because the czar desires it. It's a critique of the centralized and authoritarian rule in Russia at the time. Russia is presented as a frozen wasteland dotted with [[:en:onion dome|onion-domed]] ({{smallcaps|Russian}}: {{lang|ru|[[:ru:луковичная глава|луковичная глава]]}}) churches, where all actions occur "because the czar wills it." The [[:en:Ottoman Empire|Ottoman Empire]] is represented by a figure embodying Eastern decadence — an Ottoman man attended by elegantly dressed women catering to his whims.'')}}
+----
+{{fr|'''L'Autriche''' — Empire de pièces et de morceaux mal joints, toujours occupé, à se recoudre et à se repriser. Quand la Bohême est bien ajustée, la Croatie se défile et la Slavonie subit un accroc {{nowrap| ... }} et toujours la Gallicie se dénoue {{nowrap| ... }} Ce n'est pas étonnant que ce soit le pays des quartiers : il en faut seize au moins pour entrer à la cour. On voit quelques Autrichiens à Vienne, mais ils y sont aussi rares que les Turcs à Constantinople {{nowrap| ... }} L'Autriche est sur son déclin, dit-on {{nowrap| ... }} Non ! c'est sa manière d'arriver {{nowrap| ... }} par plan incliné.}}
+
+{{en|{{space|2}}'''Austria''' — An empire of mismatched pieces and poorly joined fragments, always busy mending and patching itself up. When Bohemia is properly adjusted, Croatia slips away, Slavonia suffers a tear {{nowrap| ... }} and Galicia is constantly coming undone. It’s no wonder this is the land of quarters: it takes at least sixteen to gain access to the court. You see a few Austrians in Vienna, but they are as rare as Turks in Constantinople {{nowrap| ... }} They say Austria is in decline {{nowrap| ... }} No! It's simply her way of arriving {{nowrap| ... }} on a downward slope.
+
+:::(''This passage uses satire to describe Austria as an empire struggling to hold together its diverse regions, highlighting its internal disunity and political complexity. The commentary on its "decline" being a gradual process hints at Austria's precarious position in Europe at the time''.)}}
+----
+{{fr|'''La Belgique''' — Les voisins de tout le monde, le refuge de tout le monde {{nowrap| ... }} et qu'on a centralisée pour déversoir. Nation hongre ! et bien heureuse ! Toutes les passions leur étant interdites, elle vit tranquille. On y est convenu d'être catholique d'un côté et libéral de l'aure {{nowrap| ... }} et on se jette les livres de messe par la tête. Histoire de s'amuser !
+
+::: '''La Hollande''' — C'est toujours Téniers, van Ostade, Potter, Ruysdaël, et le Schiedam, et la banque et les tulipes, et le lavage, et les arbres peints {{nowrap| ... }} et un roi {{nowrap| ... }} parce que dans une bonne maison il faut bien un roi.}}
+
+
+{{en|{{space|2}}'''Belgium''' — Everyone's neighbors, everyone's refuge {{nowrap| ... }} and which has been centralized as a dumping ground. A gelded nation! and very happy! Since all passions are forbidden, it lives peacefully. It has been agreed to be Catholic on one side and liberal on the other {{nowrap| ... }} and they throw prayer books at each other's heads. Just for fun!
+
+::: '''The Netherlands''' — It's still Teniers, van Ostade, Potter, Ruysdael, Schiedam, the bank, the tulips, the washing, the painted trees {{nowrap| ... }} and a king {{nowrap| ... }} because in a proper household, one must have a king.
+
+:::(''This passage attempts humor and satire to depict Belgium as a neutral, peaceful nation, with internal contradictions between its Catholic and liberal factions, while the Netherlands is portrayed as a stable, picturesque country with its art, trade, and monarchy.'')}}
+----
+{{fr|'''La Suisse''' — Le "[[:fr:Ranz des Vaches|ranz des vaches]] de la démocratie.}}
+
+{{en|{{space|2}}'''Switzerland''' — The "[[:en:Ranz des Vaches]]" [Cowherd Song]s call of democracy.
+
+::: (''The phrase "ranz des vaches" refers to a traditional Swiss cowherd's song, often associated with the Swiss Alps. In this context, it is possible being used as a metaphor for Switzerland’s calm, steady, and perhaps pastoral democratic traditions. The simplicity of the image contrasts with the often turbulent political landscape of other nations.'')}} 
+----
+{{fr|'''La France''' — Cherche depuis quinze mois un gouvernement parmi ses vieilles défroqués, aucun ne lui va ; tous sont trop grands, trop petits, trop étroits ou trop usés. On croit que par coquetterie elle prolonge son deuil qui lui sied à ravir et la fait plus grande !  Les autres nations qui s'apitoyaient sur elle, commencent à jaser et attendent avec anxiété ce que la France décidera, pour savoir ce qu'elles-mêmes deviendront.}}
+
+{{en|{{space|2}}'''France''' — For the past fifteen months, she has been searching for a government among her old cast-offs, but none seem to fit; they are all either too big, too small, too narrow, or too worn. It is believed that, out of vanity, she prolongs her mourning, which suits her beautifully and makes her appear grander! The other nations, who once pitied her, are beginning to gossip and now anxiously await what France will decide, in order to know what their own fate will be.
+
+::: (''This passage uses a metaphor to describe France's political difficulties following the [[:en:Franco-Prussian War|Franco-Prussian War]], with an emphasis on the nation's uncertain future and its influence on the rest of Europe'')}}
+----
+{{fr|'''L'Angleterre''' – Elle aussi est la Première Nation du monde, de par le coton. Amie des forts, pourvu qu'ils soient très-forts, protectrice des faibles, pourvu qu'ls soient très-faibles. Guerres au comptant, civilisation avec escompte. On y traite de gré à gré pour les révolutions au dehors sur la base du libre échange. Séparée de la France par le Times et la Manche.}}
+
+{{en|{{space|2}}'''England''' – She too is the first nation of the world, thanks to cotton. Friend of the strong, provided they are very strong, protectress of the weak, provided they are very weak. Cash wars, civilization with discount. Revolutions abroad are dealt with over-the-counter on the basis of free trade. Separated from France by ''[[:en:The Times|The Times]]'' and the [[:en:English Channel|Channel]].
+
+:::("This passage satirizes England's imperial and economic power, particularly its role in global trade, diplomacy, and conflict during the 19th century. It highlights England's pragmatic approach to international relations, emphasizing support for the strong and weak only when it benefits England. The mention of "wars paid in cash" and "civilization at a discount" mocks England's transactional approach to both warfare and its perceived mission to spread civilization. The reference to being "separated from France by the Times and the Channel" adds a humorous touch, suggesting that English media and geographical separation reinforce a divide between the two nations.)}}
+----
+{{fr|'''L'Espagne''' – Toujours les castagnettes militaires et le fandango des guerres civiles. Les prétendants y jouent aux quatre coins, les républicains sont les banderillos ; dans cette course de taureaux, ils agitent de petits drapeaux rouges {{nowrap|...}} et se sauvent. On y change plus souvent de rois que de linge. Grand peuple constitué en guerre civile ! Les conservateurs s'y nomment guérilleros et descendent de Pélasge.}}
+
+{{en|{{space|2}}'''Spain''' – Always the military castanets and the fandango of civil wars. The pretenders play at the four corners, while the republicans act as the banderilleros; in this bullfight, they wave small red flags {{nowrap|...}} and then flee. They change kings more often than their clothes. A great nation made up of civil war! The conservatives call themselves guerrilleros and claim descent from [[:en:Pelasgians|Pelasgians]].}}
+
+<ol type="1" start="1">
+<ol type="1" start="1">
+<ol type="1" start="1"><li>"Programme saison d'été 1872" [Summer season program 1872]</li>
+<li>"Rassemblémentados"</li>
+<li>"Boléros"</li>
+<li>"Mientos" [Mysteries]</li>
+<li>"Pronuncia"</li>
+<li>"Baladas dans les montagnes" [Walks in the mountains]</li>
+<li>"Viva Carlos"</li>
+<li>"Vale Fandango" ["okay" or "all right" (colloquially) Fandango]</li></ol></ol></ol>
+:::''The above key words in the Spain section of the map satirically references cultural elements of 1872, like boleros and fandangos, along with some commentary on political figures or events. "Viva Carlos" possibly refers to supporters of [[:en:Don Carlos|Don Carlos]] during the [[:en:Infante Carlos María Isidro of Spain|Carlist Wars]]. "Rassemblémentados" seems to be a playful fusion of "rassemblement" (gathering) and "-ados" (perhaps suggesting adolescents, though contextually it seems to be referring to gatherings). "Mientos" may be a shortened or whimsical word related to Spanish terms like "movimientos." "Vale Fandango" might be sarcastically mocking (or celebrating) Spain's culture during a time of political upheaval.''
+----
+{{fr|'''La Turquie''' — Une loque bigarrée sur laquelle tout le monde tire et dont les morceaux restent à la main. L'intégrité de l'empire ottoman ! c'est la formule consacrée ! Encore une nécessité du fameux équilibre ! Et l'intégrité des fonctionnaires ! {{nowrap| ... }} Corollaire : la meilleure condition de stabilité pour un pouvoir, c'est la mort.}}
+
+{{en|{{space|2}}'''Turkey''' — A patchwork rag that everyone is pulling at, with pieces left in their hands. The integrity of the Ottoman Empire! That’s the established formula! Yet another necessity for the so-called balance of power! And the integrity of the officials! {{nowrap| ... }} Corollary: the best condition for stability in a government is death.
+
+::: (''This passage uses sharp satire to criticize the weakened state of the Ottoman Empire, often referred to as the "[[:en:Sick Man of Europe|Sick Man of Europe]]" during the [[:en:19th century|19th century]]. It mocks the concept of maintaining the empire's "integrity" for the sake of European balance of power while hinting at corruption among officials. The final line suggests that true stability in such a regime only comes with its end.'')}}
+
+----
+{{fr|'''L'Italie''' — Selon M. [[:fr:Luigi Carlo Farini|Farini]], la première nation d'Europe, au moins par ancienneté, M. [[:fr:Francesco Crispi|Crispi]] est du même avis pour de plus sérieux motifs. Elle a l'univers à revendiquer et soyez-surs qu'elle le fera un jour ou l'autre{{nowrap| ... }} et que cette fois la France ne sera pas assez ingrate pour oublier qu'elle fut conquise par Jules César{{nowrap| ... }} Il n'est donc pas étonnant que la Prusse la caresse et qu'elle caresse la Prusse… entre maitres du monde!!!}}
+
+{{en|{{space|2}}'''Italy''' — According to Mr. [[:en:Luigi Carlo Farini|Farini]] [1812–1866], the first nation of Europe, at least in terms of antiquity, and [[:en:Francesco Crispi|Crispi]] [1818–1901] shares this opinion, for more serious reasons. She has the entire world to reclaim, and rest assured, she will do so sooner or later {{nowrap| ... }} and this time France will not be ungrateful enough to forget that it was conquered by [[:en:Julius Caesar|Julius Caesar]] {{nowrap| ... }} It is therefore no surprise that Prussia flatters her and she flatters Prussia {{nowrap| ... }} among the masters of the world!!!
+
+::: (''This passage satirically emphasizes Italy’s historical significance, referencing its ancient Roman legacy. It satirizes the nationalist rhetoric of the time, highlighting Italy’s ambition to reclaim global influence, and also mocks the diplomatic relationships, particularly with Prussia, implying a mutual recognition of grandeur between these "masters of the world."'')}}</div>
+----
+<div style="padding-left: 30px; text-indent: -30px;" >'''[[:en:Graticule (cartography)|Graticule]] – Curved [[:en:latitude|latitude]] and [[:en:longitude|longitude]] lines'''</div>
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >'''Latitude lines''' ('''horizontal, concave-down'''): The concave-down curvature of the horizontal latitude lines, whether accurate, reflect the globe's curvature – similar to a [[:en:Conformal map|conformal]] projection on a traditional map. The parallels of latitude curve similarly, reflecting the geometry of the Earth.</div>
+
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >'''Longitude lines''' ('''concave-left to concave-right'''): The gradual shift from concave-left to concave-right among the longitude lines is characteristic of many projections, particularly in those that attempt to preserve angular relationships (like conformal projections). These concave lines are more pronounced at the edges of the map and gradually flatten toward the center, indicating an effort to simulate the spherical nature of the Earth. This is not typically seen in simple projections like the Mercator, which tends to keep lines of longitude straight. It is possible that Yves & Barret were either loosely following a conformal projection or exaggerating these curves to enhance the sense of Europe being a central focal point on the map.</div>
+
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >'''Scientific perspective'''</div>
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >[[:en:Carl Friedrich Gauss|Carl Friedrich Gauss]] (1777–1855) developed principles related to conformal mapping in the early 19th century. Traditional conformal projections, particularly those derived from [[:en:Gerardus Mercator|Mercator]]'s work, date back to the 16th century.</div>
+
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >'''[[:en:Prime meridian|Prime meridian]] placement'''</div>
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >The Prime Meridian does not pass through Greenwich. When Yves & Barret's map was published, 1872, several different prime meridians were in use, including ones through Paris and Rome. The [[:en:International Meridian Conference|International Meridian Conference]] of 1884 officially established [[:en:Greenwich Mean Time|Greenwich]] as the Prime Meridian.</div>
+----
+|date=1872
+|source=
+{{fr|'''Publication originale''' – La carte a été publiée dans le magazine parisien ''[[:fr:La Vie parisienne (magazine)|La Vie Parisienne]]'', le 6 juillet 1872.}}
+{{en|{{space|2}}'''Original publication''' – The map was published in the Parisian magazine ''[[:en:La Vie Parisienne (magazine)|La Vie Parisienne]]'', July 6, 1872.}}
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" ><hr style="width: 2in;" /></div>
+<div style="margin-left:6em; padding-left: 30px; text-indent: -30px;" >
+: {{cite journal |date=July 6, 1872 |editor1-last=Marcelin (''aka'' Émile Planat; 1829–1887) |editor1-link=:fr:Marcelin (caricaturiste) |title=L'Europe en ce moment – fantaisie politico-géographique |journal=[[:fr:La Vie parisienne (magazine)|La Vie Parisienne]] |series="Mœurs élégantes, choses du jour, fantaisies, voyages, théâtres-musique-beaux-arts, sport-modes" [Elegant manners, current affairs, fantasies, travels, theater-music-fine arts, sports-fashions] |lang=fr |type=weekly |volume=10 |issue=27 |pages=424–425 }} Retrieved October 8, 2024. {{OCLC|6236763|show=all}} (journal); {{OCLC|953572701}} (uncolored map).
+<ol type="i" start="1">
+<ol type="i" start="1">
+<li>{{cite book |title=''Via Gallica'' |url=https://gallica.bnf.fr/ark:/12148/bpt6k1253230s/f126.item |type=[[BnF]] → [[Gallica]] }} [[File:Lock-green.svg|9px]] <small>([[:en:Open_access#Free_access|{{small caps|Free Access}}]])</small></li></ol></ol>
+<hr style="width: 2in;" /></div>
+
+<ol type="i" start="1">
+<ol type="A" start="1">
+<li>{{URL|https://www.geographicus.com/P/AntiqueMap/europepolitico-yvesbarret-1872}}<li>
+<li>{{cite book |ref={{SfnRef|Geographicus. "Description",|1872}} |title=''Geographicus. "Description":'' L'Europe en Ce Moment – Fantaise Politico-Géographique. |url=https://www.geographicus.com/P/AntiqueMap/europepolitico-yvesbarret-1872 |access-date=October 4, 2024 |location=Brooklyn |publisher=[[:c:Commons:Geographicus|Geographicus Rare Antique Maps]] }} Retrieved October 7, 2024.</li>
+<li>{{cite book |ref={{SfnRef|Geographicus ("Yves et Barret")|}} |title=''"Yves et Barret"'' |url=https://www.geographicus.com/P/ctgy&Category_Code=yvesbarret |access-date=October 4, 2024 |location=Brooklyn |publisher=[[:c:Commons:Geographicus|Geographicus Rare Antique Maps]] }}</li></ol></ol>
+{{refend}}
+|author=<div style="margin-left:5em; padding-left: 30px; text-indent: -30px;">
+[[:en:Louis Ernest Lesage|Sahib]] (''pseudonym'' of Louis Ernest Lesage; 1847–1919) (illustrator).</div>
+<div style="margin-left:5em; padding-left: 30px; text-indent: -30px;">
+Yves & Barret, Sc. ['''Français''' : "Sc." = "sculpteur" ou "sculpsit". '''English''': "engraver".]</div> 
+|permission=
+|other_versions=[[File:1872 satirical map - L'Europe en Ce Moment - Fantaise Politico-Géographique.png|100px]] (png)
+[[File:Yves & Barret L'Europe en ce Moment 1872 Cornell CUL PJM 2082 01.jpg|100px]] (jpg)
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:19th-century satirical maps|1872]]
+[[Category:French-language maps of Europe]]
+[[Category:1872 maps of Europe]]
+[[Category:1872 caricatures of France]]
+[[Category:Yves & Barret maps]]

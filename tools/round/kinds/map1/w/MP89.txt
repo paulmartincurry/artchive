@@ -1,0 +1,54 @@
+Record (https://commons.wikimedia.org/wiki/File:Nouvelle_carte_d'Europe_dress%C3%A9e_pour_1870_-_carte_dr%C3%B4latique_d'Europe_pour_1870._-_estampe_-_dress%C3%A9e_par_Hadol_%3B_Marchandeau_305,_rue_S%C2%A6t%C2%A6_Denis_-_btv1b53028721h.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Hadol, Paul (1835-1875). Graveur
+Marchandeau (18..-18.. ; graveur). Auteur du texte
+ |title              = Nouvelle carte d'Europe dressée pour 1870 : carte drôlatique d'Europe pour 1870. : [estampe] / dressée par Hadol ; Marchandeau 305, rue S¦t¦ Denis
+ |description        = {{fr|1=Sujet : Europe -- Cartes et plans
+Europe -- Présidents et chefs d'état
+Caricatures et dessins humoristiques -- 19e siècle
+Référence bibliographique : De Vinck, 20021
+Appartient à l’ensemble documentaire : Est19Vinck
+Éditeur : Imprimerie Vallée (Paris)}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = 1870
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=24,5|height=38,7}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice de recueil : http://catalogue.bnf.fr/ark:/12148/cb387931712<br />
+Appartient à : [Recueil. Collection de Vinck. Un siècle d'histoire de France par l'estampe, 1770-1870. Vol. 167 (pièces 19968-20071), Guerre de 1870, Siège de Paris]<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402789580}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FT 4-QB-370 (167)}}
+{{ARK-BNF|ark:/12148/btv1b53028721h}}
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1875}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Files from Gallica needing categories (images of 1870)]]
+
+From https://en.wikipedia.org/wiki/Paul_Hadol (fetched 19 Dec 2026):
+ipse (under his real name) and with Mailly and Baillard under the pseudonym White. A former customs employee, he illustrated novels, theater posters, and satire series (Actualités (Actualities), Mon Musée des Souverains (My Museum of Sovereigns)), which portrayed the political rulers of his period. During the 1870 war he published La Ménagerie impériale (The Imperial Zoo) - caricatures which placed the heads of members of the disgraced Bonaparte family and their conspirators on the bodies of animals. The series begins with the former Emperor Napoléon III as a vulture, clutching in his claws the bleeding body of France. He is described by the capti
+
+Evidence strings:
+Hadol, Paul
+1870
+During the 1870 war he published La Ménagerie impériale

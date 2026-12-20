@@ -1,0 +1,141 @@
+source_created: 2000-06-28T00:00:00Z
+restriction: Restricted access. For reference access, please use the digital images in the online catalog to preserve the fragile original items.
+resource_links: https://hdl.loc.gov/loc.pnp/ppmsc.04429
+resource_links: https://hdl.loc.gov/loc.pnp/prokc.21520
+resource_links: https://hdl.loc.gov/loc.pnp/prok.11520
+resource_links: https://hdl.loc.gov/loc.pnp/prok.01520
+title: Cha nai a  fabrika v Chakvi e . Master kitaet s  Lau-Dzhen -Dzhau
+medium_brief: 1 negative (3 frames) :
+service_medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429r.jpg
+collections.code: prok
+collections.link: https://www.loc.gov/pictures/collection/prok/
+collections.title: Prokudin-Gorskii Collection
+link: https://www.loc.gov/pictures/item/2018679751/
+other_control_numbers: 20769910
+other_control_numbers: prk2000001013
+notes.note: Caption label from exhibit of digital copy in "The Empire That Was Russia" (2001) Ethnic Diversity: Chinese Foreman at the Chakva Tea Farm. A Chinese foreman poses with established tea plants and new plantings at a tea farm and processing plant in Chakva, a small town just north of Batumi. The semi-tropical climate of the Black Sea coast in modern-day Georgia was ideal for growing tea.
+notes.note: Credit line: Prokudin-Gorski  photograph collection, Library of Congress, Prints and Photographs Division.
+notes.note: Corresponding photographic print is in album: Views in the Caucasus and Black Sea area, Russian Empire, LOT 10336, no. 111.
+notes.note: Digital color rendering and retouching by Walt Frankhauser, WalterStudio, 2000-2001.
+notes.note: Digital color composite made for the Library by Blaise Ag era y Arcas, 2004.
+notes.note: General information about the Prokudin-Gorski  photograph collection is available at: https://hdl.loc.gov/loc.pnp/pp.prok
+notes.note: Forms part of: Prokudin-Gorski  photograph collection (Library of Congress).
+modified: 2020-10-06T07:58:42Z
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Color%20separation%20negatives.
+formats.title: Color separation negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.
+formats.title: Glass negatives.
+formats.link: https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.
+formats.title: Portrait photographs.
+marc: https://www.loc.gov/pictures/item/2018679751/marc/
+mediums.medium: 1 negative (3 frames) : glass, b&w, three-color separation ; 24 x 9 cm.
+group_has_items: False
+thumb_gallery: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429_150px.jpg
+rights_information: No known restrictions on publication. For additional information on commercial use, see "Prokudin-Gorskii...," https://hdl.loc.gov/loc.pnp/res.237.prok
+display_offsite: True
+created_published: [between 1905 and 1915]
+title_translation: Tea factory in Chakva. Chinese foreman Lau-Dzhen-Dzhau
+id: 2018679751
+raw_collections: diof
+raw_collections: intldl
+raw_collections: minload
+raw_collections: mtfpgp
+raw_collections: mtfront
+raw_collections: pp
+raw_collections: prok
+raw_collections: si
+call_number: LC-P87- 7053 [P&P] LOT 10336,
+sort_date: 1905
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Tea.
+subjects.title: Tea.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Tea%20industry.
+subjects.title: Tea industry.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Chinese--Men.
+subjects.title: Chinese--Men.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Caucasus.
+subjects.title: Caucasus.
+subjects.link: https://www.loc.gov/pictures/related/?fi=subject&q=Georgia%20%28Republic%29--Chakva.
+subjects.title: Georgia (Republic)--Chakva.
+source_modified: 2020-09-21T21:07:21Z
+part_of: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944. Prokudin-Gorski  Collection (Library of Congress)
+reproduction_number: LC-DIG-ppmsc-04429 (digital color rendering from digital files from glass neg.)
+LC-DIG-prokc-21520 (digital color composite from digital file from glass neg.)
+LC-DIG-prok-11520 (detail of digital file showing single frame from glass neg.)
+LC-DIG-prok-01520 (digital file from glass neg.)
+repository: Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA
+service_low: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429_150px.jpg
+date: [between 1905 and 1915]
+created: 2020-10-06T07:58:34Z
+control_number: 2018679751
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Caucasus
+place.title: Caucasus
+place.link: https://www.loc.gov/pictures/related/?fi=place&q=Georgia%20%28Republic%29--Chakva
+place.title: Georgia (Republic)--Chakva
+creators.link: https://www.loc.gov/pictures/related/?fi=name&q=Prokudin-Gorski%20%2C%20Serge%20%20Mikha%20lovich%2C%201863-1944
+creators.role: photographer
+creators.title: Prokudin-Gorski , Serge  Mikha lovich, 1863-1944
+created_published_date: [between 1905 and 1915]
+resource.note: digital color rendering from digital files from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/ppmsc.04429
+resource.medium_s: 168885
+resource.small_s: 14938
+resource.large: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429v.jpg
+resource.item: 04429
+resource.larger_s: 26697396
+resource.large_s: 360800
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/ppmsc/04400/04429u.tif
+resource.aggregate: ppmsc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/ppmsc/04400/04429_150px.jpg
+resource.id: ppmsc.04429
+resource.link: https://www.loc.gov/pictures/resource/ppmsc.04429/
+resource.note: digital color composite from digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21520r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prokc.21520
+resource.medium_s: 167790
+resource.small_s: 79126
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21520v.jpg
+resource.item: 21520
+resource.larger_s: 41490582
+resource.large_s: 870089
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prokc/21500/21520u.tif
+resource.aggregate: prokc
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prokc/21500/21520_150px.jpg
+resource.id: prokc.21520
+resource.link: https://www.loc.gov/pictures/resource/prokc.21520/
+resource.note: detail of digital file showing single frame from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11520r.jpg
+resource.largest: https://memory.loc.gov/pp/notdig.gif
+resource.largest_s: 0
+resource.url: https://hdl.loc.gov/loc.pnp/prok.11520
+resource.medium_s: 95331
+resource.small_s: 7261
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11520v.jpg
+resource.item: 11520
+resource.larger_s: 12293182
+resource.large_s: 424551
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/11500/11520u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/11500/11520_150px.jpg
+resource.id: prok.11520
+resource.link: https://www.loc.gov/pictures/resource/prok.11520/
+resource.note: digital file from glass neg.
+resource.medium: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01520r.jpg
+resource.largest: https://tile.loc.gov/storage-services/master/pnp/prok/01500/01520a.tif
+resource.largest_s: 72063054
+resource.url: https://hdl.loc.gov/loc.pnp/prok.01520
+resource.medium_s: 45971
+resource.small_s: 3605
+resource.large: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01520v.jpg
+resource.item: 01520
+resource.larger_s: 36065610
+resource.large_s: 218701
+resource.larger: https://tile.loc.gov/storage-services/master/pnp/prok/01500/01520u.tif
+resource.aggregate: prok
+resource.small: https://tile.loc.gov/storage-services/service/pnp/prok/01500/01520_150px.jpg
+resource.id: prok.01520
+resource.link: https://www.loc.gov/pictures/resource/prok.01520/

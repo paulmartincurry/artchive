@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Fashion illustration for ''Les Robes de Paul Poiret'', p. 15
+|Source=[https://archive.org/stream/robesdePaulPoir00Irib#page/n14/mode/1up Internet Archive]
+|Date=1908
+|Author=Paul Iribe
+|Permission=
+|other_versions=
+}}
+
+
+
+
+== {{int:license-header}} ==
+{{PD-old-70-1923}}
+
+[[Category:Les Robes de Paul Poiret by Iribe, 1908]]

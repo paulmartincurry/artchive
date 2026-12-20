@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:A_Lincoln's_Im'd_Manner_of_Buoying_Vessels_-_NARA_-_102278487.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = A Lincoln's Im'd Manner of Buoying Vessels
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 102278487
+ | Local identifier        = 241-PATENTUT-6469
+ | Creator                 = Department of the Interior. Patent Office. (1849 - 1925)
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = 1849-05-22
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings, 1837 - 1911
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = 
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+[[Category:Abraham Lincoln's patent]]
+
+From https://en.wikipedia.org/wiki/Abraham_Lincoln (fetched 19 Dec 2026):
+actice, according to Donald, Lincoln handled "virtually every kind of business that could come before a prairie lawyer".{{sfn|Donald|1996|p=96}} He dealt with many transportation cases in the midst of the nation's western expansion, particularly river barge conflicts under the new railroad bridges. In 1849 he received a patent for a flotation device for the movement of riverboats in shallow water.{{sfn|Emerson|2009|pp=27–28}} His patent was never commercialized, but it made Lincoln the only president to hold a patent.{{sfn|Emerson|2009|pp=27–28}} Lincoln initially favored riverboat legal interests, but he represented whoever hired him.{{sfnm|Donald|1996|1pp=156–157|Burlingame|2008|2loc=vol. 
+
+From https://en.wikipedia.org/wiki/Abraham_Lincoln (fetched 19 Dec 2026):
+ld|1996|p=96}} He dealt with many transportation cases in the midst of the nation's western expansion, particularly river barge conflicts under the new railroad bridges. In 1849 he received a patent for a flotation device for the movement of riverboats in shallow water.{{sfn|Emerson|2009|pp=27–28}} His patent was never commercialized, but it made Lincoln the only president to hold a patent.{{sfn|Emerson|2009|pp=27–28}} Lincoln initially favored riverboat legal interests, but he represented whoever hired him.{{sfnm|Donald|1996|1pp=156–157|Burlingame|2008|2loc=vol. 1 p. 253}} He represented a bridge company against a riverboat company in Hurd v. Rock Island Bridge Company, a l
+
+Evidence strings:
+Date = 1849-05-22
+In 1849 he received a patent for a flotation device for the movement of riverboats in shallow water.
+His patent was never commercialized, but it made Lincoln the only president to hold

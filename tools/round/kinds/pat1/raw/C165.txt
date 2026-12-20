@@ -1,0 +1,29 @@
+== {{int:filedesc}} ==
+{{NARA-image-full
+ | Title                   = Patent Drawing for Pierre Lallement's Improvement in Velocipedes
+ | Scope and content       = 
+ | General notes           = 
+ | NAID                    = 6277639
+ | Local identifier        = 
+ | Creator                 = Department of the Interior. Patent Office. 1849-1925
+ | Creator NAID            = 10480220
+ | Author                  = 
+ | Location                = National Archives at College Park - Archives II (College Park, MD)
+ | Date                    = {{date|1866||}}
+ | Record group            = Record Group 241: Records of the Patent and Trademark Office
+ | Record group NAID       = 568
+ | Series                  = Utility Patent Drawings
+ | Series NAID             = 305888
+ | File unit               = 
+ | File unit NAID          = 
+ | Variant control numbers = Other Identifier: 25723<br/>Agency-Assigned Identifier: 59,915
+ | Other versions          =
+ | Other pages             = 
+}}
+
+=={{int:license-header}}==
+
+{{NARA-cooperation}}
+{{PD-USGov}}
+
+[[Category:History of cycling in the Netherlands]]

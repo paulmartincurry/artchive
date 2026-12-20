@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Charles_Minard_-_1858_-_Carte_figurative_et_approximative_des_quantit%C3%A9s_de_viandes_de_boucherie_envoy%C3%A9es_sur_pied_par_les_d%C3%A9partements_et_consommateurs_%C3%A0_Paris.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Figurative and approximate map of the quantities of butcher's meat sent by departments and consumers in Paris}}
+|date=1858
+|source=https://gallica.bnf.fr/ark:/12148/btv1b52510176m
+|author={{Agent|role=author|creator=Charles Joseph Minard}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-auto-expired |deathyear= 1870}}
+
+[[Category:Carte figurative et approximative des quantités de viandes de boucherie envoyées sur pied par les départements et consommées à Paris]]
+
+From https://en.wikipedia.org/wiki/Flow_map (fetched 19 Dec 2026):
+ engineer Henry Drury Harness, published in 1838 as part of a report on the potential for railroad construction in Ireland, showing the quantity of cargo traffic by road and canal. In subsequent years, others experimented with the technique in Europe, until it was mastered by Charles Joseph Minard. During the 1850s and 1860s, Minard published forty-two flow maps on a wide variety of topics among his cartes figuratives. Among these is his 1869 map of the French invasion of Russia in 1812-1813, which has been called "the best statistical graphic ever drawn." Many of Minard's maps use design techniques that have yet to be improved upon, even in the age of com
+
+Evidence strings:
+Figurative and approximate map of the quantities of butcher's meat
+During the 1850s and 1860s, Minard published forty-two flow maps

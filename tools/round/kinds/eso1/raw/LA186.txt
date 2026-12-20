@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Salamander (legendary creature) (Emblem X from the "Book of Lambspring" in the ''[[wikipedia:Musaeum Hermeticum|Musaeum Hermeticum]]'' (1679), p. 361)
+|Source=https://www.gutenberg.org/cache/epub/14218/images/fig15.jpg{{Gutenberg|14218|The Story of Alchemy and the Beginnings of Chemistry|M. M. Pattison Muir}}
+|Date=1913
+|Author=M. M. Pattison Muir
+|Permission=Project Gutenberg Public Domain
+|other_versions=https://archive.org/stream/musaeumhermeticu00meri#page/361/mode/1up<gallery>
+Musaeum Hermeticum 1678 p 361 Fire 0053.JPG|Figure 10 from "Lapide Philosophico" by Lambsprinck in ''Musaeum Hermeticum'' 1678 page 361 
+</gallery>
+}}
+[[Category:Files from Project Gutenberg]]
+[[Category:Salamandra salamandra (illustrations)]]
+[[Category:Salamanders (Elementals)]]
+
+== {{int:license-header}} ==
+{{PD-old}}

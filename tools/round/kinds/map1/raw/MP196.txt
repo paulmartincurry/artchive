@@ -1,0 +1,34 @@
+=={{int:filedesc}}==
+{{Artwork
+ |artist = Niccolò Nelli
+ |author = 
+ |title = ''The Land of Cockaigne ''
+ |description = 
+ |date = 1564
+ |medium = {{technique|etching}}
+ |dimensions = plate: 4.7 x 53.6 cm (16 x 21 1/8 in.)
+sheet: 43.2 x 65.3 cm (17 x 25 11/16 in.)
+ |institution = {{Institution:National Gallery of Art}}
+ |department = 
+ |place of discovery = 
+ |object history = 
+ |exhibition history = 
+ |credit line = Rosenwald Collection
+ |inscriptions = 
+ |notes = 
+ |accession number = 1964.8.1349
+ |place of creation = 
+ |source = https://purl.org/nga/collection/artobject/48501 {{Template:NGADC}}
+ |permission = {{CC0}}
+ |other_versions = 
+ |references = 
+ |wikidata = 
+}}
+
+=={{int:license-header}}==
+{{CC0}}
+
+[[Category:Etchings in the National Gallery of Art (Washington, D.C.)]]
+[[Category:Uploaded with pattypan]]
+[[Category:Niccolò Nelli]]
+[[Category:Old maps of Cockaigne]]

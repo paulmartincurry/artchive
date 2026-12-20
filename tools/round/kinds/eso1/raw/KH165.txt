@@ -1,0 +1,23 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{title|The hermaphrodite}}<br />
+engraving pictured in the book ''[[Amphitheatrum sapientiae aeternae]]'' written by Heinrich Khunrath
+|Source=https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/
+|Date=1595
+|Author=Hans Vredman de Vries?
+|Permission=
+|other_versions=
+}}
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Amphitheatrum sapientiae aeternae]]
+[[Category:Round engravings]]
+[[Category:1595 in art]]
+[[Category:16th-century engravings]]
+
+[[Category:Androgyny in art]]
+[[Category:Book illustrations]]
+[[Category:Template:artwork possible]]
+[[Category:Uploads by Mattes from external sources]]
+[[Category:File uploads by User:Mattes (flat)]]

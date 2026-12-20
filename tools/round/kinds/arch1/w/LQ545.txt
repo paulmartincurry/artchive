@@ -1,0 +1,50 @@
+Record (https://commons.wikimedia.org/wiki/File:51.La_merveilleuse_grote_oc%C3%A9anitides_%C3%A0_trois_%C3%A9tage,_est_situ%C3%A9e_au_bout_du_cloitre_%C3%A0_partere_ou_%C3%A0_miroir_d'eau_couverts_d'oiseaux,_et_en_face_du_labyrinthe_-_figure_138_-_dessin_-_Jn_Jques_Le_Queu..._-_btv1b53165945c_(1_of_2).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{LargeImage}}
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 51.La merveilleuse grote océanitides à trois étage, est située au bout du cloitre à partere ou à miroir d'eau couverts d'oiseaux, et en face du labyrinthe : [figure 138] : [dessin] / Jn Jques Le Queu inv. et delin.
+{{Alternate titles|Grotte des Océanides}}
+ |description        = {{fr|1=Sujet : Vues d'architecture
+Référence bibliographique : Paris, Petit-Palais, 58
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1777|1825}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=43,8|height=30,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 51<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb402907865}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b53165945c}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+{{PD-US-expired}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Drawings of buildings from Gallica]]
+[[Category:Jean-Jacques Lequeu]]
+
+From https://en.wikipedia.org/wiki/Jean-Jacques_Lequeu (fetched 19 Dec 2026):
+period of "visionary architecture" which developed in the period leading up to the French Revolution. This was directly influenced by the great competitions organised by the École des Beaux-Arts. These competitions encouraged entries comprising massive buildings unfettered by budgetary constraints. This resulted in scores of designs for vast and impressive buildings which had little connection with the real world and remained "paper architecture". Architects of this genre include Claude-Nicolas Ledoux, Étienne-Louis Boullée, and Antoine Vaudoyer; most of these, like Lequeu, are more famous for their unbuilt works than for buildings actually constructed. Most of his drawings can be found at the Bibliothèque nationale de France. Some of them a
+
+Evidence strings:
+La merveilleuse grote océanitides
+This resulted in scores of designs for vast and impressive buildings which had little connection with the real world and remained "paper architecture".

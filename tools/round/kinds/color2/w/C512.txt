@@ -1,0 +1,28 @@
+Record (https://commons.wikimedia.org/wiki/File:Gesicht_von_Charlotte-B%C3%A9atrice_Ephrussi_(geborene_Rothschild)_im_Anwesen_von_Albert_Kahn_-_Boulogne.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+ |Description={{de|Gesicht von [[:de:Béatrice de Rothschild|Charlotte-Béatrice Ephrussi, geb. Rothschild]], im Anwesen von [[:de:Albert Kahn|Albert Kahn]], [[:de:Arrondissement Boulogne-Billancourt|Boulogne]], (Frankreich), [[:de:Autochromverfahren|Autochrom]]}}
+ |Source=Sammlungen des [[:de:Albert Kahn#Les Archives de la Planète|Albert-Kahn-Museums]] in [[:de:Département Hauts-de-Seine|Département des Hauts-de-Seine]], Inventar-Nummer A38251 [https://collections.albert-kahn.hauts-de-seine.fr/document/propriete-d-albert-kahn-boulogne-france-madame-charlotte-beatrice-ephrussi-nee-de-rothschild/617a7a44cf8b8968b3385efb?q=B%C3%A9atrice%20Ephrussi&pos=11&pgn=0 Link 1], [https://www.gazette-drouot.com/en/article/beatrice-ephrussi-de-rothschild-a-fanciful-collector/54362 Link 2]
+ |Date=1923-06-27
+ |Author={{Creator:Georges Chevalier}}
+ |Permission=
+ |other_versions=[[File:Porträt von Charlotte-Béatrice Ephrussi (geborene Rothschild) im Anwesen von Albert Kahn - Boulogne.jpg|150px]]
+}}
+
+== {{int:license-header}} ==
+{{cc-by-sa-4.0}}
+
+[[Category:Autochromes by Georges Chevalier]]
+[[Category:Béatrice Ephrussi de Rothschild]]
+[[Category:Cropped images]]
+
+From https://en.wikipedia.org/wiki/B%C3%A9atrice_Ephrussi_de_Rothschild (fetched 19 Dec 2026):
+Rothschild fell in love with the area and acquired a {{convert|17|acre|m2|adj=on}} parcel of land on Cap Ferrat where she built a luxurious Venetian style villa in the Goût Rothschild. She filled it with many of her collections and created her own private zoo with exotic birds and animals including flamingos, budgerigars, monkeys, mongooses, antelopes, and gazelles. === The Baroness in Literature === The poet Andre de Fouquières wrote: "I remember well the face of Mrs. Maurice Ephrussi, née de Rothschild, a face with immaculately delicate features, framed by silver hair. She was always dressed beautifully in blue, with a ribbon of the same color, and a small 
+
+From https://en.wikipedia.org/wiki/B%C3%A9atrice_Ephrussi_de_Rothschild (fetched 19 Dec 2026):
+ married the Russian-born banker Maurice Ephrussi, a member of the Ephrussi family. They divorced in 1904. In 1934, Béatrice Ephrussi de Rothschild died at the age of 69 at the Hôtel d'Angleterre in Davos, Switzerland. She was buried in Paris in the Père Lachaise cemetery. In her will, the Baroness bequeathed Villa Ephrussi and its art collections to the Académie des Beaux Arts division of the Institut de France for use as a museum. The property is now open to public visitation. [https://web.archive.org/web/20090614092957/http://www.villaephrussiderothschild.com/ The Friends of Villa Ephrussi de Rothschild] are helping to restore the works of art. Her properties at Avenue
+
+Evidence strings:
+Charlotte-Béatrice Ephrussi, geb. Rothschild
+flamingos, budgerigars, monkeys, mongooses, antelopes, and gazelles
+bequeathed Villa Ephrussi and its art collections to the Académie des Beaux Arts

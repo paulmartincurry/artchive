@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=[[:en:Kasha (folklore)|Kasha]] from the [[:en:Hyakkai-Zukan|Hyakkai-Zukan]] }}
+{{ja|1=『[[:ja:百怪図巻|百怪図巻]]』より「[[:ja:火の車|くはしや]]」}}
+| Source = scanned from {{ISBN|978-4-336-04187-6}}.
+| Date = 1737
+| Author = Sawaki Sūshi (佐脇嵩之, Japanese, *1707, †1772)
+}}
+
+== {{int:license-header}} ==
+{{PD-Japan}}
+
+[[Category:Hyakkai-Zukan]]
+[[Category:kasha (folklore)]]

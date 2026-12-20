@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome of Tsuguharu Fujita. Cropped, color corrected.}}
+|date=1930-09-04
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-monsieur-fujita/617a7a3dcf8b8968b3352c44?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=3431&pgn=227
+|author={{Creator:Georges Chevalier}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}
+
+[[Category:1930 portrait photographs of men]]
+[[Category:Autochromes by Georges Chevalier]]
+[[Category:Photographs of Tsuguharu Foujita]]
+[[Category:Portraits of Tsuguharu Foujita]]

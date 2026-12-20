@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Sackpfeifer (Dudelsackspieler) aus dem Codex Manasse 13r}}
+|date=2015-08-30
+|source=[[:File:Meister_der_Manessischen_Liederhandschrift_004.jpg]]
+|author=http://digi.ub.uni-heidelberg.de/diglit/cpg848/0021
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-4.0}}
+
+[[Category:Details of miniatures from Codex Manesse|013r]]
+[[Category:Meister des Codex Manesse (Nachtragsmaler I)|013r]]
+[[Category:Medieval miniatures of musicians]]
+[[Category:Bagpipers in art]]

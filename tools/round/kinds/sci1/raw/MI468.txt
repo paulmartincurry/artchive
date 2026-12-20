@@ -1,0 +1,19 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Adolphe Millot illustrations for [https://archive.org/stream/nouveaularoussei04laro#page/n7/mode/2up ''Nouveau Larousse illustré'']}}
+|date=2014-09-29 20:37:07
+|source=[https://archive.org/stream/nouveaularoussei06laro ''Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+}}
+{{Extract image}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Seas in art]]
+[[Category:Zoological illustrations of fish]]

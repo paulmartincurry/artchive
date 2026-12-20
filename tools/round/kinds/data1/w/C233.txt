@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Carte_figurative_et_approximative_de_coton_et_laine_importees_en_Europe_en_1858_et_en_1861.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=Map of the Civil War-era cotton trade.
+|Source=[https://bostonraremaps.com/inventory/1862-charles-joseph-minard-cotton-trade/ Boston Rare Maps]
+|Date=1862-07-26
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]
+
+Evidence strings:
+Map of the Civil War-era cotton trade
+Date=1862-07-26

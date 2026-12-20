@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:1920_Rabindranath_Tagore.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Autochrome: "France , Boulogne , Mr Rabindranath Tagore"}}
+|date=1920-08-10
+|source=https://collections.albert-kahn.hauts-de-seine.fr/document/proprit-d-albert-kahn-boulogne-france-rabindranth-tagore/617a7a44cf8b8968b33830f8?filtrerParThme%5B0%5D=Personnalit%C3%A9&filtrerParDomaine%5B0%5D=Images%20fixes&s=dateDePriseDeVue&so=desc&pos=2583&pgn=171
+|author={{Creator:Auguste Léon}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+
+{{PD-old-80}}
+
+[[Category:Rabindranath Tagore in 1920]]
+[[Category:Rabindranath Tagore with long beard]]
+[[Category:1920 portrait photographs of men]]
+[[Category:Autochromes by Auguste Léon]]
+
+From https://en.wikipedia.org/wiki/Albert_Kahn_%28banker%29 (fetched 19 Dec 2026):
+fe === The economic crisis of the Great Depression ruined Kahn and put an end to his project. Kahn died at Boulogne-Billancourt, Hauts-de-Seine, France on 14 November 1940 during the Nazi occupation of France. == Gardens of the World == The Gardens of the World (links=no) was a garden Kahn created. In 1893 he acquired a large property in Boulogne-Billancourt, where he established this unique garden containing a variety of garden styles including English, Japanese, a rose garden and a conifer wood. This became a meeting place for French and European intelligentsia until the 1930s when, due to the Crash of 1929, Kahn became bankrupt. At that time the gar
+
+Evidence strings:
+Boulogne , Mr Rabindranath Tagore
+In 1893 he acquired a large property in Boulogne-Billancourt

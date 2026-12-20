@@ -1,0 +1,37 @@
+Record (https://commons.wikimedia.org/wiki/File:Statistical_atlas_of_the_United_States,_based_upon_the_results_of_the_eleventh_census_LOC_07019233-33.jpg), fetched 19 Dec 2026:
+
+=={{int:Filedesc}}==
+{{Information
+|description = {{en|1=Phillips, 1333 At head of title: Department of the interior, Census office. Robert P. Porter, superinttendent ... Carroll D. Wright, commissioner of labor in charge. Available also through the Library of Congress Web site as a raster image. Copies renumbered 4/2000. Copy 3 was made Copy 1.}}
+|date = 1898
+|author = United States. Census Office. 11Th Census; Gannett, Henry
+|source = https://www.loc.gov/item/07019233/
+|permission = {{LOC-map|id=g3701gm.gct00010}}
+|other versions = <gallery>
+Statistical atlas of the United States, based upon the results of the eleventh census LOC 07019233-33.tif
+</gallery>
+|other fields 1 =
+ {{information field|name=Title|value=Statistical atlas of the United States, based upon the results of the eleventh census}}
+ {{information field|name=Shelf ID|value=G1201.G1 U53 1898 HA201 1890 .E}}
+ {{information field|name=Parent|value=https://www.loc.gov/resource/g3701gm.gct00010/}}
+ {{information field|name=Sheet title|value=Proportion of Whites of foreign parentage to all Whites: 1890}}
+|other fields =
+ {{information field|name=Location|value=United States}}
+ {{information field|name=Part of|value=American Memory · Catalog · Geography And Map Division · Cultural Landscapes}}
+ {{information field|name=Subject|value=United States · Statistics · Census · Maps}}
+}}
+
+=={{int:License-header}}==
+{{PD-Art|PD-old-100-1923}}
+
+
+[[Category:1890 Statistical Atlas of the United States]]
+[[Category:Images uploaded by Fæ]]
+[[Category:English-language maps of the United States]]
+
+From https://en.wikipedia.org/wiki/Henry_Gannett (fetched 19 Dec 2026):
+loyer = United States Geological Survey<br />United States Census | organization = American Association of Geographers<br/>Cosmos Club<br/>National Geographic Society | known_for = Father of mapmaking in America }} Henry Gannett (August 24, 1846 – November 5, 1914) was an American geographer who is described as the "father of mapmaking in America." He was the chief geographer for the United States Geological Survey essentially from its founding until 1902. He was a founding member and president of the National Geographic Society, a founder of the American Association of Geographers, and a co-founder and president of the Twenty Year Club or Tw
+
+Evidence strings:
+Proportion of Whites of foreign parentage to all Whites: 1890
+described as the "father of mapmaking in America."

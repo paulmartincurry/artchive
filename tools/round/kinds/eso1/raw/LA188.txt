@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    = {{en|1= 1 = Red Deer and Unicorn in a forest - Alchemic engraving - Lambspring, ''De lapide philosophico figurae et emblemata'', figure III, In the Body there is Soul and Spirit.}}
+{{fr|1= 1 = Cerf et Licorne dans une forêt - Gravure alchimique - [[:fr:Lambspring|Lambspring]], ''De lapide philosophico figurae et emblemata'', figure III, Il y a, dans le Corps, l'Ame et l'Esprit.}}
+|Source         = Traité alchimique : De Lapide philosophica 
+|Author         = Lambsprinck - graveur inconnu
+|Date           = 1625
+|Permission     = {{PD-old-100}}
+|other_versions =
+<gallery>
+File:Fotothek df tg 0007133 Theosophie ^ Alchemie.jpg|File:Fotothek df tg 0007133 Theosophie ^ Alchemie.jpg
+</gallery>
+}}
+
+[[Category:Engravings of unicorns|Lambsprinck, De lapide philosophico figurae et emblemata, Figur III, In the Body there is Soul and Spirit]]
+[[Category:Lambspring]]

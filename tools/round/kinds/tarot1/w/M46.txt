@@ -1,0 +1,46 @@
+Record (https://www.metmuseum.org/art/collection/search/475565), fetched 19 Dec 2026:
+objectID: 475565
+isHighlight: False
+accessionNumber: 1983.515.40
+accessionYear: 1983
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/cl/original/DP354542.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/cl/web-large/DP354542.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354594.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354610.jpg
+additionalImages: https://images.metmuseum.org/CRDImages/cl/original/DP354611.jpg
+department: The Cloisters
+objectName: Playing card
+title: King of Nooses, from The Cloisters Playing Cards
+culture: South Netherlandish
+objectDate: ca. 1475–80
+objectBeginDate: 1475
+objectEndDate: 1480
+medium: Paper (four layers of pasteboard) with pen and ink, opaque paint, glazes, and applied silver and gold
+dimensions: 5 3/16 × 2 3/4 in. (13.2 × 7 cm)
+measurements.elementName: Overall
+measurements.elementMeasurements.Height: 13.2
+measurements.elementMeasurements.Width: 7
+creditLine: The Cloisters Collection, 1983
+geographyType: Made in
+state: Burgundian territories
+classification: Miscellaneous-Paper
+metadataDate: 2026-10-06T04:59:37.62Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/475565
+tags.term: Kings
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300025481
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q12097
+tags.term: Playing Cards
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300211294
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q47883
+tags.term: Games
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300069657
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q11410
+isTimelineWork: False
+
+From https://en.wikipedia.org/wiki/Flemish_Hunting_Deck (fetched 19 Dec 2026):
+th century. The suits are based on hunting items, consisting of game nooses, hound tethers, horns, and dog collars. This particular deck, due to its bright colors painted on a background of ivory, differs from most cards of its time. The four different types of suits are colored either red or blue; the color red is used for the collars and horns while the color blue is used for the tethers and nooses. The shown figures display fashion of the era, with short jackets, shortly cut hair and pointy shoes. The cards appear rounded on the ends and the backs are not painted. The size of the cards are about four inches by two inches wide. Due to the size remaining the same throughout the different types
+
+Evidence strings:
+the color red is used for the collars and horns while the color blue is used for the tethers and nooses

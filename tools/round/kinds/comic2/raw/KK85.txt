@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Hand-colored original of ''[[w:Krazy Kat|Krazy Kat]] comic strip from 1922-06-25 by [[George Herriman]]}}
+|date=1922-06-25
+|source=[http://geokat.tripod.com/webonmediacontents/kat-6-25-22.jpg]
+|author=[[w:George Herriman|George Herriman]]
+|permission=
+|other_versions={{Image extracted|1=Ignatz Mouse in a 1922 Krazy Kat hand-colored panel "AH-H LITTLE FLOWER MAYBE YOU CAN HELP ME" dated 1 July 1922 (cropped).jpg}}
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{PD-US}}
+
+[[Category:Krazy Kat comics]]
+[[Category:Comic pages]]
+[[Category:1922-07-01]]

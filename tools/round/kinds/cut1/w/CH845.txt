@@ -1,0 +1,47 @@
+Record (https://commons.wikimedia.org/wiki/File:Johann-Jakob_Hauswirth_-_sik_work-12481687.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = {{Creator|wikidata=Q57701161}}
+ |author             =
+ |title              = Blumenbouquet mit Vögeln und Herzen
+ |object type        =
+ |description        = Bunter Scherenschnitt und Collage; 18 x 23 cm (Lichtmass)
+ |depicted people    =
+ |depicted place     =
+ |date               = created before 1872
+ |medium             =
+ |dimensions         =
+ |institution        =
+ |department         =
+ |accession number   =
+ |place of creation  =
+ |place of discovery =
+ |object history     =
+ |exhibition history =
+ |credit line        =
+ |inscriptions       =
+ |notes              =
+ |references         =
+ |source             = https://recherche.sik-isea.ch/en/sik:work-12481687/in/sikart/actor
+ |permission         =
+ |other_versions     =
+ |wikidata           =
+}} 
+
+=={{int:license-header}}==
+{{PD-old-auto|deathyear=1871}}
+{{PD-old-auto-expired|deathyear=1871}}
+
+[[Category:Johann-Jakob Hauswirth]]
+
+From https://en.wikipedia.org/wiki/de_Johann_Jakob_Hauswirth (fetched 19 Dec 2026):
+<!-- schweizbezogen --> mini|Scherenschnitt eines Alpaufzugs (1867) Johann Jakob Hauswirth (* Juli 1809 in Saanen; † 29. März 1871 in L’Etivaz) war ein Schweizer Tagelöhner, Holzfäller, Köhler und Meister des volkstümlichen Scherenschnitts. == Leben == Johann Jakob Hauswirth wurde als Sohn von Benedikt Hauswirth und Margrit Luzia geb. Jaggi im Juli 1809 in Saanen geboren. Er lebte im Grenzgebiet des Berner Obe
+
+From https://en.wikipedia.org/wiki/de_Johann_Jakob_Hauswirth (fetched 19 Dec 2026):
+<!-- schweizbezogen --> mini|Scherenschnitt eines Alpaufzugs (1867) Johann Jakob Hauswirth (* Juli 1809 in Saanen; † 29. März 1871 in L’Etivaz) war ein Schweizer Tagelöhner, Holzfäller, Köhler und Meister des volkstümlichen Scherenschnitts. == Leben == Johann Jakob Hauswirth wurde als Sohn von Benedikt Hauswirth und Margrit Luzia geb. Jaggi im Juli 1809 in Saanen geboren. Er lebte im Grenzgebiet des Berner Oberlandes und des waadtländischen Pays d’Enhaut. Dort verdingte er sich a
+
+Evidence strings:
+Blumenbouquet mit Vögeln und Herzen
+Bunter Scherenschnitt und Collage
+Johann Jakob Hauswirth (* Juli 1809 in Saanen
+Holzfäller

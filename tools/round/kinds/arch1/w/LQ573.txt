@@ -1,0 +1,48 @@
+Record (https://commons.wikimedia.org/wiki/File:67.Ce_porche_ou_vestibule,_qui_sert_d'entr%C3%A9e_aux_lieux_souterreins,_et_a_la_demeure_de_Pluton,_donne_sur_le_c%C3%B4t%C3%A9_droit_de_la_face_lat%C3%A9rale_du_temple_de_la_Sagesse_%3B_Portail_du_temple_de_la_sagesse..._-_btv1b531658935_(1_of_2).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = Lequeu, Jean-Jacques (1757-1826). Dessinateur
+ |title              = 67.Ce porche ou vestibule, qui sert d'entrée aux lieux souterreins, et a la demeure de Pluton, donne sur le côté droit de la face latérale du temple de la Sagesse ; Portail du temple de la sagesse, côté de l'entrée principale : [figures 164 et 165] : [dessin] / Jn Jques Le Queu inv. et delin.
+{{Alternate titles|Vestibule et façade principale du temple de la Sagesse}}
+ |description        = {{fr|1=Sujet : Vues d'architecture
+Référence bibliographique : Paris, Petit-Palais, 72
+Langue : français}}
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1777|1825}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=51,5|height=34,8}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Extrait de : Architecture civile de Jean Jacques Le Queu ; 67<br />
+Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40290844h}}
+ |source             = {{fr|1=Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-HA-80 (2)}}
+{{ARK-BNF|ark:/12148/btv1b531658935}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-old-auto-expired|1826}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Jean-Jacques Lequeu]]
+
+From https://en.wikipedia.org/wiki/Jean-Jacques_Lequeu (fetched 19 Dec 2026):
+s a French draughtsman and architect. == Life == Lequeu was born in Rouen, and won a scholarship to go to Paris. Following the French Revolution, his architectural career never took off. He spent time preparing the Architecture Civile, a book intended for publication, but which was never published. He became a civil servant working as a surveyor and a cartographer until his retirement in 1815. Lequeu died in Paris in 1826. == Legacy and rediscovery == {{essay|section|date=May 2025}} Lequeu is now considered part of the period of "visionary architecture" which developed in the period leading up to the French Revolution. This was directly influenced by the great competitions organised by t
+
+Evidence strings:
+demeure de Pluton
+He became a civil servant working as a surveyor and a cartographer until his retirement in 1815.

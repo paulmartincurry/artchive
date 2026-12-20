@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:Sola_Busca_18_-_Lentulo.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Card from the [[:en:Sola Busca tarot|Sola Busca tarot deck]], created in Italy during the late 15th century, housed at the Albertina Museum in Vienna
+|date = 1491
+|source = https://sammlungenonline.albertina.at/#/query/e3e27560-95e2-4051-99b0-347170d8af89
+|author = {{unknown|author}}
+|permission = 
+|other_versions = 
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sola-Busca tarot cards in the Albertina]]
+[[Category:Uploaded with VicuñaUploader]]
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+by expressive figures engraved with precise contours and shading. While various theories have been suggested about who created the deck, including a 2013 study identifying their author as the 15th-century painter Nicola di Maestro Antonio di Ancona, its authorship remains uncertain. ==Composition== The Sola-Busca deck comprises 78 cards including 21 trumps (trionfi) plus the Fool (Matte) and 56 suit cards. There had been many previous decks structured in this way. The names and illustrations on the trump cards in the Sola Busca are somewhat idiosyncratic for its time. Naming face cards after famous classical or biblical figures, as well as the departure from traditional trump iconography, are traits 
+
+Evidence strings:
+The Sola-Busca deck comprises 78 cards including 21 trumps (trionfi) plus the Fool (Matte) and 56 suit cards.

@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Carte.
+|Source={{gallica|btv1b53093063}}
+|Date=1865
+|Author=Charles Minard
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100-1923}}
+
+[[Category:Charles Joseph Minard]]

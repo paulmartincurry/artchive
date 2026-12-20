@@ -1,0 +1,51 @@
+{{Short description|French-language encyclopedia}}
+{{Italic title}}
+{{one source|date=February 2016}}
+[[File:Nouveau Larousse Illustre cover.jpg|thumb|Cover of a volume of the {{Lang|fr|Nouveau Larousse illustré}}]]
+The '''{{Lang|fr|Nouveau Larousse illustré}}''' ({{IPA|fr|nuvo laʁus ilystʁe}}, ''New Larousse Illustrated'') was an illustrated French language [[encyclopedia]] published by [[Éditions Larousse]] between 1897 and 1904, in 7 volumes and a supplement. It was essentially a scaled-down version of the {{Lang|fr|[[Grand dictionnaire universel du XIXe siècle]]}} (''Great universal dictionary of the 19th century'') of [[Pierre Larousse]], but updated and written in a more neutral, scientific style under the editorship of [[Claude Augé]] (1854−1924).<ref name="culture">[http://www.culture.gouv.fr/culture/celebrations/dictionnaires/fichedic/Nouv-larousse-illustre.html "''Le Nouveau Larousse illustré''"] (French ministry of Culture and Communication).</ref>
+
+The encyclopedia consisted of 7,600 pages containing 237,000 articles, with 49,000 black and white illustrations, over 500 maps and 89 colour plates.<ref name="culture" />
+
+== See also ==
+*[[Éditions Larousse]]
+*{{Lang|fr|[[Grand dictionnaire universel du XIXe siècle]]}}, 1866–1876 encyclopedia with 1877 and 1890 supplements
+*''[[Grand Larousse encyclopédique]]'', 1960-1964 encyclopedia with later supplements
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{commons category-inline}}
+* Online copies of {{Lang|fr|Nouveau Larousse illustré}} (1897-1904) at the [[Internet Archive]]:
+{|align="center" class="wikitable" style="margin-left: 30px;"
+!Volume ||From ||To 
+|-
+|[https://archive.org/details/nouveaularoussei01laro Volume 1]||A||Bello
+|-
+|[https://archive.org/details/nouveaularoussei02laro Volume 2]||Belloc||Ch
+|-
+|[https://archive.org/details/nouveaularoussei03laro Volume 3]||Ci||D
+|-
+|[https://archive.org/details/nouveaularoussei04laro Volume 4]||E||G
+|-
+|[https://archive.org/details/nouveaularoussei05laro Volume 5]||H||Meld
+|-
+|[https://archive.org/details/nouveaularoussei06laro Volume 6]||Mele||Po
+|-
+|[https://archive.org/details/nouveaularoussei07laro Volume 7]||Pr||Z
+|-
+|[https://archive.org/details/nouveaularoussei00laro Supplement]||A||Z
+|}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Nouveau Larousse illustre}}
+[[Category:French-language encyclopedias]]
+[[Category:French dictionaries]]
+[[Category:19th-century French literature]]
+[[Category:1897 non-fiction books]]
+[[Category:Éditions Larousse books]]
+[[Category:19th-century encyclopedias]]
+[[Category:20th-century encyclopedias]]
+
+{{Encyclopedia-stub}}

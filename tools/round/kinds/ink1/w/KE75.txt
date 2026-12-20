@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Kerner_Kleksographien_36.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=''Klesksographien'' (Buchausgabe von 1890)
+
+|Source=http://digi.ub.uni-heidelberg.de/diglit/kerner1890/0007
+|Date={{other date|by|1862}}, first published in 1890
+|Author={{Creator:Justinus Kerner}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-scan|PD-old-100}}
+
+[[Category:Kleksographien (Justinus Kerner)]]
+
+From https://en.wikipedia.org/wiki/Klecksography (fetched 19 Dec 2026):
+s associate Victor Henri first suggested that inkblots might be used in psychological research, arguing that the interpretation of inkblots could be used to study variations in 'involuntary imagination'. ===Rorschach=== As a child in Switzerland, Hermann Rorschach enjoyed klecksography so much that his friends nicknamed him "Klecks", meaning "inkblot". As a medical student, Rorschach studied under psychiatrist Eugen Bleuler, who had taught Carl Jung. In studying Freud's work on dream symbolism, Rorschach was reminded of his youthful inkblot hobby. He then created his Rorschach test to see if people's reactions to inkblots could be used as a tool
+
+Evidence strings:
+Klesksographien
+first published in 1890
+kerner1890
+his friends nicknamed him "Klecks", meaning "inkblot"

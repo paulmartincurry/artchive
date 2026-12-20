@@ -1,0 +1,14 @@
+{{Information
+|Description={{en|The zodical light. Observed February 20, 1876 (Plate V from ''The Trouvelot Astronomical Drawings'' 1881).}}
+{{de|Zodiakallicht am Abendhimmel}}
+|Source=http://digitalgallery.nypl.org/nypldigital/id?TROUVELOT_005
+|Date=1882
+|Author={{Creator:Étienne Léopold Trouvelot}}
+|Permission=
+|other_versions={{Image extracted|1=E. L. Trouvelot signature.jpg}}
+}}
+
+{{PD-old-100}}
+
+[[Category:Zodiacal light]]
+[[Category:The Trouvelot Astronomical Drawings]]

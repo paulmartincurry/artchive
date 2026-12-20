@@ -1,0 +1,22 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_14_Temperance.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Temperance card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Pamela_Colman_Smith (fetched 19 Dec 2026):
+ New York at his Little Galleries of the Photo-Secession (also known as gallery 291), making Smith the first painter to have a show at what had been until then a gallery devoted exclusively to the photographic avant-garde. Stieglitz was intrigued by Smith's synaesthetic sensibility; in this period, Smith would paint visions that came to her while listening to music. The show was successful enough that Stieglitz issued a platinum print portfolio of 22 of her paintings and showed her work twice more, in 1908 and 1909. Some Smith works that did not sell remained with Stieglitz and ended up in the Stieglitz/Georgia O'Keeffe Archive at Yale University. alt=Mythica
+
+Evidence strings:
+Smith would paint visions that came to her while listening to music

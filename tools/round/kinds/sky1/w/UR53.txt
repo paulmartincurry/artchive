@@ -1,0 +1,33 @@
+Record (https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Canis_Major.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description=Crop of "[[:en:Canis Major|Canis Major]], [[:en:Lepus (constellation)|Lepus]], [[:en:Columba Noachi|Columba Noachi]] & [[:en:Cela Sculptoris|Cela Sculptoris]]",  plate 30 in ''[[:en:Urania's Mirror|Urania's Mirror]]'', a set of celestial cards accompanied by ''A familiar treatise on astronomy ...'' by Jehoshaphat Aspin. London. Astronomical chart, 1 print on layered paper board : etching, hand-colored.
+|Source={{LOC-image|id=cph.3g10075}}
+|Date=1825
+|Author={{Creator:Sidney Hall}}
+* Richard Rouse Bloxam (designer)
+*Restoration by [[User:Adam Cuerden|Adam Cuerden]]
+*Crop by [[User:Crisco 1492|Crisco 1492]]
+|Permission=
+|other_versions=
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris.jpg]] - Restoration (JPEG)
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris.png]] - Restoration (PNG)
+*[[:File:Sidney Hall - Urania's Mirror - Canis Major, Lepus, Columba Noachi & Cela Sculptoris - original.tif]] - Original (TIFF)
+}}
+
+== {{int:license-header}} ==
+'''The restorationist, [[User:Adam Cuerden|Adam Cuerden]], requests attribution.'''
+{{PD-old-100}}
+
+[[Category:Canis Major in art]]
+[[Category:Lepus (constellation) in art]]
+[[Category:Columba in art]]
+[[Category:Caelum (constellation)]]
+[[Category:Urania's Mirror]]
+
+From https://en.wikipedia.org/wiki/Urania%27s_Mirror (fetched 19 Dec 2026):
+ter their publication, considered them amongst the most attractive star chart cards of the many produced in the early 19th century. ==Description== thumb|A high-resolution scan of the front box of "Urania's Mirror" (First edition). Urania's Mirror illustrates 79 constellations on 32 separate cards. Some of the illustrated constellations are now obsolete, as are some of the subconstellations, such as Caput Medusæ (the head of Medusa, carried by Perseus). Urania's Mirror was originally advertised as including "all the constellations visible in the British Empire", but, in fact, it left out some southern constellations. By the second edition (1825), 
+
+Evidence strings:
+plate 30
+Some of the illustrated constellations are now obsolete

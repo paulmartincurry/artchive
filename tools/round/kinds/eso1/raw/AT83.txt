@@ -1,0 +1,25 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 45
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/188/mode/2up
+
+p.189 text: Emblema XLV. De secretis Natura
+
+Sol & ejus umbra persiciunt opus.
+
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto|deathyear=1622}}
+{{PDreview|1=[[User:Josve05a|Josve05a]] ([[User talk:Josve05a|<span class="signature-talk">{{int:Talkpagelinktext}}</span>]])|2={{date|2014|12|29}}|3=}}
+
+[[Category:Atalanta Fugiens|Emblem 45]]
+[[Category:Earth in art]]
+[[Category:Sun and moon in art]]

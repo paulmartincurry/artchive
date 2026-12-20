@@ -1,0 +1,19 @@
+Record (https://commons.wikimedia.org/wiki/File:Scherenschnitt_-_Phantasieschnitt_f%C3%BCr_Dorothea_Melchior_-_H_C_Andersen.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Scherenschnitt - Phantasieschnitt für Dorothea Melchior - H C Andersen}}
+|date=-
+|source=https://www.ad-magazin.de/article/hans-christian-andersen-scherenschnitte
+|author=Hans Christian Andersen
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Paper cuts by Hans Christian Andersen]]
+
+Evidence strings:
+Andersen
+Phantasieschnitt für Dorothea Melchior

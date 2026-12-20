@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=''[[:en:Little Nemo|Little Nemo]] in Slumberland'' comic strip by [[Winsor McCay]].}}{{de|1=''Der [[:de:Little Nemo|kleine Nemo]] im Schlummerland'', Comic von [[:de:Winsor McCay|Windsor McCay]].}}
+
+|Source=archive.org
+|Date=1907-02-10
+|Author=[[Winsor McCay]]
+|Permission={{PD-US}}
+|other_versions=
+}}
+[[Category:Little Nemo in Slumberland, 1907]]
+[[Category:Sledding in art|1907]]
+[[Category:Children with sleds|1907]]
+[[Category:Toboggans in art]]

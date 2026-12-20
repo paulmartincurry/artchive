@@ -1,0 +1,40 @@
+Record (https://commons.wikimedia.org/wiki/File:Statistical_atlas_of_the_United_States_based_on_the_results_of_the_ninth_census_1870_with_contributions_from_many_eminent_men_of_science_and_several_departments_of_the_government_LOC_05019329-30.jpg), fetched 19 Dec 2026:
+
+=={{int:Filedesc}}==
+{{Information
+|description = {{en|1=Copy 3 has variant title on plate XVIIa. Phillips, 1330 Available also through the Library of Congress Web site as a raster image. AACR2 Copy 2 replaced with another copy 4/2000}}
+|date = 1874
+|author = United States. Census Office. 9Th Census; Walker, Francis Amasa
+|source = https://www.loc.gov/item/05019329/
+|permission = {{LOC-map|id=g3701gm.gct00008}}
+|other versions = <gallery>
+Statistical atlas of the United States based on the results of the ninth census 1870 with contributions from many eminent men of science and several departments of the government LOC 05019329-30.tif
+</gallery>
+|other fields 1 =
+ {{information field|name=Title|value=Statistical atlas of the United States based on the results of the ninth census 1870 with contributions from many eminent men of science and several departments of the government}}
+ {{information field|name=Shelf ID|value=G1201.G1 U53 1874 HA201 1870 .E}}
+ {{information field|name=Parent|value=https://www.loc.gov/resource/g3701gm.gct00297/}}
+ {{information field|name=Sheet title|value=Rain Chart of the United States}}
+|other fields =
+ {{information field|name=Location|value=United States}}
+ {{information field|name=Part of|value=American Memory · Catalog · Geography And Map Division · Cultural Landscapes}}
+ {{information field|name=Subject|value=United States · Statistics · Census · Maps}}
+}}
+
+=={{int:License-header}}==
+{{PD-Art|PD-old-100-1923}}
+
+
+[[Category:Images uploaded by Fæ]]
+[[Category:1870 Statistical Atlas of the United States]]
+
+From https://en.wikipedia.org/wiki/Francis_Amasa_Walker (fetched 19 Dec 2026):
+d tabulated several months behind schedule to much popular criticism, which led indirectly to a deterioration in Walker's health during the spring of 1871. Walker took leave to travel to England with Bowles in summer 1871 to recuperate. Walker continued to work on the 1870 census for several years, culminating in the publication of the first Statistical Atlas of the United States, which was unprecedented in its use of visual statistics and maps to report the census results. The Atlas won Walker praise from the secretary of the Smithsonian Institution and a first-class medal from the International Geographical Congress. ===Commissioner of Indian Affairs=== {{POV section|date=January 2023}} Upon his return to the United States in fall 1871, Walker declined an offer to 
+
+From https://en.wikipedia.org/wiki/Francis_Amasa_Walker (fetched 19 Dec 2026):
+ on the 1870 census for several years, culminating in the publication of the first Statistical Atlas of the United States, which was unprecedented in its use of visual statistics and maps to report the census results. The Atlas won Walker praise from the secretary of the Smithsonian Institution and a first-class medal from the International Geographical Congress. ===Commissioner of Indian Affairs=== {{POV section|date=January 2023}} Upon his return to the United States in fall 1871, Walker declined an offer to join The New York Times editorial board with an annual salary of $8,000 (${{Inflation|US-GDP|8000|1871|r=0|fmt=c}} in {{Inflation/year|US-GDP}}) and
+
+Evidence strings:
+Sheet title|value=Rain Chart of the United States
+culminating in the publication of the first Statistical Atlas of the United States, which was unprecedented in its use of visual statistics and maps to report the census results
+a first-class medal from the International Geographical Congress

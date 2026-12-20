@@ -1,0 +1,47 @@
+Record (https://commons.wikimedia.org/wiki/File:Fanal_-_dessin_-_Boull%C3%A9e_-_btv1b7701029c_(1_of_2).jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Artwork
+ |artist             = 
+ |author             = 
+ |title              = Fanal : dessin / Boullée
+ |description        = 
+ |depicted people    = 
+ |depicted place     = 
+ |date               = {{Other date|between|1781|1793}}
+ |medium             = 
+ |dimensions         = {{Size|unit=cm|width=40|height=62}}
+ |institution        = {{Institution:Bibliothèque nationale de France}}
+ |department         = 
+ |accession number   = 
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = 
+ |inscriptions       = 
+ |notes              = 
+ |references         = {{fr|1=Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb40299132r<br />
+Ensemble dépouillé (numérisation 2017)Fanal, .}}
+ |source             = {{fr|1=Bibliothèque nationale de France}}
+{{ARK-BNF|ark:/12148/btv1b7701029c}} (1/2)
+ |permission         = 
+ |other versions     = 
+ |wikidata           = 
+}}
+
+=={{int:license-header}}==
+{{PD-France}}
+{{PD-US-expired}}
+{{PD-old-assumed}}
+
+[[Category:Images from Gallica (Bibliothèque nationale de France) uploaded by Gzen92Bot]]
+[[Category:Images from Gallica]]
+[[Category:Images from Gallica needing categories]]
+[[Category:Étienne-Louis Boullée]]
+
+From https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e (fetched 19 Dec 2026):
+unoy, ca. 1780|alt= Born in Paris, he studied under Jacques-François Blondel, Jacques-Germain Soufflot, Germain Boffrand and Jean-Laurent Le Geay, from whom he learned the mainstream French Classical architecture in the 17th and 18th century and the Neoclassicism that evolved after the mid century. His early designs included a lighthouse with a cryptic "saturation chamber" (possibly a ventilation room). He was elected to the Académie Royale d'Architecture in 1762 and became chief architect to Frederick II of Prussia, a largely honorary title. He designed a number of private houses from 1762 to 1778, though most of these no longer exist; notable survivors into the modern era include the Hôtel de Br
+
+Evidence strings:
+Fanal
+His early designs included a lighthouse with a cryptic "saturation chamber" (possibly a ventilation room).

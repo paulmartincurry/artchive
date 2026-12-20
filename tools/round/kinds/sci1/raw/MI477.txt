@@ -1,0 +1,18 @@
+—=={{int:filedesc}}==
+{{Information
+|description={{en|1=Adolphe Millot illustrations for [https://archive.org/stream/nouveaularoussei06laro ''Nouveau Larousse illustré'']}}
+|date=2014-09-30 15:34:34
+|source=[https://archive.org/stream/nouveaularoussei06laro ''Nouveau Larousse illustré'']
+|author={{creator:Adolphe Millot}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Adolphe Millot]]
+[[Category:Adolphe Millot's illustrations for Nouveau Larousse illustré]]
+[[Category:Unidentified Lepidoptera illustrations]]
+[[Category:Posted to Wikimedia Foundation Pinterest]]
+[[Category:Groups of 31]]

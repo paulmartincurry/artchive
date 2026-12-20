@@ -1,0 +1,15 @@
+<!--This file was moved here using FileImporter from https://hu.wikipedia.org/wiki/F%C3%A1jl:T%C3%B6pffer_-_Mr_Criptogame.jpg-->
+=={{int:filedesc}}==
+{{Information
+| description         = {{hu|Von Rodolphe Toepffer lithographierte Seite (1845)}} 
+| source         = http://www.comicforschung.de/platinum/steckelbein.html
+| date          = 1845
+| author         = {{Creator:Rodolphe Töpffer}}
+| permission       = 
+| other_versions = 
+}}
+== {{int:license-header}} ==
+{{PD-art-old-100-1923}}
+
+[[Category:Rodolphe Töpffer]]
+[[Category:1845 works in Switzerland]]

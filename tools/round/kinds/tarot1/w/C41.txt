@@ -1,0 +1,26 @@
+Record (https://commons.wikimedia.org/wiki/File:RWS1909_-_08_Strength.jpeg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description = Strength card from the [[:w:en:Rider–Waite Tarot|Waite–Smith Tarot]] deck. This card is from an original 1909 "Roses & Lilies" deck scanned by Saskia Jansen from her personal collection.
+|date = 1909
+|source = https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772
+|author = {{Creator:Pamela Colman Smith}}
+|permission = 
+|other_versions = 
+}}
+{{VicuñaUploader}}
+
+=={{int:license-header}}==
+{{PD-old-70-expired}}
+
+[[Category:Rider-Waite tarot deck (Roses & Lilies)]]
+
+From https://en.wikipedia.org/wiki/Rider%E2%80%93Waite_Tarot (fetched 19 Dec 2026):
+agery used in the deck were influenced by the 19th-century magician and occultist Eliphas Levi, as well as by the teachings of the Hermetic Order of the Golden Dawn. In order to accommodate the astrological correspondences taught by the Golden Dawn, Waite introduced several innovations to the deck. He switched the order of the Strength and Justice cards so that Strength corresponded with Leo and Justice corresponded with Libra. The medieval Sola Busca tarot also has Strength on the same position. He based The Lovers on Italian tarot decks, which have two persons and an angel, to reinforce its correspondence with Gemini. == Major Arcana == The Major Arcana of the Rider–Waite tarot are illustrated below. <gallery mode=nolin
+
+From https://en.wikipedia.org/wiki/Sola_Busca_tarot (fetched 19 Dec 2026):
+er deck two years after the acquisition of photographs of the Sola-Busca deck by the British Museum, and likely saw the cards on display there. Notable similarities include the Three of Swords and the Ten of Wands in the Rider deck, which is very similar to the Ten of Swords in the Sola-Busca deck. It also adopted the same idiosyncratic position for Strength, in its Major Arcana. ==Research== In 1938, Arthur Mayger Hind described the Sola Busca Tarot in his Early Italian Engravings and supposed that the deck was engraved around 1490 and then hand-painted in 1491, as a result of reading some of the inscriptions on the cards. He also supposed that the deck was created for a V
+
+Evidence strings:
+He switched the order of the Strength and Justice cards so that Strength corresponded with Leo and Justice corresponded with Libra.
+It also adopted the same idiosyncratic position for Strength, in its Major Arcana.

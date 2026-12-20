@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= Emblem 46
+
+Also at https://archive.org/details/atalantafugiensh00maie/page/192/mode/2up
+
+p.193 text: Emblema XLVI. De secretis Natura
+
+Aquilae duae, una ab ortu, altera ab occasu conveniunt.
+
+
+|Source= Atalanta Fugiens
+|Date=1617
+|Author=Michael Maier
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Atalanta Fugiens|Emblem 46]]
+[[Category:Males with birds in art]]
+[[Category:Standing men in art]]

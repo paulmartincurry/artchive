@@ -1,0 +1,43 @@
+objectID: 701205
+isHighlight: False
+accessionNumber: 1984.1164.21
+accessionYear: 1984
+isPublicDomain: True
+primaryImage: https://images.metmuseum.org/CRDImages/dp/original/DP372401.jpg
+primaryImageSmall: https://images.metmuseum.org/CRDImages/dp/web-large/DP372401.jpg
+constituents.constituentID: 188936
+constituents.role: Artist
+constituents.name: Martha Anne Honeywell
+constituents.constituentULAN_URL: http://vocab.getty.edu/page/ulan/500334684
+constituents.constituentWikidata_URL: https://www.wikidata.org/wiki/Q62393105
+constituents.gender: Female
+department: Drawings and Prints
+objectName: Cut Paper
+title: Cut-paper Card with The Lord's Prayer
+artistRole: Artist
+artistDisplayName: Martha Anne Honeywell
+artistDisplayBio: American, Lempster, New Hampshire ca. 1787–1848
+artistAlphaSort: Honeywell, Martha Anne
+artistNationality: American
+artistBeginDate: 1782
+artistEndDate: 1848
+artistGender: Female
+artistWikidata_URL: https://www.wikidata.org/wiki/Q62393105
+artistULAN_URL: http://vocab.getty.edu/page/ulan/500334684
+objectDate: ca. 1830
+objectBeginDate: 1825
+objectEndDate: 1835
+medium: Cut-paper and pen
+dimensions: Framed: 8 1/4 × 7 5/8 in. (21 × 19.4 cm)
+measurements.elementName: Framed
+measurements.elementMeasurements.Height: 20.955042
+measurements.elementMeasurements.Width: 19.367538
+creditLine: Gift of Mrs. Richard Riddell, 1984
+classification: Cut Paper
+metadataDate: 2025-11-21T10:05:27.96Z
+repository: Metropolitan Museum of Art, New York, NY
+objectURL: https://www.metmuseum.org/art/collection/search/701205
+tags.term: Leaves
+tags.AAT_URL: http://vocab.getty.edu/page/aat/300011892
+tags.Wikidata_URL: https://www.wikidata.org/wiki/Q33971
+isTimelineWork: False

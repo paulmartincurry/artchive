@@ -1,0 +1,42 @@
+Record (https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg), fetched 19 Dec 2026:
+{{LargeImage}}
+=={{int:filedesc}}==
+{{Artwork     
+  |artist           = Bonpland, Aimé, Arzt, Naturforscher, Entdeckungsreisender, Frankreich, 1773 - 1858
+  |title            = 
+  |description      = {{de|1=Ideen zu einer Geographie der Pflanzen nebst einem Naturgemälde der Tropenländer}} 
+                      {{fr|1={{title|Tableau physique}} de Humbold. Ce diagramme, publié dans ''Essai sur la géographie des plantes'', 1807, présente une vue en coupe des volcans [[Chimborazo (Ecuador)|Chimborazo]] et [[Cotopaxi (Ecuador)|Cotopaxi]] avec la répartition selon l'altitude de leur végétation. Humbold a par la suite apporté plusieurs corrections à ce travail. Après réanalyse des échantillons, il s'avère que la végétation décrite était celle du mont Antisana [Pierre Moret ''et al.'', 2019].}}
+  |date             = 1807
+  |medium           = 
+  |dimensions       = 
+  |institution      = {{institution:Zentralbibliothek Zürich}}
+  |location         = <!-- location within the gallery/museum -->
+  |references       =
+  |object history   =
+  |credit line      = Entworfen von A. von Humbold, gezeichnet 1805 in Paris von Schönberger und Turpin, gestochen von Bouquet, die Schrift von L. Aubert, gedruckt von Langlois
+  |inscriptions     =
+  |notes            = 
+  |accession number =
+  |source           = {{Zentralbibliothek_Zürich_backlink|003538628}}
+  |permission       = Public domain
+  |other_versions   = [[:File:Zentralbibliothek_Zürich_-_Ideen_zu_einer_Geographie_der_Planzen_nebst_einem_Naturgemälde_der_Tropenländer_-_000012142.tif]]
+    }}
+{{Zentralbibliothek_Zürich}}
+
+=={{int:license-header}}==
+{{PD-old-100}}
+
+[[Category:Tropical climate]]
+[[Category:Andes in art]]
+[[Category:Alexander von Humboldt]]
+[[Category:Aimé Bonpland]]
+[[Category:1807 engravings]]
+[[Category:Classification charts]]
+[[Category:Comparison diagrams]]
+
+From https://en.wikipedia.org/wiki/Alexander_von_Humboldt (fetched 19 Dec 2026):
+g them for the first time from a non-Spanish European scientific point of view. On these travels, along with French explorer Aimé Bonpland, he traversed thousands of miles through some of the most difficult and little-known places on Earth, to include identifying the source of the Orinoco River and in 1802 climbing the highest mountain in Ecuador to a height of 19,286 feet, at the time a world record altitude for a Westerner. His description of the journey was written up and published in several volumes over 21 years. Humboldt resurrected the use of the word cosmos from the ancient Greek and assigned it to his multivolume treatise, Kosmos, in which he sought to unify
+
+Evidence strings:
+Entworfen von A. von Humbold, gezeichnet 1805 in Paris
+in 1802 climbing the highest mountain in Ecuador to a height of 19,286 feet

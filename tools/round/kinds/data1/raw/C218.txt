@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{LargeImage}}
+{{Information
+|Description=Figurative map concerning the choice of the location of a new Paris Post Office Hotel
+|Source={{gallica|btv1b53099759v}}
+|Date=1865
+|Author={{Creator:Charles Joseph Minard}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old-auto-expired |deathyear= 1870}}
+
+[[Category:Charles Joseph Minard]]

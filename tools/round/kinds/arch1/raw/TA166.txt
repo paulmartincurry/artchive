@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{de|1=Bruno Taut Alpine Architektur 1919}}
+|date=1919
+|source=W. L. Guttsman: ''Art for the Workers. Ideology and the visual arts in Weimar Germany''. Manchester: Manchester Univ. Press, 1997
+|author=Bruno Taut
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old}}
+
+[[Category:Bruno Taut]]

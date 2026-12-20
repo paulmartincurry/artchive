@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:De_re_metallica_1556-309.png), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|1=Incisione da De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+{{it|1=Engraving  from De re metallica di [[Creator:Georgius Agricola|Georg Agricola]], Basilea, 1556}}
+
+|Source=[[:File:Agricola De re metallica.djvu]]
+|Date=1556
+|Author={{unknown|author}}
+|Permission=
+|other_versions=
+}}
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Illustrations from De re metallica (1556) png]]
+
+From https://en.wikipedia.org/wiki/De_re_metallica (fetched 19 Dec 2026):
+ating silver from copper or iron. This is achieved by adding large amounts of lead at a temperature just above the melting point of lead. The lead will liquate out with the silver. This process will need to be repeated several times. The lead and silver can be separated by cupellation. ===Book XII: Manufacturing salt, soda, alum, vitriol, sulphur, bitumen, and glass=== This describes the preparation of what Agricola calls "juices": salt, soda, nitre, alum, vitriol, saltpetre, sulphur and bitumen. Finally glass making is covered. Agricola seems less secure about this process. He is not clear about making glass from the raw ingredients but clearer about remeltin
+
+Evidence strings:
+De re metallica
+1556
+Manufacturing salt, soda, alum, vitriol, sulphur, bitumen, and glass

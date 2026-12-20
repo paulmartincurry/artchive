@@ -1,0 +1,23 @@
+Record (https://commons.wikimedia.org/wiki/File:Lib_howard_1803_3.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{uk|1=Ілюстрація  з "Про модифікацію хмар" Люка Говарда}}
+{{en|1=Luke Howard. On the modification of clouds. Сumulo-cirro-stratus (nimbus)}}
+|date=1803
+|source=https://www.meteo-maarssen.nl/lib_howard_1803.html
+|author=Howard, Luke 
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:On the modification of clouds 1803]]
+
+From https://en.wikipedia.org/wiki/Luke_Howard_%28meteorologist%29 (fetched 19 Dec 2026):
+ 2026}} Howard died on 21 March 1864 at 7 Bruce Grove, Tottenham and is buried at Winchmore Hill Quaker Burial Ground in Enfield, north London.{{cn|date=October 2026}} ==Career== Luke Howard became a pharmacist by profession. After serving an apprenticeship with a pharmacist in Stockport, Cheshire, he worked at a druggist's in Bishopsgate before setting up his own pharmacy in Fleet Street. In 1798, he began a partnership with fellow Quaker William Allen to form the pharmaceutical company of Allen and Howard.{{cn|date=October 2026}} Howard operated the partnership's factory built on the marshes at Plaistow, to the east of London. The partnership was ended in 1807 and Howard relocated
+
+Evidence strings:
+1803
+he worked at a druggist's in Bishopsgate before setting up his own pharmacy in Fleet Street

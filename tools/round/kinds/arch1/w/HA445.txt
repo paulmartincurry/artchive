@@ -1,0 +1,29 @@
+Record (https://commons.wikimedia.org/wiki/File:Wenzel_August_Hablik,_Sv%C4%9Bt%C3%A9lkuj%C3%ADc%C3%AD_%C5%99asy._Akv%C3%A1rium_v_Neapoli_(1911),_barevn%C3%A9_tu%C5%A1e,_pap%C3%ADr_490_x_635_mm,_sb%C3%ADrka_kresby_N%C3%A1rodn%C3%AD_galerie_v_Praze.jpg), fetched 19 Dec 2026:
+=={{int:filedesc}}==
+{{Information
+|description={{cs|1=Wenzel August Hablik, Světélkující řasy. Akvárium v Neapoli (1911), barevné tuše, papír 490 x 635 mm, sbírka kresby Národní galerie v Praze, Inv. č. K 17 439}}
+|date=2018-01-05
+|source=Národní galerie v Praze, http://sbirky.ngprague.cz/dielo/CZE:NG.K_17439
+|author=Wenzel August Hablik
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-old-70-1923}}
+
+[[Category:Featured drawings in the National Gallery in Prague]]
+[[Category:Drawings in the Národní galerie v Praze]]
+[[Category:Wenzel Hablik]]
+[[Category:1911 drawings]]
+
+From https://en.wikipedia.org/wiki/Wenzel_Hablik (fetched 19 Dec 2026):
+s. ==Early life and education== Hablik was born in Brüx, Bohemia (now Most in the Czech Republic) on 4 August 1881. In later life he recalled that at the age of six, he found a specimen of crystal, and saw in it "magical castles and mountains" that would later appear in his art. More pragmatically, he trained as a master cabinetmaker in Teplice, Vienna, and Prague. == Career == He settled in Itzehoe, Germany, in 1907, where he pursued architectural and interior design projects. Hablik produced designs for furniture, textiles, tapestries, jewelry, cutlery, and wallpapers. In 1917, he married German weaver and textile designer, Elisabeth Lindemann (1879–1960);
+
+From https://en.wikipedia.org/wiki/Wenzel_Hablik (fetched 19 Dec 2026):
+ Czech Republic) on 4 August 1881. In later life he recalled that at the age of six, he found a specimen of crystal, and saw in it "magical castles and mountains" that would later appear in his art. More pragmatically, he trained as a master cabinetmaker in Teplice, Vienna, and Prague. == Career == He settled in Itzehoe, Germany, in 1907, where he pursued architectural and interior design projects. Hablik produced designs for furniture, textiles, tapestries, jewelry, cutlery, and wallpapers. In 1917, he married German weaver and textile designer, Elisabeth Lindemann (1879–1960); they shared a workshop and studio in Itzehoe. Hablik,
+
+Evidence strings:
+Světélkující řasy. Akvárium v Neapoli (1911), barevné tuše
+he trained as a master cabinetmaker in Teplice, Vienna, and Prague
+He settled in Itzehoe, Germany, in 1907

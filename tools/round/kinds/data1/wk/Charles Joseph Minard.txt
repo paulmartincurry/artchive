@@ -1,0 +1,122 @@
+{{Short description|French civil engineer (1781–1870)}}
+{{Infobox scientist
+| name              = Charles Joseph Minard
+| caption           = 
+| birth_date        = 27 March 1781
+| birth_place       = [[Dijon]], France
+| death_date        = {{death date and age|1870|10|24|1781|3|27|df=y}}
+| death_place       = [[Bordeaux]], France
+| residence         = 
+| citizenship       = 
+| field             = [[Civil engineering]] and [[information graphics]]
+| workplaces        = 
+| education         = [[École Polytechnique]]
+| doctoral_advisor  = 
+| doctoral_students = 
+| known_for         = ''Carte figurative des pertes successives en hommes de l'Armée Française dans la campagne de Russie 1812–1813''
+| author_abbrev_bot = 
+| author_abbrev_zoo = 
+| awards            = 
+| religion          = 
+| footnotes         = 
+| signature         = Minard-signature.png
+}}
+
+'''Charles Joseph Minard''' ({{IPAc-en|m|ɪ|ˈ|n|ɑr}}; {{IPA|fr|minaʁ|lang}}; 27 March 1781 – 24 October 1870) was a French [[civil engineer]] recognized for his significant contribution in the field of [[information graphics]] in civil engineering and statistics. Minard was, among other things, noted for his representation of numerical data on geographic maps, especially his [[flow map]]s.
+
+== Early life ==
+Minard was born in [[Dijon]] in the Saint Michel parish. He was the son of Pierre Étienne Minard and Bénigne Boiteux. His father was a clerk of the court and an officer of the secondary school. Minard was baptized at Saint Michel on the day of his birth.<ref name=obit>{{cite web |url=http://www.edwardtufte.com/tufte/minard-obit |title=The Life of Charles Joseph Minard (1781–1870) |first=V. |last=Chevallier |others=Finley, Dawn (translator) |date=1871}} From {{cite journal |title=Notice nécrologique sur M. Minard, inspecteur général des ponts et chaussées, en retraite |language=fr |journal=Annales des ponts et haussées |volume=2 |date=1871 |pages=1–22}} Posted by Edward Tufte.</ref> He was an intelligent child and his father encouraged him to study at an early age. At age four he learned to read and write, and when he was six his father enrolled him in an elementary course in anatomy. He completed his fourth year of study at the secondary school at Dijon early, and then applied himself to studying Latin, literature, and physical and math sciences.<ref name=obit/> At age fifteen, he was admitted to the prestigious [[École Polytechnique]], where he studied from 1796 to 1800. He subsequently studied civil engineering at [[École nationale des ponts et chaussées]] (ca. 1800–1803).<ref name="minard-system">{{cite book |last1=Rendgen |first1=Sandra |title=The Minard System: the complete statistical graphics of Charles-Joseph Minard, from the collection of the École Nationale des Ponts et Chaussées |date=2018 |publisher=Princeton Architectural Press |isbn=978-1-61689-633-1}}</ref>{{rp|11}}
+
+== Work ==
+=== Civil engineering ===
+In September 1810 he was sent by the government to Antwerp and then almost immediately to the port of [[Vlissingen|Flushing]] in [[Zeeland]]. There, he solved a critical problem with a [[cofferdam]] that was leaking water faster than it could be removed. He solved the problem by using pumps driven by a [[steam engine]], only the third time this solution had been applied to a project.<ref name=obit/>
+
+He worked for many years as a civil engineer on the construction of dams, canals and bridge projects throughout Europe. On November 1, 1830, he was named superintendent of the [[École nationale des ponts et chaussées|School of Bridges and Roads]], where he continued to serve through 1836. While there he was awarded the cross of the Legion of Honor.  From 1839 he was inspector of the [[Corps of Bridges and Roads (France)|Corps of Bridges]], and from 1846 inspector general and a permanent member of the [[Conseil général des ponts et chaussées]]. He retired in 1851 at the [[mandatory retirement]] age of 70, after which he dedicated himself to private research, including most famously the creation of a comprehensive body of statistical maps.<ref name=obit/><ref name="minard-system"/>{{rp|11}}
+
+=== Information graphics ===
+Minard created 51 [[thematic map]]s during his lifetime and is considered "a cartographic pioneer in many respects".<ref>[[Arthur H. Robinson]] (1967), "The Thematic Maps of Charles Joseph Minard", ''Imago Mundi'', Vol. 21, (1967), pp. 95–108</ref>
+
+====Early works====
+{{multiple image
+ | align = right
+ | width = 220
+ | image1 = Projet de canal et de chemin de fer pour le transport des pavés à Paris, 1826.jpg
+ | caption1 = Minard's first statistical graphic, from 1825, depicts several [[time series]] related to Paris pavement maintenance over the preceding two centuries.
+ | image2 = Tableaux figuratifs de la circulation de quelques chemins de fer.png
+ | caption2 = An 1844 [[Lithography|lithographic print]] by Minard depicting railroad passenger numbers for various routes. Darker hatching indicates the number of passengers traveling the entire length of the line.
+}}
+Minard's earliest known diagram is from 1825,<ref name="minard-system"/>{{rp|16}} but he did not start regularly producing statistical graphics until the 1840s.  During this period he became interested in studying passenger and freight traffic to aid in the design of railroads. He created bar charts in which the width of each bar represents the length of the corresponding railroad segment, and its height the number of passengers. Analysis of such graphs led Minard to conclude that passengers and freight traveling for short distances between intermediate stations (and not just end-to-end traffic) were of primary importance in designing rail lines.<ref name="minard-system"/>{{rp|18}}
+{{clear}}
+
+====Flow maps====
+{{multiple image
+ | align = right
+ | width1 = 260
+ | image1 = Carte de la circulation des voyageurs par voitures publiques sur les routes de la contrée où sera placé le chemin de fer de Dijon à Mulhouse, 1845.jpg
+ | caption1 = Minard's first flow map, from 1845, depicts road traffic between Dijon and Mulhouse.
+ | width2 = 180
+ | image2 = Minard-carte-viande-1858.png
+ | caption2 = Minard's map using [[pie chart]]s to represent the cattle sent from all around [[France]] for consumption in [[Paris]] (1858)
+}}
+Minard created his "revolutionary"<ref name="minard-system"/>{{rp|40}} first [[flow map]] in 1845 to inform the discussion about routing the rail line in the area between Dijon and Mulhouse. The map shows traffic on the pre-existing roads in the area. Two hundred copies of it were distributed to various stakeholders, and it dominated the debate among the deputies and engineers.<ref name="minard-system"/>{{rp|19}}
+
+In subsequent decades Minard created tens of flow  maps, illustrating subjects such as French wine exports and coal imports, British coal exports, freight traffic on French rivers and railways, European cotton imports, and international migration flows. A comprehensive portfolio of his works is today kept at the École nationale des ponts et chaussées.<ref name="minard-system"/>{{rp|33}}
+{{clear}}
+
+====The map of Napoleon's Russian campaign====
+{{anchor|NapoleonInRussia}}
+Minard is best known for his cartographic depiction of numerical data on a map of [[Napoleon]]'s disastrous losses suffered during the [[French invasion of Russia (1812)|Russian campaign of 1812]] (in French, ''[http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum Carte figurative des pertes successives en hommes de l'Armée Française dans la campagne de Russie 1812–1813]''). The illustration depicts Napoleon's army departing the Polish-Russian border. A thick band illustrates the size of his army at specific geographic points during their advance and retreat. It displays six types of data in two dimensions: the number of Napoleon's troops; the distance traveled; temperature; latitude and longitude; direction of travel; and location relative to specific dates without making mention of Napoleon; Minard's interest lay with the travails and sacrifices of the soldiers.<ref name=corbett>{{cite web|last1=Corbett|first1=John|title=Charles Joseph Minard: Mapping Napoleon's March, 1861 |url=http://www.csiss.org/classics/content/58|publisher=Center for Spatially Integrated Social Science|access-date=21 September 2014|archive-url=https://web.archive.org/web/20030619011958/http://www.csiss.org/classics/content/58 |archive-date=19 June 2003 |url-status=usurped}}</ref> This type of band graph for illustration of flows was later called a [[Sankey diagram]], although [[Matthew Henry Phineas Riall Sankey]] used this visualisation 30 years later and only for thematic energy flow.
+[[File:Minard.png|thumb|800px|center|alt=French map, full description on page|Charles Minard's map of [[Napoleon]]'s disastrous [[French invasion of Russia (1812)|Russian campaign of 1812]]. The graphic is notable for its representation in two dimensions of six types of data: the number of Napoleon's troops; distance; temperature;  the latitude and longitude; direction of travel; and location relative to specific dates.<ref name=CorbettCSISS/> Statistician professor [[Edward Tufte]] described the graphic as what "may well be the best statistical graphic ever drawn".<ref name=CorbettCSISS>{{cite web |last1=Corbett |first1=John |title=Charles Joseph Minard: Mapping Napoleon's March, 1861 |url=http://www.csiss.org/classics/content/58 |publisher=Center for Spatially Integrated Social Science |archive-url=https://web.archive.org/web/20030619011958/http://www.csiss.org/classics/content/58 |archive-date=19 June 2003 |url-status=usurped}} ([http://csiss.ncgia.ucsb.edu/ CSISS website has moved]; use archive link for article)</ref>]]
+
+The original description in French accompanying the map translated to English:<ref>{{cite web|title=Minard's Sources—from Virginia Tufte and Dawn Finley, August 7, 2002|url=https://www.edwardtufte.com/tufte/minard}}</ref>
+
+{{blockquote|Figurative Map of the successive losses in men of the French Army in the Russian campaign 1812–1813.<br />
+Drawn by M. Minard, Inspector General of Bridges and Roads (retired). Paris, November 20, 1869.<br />
+The numbers of men present are represented by the widths of the colored zones at a rate of one millimeter for every ten thousand men; they are further written across the zones. The red designates the men who enter Russia, the black those who leave it. — The information which has served to draw up the map has been extracted from the works of M. M. Thiers, de Ségur, de Fezensac, de Chambray and the unpublished diary of Jacob, the pharmacist of the Army since October 28th.<br />
+In order to better judge with the eye the diminution of the army, I have assumed that the troops of Prince Jérôme and of Marshal Davout, who had been detached at Minsk and Mogilev and have rejoined near Orsha and Vitebsk, had always marched with the army.}}
+
+A modern redrawing of the map, translated into English:
+[[File:Redrawing of Minard's Napoleon map.svg|thumb|800px|center|Modern redrawing of Charles Joseph Minard's figurative map of the 1812 French invasion of Russia, including a table of temperatures converting [[Réaumur scale|degrees Réaumur]] to degrees [[Fahrenheit]] and [[Celsius]]]]
+
+=== Recognition ===
+[[File:Eugène Rouher painted by Alexandre Cabanel, ca. 1861.jpg|thumb|Eugène Rouher painted by [[Alexandre Cabanel]], ca. 1861.  A map by Charles Joseph Minard is draped over the chair in the background.]]
+Minard's information graphics, many of which illustrated the flows of goods and people in transportation networks, were appreciated by public works officials during his lifetime.  [[Eugène Rouher]], the secretary of agriculture, commerce, and public works in the government of [[Napoleon III]], subscribed to Minard's prints, allowing him to publish ten thousand copies of maps on various subjects. Rouher also presented Minard's maps to Napoleon III and included one of them in the background of his portrait, exhibited at the 1861 [[Salon (Paris)|Paris Salon]].<ref name="minard-system"/>{{rp|26}}
+
+Modern information scientists say the 1869 map of Napoleon's Russian campaign may be the best statistical graphic ever drawn.<ref name=corbett/> French scientist, physiologist and chronophotographer [[Étienne-Jules Marey]] praised "its brutal eloquence, which seems to defy the pen of the historian".<ref>{{cite book |last1=Marey |first1=Étienne-Jules |title=La méthode graphique dans les sciences expérimentales |url=https://archive.org/details/b21919070 |date=1878 |location=As cited in Rendgen (2018), p. 8}}</ref> Information designer [[Edward Tufte]] says it "may well be the best statistical graphic ever drawn"<ref>[[Edward R. Tufte]] (2001). ''The Visual Display of Quantitative Information''. p. 40</ref> and uses it as a prime example in ''The Visual Display of Quantitative Information''.<ref>{{cite web|title=Poster: Napoleon's March|url=http://www.edwardtufte.com/tufte/posters|publisher=Edward Tufte|access-date=21 September 2014}}</ref>   [[Howard Wainer]] identified Minard's map as a "gem" of information graphics, nominating it as the "World's Champion Graph".<ref>[[Howard Wainer]] (1984). "How to Display Data Badly". In: ''American Statistician'' 38 (2): p. 146 (pp. 136–147).</ref>  ''The Economist'' described it as one of "three of history's best" charts.<ref>{{cite news |title=Worth a thousand words |url=https://www.economist.com/christmas-specials/2013/10/07/worth-a-thousand-words |access-date=25 December 2018 |newspaper=The Economist |date=7 October 2013}}</ref>
+{{clear}}
+
+== References ==
+{{Reflist|2}}
+
+== Further reading ==
+* Rendgen, Sandra (2018): [http://www.papress.com/html/product.details.dna?isbn=9781616896331 ''The Minard System. The Complete Statistical Graphics of Charles-Joseph Minard.''] New York, [[Princeton Architectural Press]], 2018, {{ISBN|9781616896331}}.
+* [[Michael Friendly]] (2002). "[http://www.datavis.ca/papers/jebs.pdf Visions and re-visions of Charles Joseph Minard]". ''Journal of Educational and Behavioral Statistics''. 27 (1), 31 – 52.
+* Minard, Charles-Joseph. ''Des Tableaux graphiques et des cartes figuratives, par M. Minard,...'' Thunot, 1862.
+* [[Robinson, Arthur H.]] "The thematic maps of Charles Joseph Minard". '' Imago Mundi'' 21 (1967): 95–108.
+* {{cite book | author = Edward R. Tufte | author-link = Edward Tufte | title = The Visual Display of Quantitative Information | publisher = [[Graphics Press]] | year = 2001 | edition = 2nd | isbn = 0-9613921-4-2 | url-access = registration | url = https://archive.org/details/visualdisplayofq00tuft }}
+* Wainer, Howard. "Visual Revelations: A Graphical Legacy of Charles Joseph Minard: Two Jewels from the Past". ''Chance'' 16.1 (2003): 58–62.
+* [https://web.archive.org/web/20170317053249/http://news.nationalgeographic.com/2017/03/charles-minard-cartography-infographics-history/ The Underappreciated Man Behind the "Best Graphic Ever Produced: He's known for his acclaimed depiction of Napoleon's ill-fated invasion of Russia. But Charles Minard was full of innovative visualizations.] National Geographic, By Betsy Mason MARCH 16, 2017.
+* [http://infowetrust.com/finding-minard/ Finding Minard], March 16, 2017.
+* Charles Radiguet is the great-great grandson of Charles Joseph Minard. He visited the SS Nomadic in Belfast, which was named after Charles Joseph Minard (https://twitter.com/ssnomadic/status/760177082370449409?lang=en)
+
+== External links ==
+{{Commons}}
+* [http://patrimoine.enpc.fr/collections/show/12 Comprehensive collection of digitized works by Minard (writings and maps)], École Nationale des Ponts et Chaussées 
+* [http://www.edwardtufte.com/tufte/minard Background on Minard's graph including original sources], Edward Tufte
+* [http://www.datavis.ca/gallery/minbib.php The Graphic Works of Charles Joseph Minard], Michael Friendly, York University (Ontario) Department of Psychology
+* [http://www.datavis.ca/gallery/minard/biography.pdf Minard biography], Michael Friendly
+* [http://www.datavis.ca/gallery/re-minard.php Re-Visions of Minard], Michael Friendly
+* {{cite web|last=Grime|first=Dr. James|title=The Greatest Ever Infographic|date=3 April 2014 |url=https://www.youtube.com/watch?v=3T7jMcstxY0 |archive-url=https://ghostarchive.org/varchive/youtube/20211219/3T7jMcstxY0 |archive-date=2021-12-19 |url-status=live|publisher=[[Brady Haran]]|access-date=3 April 2014|format=video}}{{cbignore}}
+* {{cite web|title=Digital collection of cards and documents of Charles-Joseph Minard, kept in École nationale des ponts et chaussées's library|url=http://patrimoine.enpc.fr/collections/show/12|publisher=[[École nationale des ponts et chaussées]]|access-date=24 June 2016}}
+
+{{Visualization}}
+{{Authority control}}
+
+{{DEFAULTSORT:Minard, Charles Joseph}}
+[[Category:1781 births]]
+[[Category:1870 deaths]]
+[[Category:Engineers from Dijon]]
+[[Category:École polytechnique alumni]]
+[[Category:French civil engineers]]
+[[Category:Information graphic designers]]
+[[Category:Data and information visualization experts]]

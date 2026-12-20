@@ -1,0 +1,26 @@
+
+
+== {{int:filedesc}} ==
+{{Information
+|Description = {{en|1=Paper [[:en:silhouette|silhouette]] of a [[:en:chimney sweep|chimney sweep]] by [[:en:Hans Christian Andersen|Hans Christian Andersen]]; see [[:en:The Shepherdess and the Chimney Sweep|The Shepherdess and the Chimney Sweep]]. Denmark.}}
+
+|Source = self-made (Original uploaded on en.wikipedia)
+|Date = 2006 (Uploaded on Commons at 2010-07-06 03:30:40 (UTC)/Original uploaded at 2008-01-19 18:27:44)
+|Author = Silhouette by [[:en:Hans Christian Andersen|Hans Christian Andersen]], scanned/photographed and uploaded by [[:en:User:LaSylphide|LaSylphide]], transferred to Commons by [[User:nbarth|Nils R. Barth]]
+|Permission = 
+|other_versions = 
+}}
+
+== {{int:license-header}} ==
+{{PD-1923}}
+
+== {{original upload log}} ==
+{{original description page|en.wikipedia|Sweep_01.jpg}}
+
+Upload date &#x7C; User &#x7C; Bytes &#x7C; Dimensions &#x7C; Comment
+
+*2008-01-19 18:27:44 &#x7C; [[:en:User:LaSylphide|LaSylphide]] &#x7C; 26819 &#x7C; 221&times;381 &#x7C; <small><nowiki>{{Information |Description= Paper Cut-Out |Source=self-made |Date= 2006 |Location=Denmark |Author=La Sylphide |Permission=Yes |other_versions=None }}</nowiki></small>
+*2008-01-19 18:27:12 &#x7C; [[:en:User:LaSylphide|LaSylphide]] &#x7C; 26819 &#x7C; 221&times;381 &#x7C; <small><nowiki>{{Information |Description= Paper Cut-Out |Source=self-made |Date= 2006 |Location=Denmark |Author=La Sylphide |Permission=Yes |other_versions=None }}</nowiki></small>
+
+[[Category:The Shepherdess and the Chimneysweep]]
+[[Category:Silhouette drawings]]

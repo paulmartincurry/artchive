@@ -1,0 +1,30 @@
+Record (https://commons.wikimedia.org/wiki/File:Heinrich_Berghaus_Physikalischer_Atlas_1849_(129512792).jpg), fetched 19 Dec 2026:
+{{LargeImage}}
+{{Book
+ | Author           = Heinrich Karl Wilhelm Berghaus
+ | Title            = Heinrich Berghaus' Physikalischer Atlas oder Sammlung von Karten, auf denen die hauptsächlichsten Erscheinungen der anorganischen und organischen Natur nach ihrer geographischen Verbreitung und Vertheilung bildlich dargestellt sind. 1 Band.
+ | Publisher        = Justus Perthes (Gotha). Wydawca
+ | Publication date = 1849
+ | City             = Gotha
+ | Language         = de
+ | Description      = {{pl|1=''Adres wydawniczy'': Gotha : Verlag von Justus Perthes, [1849]<br>''Współtwórcy'': Justus Perthes (Gotha) Wydawca pbl<br>''Opis fizyczny'': 1 atlas ([4], 8, 18, 139, [2] strony, 13, 16, 15, 5, 6 tablic z mapami) : miedzioryt ; 38x27 cm}}
+ | Source           = {{Polona|url=https://polona.pl/item/heinrich-berghaus-physikalischer-atlas-oder-sammlung-von-karten-auf-denen-die,MTI4NTY4MzI1/287/}}
+ | Permission       = {{PD-old-auto-expired|deathyear=1884}}
+ | Pageoverview     = tabl. 52
+ | Institution      = {{Institution:National Library, Warsaw}}
+ | Accession number = ZZK 0.264
+}}
+{{Template:National Library in Warsaw partnership}}
+[[Category:Patrimonium 2 (project)]]
+[[Category:Heinrich Berghaus - Physikalischer Atlas (1845)]]
+
+From https://en.wikipedia.org/wiki/Heinrich_Berghaus (fetched 19 Dec 2026):
+ange, August Heinrich Petermann, his nephew Hermann Berghaus and others, and long held the professorship of applied mathematics at the Bauakademie. He died at Stettin (Szczecin) on 17 February 1884.{{sfn|Chisholm|1911}} [[File:Heinrich_Berghaus_-_1838_-_Umrisse_Der_Pflanzengeographie.jpg|thumb|left|Umrisse Der Pflanzengeographie [Outline of plant geography] (1838), made for Humboldt]] He is most famous for his cartographic work. His greatest achievement was the Physikalischer Atlas (Gotha, 1838–1848), with which, as in others, his nephew Hermann Berghaus (1828–1890) was associated with him. This atlas was used to illustrate Alexander von Humboldt's Cosmos.{{sfn|Chisholm|1911}}
+
+From https://en.wikipedia.org/wiki/Heinrich_Berghaus (fetched 19 Dec 2026):
+e Bauakademie. He died at Stettin (Szczecin) on 17 February 1884.{{sfn|Chisholm|1911}} [[File:Heinrich_Berghaus_-_1838_-_Umrisse_Der_Pflanzengeographie.jpg|thumb|left|Umrisse Der Pflanzengeographie [Outline of plant geography] (1838), made for Humboldt]] He is most famous for his cartographic work. His greatest achievement was the Physikalischer Atlas (Gotha, 1838–1848), with which, as in others, his nephew Hermann Berghaus (1828–1890) was associated with him. This atlas was used to illustrate Alexander von Humboldt's Cosmos.{{sfn|Chisholm|1911}} It was planned to publish this atlas in Britain too, together with Alexander Keith Johnston, but it later was published
+
+Evidence strings:
+Physikalischer Atlas
+Umrisse Der Pflanzengeographie [Outline of plant geography] (1838), made for Humboldt
+His greatest achievement was the Physikalischer Atlas (Gotha, 1838–1848)

@@ -1,0 +1,24 @@
+Record (https://commons.wikimedia.org/wiki/File:Women_from_Smilevo,_1913.jpg), fetched 19 Dec 2026:
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Сhildren in traditional costumes from Macedonia, 1913}}
+{{bg|1=Деца от Македония, облечени в национални носии, 1913г}}
+{{mk|1=Жени во народни носии во Смилево, 1913}}
+|Source         =http://www.macbro.org/galmkb/albums/userpics/10001/Avgust_Leon_Albert_Kan18.jpg, http://www.lostbulgaria.com/?p=2410
+|Author         =Auguste Léon (1857-1942)
+|Date           =1913
+|Permission     =
+|other_versions =
+}}
+
+== {{int:license-header}} ==
+{{PD-old-70-1923}}
+
+[[Category:Traditional clothing of North Macedonia]]
+[[Category:Smilevo]]
+[[Category:Macedonian peasants]]
+[[Category:Autochromes by Auguste Léon]]
+[[Category:1913 photographs of North Macedonia]]
+
+Evidence strings:
+in traditional costumes from Macedonia, 1913

@@ -1,0 +1,21 @@
+== {{int:filedesc}} ==
+{{Information
+|description={{en|1=An etching of a wyvern eating its own tail.}}
+|date={{other date|by|1625}}
+|source=e.g., https://archive.org/download/dyaschymicatripa00gras/dyaschymicatripa00gras_jp2.zip/dyaschymicatripa00gras_jp2/dyaschymicatripa00gras_0191.jp2&ext=jpg
+|author={{creator:Lucas Jennis}}
+|permission=
+|other versions=<gallery>
+Musaeum Hermeticum 1678 p 353 Dragon 0049.JPG|"Sexta Figura" from Musaeum Hermeticum 1678 page 353
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100}}
+
+[[Category:Ouroboros]]
+[[Category:Lucas Jennis]]
+[[Category:Lambspring]]
+[[Category:1625 works]]
+[[Category:Lindworms]]
+[[Category:Line art of dragons]]

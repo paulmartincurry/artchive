@@ -1,0 +1,15 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= the fifth blot of the [[w:Rorschach inkblot test]]
+|Source=https://web.archive.org/web/20070820233339/http://ar.geocities.com/test_de_rorschach/
+|Date= 1921
+|Author= Hermann Rorschach (died 1922)
+|Permission= Public domain since author died in 1922
+|other_versions={{DerivativeVersions|Normalized Rorschach blot 05.jpg}}
+
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+[[Category:Rorschach inkblots]]
