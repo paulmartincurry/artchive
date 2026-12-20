@@ -147,7 +147,7 @@ Open Letters, twice a week, sent from The Open Artchive through Buttondown (`cla
 
 - **Masthead: journal. Decided.** Wordmark left, "Open Letter 12" right (no date), one hairline under.
 - **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
-- **A Color of the Week letter** opens with a band of the colour under the masthead, then its name in Cormorant and its hex. **Decided.**
+- **A Color of the Week letter** opens with a band of the colour under the masthead, then its name in Cormorant and its hex. **Decided.** The rest of the letter is the house look, dark or paper: the letter is never flooded in the colour (Paul, 20 Dec 2026: it distracts from the works, the same reason the wall is quiet). The old all-color look is gone from the builder.
 - **The close: Decided.** The invitation to send what you made, then the arch as an end mark, then three links: The wall · Questions · Unsubscribe.
 - Dark or Paper. Labels follow section 7. No oxblood except the arch and a week's colour.
 

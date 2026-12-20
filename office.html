@@ -252,7 +252,7 @@ html.locked #gate{display:flex}
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one color">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div><button id="kAuto" title="Build the whole letter for this subject: about ten works, unsent first, a note under each. Then swap what you like.">Fill it</button></div>
+    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="Every work in one color, with a band of it at the top">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div><button id="kAuto" title="Build the whole letter for this subject: about ten works, unsent first, a note under each. Then swap what you like.">Fill it</button></div>
     <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The color"><input id="kName" style="flex:1;min-width:140px" placeholder="The color's name" aria-label="The color's name"><button id="kFill" class="quiet" title="The works closest to this color, unsent first">Find</button></div>
     <div id="kTheme" hidden>
       <div class="row" id="kTopicRow"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
@@ -280,7 +280,7 @@ html.locked #gate{display:flex}
   </div>
   <div>
     <div class="row bar"><span></span>
-      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button><button data-look="tint" title="The letter in the color itself">Color</button></div></div>
+      <div class="seg"><button data-look="dark">Dark</button><button data-look="paper">Paper</button></div></div>
     <div class="inbox"><span id="pSubject" contenteditable="true" data-ph="Subject"></span></div>
     <iframe id="preview" title="Email preview"></iframe></div>
 </div>
@@ -448,7 +448,7 @@ html.locked #gate{display:flex}
   // ---- the draft (kept in this browser) ----
   const state = store.get('officeDraft', { subject: '', intro: '', outro: '', items: [] });
   ['subject', 'intro', 'outro'].forEach(k => { if (state[k] == null) state[k] = ''; });
-  // Two letters a week (Paul, 13 Dec 2026): Color of the Week, the whole letter one colour; and a Theme letter that
+  // Two letters a week (Paul, 13 Dec 2026): Color of the Week, every work in one colour under a band of it (20 Dec 2026: never the whole letter in the colour); and a Theme letter that
   // ends with a creation (his for now, readers' later, with credit) and an invitation to send one in. Each keeps its own count.
   // The second letter rotates Theme, Nation, Year (Paul, 13 Dec 2026); all three end with the creation.
   const KINDS = { colour: ['Color of the Week', 'plate'], theme: ['Theme', 'letter'], nation: ['Nation', 'letter'], year: ['Year', 'letter'] };
@@ -456,11 +456,12 @@ html.locked #gate{display:flex}
   const nextOther = () => OTHERS[(OTHERS.indexOf(store.get('officeOtherLast', 'year')) + 1) % OTHERS.length];
   const INVITE = 'Made something with the archive? Reply to this email and send it. The best get shared here, with credit.';
   if (!KINDS[state.kind]) state.kind = 'theme';
+  if (state.look === 'tint') state.look = 'dark';   // the retired all-color look, in a draft kept from before
   if (!state.cr) state.cr = {};
   // One numbered run for every letter, color ones included (Paul, 19 Dec 2026: Open Letter 1, Open Letter 2…).
   const kNo = () => { const k = store.get('officeKinds', {}); return (k.all != null ? k.all : Math.max(0, ...Object.values(k))) + 1; };
   function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj; delete state.when;
-    if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
+    if (state.look === 'tint') state.look = 'dark'; }   // Paul, 20 Dec 2026: a color letter wears its color as a band at the top, never as the whole letter (it distracts from the works, as on the wall)
   function autoSubject() { const top = state.kind === 'colour' ? state.cname : state.theme, want = top ? top.charAt(0).toUpperCase() + top.slice(1) + ' in The Open Artchive' : '';   // Paul, 19 Dec 2026: the inbox subject is "Cats in The Open Artchive", "Green in The Open Artchive" (an "Open Letter: Cats" reads as a letter to cats); the number lives on the masthead, "Open Letter 1"
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
@@ -508,12 +509,7 @@ html.locked #gate{display:flex}
   const issueLine = () => { if (state.iss != null) return state.iss;
     return 'Open Letter ' + (BDOUT ? '{% if email.secondary_id %}{{ email.secondary_id }}{% else %}' + kNo() + '{% endif %}' : kNo()); };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
-  // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
-  function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
-    const ink = lum > 0.5 ? '#141311' : '#f1ece3', ik = rgb(ink);
-    const mix = t => '#' + ik.map((v, i) => Math.round(v * (1 - t) + x[i] * t).toString(16).padStart(2, '0')).join('');
-    return { bg: h, ink, body: mix(0.08), soft: mix(0.16), cap: mix(0.28), faint: mix(0.36), rule: mix(0.72) }; }
-  const L = () => state.look === 'tint' ? (state.kind === 'colour' ? tint(state.hex || '#b33a2c') : LOOKS.dark) : LOOKS[state.look] || LOOKS.dark;
+  const L = () => LOOKS[state.look] || LOOKS.dark;
   const txt = t => esc(t).replace(/\n/g, '<br>');
   const ed = (key, ph) => EDIT ? ` data-e="${key}" contenteditable="true" data-ph="${esc(ph || '')}"` : '';
   const paras = (t, key, ph) => { const c = L(), ps = String(t || '').trim().split(/\n\s*\n/).filter(Boolean);
@@ -570,7 +566,7 @@ html.locked #gate{display:flex}
   function headBlock() {
     const c = L();
     if (state.kind === 'colour') { const hx = (state.hex || '#b33a2c').toUpperCase();
-      const band = state.look === 'tint' ? '' : `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
+      const band = `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
       const name = state.cname || EDIT ? `<div${ed('cname', 'The color’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
       return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:11px;letter-spacing:2px;color:${c.cap};margin-top:8px;">${hx}</div></td></tr>`; }
     return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The ' + state.kind)} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
@@ -658,7 +654,6 @@ ${endMark()}
     $('kTopicRow').hidden = state.kind === 'nation' || state.kind === 'year'; $('kPick').hidden = !$('kTopicRow').hidden;
     if (state.kind === 'nation' || state.kind === 'year') drawPick();
     $('kTopic').placeholder = 'The ' + state.kind; $('kTopic').setAttribute('aria-label', 'The ' + state.kind); 
-    document.querySelector('[data-look="tint"]').hidden = state.kind !== 'colour';
     const f = document.activeElement;
     if (f !== $('kHex')) $('kHex').value = state.hex || '#b33a2c'; if (f !== $('kName')) $('kName').value = state.cname || '';
     if (f !== $('kTopic')) $('kTopic').value = state.theme || ''; if (f !== $('crUrl')) $('crUrl').value = state.cr.img || ''; }
