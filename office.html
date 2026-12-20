@@ -101,7 +101,7 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .cd.out b, .cd.out .sp, .cd.past .sp { opacity:.45; }
 .cd i { font-style:normal; font-size:.7rem; line-height:1.3; padding:3px 6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .cd i.ok { background:var(--text); color:var(--bg); } .cd i.ok.sent { background:none; color:var(--text-muted); box-shadow:inset 2px 0 0 var(--text-muted); }
-.cd i.todo { border:1px dashed var(--border-active, var(--text-muted)); color:var(--text); } .cd i.nt { color:var(--text-muted); font-style:italic; padding-left:0; }
+.cd i.todo { border:1px dashed var(--border-active, var(--text-muted)); color:var(--text); } .cd i.dr { border:1px solid var(--text-muted); color:var(--text); } .cd i.nt { color:var(--text-muted); font-style:italic; padding-left:0; }
 .cd .sp { font-size:.66rem; line-height:1.3; color:var(--text-faint); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .cd .sp.c-holiday, .cd .sp.c-pd { color:var(--text-muted); }
 .cw { border-top:1px solid var(--border); padding:10px 0 0 12px; display:flex; flex-direction:column; align-items:flex-start; gap:6px; font-size:.7rem; color:var(--text-muted); font-variant-numeric:tabular-nums; }
@@ -500,7 +500,11 @@ html.locked #gate{display:flex}
     log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via, when: when || undefined });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return 'Open Letter ' + kNo(); };   // number only: the date is already in the inbox (19 Dec 2026)
+  // The number in the inbox comes from Buttondown (20 Dec 2026, real-account test): its issue number is given at send, so
+  // letters number in the order they go out, whichever browser built them. Previews and test sends show this browser's guess.
+  let BDOUT = false;
+  const issueLine = () => { if (state.iss != null) return state.iss;
+    return 'Open Letter ' + (BDOUT ? '{% if email.secondary_id %}{{ email.secondary_id }}{% else %}' + kNo() + '{% endif %}' : kNo()); };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
@@ -535,6 +539,9 @@ html.locked #gate{display:flex}
   const pair = (c, A, B) => `<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
           <td class="blk" width="50%" valign="top" style="position:relative;padding-right:10px;">${A}</td>
           <td class="blk" width="50%" valign="top" style="position:relative;padding-left:10px;">${B}</td></tr></table></td></tr>`;
+  // a picture with no partner (a line follows it) sits centred at the same size, not beside an empty half (20 Dec 2026)
+  const solo = (c, A) => `<tr><td style="padding:34px 0;border-top:1px solid ${c.rule};"><table role="presentation" width="270" align="center" cellpadding="0" cellspacing="0" border="0" style="width:270px;max-width:100%;margin:0 auto;"><tr>
+          <td class="blk" valign="top" style="position:relative;">${A}</td></tr></table></td></tr>`;
   // Letter and Plate: a column of works; small pictures pair up. Plate makes the first picture lead and pairs the rest.
   function stack(plate) {
     const c = L(), out = [], its = state.items;
@@ -545,7 +552,7 @@ html.locked #gate{display:flex}
       if (i === hero) { out.push(row(inner(it, i, false, true), c, i, w, it, '0 0 34px').replace('border-top:1px solid ' + c.rule + ';', '')); continue; }
       if (sm(it, i)) { const j = i + 1, it2 = its[j], w2 = it2 && byId[it2.id];
         if (w2 && sm(it2, j)) { out.push(pair(c, tools(i, w, it) + inner(it, i, true), tools(j, w2, it2) + inner(it2, j, true))); i++; continue; }
-        if (plate) { out.push(pair(c, tools(i, w, it) + inner(it, i, true), '')); continue; } }
+        if (plate) { out.push(solo(c, tools(i, w, it) + inner(it, i, true))); continue; } }
       out.push(row(inner(it, i, sm(it, i)), c, i, w, it));
     }
     return out.join('\n');
@@ -828,8 +835,11 @@ ${endMark()}
   // short footer). Its link colour is !important, so every link's words sit in a span that carries the letter's own colour.
   // Create the draft, or bring the existing one up to date. Never sends.
   function pushDraft() {
-    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), template: 'classic',
-      metadata: { office_kind: state.kind, office_subject: String((state.kind === 'colour' ? state.cname : state.theme) || '') } };   // read by the Calendar and the Saturday desk
+    BDOUT = true; let html; try { html = emailHtml(); } finally { BDOUT = false; }
+    const keepS = Object.assign({}, state); delete keepS.bdId;
+    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + html, template: 'classic',
+      metadata: { office_kind: state.kind, office_subject: String((state.kind === 'colour' ? state.cname : state.theme) || ''),   // read by the Calendar and the Saturday desk
+        office_when: state.when || '', office_state: JSON.stringify(keepS) } };   // the Calendar shows a draft on its day; Open brings it back here
     const make = () => bdCall(BD, 'POST', Object.assign({ status: 'draft' }, body)).then(j => { state.bdId = j.id; store.set('officeDraft', state); return j; });
     if (!state.bdId) return make();
     return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
@@ -876,7 +886,9 @@ ${endMark()}
   // the candidates show in the results and Paul clicks what goes in (his rule since 13 Dec 2026).
   function deskLoad(L) {
     // Starting a letter from the Calendar while another is half built: the old one is set aside, not lost.
-    const aside = !!(L.when && state.items.length);
+    const saved = !!(L.when && state.items.length && state.bdId);   // already a draft in Buttondown: it is on the Calendar, nothing to set aside
+    const aside = !!(L.when && state.items.length) && !saved;
+    if (saved) { state.items = []; state.subject = state.intro = state.outro = ''; delete state.bdId; delete state.iss; }
     if (aside) { store.set('officeDraftAside', state); state.items = []; state.subject = state.intro = state.outro = ''; delete state.bdId; delete state.iss; }
     const auto = !state.subject || state.subject === state.autoSubj; freshKind(L.kind); if (auto) state.subject = '';
     if (L.kind === 'colour') { state.hex = L.hex || state.hex; state.cname = L.name || ''; }
@@ -890,6 +902,7 @@ ${endMark()}
     location.hash = 'letters';
     if (L.fill) fillIt(given.length ? given : null, L.why);
     if (aside) $('xMsg').innerHTML = 'The draft you had open is set aside. <a href="#" id="xBack">Bring it back</a>';
+    else if (saved) $('xMsg').innerHTML = 'The last letter is saved as a draft in Buttondown. It is on the <a href="#calendar">Calendar</a>.';
     else if (given.length || !L.when) show(given, "This week's desk. " + (L.why ? L.why + ' ' : ''));
     else $('fMsg').textContent = (L.why ? L.why + ' ' : '') + 'Fill it, or Find and pick.';
   }
@@ -951,7 +964,7 @@ ${endMark()}
     take(art, N); if (room() > 0) take(lit, room());
     // art leads; a line sits after the third picture and after the seventh
     const L2 = pickd.slice(0, nl), A = pickd.slice(nl).filter(w => !isLit(w)), rest = pickd.slice(nl).filter(isLit), seq = A.slice();
-    L2.concat(rest).forEach((w, i) => seq.splice(Math.min(seq.length, 3 + i * 4), 0, w));
+    L2.concat(rest).forEach((w, i) => seq.splice(Math.min(seq.length, 3 + i * 5), 0, w));   // 3 pictures, a line, 4 more, a line: the pairs stay whole
     return seq;
   }
   function fillIt(given, why0) {
@@ -968,7 +981,16 @@ ${endMark()}
   $('xMsg').addEventListener('click', e => { if (e.target.id !== 'xBack') return; e.preventDefault(); const old = store.get('officeDraftAside', null); if (!old) return;
     Object.keys(state).forEach(k => delete state[k]); Object.assign(state, old); localStorage.removeItem('officeDraftAside');
     $('results').innerHTML = ''; $('fMsg').textContent = ''; $('xMsg').textContent = ''; drawKind(); drawLook(); draw(); save(); });
-  window.OFF = { DATA, issueName: () => 'Open Letter ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad, kNo, localIso: d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16),
+  // Reopen a draft saved from the office, from its copy in Buttondown's metadata (any browser).
+  function openDraft(e) { let s0; try { s0 = JSON.parse((e.metadata || {}).office_state || ''); } catch (x) {} if (!s0) return false;
+    const was = !!(state.items.length && !state.bdId);
+    if (was) store.set('officeDraftAside', JSON.parse(JSON.stringify(state)));
+    const iss0 = state.issue; Object.keys(state).forEach(k => delete state[k]); Object.assign(state, s0, { bdId: e.id }); if (iss0 != null) state.issue = iss0;   // this browser's own count stays
+    drawKind(); drawLay(); drawLook(); draw(); save(); location.hash = 'letters';
+    $('results').innerHTML = ''; $('fMsg').textContent = '';
+    $('xMsg').innerHTML = 'Opened the draft from Buttondown. Save draft updates it.' + (was ? ' The letter you had open is set aside. <a href="#" id="xBack">Bring it back</a>' : '');
+    return true; }
+  window.OFF = { DATA, openDraft, issueName: () => 'Open Letter ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad, kNo, localIso: d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16),
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();

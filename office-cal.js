@@ -18,7 +18,7 @@
   const MN = 'January February March April May June July August September October November December'.split(' ');
   const today = () => iso(new Date());
   let view = new Date(); view = new Date(view.getFullYear(), view.getMonth(), 1);
-  let sel = today(), MAIL = null, mailErr = '', NEWS = null;
+  let sel = today(), MAIL = null, mailErr = '', NEWS = null, DRAFTS = [];
   const DATES = {}, MONTH = {};
   let CAL = store.get('officeCal', null) || { v: 1, at: 0, plans: {}, posts: {} };
 
@@ -35,9 +35,12 @@
     .then(r => r.ok ? r.json() : Promise.reject('Buttondown answered ' + r.status), () => Promise.reject('Buttondown did not answer'));
   function loadMail() {
     if (!O.key()) { MAIL = null; mailErr = 'key'; draw(); return; }
-    Promise.all(['scheduled', 'sent'].map(st => bd('emails?status=' + st + '&page_size=100&ordering=-publish_date')))
-      .then(([a, b]) => { mailErr = ''; MAIL = (a.results || []).concat(b.results || []).filter(e => e.publish_date).map(e => ({ id: e.id, subject: e.subject || '',
-        at: new Date(e.publish_date), date: iso(new Date(e.publish_date)), sent: e.status !== 'scheduled', kind: (e.metadata || {}).office_kind || '', q: (e.metadata || {}).office_subject || '' })); draw(); },
+    Promise.all(['scheduled', 'sent', 'draft'].map(st => bd('emails?status=' + st + '&page_size=100&ordering=-publish_date')))
+      .then(([a, b, c]) => { mailErr = ''; MAIL = (a.results || []).concat(b.results || []).filter(e => e.publish_date).map(e => ({ id: e.id, subject: e.subject || '',
+        at: new Date(e.publish_date), date: iso(new Date(e.publish_date)), sent: e.status !== 'scheduled', kind: (e.metadata || {}).office_kind || '', q: (e.metadata || {}).office_subject || '' }));
+        // drafts saved from Letters carry the day they are meant for (20 Dec 2026): shown on that day, not counted as in
+        DRAFTS = (c.results || []).filter(e => /^\d{4}-\d\d-\d\d/.test((e.metadata || {}).office_when || '')).map(e => ({ id: e.id, subject: e.subject || '', raw: e,
+          date: e.metadata.office_when.slice(0, 10), kind: e.metadata.office_kind || '', q: e.metadata.office_subject || '' })); draw(); },
         e => { mailErr = String(e); draw(); });
     // hand plans and Posts marks travel with the newsletter, so another browser and the Saturday desk see them
     bd('newsletters').then(j => { NEWS = (j.results || [])[0] || null; const r = NEWS && NEWS.metadata && NEWS.metadata.officeCal;
@@ -61,10 +64,13 @@
   // a slot is done when a letter with its subject is scheduled or sent that week
   function done(s, d) { const k = subj(s); if (!k) return false;
     return mailInWeek(weekOf(d)).some(e => norm(e.q) === k || (' ' + norm(e.subject) + ' ').includes(' ' + k + ' ')); }
+  const draftsOn = d => DRAFTS.filter(e => e.date === d);
+  // a slot with a draft for it that week shows the draft instead of Build it
+  const drafted = (s, d) => { const k = subj(s); return !!k && DRAFTS.some(e => weekOf(e.date) === weekOf(d) && (norm(e.q) === k || (' ' + norm(e.subject) + ' ').includes(' ' + k + ' '))); };
   function slotsOn(d) {
     const out = [].concat(...Object.values(MONTH)).filter(s => s.date === d).map(s => Object.assign({ src: 'desk' }, s));   // a month's file can start in the last days of the one before
     (CAL.plans[d] || []).forEach((s, i) => out.push(Object.assign({ src: 'hand', i }, s)));
-    return out.map(s => Object.assign(s, { done: s.kind !== 'note' && done(s, d) }));
+    return out.map(s => Object.assign(s, { done: s.kind !== 'note' && done(s, d), drafted: s.kind !== 'note' && drafted(s, d) }));
   }
   const specials = d => (DATES[+d.slice(0, 4)] || {})[d] || [];
 
@@ -80,7 +86,8 @@
         sl.forEach(x => { if (!x.done && x.kind !== 'note' && s >= t) open.push([s, x]); });
         cells += `<div class="cd${d.getMonth() !== m ? ' out' : ''}${s === t ? ' now' : ''}${s === sel ? ' sel' : ''}${s < t ? ' past' : ''}" data-d="${s}" tabindex="0"><b>${d.getDate()}</b>`
           + mail.map(e => `<i class="ok${e.sent ? ' sent' : ''}" title="${e.sent ? 'Sent' : 'Scheduled'} · ${esc(e.at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }))}">${esc(e.subject)}</i>`).join('')
-          + sl.filter(x => !x.done).map(x => `<i class="${x.kind === 'note' ? 'nt' : 'todo'}" title="${esc(x.why || (x.kind === 'note' ? '' : 'To schedule'))}">${esc(label(x))}</i>`).join('')
+          + draftsOn(s).map(e => `<i class="dr" title="Draft, not scheduled yet">${esc(e.subject)}</i>`).join('')
+          + sl.filter(x => !x.done && !x.drafted).map(x => `<i class="${x.kind === 'note' ? 'nt' : 'todo'}" title="${esc(x.why || (x.kind === 'note' ? '' : 'To schedule'))}">${esc(label(x))}</i>`).join('')
           + sp.slice(0, 2).map(x => `<span class="sp c-${esc(x.c)}" title="${esc(x.why || '')}">${esc(x.t)}</span>`).join('') + (sp.length > 2 ? `<span class="sp">+${sp.length - 2}</span>` : '') + '</div>'; }
       const past = iso(new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 6)) < t;
       rows += cells + `<div class="cw${past ? ' past' : ''}"><span class="${n >= PER_WEEK ? 'full' : ''}" title="Letters scheduled or sent this week, of ${PER_WEEK}">${n} of ${PER_WEEK}</span>`
@@ -99,8 +106,9 @@
     const head = day(d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
     const li = [];
     mail.forEach(e => li.push(`<li><span class="cap">${e.sent ? 'Sent' : 'Scheduled'} · ${esc(e.at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }))}</span><div>${esc(e.subject)}</div>${e.id ? O.link('https://buttondown.com/emails/' + e.id, 'Buttondown') : ''}</li>`));
-    sl.forEach((x, i) => li.push(`<li${x.done ? ' class="dn"' : ''}><span class="cap">${x.kind === 'note' ? 'Note' : x.done ? 'Done' : 'To schedule'}</span><div>${esc(label(x))}${x.why ? `<small>${esc(x.why)}</small>` : ''}</div>`
-      + (x.kind !== 'note' && !x.done && !past ? `<button data-sl="${i}" title="Opens Letters with this one filled and the day set">Build it</button>` : '') + (x.src === 'hand' ? `<button class="quiet" data-rm="${x.i}">Remove</button>` : '') + '</li>'));
+    draftsOn(d).forEach((e, i) => li.push(`<li><span class="cap">Draft</span><div>${esc(e.subject)}<small>Saved, not scheduled yet.</small></div><button data-od="${i}" title="Open it in Letters to finish, test or schedule">Open</button>${O.link('https://buttondown.com/emails/' + e.id, 'Buttondown')}</li>`));
+    sl.forEach((x, i) => { if (x.drafted && !x.done) return; li.push(`<li${x.done ? ' class="dn"' : ''}><span class="cap">${x.kind === 'note' ? 'Note' : x.done ? 'Done' : 'To schedule'}</span><div>${esc(label(x))}${x.why ? `<small>${esc(x.why)}</small>` : ''}</div>`
+      + (x.kind !== 'note' && !x.done && !past ? `<button data-sl="${i}" title="Opens Letters with this one filled and the day set">Build it</button>` : '') + (x.src === 'hand' ? `<button class="quiet" data-rm="${x.i}">Remove</button>` : '') + '</li>'); });
     sp.forEach((x, i) => li.push(`<li><span class="cap">${esc({ holiday: 'Holiday', nation: 'National day', fun: 'Day', month: 'All month', maker: 'Maker', pd: 'Public domain' }[x.c] || x.c)}</span><div>${esc(x.t)}${x.why || x.n ? `<small>${esc(x.why || '')}${x.n ? (x.why ? ' ' : '') + x.n.toLocaleString() + ' works.' : ''}</small>` : ''}</div>`
       + (x.kind && !past ? `<button class="quiet" data-sp="${i}" title="${esc(KIND[x.kind] + ': ' + x.q)}. Opens Letters with it filled and this day set.">Start a letter</button><button class="quiet" data-pl="${i}" title="Put it on the calendar to build later">Plan it</button>` : '') + '</li>'));
     el.innerHTML = `<h3>${esc(head)}</h3><ul class="cl">${li.join('') || '<li class="none"><div>Nothing on this day.</div></li>'}</ul>`
@@ -119,6 +127,7 @@
     if (cd) { sel = cd.dataset.d; el.querySelectorAll('.cd').forEach(c => c.classList.toggle('sel', c === cd)); drawDay(); return; }
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.k) { b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); $('cpQ').placeholder = b.dataset.k === 'note' ? 'A note for this day' : 'Plan a letter here: its subject'; $('cpQ').focus(); return; }
+    if (b.dataset.od != null) { const e = draftsOn(sel)[+b.dataset.od]; if (e && !O.openDraft(e.raw)) window.open('https://buttondown.com/emails/' + e.id, '_blank'); return; }
     if (b.dataset.sl != null) return startFrom(slotsOn(sel)[+b.dataset.sl], true);
     if (b.dataset.sp != null) return startFrom(specials(sel)[+b.dataset.sp], true);
     if (b.dataset.pl != null) { const x = specials(sel)[+b.dataset.pl]; (CAL.plans[sel] = CAL.plans[sel] || []).push({ kind: x.kind, q: x.q, why: x.t }); return keep(); }
