@@ -1,6 +1,8 @@
 # Nightly host check: samples a few pictures from every image host and logs who answered.
 # Then the redraw check (19 Dec 2026): a sample from every holder, asked the way the rooms ask (CORS header or
 # the pass-through), logged as redraw.json; a holder with a new break is checked in full. Ranged 4 KB requests.
+# Then the ops check (20 Dec 2026): tools/ops/nightly.py measures every limit, renewal and address in tools/ops/limits.json
+# that needs no key (site size, repo size, domains, certificate, mail records, workflows, CLAUDE.md) and logs ops.json.
 # Read-only for the site. The log lives on the health-log branch, so main gets no nightly commits
 # and the site is not rebuilt. The Sunday sweep and the back office Health tab read it.
 name: Nightly host check
@@ -10,6 +12,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
+  pages: read
 concurrency: nightly-hosts
 jobs:
   check:
@@ -22,6 +26,7 @@ jobs:
           path: site
           sparse-checkout: |
             tools/sweep
+            tools/ops
             data/site.js
             index.html
           sparse-checkout-cone-mode: false
@@ -37,11 +42,18 @@ jobs:
       - name: Redraw check
         continue-on-error: true
         run: python3 site/tools/sweep/redraw.py /tmp/redraw --site site/data/site.js --sample 25 --commons 0 --log log/redraw.json && cat /tmp/redraw/redraw.txt | head -40
+      - name: Ops check
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 site/tools/ops/nightly.py site/tools/ops/limits.json log/ops.json
       - name: Save the log
         run: |
           cd log
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add log.json redraw.json 2>/dev/null || git add log.json
+          git add log.json
+          git add redraw.json 2>/dev/null || true
+          git add ops.json 2>/dev/null || true
           git commit -q -m "Host check $(date -u +%F)" || exit 0
           git push -q origin health-log

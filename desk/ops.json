@@ -1,0 +1,53 @@
+{
+ "at": "2026-12-20T21:19:32Z",
+ "rows": [
+  {
+   "id": "goatcounter",
+   "used": null,
+   "state": "ok",
+   "note": ""
+  },
+  {
+   "id": "pages_bw",
+   "used": null,
+   "state": "ok",
+   "note": "about 23% of the limit at the busiest day's pace"
+  },
+  {
+   "id": "vercel_bw",
+   "used": null,
+   "state": "ok",
+   "note": "under 5% of the limit"
+  },
+  {
+   "id": "vercel_req",
+   "used": null,
+   "state": "ok",
+   "note": "under 5% of the limit"
+  },
+  {
+   "id": "buttondown",
+   "used": null,
+   "state": "ok",
+   "note": "0% of the free plan"
+  },
+  {
+   "id": "r2_size",
+   "used": 1.48,
+   "state": "ok",
+   "note": "27,061 objects; over 10 GB it bills $0.0185 a GB-month (about $0.00 a month now)"
+  },
+  {
+   "id": "keys",
+   "used": null,
+   "state": "ok",
+   "note": "Buttondown, GoatCounter accepted"
+  },
+  {
+   "id": "tasks",
+   "used": null,
+   "state": "ok",
+   "note": ""
+  }
+ ]
+}

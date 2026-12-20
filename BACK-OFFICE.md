@@ -2,7 +2,7 @@
 
 A hidden page for running the Artchive. Five sections across the top, with the time beside them:
 
-- **Today:** a clock (and when the weekly image check runs next), visitors this week with the most opened works and most searched words, the letters list, the site's last change and size, and the health summary.
+- **Today:** a clock (and when the weekly image check runs next), visitors this week with the most opened works and most searched words, the letters list, the site's last change and size, and the health summary (with how many limits need a look).
 - **Letters:** the newsletter builder, and the letters you've already made. Two kinds, picked at the top: **Color of the Week** (pick a colour, name it, Find) and the second letter, which rotates **Theme**, **Nation** and **Year** (a theme: type it and Find, which runs the site's own search; a nation: pick it on the map; a year: drag the timeline, then tap a year; Find pulls up candidates and you click the ones that go in; a creation goes at the bottom, from a link or Upload, with an invitation to send one in). After you send one, the desk moves to the next. Works you've already sent carry a small **Used · No. 3** mark so you don't repeat yourself.
 - **Posts:** the kit for the two series. *Colour of the Week* picks a colour, pulls the closest works one per maker, and makes a collage (Story, Post or Square, dark or paper) plus a zip of the pictures and a `#c=` link that opens the wall on that colour. *Look closer* takes one work, lets you draw boxes on it, and turns each box into a slide for a carousel.
 - **Health:** one button that checks every image host the site uses, the pages and the services, and says what is down.
