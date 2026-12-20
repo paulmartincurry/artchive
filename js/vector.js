@@ -1,5 +1,5 @@
 /* Vector: loaded on demand by window.pvLoad('vector') from pvDoors in index.html. */
-/* Vector (12 Dec 2026), shown as Studio's Vector group since the same evening: trace any artwork in the browser as a clean SVG. Line art, Ink, Shapes, Outline.
+/* Vector (12 Dec 2026), shown as Studio's Vector group since the same evening: trace any artwork in the browser as a clean SVG. Line art, Ink, Shapes (Outline was cut on 20 Dec 2026, Paul's pick: Shapes without the color).
    Prints and engravings trace close; paintings come out as a look you pick. Nothing is precomputed. */
 (function vector() {
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -27,9 +27,7 @@
     { id: 'ink', n: 'Ink', s: 'Black and paper, for prints', d: { level: 0, abstract: 20, clean: 15, smooth: 2 },
       p: [['level', 'Level', -40, 40, 1], ['abstract', 'Abstract', 0, 100, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
     { id: 'shapes', n: 'Shapes', s: 'Flat color layers', d: { k: 5, abstract: 50, simplify: 2, clean: 25, smooth: 2, tones: 0 },
-      p: [['k', 'Colors', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] },
-    { id: 'outline', n: 'Outline', s: 'Colouring-page lines', d: { k: 5, abstract: 50, weight: 1, simplify: 2, clean: 25, smooth: 2, fill: 0 },
-      p: [['k', 'Regions', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['weight', 'Line weight', 1, 5, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
+      p: [['k', 'Colors', 2, 8, 1], ['abstract', 'Abstract', 0, 100, 1], ['simplify', 'Simplify', 0, 4, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] }
   ];
   LOOKS.unshift({ id: 'drawn', n: 'Drawn', s: 'Lines by a trained drawing model', d: { weight: 0, clean: 10, smooth: 2 },
       p: [['weight', 'Line weight', 0, 3, 1], ['clean', 'Clean up', 0, 100, 1], ['smooth', 'Smooth', 0, 5, 1]] });
@@ -316,18 +314,17 @@
     const inkRow = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Ink</div><div class="pv-st-sws">${sws.map(h => `<button type="button" data-ink="${h}" class="${h === S.ink ? 'on' : ''}" style="background:${h}" aria-label="Ink ${h}"></button>`).join('')}</div>
       <div class="pv-st-any"><label>Any color <input type="color" data-inkc value="${S.ink}"></label></div>`;
     const extra = LOOK === 'shapes' ? `<div class="pv-st-lab">Colors</div><div class="pv-st-seg"><button type="button" data-tones="0" class="${q.tones ? '' : 'on'}">Picture</button><button type="button" data-tones="1" class="${q.tones ? 'on' : ''}">Ink tones</button></div>`
-      : LOOK === 'outline' ? `<div class="pv-st-row"><button type="button" class="pv-dx-quiet${q.fill ? ' on' : ''}" data-fill>Fill the darkest</button></div>`
       : LOOK === 'line' ? `<div class="pv-st-lab">Outline</div><div class="pv-st-seg"><button type="button" data-bold="1" class="${q.bold ? 'on' : ''}">Bold</button><button type="button" data-bold="0" class="${q.bold ? '' : 'on'}">Even</button></div>` : '';
     const paper = LOOK === 'shapes' && !q.tones ? '' : `<div class="pv-st-lab">Paper</div><div class="pv-st-seg">${['cream', 'white', 'none'].map(p => `<button type="button" data-paper="${p}" class="${S.paper === p ? 'on' : ''}">${p === 'none' ? 'None' : p[0].toUpperCase() + p.slice(1)}</button>`).join('')}</div>`;
     // Vector lives in Studio as its last group (12 Dec 2026, Paul): the same row of groups; another group hands the work back to Studio
     body.innerHTML = `<div class="pv-st-seg">${GRPS.map(([v, n]) => `<button type="button" data-grp="${v}" class="${v === 'vector' ? 'on' : ''}">${n}</button>`).join('')}</div>
       <div class="pv-st-seg pv-st-looks">${LOOKS.filter(l => (l.id === 'drawn' ? hasDrawn : !picErr) || l.id === LOOK).map(l => `<button type="button" data-look="${l.id}" class="${l.id === LOOK ? 'on' : ''}" data-tip="${esc(l.s)}">${l.n}</button>`).join('')}</div>
       ${sl}
-      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button></div></div>
+      <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="svg"${dis}>Download SVG</button><div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="png"${dis}>PNG</button><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button><button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button></div></div>
       <details class="pv-st-fold" data-vfold${moreOpen ? ' open' : ''}><summary>More</summary>${slMore}${extra}${inkRow}${paper}
       <div class="pv-st-lab">Corners</div><div class="pv-st-seg"><button type="button" data-corn="sharp" class="${S.corners !== 'round' ? 'on' : ''}">Sharp</button><button type="button" data-corn="round" class="${S.corners === 'round' ? 'on' : ''}">Round</button></div>
       <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
-      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div></details>
+      <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div></details>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
   function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Open Artchive.'].filter(Boolean).join(' '); }
   function noteText() { const s = G ? esc(G.count.toLocaleString() + ' shapes · about ' + Math.max(1, Math.round(svgOf().length / 1024)).toLocaleString() + ' KB') + '<br>' : '';
@@ -367,7 +364,6 @@
     if (b.dataset.tones != null) { prm('shapes').tones = +b.dataset.tones; panel(); paintSoon(); return; }
     if (b.dataset.corn) { S.corners = b.dataset.corn; keep(); Gk = ''; panel(); schedule(0); return; }
     if (b.dataset.bold != null) { fit.line = 1; prm('line').bold = +b.dataset.bold; panel(); schedule(0); return; }
-    if (b.hasAttribute('data-fill')) { fit.outline = 1; const q = prm('outline'); q.fill = q.fill ? 0 : 1; panel(); schedule(0); return; }
     if (b.dataset.fine != null) { S.fine = b.dataset.fine === '1'; keep(); panel(); schedule(0); return; }
     const a = b.dataset.a; if (!a) return;
     if (a === 'reset') { P[LOOK] = Object.assign({}, A[LOOK] || LK[LOOK].d); fit[LOOK] = 1; panel(); schedule(0); return; }
