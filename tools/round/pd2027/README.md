@@ -33,12 +33,21 @@ English Wikipedia article (`wk/`, cleaned wikitext, 19 Dec 2026). `build.py` sto
 
 ## The gate
 
-Chicago marks all 70 of its works not public domain today. On landing day `build.py --land` asks the museum's API for
-each one and takes only those it then marks `is_public_domain: true` (it also picks up the live image id). Anything still
-marked not free goes to `held.json` and stays off: we do not put a museum's photograph on the site against the museum's
-own flag. Chicago has flipped its new public-domain works in the first days of January before; if most are held on the
-1st, run the land step again later in the week (the Saturday desk can do it). Commons files are checked for a deletion
-tag.
+Settled 20 Dec 2026 (Paul: "you decide based on previous choices and our intent"; the intent is that the Class of 2027
+is the launch-day story). Chicago marks all 70 of its works not public domain today, and in past years it has flipped
+new public-domain works some days into January, not on the morning. So the gate is the law, not the flag:
+
+- **Flat works land on 1 Jan whatever Chicago's flag says** (paintings, prints, drawings, photographs, the Lef cover,
+  Hoffmann's fabrics: 65 works). Each maker died in 1956, so life plus 70 ended on 31 Dec 2026, and a faithful
+  photograph of a flat public-domain work adds no new copyright (US: Bridgeman v. Corel; EU: Article 14 of the 2019
+  copyright directive). Their rights line says so instead of quoting the museum's CC0, and the auditNote says the
+  flag had not yet changed. Re-check Chicago's flags later in January; nothing needs to change when they flip.
+- **Three-dimensional objects wait for the flag** (Hoffmann's clock, armchair, photo chest, side chair and silver place
+  setting: 5 works), because a photograph of an object carries the photographer's choices. They go to `held.json`;
+  run the land step again later in the week (the Saturday desk can do it).
+- The Commons files are checked for a deletion tag, as before.
+
+A dry `--land` on 20 Dec 2026 (no apply) took 69 and held exactly those 5.
 
 ## Landing steps (1 Jan 2027, from the repo root)
 

@@ -69,8 +69,10 @@ filled is left alone, and the desk says so in one line instead of offering it ag
    "theme", "subject": "…", …}, {"kind": "nation", "subject": "<country as the site spells it>"}, {"kind": "year",
    "span": [1889, 1889]}]}`. Color on Tuesday and the rotating letter on Friday unless a date asks for another day
    (the hook's own day wins: `desk/dates-YYYY.json` has them, with how many works we hold for each). `ids` are about
-   ten works in the letter's order, chosen by eye as in step 2, and `intro` the short draft opening; with no `ids`
-   the office's Fill it picks them. `why` is the hook in one line. Pass the file to publish.py. Each later Saturday
+   ten works in the letter's order, chosen by eye as in step 2, and `intro` the short draft opening. Always write `ids` for Theme and Color letters
+   (20 Dec 2026: Fill it on a fuzzy theme once put a Dance of Death in "Beginnings"): a pool of 12 to 15, best first,
+   lines first, each one read against the subject, more than ten so a repeated maker has a stand-in. Nation and Year
+   may go without, since the office matches those exactly. `why` is the hook in one line. Pass the file to publish.py. Each later Saturday
    may rewrite the slots still open (a better hook, a thin search) and must not touch a day already scheduled.
    In December also run `python3 tools/desk/dates.py <next year>` (and `makers_dates.py` first if many makers were
    added) and commit `desk/dates-<year>.json`.

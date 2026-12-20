@@ -57,13 +57,23 @@ def get(u,js=True):
     with urllib.request.urlopen(r,timeout=40) as f: x=f.read()
     return json.loads(x) if js else x
 held=[]
+THREE_D={'Furniture','Metalwork','Sculpture','Vessel','Ceramics','Glass','Arms','Jewelry'}
 def gate(e):
     """On landing day: is the work free today by its holder's own word? Returns (ok, why, live record)."""
     if e['src']=='aic':
         try: r=get(f"https://api.artic.edu/api/v1/artworks/{e['k']}?fields=id,is_public_domain,image_id")['data']
         except Exception as x: return False,f'museum API did not answer ({x})',None
-        if not r.get('is_public_domain'): return False,'the museum still marks it not public domain',r
         if not r.get('image_id'): return False,'the museum shows no image',r
+        if not r.get('is_public_domain'):
+            # 20 Dec 2026 (Paul: "you decide based on previous choices and our intent"): the gate is settled by the law,
+            # not by how fast the museum flips its flag. A flat work (painting, print, drawing, photograph, book, textile)
+            # is free on 1 Jan 2027 by life plus 70, and a faithful photograph of a flat public-domain work adds no new
+            # copyright (US: Bridgeman v. Corel; EU: Article 14 of the 2019 copyright directive), so it lands that morning
+            # whatever the flag says. A three-dimensional object (Hoffmann's furniture and silver) is photographed with
+            # choices of its own, so it still waits for the museum's own public-domain flag.
+            typ=json.loads(open(f"{HERE}/rec/aic{e['k']}.json",encoding='utf8').read()).get('artwork_type_title') or ''
+            if typ in THREE_D: return False,f'a {typ.lower()} object: waits for the museum to mark it public domain',r
+            return True,'law',r
         return True,'',r
     try: raw=get(f"https://commons.wikimedia.org/w/index.php?title=File:{urllib.parse.quote(e['f'])}&action=raw",js=False).decode()
     except Exception as x: return False,f'Commons file did not answer ({x})',None
@@ -76,19 +86,22 @@ for e in I:
     k=e['k']; o=e['o']; t=e['t']; artist=o['artist']; mm=e['mm']; y=e['y']; note=e['note']
     if e['src']=='aic':
         r=json.loads(open(f'{HERE}/rec/aic{k}.json',encoding='utf8').read()); url=f'https://www.artic.edu/artworks/{k}'; iid=r['image_id']
-        live=None
+        live=None; bylaw=False
         if LAND:
             ok,why,live=gate(e)
             if not ok: held.append({'k':k,'title':t,'artist':artist,'why':why}); continue
-            iid=live['image_id']
+            iid=live['image_id']; bylaw=(why=='law')
         img=f'https://www.artic.edu/iiif/2/{iid}/full/843,/0/default.jpg'; hi=f'https://www.artic.edu/iiif/2/{iid}/full/1686,/0/default.jpg'
         if LAND:
             try: get(hi,js=False)
             except Exception: hi=img   # the museum's server gives 843 px only to some works
         museum='Art Institute of Chicago'; dims=o.get('dims')
         rights=(f"Public domain from 1 January 2027: {artist} died in 1956 and the work dates from {e['dl']}"
-                f" (the Art Institute of Chicago marks it public domain, CC0). Free to use.")
-        how=f"the Art Institute of Chicago's own record ({r['main_reference_number']}), checked again through the museum's API on landing day, when it marked the work public domain"
+                + (". The Art Institute of Chicago's photograph is a faithful copy of a flat work, which adds no new copyright. Free to use." if bylaw else
+                   " (the Art Institute of Chicago marks it public domain, CC0). Free to use."))
+        how=f"the Art Institute of Chicago's own record ({r['main_reference_number']}), checked again through the museum's API on landing day, " + (
+            "when it had not yet changed its public-domain flag; the work landed by law, since it is flat and its maker's term ended in 2026 (re-check the flag later in January)" if bylaw else
+            "when it marked the work public domain")
         if artist=='Alexander Rodchenko': how+=". Russia adds four years for makers who worked during the Second World War, so there the term runs to the end of 2030; the site's footing is the United States and Europe, where it ends in 2026"
         if artist=='Lyonel Feininger': how+=". Feininger was American and lived in Germany from 1887 to 1937; his work up to 1931 was already free in the United States, and his death in 1956 frees it in Europe"
     else:
