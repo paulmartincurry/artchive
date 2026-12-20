@@ -3,6 +3,7 @@
 Input: a folder of *.jsonl files from the inventory describers, one {"id": ..., "o": [...]} per line.
 Per artwork it sets
   seeObjs   the nameable things in the picture, singular, lower case; for search only, never displayed
+and per writing piece the same field from INVENTORY-WRITING.md: the concrete things the text names (20 Dec 2026).
 and rewrites data/see.json as seeText plus the objects, so the site's search (loadSee in index.html) reads both.
 build_pages.py leaves seeObjs out of site.js, as it does seeText.
 
@@ -66,14 +67,14 @@ def main():
                     if t and t not in seen: seen.add(t); out.append(t)
                 inv[r['id']] = out
         for w in works:
-            if w.get('itemType') == 'literature' or w['id'] not in inv: continue
+            if w['id'] not in inv: continue
             if inv[w['id']]: w['seeObjs'] = inv[w['id']]
             else: w.pop('seeObjs', None)
             n += 1
         open(DATA, 'w', encoding='utf-8').write(raw[:a] + json.dumps(works, ensure_ascii=False, separators=(',', ':')) + raw[b:])
-    see = {w['id']: see_value(w) for w in works if w.get('itemType') != 'literature' and see_value(w)}
+    see = {w['id']: see_value(w) for w in works if see_value(w)}
     json.dump(see, open(os.path.join(ROOT, 'data', 'see.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    print('inventories merged', n, '| with objects', sum(1 for w in works if w.get('seeObjs')), '| see.json', len(see))
+    print('inventories merged', n, '| with objects', sum(1 for w in works if w.get('seeObjs')), '| writing', sum(1 for w in works if w.get('seeObjs') and w.get('itemType') == 'literature'), '| see.json', len(see))
 
 
 if __name__ == '__main__':
