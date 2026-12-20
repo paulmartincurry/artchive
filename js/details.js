@@ -1,6 +1,6 @@
 // Loaded on demand by window.pvLoad (pvDoors in index.html). Its icon, tips and routing live in pvDoors.
 // Details and Collage (Paul, 11 Dec 2026). Details is its own icon in the open work: box as many parts of a picture
-// as you like (free or a fixed shape, or split it 2x2 or 3x3), then save them all to a board or download the cuts.
+// as you like (free or a fixed shape), then save them all to a board or download the cuts.
 // The idea is a board of hands, or eyes, or skies, gathered from many works. Collage, in the Saved view, turns the
 // board in view into one picture: edge to edge (the collage is the art) or a reference sheet with numbers and labels.
 (function details() {
@@ -45,9 +45,9 @@
   }
 
   // ================= Details =================
-  // Select modes (11 Dec 2026, Paul): Box, Lasso, Points (click dots, close them) and Wand (pick by colour). A free shape saves as a true cutout.
+  // Select modes: Box, Draw and Wand (pick by colour). Draw (20 Dec 2026, Paul's pick) is the old Lasso and Points in one: drag for a freehand line, or click to drop corners. A free shape saves as a true cutout.
   const SHAPES = [['free', 'Free', 0], ['1', '1:1', 1], ['45', '4:5', 4 / 5], ['32', '3:2', 3 / 2], ['916', '9:16', 9 / 16]];
-  const MODES = [['box', 'Box'], ['lasso', 'Lasso'], ['points', 'Points'], ['wand', 'Wand']];
+  const MODES = [['box', 'Box'], ['draw', 'Draw'], ['wand', 'Wand']];
   const MAXB = 12;
   const el = document.createElement('div'); el.className = 'pv-dip pv-studio pv-details'; el.hidden = true;
   el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Details');
@@ -58,7 +58,7 @@
   const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), svg = wrap.querySelector('.pv-de-svg'), dotsEl = wrap.querySelector('.pv-de-dots'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
   const D = { shape: 'free', board: '', mode: 'box', tol: 32, smooth: false };
   try { const o = JSON.parse(localStorage.getItem('pvDetails') || '{}'); if (o.shape) D.shape = o.shape; if (typeof o.board === 'string') D.board = o.board;
-    if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; D.smooth = !!o.smooth; } catch (e) {}
+    if (o.mode === 'lasso' || o.mode === 'points') o.mode = 'draw'; if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; D.smooth = !!o.smooth; } catch (e) {}
   const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, tol: D.tol, smooth: D.smooth })); } catch (e) {} };
   // boxes[i] is the bounding box; polys[i] is null for a plain box, else the outline as picture fractions; seeds[i] is the wand's click
   let W = null, boxes = [], polys = [], seeds = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false, pend = [], hover = null, wandC = null;
@@ -151,7 +151,7 @@
     if (t.closest('.pv-de-x')) { drop(+bx.dataset.i); note = ''; draw(); side(); e.preventDefault(); return; }
     e.preventDefault();
     // a shape being dotted: keep dotting, close on the first dot
-    if (D.mode === 'points' && pend.length) {
+    if (D.mode === 'draw' && pend.length) {
       if (pend.length >= 3 && near(p, pend[0], touch ? 20 : 12)) { closePend(); return; }
       if (!near(p, pend[pend.length - 1], 4)) pend.push(p); drawLive(); return;
     }
@@ -164,13 +164,12 @@
     if (t.closest('.pv-de-h') && !polys[i]) { sel = i; drag = { k: 'size', i }; draw(); return; }
     if (bx && !polys[i]) { sel = i; drag = { k: 'move', i, p, c: boxes[i].slice() }; draw(); return; }
     if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; side(); return; }
-    if (D.mode === 'lasso') { drag = { k: 'lasso', pts: [p] }; drawLive(); }
-    else if (D.mode === 'points') { pend = [p]; drawLive(); }
+    if (D.mode === 'draw') { drag = { k: 'lasso', pts: [p] }; drawLive(); }
     else if (D.mode === 'wand') { runWand(p, -1); }
     else { drag = { k: 'new', p, i: -1 }; draw(); }
   });
   wrap.addEventListener('pointermove', (e) => {
-    if (!drag) { if (D.mode === 'points' && pend.length) { hover = pt(e); drawLive(); } return; }
+    if (!drag) { if (D.mode === 'draw' && pend.length) { hover = pt(e); drawLive(); } return; }
     const p = pt(e);
     if (drag.k === 'lasso') { const L = drag.pts[drag.pts.length - 1]; if (!near(p, L, 3)) { drag.pts.push(p); drawLive(); } return; }
     if (drag.k === 'pmove') { const b = drag.bb, dx = clamp(p[0] - drag.p[0], -b[0], 1 - b[2]), dy = clamp(p[1] - drag.p[1], -b[1], 1 - b[3]);
@@ -182,13 +181,13 @@
   });
   const end = () => {
     if (!drag) return; const d = drag; drag = null;
-    if (d.k === 'lasso') { const [sw, sh] = scr(); const s = simplify(d.pts, 1.5, sw, sh); if (s.length >= 3) addShape(s, null, -1); else note = d.pts.length > 2 ? 'Too small to keep. Draw a little larger.' : ''; draw(); side(); return; }
+    if (d.k === 'lasso') { if (d.pts.every(q => near(q, d.pts[0], touch ? 12 : 8))) { pend = [d.pts[0]]; hover = null; note = ''; drawLive(); return; } const [sw, sh] = scr(); const s = simplify(d.pts, 1.5, sw, sh); if (s.length >= 3) addShape(s, null, -1); else note = d.pts.length > 2 ? 'Too small to keep. Draw a little larger.' : ''; draw(); side(); return; }
     if (d.k === 'pmove') { draw(); side(); return; }
     const i = d.i; if (i >= 0 && boxes[i] && !polys[i] && (boxes[i][2] - boxes[i][0] < 0.015 || boxes[i][3] - boxes[i][1] < 0.015)) { drop(i); sel = boxes.length - 1; }
     note = ''; draw(); side();
   };
   wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', end);
-  wrap.addEventListener('dblclick', (e) => { if (D.mode === 'points' && pend.length) { e.preventDefault(); closePend(); } });
+  wrap.addEventListener('dblclick', (e) => { if (D.mode === 'draw' && pend.length) { e.preventDefault(); closePend(); } });
 
   // ---- the wand: pick everything near the clicked colour, keep the part touching the click, trace its outline ----
   async function wandCanvas(w) {
@@ -239,7 +238,7 @@
     const w = W; if (!w) return;
     if (!quiet) { note = 'Picking…'; side(); }
     const C = await wandCanvas(w); if (W !== w) return;
-    if (C.bad) { note = 'This holder doesn’t let the browser read its pixels, so the wand can’t work here. Lasso and Points still do.'; draw(); side(); return; }
+    if (C.bad) { note = 'This holder doesn’t let the browser read its pixels, so the wand can’t work here. Box and Draw still do.'; draw(); side(); return; }
     const { w: cw, h: ch, data } = C, sx = clamp(Math.floor(p[0] * cw), 0, cw - 1), sy = clamp(Math.floor(p[1] * ch), 0, ch - 1);
     let r = 0, g = 0, b = 0, n = 0; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const X = clamp(sx + dx, 0, cw - 1), Y = clamp(sy + dy, 0, ch - 1), k = (Y * cw + X) * 4; r += data[k]; g += data[k + 1]; b += data[k + 2]; n++; }
     r /= n; g /= n; b /= n; const th = (D.tol * 2) * (D.tol * 2), m = new Uint8Array(cw * ch);
@@ -270,8 +269,7 @@
   }
   const HINT = {
     box: touch ? 'Drag on the picture to box a detail.' : 'Drag on the picture to box a detail. Drag a box to move it, its corner to resize.',
-    lasso: touch ? 'Draw round a detail with your finger. Lift it to close the shape.' : 'Draw round a detail with the mouse held down. Let go to close it.',
-    points: touch ? 'Tap to drop points round a detail. Tap the first point to close it.' : 'Click to drop points round a detail. Click the first point, double-click or press Enter to close.',
+    draw: touch ? 'Draw round a detail with your finger, or tap to drop corners and tap the first one to close.' : 'Drag to draw round a detail, or click to drop corners. Click the first corner or double-click to close.',
     wand: touch ? 'Tap a part of the picture to select everything near that color.' : 'Click a part of the picture to select everything near that color.'
   };
   function draw() {
@@ -300,9 +298,8 @@
   function side() {
     if (!W) return;
     const n = boxes.length, bn = boardNames(), isNew = D.board === '__new', box = D.mode === 'box';
-    body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g4">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
-      ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape and split${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-h">Shape</div><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div>
-      <div class="pv-dx-h">Split the picture</div><div class="pv-dx-g"><button type="button" data-split="2">2 × 2</button><button type="button" data-split="3">3 × 3</button></div></details>` : ''}
+    body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g3">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
+      ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div></details>` : ''}
       ${box ? '' : `<label class="pv-de-sm" data-tip="Rounds off a shaky line and sharp corners. Turn it off to get your line back."><input type="checkbox" class="pv-de-smooth"${D.smooth ? ' checked' : ''}> Smooth edges</label>`}
       ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
@@ -328,7 +325,6 @@
     const b = e.target.closest('button'); if (!b || !W) return;
     if (b.dataset.mode) { D.mode = b.dataset.mode; keepD(); pend = []; hover = null; note = ''; draw(); side(); return; }
     if (b.dataset.shape) { D.shape = b.dataset.shape; keepD(); boxes = boxes.map((c, i) => polys[i] ? c : reshape(c)); draw(); side(); return; }
-    if (b.dataset.split) { const k = +b.dataset.split; reset(); for (let y = 0; y < k; y++) for (let x = 0; x < k; x++) { boxes.push([x / k, y / k, (x + 1) / k, (y + 1) / k]); polys.push(null); seeds.push(null); } note = ''; draw(); side(); return; }
     if (b.dataset.open !== undefined) { const name = b.dataset.open; close(); if (typeof closeLightbox === 'function') closeLightbox(); openBoard(name); return; }
     const a = b.dataset.a;
     if (a === 'clear') { reset(); note = ''; draw(); side(); }
@@ -375,7 +371,7 @@
     flash(b, 'Downloaded');
   }
   keyTrap(el, close, (e) => {
-    if (D.mode === 'points' && pend.length) {
+    if (D.mode === 'draw' && pend.length) {
       if (e.key === 'Escape') { pend = []; hover = null; draw(); return true; }
       if (e.key === 'Enter') { closePend(); return true; }
       if (e.key === 'Backspace' || e.key === 'Delete') { pend.pop(); if (!pend.length) hover = null; draw(); return true; }
