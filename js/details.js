@@ -107,7 +107,11 @@
     return pts.filter((p, i) => keep[i]);
   }
 
-  function open(w, crops) {
+  // pick (20 Dec 2026, Collage's Cut a detail): { label, back, use(details), cancel() }. The panel then offers one button that
+  // hands what was cut back to the caller instead of saving to a board.
+  let PICK = null;
+  function open(w, crops, pick) {
+    PICK = pick && typeof pick.use === 'function' ? pick : null;
     W = w; reset(); (crops || []).filter(Boolean).forEach(c => { boxes.push(c.slice()); polys.push(null); seeds.push(null); }); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
     if (crops && crops.length && D.mode !== 'box') { D.mode = 'box'; keepD(); }
     if (!wandC || wandC.id !== w.id) wandC = null;
@@ -119,7 +123,7 @@
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     draw(); side();
   }
-  function close() { el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; }
+  function close() { if (PICK) { const p = PICK; PICK = null; try { p.cancel && p.cancel(); } catch (e) {} } el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; }
   el.querySelector('.pv-dip-x').addEventListener('click', close);
 
   // a box is [x0, y0, x1, y1] as fractions of the picture; a shape is width over height in the picture's own pixels
@@ -303,12 +307,14 @@
       ${box ? '' : `<label class="pv-de-sm" data-tip="Rounds off a shaky line and sharp corners. Turn it off to get your line back."><input type="checkbox" class="pv-de-smooth"${D.smooth ? ' checked' : ''}> Smooth edges</label>`}
       ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
-      <div class="pv-dx-h">Save to</div>
+      ${PICK ? `<div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="use"${n && !busy ? '' : ' disabled'}>${busy ? 'Cutting…' : esc(PICK.label || 'Use it')}</button>
+      <button type="button" class="pv-dx-quiet" data-a="back">${esc(PICK.back || 'Back')}</button>
+      ${n ? '<button type="button" class="pv-dx-quiet" data-a="clear">Clear all</button>' : ''}</div>` : `<div class="pv-dx-h">Save to</div>
       <select class="pv-de-board" aria-label="Board"><option value="">Saved, no board</option>${bn.map(b => `<option value="${esc(b)}"${D.board === b ? ' selected' : ''}>${esc(b)}</option>`).join('')}<option value="__new"${isNew ? ' selected' : ''}>New board…</option></select>
       ${isNew ? '<input class="pv-de-new" type="text" maxlength="40" placeholder="Name it: hands, skies, eyes" aria-label="New board name">' : ''}
       <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="save"${n && !busy ? '' : ' disabled'}>${busy ? 'Saving…' : n > 1 ? 'Save ' + n + ' details' : 'Save detail'}</button>
       <button type="button" class="pv-dx-quiet" data-a="dl"${n ? '' : ' disabled'}>${n > 1 ? 'Download all (.zip)' : 'Download'}</button>
-      ${n ? '<button type="button" class="pv-dx-quiet" data-a="clear">Clear all</button>' : ''}</div>
+      ${n ? '<button type="button" class="pv-dx-quiet" data-a="clear">Clear all</button>' : ''}</div>`}
       <div class="pv-dx-note">${note}</div>`;
     const ni = body.querySelector('.pv-de-new'); if (ni) { ni.value = D.newName || ''; ni.addEventListener('input', () => { D.newName = ni.value; }); if (isNew && !D.newName) setTimeout(() => ni.focus(), 0); }
   }
@@ -329,8 +335,20 @@
     const a = b.dataset.a;
     if (a === 'clear') { reset(); note = ''; draw(); side(); }
     else if (a === 'save') save();
+    else if (a === 'use') usePick();
+    else if (a === 'back') close();
     else if (a === 'dl') dl(b);
   });
+  async function usePick() {
+    if (!PICK || !boxes.length || busy || typeof window.pvDetailSave !== 'function') return;
+    busy = true; side();
+    const w = W, list = boxes.map((c, i) => [c, rel(i)]), out = []; let refused = 0, full = false;
+    for (const [c, s] of list) { const r = await window.pvDetailSave(w, c, pxAr(c), null, s); if (r === 'full') { full = true; break; } else if (r === 'refused' || r === 'none') refused++; else if (r) out.push(r); }
+    if (W !== w) return;
+    busy = false;
+    if (!out.length) { note = full ? 'This browser’s storage is full: remove a few saved details first.' : 'This holder doesn’t let the browser cut its files, so nothing could be cut here.'; draw(); side(); return; }
+    const p = PICK; PICK = null; close(); p.use(out);
+  }
   async function save() {
     if (!boxes.length || busy || typeof window.pvDetailSave !== 'function') return;
     let board = D.board === '__new' ? String(D.newName || '').trim() : D.board;

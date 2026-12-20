@@ -1,6 +1,6 @@
 // Loaded on demand by window.pvLoad (pvDoors in index.html). Its icon, tips and routing live in pvDoors.
 /* Board canvas (12 Dec 2026, Paul: collage making belongs to the boards). Every board has a canvas: whole works from the board,
-   the visitor's own cut details, and ready-made cut-outs dealt from the Add pieces drawer. Pieces are kept per board in pvCanvas. */
+   the visitor's own cut details, and pictures found with the panel's search; any piece can be cut down in Details (20 Dec 2026: the ready-cut deal is gone). Pieces are kept per board in pvCanvas. */
 (function () {
   let optOpen = false;
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -23,28 +23,22 @@
   const FMT = { '45': ['4:5', 2400, 3000], 'sq': ['Square', 3000, 3000], '916': ['9:16', 1688, 3000], 'wide': ['16:10', 3000, 1875] };
   const GROUNDS = { paper: ['Paper', '#f1ece3'], white: ['White', '#ffffff'], dark: ['Dark', '#0b0b0c'], hero: ['From the work', null] };
   const LAYOUTS = { hero: ['Hero', 'one big, the rest around'], specimen: ['Specimen', 'a labelled grid'], strip: ['Strip', 'in a line'], scatter: ['Scatter', 'loose and tilted'] };
-  const COUNTS = [3, 5, 7, 9];
-  const THEME_WORDS = { 'Figures': 'figure|man|woman|nude', 'Faces': 'portrait|face|head', 'Statues': 'statue|sculpture|bust', 'Horses': 'horse', 'Cats': 'cat|kitten', 'Dogs': 'dog|hound|puppy',
-    'Birds': 'bird|owl|crow|eagle|heron|crane|parrot|swan', 'Sea creatures': 'fish|whale|octopus|shell|crab|carp', 'Insects': 'insect|butterfly|butterflies|beetle|moth|dragonfly|dragonflies|bee', 'Beasts': 'lion|tiger|bear|elephant|leopard|wolf|deer|bull',
-    'Monsters': 'monster|demon|dragon|devil', 'Flowers': 'flower|rose|lily|iris|peony|tulip', 'Fruit': 'fruit|apple|pear|grape|peach|melon', 'Vessels': 'vase|vessel|jar|bowl|ewer', 'Masks': 'mask',
-    'Skulls': 'skull|skeleton', 'Gold': 'gold|golden|gilt', 'Angels & gods': 'angel|god|goddess|saint', 'Ships': 'ship|boat|sail', 'Armour': 'armou?r|helmet|knight', 'Dancers': 'dance|dancer|dancing', 'Music': 'music|guitar|violin|lute|flute|piano' };
-
-  let K = { themes: {}, saved: 0, fmt: '45', ground: 'paper', layout: 'hero', count: 7, pal: false, shadow: true, pieces: [] };
+  let K = { fmt: '45', ground: 'paper', layout: 'hero', shadow: true, pieces: [] };
   try { Object.assign(K, JSON.parse(localStorage.getItem('pvCut') || '{}')); } catch (e) {}
   if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero';
-  K.pieces = []; K.saved = 0;
+  K.pieces = []; ['themes', 'saved', 'count', 'pal'].forEach(k => delete K[k]);   // the ready-cut deal is gone (20 Dec 2026)
   let BOARD = 'ALL', dirty = 0, PB = {};
   try { PB = JSON.parse(localStorage.getItem('pvCanvas') || '{}') || {}; } catch (e) { PB = {}; }
-  const packP = (p) => ({ id: p.id, x: +(+p.x).toFixed(4), y: +(+p.y).toFixed(4), s: +(+p.s).toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, lock: p.lock ? 1 : 0, whole: p.whole ? 1 : 0, dealt: p.dealt ? 1 : 0 });
+  const packP = (p) => ({ id: p.id, x: +(+p.x).toFixed(4), y: +(+p.y).toFixed(4), s: +(+p.s).toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, lock: p.lock ? 1 : 0, whole: p.whole ? 1 : 0 });
   let LINK = false;   // a collage opened from a Studio link is not saved over the visitor's own
   const save = () => { if (LINK) return; try {
     PB[BOARD] = K.pieces.map(packP); localStorage.setItem('pvCanvas', JSON.stringify(PB)); localStorage.setItem('pvCanvasLast', BOARD);
-    const o = Object.assign({}, K); delete o.pieces; delete o.saved; localStorage.setItem('pvCut', JSON.stringify(o)); } catch (e) {} };
+    const o = Object.assign({}, K); delete o.pieces; localStorage.setItem('pvCut', JSON.stringify(o)); } catch (e) {} };
 
-  let CUTS = null, THEMES = [], cutsP = null;
+  let CUTS = null, cutsP = null;   // the old ready-cut outlines: no longer dealt (20 Dec 2026), still read so a collage made with them keeps its pieces
   function loadCuts() {
     if (cutsP) return cutsP;
-    cutsP = fetch('data/cuts.json' + (ver ? '?' + ver : '')).then(r => r.json()).then(j => { CUTS = j.w || {}; THEMES = j.themes || []; }).catch(() => { CUTS = {}; THEMES = []; });
+    cutsP = fetch('data/cuts.json' + (ver ? '?' + ver : '')).then(r => r.json()).then(j => { CUTS = j.w || {}; }).catch(() => { CUTS = {}; });
     return cutsP;
   }
   let BY = null;
@@ -91,21 +85,6 @@
     try { state.savedIds.add(id); if (BOARD !== 'ALL') { const L = state.stacks[BOARD] || (state.stacks[BOARD] = []); if (!L.includes(id)) L.push(id); persistStacks(); } updateSavedCounter(); dirty = 1; } catch (e) { console.warn(e); }
   }
 
-  /* the pool */
-  function savedArt() { try { return (state.savedIds ? [...state.savedIds] : []).filter(id => isArt(byId().get(id))); } catch (e) { return []; } }
-  function pool() {
-    const inc = Object.keys(K.themes).filter(k => K.themes[k] === 1).map(Number), out = Object.keys(K.themes).filter(k => K.themes[k] === -1).map(Number);
-    let ids;
-    if (K.saved) ids = savedArt().filter(id => { const t = (CUTS[id] && CUTS[id].t) || []; return !t.some(i => out.includes(i)) && (!inc.length || t.some(i => inc.includes(i))); });
-    else ids = Object.keys(CUTS || {}).filter(id => { const t = CUTS[id].t || []; return isArt(byId().get(id)) && !t.some(i => out.includes(i)) && (!inc.length || t.some(i => inc.includes(i))); });
-    ids = ids.filter(id => !BAD.has(id));
-    if (K.pal && K.pieces.length) {
-      const m = [0, 0, 0]; let n = 0;
-      K.pieces.forEach(p => { const c = hexRgb(colOf(p.id)); if (c) { m[0] += c[0]; m[1] += c[1]; m[2] += c[2]; n++; } });
-      if (n) { m.forEach((v, i) => m[i] = v / n); ids = ids.map(id => { const c = hexRgb(colOf(id)) || [128, 128, 128]; return [id, (c[0] - m[0]) ** 2 + (c[1] - m[1]) ** 2 + (c[2] - m[2]) ** 2]; }).sort((a, b) => a[1] - b[1]).slice(0, 40).map(a => a[0]); }
-    }
-    return ids;
-  }
   const colOf = (id) => (CUTS[id] && CUTS[id].c) || ((byId().get(id) || {}).palette || [])[0] || '#777777';
   function hexRgb(h) { const m = /^#?([0-9a-f]{6})$/i.exec(String(h || '')); if (!m) return null; const n = parseInt(m[1], 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
 
@@ -129,38 +108,7 @@
   }
   function relayAll() { const [, W, H] = FMT[K.fmt]; const S = slots(K.pieces.length, K.layout, W, H); K.pieces.forEach((p, i) => Object.assign(p, S[i])); }
 
-  let busy = 0;
   const KNOB = 30;   // how far above the box the turn knob sits, in CSS px
-  /* Deal adds pieces to the canvas without touching what is already there: only earlier dealt pieces that were not kept or locked are replaced */
-  async function deal() {
-    if (busy) return; busy = 1; root.querySelector('.pv-dx').classList.add('pv-busy');
-    try {
-      await loadCuts();
-      const n = K.count, [, W, H] = FMT[K.fmt];
-      const stay = K.pieces.filter(p => !p.dealt || p.lock), used = new Set(stay.map(p => p.id));
-      const ids = pool().filter(id => !used.has(id)); for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
-      const S = slots(n, 'scatter', W, H).map(o => Object.assign(o, { s: o.s * (stay.length ? .7 : 1) })); const next = [];
-      let cur = 0;
-      for (let i = 0; i < n; i++) {
-        let got = null;
-        for (let t = 0; t < 5 && cur < ids.length && !got; t++) { const id = ids[cur++]; if (await sprite(id)) got = id; }
-        if (got) next.push(Object.assign({ id: got, f: Math.random() < .2 ? 1 : 0, dealt: 1 }, S[i]));
-      }
-      if (next.length < n) {   /* the cut pool is small for some themes: fill with whole pictures that carry the theme's words */
-        const inc = Object.keys(K.themes).filter(k => K.themes[k] === 1).map(k => THEME_WORDS[THEMES[k]]).filter(Boolean);
-        if (inc.length) {
-          const rx = new RegExp('\\b(?:' + inc.join('|') + ')(?:s|es)?\\b', 'i'), have = new Set(next.map(p => p.id).concat(ids, [...used]));
-          const cand = []; for (const w of byId().values()) { if (isArt(w) && !w.isDetail && !have.has(w.id) && !BAD.has(w.id) && rx.test((w.title || '') + ' ' + (w.searchTags || ''))) cand.push(w); }
-          cand.sort((a, b) => (b.taste || 0) - (a.taste || 0)); const top = cand.slice(0, 160);
-          for (let t = 0; t < 12 && next.length < n && top.length; t++) { const w = top.splice(Math.floor(Math.random() * top.length), 1)[0]; if (await sprite(w.id)) next.push(Object.assign({ id: w.id, f: 0, dealt: 1 }, S[next.length])); }
-        }
-      }
-      K.pieces = stay.concat(next); sel = -1; save();
-      msg(next.length ? '' : 'Nothing fits those themes. Clear a crossed-out one.');
-    } finally { busy = 0; root.querySelector('.pv-dx').classList.remove('pv-busy'); }
-    draw(); side();
-  }
-
   /* drawing */
   async function render(x, W, H, opt) {
     const short = Math.min(W, H);
@@ -234,30 +182,26 @@
   }
 
   /* side panel */
-  const EMPTY = 'Tap a work on the table below to add it.';
+  const EMPTY = 'Search for pictures to add, or tap one on the table.';
   function side() {
     if (!root || root.hidden) return;
-    if (!K.pieces.length && !busy && cmsg.hidden) msg(EMPTY); else if (K.pieces.length && cmsg.textContent === EMPTY) msg('');
+    if (!K.pieces.length && cmsg.hidden) msg(EMPTY); else if (K.pieces.length && cmsg.textContent === EMPTY) msg('');
     root.querySelector('.pv-cut-board').textContent = boardName();
-    const counts = THEMES.map(() => 0); Object.values(CUTS || {}).forEach(c => (c.t || []).forEach(i => counts[i] = (counts[i] || 0) + 1));
-    cbody.querySelector('.pv-cut-chips').innerHTML = THEMES.map((t, i) => `<button type="button" class="pv-cut-chip${K.themes[i] === 1 ? ' on' : K.themes[i] === -1 ? ' no' : ''}" data-t="${i}"${counts[i] ? '' : ' disabled'}>${esc(t)}<i>${counts[i] || 0}</i></button>`).join('');
-    cbody.querySelector('.pv-cut-dn').innerHTML = COUNTS.map(n => `<button type="button" class="${K.count === n ? 'on' : ''}" data-o="count" data-v="${n}">${n}</button>`).join('');
     const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
     cbody.querySelector('.pv-cut-opts').innerHTML =
       (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1">Rearrange</button><div class="pv-dx-note">Lays the pieces out for you. Tap again for another way.</div>` : '') +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
-      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="pal"${K.pal ? ' checked' : ''}> Deal in these colors</label><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
+      `<div class="pv-cut-tg"><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};
       pc.hidden = false;
       const A = [['flip', 'Flip'], ['front', 'Forward'], ['back', 'Back']];   // size and turn are the handles on the piece (19 Dec 2026)
-      if (CUTS && CUTS[p.id] && !w.isDetail) A.push(['cutw', p.whole ? 'Cut out' : 'Whole picture']);
-      if (!inBoard(p.id)) A.push(['keep', 'Keep on board']);
-      if (p.dealt) A.push(['swap', 'Swap']);
+      A.push(['detail', 'Cut a detail']);   // 20 Dec 2026 (Paul): any piece can be cut down with Box, Draw or Wand
+      if (!inBoard(p.id)) A.push(['keep', 'Save it']);
       A.push(['del', 'Remove']);
-      pc.innerHTML = `<b>${esc(w.title || '')}</b><span>${esc([w.artist, w.date || w.year].filter(Boolean).join(', '))}${p.dealt && !inBoard(p.id) ? ' · dealt, not on the board yet' : ''}</span><div class="pv-dx-g">` +
+      pc.innerHTML = `<b>${esc(w.title || '')}</b><span>${esc([w.artist, w.date || w.year].filter(Boolean).join(', '))}</span><div class="pv-dx-g">` +
         A.map(([a, t]) => `<button type="button" data-a="${a}">${t}</button>`).join('') + '</div>';
     } else pc.hidden = true;
   }
@@ -313,14 +257,11 @@
     root = document.createElement('div'); root.className = 'pv-dip pv-studio pv-cut'; root.hidden = true;
     root.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas aria-label="Board canvas"></canvas><div class="pv-dx-msg" hidden></div></div>
       <div class="pv-dx-side"><div class="pv-st-title">Collage</div><div class="pv-st-tabs"><span class="pv-st-mode pv-cut-board"></span></div><div class="pv-st-body">
-        <div class="pv-dx-note">${TOUCH ? 'Tap a work on the table to add it. Drag to move. Drag a corner to size it and the knob to turn it, or pinch.' : 'Tap a work on the table to add it. Drag to move. Drag a corner to size it, the knob on top to turn it.'}</div>
+<input type="search" class="pv-cut-q" placeholder="Search to add: hats, hands, gold" aria-label="Search the archive for pictures to add" autocomplete="off" enterkeyhint="search">
+        <div class="pv-cut-res" role="list"></div>
+        <div class="pv-dx-note pv-cut-qn" hidden></div><button type="button" class="pv-dx-quiet pv-cut-qm" data-qmore="1" hidden>Show more</button>
+        <div class="pv-dx-note">${TOUCH ? 'Drag a piece to move it. Drag a corner to size it and the knob to turn it, or pinch.' : 'Drag a piece to move it. Drag a corner to size it, the knob on top to turn it.'}</div>
         <div class="pv-cut-piece" hidden></div>
-        <details class="pv-cut-more"><summary>Ready-cut pieces</summary>
-          <div class="pv-dx-note">Figures, animals and objects already cut from their backgrounds. Deal adds a handful; deal again to swap them.</div>
-          <button type="button" class="pv-cut-spin" data-deal="1">Deal</button>
-          <div class="pv-dx-g pv-cut-dn" style="grid-template-columns:repeat(4,1fr)"></div>
-          <div class="pv-dx-h">Themes</div><div class="pv-dx-note">Tap to pick, tap again to cross out.</div><div class="pv-cut-chips"></div>
-        </details>
         <div class="pv-cut-opts"></div>
                 <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-r="png">Download</button></div>
         <details class="pv-st-fold"><summary>More ways to save</summary><div class="pv-dx-acts"><button type="button" class="pv-dx-quiet" data-r="jpg">JPEG</button><button type="button" class="pv-dx-quiet" data-r="zip">Pieces .zip</button><button type="button" class="pv-dx-quiet" data-r="pdf">Cut sheet PDF</button><button type="button" class="pv-dx-quiet" data-r="copy">Copy credits</button></div>
@@ -334,14 +275,16 @@
     cbody.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-cfold')) optOpen = e.target.open; }, true);
     cbody.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
-      if (b.dataset.deal) return deal();
+      if (b.dataset.add) { add(b.dataset.add, true, false); return; }
+      if (b.dataset.qmore) { QN += 12; results(); return; }
       if (b.dataset.re) { const ks = Object.keys(LAYOUTS); K.layout = K.arranged ? ks[(ks.indexOf(K.layout) + 1) % ks.length] : (LAYOUTS[K.layout] ? K.layout : 'hero'); K.arranged = 1; relayAll(); save(); draw(); side(); return; }
-      if (b.dataset.t != null) { const i = b.dataset.t, v = K.themes[i]; if (v === 1) K.themes[i] = -1; else if (v === -1) delete K.themes[i]; else K.themes[i] = 1; save(); side(); return deal(); }
       if (b.dataset.r) return room(b.dataset.r, b);
-      if (b.dataset.o) { const k = b.dataset.o, v = b.dataset.v; K[k] = k === 'count' ? +v : v; save();
-        if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else if (k === 'count') deal(); else { draw(); side(); } return; }
+      if (b.dataset.o) { const k = b.dataset.o, v = b.dataset.v; K[k] = v; save();
+        if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else { draw(); side(); } return; }
       if (b.dataset.a) return act(b.dataset.a);
     });
+    let qt = 0; const qel = cbody.querySelector('.pv-cut-q');
+    qel.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { Q = qel.value.trim(); QN = 12; QL = null; results(); }, 220); });
     cbody.addEventListener('change', (e) => { const c = e.target.dataset && e.target.dataset.c; if (c) { K[c] = e.target.checked; save(); draw(); } });
 
 
@@ -375,7 +318,7 @@
     window.addEventListener('resize', () => draw());
 
     document.addEventListener('keydown', (e) => {
-      if (root.hidden) return;
+      if (root.hidden || root.classList.contains('pv-cut-away')) return;
       if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); e.target.blur(); } return; }
       const p = K.pieces[sel]; let h = true;
       if (e.key === 'Escape') { if (sel >= 0) { sel = -1; draw(); side(); } else close(); }
@@ -391,18 +334,52 @@
       if (h) { e.preventDefault(); e.stopImmediatePropagation(); if (h === true) { save(); draw(); } }
     }, true);
   }
+  /* search (20 Dec 2026, Paul): the wall's own search, in the panel; a tap adds the whole picture */
+  let Q = '', QN = 12, QL = null;
+  function thumb(w) { const u = w.imageUrl || ''; if (/^data:/.test(u)) return u; try { if (typeof smallImageUrl === 'function') { const t = smallImageUrl(u); if (t) return t; } } catch (e) {} return u; }
+  function find(q) {
+    const pool = []; for (const w of byId().values()) if (isArt(w) && !w.isDetail && !BAD.has(w.id)) pool.push(w);
+    try { if (typeof runFiveStageArchiveSearch === 'function') return runFiveStageArchiveSearch(pool, q).items; } catch (e) {}
+    const t = q.toLowerCase().split(/\s+/).filter(Boolean); return pool.filter(w => { const h = ((w.title || '') + ' ' + (w.artist || '') + ' ' + (w.searchTags || '')).toLowerCase(); return t.every(x => h.includes(x)); });
+  }
+  function results() {
+    const el = cbody.querySelector('.pv-cut-res'), nt = cbody.querySelector('.pv-cut-qn'), mb = cbody.querySelector('.pv-cut-qm');
+    if (!Q) { el.innerHTML = ''; nt.hidden = true; mb.hidden = true; QL = null; return; }
+    if (!QL) { QL = find(Q);
+      // the meaning order, as on the wall: words first, then the same search again once the model has read the query
+      const q = Q; try { const S = window.pvSem; if (S && S.embedQuery && Q.length >= 3) Promise.resolve(S.embedQuery(q, true)).then(() => { if (Q === q && !root.hidden) { const L = find(q); if (L.length) { QL = L; results(); } } }).catch(() => {}); } catch (e) {} }
+    el.innerHTML = QL.slice(0, QN).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
+    nt.hidden = QL.length > 0; nt.textContent = QL.length ? '' : 'Nothing found for that. Try one plain word.';
+    mb.hidden = QL.length <= QN;
+  }
+
+  /* Cut a detail (20 Dec 2026, Paul): the piece's picture opens in Details; what is cut there takes the piece's place */
+  async function cutDetail() {
+    const i = sel, p = K.pieces[i]; if (!p) return;
+    const w0 = byId().get(p.id); if (!w0) return;
+    const base = (w0.isDetail && w0.detailOf && byId().get(w0.detailOf)) || w0;
+    try { await window.pvLoad('details'); } catch (e) { msg('That tool didn’t load. Check the connection and try again.'); return; }
+    if (root.hidden || K.pieces[i] !== p) return;
+    const back = () => { root.classList.remove('pv-cut-away'); };
+    root.classList.add('pv-cut-away');
+    window.pvDetails.open(base, [], { label: 'Use in the collage', back: 'Back to the collage', cancel: back,
+      use: async (ds) => {
+        back(); BY = null; const at = K.pieces.indexOf(p); let n = 0;
+        for (const d of ds) { if (!d || !d.id || !(await sprite(d.id, true))) continue;
+          if (!n && at >= 0) { p.id = d.id; p.whole = 1; } else K.pieces.push({ id: d.id, x: clamp(p.x + .06 * n, .08, .92), y: clamp(p.y + .06 * n, .08, .92), s: p.s, r: 0, f: 0, whole: 1 });
+          n++; }
+        sel = n > 1 ? K.pieces.length - 1 : at; dirty = 1; save(); draw(); side();
+      } });
+  }
+
   async function act(a) {
     const p = K.pieces[sel]; if (!p) return;
     if (a === 'flip') p.f = !p.f;
     else if (a === 'front') { K.pieces.splice(sel, 1); K.pieces.push(p); sel = K.pieces.length - 1; }
     else if (a === 'back') { K.pieces.splice(sel, 1); K.pieces.unshift(p); sel = 0; }
     else if (a === 'del') { K.pieces.splice(sel, 1); sel = -1; }
-    else if (a === 'cutw') { p.whole = p.whole ? 0 : 1; if (!(await spr(p))) p.whole = p.whole ? 0 : 1; }
-    else if (a === 'keep') { keep(p.id); p.dealt = 0; }
-    else if (a === 'swap') {
-      await loadCuts(); const used = new Set(K.pieces.map(q => q.id)); const ids = pool().filter(id => !used.has(id));
-      for (let t = 0; t < 6 && ids.length; t++) { const id = ids.splice(Math.floor(Math.random() * ids.length), 1)[0]; if (await sprite(id)) { p.id = id; p.whole = 0; break; } }
-    }
+    else if (a === 'detail') return cutDetail();
+    else if (a === 'keep') keep(p.id);
     save(); draw(); side();
   }
 
@@ -416,6 +393,7 @@
     if (LINK) { b = 'ALL'; if (opt.k && typeof opt.k === 'object') Object.keys(opt.k).forEach(n => { if (n in K && !['pieces', 'themes', 'saved'].includes(n)) K[n] = opt.k[n]; });
       if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero'; }
     BOARD = b; K.pieces = LINK ? opt.pieces.filter(p => p && typeof p.id === 'string').slice(0, 40).map(p => ({ id: p.id, x: +p.x || .5, y: +p.y || .5, s: +p.s || .4, r: +p.r || 0, f: p.f ? 1 : 0, whole: p.w ? 1 : 0 })) : (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; dirty = 0;
+    Q = ''; QL = null; { const qe = root.querySelector('.pv-cut-q'); if (qe) qe.value = ''; results(); }
     root.hidden = false; document.documentElement.style.overflow = 'hidden';
     try { if (location.hash !== '#cut') history.replaceState(history.state, '', location.pathname + location.search + '#cut'); } catch (e) {}
     root.querySelector('.pv-cut-board').textContent = boardName();
@@ -433,10 +411,10 @@
     } else { draw(); side(); }
   }
   function close() {
-    if (!root || root.hidden) return; root.hidden = true; document.documentElement.style.overflow = ''; sel = -1;
+    if (!root || root.hidden) return; root.hidden = true; root.classList.remove('pv-cut-away'); document.documentElement.style.overflow = ''; sel = -1;
     try { if (location.hash === '#cut') history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
     if (dirty) { dirty = 0; try { if (state.onlySaved) filterWorks(true); } catch (e) {} }
   }
-  window.pvCut = { open, close, deal, add, state: () => K, board: () => BOARD, sprite };
+  window.pvCut = { open, close, add, state: () => K, board: () => BOARD, sprite };
   // #cut arrivals open the Studio room on Collage (20 Dec 2026): pvDoors routes them to js/room.js
 })();
