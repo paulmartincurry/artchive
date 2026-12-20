@@ -45,7 +45,9 @@
           const pv = d.total || 0, peak = Math.max(0, ...(d.stats || []).map(s => s.daily || 0)) * 30, worst = Math.max(pv, peak);
           res.goatcounter = { used: pv, state: 'ok', note: 'last 30 days' };
           [['pages_bw', 'perVisitMB', 1000], ['vercel_bw', 'perVisitMB', 1000], ['vercel_req', 'perVisit', 1]].forEach(([id, k, div]) => {
-            const est = worst * by[id][k] / div; res[id] = { used: Math.round(est * 10) / 10, state: grade(est, by[id]), note: 'estimate, at the busiest day’s pace' }; });
+            const est = worst * by[id][k] / div, rd = by[id].reading, age = rd ? daysAgo(rd.at) : null;
+            res[id] = rd && age <= 30 ? { used: rd.used, state: grade(Math.max(rd.used, est), by[id]), note: 'read from the Usage page ' + (age < 1 ? 'today' : age + (age === 1 ? ' day ago' : ' days ago')) }
+              : { used: Math.round(est * 10) / 10, state: grade(est, by[id]), note: 'estimate from visitors; misses bots and our own tools' + (rd ? '; last real reading ' + age + ' days ago' : '') }; });
           draw(); }).catch(() => {});
     }
   }

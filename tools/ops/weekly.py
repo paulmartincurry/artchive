@@ -71,8 +71,13 @@ def main():
         add('goatcounter', None, 'ok', '')          # the number itself stays out of the public file
         worst = max(pv, pace)
         for i, per, div in (('pages_bw', 'perVisitMB', 1000), ('vercel_bw', 'perVisitMB', 1000), ('vercel_req', 'perVisit', 1)):
-            est = worst * rows[i][per] / div
-            add(i, None, grade(est, rows[i]), 'about %d%% of the limit at the busiest day\'s pace' % round(100 * est / rows[i]['limit']) if est >= rows[i]['limit'] * 0.05 else 'under 5% of the limit')
+            est = worst * rows[i][per] / div; rd = rows[i].get('reading')
+            age = (NOW - datetime.datetime.fromisoformat(rd['at'] + 'T00:00:00+00:00')).days if rd else None
+            if rd and age <= 30:      # a reading from the Usage page beats the estimate while it is inside the 30-day window
+                add(i, rd['used'], grade(max(rd['used'], est), rows[i]), 'read from the Usage page ' + ('today' if age < 1 else '%d day%s ago' % (age, '' if age == 1 else 's')))
+            else:
+                add(i, None, grade(est, rows[i]), ('about %d%% of the limit at the busiest day\'s pace' % round(100 * est / rows[i]['limit']) if est >= rows[i]['limit'] * 0.05 else 'under 5% of the limit')
+                    + ' (an estimate that misses bots and our own tools' + ('; the last real reading is %d days old)' % age if rd else ')'))
 
     try:
         bk = key('buttondown_key')

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T21:19:32Z",
+ "at": "2026-12-20T21:35:32Z",
  "rows": [
   {
    "id": "goatcounter",
@@ -11,19 +11,19 @@
    "id": "pages_bw",
    "used": null,
    "state": "ok",
-   "note": "about 23% of the limit at the busiest day's pace"
+   "note": "about 23% of the limit at the busiest day's pace (an estimate that misses bots and our own tools)"
   },
   {
    "id": "vercel_bw",
-   "used": null,
+   "used": 33,
    "state": "ok",
-   "note": "under 5% of the limit"
+   "note": "read from the Usage page 0 days ago"
   },
   {
    "id": "vercel_req",
-   "used": null,
+   "used": 504000,
    "state": "ok",
-   "note": "under 5% of the limit"
+   "note": "read from the Usage page 0 days ago"
   },
   {
    "id": "buttondown",
@@ -33,9 +33,9 @@
   },
   {
    "id": "r2_size",
-   "used": 1.48,
+   "used": 2.94,
    "state": "ok",
-   "note": "27,061 objects; over 10 GB it bills $0.0185 a GB-month (about $0.00 a month now)"
+   "note": "38,849 objects; over 10 GB it bills $0.0185 a GB-month (about $0.00 a month now)"
   },
   {
    "id": "keys",
