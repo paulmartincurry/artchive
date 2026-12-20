@@ -276,6 +276,7 @@
     cbody.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.add) { add(b.dataset.add, true, false); return; }
+      if (b.dataset.cut) { cutBox(b.dataset.cut, b.dataset.cutn); return; }
       if (b.dataset.qmore) { QN += 12; results(); return; }
       if (b.dataset.re) { const ks = Object.keys(LAYOUTS); K.layout = K.arranged ? ks[(ks.indexOf(K.layout) + 1) % ks.length] : (LAYOUTS[K.layout] ? K.layout : 'hero'); K.arranged = 1; relayAll(); save(); draw(); side(); return; }
       if (b.dataset.r) return room(b.dataset.r, b);
@@ -342,14 +343,51 @@
     try { if (typeof runFiveStageArchiveSearch === 'function') return runFiveStageArchiveSearch(pool, q).items; } catch (e) {}
     const t = q.toLowerCase().split(/\s+/).filter(Boolean); return pool.filter(w => { const h = ((w.title || '') + ' ' + (w.artist || '') + ' ' + (w.searchTags || '')).toLowerCase(); return t.every(x => h.includes(x)); });
   }
+  /* things already boxed (20 Dec 2026, the object pass): data/boxes.json says where a hat, a skull or a dog sits in a picture,
+     so a search for hats hands over the hat itself; a tap cuts it as a saved detail. Only the boxes that passed a check by eye ship. */
+  let BOX = null, boxP = null;
+  function loadBoxes() {
+    if (boxP) return boxP;
+    boxP = fetch('data/boxes.json' + (ver ? '?' + ver : '')).then(r => r.json()).then(j => {
+      const ix = {}; const put = (k, v) => { (ix[k] || (ix[k] = [])).push(v); };
+      for (const id in (j.w || {})) for (const name in j.w[id]) { const b = j.w[id][name], v = [id, name, b.slice(0, 4), b[4] || 0]; put(name, v); const last = name.split(' ').pop(); if (last !== name) put(last, v); }
+      for (const k in ix) ix[k].sort((a, b) => b[3] - a[3]); BOX = ix; if (Q && root && !root.hidden) results();
+    }).catch(() => { BOX = {}; });
+    return boxP;
+  }
+  function sing(t) { t = t.toLowerCase().trim(); return /ies$/.test(t) ? t.slice(0, -3) + 'y' : /(ches|shes|xes)$/.test(t) ? t.slice(0, -2) : /[^s]s$/.test(t) && t.length > 3 ? t.slice(0, -1) : t; }
+  function boxHits(q) {
+    if (!BOX) { loadBoxes(); return []; }
+    const t = q.toLowerCase().replace(/[^a-z ]/g, ' ').trim().split(/\s+/).filter(Boolean); if (!t.length || t.length > 3) return [];
+    const L = BOX[t.map(sing).join(' ')] || BOX[sing(t[t.length - 1])] || []; const seen = new Set(), out = [];
+    for (const v of L) { const w = byId().get(v[0]); if (!isArt(w) || BAD.has(v[0]) || seen.has(v[0])) continue; seen.add(v[0]); out.push(v); if (out.length >= 8) break; }
+    return out;
+  }
+  function boxTile(v) {
+    const w = byId().get(v[0]), [x0, y0, x1, y1] = v[2], ar = +w.ar || 1, bw = x1 - x0, bh = y1 - y0;
+    // the whole picture, scaled so the box covers the square tile
+    let W, H; if (bw * ar >= bh) { H = 1 / bh; W = H * ar; } else { W = 1 / bw; H = W / ar; }
+    const L = -x0 * W + (1 - bw * W) / 2, T = -y0 * H + (1 - bh * H) / 2, f = (n) => (n * 100).toFixed(2) + '%';
+    const lab = `The ${v[1]}, from ${w.title || ''}`;
+    return `<button type="button" role="listitem" class="pv-cut-bx" data-cut="${esc(v[0])}" data-cutn="${esc(v[1])}" data-tip="${esc(lab)}" aria-label="Cut out ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async" style="position:absolute;width:${f(W)};height:${f(H)};left:${f(L)};top:${f(T)};max-width:none;object-fit:fill"></button>`;
+  }
+  async function cutBox(id, name) {
+    const w = byId().get(id), v = (BOX[name] || []).find(x => x[0] === id); if (!w || !v || !window.pvDetailSave) return;
+    const [x0, y0, x1, y1] = v[2], px = (x1 - x0) * .06, py = (y1 - y0) * .06;
+    const c = [Math.max(0, x0 - px), Math.max(0, y0 - py), Math.min(1, x1 + px), Math.min(1, y1 + py)];
+    const d = await window.pvDetailSave(w, c, ((c[2] - c[0]) * (+w.ar || 1)) / (c[3] - c[1]));
+    if (!d || typeof d !== 'object') { msg(d === 'full' ? 'Your saved details are full. Remove a few and try again.' : 'That picture’s host won’t let the browser cut it.'); return; }
+    BY = null; add(d.id, true, false);
+  }
   function results() {
     const el = cbody.querySelector('.pv-cut-res'), nt = cbody.querySelector('.pv-cut-qn'), mb = cbody.querySelector('.pv-cut-qm');
     if (!Q) { el.innerHTML = ''; nt.hidden = true; mb.hidden = true; QL = null; return; }
+    const BH = boxHits(Q);
     if (!QL) { QL = find(Q);
       // the meaning order, as on the wall: words first, then the same search again once the model has read the query
       const q = Q; try { const S = window.pvSem; if (S && S.embedQuery && Q.length >= 3) Promise.resolve(S.embedQuery(q, true)).then(() => { if (Q === q && !root.hidden) { const L = find(q); if (L.length) { QL = L; results(); } } }).catch(() => {}); } catch (e) {} }
-    el.innerHTML = QL.slice(0, QN).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
-    nt.hidden = QL.length > 0; nt.textContent = QL.length ? '' : 'Nothing found for that. Try one plain word.';
+    el.innerHTML = BH.map(boxTile).join('') + QL.slice(0, QN).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
+    nt.hidden = QL.length + BH.length > 0; nt.textContent = QL.length + BH.length ? '' : 'Nothing found for that. Try one plain word.';
     mb.hidden = QL.length <= QN;
   }
 
@@ -386,7 +424,7 @@
   // opt (20 Dec 2026, the Studio room): a collage from a Studio link, { k: its settings, pieces: [{ id, x, y, s, r, f, w }] }.
   // It opens on All saved and is not kept over the visitor's own layout (LINK) unless they open a board of their own again.
   async function open(name, opt) {
-    if (!root) build();
+    if (!root) build(); loadBoxes();
     let b = name || (typeof state !== 'undefined' && state.activeStack) || localStorage.getItem('pvCanvasLast') || 'ALL';
     try { if (b !== 'ALL' && !(state.stacks && state.stacks[b])) b = 'ALL'; } catch (e) { b = 'ALL'; }
     LINK = !!(opt && Array.isArray(opt.pieces));
