@@ -335,7 +335,6 @@ footer a{{margin-left:10px}}
                     '//images.nypl.org/', '//archive.org/')   # the same list as OURS in index.html's pvCors
     try: COPIES = json.load(open(os.path.join(ROOT, 'data', 'copies.json')))
     except FileNotFoundError: COPIES = {}
-    SELF_IMG, PAGES_IMG = 'https://openartchive.com/images/', 'https://paulmartincurry.github.io/artchive/images/'
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
             'seeText', 'seeObjs', 'colorFamilyOld', 'paletteOld', 'wikiWork', 'holderImageUrl', 'holderHighResUrl', 'holderThumbUrl'}  # seeText ships separately in data/see.json, loaded after the wall
     DETAIL = ('note', 'searchTags', 'slug', 'sourceUrl', 'dimensions', 'highResUrl', 'colourStrength', 'rights', 'photoCredit',
@@ -353,15 +352,8 @@ footer a{{margin-left:10px}}
     FOH = foh_pool(works, foh_hand(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()))
     for w in works:
         r = {k: v for k, v in w.items() if k not in DROP and k != 'designShelf'}
-        # Pictures we host ourselves (images/) are read from GitHub Pages, not through openartchive.com (20 Dec 2026,
-        # bandwidth): every byte on openartchive.com counts against the free Vercel plan, which pauses the site when it
-        # runs out. Same files, same deploy, CORS open, so the rooms can redraw them. works.js, the w/ pages, link
-        # previews and the sitemap keep the openartchive.com address.
-        for k in ('imageUrl', 'highResUrl', 'thumbUrl'):
-            if isinstance(r.get(k), str) and r[k].startswith(SELF_IMG):
-                r[k] = PAGES_IMG + r[k][len(SELF_IMG):]
-            elif isinstance(r.get(k), str) and r[k].startswith('images/'):
-                r[k] = PAGES_IMG + r[k][len('images/'):]
+        # Pictures we host ourselves live in the R2 bucket at files.openartchive.com/images/ (20 Dec 2026; they left the
+        # repo to bring the published site under GitHub Pages' 1 GB). works.js carries that address, so nothing to map.
         ds = design_shelves(w)
         if ds: r['dshelf'] = ds
         # Our own copy (20 Dec 2026): works on holders the rooms can't redraw are read from the R2 screen copy

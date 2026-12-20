@@ -4,7 +4,8 @@ Usage: python3 tools/r2/upload.py <prefix> <file> [<file> ...]
   e.g. python3 tools/r2/upload.py drawn/ images/drawn/*.png
 
 Guardrails (Paul, 12 Dec 2026: don't let this run up a bill):
-- Refuses to upload if the bucket would pass CAP_GB (8 GB; the free tier is 10 GB).
+- Refuses to upload if the bucket would pass CAP_GB (45 GB since 20 Dec 2026, when Paul approved the vault,
+  about $6 a year; it was 8 GB, under the 10 GB free tier, before that).
 - Skips files already in the bucket at the same size (no repeat writes).
 - Refuses more than MAX_FILES writes in one run (free tier: 1M writes a month).
 Keys live in ~/.config/artchive (r2_account, r2_key_id, r2_secret), never the repo.
@@ -12,7 +13,7 @@ Keys live in ~/.config/artchive (r2_account, r2_key_id, r2_secret), never the re
 import os, sys, boto3
 from concurrent.futures import ThreadPoolExecutor
 
-CAP_GB = 8.0
+CAP_GB = 45.0
 MAX_FILES = 50_000
 BUCKET = 'artchive'
 
