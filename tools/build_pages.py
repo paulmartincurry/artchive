@@ -341,6 +341,12 @@ footer a{{margin-left:10px}}
     texts = {}   # full texts ship in data/texts.json, loaded just after the wall appears (speed pass, 21 Nov 2026)
     sys.path.insert(0, os.path.join(ROOT, 'tools', 'design'))
     from shelves import shelves as design_shelves   # shelves for design work (19 Dec 2026): the Medium panel's second row
+    # Front of house, picked by the build (20 Dec 2026, Paul: nothing should wait on his picks and go stale): every round's
+    # best few, new rounds at twice the chance, the best-known art and lines. The page deals a third of each first-screen
+    # pile from these (field foh, 'pile|round|weight'); Paul's hand-picked POOL in index.html is the rest. tools/wall/front.py.
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'wall'))
+    from front import pool as foh_pool, hand_ids as foh_hand
+    FOH = foh_pool(works, foh_hand(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()))
     for w in works:
         r = {k: v for k, v in w.items() if k not in DROP and k != 'designShelf'}
         # Pictures we host ourselves (images/) are read from GitHub Pages, not through openartchive.com (20 Dec 2026,
@@ -354,6 +360,7 @@ footer a{{margin-left:10px}}
                 r[k] = PAGES_IMG + r[k][len('images/'):]
         ds = design_shelves(w)
         if ds: r['dshelf'] = ds
+        if w['id'] in FOH: r['foh'] = FOH[w['id']]
         # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if
         # the picture had failed, so the wall does not wait on them. Take a host off the list when it answers.
         # iiifod.npm.gov.tw (National Palace Museum, Taipei): every image timed out from Paul's Chrome, 7 Dec 2026.
@@ -417,7 +424,13 @@ footer a{{margin-left:10px}}
     WALL_ART, WALL_LIT = 1200, 300
     arts = sorted((r for r in slim if r.get('itemType') != 'literature' and r['id'] not in front), key=wgt, reverse=True)
     lits = sorted((r for r in slim if r.get('itemType') == 'literature' and r['id'] not in front), key=wgt, reverse=True)
-    first = front | {r['id'] for r in arts[:WALL_ART]} | {r['id'] for r in lits[:WALL_LIT]}
+    # The build's front-of-house picks ride in wall.js too; each one not already in the weighted top takes the place of the
+    # lowest there, so wall.js holds as many works as before.
+    def top(rows, n):
+        mine = [r['id'] for r in rows if r['id'] in FOH]
+        rest_ = [r['id'] for r in rows if r['id'] not in FOH]
+        return set(mine) | set(rest_[:max(0, n - len(mine))])
+    first = front | top(arts, WALL_ART) | top(lits, WALL_LIT)
     def colsof(rows):
         ks = []
         for r in rows:
