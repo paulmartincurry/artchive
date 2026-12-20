@@ -121,16 +121,6 @@
    }
   },
   {
-   "id": "vercel_2fa",
-   "name": "Vercel: two-factor sign-in",
-   "how": "date",
-   "due": "2027-01-20",
-   "limit": 30,
-   "unit": "days notice",
-   "bill": "free",
-   "note": "Vercel asks Paul to set up an authenticator app by 20 Jan 2027 (seen on the Usage page, 20 Dec 2026). His to do, in his browser; take this row out once it is done."
-  },
-  {
    "id": "r2_size",
    "name": "Cloudflare R2: storage",
    "how": "weekly",
@@ -255,8 +245,8 @@
    "domain": "paulmartincurry.com",
    "limit": 30,
    "unit": "days notice",
-   "bill": "Squarespace (Paul's own)",
-   "note": "Old links (/artchive/) redirect through it, and the room pass-through history lives in its repo."
+   "bill": "Squarespace, auto-renew, $20 a year",
+   "note": "Old links (/artchive/) redirect through it. Auto-renew is on and Squarespace charges $20 on 1 Apr 2027 (read from Paul's Squarespace account, 20 Dec 2026); domain lock and WHOIS privacy are on."
   },
   {
    "id": "zoho",
