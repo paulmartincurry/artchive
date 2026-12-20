@@ -459,7 +459,7 @@ html.locked #gate{display:flex}
   const kNo = () => { const k = store.get('officeKinds', {}); return (k.all != null ? k.all : Math.max(0, ...Object.values(k))) + 1; };
   function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj; delete state.when;
     if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
-  function autoSubject() { const top = state.kind === 'colour' ? state.cname : state.theme, want = top ? 'Open Letter ' + kNo() + ': ' + top : '';   // 19 Dec 2026 (Paul): every letter is an Open Letter, numbered in one run
+  function autoSubject() { const top = state.kind === 'colour' ? state.cname : state.theme, want = top ? 'Open Artchive Open Letter #' + kNo() + ': ' + top : '';   // Paul, 19 Dec 2026: the inbox subject reads "Open Artchive Open Letter #1: Cats"; the masthead inside stays "Open Letter 1"
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
   function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: !!det(byId[id]).note }); draw(); save(); }   // a note under every work by default (Paul, 19 Dec 2026)
