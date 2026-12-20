@@ -285,16 +285,17 @@
 
   // ---- the panel ----
   const el = document.createElement('div'); el.className = 'pv-dip pv-studio pv-st-isstudio pv-vec'; el.hidden = true;
-  el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Studio');
+  el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Vector');
   el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><canvas></canvas><div class="pv-dx-msg"></div></div>
-    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Studio</span></div><div class="pv-st-body"></div></div></div></div>
+    <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Vector</span></div><div class="pv-st-body"></div></div></div></div>
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(el);
   const dx = el.querySelector('.pv-dx'), cv = el.querySelector('.pv-dx-pv canvas'), msg = el.querySelector('.pv-dx-msg'), body = el.querySelector('.pv-st-body'), ttl = el.querySelector('.pv-st-title');
   el.querySelector('.pv-dip-x').addEventListener('click', close);
   let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0, DD = null, hasDrawn = false;
   const work = () => { const L = S.fine ? (touch ? 1100 : 1600) : (touch ? 720 : 1000); const k = L; if (!D || Dk !== k) { D = prep(pic, L); Dk = k; Gk = ''; } return D; };
-  function open(w) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
+  function open(w, opt) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
+    if (opt && typeof opt === 'object') { if (opt.look && LK[opt.look]) LOOK = opt.look; if (opt.ink && /^#[0-9a-f]{6}$/i.test(opt.ink)) S.ink = opt.ink; if (opt.paper && opt.paper in PAPERS) S.paper = opt.paper; }   // a Studio link's settings (20 Dec 2026)
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
     const dP = drawnList().then(L => L && L[w.id] ? loadImg(DRAWN_CDN + w.id + '.png').catch(() => loadImg('images/drawn/' + w.id + '.png')).then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
@@ -391,5 +392,8 @@
 
   // the icon is in pvDoors (index.html); this file loads on the first click
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  window.pvVector = { _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, P, A, M: D && D.M, D: D && { w: D.w, h: D.h } }; }, LOOKS };
+  // the Studio room's "Put on the table": the drawing on its paper, about 1,400 px on its long side (20 Dec 2026)
+  async function result() { if (!G || !W) return null; const k = Math.min(2, 1400 / Math.max(G.w, G.h)), c = document.createElement('canvas'); c.width = Math.round(G.w * k); c.height = Math.round(G.h * k); const x = c.getContext('2d'); x.fillStyle = '#f1ece3'; x.fillRect(0, 0, c.width, c.height);
+    bg(x, c.width, c.height, G.look); draw(x, k); return { cv: c, tag: 'Vector ' + LK[LOOK].n.toLowerCase() }; }
+  window.pvVector = { result, _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, P, A, M: D && D.M, D: D && { w: D.w, h: D.h } }; }, LOOKS };
 })();
