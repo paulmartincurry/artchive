@@ -3,7 +3,7 @@
 Two tiers, both made from the holder's own file, never upscaled or retouched:
   screen  screen/<id>.webp  long side at most 1,600 px, WebP q80, from imageUrl (what the wall shows).
           What the rooms redraw from, so a holder that sends no CORS header no longer blanks them. Free tier.
-  vault   vault/<id>.jpg    long side at most 4,000 px, JPEG q88, from highResUrl (else imageUrl).
+  vault   vault/<id>.jpg    long side at most 4,000 px, JPEG q85, from highResUrl (else imageUrl).
           The full-size download for creatives. About 38 GB: past the free 10 GB, about $6 a year (Paul's yes).
 
 Usage:
@@ -26,9 +26,9 @@ import upload
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.abspath(os.path.dirname(__file__) + '/../..')
 TIERS = {'screen': dict(px=1600, fmt='WEBP', ext='webp', kw=dict(quality=80, method=4), src=('imageUrl',)),
-         'vault': dict(px=4000, fmt='JPEG', ext='jpg', kw=dict(quality=88, optimize=True, progressive=True),
+         'vault': dict(px=4000, fmt='JPEG', ext='jpg', kw=dict(quality=85, optimize=True, progressive=True),
                        src=('highResUrl', 'imageUrl'))}
-CAP_GB = {'screen': 8.0, 'vault': 60.0}
+CAP_GB = {'screen': 8.0, 'vault': 45.0}
 SITE = 'https://openartchive.com/'
 UA = 'OpenArtchiveCopy/1.0 (https://openartchive.com/; curator@openartchive.com)'
 STATE = os.path.expanduser('~/.cache/artchive-copy')

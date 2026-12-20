@@ -8,7 +8,7 @@
   const clean = (s) => String(s || '').replace(/×/g, 'x').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[–—]/g, '-').replace(/[‘’]/g, "'").replace(/[^\x20-\x7e]/g, '').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
   const fname = (w, tag, ext) => [clean(w.title), /^maker unknown$/i.test(w.artist || '') ? '' : clean(w.artist), clean(w.dateLabel)].filter(Boolean).join(', ').slice(0, 110) + (tag ? ' (' + clean(tag) + ')' : '') + '.' + ext;   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
   const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
-  const DRAWN_CDN = 'https://pub-ecd3ddd4547349ea9d59c8a3195c5701.r2.dev/drawn/';
+  const DRAWN_CDN = 'https://files.openartchive.com/drawn/';
   function loadImg(src) { return new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = window.pvCors ? window.pvCors(src) : src; }); }
   function getPic(w) { let big = null; try { big = window.pvBigSrc ? window.pvBigSrc(w, 1) : null; } catch (e) {}
     if (big && !/(\/1920px-|\/2400,\/|\/jpg\/2000\/)/.test(big)) big = null;
@@ -296,7 +296,7 @@
     if (opt && typeof opt === 'object') { if (opt.look && LK[opt.look]) LOOK = opt.look; if (opt.ink && /^#[0-9a-f]{6}$/i.test(opt.ink)) S.ink = opt.ink; if (opt.paper && opt.paper in PAPERS) S.paper = opt.paper; }   // a Studio link's settings (20 Dec 2026)
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
-    const dP = drawnList().then(L => L && L[w.id] ? loadImg(DRAWN_CDN + w.id + '.png').catch(() => loadImg('images/drawn/' + w.id + '.png')).then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
+    const dP = drawnList().then(L => L && L[w.id] ? loadImg(DRAWN_CDN + w.id + '.png').then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
     const pP = getPic(w).then(i => { pic = i; picErr = !readable(i); }).catch(() => { picErr = true; });
     Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || LOOK === 'line')) LOOK = 'drawn'; after(); }); }
   function after() { if (picErr && !hasDrawn) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
