@@ -4,15 +4,18 @@
   <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
   <script id="pvDataHost">
     // Heavy data off the Vercel path (19 Dec 2026, launch plan). On www.paulmartincurry.com every byte passes through the
-    // homepage's free Vercel plan (100 GB a month, then paused). Data files other than wall.js are fetched straight from
-    // GitHub Pages instead: same files, same deploy, same ?v= stamps, CORS open. Pages and pictures stay where they are.
+    // homepage's free Vercel plan (100 GB a month, then paused). Data files are fetched straight from GitHub Pages
+    // instead: same files, same deploy, same ?v= stamps, CORS open. Since 20 Dec 2026 that includes wall.js (written
+    // as a script tag through pvDataUrl), the room scripts in js/ and the pictures we host in images/ (their addresses
+    // in data/site.js point at GitHub Pages; build_pages does it). Only the page itself and the /img/ pass-through for
+    // museums without CORS still come through openartchive.com.
     (function () {
       window.pvDataUrl = function (u) { return u; };
       // openartchive.com since 19 Dec 2026 (its own Vercel project, same free plan): paths have no /artchive there.
       if (!/(^|\.)(paulmartincurry|openartchive)\.com$/.test(location.hostname)) return;
-      var O = 'https://paulmartincurry.github.io/artchive', P = /^(\/artchive)?\/data\//, K = /\/data\/wall\.js$/, f = window.fetch;
+      var O = 'https://paulmartincurry.github.io/artchive', P = /^(\/artchive)?\/(data|js)\//, f = window.fetch;
       window.pvDataUrl = function (u) {
-        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname) && !K.test(a.pathname)) return O + a.pathname.replace(/^\/artchive/, '') + a.search; } catch (e) {}
+        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname)) return O + a.pathname.replace(/^\/artchive/, '') + a.search; } catch (e) {}
         return u;
       };
       window.fetch = function (u, o) { if (typeof u === 'string' || u instanceof URL) u = window.pvDataUrl(String(u)); return f.call(this, u, o); };
@@ -3729,7 +3732,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
   </div>
 
 
-  <script src="data/wall.js?v=b933132b71"></script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=39adf96585') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -6055,11 +6058,14 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
 
         lbImage.onload = () => {
           renderPaletteDots(w.palette || PALETTES_BY_MOOD['Resolve']);
-          if (!w.imageUrl.includes('metmuseum.org')) {
+          // 20 Dec 2026 (bandwidth): no second download through our own pass-through just to re-sample the dots;
+          // those works keep their stored palette. Hosts that send CORS themselves still get the live sample.
+          const probeUrl = window.pvCors(w.imageUrl), viaUs = /^\/|^https?:\/\/(www\.)?(openartchive|paulmartincurry)\.com\//.test(probeUrl) || probeUrl.indexOf(location.origin + '/') === 0;
+          if (!w.imageUrl.includes('metmuseum.org') && !viaUs) {
             const probe = new Image();
             probe.crossOrigin = 'anonymous';
             probe.onload = () => sampleImagePalette(probe, w.palette || PALETTES_BY_MOOD['Resolve']);
-            probe.src = window.pvCors(w.imageUrl);
+            probe.src = probeUrl;
           }
         };
         lbImage.src = w.imageUrl; lbImage.alt = [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ');
@@ -6086,7 +6092,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
         lbHighResLink.href = w.highResUrl || w.imageUrl;
         copyCreditBtn.textContent = 'Copy credit';
         copyCreditBtn.onclick = () => {
-          const credit = `${w.title} — ${w.artist} (${w.dateLabel || 'undated'})${w.medium ? ', ' + w.medium : ''}. ${w.museum ? w.museum + '. ' : ''}${w.sourceUrl}`;
+          const credit = `${w.title} — ${w.artist} (${w.dateLabel || 'undated'})${w.medium ? ', ' + w.medium : ''}. ${w.museum ? w.museum + '. ' : ''}${w.photoCredit ? 'Photo: ' + w.photoCredit + '. ' : ''}${w.sourceUrl}`;
           if (navigator.clipboard) navigator.clipboard.writeText(credit);
           copyCreditBtn.textContent = 'Copied ✓';
           setTimeout(() => { copyCreditBtn.textContent = 'Copy credit'; }, 1400);
@@ -10770,7 +10776,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const loads = {};
   window.pvLoad = function (name) {
     if (!loads[name]) loads[name] = new Promise((res, rej) => {
-      const s = document.createElement('script'); s.src = 'js/' + name + '.js?v=' + jsv;
+      const s = document.createElement('script'); s.src = (window.pvDataUrl || String)('js/' + name + '.js?v=' + jsv);
       s.onload = () => res(); s.onerror = () => { delete loads[name]; rej(new Error('Could not load ' + name)); };
       document.body.appendChild(s);
     });

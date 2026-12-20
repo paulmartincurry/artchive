@@ -901,8 +901,13 @@ ${endMark()}
   function gather() {
     const out = w => !state.items.some(i => i.id === w.id), byTaste = (a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0);
     if (state.kind === 'colour') { const hx = state.hex || '#b33a2c', c = rgb(hx);
-      const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
-      const art = W.filter(w => !isLit(w) && (w.palette || [])[0]).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 80).map(x => x[1]);
+      // 20 Dec 2026: taste used to outweigh the color (Barge Haulers in a gold letter). Now only works whose first
+      // color, or second, sits close to the letter's are in, and taste orders them within that.
+      const d = h => { const x = rgb(h); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]); };
+      const dist = w => Math.min(d(w.palette[0]), w.palette[1] ? d(w.palette[1]) + 15 : 999);
+      const near = TH => W.filter(w => !isLit(w) && (w.palette || [])[0]).map(w => [dist(w), w]).filter(x => x[0] < TH);
+      let pool = near(40); if (pool.length < 30) pool = near(70);
+      const art = pool.sort((a, b) => ((b[1].taste || 0) - b[0] * 0.5) - ((a[1].taste || 0) - a[0] * 0.5)).slice(0, 80).map(x => x[1]);
       return Promise.resolve(art.concat(colourLines(hx, state.cname))); }
     if (state.kind === 'nation') { const c = state.country || state.theme; if (!c) return Promise.reject('Pick the nation first.');
       const re = new RegExp('(^|[^a-z])' + norm(c).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])');
@@ -911,7 +916,27 @@ ${endMark()}
       return Promise.resolve(W.filter(w => w.yearNum >= sp[0] && w.yearNum <= sp[1]).sort(byTaste)); }
     if (!String(state.theme || '').trim()) return Promise.reject('Name the theme first.');
     $('fMsg').textContent = 'Searching the site for ' + state.theme + '…';
-    return siteSearch(state.theme).then(ids => ids.map(id => byId[id]).filter(Boolean));
+    return Promise.all([siteSearch(state.theme), themeWords()]).then(([ids, tw]) => onTheme(ids.map(id => byId[id]).filter(Boolean), tw(state.theme)));
+  }
+  // Themes stay on theme (20 Dec 2026). The site's search ranks by meaning, which is right for a visitor but let a
+  // Dance of Death into "Beginnings". Fill it now takes only works that say the theme, or a word the site's lexicon
+  // gives for it, in the title, the line or the plain description of the picture (not the mood words, not the note),
+  // keeping the search's order, then the same matches from the whole library by taste. Only when fewer than six
+  // match does it fall back to the search as it was.
+  let TW = null;
+  function themeWords() { return TW || (TW = Promise.all([fetch(DATA + 'data/see.json?o' + v).then(r => r.json()).catch(() => ({})), fetch(DATA + 'data/lexicon.json?o' + v).then(r => r.json()).catch(() => ({}))])
+    .then(([see, lex]) => { const STOP = new Set(['first', 'time', 'new', 'old', 'year', 'years', 'life', 'day', 'night', 'light', 'dark', 'the', 'feel']);
+      const text = w => norm([w.title, w.hook, String(see[w.id] || '').replace(/Feel:[^.]*\./, '')].join(' | '));
+      return theme => { const t = norm(theme).trim(), e = lex[t] || lex[t.replace(/s$/, '')];
+        const ws = [...new Set([t].concat(typeof e === 'string' ? e.split(',').map(x => norm(x).trim()) : []))].filter(x => x && !/^[@=_]/.test(x) && !STOP.has(x));
+        const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp('(^|[^a-z])(' + ws.map(x => x.length > 4 ? esc(x.replace(/s$/, '')) + '(s|es|ing)?' : esc(x)).join('|') + ')($|[^a-z])');
+        return w => re.test(text(w)); }; })); }
+  function onTheme(hits, ok) {
+    const on = hits.filter(ok), seen = new Set(on.map(w => w.id));
+    const more = W.filter(w => !seen.has(w.id) && ok(w)).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0));
+    const all = on.concat(more);
+    return all.length >= 6 ? all : all.concat(hits.filter(w => !seen.has(w.id) && !more.includes(w)));
   }
   function choose(hits) {
     const N = 10, lines = state.kind === 'nation' || state.kind === 'year' ? 1 : 2, have = new Set(state.items.map(i => i.id)), makers = {}, pickd = [];

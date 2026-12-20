@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "https://paulmartincurry.github.io/artchive/" },
+    { "source": "/img/cle/:path*", "destination": "https://openaccess-cdn.clevelandart.org/:path*" },
+    { "source": "/img/met/:path*", "destination": "https://images.metmuseum.org/:path*" },
+    { "source": "/img/fng/:path*", "destination": "https://kokoelma.kansallisgalleria.fi/:path*" },
+    { "source": "/img/nasa/:path*", "destination": "https://images-assets.nasa.gov/:path*" },
+    { "source": "/img/lacma/:path*", "destination": "https://collections-images.lacma.org/:path*" },
+    { "source": "/img/dcm/:path*", "destination": "https://resources.digicult-museen.net/:path*" },
+    { "source": "/:path*", "destination": "https://paulmartincurry.github.io/artchive/:path*" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [ { "key": "CDN-Cache-Control", "value": "max-age=300, stale-while-revalidate=600" } ] },
+    { "source": "/img/(.*)", "headers": [ { "key": "CDN-Cache-Control", "value": "max-age=2592000, stale-while-revalidate=86400" } ] },
+    { "source": "/(images|data|js)/(.*)", "headers": [ { "key": "CDN-Cache-Control", "value": "max-age=3600, stale-while-revalidate=86400" } ] }
+  ]
+}

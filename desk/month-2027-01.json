@@ -1,13 +1,185 @@
-{"month": "2027-01", "made": "2026-12-19T23:59:00Z",
+{
+ "month": "2027-01",
+ "made": "2026-12-19T23:59:00Z",
  "letters": [
-  {"date": "2026-12-29", "kind": "colour", "name": "Gold leaf", "hex": "#c9a23f", "why": "New year, icons, Klimt. Launch week."},
-  {"date": "2027-01-01", "kind": "year", "span": [1931, 1931], "why": "Public Domain Day and launch: the Class of 2027 lands this morning. If the round slips, swap to Theme: New Year."},
-  {"date": "2027-01-05", "kind": "colour", "name": "Lapis", "hex": "#26619c", "why": "Epiphany is the 6th: the Magi's blue."},
-  {"date": "2027-01-08", "kind": "theme", "subject": "Beginnings", "why": "First full week of the year."},
-  {"date": "2027-01-12", "kind": "colour", "name": "Kite red", "hex": "#c8382b", "why": "Makar Sankranti kites, 13 to 15 Jan."},
-  {"date": "2027-01-15", "kind": "nation", "subject": "India", "why": "Lohri, Makar Sankranti and Pongal fall this week."},
-  {"date": "2027-01-19", "kind": "colour", "name": "Raven", "hex": "#2c2f3a", "why": "Poe was born 19 January 1809."},
-  {"date": "2027-01-22", "kind": "theme", "subject": "Dreams", "why": "Martin Luther King Jr. Day is Monday the 18th. King's speech is in copyright: one line with its rights line at most."},
-  {"date": "2027-01-25", "kind": "nation", "subject": "Scotland", "why": "Burns Night."},
-  {"date": "2027-01-29", "kind": "colour", "name": "Ink black", "hex": "#1b1b1b", "why": "Deep winter; prints and drawings."}
- ]}
+  {
+   "date": "2026-12-29",
+   "kind": "colour",
+   "name": "Gold leaf",
+   "hex": "#c9a23f",
+   "why": "New year, icons, Klimt. Launch week.",
+   "ids": [
+    "LIT-1513",
+    "LIT-1639",
+    "VAULT-392",
+    "VAULT-185",
+    "VAULT-381",
+    "VAULT-2407",
+    "VAULT-7323",
+    "VAULT-2804",
+    "VAULT-8527",
+    "VAULT-084",
+    "VAULT-934",
+    "VAULT-872",
+    "VAULT-904",
+    "VAULT-2170"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "year",
+   "span": [
+    1931,
+    1931
+   ],
+   "why": "Public Domain Day and launch: the Class of 2027 lands this morning. If the round slips, swap to Theme: New Year."
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "colour",
+   "name": "Lapis",
+   "hex": "#26619c",
+   "why": "Epiphany is the 6th: the Magi's blue.",
+   "ids": [
+    "LIT-1111",
+    "LIT-2438",
+    "VAULT-3316",
+    "VAULT-263",
+    "VAULT-3074",
+    "VAULT-866",
+    "VAULT-6751",
+    "VAULT-2200",
+    "VAULT-3415",
+    "VAULT-3490",
+    "VAULT-1513",
+    "VAULT-3834",
+    "VAULT-928"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "theme",
+   "subject": "Beginnings",
+   "why": "First full week of the year.",
+   "ids": [
+    "LIT-139",
+    "LIT-2999",
+    "LIT-3244",
+    "VAULT-510",
+    "VAULT-509",
+    "VAULT-512",
+    "VAULT-2115",
+    "VAULT-3067",
+    "VAULT-654",
+    "VAULT-4688",
+    "VAULT-5952",
+    "VAULT-8448",
+    "VAULT-16994",
+    "VAULT-11504",
+    "VAULT-8305"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "kind": "colour",
+   "name": "Kite red",
+   "hex": "#c8382b",
+   "why": "Makar Sankranti kites, 13 to 15 Jan.",
+   "ids": [
+    "LIT-5206",
+    "LIT-4193",
+    "VAULT-9946",
+    "VAULT-1804",
+    "VAULT-526",
+    "VAULT-2266",
+    "VAULT-5854",
+    "VAULT-839",
+    "VAULT-1801",
+    "VAULT-11896",
+    "VAULT-15227",
+    "VAULT-13813",
+    "VAULT-21531",
+    "VAULT-4670"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "kind": "nation",
+   "subject": "India",
+   "why": "Lohri, Makar Sankranti and Pongal fall this week."
+  },
+  {
+   "date": "2027-01-19",
+   "kind": "colour",
+   "name": "Raven",
+   "hex": "#2c2f3a",
+   "why": "Poe was born 19 January 1809.",
+   "ids": [
+    "LIT-4802",
+    "LIT-3100",
+    "VAULT-3619",
+    "VAULT-1173",
+    "VAULT-1506",
+    "VAULT-942",
+    "VAULT-1529",
+    "VAULT-1998",
+    "VAULT-3879",
+    "VAULT-2096",
+    "VAULT-199",
+    "VAULT-3623"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "kind": "theme",
+   "subject": "Dreams",
+   "why": "Martin Luther King Jr. Day is Monday the 18th. King's speech is in copyright: one line with its rights line at most.",
+   "ids": [
+    "LIT-622",
+    "LIT-060",
+    "LIT-4851",
+    "VAULT-363",
+    "VAULT-928",
+    "VAULT-005",
+    "VAULT-184",
+    "VAULT-940",
+    "VAULT-2136",
+    "VAULT-871",
+    "VAULT-3016",
+    "VAULT-8570",
+    "VAULT-24199",
+    "VAULT-13029",
+    "VAULT-6653"
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "kind": "nation",
+   "subject": "Scotland",
+   "why": "Burns Night."
+  },
+  {
+   "date": "2027-01-29",
+   "kind": "colour",
+   "name": "Ink black",
+   "hex": "#1b1b1b",
+   "why": "Deep winter; prints and drawings.",
+   "ids": [
+    "LIT-542",
+    "VAULT-1929",
+    "VAULT-267",
+    "VAULT-2289",
+    "VAULT-211",
+    "VAULT-215",
+    "VAULT-192",
+    "VAULT-941",
+    "VAULT-2121",
+    "VAULT-204",
+    "VAULT-212",
+    "VAULT-276",
+    "VAULT-525"
+   ]
+  }
+ ],
+ "picked": "20 Dec 2026: ids are a hand-checked pool, best first; Fill it takes ten from it (no maker twice). India, Scotland and 1931 fill from the data, which matches exactly."
+}

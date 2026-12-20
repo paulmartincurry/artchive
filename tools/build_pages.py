@@ -331,6 +331,7 @@ footer a{{margin-left:10px}}
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
     DOWN_HOSTS = ('iiifod.npm.gov.tw',)
+    SELF_IMG, PAGES_IMG = 'https://openartchive.com/images/', 'https://paulmartincurry.github.io/artchive/images/'
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
             'seeText', 'seeObjs', 'colorFamilyOld', 'paletteOld', 'wikiWork', 'holderImageUrl', 'holderHighResUrl', 'holderThumbUrl'}  # seeText ships separately in data/see.json, loaded after the wall
     DETAIL = ('note', 'searchTags', 'slug', 'sourceUrl', 'dimensions', 'highResUrl', 'colourStrength', 'rights', 'photoCredit',
@@ -342,6 +343,15 @@ footer a{{margin-left:10px}}
     from shelves import shelves as design_shelves   # shelves for design work (19 Dec 2026): the Medium panel's second row
     for w in works:
         r = {k: v for k, v in w.items() if k not in DROP and k != 'designShelf'}
+        # Pictures we host ourselves (images/) are read from GitHub Pages, not through openartchive.com (20 Dec 2026,
+        # bandwidth): every byte on openartchive.com counts against the free Vercel plan, which pauses the site when it
+        # runs out. Same files, same deploy, CORS open, so the rooms can redraw them. works.js, the w/ pages, link
+        # previews and the sitemap keep the openartchive.com address.
+        for k in ('imageUrl', 'highResUrl', 'thumbUrl'):
+            if isinstance(r.get(k), str) and r[k].startswith(SELF_IMG):
+                r[k] = PAGES_IMG + r[k][len(SELF_IMG):]
+            elif isinstance(r.get(k), str) and r[k].startswith('images/'):
+                r[k] = PAGES_IMG + r[k][len('images/'):]
         ds = design_shelves(w)
         if ds: r['dshelf'] = ds
         # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if
@@ -460,6 +470,7 @@ footer a{{margin-left:10px}}
     ip = os.path.join(ROOT, 'index.html')
     ih = open(ip, encoding='utf-8').read()
     ih2 = re.sub(r'<script src="data/(?:works|site|wall)\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data/wall.js?v={ver}"></script>', ih)
+    ih2 = re.sub(r"data/wall\.js\?v=[0-9a-f]+(?=')", f'data/wall.js?v={ver}', ih2)   # the written tag (20 Dec 2026, bandwidth)
     # The tool rooms load on demand from js/*.js (window.pvLoad in pvDoors); their own stamp, so a code change there reaches returning visitors.
     import glob
     jsv = hashlib.sha1(b''.join(open(f, 'rb').read() for f in sorted(glob.glob(os.path.join(ROOT, 'js', '*.js'))))).hexdigest()[:10]
