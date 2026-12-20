@@ -3729,7 +3729,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
   </div>
 
 
-  <script src="data/wall.js?v=b933132b71"></script>
+  <script src="data/wall.js?v=6f0724f2bf"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -3822,7 +3822,27 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
         for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
         return a.slice(0, n).map(id => byId.get(id));
       };
-      const piles = { D: draw(POOL.dramatic, 16), Q: draw(POOL.quiet, 6), F: draw(POOL.famous, 5), W: draw(POOL.words, 5) };
+      // The build's picks (20 Dec 2026, Paul: we grow and trim all the time, so nothing waits on his picks): every round's best
+      // few, new rounds at twice the chance, field foh = 'pile|round|weight' (tools/wall/front.py). About a third of each pile
+      // comes from them, at most one per round, dealt hand, hand, build; the beat below is unchanged.
+      const auto = { D: [], Q: [], F: [], W: [] };
+      for (const w of SEED_WORKS) if (w.foh) { const f = String(w.foh).split('|'); if (auto[f[0]]) auto[f[0]].push([w, f[1] || '', +f[2] || 1]); }
+      const drawAuto = (list, n) => {
+        const keyed = list.map(x => [Math.pow(rnd() || 1e-9, 1 / x[2]), x]).sort((a, b) => b[0] - a[0]).map(k => k[1]);
+        const out = [], seen = new Set();
+        for (const x of keyed) { if (out.length >= n) break; if (!seen.has(x[1])) { seen.add(x[1]); out.push(x[0]); } }
+        return out;
+      };
+      const mix = (hand, au, n) => {
+        const out = [];
+        while (out.length < n && (hand.length || au.length)) {
+          const pickAuto = au.length && (!hand.length || out.length % 3 === 2);
+          out.push((pickAuto ? au : hand).shift());
+        }
+        return out;
+      };
+      const pile = (ids, p, n) => mix(draw(ids, n), drawAuto(auto[p], Math.ceil(n / 3) + 1), n);
+      const piles = { D: pile(POOL.dramatic, 'D', 16), Q: pile(POOL.quiet, 'Q', 6), F: pile(POOL.famous, 'F', 5), W: pile(POOL.words, 'W', 5) };
       const out = [];
       for (const slot of 'DDQDDWFDDQDWDFDQDDWFDQDDWFDQDWF') {
         const pile = piles[slot];
