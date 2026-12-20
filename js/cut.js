@@ -36,7 +36,8 @@
   let BOARD = 'ALL', dirty = 0, PB = {};
   try { PB = JSON.parse(localStorage.getItem('pvCanvas') || '{}') || {}; } catch (e) { PB = {}; }
   const packP = (p) => ({ id: p.id, x: +(+p.x).toFixed(4), y: +(+p.y).toFixed(4), s: +(+p.s).toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, lock: p.lock ? 1 : 0, whole: p.whole ? 1 : 0, dealt: p.dealt ? 1 : 0 });
-  const save = () => { try {
+  let LINK = false;   // a collage opened from a Studio link is not saved over the visitor's own
+  const save = () => { if (LINK) return; try {
     PB[BOARD] = K.pieces.map(packP); localStorage.setItem('pvCanvas', JSON.stringify(PB)); localStorage.setItem('pvCanvasLast', BOARD);
     const o = Object.assign({}, K); delete o.pieces; delete o.saved; localStorage.setItem('pvCut', JSON.stringify(o)); } catch (e) {} };
 
@@ -405,11 +406,16 @@
     save(); draw(); side();
   }
 
-  async function open(name) {
+  // opt (20 Dec 2026, the Studio room): a collage from a Studio link, { k: its settings, pieces: [{ id, x, y, s, r, f, w }] }.
+  // It opens on All saved and is not kept over the visitor's own layout (LINK) unless they open a board of their own again.
+  async function open(name, opt) {
     if (!root) build();
     let b = name || (typeof state !== 'undefined' && state.activeStack) || localStorage.getItem('pvCanvasLast') || 'ALL';
     try { if (b !== 'ALL' && !(state.stacks && state.stacks[b])) b = 'ALL'; } catch (e) { b = 'ALL'; }
-    BOARD = b; K.pieces = (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; dirty = 0;
+    LINK = !!(opt && Array.isArray(opt.pieces));
+    if (LINK) { b = 'ALL'; if (opt.k && typeof opt.k === 'object') Object.keys(opt.k).forEach(n => { if (n in K && !['pieces', 'themes', 'saved'].includes(n)) K[n] = opt.k[n]; });
+      if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero'; }
+    BOARD = b; K.pieces = LINK ? opt.pieces.filter(p => p && typeof p.id === 'string').slice(0, 40).map(p => ({ id: p.id, x: +p.x || .5, y: +p.y || .5, s: +p.s || .4, r: +p.r || 0, f: p.f ? 1 : 0, whole: p.w ? 1 : 0 })) : (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; dirty = 0;
     root.hidden = false; document.documentElement.style.overflow = 'hidden';
     try { if (location.hash !== '#cut') history.replaceState(history.state, '', location.pathname + location.search + '#cut'); } catch (e) {}
     root.querySelector('.pv-cut-board').textContent = boardName();
@@ -431,7 +437,6 @@
     try { if (location.hash === '#cut') history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
     if (dirty) { dirty = 0; try { if (state.onlySaved) filterWorks(true); } catch (e) {} }
   }
-  window.pvCut = { open, close, deal, state: () => K, board: () => BOARD, sprite };
-  if (location.hash === '#cut') { const go = () => setTimeout(open, 200); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); }
-  window.addEventListener('hashchange', () => { if (location.hash === '#cut') open(); });
+  window.pvCut = { open, close, deal, add, state: () => K, board: () => BOARD, sprite };
+  // #cut arrivals open the Studio room on Collage (20 Dec 2026): pvDoors routes them to js/room.js
 })();

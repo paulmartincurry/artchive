@@ -88,7 +88,7 @@
     const lit = isLit(w); M = lit ? 'poster' : (mode === 'studio' ? 'studio' : mode === 'print' ? 'print' : 'colours');
     A = Object.assign({}, A0); FR = Object.assign({}, FR0); gCache = null; lastOut = null; pick = ''; cmp = false;
     el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
-    const name = { colours: 'Colors', studio: 'Studio', poster: 'Print', print: 'Print' }[M];
+    const name = { colours: 'Colors', studio: 'Looks', poster: 'Print', print: 'Print' }[M];   // the room is the Studio now; its effects are Looks (20 Dec 2026)
     tabs.innerHTML = `<span class="pv-st-mode">${name}</span>`; el.setAttribute('aria-label', name);
     el.classList.toggle('pv-st-isstudio', M === 'studio');
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
@@ -812,5 +812,7 @@
   }, true);
 
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  window.pvStudio = { open, close, state: S, renderCard, render, posterCanvas, printCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
+  // the Studio room's "Put on the table": the look as it stands, about 1,400 px on its long side (20 Dec 2026)
+  function result() { if (M !== 'studio' || !W || !pic || picErr) return null; try { const o = render(1400); return o && o.cv ? { cv: o.cv, tag: o.fx.n } : null; } catch (e) { return null; } }
+  window.pvStudio = { open, close, result, state: S, renderCard, render, posterCanvas, printCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
 })();
