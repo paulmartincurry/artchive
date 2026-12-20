@@ -55,8 +55,19 @@
     const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng',
       'images-assets.nasa.gov': 'nasa', 'collections-images.lacma.org': 'lacma', 'resources.digicult-museen.net': 'dcm' };   // added 19 Dec 2026
     const base = () => window.__pvImgProxy || (location.hostname === 'openartchive.com' ? '/img/' : location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
+    /* Our own copies (20 Dec 2026): every artwork has a screen-size copy (long side at most 1,600 px) in the R2 bucket,
+       made by tools/r2/mirror.py. Holders whose files can't be redrawn at all (no CORS header and no pass-through)
+       are read from that copy: the build marks those works cp. One line to change when the bucket gets its own address. */
+    window.pvFiles = 'https://pub-ecd3ddd4547349ea9d59c8a3195c5701.r2.dev/';
+    const OURS = /^https:\/\/(art\.thewalters\.org|img\.webumenia\.sk|iip\.smk\.dk|api\.smk\.dk|iiifod\.npm\.gov\.tw|images\.nypl\.org|archive\.org)\//;
+    const copyOf = function (u) {
+      const L = window.SEED_WORKS || [];
+      for (let i = 0; i < L.length; i++) { const w = L[i]; if (w.cp && (w.imageUrl === u || w.highResUrl === u || w.thumbUrl === u)) return window.pvFiles + 'screen/' + w.id + '.webp'; }
+      return null;
+    };
     window.pvCors = function (u) {
       if (!u || typeof u !== 'string') return u;
+      if (OURS.test(u)) { const c = copyOf(u); if (c) return c; }
       if (u.startsWith('https://cdn.loc.gov/service/')) return 'https://tile.loc.gov/storage-services/' + u.slice(20);
       /* Minneapolis's 4.api shard (CloudFront, no Vary: Origin) has cached most of our files without their CORS header;
          every shard serves the same files, and 1.api sends the header (19 Dec 2026). */
@@ -3733,7 +3744,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
   </div>
 
 
-  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=2f39be9c36') + '"><\/script>');</script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=83e2c7cac8') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).

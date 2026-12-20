@@ -133,6 +133,16 @@
    "note": "First 10 GB free, then $0.0185 per GB-month; no hard cap, it just bills. 45 GB is the budget Paul OK'd for the vault (about 38 GB, roughly $6 a year). Operations (1M writes, 10M reads free a month) are not measured: the R2 key can't read Cloudflare's analytics."
   },
   {
+   "id": "cf_dns",
+   "name": "Cloudflare: DNS for openartchive.com",
+   "how": "weekly",
+   "state": true,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://developers.cloudflare.com/dns/zone-setups/full-setup/",
+   "note": "Free plan zone in Paul's Cloudflare account since 20 Dec 2026 (nameservers becky and ian.ns.cloudflare.com, set at Vercel, the registrar; Vercel's Nameservers tab has Restore Original). Holds the apex and www records for Vercel (DNS only, not proxied), the Zoho MX, SPF, DKIM and DMARC records and the Search Console TXT. Free plan: 200 records. Check that dns.google still answers NS at cloudflare.com."
+  },
+  {
    "id": "buttondown",
    "name": "Buttondown: subscribers",
    "how": "weekly",
