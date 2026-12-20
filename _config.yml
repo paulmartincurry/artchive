@@ -8,3 +8,4 @@ exclude:
   - tools
   - docs
   - data/works
+  - data/copies.json

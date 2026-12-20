@@ -331,6 +331,10 @@ footer a{{margin-left:10px}}
     # The site loads a slim copy of the library (data/site.js); data/works.js stays the full master record
     # with provenance fields the app never reads (auditNote unless it is shown, noteSource, craftSpec, etc.).
     DOWN_HOSTS = ('iiifod.npm.gov.tw',)
+    NOCORS_HOSTS = ('//art.thewalters.org/', '//img.webumenia.sk/', '//iip.smk.dk/', '//api.smk.dk/', '//iiifod.npm.gov.tw/',
+                    '//images.nypl.org/', '//archive.org/')   # the same list as OURS in index.html's pvCors
+    try: COPIES = json.load(open(os.path.join(ROOT, 'data', 'copies.json')))
+    except FileNotFoundError: COPIES = {}
     SELF_IMG, PAGES_IMG = 'https://openartchive.com/images/', 'https://paulmartincurry.github.io/artchive/images/'
     DROP = {'noteSource', 'rawImageUrl', 'rawHighResUrl', 'crop', 'isSeed', 'noteRev', 'olderAuditNote', 'mediumUnchecked', 'license', 'craftSpec', 'grow',
             'seeText', 'seeObjs', 'colorFamilyOld', 'paletteOld', 'wikiWork', 'holderImageUrl', 'holderHighResUrl', 'holderThumbUrl'}  # seeText ships separately in data/see.json, loaded after the wall
@@ -360,6 +364,10 @@ footer a{{margin-left:10px}}
                 r[k] = PAGES_IMG + r[k][len('images/'):]
         ds = design_shelves(w)
         if ds: r['dshelf'] = ds
+        # Our own copy (20 Dec 2026): works on holders the rooms can't redraw are read from the R2 screen copy
+        # (pvCors in index.html). data/copies.json is written by tools/r2/mirror.py manifest.
+        if w['id'] in COPIES and any(h in (r.get('imageUrl') or '') for h in NOCORS_HOSTS):
+            r['cp'] = 1
         if w['id'] in FOH: r['foh'] = FOH[w['id']]
         # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if
         # the picture had failed, so the wall does not wait on them. Take a host off the list when it answers.
