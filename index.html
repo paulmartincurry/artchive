@@ -9602,7 +9602,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   function loadSee() {
     return window.__pvRestP.then(() => fetch(BASE + 'data/see.json?' + ver)).then(r => r.json()).then(j => {
       const by = new Map(WORKS.map(w => [w.id, w]));
-      for (const id in j) { const w = by.get(id); if (w) { w.searchTags = ((w.searchTags || '') + ' ' + j[id]).trim(); w._searchIdx = null; } }
+      for (const id in j) {
+        const w = by.get(id); if (!w) continue;
+        w.searchTags = ((w.searchTags || '') + ' ' + j[id]).trim(); w._searchIdx = null;
+        // the things listed in the work (picture or text) as a set, so a search for one of them counts as found (20 Dec 2026)
+        const m = /Things: ([^.]*)\./.exec(j[id]); if (m) w._things = new Set(m[1].split(', ').map(x => normalizeSearchStr(x)));
+      }
       if ((state.query || '').trim()) window.pvRerunSearch(true);
     }).catch(() => {});
   }
@@ -10115,6 +10120,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           // a line someone half remembers, word for word, in the quote or the text
           if (rawLong && (' ' + idx.low + ' ').includes(' ' + rawN + ' ')) return 0.25;
           if (toks.every(t => has(idx._hi, t))) return 0.2;
+          // a thing named in the work's hidden list (a raven in the poem, an umbrella in the crowd): found, ranked by meaning (20 Dec 2026)
+          if (w._things && (w._things.has(phrase) || w._things.has(rawN) || (toks.length === 1 && has(w._things, toks[0])))) return 0.2;
           // partly in the title or maker ("hokusai red mountain"): graded by how many words land there
           const inHi = toks.filter(t => has(idx._hi, t)).length;
           if (toks.length > 1 && inHi / toks.length >= 0.5) return 0.08 + 0.1 * inHi / toks.length;
