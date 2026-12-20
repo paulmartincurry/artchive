@@ -1,0 +1,169 @@
+{
+ "at": "2026-12-20T21:28:12Z",
+ "rows": [
+  {
+   "id": "pages_size",
+   "used": 1139,
+   "state": "over",
+   "note": ""
+  },
+  {
+   "id": "pages_deploy",
+   "used": null,
+   "state": "ok",
+   "note": "built 2026-12-20"
+  },
+  {
+   "id": "repo_size",
+   "used": 1554,
+   "state": "ok",
+   "note": ""
+  },
+  {
+   "id": "big_file",
+   "used": 20.7,
+   "state": "ok",
+   "note": "data/detail.json"
+  },
+  {
+   "id": "repo_public",
+   "used": null,
+   "state": "ok",
+   "note": "public"
+  },
+  {
+   "id": "idle_days",
+   "used": 0,
+   "state": "ok",
+   "note": "last change on main 20 Dec 2026"
+  },
+  {
+   "id": "workflows",
+   "used": null,
+   "state": "ok",
+   "note": "Guard, Nightly host check all green"
+  },
+  {
+   "id": "claude_md",
+   "used": 98924,
+   "state": "over",
+   "note": ""
+  },
+  {
+   "id": "claude_md_paths",
+   "used": 1,
+   "state": "warn",
+   "note": "tools/grow_kit.py"
+  },
+  {
+   "id": "site_up",
+   "used": null,
+   "state": "ok",
+   "note": ""
+  },
+  {
+   "id": "tls",
+   "used": 89,
+   "state": "ok",
+   "note": "expires 20 Mar 2027"
+  },
+  {
+   "id": "mail_dns",
+   "used": null,
+   "state": "ok",
+   "note": ""
+  },
+  {
+   "id": "dom_openartchive.com",
+   "used": 364,
+   "state": "ok",
+   "note": "renews by 19 Dec 2027"
+  },
+  {
+   "id": "dom_theopenartchive.com",
+   "used": 364,
+   "state": "ok",
+   "note": "renews by 19 Dec 2027"
+  },
+  {
+   "id": "dom_paulmartincurry.com",
+   "used": 117,
+   "state": "ok",
+   "note": "renews by 17 Apr 2027"
+  },
+  {
+   "id": "zoho",
+   "used": 362,
+   "state": "ok",
+   "note": "due 18 Dec 2027"
+  }
+ ],
+ "history": {
+  "pages_size": [
+   [
+    "2026-12-20",
+    1139
+   ]
+  ],
+  "repo_size": [
+   [
+    "2026-12-20",
+    1554
+   ]
+  ],
+  "big_file": [
+   [
+    "2026-12-20",
+    20.7
+   ]
+  ],
+  "idle_days": [
+   [
+    "2026-12-20",
+    0
+   ]
+  ],
+  "claude_md": [
+   [
+    "2026-12-20",
+    98924
+   ]
+  ],
+  "claude_md_paths": [
+   [
+    "2026-12-20",
+    1
+   ]
+  ],
+  "tls": [
+   [
+    "2026-12-20",
+    89
+   ]
+  ],
+  "dom_openartchive.com": [
+   [
+    "2026-12-20",
+    364
+   ]
+  ],
+  "dom_theopenartchive.com": [
+   [
+    "2026-12-20",
+    364
+   ]
+  ],
+  "dom_paulmartincurry.com": [
+   [
+    "2026-12-20",
+    117
+   ]
+  ],
+  "zoho": [
+   [
+    "2026-12-20",
+    362
+   ]
+  ]
+ }
+}
