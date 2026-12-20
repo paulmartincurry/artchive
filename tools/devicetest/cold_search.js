@@ -8,7 +8,7 @@ const P={fast4g:{d:9e6/8,u:1.5e6/8,l:60},slow4g:{d:1.6e6/8,u:750e3/8,l:150},'3g'
   const cdp=await ctx.newCDPSession(p); await cdp.send('Network.enable'); await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:P.l,downloadThroughput:P.d,uploadThroughput:P.u});
   let bytes=0; p.on('response',async r=>{try{const h=await r.headerValue('content-length'); bytes+= +h||0}catch(e){}});
   const t0=Date.now();
-  await p.goto(process.env.BASE||'https://www.paulmartincurry.com/artchive/',{waitUntil:'domcontentloaded',timeout:120000});
+  await p.goto(process.env.BASE||'https://openartchive.com/',{waitUntil:'domcontentloaded',timeout:120000});
   await p.waitForFunction(()=>document.querySelectorAll('#galleryGrid img').length>3,null,{timeout:120000});
   const tTiles=Date.now()-t0;
   await p.waitForFunction(()=>[...document.querySelectorAll('#galleryGrid img')].slice(0,2).every(i=>i.complete&&i.naturalWidth),null,{timeout:120000}).catch(()=>{});

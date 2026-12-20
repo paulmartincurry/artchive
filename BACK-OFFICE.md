@@ -8,7 +8,7 @@ A hidden page for running the Artchive. Five sections across the top, with the t
 - **Health:** one button that checks every image host the site uses, the pages and the services, and says what is down.
 - **Settings:** your keys (kept only in this browser) and Count my visits.
 
-**How to open it:** on the site, click **THE ARTCHIVE** (the name at top left) five times quickly. Or go straight to `paulmartincurry.com/artchive/office.html`.
+**How to open it:** on the site, click **THE OPEN ARTCHIVE** (the name at top left) five times quickly. Or go straight to `openartchive.com/office.html`.
 
 **What "secret" means here.** The door is hidden and the page asks for a password (your own; only a scrambled check of it is in the code, never the password). Once it opens in a browser it stays open there. The site's files are public on GitHub, so treat the password as a curtain, not a vault: the page still holds nothing private, no keys and no subscriber list. The real locks are the logins on each service below. Your Buttondown key is kept only in your own browser, never on the site.
 
@@ -20,7 +20,7 @@ Counts visits and which works people open. No cookies, no banner needed.
 
 1. Go to **goatcounter.com** and click **Sign up**.
 2. For "Code", pick a short name, for example `artchive`. Your dashboard will live at `artchive.goatcounter.com`.
-3. Enter your email and a password. Skip "Site domain" or put `www.paulmartincurry.com`.
+3. Enter your email and a password. Skip "Site domain" or put `openartchive.com`.
 4. Confirm the email they send you.
 5. **Send Claude the code you picked** (just the word, like `artchive`). That's all it needs; it switches the counting on.
 
@@ -39,7 +39,7 @@ Holds the list, takes signups from the site, and sends the emails. It handles th
 
 1. Go to **buttondown.com** and click **Sign up**.
 2. Pick a username, for example `artchive`. Your public page will be `buttondown.com/artchive`.
-3. Name the newsletter (The Artchive) and confirm your email.
+3. Name the newsletter (The Open Letter) and confirm your email.
 4. **Send Claude the username.** That switches on the signup line in the site's welcome card.
 
 Then, so drafts can go straight from the builder to Buttondown:
@@ -53,7 +53,7 @@ Buttondown's free plan has a cap on subscribers (about 100 when this was written
 
 **Dry run, 17 Dec 2026.** Both kinds of letter went to the real account as drafts, with test copies to Paul's inbox. What it showed: Buttondown's default template wraps the letter in its own heading (the subject and the newsletter's name), a white card and its own blue on every link, so drafts now go up with the **classic** template (the letter, then a short unsubscribe footer); the **naked** template, which drops even that, is a paid plan. Link colours are carried in spans, since Buttondown's blue is forced. Uploading the creation works, and signups from the welcome card arrive unconfirmed with the `artchive-site` tag until the person clicks the confirmation email. The newsletter's name shows in the footer of every letter, the confirmation email and the subscribe page.
 
-**Branding, 18 Dec 2026 (Paul's pick).** The newsletter is **Notes from The Artchive**: the arch as its icon, the welcome line as its description, oxblood (#8c2419) for links in the letter's footer, and replies go to curator.theartchive@gmail.com. Since 19 Dec 2026 (brand book, Paul's pick) it is sent as **The Artchive** ("we"), and its description is the brand line: Iconic art and short, powerful writing for creative people. The Subscribe buttons on Buttondown's own page stay blue: their colour and any custom CSS need a paid plan.
+**Branding, 18 Dec 2026 (Paul's pick).** The newsletter is **The Open Letter** (Paul, 19 Dec 2026; it was Notes from The Artchive): the subject of a Theme, Nation or Year letter reads "The Open Letter: Cats", Color of the Week keeps its own name, the issue line names the letter, and the close signs off "The Artchivist" in small italics. Before that,: the arch as its icon, the welcome line as its description, oxblood (#8c2419) for links in the letter's footer, and replies go to curator@openartchive.com. Since 19 Dec 2026 (brand book, Paul's pick) it was sent as **The Open Artchive**; now as **The Open Letter** ("we"), and its description is the brand line: Iconic art and short, powerful writing for creative people. The Subscribe buttons on Buttondown's own page stay blue: their colour and any custom CSS need a paid plan.
 
 ## Making a newsletter
 

@@ -328,7 +328,7 @@
       <div class="pv-st-lab">Detail</div><div class="pv-st-seg"><button type="button" data-fine="0" class="${S.fine ? '' : 'on'}">Standard</button><button type="button" data-fine="1" class="${S.fine ? 'on' : ''}">Fine</button></div>
       <div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="copy"${dis}>Copy SVG</button><button type="button" class="pv-dx-quiet" data-a="reset" data-tip="Back to the settings fitted to this picture">Auto</button></div></details>
       <div class="pv-dx-note pv-vec-note">${noteText()}</div>`; }
-  function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Artchive.'].filter(Boolean).join(' '); }
+  function credit() { const w = W; if (!w) return ''; return [[w.title, w.artist, yearOf(w)].filter(Boolean).join(', ') + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', 'Traced in The Open Artchive.'].filter(Boolean).join(' '); }
   function noteText() { const s = G ? esc(G.count.toLocaleString() + ' shapes · about ' + Math.max(1, Math.round(svgOf().length / 1024)).toLocaleString() + ' KB') + '<br>' : '';
     return s + (G && G.look === 'drawn' ? 'Lines drawn ahead of time by a trained line-drawing model (Chan, Durand and Isola, 2022), then traced here.<br>' : 'A look you pick, not a copy of the picture. Prints and engravings trace closest.<br>') + esc(credit()); }
   function schedule(ms) { clearTimeout(timer); dx.classList.add('pv-busy'); timer = setTimeout(run, ms == null ? 180 : ms); }

@@ -1,10 +1,10 @@
-# The Artchive brand book
+# The Open Artchive brand book
 
-The source for how The Artchive looks, sounds and travels. First written 9 Dec 2026 from what the site already used; rewritten 19 Dec 2026 after Paul's two rounds of picks (the brand book click-through and the design explore). Everything marked **Decided** is Paul's call and is live. A new icon, colour, button kind or export goes in this file.
+The source for how The Open Artchive looks, sounds and travels. First written 9 Dec 2026 from what the site already used; rewritten 19 Dec 2026 after Paul's two rounds of picks (the brand book click-through and the design explore). Everything marked **Decided** is Paul's call and is live. A new icon, colour, button kind or export goes in this file.
 
 ## 1. What it is
 
-**The Artchive** is iconic art and short, powerful writing for creative people. It is free, and every picture is free to use, client work included.
+**The Open Artchive** is iconic art and short, powerful writing for creative people. It is free, and every picture is free to use, client work included.
 
 - **The one line** (bios, press, link previews): "Iconic art and short, powerful writing for creative people."
 - **North star:** art belongs to the people. Take it and go make something.
@@ -15,13 +15,14 @@ The source for how The Artchive looks, sounds and travels. First written 9 Dec 2
 
 ## 2. The name
 
-- Written **The Artchive**, capital T, always, mid-sentence too ("Welcome to The Artchive", "Not in The Artchive"). **Decided.**
-- Never "the Artchive", "Artchive" alone in a sentence, or "ARTCHIVE" outside the wordmark.
-- The newsletter is **Notes from The Artchive**.
+- **Renamed 19 Dec 2026 (Paul's pick), from The Artchive.** artchive.com (Mark Harden's art site, 1998) and its Wikipedia page, titled "The Artchive", own the old name in search and in what AI assistants know. The name reads as "The Open Art Archive" folded together; animation may show that long form pushing into the name, and nowhere else uses it. The arch favicon stays (the A of Artchive). Code names keep `artchive` (ids, storage keys, events, file names, the repo, GoatCounter and Buttondown usernames, the curator inbox address). **Decided.**
+- Written **The Open Artchive**, capital T, always, mid-sentence too ("Welcome to The Open Artchive", "Not in The Open Artchive"). **Decided.**
+- Never "the Open Artchive", "Open Artchive" or "Artchive" alone in a sentence, "Artchives", or the name in capitals outside the wordmark.
+- The newsletter's issues are **Open Letters** (Paul, 19 Dec 2026, evening; it was "The Open Letter" that afternoon): Open Letter 1, Open Letter 2, one numbered run for every letter, Color of the Week included. The list itself is named The Open Artchive and is sent from The Open Artchive. Subject: "Open Letter 12: Cats" (pending Paul's pick of the exact form). "The Artchivist" appears only as a small italic sign-off under the arch, never as a persona or an "I".
 
 ## 3. The marks
 
-- **Wordmark:** THE ARTCHIVE, Cormorant Garamond 500, capitals, tracked wide at `0.3em`, everywhere, in plain text colour. **Decided.** No lockup, no tagline beside it. On a canvas it is always Cormorant, never Inter (fixed on the collage, poster and swatch card, 19 Dec 2026).
+- **Wordmark:** THE OPEN ARTCHIVE, Cormorant Garamond 500, capitals, tracked wide at `0.3em`, everywhere, in plain text colour. **Decided.** No lockup, no tagline beside it. On a canvas it is always Cormorant, never Inter (fixed on the collage, poster and swatch card, 19 Dec 2026).
 - **The arch:** an arch that is also an A, cream `#f1ece3` on oxblood `#7a2420`, stroke 5 on a 64 grid. Files: `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`.
 - **Where the arch works:** the browser tab, the profile picture, and as an **end mark**: the close of every letter and the last frame of every reel or slide set. **Decided.** It never sits in the site header beside the wordmark.
 - **Profile picture:** cream arch on oxblood, `images/social/avatar-1024.png` (the arch is drawn smaller there so a circle crop never touches it). **Decided.**
@@ -60,7 +61,7 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## 6. Words
 
-- **Who speaks:** "we", The Artchive. **Decided.** The newsletter is sent as The Artchive. The site itself has no voice beyond the notes; Paul's taste shows in the curation.
+- **Who speaks:** "we", The Open Artchive. **Decided.** The newsletter is sent from The Open Artchive as Open Letters, and speaks as "we". The site itself has no voice beyond the notes; Paul's taste shows in the curation.
 - **Spelling:** American, in every word a visitor reads: Color, gray, centered. **Decided.**
 - **Circa** is "ca." (ca. 1818). **Decided.** `tools/design/holders.py` `circa()`.
 - **Holders by short name:** The Met, The Getty, MoMA, Rijksmuseum, Louvre. **Decided.** `data/works.js` keeps the full name; `tools/design/holders.py` holds the list and `build_pages.py` applies it. The city stays where the name alone is ambiguous (National Gallery, London).
@@ -80,6 +81,8 @@ The label is the brand's most repeated sentence. One order, everywhere: **Title.
 ## 8. Lines, shapes and buttons
 
 Square corners everywhere. Hairline borders, never shadows for structure. Panels ease in; the wall dips and fades rather than flashing.
+
+**Motion (19 Dec 2026, Paul's picks).** Things travel from where they were: the tapped tile grows into the open work and returns to its place, a swipe carries the picture under the finger, and a pressed tile sinks to 97%. Nothing waits on an empty frame: the wall's copy of a picture stands in until the big file lands. Moves are 150 to 320 ms on `cubic-bezier(.22,1,.36,1)`, never bouncy, and off under reduced motion. One haptic only: an 8 ms tick on Save, Android only. The long name, THE OPEN ART ARCHIVE, appears once, folding into the wordmark on a first visit's loading screen.
 
 **One button family, four kinds. Decided.**
 
@@ -124,7 +127,7 @@ Adding one: draw it on the same grid and stroke, give it a label and a tip, and 
 The work isn't ours and what people make is theirs, so our name is a signature, never a stamp.
 
 - **Prints carry nothing of ours. Decided.** The caption is the work's own label.
-- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
+- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Open Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
 - **No accent colour on exports.** Looks are Dark (the site's black), Paper (`#f1ece3` with `#161514`) and, for Pair, Full bleed and Line only.
 - **Pair card:** picture, line in Cormorant italic, writer in tracked caps, one hairline, credits small, wordmark right. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
 - **Swatch card:** five colours as tall bands with hex and nearest pigment, the work's title in Cormorant, its label small.
@@ -133,9 +136,16 @@ The work isn't ours and what people make is theirs, so our name is a signature, 
 
 ## 11. The newsletter
 
-Notes from The Artchive, twice a week, sent as The Artchive from Buttondown (`classic` template). One template for every letter; built in the back office.
+Open Letters, twice a week, sent from The Open Artchive through Buttondown (`classic` template). One numbered run; one template for every letter; built in the back office. Picks of 19 Dec 2026 (Paul):
 
-- **Masthead: journal. Decided.** Wordmark left, issue number right ("No. 12", no date), one hairline under.
+- **Size:** about 8 to 12 works, more or fewer as the subject asks. **A note under every work.**
+- **Writing:** every Theme, Nation and Year letter has at least one line. A color letter takes a line only when it names that color or a close one (`tools/desk/colour_words.json`).
+- **Opening:** short, drafted by the Saturday desk from the works, edited by Paul.
+- **The invitation** to send what you made goes out only beside a creation.
+- **Signup line:** "Sign up for Open Letters and get inspiration in your inbox twice a week. Carefully chosen works curated by color, theme, or region." with a Past letters link to Buttondown's archive.
+- **Welcome email:** wanted (a short welcome and the latest letter), but Buttondown's free plan doesn't allow a custom one.
+
+- **Masthead: journal. Decided.** Wordmark left, "Open Letter 12" right (no date), one hairline under.
 - **Layout: plate. Decided.** One lead picture full width with its label, the rest in pairs, lines of writing full width.
 - **A Color of the Week letter** opens with a band of the colour under the masthead, then its name in Cormorant and its hex. **Decided.**
 - **The close: Decided.** The invitation to send what you made, then the arch as an end mark, then three links: The wall · Questions · Unsubscribe.
@@ -169,7 +179,7 @@ Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Insta
 
 Closed on 19 Dec 2026, for the record:
 
-- **The board's reference sheet** (Saved, Tear sheet, Reference; wrongly called the flash sheet here before). Each label is the number, the title in ink over up to two lines, then maker and date, quieter; no dashes, nothing clipped unless a title runs past two lines. The foot is a hairline, the board's name and count on the left, the wordmark in Cormorant at 0.3em on the right, behind the same "Show 'The Artchive'" switch. The cut sheet's wordmark is Cormorant too.
+- **The board's reference sheet** (Saved, Tear sheet, Reference; wrongly called the flash sheet here before). Each label is the number, the title in ink over up to two lines, then maker and date, quieter; no dashes, nothing clipped unless a title runs past two lines. The foot is a hairline, the board's name and count on the left, the wordmark in Cormorant at 0.3em on the right, behind the same "Show 'The Open Artchive'" switch. The cut sheet's wordmark is Cormorant too.
 - **Light mode.** The choice is remembered (`localStorage pvLight`) and the opening screen follows it. On paper a card is held by a hairline and a faint shadow, never a dark one; the mood wash on writing cards is halved; Share's outline and Studio's divider use the border variables (they were white lines on paper); on a phone, Back to wall sits on a paper chip.
 - **The open work on tall screens.** The tool row follows the folds, 30px under them, instead of sitting at the foot of an empty panel (desktop widths only).
 

@@ -6,8 +6,8 @@ the works' own records: the years are the middle 80% of its dated works, the col
 pictures' measured palettes. No written description: nothing here is authored, so nothing can be a wrong fact.
 
 build_pages calls pick() before it writes the work pages (a work's movement line runs the wall search) and write()
-after. data/movements.json carries the facts for the in-app header on a movement search; llms.txt lists each
-movement with its wall search.
+after. data/movements.json carries the facts for the in-app header on a movement search; tools/search/llms.py lists each
+movement with its wall search in llms.txt.
 
 There are no movement pages. They were landing pages for search, then crawler-only pages with a script redirect,
 then plain redirects, and on 19 Dec 2026 Paul had them deleted before launch (quality over quantity; pages that show
@@ -91,22 +91,12 @@ def span(i):
 
 
 def write(info, root, site, move, thumb, esc):
-    """Writes llms.txt and data/movements.json. There are no movement pages: the m/ pages and movements.html were
+    """Writes data/movements.json. There are no movement pages: the m/ pages and movements.html were
     deleted on 19 Dec 2026 (Paul: before launch, no old links to keep). Movements live in search on the wall."""
     from urllib.parse import quote
     urls = []
 
-    # llms.txt (19 Dec 2026, Paul: be smart for AI search too): what the site is and where its pages are, facts only
-    llms = ('# The Artchive\n\n> An archive of public domain art, works, and words, actively sourced from international museums and institutions.\n\n'
-            f'- Search: {site}?q=<words> opens the collection with that search.\n'
-            f'- Every work has its own page (title, maker, date, medium, holder, and for most a note written from a cited source): {site}w/<name>.html, all listed in {site}sitemap.xml\n'
-            f'- What you may do with the pictures and the words: {site}rights.html\n\n'
-            '## Movements and styles\n\nEach opens the collection searched for that movement.\n\n' +
-            ''.join(f'- [{i["show"]}]({site}?q={quote(i["name"])}): {span(i) + ", " if span(i) else ""}{i["n"]:,} works\n'
-                    for i in sorted(info.values(), key=lambda i: i['show'].lower())))
-    p = os.path.join(root, 'llms.txt')
-    if not os.path.exists(p) or open(p, encoding='utf-8').read() != llms:
-        open(p, 'w', encoding='utf-8').write(llms)
+    # llms.txt is written by tools/search/llms.py (19 Dec 2026), which lists these movements too
 
     # the in-app header reads the same facts (index.html, movement header)
     mj = json.dumps({i['name']: [i['slug'], i['show'], i['y0'], i['y1'], i['n'], i['makers'], i['pal']] for i in info.values()},

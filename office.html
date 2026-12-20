@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head>
+<script>if(location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Back office · The Artchive</title>
+<title>Back office · The Open Artchive</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -55,6 +56,12 @@ h2 { font-family:var(--serif); font-weight:400; font-size:1.6rem; margin:80px 0 
 #vSpark svg { display:block; width:100%; height:38px; margin:0 0 10px; }
 .tops { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:96px; font-size:.86rem; color:var(--text-muted); } .tops:empty { display:none; }
 @media (max-width:640px) { .tops { grid-template-columns:1fr; } }
+.desk { margin-top:72px; border-top:1px solid var(--border-rule); padding-top:18px; }
+.desk h3 { font-family:var(--serif); font-weight:400; font-size:1.5rem; margin:14px 0 4px; }
+.desk .dk { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:28px; margin-top:18px; }
+.desk .dk > div { min-width:0; } .desk p { margin:0 0 6px; font-size:.84rem; line-height:1.55; color:var(--text-muted); }
+.desk ul { margin:8px 0 0; padding:0; list-style:none; font-size:.84rem; color:var(--text-muted); } .desk li { padding:5px 0; border-top:1px solid var(--border); }
+.desk button { margin-top:10px; }
 .tops ol { margin:16px 0 0; padding:0; list-style:none; counter-reset:t; }
 .tops li { counter-increment:t; display:flex; gap:14px; align-items:baseline; padding:10px 0; border-top:1px solid var(--border); line-height:1.4; }
 .tops li:before { content:counter(t); font-family:var(--serif); color:var(--text-faint); width:1em; }
@@ -82,6 +89,29 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .row.bar { justify-content:space-between; margin:0 0 14px; }
 .row.send { margin-top:34px; gap:6px; } .row.send .primary { margin-right:8px; }
 [hidden] { display:none !important; }
+/* Calendar (19 Dec 2026) */
+#cal h3 { font-family:var(--serif); font-weight:400; font-size:1.6rem; margin:0 10px; min-width:9.5em; text-align:center; }
+#cal .ch { margin-bottom:26px; } #cal .ch .msg a { color:var(--text); text-underline-offset:3px; }
+.cgw { overflow-x:auto; } .cg { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)) 84px; min-width:760px; }
+.chd { padding:0 8px 10px; }
+.cd { min-height:112px; padding:9px 8px 12px; border-top:1px solid var(--border); display:flex; flex-direction:column; gap:4px; cursor:pointer; outline:none; min-width:0; }
+.cd:hover, .cd:focus-visible { background:rgba(127,127,127,.06); } .cd.sel { box-shadow:inset 0 1px 0 var(--accent); background:rgba(127,127,127,.06); }
+.cd b { font-family:var(--serif); font-weight:400; font-size:1.15rem; line-height:1; margin-bottom:3px; font-variant-numeric:lining-nums; }
+.cd.now b { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:5px; }
+.cd.out b, .cd.out .sp, .cd.past .sp { opacity:.45; }
+.cd i { font-style:normal; font-size:.7rem; line-height:1.3; padding:3px 6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.cd i.ok { background:var(--text); color:var(--bg); } .cd i.ok.sent { background:none; color:var(--text-muted); box-shadow:inset 2px 0 0 var(--text-muted); }
+.cd i.todo { border:1px dashed var(--border-active, var(--text-muted)); color:var(--text); } .cd i.nt { color:var(--text-muted); font-style:italic; padding-left:0; }
+.cd .sp { font-size:.66rem; line-height:1.3; color:var(--text-faint); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.cd .sp.c-holiday, .cd .sp.c-pd { color:var(--text-muted); }
+.cw { border-top:1px solid var(--border); padding:10px 0 0 12px; display:flex; flex-direction:column; align-items:flex-start; gap:6px; font-size:.7rem; color:var(--text-muted); font-variant-numeric:tabular-nums; }
+.cw span.full { color:var(--text); } .cw.past { opacity:.45; } .cw button { padding:4px 0; } .cw button.on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
+#calDay { margin-top:56px; max-width:760px; } #calDay h3 { text-align:left; margin:0 0 14px; }
+.cl { list-style:none; margin:0; padding:0; } .cl li { display:flex; gap:16px; align-items:baseline; padding:12px 0; border-top:1px solid var(--border); font-size:.9rem; }
+.cl li > .cap { width:104px; flex:none; } .cl li > div { flex:1; min-width:0; } .cl li.dn > div { color:var(--text-muted); } .cl li.none { color:var(--text-muted); }
+.cl small { display:block; font-size:.78rem; color:var(--text-muted); margin-top:3px; line-height:1.45; }
+.cp { margin-top:22px; } .cp input { flex:1; min-width:180px; width:auto; }
+.row.bar #kAuto { margin-left:auto; }
     .pv-tl { position: relative; padding: 6px 0 22px; cursor: crosshair; touch-action: none; user-select: none; }
     .pv-tl-svg { display: block; width: 100%; height: 92px; }
     .pv-tl-svg rect { fill: var(--text-muted); opacity: .42; transition: fill 160ms ease, opacity 160ms ease; }
@@ -182,7 +212,7 @@ html.locked #gate{display:flex}
 </style>
 <script>try{if(localStorage.getItem('officeOpen')!=='j5ziLb0S')document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
 </head><body>
-<form id="gate" autocomplete="off"><div class="cap">THE ARTCHIVE · BACK OFFICE</div><input id="gatePw" type="password" aria-label="Password" autofocus><div class="msg" id="gateMsg"></div></form>
+<form id="gate" autocomplete="off"><div class="cap">THE OPEN ARTCHIVE · BACK OFFICE</div><input id="gatePw" type="password" aria-label="Password" autofocus><div class="msg" id="gateMsg"></div></form>
 <script>
 (function(){
   const SALT='XnuL6IdLPZ4Yt3I/4MQOeA==', IT=210000, HASH='j5ziLb0SqZQo4KybO9gYM+UQdxSh46rqGU69en67lMg=';
@@ -199,8 +229,8 @@ html.locked #gate{display:flex}
 </script>
 <div class="wrap">
 <header>
-  <a class="wm" href="index.html">THE ARTCHIVE<small>BACK OFFICE</small></a>
-  <nav id="nav"><a href="#today">Today</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
+  <a class="wm" href="index.html">THE OPEN ARTCHIVE<small>BACK OFFICE</small></a>
+  <nav id="nav"><a href="#today">Today</a><a href="#calendar">Calendar</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
   <a class="cap out" href="index.html">The wall</a>
 </header>
 
@@ -210,16 +240,19 @@ html.locked #gate{display:flex}
     <div class="stat" id="cVisitors"><span class="cap">Visitors · 7 days</span><div class="big" id="vBig">–</div><div id="vSpark"></div><p id="vText"></p><div class="links" id="vLinks"></div></div>
     <div class="stat" id="cLetters"><a class="cap" href="#letters">Letters</a><div class="big" id="lBig">–</div><p id="lText"></p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
     <div class="stat"><span class="cap">The site</span><div class="big" id="sBig">…</div><p id="sWords"></p><p id="sText"></p>
-      <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fwww.paulmartincurry.com%2Fartchive%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
+      <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fopenartchive.com%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
     <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
   </div>
+  <div class="desk" id="desk" hidden></div>
   <div class="tops" id="vTop"></div>
 </section>
+
+<section class="sec" id="s-calendar" hidden><div id="cal"></div></section>
 
 <section class="sec" id="s-letters" hidden>
 <div class="builder">
   <div>
-    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one color">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div></div>
+    <div class="row bar"><div class="seg" id="kSeg"><button data-kind="colour" title="The whole letter is one color">Color of the Week</button><button data-kind="theme" title="Anything from cats to grief, ending with a creation">Theme</button><button data-kind="nation" title="One nation, ending with a creation">Nation</button><button data-kind="year" title="One year, ending with a creation">Year</button></div><button id="kAuto" title="Build the whole letter for this subject: about ten works, unsent first, a note under each. Then swap what you like.">Fill it</button></div>
     <div class="row" id="kColour" hidden><input id="kHex" type="color" class="swatch" value="#b33a2c" aria-label="The color"><input id="kName" style="flex:1;min-width:140px" placeholder="The color's name" aria-label="The color's name"><button id="kFill" class="quiet" title="The works closest to this color, unsent first">Find</button></div>
     <div id="kTheme" hidden>
       <div class="row" id="kTopicRow"><input id="kTopic" style="flex:1;min-width:140px" placeholder="The theme" aria-label="The theme"><button id="kFill2" class="quiet" title="Pull up works for it, unsent first. A theme runs through the site's own search.">Find</button></div>
@@ -315,7 +348,7 @@ html.locked #gate{display:flex}
 
 <script>
 (function () {
-  const C = window.ARTCHIVE || {}, SITE = 'https://www.paulmartincurry.com/artchive/';
+  const C = window.ARTCHIVE || {}, SITE = 'https://openartchive.com/';
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -323,7 +356,7 @@ html.locked #gate{display:flex}
   const link = (href, text) => `<a class="cap" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
   // ---- sections ----
-  const SECS = ['today', 'letters', 'posts', 'health', 'places', 'settings'];
+  const SECS = ['today', 'calendar', 'letters', 'posts', 'health', 'places', 'settings'];
   function go() { let h = (location.hash || '').slice(1); if (!SECS.includes(h)) h = 'today';
     SECS.forEach(x => { $('s-' + x).hidden = x !== h; });
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
@@ -361,14 +394,16 @@ html.locked #gate{display:flex}
   // ---- the archive ----
   let W = [], byId = {}, D = null;
   const v = Math.floor(Date.now() / 600000);
-  const s = document.createElement('script'); s.src = 'data/site.js?o' + v;
+  // The big data files come straight from GitHub Pages (same files, CORS open), so they don't count against Vercel's free plan.
+  const DATA = /(^|\.)openartchive\.com$/.test(location.hostname) ? 'https://paulmartincurry.github.io/artchive/' : '';
+  const s = document.createElement('script'); s.src = DATA + 'data/site.js?o' + v;
   s.onload = () => { W = (window.SEED_WORKS || []).filter(w => !w._broken); W.forEach(w => byId[w.id] = w);
     const A = window.SEED_WORKS || [], art = A.filter(w => !/^LIT-/.test(w.id)).length;
     $('sBig').textContent = art.toLocaleString(); $('sWords').textContent = 'works of art, and ' + (A.length - art).toLocaleString() + ' pieces of writing.';
     $('fMsg').textContent = ''; draw(); document.dispatchEvent(new Event('off:works')); };
   s.onerror = () => { $('fMsg').textContent = 'The archive did not load. Reload the page.'; };
   document.head.appendChild(s);
-  fetch('data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); document.dispatchEvent(new Event('off:detail')); }).catch(() => {});
+  fetch(DATA + 'data/detail.json?o' + v).then(r => r.json()).then(j => { D = j; draw(); document.dispatchEvent(new Event('off:detail')); }).catch(() => {});
   const det = w => (D && D[w.id]) || {};
   const isLit = w => /^LIT-/.test(w.id);
   const img = w => { const u = w.imageUrl || ''; return /^https?:/.test(u) ? u : SITE + u.replace(/^\.?\//, ''); };
@@ -420,13 +455,14 @@ html.locked #gate{display:flex}
   const INVITE = 'Made something with the archive? Reply to this email and send it. The best get shared here, with credit.';
   if (!KINDS[state.kind]) state.kind = 'theme';
   if (!state.cr) state.cr = {};
-  const kNo = () => (store.get('officeKinds', {})[state.kind] || 0) + 1;
-  function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj;
+  // One numbered run for every letter, color ones included (Paul, 19 Dec 2026: Open Letter 1, Open Letter 2…).
+  const kNo = () => { const k = store.get('officeKinds', {}); return (k.all != null ? k.all : Math.max(0, ...Object.values(k))) + 1; };
+  function freshKind(kind) { $('results').innerHTML = ''; $('fMsg').textContent = ''; state.kind = kind; state.layout = 'plate'; state.cr = {}; state.theme = state.cname = ''; delete state.country; delete state.span; delete state.reg; delete state.autoSubj; delete state.when;
     if (kind === 'colour') state.look = 'tint'; else if (state.look === 'tint') state.look = 'dark'; }
-  function autoSubject() { const want = state.kind === 'colour' ? (state.cname ? 'Color of the Week: ' + state.cname : '') : (state.theme || '');
+  function autoSubject() { const top = state.kind === 'colour' ? state.cname : state.theme, want = top ? 'Open Letter ' + kNo() + ': ' + top : '';   // 19 Dec 2026 (Paul): every letter is an Open Letter, numbered in one run
     if (!state.subject || state.subject === state.autoSubj) { state.subject = want; state.autoSubj = want; } }
   function save() { store.set('officeDraft', state); render(); }
-  function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: false }); draw(); save(); }
+  function add(id) { if (!byId[id] || state.items.some(i => i.id === id)) return; state.items.push({ id, note: !!det(byId[id]).note }); draw(); save(); }   // a note under every work by default (Paul, 19 Dec 2026)
   function draw() {
     document.querySelectorAll('#results .res').forEach(r => r.classList.toggle('in', state.items.some(i => i.id === r.dataset.id)));
     $('items').innerHTML = state.items.map((it, i) => { const w = byId[it.id]; if (!w) return '';
@@ -457,14 +493,14 @@ html.locked #gate{display:flex}
   state.layout = 'plate';
   if (!state.issue) state.issue = last ? last.issue + 1 : 1;
   // Every letter that goes to Buttondown (or is cleared after being built) is logged, so works can be marked Used.
-  function markSent(via) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
+  function markSent(via, when) { const l = store.get('officeLast', null); if (!l || state.issue >= l.issue) store.set('officeLast', { issue: state.issue, layout: state.layout });
     const log = store.get('officeLog', []).filter(e => !(e.issue === state.issue && e.via === via));
-    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k[state.kind] = Math.max(k[state.kind] || 0, kNo()); store.set('officeKinds', k);
+    if (via === 'sent' || via === 'scheduled') { const k = store.get('officeKinds', {}); k.all = kNo(); store.set('officeKinds', k);
       if (OTHERS.includes(state.kind)) store.set('officeOtherLast', state.kind); }
-    log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via });
+    log.push({ issue: state.issue, kind: state.kind, layout: state.layout, subject: state.subject || '', date: new Date().toISOString().slice(0, 10), ids: state.items.map(i => i.id), via, when: when || undefined });
     store.set('officeLog', log.slice(-200)); document.dispatchEvent(new Event('off:log')); }
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return `No. ${kNo()}`; };   // number only: the date is already in the inbox (19 Dec 2026)
+  const issueLine = () => { if (state.iss != null) return state.iss; const d = new Date(); return 'Open Letter ' + kNo(); };   // number only: the date is already in the inbox (19 Dec 2026)
   let EDIT = false;
   // The Colour look: the letter's ground is the colour, and the words are a light or dark ink chosen to read on it.
   function tint(h) { const x = rgb(/^#[0-9a-f]{6}$/i.test(h || '') ? h : '#b33a2c'), lum = (0.2126 * x[0] + 0.7152 * x[1] + 0.0722 * x[2]) / 255;
@@ -518,7 +554,7 @@ html.locked #gate{display:flex}
   function masthead() {
     const c = L(), left = true;   // 19 Dec 2026 (Paul, design explore pick 5): journal masthead, wordmark left, issue number right, one hairline
     const iss = `<div${ed('iss', 'An issue line')} style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:${left ? 0 : 12}px;">${txt(issueLine())}</div>`;
-    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5.4px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE ARTCHIVE</span></a>`;
+    const mark = `<a href="${SITE}" style="font-family:${SERIF};font-size:18px;letter-spacing:5.4px;color:${c.ink};text-decoration:none;"><span style="color:${c.ink};">THE OPEN ARTCHIVE</span></a>`;
     if (left) return `<tr><td style="padding:0 0 14px;border-bottom:1px solid ${c.rule};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="bottom">${mark}</td><td valign="bottom" align="right" style="text-align:right;">${iss}</td></tr></table></td></tr><tr><td style="height:28px;line-height:28px;font-size:0;">&nbsp;</td></tr>`;
     return `<tr><td style="padding:0 0 30px;text-align:center;">${mark}${iss}</td></tr>`;
   }
@@ -535,6 +571,7 @@ html.locked #gate{display:flex}
     const c = L(), cap = `font-family:${SANS};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (state.kind === 'colour') return `<tr><td style="padding:30px 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}#c=${(state.hex || '#b33a2c').slice(1).toLowerCase()}" style="${cap}color:${c.ink};text-decoration:none;"><span style="color:${c.ink};border-bottom:1px solid ${c.ink};padding-bottom:2px;">The whole wall in this color</span></a></td></tr>`;
     const cr = state.cr || {}, opt = (k, d, ph, st) => { const t = val(cr, k, d); return t || EDIT ? `<div${ed('cr_' + k, ph)} style="${st}">${txt(t)}</div>` : ''; };
+    if (!cr.img) return '';   // the invitation only goes out beside a creation (Paul, 19 Dec 2026)
     const made = cr.img ? opt('h', 'Made this week', 'A heading', cap)
       + `<img src="${esc(cr.img)}" width="560" alt="${esc(val(cr, 't', '') || 'A creation')}" style="display:block;width:100%;max-width:560px;height:auto;border:0;margin-top:16px;">`
       + opt('t', '', 'Its title', `font-family:${SERIF};font-size:22px;line-height:1.2;color:${c.ink};margin-top:16px;`)
@@ -545,8 +582,9 @@ html.locked #gate{display:flex}
   // Buttondown's own variable, filled in when the letter is sent.
   function endMark() {
     const c = L(), lk = (h, t) => `<a href="${h}" style="color:${c.cap};text-decoration:none;"><span style="color:${c.cap};">${t}</span></a>`;
-    return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
-<div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:22px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
+    return `<tr><td style="padding:34px 0 0;border-top:1px solid ${c.rule};text-align:center;"><a href="${SITE}" style="text-decoration:none;"><img src="${SITE}apple-touch-icon.png" width="26" height="26" alt="The Open Artchive" style="display:inline-block;width:26px;height:26px;border:0;"></a>
+<div style="font-family:${SERIF};font-style:italic;font-size:14px;color:${c.soft};margin-top:14px;">The Artchivist</div>
+<div style="font-family:${SANS};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};margin-top:18px;">${lk(SITE, 'The wall')} &nbsp;·&nbsp; ${lk(SITE + 'rights.html', 'Questions')} &nbsp;·&nbsp; ${lk('{{ unsubscribe_url }}', 'Unsubscribe')}</div></td></tr>`;
   }
   function emailHtml() {
     const c = L();
@@ -563,7 +601,7 @@ ${tailBlock()}
 ${endMark()}
 </table></td></tr></table>`;
   }
-  const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;
+  const fullDoc = () => `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>${esc(state.subject || 'The Open Artchive')}</title></head><body style="margin:0;background:${L().bg};">${emailHtml()}</body></html>`;
   const CANVAS_CSS = `<base target="_blank"><style>
     [data-e]{outline:1px dashed transparent;outline-offset:4px;cursor:text;border-radius:1px}
     [data-e]:hover{outline-color:rgba(158,154,146,.45)} [data-e]:focus{outline:1px solid rgba(158,154,146,.8)}
@@ -626,7 +664,16 @@ ${endMark()}
   $('kFill').onclick = () => { const hx = state.hex || '#b33a2c', c = rgb(hx);
     const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
     const ranked = W.filter(w => !isLit(w) && (w.palette || [])[0] && !state.items.some(i => i.id === w.id)).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 60).map(x => x[1]);
-    fillWith(ranked, 'Closest to ' + hx + '. '); };
+    const lines = colourLines(hx, state.cname);
+    fillWith(ranked.slice(0, 60 - lines.length).concat(lines), 'Closest to ' + hx + (lines.length ? ', and ' + lines.length + ' line' + (lines.length > 1 ? 's' : '') + ' that name it' : '') + '. '); };
+  // A Color of the Week letter takes writing only when the line names that color or a close one (Paul, 19 Dec 2026).
+  let CW = null; fetch(DATA + 'tools/desk/colour_words.json?o' + v).then(r => r.json()).then(j => { delete j._; CW = j; }).catch(() => {});
+  function colourLines(hx, name) {
+    if (!CW) return []; const c = rgb(hx), named = norm(name || '').split(/\s+/);
+    const words = Object.keys(CW).filter(k => named.includes(k) || Math.hypot(...rgb(CW[k]).map((x, i) => x - c[i])) < 60);
+    if (!words.length) return []; const re = new RegExp('\\b(' + words.join('|') + ')\\b', 'i');
+    return W.filter(w => isLit(w) && re.test(String(w.hook || '')) && !state.items.some(i => i.id === w.id))
+      .sort((a, b) => (b.fame || 0) - (a.fame || 0)).slice(0, 12); }
   // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
   const placeOf = w => norm(w.country || String(w.region || '').split('(')[0]);
   // ---- Nation and Year (Paul, 15 Dec 2026): a version of the wall's Region map and Era timeline, not a search box. ----
@@ -781,12 +828,13 @@ ${endMark()}
   // short footer). Its link colour is !important, so every link's words sit in a span that carries the letter's own colour.
   // Create the draft, or bring the existing one up to date. Never sends.
   function pushDraft() {
-    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), template: 'classic' };
+    const body = { subject: state.subject.trim(), body: '<!-- buttondown-editor-mode: plaintext -->' + emailHtml(), template: 'classic',
+      metadata: { office_kind: state.kind, office_subject: String((state.kind === 'colour' ? state.cname : state.theme) || '') } };   // read by the Calendar and the Saturday desk
     const make = () => bdCall(BD, 'POST', Object.assign({ status: 'draft' }, body)).then(j => { state.bdId = j.id; store.set('officeDraft', state); return j; });
     if (!state.bdId) return make();
     return bdCall(BD + '/' + state.bdId, 'PATCH', body).catch(e => /not.?found|404/i.test(why(e)) ? (delete state.bdId, make()) : Promise.reject(e));
   }
-  function wentOut(via, msg) { markSent(via); delete state.bdId; delete state.iss; state.issue++; freshKind(state.kind === 'colour' ? nextOther() : 'colour'); drawKind(); drawLook();
+  function wentOut(via, msg, when) { markSent(via, when); delete state.when; delete state.bdId; delete state.iss; state.issue++; freshKind(state.kind === 'colour' ? nextOther() : 'colour'); drawKind(); drawLook();
     state.subject = state.intro = state.outro = ''; state.items = []; drawLay(); save(); document.dispatchEvent(new Event('off:log')); draw(); panel(''); $('xMsg').innerHTML = msg; }
   function panel(which) { $('xPanel').hidden = !which; $('xTestRow').hidden = which !== 'test'; $('xSchedRow').hidden = which !== 'sched';
     document.querySelectorAll('[data-x]').forEach(b => b.classList.toggle('on', b.dataset.x === which)); }
@@ -802,12 +850,13 @@ ${endMark()}
   // Schedule: a date and time in this browser's time zone.
   const localIso = d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
   $('xSched').onclick = () => { if (!ready()) return; panel($('xSchedRow').hidden ? 'sched' : '');
-    if (!$('xWhen').value) { const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(9, 0, 0, 0); $('xWhen').value = localIso(d); } $('xWhen').min = localIso(new Date()); };
+    if (state.when && new Date(state.when) > Date.now()) $('xWhen').value = state.when;   // the day picked on the Calendar
+    else if (!$('xWhen').value) { const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(9, 0, 0, 0); $('xWhen').value = localIso(d); } $('xWhen').min = localIso(new Date()); };
   $('xSchedGo').onclick = () => { const when = new Date($('xWhen').value); if (!$('xWhen').value || isNaN(when) || when < Date.now() + 60000) { $('xMsg').textContent = 'Pick a time in the future.'; return; }
     const label = when.toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
     $('xMsg').textContent = 'Scheduling…';
     pushDraft().then(() => bdCall(BD + '/' + state.bdId, 'PATCH', { status: 'scheduled', publish_date: when.toISOString() }))
-      .then(() => wentOut('scheduled', 'Scheduled for ' + esc(label) + '. ' + link('https://buttondown.com/emails', 'See it in Buttondown') + ' (you can unschedule it there).'),
+      .then(() => wentOut('scheduled', 'Scheduled for ' + esc(label) + '. It is on the <a href="#calendar">Calendar</a>. ' + link('https://buttondown.com/emails', 'See it in Buttondown') + ' (you can unschedule it there).', when.toISOString()),
             e => { $('xMsg').textContent = 'Not scheduled: ' + why(e); }); };
   // Send now: two clicks, the second within five seconds, and it says how many people it reaches.
   let sendArmed = 0;
@@ -823,13 +872,86 @@ ${endMark()}
   render();
 
   // ---- for office-kit.js ----
-  window.OFF = { issueName: () => KINDS[state.kind][0] + ' No. ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add,
+  // The Saturday desk (19 Dec 2026, launch plan): load one of this week's suggested letters. Nothing is added:
+  // the candidates show in the results and Paul clicks what goes in (his rule since 13 Dec 2026).
+  function deskLoad(L) {
+    // Starting a letter from the Calendar while another is half built: the old one is set aside, not lost.
+    const aside = !!(L.when && state.items.length);
+    if (aside) { store.set('officeDraftAside', state); state.items = []; state.subject = state.intro = state.outro = ''; delete state.bdId; delete state.iss; }
+    const auto = !state.subject || state.subject === state.autoSubj; freshKind(L.kind); if (auto) state.subject = '';
+    if (L.kind === 'colour') { state.hex = L.hex || state.hex; state.cname = L.name || ''; }
+    else if (L.kind === 'nation') { state.country = L.subject; state.theme = L.subject; }
+    else if (L.kind === 'year' && L.span) { state.span = L.span; state.theme = spanLbl(L.span); }
+    else state.theme = L.subject || '';
+    if (L.intro && !String(state.intro || '').trim()) state.intro = L.intro;   // the desk's short draft opening, for Paul to edit (19 Dec 2026)
+    autoSubject(); drawKind(); drawLook(); draw(); save();
+    if (L.when) state.when = L.when;                                            // from the Calendar: the day it is meant for
+    const given = (L.ids || []).map(i => byId[i]).filter(Boolean); save();
+    location.hash = 'letters';
+    if (L.fill) fillIt(given.length ? given : null, L.why);
+    if (aside) $('xMsg').innerHTML = 'The draft you had open is set aside. <a href="#" id="xBack">Bring it back</a>';
+    else if (given.length || !L.when) show(given, "This week's desk. " + (L.why ? L.why + ' ' : ''));
+    else $('fMsg').textContent = (L.why ? L.why + ' ' : '') + 'Fill it, or Find and pick.';
+  }
+  // ---- Fill it (Paul, 19 Dec 2026: "yes, fill it, I'll swap") ----
+  // One click builds the whole letter for the subject: about ten works, unsent first, no maker twice, a note under
+  // each; a Theme letter gets at least one line of writing, a color letter only lines that name the color. The rest of
+  // the candidates stay in the results, so a swap is two clicks. This replaces his 13 Dec rule that nothing is added
+  // for him; Find still only pulls up candidates.
+  function gather() {
+    const out = w => !state.items.some(i => i.id === w.id), byTaste = (a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0);
+    if (state.kind === 'colour') { const hx = state.hex || '#b33a2c', c = rgb(hx);
+      const dist = w => { const x = rgb(w.palette[0]); return Math.hypot(x[0] - c[0], x[1] - c[1], x[2] - c[2]) - (w.taste || 0) * 0.4; };
+      const art = W.filter(w => !isLit(w) && (w.palette || [])[0]).map(w => [dist(w), w]).sort((a, b) => a[0] - b[0]).slice(0, 80).map(x => x[1]);
+      return Promise.resolve(art.concat(colourLines(hx, state.cname))); }
+    if (state.kind === 'nation') { const c = state.country || state.theme; if (!c) return Promise.reject('Pick the nation first.');
+      const re = new RegExp('(^|[^a-z])' + norm(c).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])');
+      return Promise.resolve(W.filter(w => w.country === c || re.test(placeOf(w))).sort(byTaste)); }
+    if (state.kind === 'year') { const sp = state.span; if (!sp) return Promise.reject('Pick the year first.');
+      return Promise.resolve(W.filter(w => w.yearNum >= sp[0] && w.yearNum <= sp[1]).sort(byTaste)); }
+    if (!String(state.theme || '').trim()) return Promise.reject('Name the theme first.');
+    $('fMsg').textContent = 'Searching the site for ' + state.theme + '…';
+    return siteSearch(state.theme).then(ids => ids.map(id => byId[id]).filter(Boolean));
+  }
+  function choose(hits) {
+    const N = 10, lines = state.kind === 'nation' || state.kind === 'year' ? 1 : 2, have = new Set(state.items.map(i => i.id)), makers = {}, pickd = [];
+    state.items.forEach(i => { const w = byId[i.id]; if (w) makers[w.artist] = 1; });
+    const room = () => N - state.items.length - pickd.length;
+    const take = (pool, max) => { for (const w of pool) { if (max <= 0 || room() <= 0) break; if (have.has(w.id)) continue;
+      if (!isLit(w) && w.artist && !/unknown|anonymous/i.test(w.artist) && makers[w.artist]) continue;
+      have.add(w.id); makers[w.artist] = 1; pickd.push(w); max--; } };
+    const order = hits.filter(w => !used(w.id)).concat(hits.filter(w => used(w.id)));   // unsent first
+    const lit = order.filter(isLit).filter(w => String(w.hook || '').length < 320), art = order.filter(w => !isLit(w));
+    take(lit, Math.min(lines, Math.max(0, room() - 1))); const nl = pickd.length;
+    take(art, N); if (room() > 0) take(lit, room());
+    // art leads; a line sits after the third picture and after the seventh
+    const L2 = pickd.slice(0, nl), A = pickd.slice(nl).filter(w => !isLit(w)), rest = pickd.slice(nl).filter(isLit), seq = A.slice();
+    L2.concat(rest).forEach((w, i) => seq.splice(Math.min(seq.length, 3 + i * 4), 0, w));
+    return seq;
+  }
+  function fillIt(given, why0) {
+    if (state.items.length >= 10) { $('fMsg').textContent = 'Ten are in already. Take some out, or Start over, to fill again.'; return; }
+    $('fMsg').textContent = 'Building the letter…';
+    (given ? Promise.resolve(given) : gather()).then(hits => {
+      if (!hits.length) { $('fMsg').textContent = 'Nothing found for that. Try another word.'; return; }
+      const seq = choose(hits); seq.forEach(w => state.items.push({ id: w.id, note: !!det(w).note }));
+      autoSubject(); draw(); save();
+      show(hits.filter(w => !used(w.id)).concat(hits.filter(w => used(w.id))), (why0 ? why0 + ' ' : '') + state.items.length + ' in the letter. Click a tile to take one out or put another in.');
+    }, e => { if (e !== 'stopped') $('fMsg').textContent = typeof e === 'string' && /first\.$/.test(e) ? e : 'The search did not work (' + e + '). Try again.'; });
+  }
+  $('kAuto').onclick = () => fillIt();
+  $('xMsg').addEventListener('click', e => { if (e.target.id !== 'xBack') return; e.preventDefault(); const old = store.get('officeDraftAside', null); if (!old) return;
+    Object.keys(state).forEach(k => delete state[k]); Object.assign(state, old); localStorage.removeItem('officeDraftAside');
+    $('results').innerHTML = ''; $('fMsg').textContent = ''; $('xMsg').textContent = ''; drawKind(); drawLook(); draw(); save(); });
+  window.OFF = { DATA, issueName: () => 'Open Letter ' + kNo(), esc, store, link, key, det, isLit, img, page, norm, pick, rgb, SITE, LAYS, state, add, deskLoad, kNo, localIso: d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16),
     get W() { return W; }, get byId() { return byId; }, get D() { return D; },
     reshow() { if (lastList) show(lastList, lastWhy); draw(); } };
   go();
 })();
 </script>
 <script src="office-kit.js"></script>
+<script src="office-desk.js"></script>
+<script src="office-cal.js"></script>
 <script>
 // Places (13 Dec 2026, Paul: see the weak spots so we know where to look for more)
 (function () {

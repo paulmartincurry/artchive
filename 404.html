@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not here · The Artchive</title>
+<title>Not here · The Open Artchive</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="https://www.paulmartincurry.com/artchive/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://www.paulmartincurry.com/artchive/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="https://www.paulmartincurry.com/artchive/apple-touch-icon.png">
+<link rel="icon" href="https://openartchive.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://openartchive.com/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="https://openartchive.com/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; height: 100%; background: #0b0b0c; color: #eceae4; }
@@ -18,21 +18,21 @@
   .go a:hover { border-color: #eceae4; }
 </style>
 </head><body>
-  <a class="mark" href="https://www.paulmartincurry.com/artchive/">THE ARTCHIVE</a>
+  <a class="mark" href="https://openartchive.com/">THE OPEN ARTCHIVE</a>
   <h1>Nothing hangs here.</h1>
   <p>The page you followed has moved or never existed.</p>
   <div class="go">
-    <a href="https://www.paulmartincurry.com/artchive/">Back to the wall</a>
-    <a id="try" href="https://www.paulmartincurry.com/artchive/" hidden></a>
+    <a href="https://openartchive.com/">Back to the wall</a>
+    <a id="try" href="https://openartchive.com/" hidden></a>
   </div>
 <script>
   // Offer a search for the words in the address, if there are any.
   (function () {
-    var tail = decodeURIComponent(location.pathname.replace(/^.*\/artchive\//, '').replace(/\.html?$/, ''))
+    var tail = decodeURIComponent(location.pathname.replace(/^(.*\/artchive)?\//, '').replace(/\.html?$/, ''))
       .replace(/^w\//, '').replace(/[-_\/]+/g, ' ').replace(/[^\p{L}\p{N} ]/gu, '').trim();
     if (!tail || tail.length > 60 || tail === '404') return;
     var a = document.getElementById('try');
-    a.href = 'https://www.paulmartincurry.com/artchive/?q=' + encodeURIComponent(tail);
+    a.href = 'https://openartchive.com/?q=' + encodeURIComponent(tail);
     a.textContent = 'Search for “' + tail + '”';
     a.hidden = false;
   })();

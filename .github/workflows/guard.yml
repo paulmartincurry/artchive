@@ -1,0 +1,40 @@
+# The push guard (19 Dec 2026, launch plan). Every pull request into main, and every push to main, runs:
+#   1. tools/guard/check.py: the record rules (pull quotes in their text, no non-commercial or no-derivatives art,
+#      no rightsTier look, unique ids, note length, American spelling). Known failures sit in tools/guard/baseline.json.
+#   2. tools/guard/page.js: the wall, a search and a work load in headless Chromium with no script errors.
+# Branch protection on main requires the "guard" check, so a pull request can't merge until it passes.
+name: Guard
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: guard-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Record rules
+        run: python3 tools/guard/check.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Page loads
+        run: |
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 1
+          node tools/guard/page.js

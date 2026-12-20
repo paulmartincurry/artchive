@@ -1,4 +1,4 @@
-// The Artchive, site settings (10 Dec 2026). Loaded by index.html, every w/ page and office.html.
+// The Open Artchive, site settings (10 Dec 2026). Loaded by index.html, every w/ page and office.html.
 // Only public values go here: this file is in a public repo. Keys and the subscriber list never do.
 //   goatcounter: the code from your GoatCounter address (for https://artchive.goatcounter.com, write 'artchive').
 //   buttondown:  your Buttondown username (for https://buttondown.com/artchive, write 'artchive').
@@ -8,10 +8,11 @@ window.ARTCHIVE = {
   buttondown: 'artchive'
 };
 
+// Counted only on openartchive.com (19 Dec 2026; before that www.paulmartincurry.com/artchive, whose paths start /artchive).
 (function () {
   var c = window.ARTCHIVE;
   var off = false; try { off = localStorage.getItem('artchiveNoCount') === '1' || window.top !== window; } catch (e) { off = true; }   // framed (the back office's search): never counted
-  if (!c.goatcounter || off || !/paulmartincurry\.com$/.test(location.hostname)) return;
+  if (!c.goatcounter || off || !/(^|\.)openartchive\.com$/.test(location.hostname)) return;
   var s = document.createElement('script');
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.setAttribute('data-goatcounter', 'https://' + c.goatcounter + '.goatcounter.com/count');
@@ -22,7 +23,7 @@ window.ARTCHIVE = {
   function gc(o) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(o); }
   function look() {
     var m = /^#w\/([A-Z]+-\d+)/.exec(location.hash);
-    if (m && !seenW[m[1]]) { seenW[m[1]] = 1; gc({ path: '/artchive/#w/' + m[1], title: document.title }); }
+    if (m && !seenW[m[1]]) { seenW[m[1]] = 1; gc({ path: '/#w/' + m[1], title: document.title }); }
     clearTimeout(qt);
     qt = setTimeout(function () {
       var q = ''; try { q = (new URLSearchParams(location.search).get('q') || '').trim().toLowerCase(); } catch (e) {}

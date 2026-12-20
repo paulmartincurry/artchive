@@ -1,0 +1,114 @@
+# Class of 2027: Public Domain Day round (staged 19 Dec 2026, lands 1 Jan 2027)
+
+Paul picked 1 January 2027, Public Domain Day, as the launch day (launch plan, 19 Dec 2026). This kit holds the art that
+becomes free that morning, checked and noted in advance, so the landing is mechanical. **Nothing here goes on the site
+before 1 January 2027**; `build.py --land --apply` refuses to run earlier.
+
+## What is staged (74 artworks, `grow: 'pd2027'`)
+
+Makers who died in 1956, works up to 1931 (free everywhere from 1 Jan 2027, life plus 70; works up to 1930 were
+already free in the US), all from the Art Institute of Chicago, chosen by eye from its 843 px images:
+
+| Maker | Works |
+|---|---|
+| Emil Nolde | 14 (Red-Haired Girl, Prophet, Death as a Dancer, Dancers, woodcuts and lithographs) |
+| Lyonel Feininger | 13 (Carnival in Arcueil, Gelmeroda, the Bauhaus Portfolio title page, the Cathedral woodcut, ships) |
+| Frank Brangwyn | 12 (Ruins of War and other war lithographs, the L'Art Nouveau poster, Pilots, Port of Pasajes) |
+| Josef Hoffmann | 8 (a reclining armchair, a tall-case clock, chairs, Wiener Werkstätte fabrics, a silver place setting) |
+| Marie Laurencin | 8 |
+| Alexander Rodchenko | 6 (Mayakovsky, By the Phone, the Worker's Club, Lef cover) |
+| Jean Metzinger | 5 |
+| Max Beerbohm | 4 caricatures |
+
+And four Commons files from the 1931 American films (published 1931, free in the US from 1 Jan 2027; free in the EU and
+UK by the rule of the shorter term, except Germany, the same footing as Nighthawks): Karoly Grosz's Frankenstein teaser
+poster, two Frankenstein lobby cards and Universal's publicity photograph of Bela Lugosi as Dracula.
+
+Four come back from `data/look-archive.json` (cut 23 Nov 2026 as look-and-learn) with their old ids and page
+addresses: Nolde's Prophet (VAULT-1821) and Death as a Dancer (1822), Rodchenko's Mayakovsky (1808), the Dracula
+photograph (2522).
+
+Every note is written; every fact in it is an exact string from the museum's record (`rec/aic<id>.json`) or a fetched
+English Wikipedia article (`wk/`, cleaned wikitext, 19 Dec 2026). `build.py` stops if one is missing.
+
+## The gate
+
+Chicago marks all 70 of its works not public domain today. On landing day `build.py --land` asks the museum's API for
+each one and takes only those it then marks `is_public_domain: true` (it also picks up the live image id). Anything still
+marked not free goes to `held.json` and stays off: we do not put a museum's photograph on the site against the museum's
+own flag. Chicago has flipped its new public-domain works in the first days of January before; if most are held on the
+1st, run the land step again later in the week (the Saturday desk can do it). Commons files are checked for a deletion
+tag.
+
+## Landing steps (1 Jan 2027, from the repo root)
+
+```
+python3 tools/works_join.py --force          # works.js is not in git
+mkdir -p /home/claude && ln -sfn "$PWD" /home/claude/artchive && ln -sfn /tmp/pdvis /home/claude/vis   # older tools hard-code these paths (sudo if needed)
+PD_VIS=/tmp/pdvis python3 tools/round/pd2027/build.py --land              # look at held.json first
+PD_VIS=/tmp/pdvis python3 tools/round/pd2027/build.py --land --apply      # merges, saves 500 px copies in /tmp/pdvis/img
+WAVE=pd2027 python3 tools/notes/apply.py tools/round/pd2027/w --apply
+cd /tmp/pdvis && python3 /home/claude/artchive/tools/search/colour.py && cd -
+python3 tools/search/merge_search.py /tmp/pdvis          # palette, colour families, seeText
+python3 tools/search/colour2.py /tmp/pdvis && python3 tools/search/merge_colour.py /tmp/pdvis
+python3 tools/medgroup.py --apply && python3 tools/places.py --apply && python3 tools/countries.py --apply
+python3 tools/movements/movements.py --apply && python3 tools/movements/world.py --apply && python3 tools/movements/label.py --apply
+(cd tools/search && npm ci) && (cd /tmp/pdvis && node /home/claude/artchive/tools/search/embed.mjs)
+python3 tools/round/dedupe.py 0.88                         # repeat check; read the 'within' lines too
+node tools/search/vectors.mjs /tmp/pdvis                   # about 15 minutes
+node tools/search/hubs.mjs
+python3 tools/taste/taste.py --apply
+python3 tools/placards.py --apply                          # placards are rebuilt from what is on the site
+python3 tools/notes/spelling/american.py --apply
+python3 tools/build_pages.py && python3 tools/guard/check.py
+```
+
+Then the headless page check from CLAUDE.md (Before pushing), a pull request, Guard green, merge. Log the round in
+docs/HISTORY.md and update the count in CLAUDE.md.
+
+All of the above was rehearsed on a scratch copy on 19 Dec 2026 with every work let through (`--dry-apply`): see
+the rehearsal notes at the end.
+
+## Calls for Paul (not acted on)
+
+- **The Persistence of Memory** (VAULT-544, in the look-and-learn archive). It is on most "free in 2027" lists, but
+  Dalí painted it in 1931 and it was first shown at the Julien Levy Gallery in 1932, so whether it was *published* in
+  1931 is doubtful, and Dalí died in 1989 (Europe: 2060). Held. If Paul wants it, it would be US-only (`euFree: 2060`)
+  and needs a Commons file retagged PD-US.
+- **O'Keeffe's Cow's Skull: Red, White, and Blue** (VAULT-1305) and **Grant Wood's Midnight Ride of Paul Revere**
+  (VAULT-2533), both 1931 and both at the Met. Free in 2027 only if published in 1931, which their records don't settle.
+  Held until the Met's own `isPublicDomain` flips (objects 488694 and 488577); the landing session should check both.
+- **M (1931)**: free in the US on 1 Jan 2027 (US-only, Lang died in 1976, `euFree: 2047`), but the only still we had
+  is 260 px. Needs a frame from a full-length copy; not staged.
+- **Frankenstein and Dracula frames**: the film frames themselves (not just posters and stills) can come from a copy of
+  the films after 1 Jan; not staged.
+- **Pollock** died in 1956 but his work is American and mostly unpublished before 1931: nothing free. Skipped.
+- **Rodchenko**: Russia adds four years for makers who worked in the Second World War (to 2030). The site's footing is
+  the US and Europe, so he is in; the auditNote says so.
+
+## Writing
+
+No writing round is staged. The writers on the 1956 list who are already on the site (Milne 11 pieces, de la Mare 7,
+Beerbohm 2) show no rights line, so nothing on their cards changes. Books first published in 1931 (Mofolo's Chaka in
+F. H. Dutton's translation, Woolf's The Waves, Buck's The Good Earth, Faulkner's Sanctuary, Hammett's The Glass Key)
+become free in the US that day, and Project Gutenberg usually posts them on 1 January; the pull quote must come from a
+fetched edition, so that is landing-day work, not done here.
+
+## Files
+
+- `I/art.py` the picks, notes and evidence; `build.py` the build and the gate; `size.json` picture sizes
+- `rec/` the museum records (Chicago API, 19 Dec 2026) and the Commons file pages; `wk/` the Wikipedia articles
+- `dry.json`, `w/` what the build writes (records, note sources for `tools/notes/apply.py`)
+
+## Rehearsal (19 Dec 2026)
+
+Run on a scratch copy of the repo with `PD_SCRATCH=1 build.py --dry-apply` (every work let through) and then every
+landing step above, in order: 74 merged, 74 notes applied (`apply.py`: ok 74 held 0), colors measured, medium groups
+(the round's `mgHint` is read by `tools/medgroup.py`), countries, movements (Nolde's Expressionism and Die Brücke years
+were added to `tools/movements/movements.py` for this), CLIP repeat check at 0.88 (nothing above 0.918, all different
+works), vectors (about 15 minutes), hubs, taste (median 27), placards, spelling, build_pages (28,368 pages), Guard
+check and page check clean. Headless Chromium with pictures stubbed: searches for nolde, feininger, marie laurencin,
+josef hoffmann, brangwyn, rodchenko, frankenstein, dracula and bauhaus each show the new works; `#w/` links to Red-Haired
+Girl, Prophet, the Dracula photograph and the Frankenstein poster open with their notes; the restored `w/` pages
+(prophet, dracula-publicity-photograph) and red-haired-girl load; no script errors. Not tested: real museum images in the
+rooms (Chicago's image server does send `Access-Control-Allow-Origin: *`, checked by curl), real Safari, a real phone. The scratch copy was thrown away; nothing reached the site.

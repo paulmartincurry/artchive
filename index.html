@@ -1,38 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://www.paulmartincurry.com"+location.pathname+location.search+location.hash)</script>
+  <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
+  <script id="pvDataHost">
+    // Heavy data off the Vercel path (19 Dec 2026, launch plan). On www.paulmartincurry.com every byte passes through the
+    // homepage's free Vercel plan (100 GB a month, then paused). Data files other than wall.js are fetched straight from
+    // GitHub Pages instead: same files, same deploy, same ?v= stamps, CORS open. Pages and pictures stay where they are.
+    (function () {
+      window.pvDataUrl = function (u) { return u; };
+      // openartchive.com since 19 Dec 2026 (its own Vercel project, same free plan): paths have no /artchive there.
+      if (!/(^|\.)(paulmartincurry|openartchive)\.com$/.test(location.hostname)) return;
+      var O = 'https://paulmartincurry.github.io/artchive', P = /^(\/artchive)?\/data\//, K = /\/data\/wall\.js$/, f = window.fetch;
+      window.pvDataUrl = function (u) {
+        try { var a = new URL(u, location.href); if (a.origin === location.origin && P.test(a.pathname) && !K.test(a.pathname)) return O + a.pathname.replace(/^\/artchive/, '') + a.search; } catch (e) {}
+        return u;
+      };
+      window.fetch = function (u, o) { if (typeof u === 'string' || u instanceof URL) u = window.pvDataUrl(String(u)); return f.call(this, u, o); };
+    })();
+  </script>
+  <link rel="preconnect" href="https://paulmartincurry.github.io" crossorigin>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Artchive</title>
+  <title>The Open Artchive</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#0b0b0c">
   <meta name="description" content="Iconic art and short, powerful writing for creative people.">
-  <link rel="canonical" href="https://www.paulmartincurry.com/artchive/">
+  <meta name="p:domain_verify" content="f28ee957559c5b48d77086632e125ede"/>
+  <link rel="canonical" href="https://openartchive.com/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="The Artchive">
-  <meta property="og:title" content="The Artchive">
+  <meta property="og:site_name" content="The Open Artchive">
+  <meta property="og:title" content="The Open Artchive">
   <meta property="og:description" content="Iconic art and short, powerful writing for creative people.">
-  <meta property="og:url" content="https://www.paulmartincurry.com/artchive/">
-  <meta property="og:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
+  <meta property="og:url" content="https://openartchive.com/">
+  <meta property="og:image" content="https://openartchive.com/images/og-artchive.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Artchive, over Goya, Munch, Van Gogh, Fuseli, Friedrich and Böcklin">
+  <meta property="og:image:alt" content="The Open Artchive, over Goya, Munch, Van Gogh, Fuseli, Friedrich and Böcklin">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Artchive">
+  <meta name="twitter:title" content="The Open Artchive">
   <meta name="twitter:description" content="Iconic art and short, powerful writing for creative people.">
-  <meta name="twitter:image" content="https://www.paulmartincurry.com/artchive/images/og-artchive.jpg">
+  <meta name="twitter:image" content="https://openartchive.com/images/og-artchive.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Open Artchive","url":"https://openartchive.com/","description":"Iconic art and short, powerful writing for creative people.","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://openartchive.com/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
   <script src="site-config.js"></script>
   <script id="pvCorsScript">
   /* Pictures the page redraws (rooms, palette, pile). Six holders send no CORS header, so on the live domain
-     their files come through paulmartincurry.com's pass-through (vercel.json in the homepage repo, 18 Dec 2026).
+     their files come through the site's own pass-through (/img/ on openartchive.com, its Vercel project; 18 Dec 2026).
      Wall tiles never use it. The Library of Congress serves the same file with CORS from tile.loc.gov. */
   (function () {
     const MAP = { 'openaccess-cdn.clevelandart.org': 'cle', 'images.metmuseum.org': 'met', 'kokoelma.kansallisgalleria.fi': 'fng',
       'images-assets.nasa.gov': 'nasa', 'collections-images.lacma.org': 'lacma', 'resources.digicult-museen.net': 'dcm' };   // added 19 Dec 2026
-    const base = () => window.__pvImgProxy || (location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
+    const base = () => window.__pvImgProxy || (location.hostname === 'openartchive.com' ? '/img/' : location.hostname === 'www.paulmartincurry.com' ? '/artchive/img/' : '');
     window.pvCors = function (u) {
       if (!u || typeof u !== 'string') return u;
       if (u.startsWith('https://cdn.loc.gov/service/')) return 'https://tile.loc.gov/storage-services/' + u.slice(20);
@@ -2378,6 +2397,8 @@
     .pv-faq { display: inline-block; margin-top: 22px; font-size: 0.7rem; letter-spacing: var(--ui-track, 0.16em); text-transform: uppercase; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid transparent; opacity: 0; transition: opacity 700ms ease 1100ms, color 200ms, border-color 200ms; }
     .pv-welcome.show .pv-faq { opacity: 1; }
     .pv-faq:hover, .pv-faq:focus-visible { color: var(--text); border-bottom-color: var(--border-active); }
+    .pv-letters-past { font-size: 0.8rem; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--border); }   /* Buttondown's archive (Paul, 19 Dec 2026) */
+    .pv-letters-past:hover, .pv-letters-past:focus-visible { color: var(--text); }
     .pv-letters-msg { margin: 8px 0 0 !important; font-size: 0.8rem !important; color: var(--text-muted) !important; min-height: 1em; }
     @media (prefers-reduced-motion: reduce) { .pv-welcome, .pv-welcome * { transition-duration: 1ms !important; transition-delay: 0ms !important; } }
     /* slow tips and board delete (23 Nov 2026) */
@@ -2423,10 +2444,11 @@
     html.pv-can-share #lbShareBtn { display: inline-block !important; }
     /* zoom into an open work (23 Nov 2026) */
     .stage-image-wrap.pv-zoomable { cursor: zoom-in; touch-action: none; }
-    .stage-image-wrap.pv-zoomed { cursor: grab; overflow: visible; z-index: 5; }
+    .stage-image-wrap.pv-zoomed { cursor: zoom-out; overflow: visible; z-index: 5; }
     .stage-image-wrap.pv-zoomed.pv-panning { cursor: grabbing; }
     .stage-image-wrap #lbImage.pv-zt { transition: opacity 0.32s ease !important; will-change: transform; }
-    .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease, transform 0.32s cubic-bezier(.22,.61,.36,1) !important; }
+    .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease, transform 0.36s cubic-bezier(.22,1,.36,1) !important; }
+    @media (prefers-reduced-motion: reduce) { .stage-image-wrap #lbImage.pv-zt.pv-zease { transition: opacity 0.32s ease !important; } }
     .pv-zoomhint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); font-size: 0.68rem; letter-spacing: .14em; text-transform: uppercase;
       color: rgba(234,232,227,.75); background: rgba(11,11,12,.55); padding: 6px 10px; pointer-events: none; opacity: 0; transition: opacity 300ms ease; z-index: 5; }
     .pv-zoomhint.on { opacity: 1; }
@@ -2434,6 +2456,16 @@
     #pvBoot span { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--text); font-size: 1.15rem; letter-spacing: 0.32em; opacity: .85; animation: pvBootIn 900ms ease both; }
     #pvBoot.gone { opacity: 0; }
     @keyframes pvBootIn { from { opacity: 0; } to { opacity: .85; } }
+    /* Touch screens (polish pass, 19 Dec 2026): no gray tap flash; a quiet dim while a finger is down instead. Hover-only
+       effects (the title over a picture, the slight zoom, the lifted card) stay off, because a tap left them stuck on. */
+    html { -webkit-tap-highlight-color: transparent; }
+    @media (hover: none) {
+      button:active, a:active, [role="button"]:active, .art-piece:active .art-frame, .art-piece:active .pocket-poet-cover { opacity: .62; transition: opacity 0s; }
+      .art-piece:hover .art-frame img, .art-piece:hover .art-frame img.img-loaded { transform: none; }
+      .art-piece:hover .pocket-poet-cover { transform: none; border-color: var(--border); }
+      .gallery-grid.pure-wall .art-piece:has(> .art-frame):hover .art-caption { opacity: 0; }
+      .art-piece .art-frame, .art-piece .pocket-poet-cover { transition: opacity .28s ease; }
+    }
     .aside-footer .footer-row:not(:has(#lbHighResLink, #lbSourceLink, #lbShareBtn)):not(.pv-icrow) { display: none !important; }   /* Share's row was caught by this and never showed, phones included (fixed 25 Nov 2026) */
     .pv-like { margin: 22px 0 6px; }
     .pv-near { margin-top: 22px; }
@@ -3053,7 +3085,25 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
 </head>
 <body>
   <script>try { if (localStorage.getItem('pvLight') === '1') document.body.classList.add('light-wall'); } catch (e) {}</script>
-  <div id="pvBoot" aria-hidden="true"><span>THE ARTCHIVE</span></div>
+  <div id="pvBoot" aria-hidden="true"><span>THE OPEN ARTCHIVE</span></div>
+  <script>
+  // First visit only (Paul, 19 Dec 2026): the long name, THE OPEN ART ARCHIVE, folds into the short one while the wall loads.
+  // The curtain waits for the fold, at most about a second from the start; every later visit shows the still name as before.
+  (function () {
+    try {
+      if (localStorage.getItem('pvFoldSeen') === '1' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+      localStorage.setItem('pvFoldSeen', '1');
+      var b = document.getElementById('pvBoot'), sp = b && b.querySelector('span'); if (!sp || !sp.animate) return;
+      sp.innerHTML = 'THE OPEN ART<i style="display:inline-block;overflow:hidden;white-space:pre;vertical-align:bottom;font-style:normal"> AR</i>CHIVE';
+      sp.style.animation = 'pvBootIn 220ms ease both'; sp.style.whiteSpace = 'nowrap';
+      var full = sp.getBoundingClientRect().width, room = (window.innerWidth || 360) - 44;
+      if (full > room) sp.style.fontSize = (parseFloat(getComputedStyle(sp).fontSize) * room / full).toFixed(2) + 'px';   // a narrow phone
+      var g = sp.querySelector('i'), w = g.getBoundingClientRect().width;
+      var a = g.animate([{ width: w + 'px', opacity: 1, offset: 0 }, { width: w + 'px', opacity: 1, offset: 0.42 }, { width: '0px', opacity: 0, offset: 1 }], { duration: 950, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
+      window.__pvBootHold = new Promise(function (res) { a.onfinish = res; a.oncancel = res; setTimeout(res, 1100); });
+    } catch (e) {}
+  })();
+  </script>
 
   <!-- Hidden SVG Filter for 2-Ink Risograph / Duotone Stage Lens -->
   <svg style="position:absolute; width:0; height:0; pointer-events:none;" aria-hidden="true">
@@ -3081,8 +3131,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   <header>
     <div class="nav-primary">
       <div class="brand-cluster">
-        <div class="brand" id="resetAllBtn" title="Return to The Artchive">
-          <span class="brand-title">THE ARTCHIVE</span>
+        <div class="brand" id="resetAllBtn" title="Return to The Open Artchive">
+          <span class="brand-title">THE OPEN ARTCHIVE</span>
           <span class="brand-count" id="visibleCount" style="display:none;"></span>
         </div>
       </div>
@@ -3095,7 +3145,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
             class="header-search-input"
             id="searchInput"
             placeholder=""
-            aria-label="Search The Artchive by artist, mood, subject, color, era, medium, or poems"
+            aria-label="Search The Open Artchive by artist, mood, subject, color, era, medium, or poems"
             autocomplete="off"
             spellcheck="false"
           />
@@ -3586,13 +3636,13 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
   </div>
 
 
-  <script src="data/wall.js?v=051b4f28e2"></script>
+  <script src="data/wall.js?v=b933132b71"></script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
     // A #w/, #b= or ?q= arrival needs the whole library before the app starts, so it loads both now, as before.
     (function () {
-      var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = 'data/rest.js?' + v;
+      var s = document.querySelector('script[src*="data/wall.js"]'), v = (s && s.src.split('?')[1]) || '', u = window.pvDataUrl('data/rest.js?' + v);
       if (/^#(w\/|b=|c=|cut$)/.test(location.hash) || /[?&]q=/.test(location.search)) document.write('<script src="' + u + '"><\/script>');
       else window.__pvRestSrc = u;
     })();
@@ -4865,8 +4915,17 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const level = () => { const j = bestPair(); return Math.abs(H[j] - H[j + 1]) <= colW * 0.3; };
       let wait = [];   // [card index, places waited]
       const tryWaiting = (force) => { wait = wait.filter(([k, n]) => { if (force || n >= 3 || level()) { placeTwo(k); return false; } return true; }); };
+      // A card already on the wall keeps its column (19 Dec 2026): a font arriving or a picture failing moves cards up or down
+      // in their own column instead of dealing them into new ones, which read as tiles jumping across the screen.
+      const kept = k => { const m = cards[k].dataset.mc; if (!m) return -1; const [n, c] = m.split(':').map(Number); return n === cols && c >= 0 && c + spans[k] <= cols ? c : -1; };
       for (let k = 0; k < cards.length; k++) {
         if (!hs[k]) { pos[k] = [0, 0]; continue; }   // a hidden card (its picture failed) takes no room
+        const c0 = cards[k].classList.contains('pv-wordsline') ? -1 : kept(k);
+        if (c0 >= 0) {
+          if (spans[k] === 2) { const t = Math.max(H[c0], H[c0 + 1]); pos[k] = [c0, t]; H[c0] = H[c0 + 1] = t + hs[k] + rowGap; }
+          else { pos[k] = [c0, H[c0]]; H[c0] += hs[k] + rowGap; }
+          continue;
+        }
         if (cards[k].classList.contains('pv-wordsline')) {   // the words-only line runs the full width under everything above it
           tryWaiting(true); const t = Math.max(...H); pos[k] = [0, t]; H.fill(t + hs[k] + rowGap); continue;
         }
@@ -4875,7 +4934,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         wait.forEach(x => x[1]++); tryWaiting(false);
       }
       tryWaiting(true);
-      cards.forEach((el, k) => { const [c, t] = pos[k]; el.style.left = (c * (colW + colGap)) + 'px'; el.style.top = t + 'px'; });
+      cards.forEach((el, k) => { const [c, t] = pos[k]; el.style.left = (c * (colW + colGap)) + 'px'; el.style.top = t + 'px'; if (hs[k]) el.dataset.mc = cols + ':' + c; });
       galleryGrid.style.height = Math.max(0, Math.max(...H) - rowGap) + 'px';
     }
     window.pvMasonLayout = masonLayout;
@@ -6225,14 +6284,14 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
         }
       }
       const nImg = files.length;
-      let txt = `The Artchive — download pile\n${new Date().toISOString().slice(0, 10)}\n\n` + credits.join('\n\n');
+      let txt = `The Open Artchive — download pile\n${new Date().toISOString().slice(0, 10)}\n\n` + credits.join('\n\n');
       if (missed.length) txt += `\n\n\nThese holders would not hand the file to the browser. Open each link to save it:\n\n` + missed.join('\n\n');
       if (lines.length) txt += `\n\n\nThe writing on this board is in lines.txt.`;
       if (nImg || missed.length) files.push({ name: 'credits.txt', data: new TextEncoder().encode(txt + '\n') });
       if (lines.length) {
         const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
         const lt = lines.map(w => [String(w.hook || '').trim(), '', '— ' + [w.artist, w.title, w.dateLabel].filter(Boolean).join(', ') + (w.translator ? ` (tr. ${w.translator})` : ''),
-          WR[w.wr] || 'Public domain', w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : ''].filter((x, k) => k === 1 || x).join('\n')).join('\n\n* * *\n\n');
+          WR[w.wr] || 'Public domain', w.slug ? `https://openartchive.com/w/${w.slug}.html` : ''].filter((x, k) => k === 1 || x).join('\n')).join('\n\n* * *\n\n');
         files.push({ name: 'lines.txt', data: new TextEncoder().encode(lt + '\n') });
       }
       const blob = makeZip(files);
@@ -6283,7 +6342,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
       const firstSize = d => String(d || '').replace(/^(framed|unframed|overall|image|sheet|plate)\s*:\s*/i, '').split(/;\s*(?:framed|unframed|overall|sheet|image|plate|mount)\s*:/i)[0].trim();
       const WR = { q: 'Quoted from a book still in copyright: fine to read and share, not free to reuse', nc: 'Free for non-commercial use, with credit to the translator', nd: 'Free to share unchanged, with credit to the translator', by: 'Free to use with credit to the translator', us: 'Public domain in the United States' };
       const page = w => {
-        const slug = w.slug ? `https://www.paulmartincurry.com/artchive/w/${w.slug}.html` : '';
+        const slug = w.slug ? `https://openartchive.com/w/${w.slug}.html` : '';
         return slug ? `<a href="${E(slug)}">${E(slug.replace(/^https:\/\/www\./, ''))}</a>` : '';
       };
       const cards = saved.map((w, i) => {
@@ -6303,7 +6362,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}body.light-wall .pv-p
           <div class="r">${E(rights)}</div>${w.note ? `<p class="note">${E(w.note)}</p>` : ''}<div class="lk">${page(w)}${file}</div></div>`;
       }).join('');
       const date = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
-      const doc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${E(board)} · The Artchive</title>
+      const doc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${E(board)} · The Open Artchive</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f1ece3;--ink:#161514;--mute:#6f6a60;--line:#d9d3c6}
@@ -6323,7 +6382,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 @media (max-width:720px){body{padding:24px}.grid{grid-template-columns:1fr}}
 @media print{@page{margin:14mm}body{padding:0;background:#fff;color:#111}body.dark{background:#0b0b0c}.tools{display:none}.lk a{color:inherit;text-decoration:none}}
 </style></head><body>
-<header><div><h1>${E(board)}</h1><div class="meta">The Artchive · ${saved.length} ${saved.length === 1 ? 'work' : 'works'} · ${E(date)}</div></div>
+<header><div><h1>${E(board)}</h1><div class="meta">The Open Artchive · ${saved.length} ${saved.length === 1 ? 'work' : 'works'} · ${E(date)}</div></div>
 <div class="tools"><button type="button" class="on" data-l="paper">Paper</button><button type="button" data-l="dark">Dark</button><button type="button" data-p>Print or save as PDF</button></div></header>
 <div class="grid">${cards}</div>
 <script>document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark',b.dataset.l==='dark');document.querySelectorAll('[data-l]').forEach(x=>x.classList.toggle('on',x===b));});document.querySelector('[data-p]').onclick=()=>print();<\/script>
@@ -7963,7 +8022,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       // The back button closes an open work instead of leaving the site (23 Nov 2026): opening a work from the wall
       // adds one history step; paging to the next work replaces it; closing takes the step back.
       let pushed = false, popping = false;
-      const BASE_TITLE = 'The Artchive';
+      const BASE_TITLE = 'The Open Artchive';
       const origOpen = openLightbox;
       openLightbox = function (index) {
         const scrollY = window.scrollY;
@@ -9221,17 +9280,17 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // someone arrives by a link to one work or a board, so they see what was sent to them first); the "i" icon brings it back.
   (function welcome() {
     const card = document.createElement('div'); card.className = 'pv-welcome'; card.hidden = true;
-    card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', 'Welcome to The Artchive');
+    card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', 'Welcome to The Open Artchive');
     card.innerHTML = `<div class="pv-welcome-in">
-      <h2>Welcome to The Artchive.</h2>
-      <p><span class="pv-wrap">An archive of public domain art, works, and words actively sourced from international museums and institutions.</span><span>Use as inspiration and/or material.</span><span>Use as high-quality prints and/or wallpapers.</span><span>Use as art.</span><span class="pv-wrap pv-suggest">Suggest public domain additions or new features <a class="pv-mail" href="mailto:curator.theartchive@gmail.com">curator.theartchive@gmail.com</a></span></p>
+      <h2>Welcome to The Open Artchive.</h2>
+      <p><span class="pv-wrap">An archive of public domain art, works, and words actively sourced from international museums and institutions.</span><span>Use as inspiration and/or material.</span><span>Use as high-quality prints and/or wallpapers.</span><span>Use as art.</span><span class="pv-wrap pv-suggest">Suggest public domain additions or new features <a class="pv-mail" href="mailto:curator@openartchive.com">curator@openartchive.com</a></span></p>
     </div>`;
     document.body.appendChild(card);
     // Letters (10 Dec 2026): an email signup under the welcome lines, only once a Buttondown username is set in site-config.js.
     const BD = (window.ARTCHIVE || {}).buttondown;
     if (BD) {
       const f = document.createElement('form'); f.className = 'pv-letters'; f.noValidate = true;
-      f.innerHTML = '<label for="pvLetterEmail">Sign up for The Artchive newsletter for Color of the Week collections, regional highlights from all around the world, and more.</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p>';
+      f.innerHTML = '<label for="pvLetterEmail">Sign up for Open Letters and get inspiration in your inbox twice a week. Carefully chosen works curated by color, theme, or region.</label><div><input id="pvLetterEmail" type="email" name="email" autocomplete="email" aria-label="Your email" required><button type="submit">Sign up</button></div><p class="pv-letters-msg" aria-live="polite"></p><a class="pv-letters-past" href="https://buttondown.com/' + encodeURIComponent(BD) + '/archive" target="_blank" rel="noopener">Past letters</a>';
       card.querySelector('.pv-welcome-in').appendChild(f);
       ['click', 'wheel', 'touchmove'].forEach(ev => f.addEventListener(ev, e => e.stopPropagation(), { passive: ev !== 'click' }));
       const msg = f.querySelector('.pv-letters-msg'), inp = f.querySelector('input');
@@ -9350,7 +9409,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const off = !p || wrongWall || state.onlySaved || sharedBoard || (state.spatialView && state.spatialView !== 'wall') || g.style.display === 'none';
     if (!off) {
       const el = document.createElement('article'); el.className = 'art-piece pv-placard';
-      el.setAttribute('aria-label', 'Not in The Artchive');
+      el.setAttribute('aria-label', 'Not in The Open Artchive');
       // One click to where it can be seen. The label says what the link is: the holder's own page, the Wikipedia article
       // (see it, for a picture; read about it, for a film or a poem), or a Wikipedia search when no page is on file.
       const where = p.k === 'hold' ? 'See it at ' + (p.h || 'its holder').replace(/,.*$/, '') : p.k === 'wiki' ? 'See it on Wikipedia'
@@ -9360,10 +9419,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       // The reason line is left off (`s`) where it could be wrong: a maker born before 1910 may have early work that is free.
       if (p.x) {
         const here = WORKS.some(w => w.artist === p.a);
-        el.innerHTML = `<div class="pp-eyebrow">Not in The Artchive</div><h3>${esc(p.a)}</h3>` +
+        el.innerHTML = `<div class="pp-eyebrow">Not in The Open Artchive</div><h3>${esc(p.a)}</h3>` +
           (p.s ? '' : `<p class="pp-why">${here ? 'Only their free work is here. The rest isn’t free to use yet.' : 'Everything here is free to use. Their work isn’t yet.'}</p>`) + link;
       } else {
-        el.innerHTML = `<div class="pp-eyebrow">Not in The Artchive</div><h3>${esc(p.t)}</h3>` +
+        el.innerHTML = `<div class="pp-eyebrow">Not in The Open Artchive</div><h3>${esc(p.t)}</h3>` +
           `<p class="pp-meta">${esc([p.a, p.d].filter(Boolean).join(', '))}</p>` + (p.h ? `<p class="pp-meta">${esc(p.h)}</p>` : '') +
           (p.s ? '' : `<p class="pp-why">Everything here is free to use. This one isn’t yet.</p>`) + link;
       }
@@ -9675,7 +9734,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // Three special kinds of entry (17 Dec 2026; tools/search/lexicon_groups.py, near.py):
   //   "@Name, Name"  a group of makers ("women artists"): their works lead, and the typed words stop counting as title matches
   //   "=words"       a use, not a subject ("album cover"): the search runs on these words, wherever the phrase sits
-  //   _near[maker]   under a Not in The Artchive placard: the search runs on what sits nearest to that maker's work
+  //   _near[maker]   under a Not in The Open Artchive placard: the search runs on what sits nearest to that maker's work
   const FILLER = new Set('something anything for a an the i im need want looking look ideas idea inspiration inspo my me find show give art artwork image images picture pictures of to on some cool good like that would work as make making with and in'.split(' '));
   let useKeys = null;
   // "Who made it" searches (17 Dec 2026): the picture cannot answer these, so the maker's record does.
@@ -10038,7 +10097,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 // First load (23 Nov 2026): the wordmark holds the screen while the library downloads, then gives way to the wall.
 (function bootFade() {
   const b = document.getElementById('pvBoot'); if (!b) return;
-  requestAnimationFrame(() => requestAnimationFrame(() => { b.classList.add('gone'); setTimeout(() => b.remove(), 700); }));
+  const lift = () => requestAnimationFrame(() => requestAnimationFrame(() => { b.classList.add('gone'); setTimeout(() => b.remove(), 700); }));
+  if (window.__pvBootHold) window.__pvBootHold.then(lift); else lift();   // a first visit lets the name finish folding (19 Dec 2026)
 })();
 
 // A search link (?q=) runs that search on arrival.
@@ -10056,8 +10116,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 (function zoomer() {
   const wrap = document.getElementById('stageImageWrap'), img = document.getElementById('lbImage');
   if (!wrap || !img) return;
-  const MAX = 8;
-  let s = 1, tx = 0, ty = 0, hiTried = null, hint = null, hintShown = false;
+  const MAX = 8, ZOOM1 = 2.5;
+  let s = 1, tx = 0, ty = 0, hiTried = null;
   const cur = () => state.currentList[state.activeWorkIndex];
   const isArt = () => { const w = cur(); return !!(w && w.itemType !== 'literature' && document.getElementById('lightbox').classList.contains('open')); };
   function bigSrc(w, level) {
@@ -10121,17 +10181,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (cur() !== w || pre.naturalWidth <= img.naturalWidth) return;
       const bw = img.offsetWidth, bh = img.offsetHeight;
       img.style.width = bw + 'px'; img.style.height = bh + 'px';   // same box, sharper file
-      const keep = img.onload; img.onload = null; img.src = big; setTimeout(() => { img.onload = keep; }, 0);
+      const swap = () => { if (cur() !== w) return; const keep = img.onload; img.onload = null; img.src = big; setTimeout(() => { img.onload = keep; }, 0); };
+      if (pre.decode) pre.decode().then(swap, swap); else swap();   // decoded first, so the sharper file never shows as a blank frame
     };
     pre.src = big;
-  }
-  function showHint() {
-    if (hintShown || matchMedia('(hover: none)').matches) return;
-    try { if (localStorage.getItem('pvZoomHint')) { hintShown = true; return; } } catch (e) {}
-    hint = hint || Object.assign(document.createElement('div'), { className: 'pv-zoomhint', textContent: 'Pinch or double-click to zoom' });
-    wrap.appendChild(hint); requestAnimationFrame(() => hint.classList.add('on'));
-    setTimeout(() => hint && hint.classList.remove('on'), 2600);
-    hintShown = true; try { localStorage.setItem('pvZoomHint', '1'); } catch (e) {}
   }
   // a new work starts unzoomed, in its own box
   const o = openLightbox;
@@ -10140,7 +10193,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     img.style.transform = ''; img.style.width = ''; img.style.height = ''; img.classList.remove('pv-zt', 'pv-zease'); wrap.classList.remove('pv-zoomed');
     const r = o.apply(this, arguments);
     wrap.classList.toggle('pv-zoomable', isArt());
-    if (isArt()) setTimeout(showHint, 900);
     return r;
   };
   // trackpad pinch arrives as a wheel event with ctrlKey; two-finger scroll pans while zoomed
@@ -10159,15 +10211,31 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   wrap.addEventListener('pointerdown', (e) => {
     if (!isArt() || s <= 1 || e.pointerType === 'touch') return;
     e.preventDefault(); e.stopImmediatePropagation();
-    drag = { x: e.clientX - tx, y: e.clientY - ty, moved: false }; wrap.classList.add('pv-panning');
+    drag = { x: e.clientX - tx, y: e.clientY - ty, x0: e.clientX, y0: e.clientY, moved: false };
   }, { capture: true });
-  window.addEventListener('pointermove', (e) => { if (!drag) return; tx = e.clientX - drag.x; ty = e.clientY - drag.y; drag.moved = true; apply(); });
+  // a press that travels is a look around; one that stays put is a click, which steps back out (19 Dec 2026)
+  window.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    if (!drag.moved) { if (Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0) < 4) return; drag.moved = true; wrap.classList.add('pv-panning'); img.classList.remove('pv-zease'); }
+    tx = e.clientX - drag.x; ty = e.clientY - drag.y; apply();
+  });
   window.addEventListener('pointerup', () => { if (drag) { wrap.classList.remove('pv-panning'); setTimeout(() => { drag = null; }, 0); } });
-  wrap.addEventListener('click', (e) => { if (drag && drag.moved) { e.stopImmediatePropagation(); e.preventDefault(); } }, { capture: true });
-  wrap.addEventListener('dblclick', (e) => {
-    if (!isArt()) return; e.preventDefault(); e.stopImmediatePropagation();
-    if (s > 1) reset(true); else zoomAt(2.5, e.clientX, e.clientY, true);
+  window.addEventListener('pointercancel', () => { if (drag) { wrap.classList.remove('pv-panning'); drag = null; } });
+  // One click looks closer, at the spot clicked; one more click steps back (Paul, 19 Dec 2026: the cursor is a magnifying
+  // glass, so a click should investigate). A mouse or pen only: a finger pinches or double-taps, below.
+  let lastPT = 'mouse', lastTouch = 0;
+  wrap.addEventListener('pointerdown', (e) => { lastPT = e.pointerType || 'mouse'; }, { capture: true });
+  wrap.addEventListener('touchstart', () => { lastTouch = Date.now(); }, { capture: true, passive: true });
+  wrap.addEventListener('click', (e) => {
+    if (drag && drag.moved) { e.stopImmediatePropagation(); e.preventDefault(); return; }
+    if (!isArt() || state.eyedropperActive || (e.pointerType || lastPT) === 'touch' || Date.now() - lastTouch < 800) return;
+    if (e.target.closest && e.target.closest('button, a')) return;
+    if (s > 1) { e.stopImmediatePropagation(); e.preventDefault(); if (e.detail < 2) reset(true); return; }
+    if (e.target !== img) return;   // the empty stage around the picture still closes the work
+    e.stopImmediatePropagation(); e.preventDefault();
+    if (e.detail < 2) zoomAt(ZOOM1, e.clientX, e.clientY, true);   // the second click of a double-click is not a step back out
   }, { capture: true });
+  wrap.addEventListener('dblclick', (e) => { if (isArt()) { e.preventDefault(); e.stopImmediatePropagation(); } }, { capture: true });
   // touch: two fingers pinch, one finger pans while zoomed, double-tap jumps
   let t0 = null, lastTap = 0;
   const dist = (a, b) => Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
@@ -10322,7 +10390,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // a credit line ready to paste (11 Dec 2026)
     function creditLine(w) {
       const head = [w.title, w.artist && !/^maker unknown$/i.test(w.artist) ? w.artist : '', w.dateLabel].filter(Boolean).join(', ');
-      const link = w.slug ? 'https://www.paulmartincurry.com/artchive/w/' + w.slug + '.html' : '';
+      const link = w.slug ? 'https://openartchive.com/w/' + w.slug + '.html' : '';
       return [head + '.', w.museum ? w.museum + '.' : '', w.photoCredit ? 'Photo: ' + w.photoCredit + '.' : '', (w.sourceUrl && /^https?:/.test(w.sourceUrl) ? 'Source record: ' + w.sourceUrl : '')].filter(Boolean).join(' ');   // 19 Dec 2026 (Paul): the credit names the work and the holder only, nothing of ours   // 11 Dec 2026: the holder's record, for creators who need proof
     }
     window.pvCreditLine = creditLine;
@@ -10582,7 +10650,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="249404137f">
+<script id="pvDoors" data-jsv="2caad40683">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -10604,7 +10672,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // collages, with one quiet switch to take it off. One setting for every room (localStorage pvMark = '0' is off). A room puts
   // window.pvMarkHtml() in its export panel and redraws on the document event artchive:mark. Prints never carry our name.
   window.pvMark = function () { try { return localStorage.getItem('pvMark') !== '0'; } catch (e) { return true; } };
-  window.pvMarkHtml = function () { return '<label class="pv-mark-tg"><input type="checkbox" data-pvmark' + (window.pvMark() ? ' checked' : '') + '> Show \u201cThe Artchive\u201d</label>'; };
+  window.pvMarkHtml = function () { return '<label class="pv-mark-tg"><input type="checkbox" data-pvmark' + (window.pvMark() ? ' checked' : '') + '> Show \u201cThe Open Artchive\u201d</label>'; };
   document.addEventListener('change', (e) => { const t = e.target; if (!t || !t.matches || !t.matches('[data-pvmark]')) return;
     try { localStorage.setItem('pvMark', t.checked ? '1' : '0'); } catch (er) {}
     document.querySelectorAll('[data-pvmark]').forEach(c => { c.checked = t.checked; });
@@ -10887,5 +10955,193 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 .pv-pr-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#a29e95;font:300 30px/1 Inter,sans-serif;cursor:pointer;transition:opacity .3s}
 .pv-pr-idle .pv-pr-x,.pv-pr-idle .pv-pr-n{opacity:0}
 </style>
+<style id="pvPolishStyles">
+/* Polish pass (Paul's picks, 19 Dec 2026). See docs/FEATURES.md, Polish pass. */
+/* 1. The wall's own copy of a picture stands in while the big file loads. */
+#lbImage.pv-standin { opacity: 1 !important; background-repeat: no-repeat; background-size: 100% 100%; }
+/* 2. The tapped tile travels into the open work and back. */
+.pv-flyer { position: fixed; z-index: 150; margin: 0; pointer-events: none; object-fit: fill; will-change: transform; transform-origin: 0 0; }
+.lightbox.pv-gliding .stage-image-wrap { transform: none !important; opacity: 1 !important; transition: none !important; }
+.lightbox.pv-gliding #lbImage { visibility: hidden; }
+/* 4. Swiping between works on a touch screen. */
+.lightbox.pv-swiping .stage-image-wrap, .lightbox.pv-swiping .stage-reading-wrap { transition: none !important; }
+/* 6. A tile sinks a little while it is pressed. */
+.art-piece .art-frame, .art-piece .pocket-poet-cover { transition: transform .28s cubic-bezier(.22,1,.36,1), opacity .28s ease, border-color .25s ease; }
+.art-piece:active .art-frame, .art-piece:active .pocket-poet-cover, .art-piece:hover:active .pocket-poet-cover { transform: scale(.97); transition-duration: .07s; }
+@media (prefers-reduced-motion: reduce) { .art-piece:active .art-frame, .art-piece:active .pocket-poet-cover { transform: none; } }
+</style>
+<script id="pvPolish">
+// Polish pass (Paul's picks, 19 Dec 2026): the wall's picture stands in at once when a work opens, the tapped tile travels
+// into the open work and back, a touch screen swipes between works, and Android ticks once on Save.
+(function pvPolish() {
+  const lb = document.getElementById('lightbox'), stage = document.getElementById('lightboxStage');
+  const wrap = document.getElementById('stageImageWrap'), reading = document.getElementById('stageReadingWrap'), img = document.getElementById('lbImage');
+  if (!lb || !stage || !wrap || !img || typeof openLightbox !== 'function') return;
+  const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isOpen = () => lb.classList.contains('open');
+  const cur = () => state.currentList[state.activeWorkIndex];
+  const esc = s => (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/"/g, '\\"');
+  const plain = w => !!(w && w.itemType !== 'literature' && !w.isDetailClip && !w.fairUse && w.ar > 0);
+  // the tile on the wall for a work, if its picture has arrived
+  function tileImg(w) {
+    if (!w || !w.id) return null;
+    const im = document.querySelector('#galleryGrid .art-piece[data-wid="' + esc(w.id) + '"] .art-frame img');
+    return im && im.complete && im.naturalWidth > 0 ? im : null;
+  }
+  // how wide the stored file is, where its address says so (Commons "960px-", IIIF "/full/843,/")
+  function fileW(u) {
+    let m = String(u || '').match(/\/(\d{3,4})px-[^/]+$/); if (m) return +m[1];
+    m = String(u || '').match(/\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/!?(\d{3,4}),\d*\//); if (m) return +m[1];
+    return 0;
+  }
+  // the box the big file will take: its own shape, inside the room the stage allows
+  function boxFor(w) {
+    const cs = getComputedStyle(stage), ics = getComputedStyle(img);
+    let maxW = stage.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+    let maxH = parseFloat(ics.maxHeight); if (!(maxH > 0)) maxH = innerHeight - 155;
+    const fw = fileW(w.imageUrl); if (fw) { maxW = Math.min(maxW, fw); maxH = Math.min(maxH, fw / w.ar); }
+    let bw = maxW, bh = bw / w.ar; if (bh > maxH) { bh = maxH; bw = bh * w.ar; }
+    return bw > 40 && bh > 40 ? [Math.round(bw), Math.round(bh)] : null;
+  }
+  let standFor = null;
+  function clearStand() {
+    if (!standFor) return; standFor = null;
+    img.classList.remove('pv-standin'); img.style.backgroundImage = '';
+    if (!wrap.classList.contains('pv-zoomed')) { img.style.width = ''; img.style.height = ''; }
+  }
+  img.addEventListener('load', clearStand); img.addEventListener('error', clearStand);
+  window.addEventListener('resize', () => { if (!standFor || wrap.classList.contains('pv-zoomed')) return; const box = boxFor(standFor); if (box) { img.style.width = box[0] + 'px'; img.style.height = box[1] + 'px'; } endFly(); });
+  function standIn(w) {
+    clearStand();
+    if (!plain(w) || (img.complete && img.naturalWidth > 0)) return false;
+    const t = tileImg(w), box = t && boxFor(w); if (!box) return false;
+    standFor = w;
+    img.style.width = box[0] + 'px'; img.style.height = box[1] + 'px';
+    img.style.backgroundImage = 'url("' + (t.currentSrc || t.src).replace(/"/g, '%22') + '")';
+    img.classList.add('pv-standin'); img.classList.remove('lb-img-pending');
+    return true;
+  }
+
+  // ---- the tile travels ----
+  let flyer = null, fromTile = null, closeAsk = 0;
+  function endFly() { if (flyer) { flyer.remove(); flyer = null; } lb.classList.remove('pv-gliding'); document.querySelectorAll('.art-piece.pv-away').forEach(e => { e.classList.remove('pv-away'); e.style.visibility = ''; }); }
+  function fly(src, from, to, clip, back, tile) {
+    endFly();
+    lb.classList.add('pv-gliding'); if (tile) { tile.classList.add('pv-away'); tile.style.visibility = 'hidden'; }
+    const f = flyer = document.createElement('img'); f.className = 'pv-flyer'; f.alt = ''; f.src = src;
+    Object.assign(f.style, { left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px', clipPath: clip || '' });
+    document.body.appendChild(f);
+    const a = `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`;
+    const an = f.animate([{ transform: a }, { transform: 'none' }], { duration: back ? 280 : 320, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'both' });
+    const fin = () => { if (flyer === f) endFly(); };
+    an.onfinish = fin; an.oncancel = fin; setTimeout(fin, 600);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('#galleryGrid .art-piece');
+    fromTile = a ? { el: a, t: performance.now() } : null;
+    const bare = e.target.id === 'lightboxStage' || e.target.id === 'stageImageWrap';
+    if (bare && flyer && isOpen()) { e.stopPropagation(); e.preventDefault(); return; }   // a second tap while the tile is still landing is not a close
+    if (bare || (e.target.closest && e.target.closest('#stageBackBtn, #lbCloseBtn'))) closeAsk = performance.now();
+  }, true);
+  window.addEventListener('keydown', e => { if (e.key === 'Escape') closeAsk = performance.now(); }, true);
+  let openedAt = 0;   // an impatient double tap on a tile opens the work once; it does not also zoom it
+  document.addEventListener('dblclick', e => { if (isOpen() && (flyer || performance.now() - openedAt < 450)) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+  const o = openLightbox;
+  openLightbox = function (index) {
+    const was = isOpen(), prev = cur();
+    const r = o.apply(this, arguments);
+    const w = state.currentList[index];
+    if (!w || state.activeWorkIndex !== index) return r;
+    if (was && prev === w && !standFor) return r;   // the same work redrawn (its details arrived): leave the picture alone
+    if (!was) openedAt = performance.now();
+    const stood = standIn(w);
+    if (!was && (stood || (plain(w) && img.complete && img.naturalWidth > 0)) && !calm() && fromTile && performance.now() - fromTile.t < 500 && fromTile.el.dataset.wid === w.id) {
+      const t = tileImg(w), tile = fromTile.el;
+      lb.classList.add('pv-gliding');   // the stage sits where it will end up while it is measured
+      const to = img.getBoundingClientRect(), from = t.getBoundingClientRect();
+      lb.classList.remove('pv-gliding');
+      if (to.width > 40 && from.width > 8) fly(t.currentSrc || t.src, from, to, img.style.clipPath, false, tile);
+    }
+    fromTile = null;
+    return r;
+  };
+  const c = closeLightbox;
+  closeLightbox = function () {
+    const w = cur(), asked = performance.now() - closeAsk < 120; closeAsk = 0;
+    let plan = null;
+    const ready = img.complete && img.naturalWidth > 0;   // not so for a moment after a zoom swaps in the sharper file; the tile's copy flies then
+    if (asked && isOpen() && !flyer && !calm() && plain(w) && !wrap.classList.contains('pv-zoomed')) {
+      const t = tileImg(w);
+      if (t) {
+        const from = img.getBoundingClientRect(), to = t.getBoundingClientRect();
+        if (from.width > 40 && to.width > 8 && to.bottom > 0 && to.top < innerHeight) plan = { src: (standFor === w || !ready) ? (t.currentSrc || t.src) : (img.currentSrc || img.src), from, to, tile: t.closest('.art-piece'), clip: img.style.clipPath };
+      }
+    }
+    if (!plan) endFly();
+    const r = c.apply(this, arguments);
+    if (plan && plan.tile.isConnected) {
+      fly(plan.src, plan.from, plan.to, plan.clip, true, plan.tile);
+    }
+    return r;
+  };
+
+  // ---- swipe between works (touch only; a zoomed picture pans instead) ----
+  let sw = null, busy = false;
+  const mover = () => (reading && reading.style.display !== 'none' && wrap.style.display === 'none') ? reading : wrap;
+  const zoomed = () => wrap.classList.contains('pv-zoomed') || (window.pvZoom && window.pvZoom.get().s > 1.01);
+  stage.addEventListener('touchstart', e => {
+    sw = null;
+    if (busy || !isOpen() || e.touches.length !== 1 || zoomed() || state.currentList.length < 2) return;
+    if (e.target.closest && e.target.closest('button, a, input, .pv-wall, .pv-detail-btn')) return;
+    const t = e.touches[0];
+    if (t.clientX < 22 || t.clientX > innerWidth - 22) return;   // the screen's edges belong to the browser's back and forward swipe
+    sw = { x: t.clientX, y: t.clientY, t: performance.now(), dx: 0, on: false, el: mover() };
+  }, { passive: true });
+  stage.addEventListener('touchmove', e => {
+    if (!sw) return;
+    if (e.touches.length !== 1 || zoomed()) { if (sw.on) { sw.el.style.transform = ''; sw.el.style.opacity = ''; lb.classList.remove('pv-swiping'); } sw = null; return; }
+    const t = e.touches[0], dx = t.clientX - sw.x, dy = t.clientY - sw.y;
+    if (!sw.on) {
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+      if (Math.abs(dx) < Math.abs(dy) * 1.3) { sw = null; return; }   // a vertical move is a scroll
+      sw.on = true; lb.classList.add('pv-swiping'); endFly();
+      if (sw.el.getAnimations) sw.el.getAnimations().forEach(a => a.cancel());   // the last work may still be settling in
+    }
+    e.preventDefault();
+    sw.dx = dx; sw.el.style.transform = `translateX(${dx}px)`; sw.el.style.opacity = String(Math.max(.35, 1 - Math.abs(dx) / ((stage.clientWidth || innerWidth) * 1.1)));
+  }, { passive: false });
+  const settle = (el, ms, tf, op) => new Promise(res => {
+    if (calm()) { el.style.transform = tf; el.style.opacity = op; res(); return; }
+    const a = el.animate([{ transform: getComputedStyle(el).transform === 'none' ? 'translateX(0)' : getComputedStyle(el).transform, opacity: getComputedStyle(el).opacity }, { transform: tf || 'translateX(0)', opacity: op === '' ? 1 : op }], { duration: ms, easing: 'cubic-bezier(.22,1,.36,1)' });
+    el.style.transform = tf; el.style.opacity = op; a.onfinish = a.oncancel = res; setTimeout(res, ms + 80);
+  });
+  function endSwipe() {
+    if (!sw) return; const s = sw; sw = null; if (!s.on) return;
+    const v = s.dx / Math.max(1, performance.now() - s.t), W = Math.min(innerWidth, stage.clientWidth || innerWidth), go = Math.abs(s.dx) > W * 0.28 || Math.abs(v) > 0.45;
+    if (!go) { settle(s.el, 220, '', '').then(() => { if (!sw || !sw.on) lb.classList.remove('pv-swiping'); }); return; }
+    const dir = s.dx < 0 ? 1 : -1, n = state.currentList.length; busy = true;
+    settle(s.el, 150, `translateX(${-dir * W * 0.9}px)`, '0').then(() => {
+      if (!isOpen()) { s.el.style.transform = ''; s.el.style.opacity = ''; lb.classList.remove('pv-swiping'); busy = false; return; }
+      s.el.style.transform = ''; s.el.style.opacity = '';
+      openLightbox((state.activeWorkIndex + dir + n) % n);
+      const el = mover(); el.style.transform = `translateX(${dir * W * 0.35}px)`; el.style.opacity = '0';
+      void el.offsetWidth;
+      busy = false;   // the next swipe may start while this one settles
+      return settle(el, 260, '', '');
+    }).then(() => { if (!sw || !sw.on) lb.classList.remove('pv-swiping'); busy = false; });
+  }
+  stage.addEventListener('touchend', endSwipe); stage.addEventListener('touchcancel', endSwipe);
+
+  // ---- one tick when a work is saved, where the browser can (Android; Safari on iPhone has no way to) ----
+  const save = document.getElementById('lbSaveBtn');
+  if (save) {
+    let before = false;
+    save.addEventListener('click', () => { const w = cur(); before = !!(w && state.savedIds.has(w.id)); }, true);
+    save.addEventListener('click', () => { const w = cur(); if (w && !before && state.savedIds.has(w.id) && navigator.vibrate) { try { navigator.vibrate(8); } catch (e) {} } });
+  }
+  window.pvPolish = { standIn, clearStand, endFly };
+})();
+</script>
 </body>
 </html>

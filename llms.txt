@@ -1,190 +1,445 @@
-# The Artchive
+# The Open Artchive
 
 > An archive of public domain art, works, and words, actively sourced from international museums and institutions.
 
-- Search: https://www.paulmartincurry.com/artchive/?q=<words> opens the collection with that search.
-- Every work has its own page (title, maker, date, medium, holder, and for most a note written from a cited source): https://www.paulmartincurry.com/artchive/w/<name>.html, all listed in https://www.paulmartincurry.com/artchive/sitemap.xml
-- What you may do with the pictures and the words: https://www.paulmartincurry.com/artchive/rights.html
+Iconic art and short, powerful writing for creative people.
+
+- 23,864 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,060 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,595 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- Search: https://openartchive.com/?q=<words> opens the collection with that search.
+- Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
+- What you may do with the pictures and the words: https://openartchive.com/rights.html
+
+## Popular searches
+
+Each opens the collection searched for those words.
+
+### For designers
+
+- [album cover idea](https://openartchive.com/?q=album%20cover%20idea)
+- [tattoo flash](https://openartchive.com/?q=tattoo%20flash)
+- [jazz poster](https://openartchive.com/?q=jazz%20poster)
+- [wine label](https://openartchive.com/?q=wine%20label)
+- [tarot](https://openartchive.com/?q=tarot)
+- [Rider-Waite-Smith Tarot](https://openartchive.com/?q=Rider-Waite-Smith%20Tarot)
+- [band merch](https://openartchive.com/?q=band%20merch)
+- [font inspiration](https://openartchive.com/?q=font%20inspiration)
+- [typography](https://openartchive.com/?q=typography)
+- [patterns](https://openartchive.com/?q=patterns)
+- [bookplates](https://openartchive.com/?q=bookplates)
+- [maps](https://openartchive.com/?q=maps)
+- [botanical illustration](https://openartchive.com/?q=botanical%20illustration)
+- [scientific plates](https://openartchive.com/?q=scientific%20plates)
+- [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau)
+- [WPA Federal Art Project](https://openartchive.com/?q=WPA%20Federal%20Art%20Project)
+- [propaganda posters](https://openartchive.com/?q=propaganda%20posters)
+- [film stills](https://openartchive.com/?q=film%20stills)
+
+### For painters, illustrators and photographers
+
+- [skull](https://openartchive.com/?q=skull)
+- [memento mori](https://openartchive.com/?q=memento%20mori)
+- [chiaroscuro](https://openartchive.com/?q=chiaroscuro)
+- [self-portrait](https://openartchive.com/?q=self-portrait)
+- [nudes](https://openartchive.com/?q=nudes)
+- [hands](https://openartchive.com/?q=hands)
+- [anatomy](https://openartchive.com/?q=anatomy)
+- [horses](https://openartchive.com/?q=horses)
+- [cats](https://openartchive.com/?q=cats)
+- [birds](https://openartchive.com/?q=birds)
+- [insects](https://openartchive.com/?q=insects)
+- [snakes](https://openartchive.com/?q=snakes)
+- [dragons](https://openartchive.com/?q=dragons)
+- [storms](https://openartchive.com/?q=storms)
+- [fog](https://openartchive.com/?q=fog)
+- [the sea](https://openartchive.com/?q=the%20sea)
+- [the moon](https://openartchive.com/?q=the%20moon)
+- [stars and space](https://openartchive.com/?q=stars%20and%20space)
+- [night](https://openartchive.com/?q=night)
+- [mountains](https://openartchive.com/?q=mountains)
+- [flowers](https://openartchive.com/?q=flowers)
+- [butterflies](https://openartchive.com/?q=butterflies)
+- [lovers](https://openartchive.com/?q=lovers)
+
+### Dark and strange
+
+- [witches](https://openartchive.com/?q=witches)
+- [ghosts](https://openartchive.com/?q=ghosts)
+- [monsters](https://openartchive.com/?q=monsters)
+- [the devil](https://openartchive.com/?q=the%20devil)
+- [spooky](https://openartchive.com/?q=spooky)
+- [death](https://openartchive.com/?q=death)
+
+### For writers and speakers
+
+- [grief](https://openartchive.com/?q=grief)
+- [love poems](https://openartchive.com/?q=love%20poems)
+- [eulogy](https://openartchive.com/?q=eulogy)
+- [speech about courage](https://openartchive.com/?q=speech%20about%20courage)
+- [words for a protest sign](https://openartchive.com/?q=words%20for%20a%20protest%20sign)
+- [hope](https://openartchive.com/?q=hope)
+- [melancholy](https://openartchive.com/?q=melancholy)
+- [poems about death](https://openartchive.com/?q=poems%20about%20death)
+- [quotes about art](https://openartchive.com/?q=quotes%20about%20art)
+- [protest](https://openartchive.com/?q=protest)
+- [war](https://openartchive.com/?q=war)
+
+### Movements, places and makers people look for
+
+- [Renaissance](https://openartchive.com/?q=Renaissance)
+- [Baroque](https://openartchive.com/?q=Baroque)
+- [Dutch Golden Age](https://openartchive.com/?q=Dutch%20Golden%20Age)
+- [Romanticism](https://openartchive.com/?q=Romanticism)
+- [Pre-Raphaelites](https://openartchive.com/?q=Pre-Raphaelites)
+- [Impressionism](https://openartchive.com/?q=Impressionism)
+- [Symbolism](https://openartchive.com/?q=Symbolism)
+- [ukiyo-e](https://openartchive.com/?q=ukiyo-e)
+- [Japanese woodblock prints](https://openartchive.com/?q=Japanese%20woodblock%20prints)
+- [Ancient Egyptian art](https://openartchive.com/?q=Ancient%20Egyptian%20art)
+- [African art](https://openartchive.com/?q=African%20art)
+- [women artists](https://openartchive.com/?q=women%20artists)
+- [mexican artists](https://openartchive.com/?q=mexican%20artists)
+- [Van Gogh](https://openartchive.com/?q=Van%20Gogh)
+- [Hokusai](https://openartchive.com/?q=Hokusai)
+- [Klimt](https://openartchive.com/?q=Klimt)
+- [Goya](https://openartchive.com/?q=Goya)
+- [Monet](https://openartchive.com/?q=Monet)
+- [Rembrandt](https://openartchive.com/?q=Rembrandt)
+- [Vermeer](https://openartchive.com/?q=Vermeer)
+- [Bosch](https://openartchive.com/?q=Bosch)
+- [Caravaggio](https://openartchive.com/?q=Caravaggio)
+- [Edvard Munch](https://openartchive.com/?q=Edvard%20Munch)
+- [William Blake](https://openartchive.com/?q=William%20Blake)
+- [Mucha](https://openartchive.com/?q=Mucha)
+- [Shakespeare](https://openartchive.com/?q=Shakespeare)
+- [Emily Dickinson](https://openartchive.com/?q=Emily%20Dickinson)
+- [Rumi](https://openartchive.com/?q=Rumi)
+
+## Best-known artworks
+
+- [Saturn Devouring His Son](https://openartchive.com/w/saturn-devouring-his-son.html): Francisco de Goya, 1819–1823, Museo del Prado
+- [Mona Lisa](https://openartchive.com/w/mona-lisa.html): Leonardo da Vinci, ca. 1503–1506, Louvre Museum, Paris
+- [The Third of May 1808](https://openartchive.com/w/the-third-of-may-1808.html): Francisco de Goya, 1814, Museo del Prado
+- [Liberty Leading the People](https://openartchive.com/w/liberty-leading-the-people.html): Eugène Delacroix, 1830, Louvre
+- [The Night Café (Le café de nuit)](https://openartchive.com/w/the-night-cafe.html): Vincent van Gogh, September 1888, Yale University Art Gallery
+- [The Birth of Venus](https://openartchive.com/w/the-birth-of-venus.html): Sandro Botticelli, mid-1480s, Uffizi Gallery, Florence
+- [Impression, Sunrise](https://openartchive.com/w/impression-sunrise.html): Claude Monet, 1872, Musée Marmottan Monet, Paris
+- [The Raft of the Medusa](https://openartchive.com/w/the-raft-of-the-medusa.html): Théodore Géricault, 1818–1819, Louvre
+- [Wheatfield with Crows](https://openartchive.com/w/wheatfield-with-crows.html): Vincent van Gogh, 1890, Van Gogh Museum
+- [Girl with a Pearl Earring](https://openartchive.com/w/girl-with-a-pearl-earring.html): Johannes Vermeer, ca. 1665, Mauritshuis, The Hague
+- [The Kiss (Der Kuss)](https://openartchive.com/w/the-kiss.html): Gustav Klimt, 1907–1908, Belvedere
+- [Primavera](https://openartchive.com/w/primavera.html): Sandro Botticelli, 1480, Uffizi Gallery
+- [The Garden of Earthly Delights](https://openartchive.com/w/the-garden-of-earthly-delights.html): Hieronymus Bosch, ca. 1495–1505, Museo del Prado
+- [Las Meninas](https://openartchive.com/w/las-meninas.html): Diego Velázquez, 1656, Museo del Prado
+- [A Bar at the Folies-Bergère](https://openartchive.com/w/a-bar-at-the-folies-bergere.html): Édouard Manet, 1882, Courtauld Gallery, London
+- [Judith Slaying Holofernes (Uffizi Version)](https://openartchive.com/w/judith-slaying-holofernes.html): Artemisia Gentileschi, ca. 1620, Uffizi, Florence
+- [Nighthawks](https://openartchive.com/w/nighthawks.html): Edward Hopper, 1942, Art Institute of Chicago
+- [Sorrowing Old Man ('At Eternity's Gate')](https://openartchive.com/w/sorrowing-old-man.html): Vincent van Gogh, May 1890, Kröller-Müller Museum, Otterlo
+- [The Rape of Proserpina](https://openartchive.com/w/the-rape-of-proserpina.html): Gian Lorenzo Bernini, 1621–22, Galleria Borghese, Rome
+- [View of Toledo](https://openartchive.com/w/view-of-toledo.html): El Greco, ca. 1599–1600, The Met
+- [The Milkmaid](https://openartchive.com/w/the-milkmaid.html): Johannes Vermeer, 1660, Rijksmuseum
+- [The Ninth Wave](https://openartchive.com/w/the-ninth-wave.html): Ivan Aivazovsky, 1850, Russian Museum
+- [The Slave Ship](https://openartchive.com/w/the-slave-ship.html): J. M. W. Turner, 1840, Museum of Fine Arts Boston
+- [The Great He-Goat (Witches' Sabbath)](https://openartchive.com/w/the-great-he-goat.html): Francisco de Goya, 1820–1823, Museo del Prado
+- [The Nightmare](https://openartchive.com/w/the-nightmare.html): Henry Fuseli (Johann Heinrich Füssli), 1781, Detroit Institute of Arts
+- [The Death of Marat](https://openartchive.com/w/the-death-of-marat.html): Jacques-Louis David, 1793, Royal Museums of Fine Arts of Belgium
+- [The Fighting Temeraire](https://openartchive.com/w/the-fighting-temeraire.html): J. M. W. Turner, 1839, National Gallery
+- [David with the Head of Goliath](https://openartchive.com/w/david-with-the-head-of-goliath.html): Caravaggio, ca. 1605–10, Galleria Borghese, Rome
+- [Ophelia](https://openartchive.com/w/ophelia.html): John Everett Millais, 1851–1852, Tate
+- [Olympia](https://openartchive.com/w/olympia.html): Édouard Manet, 1863, Musée d'Orsay
+- [The Death of Socrates](https://openartchive.com/w/the-death-of-socrates.html): Jacques-Louis David, 1787, The Met
+- [The Arnolfini Portrait](https://openartchive.com/w/the-arnolfini-portrait.html): Jan van Eyck, 1434, National Gallery, London
+- [American Gothic](https://openartchive.com/w/american-gothic.html): Grant Wood, 1930, Art Institute of Chicago
+- [Saint Jerome in His Study](https://openartchive.com/w/saint-jerome-in-his-study.html): Albrecht Dürer, 1514, The Met
+- [The Musicians](https://openartchive.com/w/the-musicians.html): Caravaggio, 1597, The Met
+- [Judith Beheading Holofernes](https://openartchive.com/w/judith-beheading-holofernes-caravaggio.html): Caravaggio, ca. 1599–1602, Galleria Nazionale d'Arte Antica, Palazzo Barberini, Rome
+- [Woman Holding a Balance](https://openartchive.com/w/woman-holding-a-balance.html): Johannes Vermeer, ca. 1664, National Gallery of Art
+- [Pietà](https://openartchive.com/w/pieta.html): Michelangelo, 1499, St. Peter's Basilica
+- [Knight, Death, and the Devil](https://openartchive.com/w/knight-death-and-the-devil.html): Albrecht Dürer, 1513, The Met
+- [Ghent Altarpiece](https://openartchive.com/w/ghent-altarpiece.html): Hubert and Jan van Eyck, 1432, Saint Bavo's Cathedral, Ghent
+- [Luncheon of the Boating Party](https://openartchive.com/w/luncheon-of-the-boating-party.html): Auguste Renoir, 1880, The Phillips Collection
+- [Beata Beatrix](https://openartchive.com/w/beata-beatrix.html): Dante Gabriel Rossetti, 1871–72, Art Institute of Chicago
+- [The Horse Fair](https://openartchive.com/w/the-horse-fair.html): Rosa Bonheur, 1852–55, The Met
+- [Madame X (Virginie Amélie Avegno Gautreau)](https://openartchive.com/w/madame-x.html): John Singer Sargent, 1883–84, The Met
+- [Ia Orana Maria (Hail Mary)](https://openartchive.com/w/ia-orana-maria.html): Paul Gauguin, 1891, The Met
+- [Portrait of Adele Bloch-Bauer I](https://openartchive.com/w/portrait-of-adele-bloch-bauer-i.html): Gustav Klimt, 1907, Neue Galerie, New York
+- [Le Déjeuner sur l'herbe](https://openartchive.com/w/le-dejeuner-sur-l-herbe.html): Édouard Manet, 1862–1863, Musée d'Orsay
+- [Ecstasy of Saint Teresa](https://openartchive.com/w/ecstasy-of-saint-teresa.html): Gian Lorenzo Bernini, 1647–1652, Santa Maria della Vittoria, Rome
+- [Les Demoiselles d'Avignon](https://openartchive.com/w/les-demoiselles-d-avignon.html): Pablo Picasso, 1907, MoMA
+- [Cardinal Fernando Niño de Guevara](https://openartchive.com/w/cardinal-fernando-nino-de-guevara.html): El Greco, ca. 1600, The Met
+- [Woman with a Parasol – Madame Monet and Her Son](https://openartchive.com/w/woman-with-a-parasol-madame-monet-and-her-son.html): Claude Monet, 1875, National Gallery of Art
+- [Pyramid of Skulls](https://openartchive.com/w/pyramid-of-skulls.html): Paul Cézanne, ca. 1898–1901, Private collection
+- [The Seven Deadly Sins and the Four Last Things](https://openartchive.com/w/the-seven-deadly-sins-and-the-four-last-things.html): Hieronymus Bosch, ca. 1500, Museo del Prado
+- [Paris Street; Rainy Day](https://openartchive.com/w/paris-street-rainy-day.html): Gustave Caillebotte, 1877, Art Institute of Chicago
+- [Boyarina Morozova](https://openartchive.com/w/boyarina-morozova.html): Vasily Surikov, 1884–1887, Tretyakov Gallery
+- [Reply of the Zaporozhian Cossacks](https://openartchive.com/w/reply-of-the-zaporozhian-cossacks.html): Ilya Repin, 1880–91, State Russian Museum
+- [Holy Family (Doni Tondo)](https://openartchive.com/w/holy-family.html): Michelangelo, 1506, Uffizi, Florence
+- [The Coronation of Napoleon](https://openartchive.com/w/the-coronation-of-napoleon.html): Jacques-Louis David, 1805–1807, Louvre
+- [Moonlit Night on the Dnieper (Dnipro)](https://openartchive.com/w/moonlit-night-on-the-dnieper.html): Arkhip Kuindzhi, 1880, Russian Museum, St Petersburg
+- [Juan de Pareja](https://openartchive.com/w/juan-de-pareja.html): Diego Velázquez, 1650, The Met
+- [The Assumption of the Virgin](https://openartchive.com/w/the-assumption-of-the-virgin.html): El Greco, 1577–79, Art Institute of Chicago
+- [Lady with an Ermine](https://openartchive.com/w/lady-with-an-ermine.html): Leonardo da Vinci, 1490, Czartoryski Museum
+- [Sistine Madonna](https://openartchive.com/w/sistine-madonna.html): Raphael, 1512, Staatliche Kunstsammlungen Dresden
+- [The Turkish Bath](https://openartchive.com/w/the-turkish-bath.html): Jean-Auguste-Dominique Ingres, 1852–62, Louvre
+- [Water Lilies (Agapanthus)](https://openartchive.com/w/water-lilies.html): Claude Monet, ca. 1915–26, Cleveland Museum of Art
+- [The Repast of the Lion](https://openartchive.com/w/the-repast-of-the-lion.html): Henri Rousseau, ca. 1907, The Met
+- [At the Moulin Rouge](https://openartchive.com/w/at-the-moulin-rouge.html): Henri de Toulouse-Lautrec, 1892–1895, Art Institute of Chicago
+- [The Hay Wain](https://openartchive.com/w/the-hay-wain.html): John Constable, 1821, National Gallery, London
+- [Fountain (photograph by Alfred Stieglitz)](https://openartchive.com/w/fountain.html): Marcel Duchamp, 1917
+- [Two Sisters (On the Terrace)](https://openartchive.com/w/two-sisters.html): Auguste Renoir, 1881, Art Institute of Chicago
+- [The Death of Sardanapalus](https://openartchive.com/w/the-death-of-sardanapalus.html): Eugène Delacroix, 1827, Department of Paintings of the Louvre
+- [Where Do We Come From? What Are We? Where Are We Going?](https://openartchive.com/w/where-do-we-come-from-what-are-we-where-are.html): Paul Gauguin, 1897–1898, Museum of Fine Arts, Boston
+- [Judith Beheading Holofernes (Capodimonte)](https://openartchive.com/w/judith-beheading-holofernes.html): Artemisia Gentileschi, ca. 1612–1613, Museo di Capodimonte, Naples
+- [The Crucifixion](https://openartchive.com/w/the-crucifixion.html): Francisco de Zurbarán, 1627, Art Institute of Chicago
+- [Lucifer](https://openartchive.com/w/lucifer.html): Franz von Stuck, 1890, National Gallery for Foreign Art, Sofia
+- [The Child's Bath](https://openartchive.com/w/the-child-s-bath.html): Mary Cassatt, 1893, Art Institute of Chicago
+- [Lady Lilith](https://openartchive.com/w/lady-lilith.html): Dante Gabriel Rossetti, 1867, The Met
+- [Woman with a Parrot](https://openartchive.com/w/woman-with-a-parrot.html): Gustave Courbet, 1866, The Met
+- [Judith I (Judith and the Head of Holofernes)](https://openartchive.com/w/judith-i.html): Gustav Klimt, 1901, Belvedere
+- [The Annunciation](https://openartchive.com/w/the-annunciation.html): Sandro Botticelli, ca. 1490, The Met
+- [Two Men Contemplating the Moon](https://openartchive.com/w/two-men-contemplating-the-moon.html): Caspar David Friedrich, ca. 1825–30, The Met
+- [Ginevra de' Benci](https://openartchive.com/w/ginevra-de-benci.html): Leonardo da Vinci, 1476, National Gallery of Art
+- [L'Absinthe](https://openartchive.com/w/l-absinthe.html): Edgar Degas, 1876, Musée d'Orsay
+- [Le Désespéré (The Desperate Man)](https://openartchive.com/w/le-desespere.html): Gustave Courbet, 1843–1845
+- [Rokeby Venus](https://openartchive.com/w/rokeby-venus.html): Diego Velázquez, ca. 1647–1651, National Gallery
+- [The Transfiguration](https://openartchive.com/w/the-transfiguration.html): Raphael, 1516–1520, Pinacoteca Vaticana
+- [Vision After the Sermon (Jacob Wrestling with the Angel)](https://openartchive.com/w/vision-after-the-sermon.html): Paul Gauguin, 1888, National Galleries Scotland
+- [The Kiss](https://openartchive.com/w/the-kiss-auguste-rodin.html): Auguste Rodin, modelled 1882; marble ordered 1888, first shown 1898, Musée Rodin, Paris
+- [Anxiety](https://openartchive.com/w/anxiety.html): Edvard Munch, 1896, Art Institute of Chicago
+- [The Massacre at Chios](https://openartchive.com/w/the-massacre-at-chios.html): Eugène Delacroix, 1824, Louvre
+- [Saint Serapion](https://openartchive.com/w/saint-serapion.html): Francisco de Zurbarán, 1628, Wadsworth Atheneum, Hartford
+- [Death and the Maiden](https://openartchive.com/w/death-and-the-maiden-egon-schiele.html): Egon Schiele, 1915, Belvedere
+- [Rondanini Pietà](https://openartchive.com/w/rondanini-pieta.html): Michelangelo, 1552–64, Museo della Pietà Rondanini, Castello Sforzesco, Milan
+- [Susanna and the Elders](https://openartchive.com/w/susanna-and-the-elders.html): Artemisia Gentileschi, 1610, Schloss Weißenstein, Pommersfelden
+- [The Origin of the World (L'Origine du monde)](https://openartchive.com/w/the-origin-of-the-world.html): Gustave Courbet, 1866, Musée d'Orsay
+- [Pollice Verso](https://openartchive.com/w/pollice-verso.html): Jean-Léon Gérôme, 1872, Phoenix Art Museum
+- [Napoleon I on His Imperial Throne](https://openartchive.com/w/napoleon-i-on-his-imperial-throne.html): Jean-Auguste-Dominique Ingres, 1806, Musée de l'Armée, Paris
+- [Madonna of Chancellor Rolin](https://openartchive.com/w/madonna-of-chancellor-rolin.html): Jan van Eyck, ca. 1435, Louvre
+- [Madonna and Child Enthroned with Saints](https://openartchive.com/w/madonna-and-child-enthroned-with-saints.html): Raphael, ca. 1504, The Met
+- [The Rocky Mountains, Lander's Peak](https://openartchive.com/w/the-rocky-mountains-lander-s-peak.html): Albert Bierstadt, 1863, The Met
+
+## Best-known writing
+
+- [The Tempest — Ariel's Song (Act I, Scene II)](https://openartchive.com/w/the-tempest-ariel-s-song.html): William Shakespeare, 1611
+- [Hamlet — Alas, Poor Yorick (Act V, Scene I)](https://openartchive.com/w/hamlet-alas-poor-yorick.html): William Shakespeare, 1601
+- [Macbeth — Tomorrow, and Tomorrow, and Tomorrow (Act V, Scene V)](https://openartchive.com/w/macbeth-tomorrow-and-tomorrow-and-tomorrow.html): William Shakespeare, 1606
+- [Ruth 1:16–17](https://openartchive.com/w/ruth-1-1617.html): Book of Ruth (Hebrew Bible / KJV), ca. 550–330 BCE; KJV 1611
+- [Job 38:31–35](https://openartchive.com/w/job-38-3135.html): Book of Job (King James Version), ca. 6th-4th century BCE; KJV 1611
+- [Psalm 90:1–12](https://openartchive.com/w/psalm-90-112.html): Book of Psalms (Hebrew Bible / KJV), Date uncertain (trans. 1611)
+- [Jabberwocky](https://openartchive.com/w/jabberwocky.html): Lewis Carroll, 1871
+- [Paradise Lost — What Though the Field Be Lost (Book I)](https://openartchive.com/w/paradise-lost-what-though-the-field-be-lost.html): John Milton, 1667
+- [When I Consider How My Light Is Spent (On His Blindness)](https://openartchive.com/w/when-i-consider-how-my-light-is-spent.html): John Milton, 1673
+- [Samson Agonistes — O dark, dark, dark](https://openartchive.com/w/samson-agonistes-o-dark-dark-dark.html): John Milton, 1671
+- [Isaiah 2:2–4](https://openartchive.com/w/isaiah-2-24.html): Book of Isaiah (Hebrew Bible / KJV), ca. 740 BCE (trans. 1611)
+- [Childe Harold's Pilgrimage — Roll On, Thou Deep and Dark Blue Ocean (Canto IV)](https://openartchive.com/w/childe-harold-s-pilgrimage-roll-on-thou-deep-and-dark.html): Lord Byron, 1818
+- [Letter to Lord Chesterfield (7 February 1755)](https://openartchive.com/w/letter-to-lord-chesterfield.html): Samuel Johnson, February 7, 1755
+- [Psalm 23](https://openartchive.com/w/psalm-23.html): Book of Psalms (Hebrew Bible / KJV), Date uncertain (trans. 1611)
+- [Matthew 6:9–13 (The Lord's Prayer)](https://openartchive.com/w/matthew-6-913.html): Gospel of Matthew (New Testament / KJV), Date uncertain (trans. 1611)
+- [John 3:16](https://openartchive.com/w/john-3-16.html): Gospel of John (New Testament / KJV), Date uncertain (trans. 1611)
+- [The Charge of the Light Brigade](https://openartchive.com/w/the-charge-of-the-light-brigade.html): Alfred, Lord Tennyson, 1854
+- [The World Is Too Much with Us](https://openartchive.com/w/the-world-is-too-much-with-us.html): William Wordsworth, 1807
+- [In Memoriam A.H.H. (section XXVII)](https://openartchive.com/w/in-memoriam-a-h-h.html): Alfred, Lord Tennyson, 1850
+- [Auld Lang Syne](https://openartchive.com/w/auld-lang-syne.html): Robert Burns, 1788
+- [Song: To Celia](https://openartchive.com/w/song-to-celia.html): Ben Jonson, 1616
+- [Ae Fond Kiss](https://openartchive.com/w/ae-fond-kiss.html): Robert Burns, 1791
+- [Tears, Idle Tears](https://openartchive.com/w/tears-idle-tears.html): Alfred, Lord Tennyson, 1847
+- [Kubla Khan](https://openartchive.com/w/kubla-khan.html): Samuel Taylor Coleridge, 1797 (pub. 1816)
+- [Speech on the Excise Bill](https://openartchive.com/w/speech-on-the-excise-bill.html): William Pitt the Elder (1st Earl of Chatham), March 1763
+- [Dover Beach](https://openartchive.com/w/dover-beach.html): Matthew Arnold, 1867
+- [Circles (closing paragraph)](https://openartchive.com/w/circles.html): Ralph Waldo Emerson, 1841
+- [Loveliest of Trees](https://openartchive.com/w/loveliest-of-trees.html): A. E. Housman, 1896
+- [To a Skylark (closing stanzas)](https://openartchive.com/w/to-a-skylark.html): Percy Bysshe Shelley, 1820
+- [A Defence of Poetry (closing)](https://openartchive.com/w/a-defence-of-poetry.html): Percy Bysshe Shelley, 1821
+- [The Declaration of Independence (opening)](https://openartchive.com/w/the-declaration-of-independence.html): Thomas Jefferson, 1776
+- [The Passionate Shepherd to His Love](https://openartchive.com/w/the-passionate-shepherd-to-his-love.html): Christopher Marlowe, 1599
+- [Music, when soft voices die](https://openartchive.com/w/music-when-soft-voices-die.html): Percy Bysshe Shelley, 1821 (published 1824)
+- [Rubáiyát (Ah Love! could thou and I)](https://openartchive.com/w/rubaiyat.html): Omar Khayyam (Trans. Edward FitzGerald), 11th–12th Century CE (1859 First Edition)
+- [Rubáiyát — The Moving Finger](https://openartchive.com/w/rubaiyat-the-moving-finger.html): Omar Khayyam (trans. Edward FitzGerald), ca. 1100 CE (trans. 1859)
+- [A Dream Within a Dream](https://openartchive.com/w/a-dream-within-a-dream.html): Edgar Allan Poe, 1849
+- [Second Inaugural Address](https://openartchive.com/w/second-inaugural-address.html): Abraham Lincoln, March 4, 1865
+- [Second Inaugural Address — With malice toward none (closing)](https://openartchive.com/w/second-inaugural-address-with-malice-toward-none.html): Abraham Lincoln, 1865
+- [Letter to Mrs. Bixby](https://openartchive.com/w/letter-to-mrs-bixby.html): Abraham Lincoln, November 21, 1864
+- [Elegy Written in a Country Church-Yard](https://openartchive.com/w/elegy-written-in-a-country-church-yard.html): Thomas Gray, 1751
 
 ## Movements and styles
 
 Each opens the collection searched for that movement.
 
-- [Academic art](https://www.paulmartincurry.com/artchive/?q=Academic%20art): 1848–1895, 91 works
-- [Aestheticism](https://www.paulmartincurry.com/artchive/?q=Aestheticism): 1862–1884, 45 works
-- [Akan art](https://www.paulmartincurry.com/artchive/?q=Akan%20art): 1675–1850, 26 works
-- [Amber and Jaipur school](https://www.paulmartincurry.com/artchive/?q=Amber%20and%20Jaipur%20school): 1745–1815, 49 works
-- [American art pottery](https://www.paulmartincurry.com/artchive/?q=American%20art%20pottery): 1820–1915, 13 works
-- [American folk art](https://www.paulmartincurry.com/artchive/?q=American%20folk%20art): 1796–1898, 94 works
-- [American realism](https://www.paulmartincurry.com/artchive/?q=American%20realism): 1898–1924, 18 works
-- [American Renaissance](https://www.paulmartincurry.com/artchive/?q=American%20Renaissance): 1883–1907, 55 works
-- [Ancient Egyptian art](https://www.paulmartincurry.com/artchive/?q=Ancient%20Egyptian%20art): 1981 BC–112, 173 works
-- [Ancient Greek art](https://www.paulmartincurry.com/artchive/?q=Ancient%20Greek%20art): 588 BC–200 BC, 149 works
-- [Ancient Roman art](https://www.paulmartincurry.com/artchive/?q=Ancient%20Roman%20art): 15 BC–200, 136 works
-- [Armenian manuscript illumination](https://www.paulmartincurry.com/artchive/?q=Armenian%20manuscript%20illumination): 1256–1637, 15 works
-- [Art Deco](https://www.paulmartincurry.com/artchive/?q=Art%20Deco): 1914–1929, 34 works
-- [Art Nouveau](https://www.paulmartincurry.com/artchive/?q=Art%20Nouveau): 1894–1911, 229 works
-- [Art of the American West](https://www.paulmartincurry.com/artchive/?q=Art%20of%20the%20American%20West): 1832–1909, 77 works
-- [Arts and Crafts](https://www.paulmartincurry.com/artchive/?q=Arts%20and%20Crafts%20movement): 1878–1919, 61 works
-- [Ashcan School](https://www.paulmartincurry.com/artchive/?q=Ashcan%20School): 1902–1918, 89 works
-- [Bamboccianti](https://www.paulmartincurry.com/artchive/?q=Bamboccianti): 1646–1661, 14 works
-- [Barbizon school](https://www.paulmartincurry.com/artchive/?q=Barbizon%20school): 1842–1872, 81 works
-- [Baroque](https://www.paulmartincurry.com/artchive/?q=Baroque): 1612–1695, 448 works
-- [Bauhaus](https://www.paulmartincurry.com/artchive/?q=Bauhaus): 1920–1927, 26 works
-- [Benin court art](https://www.paulmartincurry.com/artchive/?q=Benin%20court%20art): 1555–1925, 27 works
-- [Biedermeier](https://www.paulmartincurry.com/artchive/?q=Biedermeier): 1828–1870, 53 works
-- [Bikaner school](https://www.paulmartincurry.com/artchive/?q=Bikaner%20school): 1610–1750, 19 works
-- [Black-figure pottery](https://www.paulmartincurry.com/artchive/?q=Black-figure%20pottery): 540 BC–505 BC, 18 works
-- [Blue-and-white porcelain](https://www.paulmartincurry.com/artchive/?q=Blue-and-white%20porcelain): 1413–1749, 21 works
-- [Bolognese school](https://www.paulmartincurry.com/artchive/?q=Bolognese%20school): 1590–1649, 41 works
-- [Bundi school](https://www.paulmartincurry.com/artchive/?q=Bundi%20school): 1601–1767, 14 works
-- [Byzantine art](https://www.paulmartincurry.com/artchive/?q=Byzantine%20art): 400–1445, 47 works
-- [Caravaggisti](https://www.paulmartincurry.com/artchive/?q=Caravaggisti): 1615–1630, 21 works
-- [Carved lacquer](https://www.paulmartincurry.com/artchive/?q=Carved%20lacquer): 1350–1765, 35 works
-- [Chimú culture](https://www.paulmartincurry.com/artchive/?q=Chim%C3%BA%20culture): 1185–1501, 20 works
-- [Cizhou ware](https://www.paulmartincurry.com/artchive/?q=Cizhou%20ware): 1150–1450, 12 works
-- [Classic Veracruz](https://www.paulmartincurry.com/artchive/?q=Classic%20Veracruz): 450–800, 12 works
-- [Classical Javanese art](https://www.paulmartincurry.com/artchive/?q=Classical%20Javanese%20art): 800–1300, 35 works
-- [Cloisonné](https://www.paulmartincurry.com/artchive/?q=Cloisonn%C3%A9): 1000–1897, 21 works
-- [Cretan school](https://www.paulmartincurry.com/artchive/?q=Cretan%20school): 1495–1725, 12 works
-- [Cubism](https://www.paulmartincurry.com/artchive/?q=Cubism): 1910–1925, 33 works
-- [Danish Golden Age](https://www.paulmartincurry.com/artchive/?q=Danish%20Golden%20Age): 1821–1849, 27 works
-- [Deccan painting](https://www.paulmartincurry.com/artchive/?q=Deccan%20painting): 1590–1710, 21 works
-- [Der Blaue Reiter (The Blue Rider)](https://www.paulmartincurry.com/artchive/?q=Der%20Blaue%20Reiter%20%28The%20Blue%20Rider%29): 1911–1914, 73 works
-- [Die Brücke (The Bridge)](https://www.paulmartincurry.com/artchive/?q=Die%20Br%C3%BCcke%20%28The%20Bridge%29): 1907–1914, 49 works
-- [Diné weaving](https://www.paulmartincurry.com/artchive/?q=Din%C3%A9%20weaving): 1857–1900, 27 works
-- [Dogon art](https://www.paulmartincurry.com/artchive/?q=Dogon%20art): 1600–1925, 17 works
-- [Dutch Golden Age](https://www.paulmartincurry.com/artchive/?q=Dutch%20Golden%20Age): 1628–1670, 295 works
-- [Dvaravati art](https://www.paulmartincurry.com/artchive/?q=Dvaravati%20art): 649–800, 15 works
-- [Early Netherlandish](https://www.paulmartincurry.com/artchive/?q=Early%20Netherlandish): 1435–1512, 108 works
-- [Early Renaissance](https://www.paulmartincurry.com/artchive/?q=Early%20Renaissance): 1430–1494, 82 works
-- [Edo eccentrics](https://www.paulmartincurry.com/artchive/?q=Edo%20eccentrics): 1755–1785, 14 works
-- [Etching revival](https://www.paulmartincurry.com/artchive/?q=Etching%20revival): 1852–1887, 16 works
-- [Ethiopian art](https://www.paulmartincurry.com/artchive/?q=Ethiopian%20art): 1400–1700, 73 works
-- [Etruscan art](https://www.paulmartincurry.com/artchive/?q=Etruscan%20art): 650 BC–150 BC, 16 works
-- [Expressionism](https://www.paulmartincurry.com/artchive/?q=Expressionism): 1907–1924, 384 works
-- [Fayum mummy portraits](https://www.paulmartincurry.com/artchive/?q=Fayum%20mummy%20portraits): 100–227, 17 works
-- [Flemish Baroque](https://www.paulmartincurry.com/artchive/?q=Flemish%20Baroque): 1607–1638, 133 works
-- [Florentine School](https://www.paulmartincurry.com/artchive/?q=Florentine%20School): 1470–1495, 23 works
-- [FSA photography](https://www.paulmartincurry.com/artchive/?q=FSA%20photography): 1936–1943, 52 works
-- [Gandhara art](https://www.paulmartincurry.com/artchive/?q=Gandhara%20art): 127–399, 16 works
-- [German Expressionist cinema](https://www.paulmartincurry.com/artchive/?q=German%20Expressionist%20cinema): 1920–1928, 19 works
-- [German Renaissance](https://www.paulmartincurry.com/artchive/?q=German%20Renaissance): 1497–1537, 245 works
-- [German Romanticism](https://www.paulmartincurry.com/artchive/?q=German%20Romanticism): 1807–1832, 20 works
-- [Glasgow Boys](https://www.paulmartincurry.com/artchive/?q=Glasgow%20Boys): 1882–1900, 14 works
-- [Golden Age of Finnish Art](https://www.paulmartincurry.com/artchive/?q=Golden%20Age%20of%20Finnish%20Art): 1885–1910, 84 works
-- [Golden Age of Illustration](https://www.paulmartincurry.com/artchive/?q=Golden%20Age%20of%20Illustration): 1903–1917, 74 works
-- [Haarlem Mannerists](https://www.paulmartincurry.com/artchive/?q=Haarlem%20Mannerists): 1588–1607, 13 works
-- [Hague School](https://www.paulmartincurry.com/artchive/?q=Hague%20School): 1870–1900, 16 works
-- [Harlem Renaissance](https://www.paulmartincurry.com/artchive/?q=Harlem%20Renaissance): 1924–1927, 16 works
-- [Heidelberg School](https://www.paulmartincurry.com/artchive/?q=Heidelberg%20School): 1887–1896, 31 works
-- [Herat school](https://www.paulmartincurry.com/artchive/?q=Herat%20school): 1425–1525, 22 works
-- [High Renaissance](https://www.paulmartincurry.com/artchive/?q=High%20Renaissance): 1500–1530, 77 works
-- [Hudson River School](https://www.paulmartincurry.com/artchive/?q=Hudson%20River%20School): 1842–1878, 283 works
-- [Ikat](https://www.paulmartincurry.com/artchive/?q=Ikat): 1750–1910, 34 works
-- [Impressionism](https://www.paulmartincurry.com/artchive/?q=Impressionism): 1870–1906, 603 works
-- [Inca art](https://www.paulmartincurry.com/artchive/?q=Inca%20art): 1450–1616, 18 works
-- [International Gothic](https://www.paulmartincurry.com/artchive/?q=International%20Gothic): 1315–1425, 18 works
-- [Islamic art](https://www.paulmartincurry.com/artchive/?q=Islamic%20art): 1027–1888, 146 works
-- [Italian Renaissance](https://www.paulmartincurry.com/artchive/?q=Italian%20Renaissance): 1425–1530, 69 works
-- [Jingdezhen porcelain](https://www.paulmartincurry.com/artchive/?q=Jingdezhen%20porcelain): 1544–1765, 13 works
-- [Jugendstil](https://www.paulmartincurry.com/artchive/?q=Jugendstil): 1896–1912, 39 works
-- [Kalighat painting](https://www.paulmartincurry.com/artchive/?q=Kalighat%20painting): 1875–1890, 28 works
-- [Kanō school](https://www.paulmartincurry.com/artchive/?q=Kan%C5%8D%20school): 1590–1850, 50 works
-- [Kashan lustreware](https://www.paulmartincurry.com/artchive/?q=Kashan%20lustreware): 1150–1300, 12 works
-- [Katsukawa school](https://www.paulmartincurry.com/artchive/?q=Katsukawa%20school): 1769–1789, 15 works
-- [Kesi](https://www.paulmartincurry.com/artchive/?q=Kesi): 1150–1800, 30 works
-- [Khmer art](https://www.paulmartincurry.com/artchive/?q=Khmer%20art): 810–1200, 30 works
-- [Kishangarh school](https://www.paulmartincurry.com/artchive/?q=Kishangarh%20school): 1735–1815, 12 works
-- [Kongo art](https://www.paulmartincurry.com/artchive/?q=Kongo%20art): 1650–1900, 17 works
-- [Kota school](https://www.paulmartincurry.com/artchive/?q=Kota%20school): 1700–1840, 20 works
-- [Leiden fijnschilders](https://www.paulmartincurry.com/artchive/?q=Leiden%20fijnschilders): 1650–1676, 20 works
-- [Les XX](https://www.paulmartincurry.com/artchive/?q=Les%20XX): 1884–1893, 19 works
-- [Literati painting](https://www.paulmartincurry.com/artchive/?q=Literati%20painting): 1270–1490, 15 works
-- [Luminism](https://www.paulmartincurry.com/artchive/?q=Luminism): 1851–1873, 22 works
-- [Maiolica](https://www.paulmartincurry.com/artchive/?q=Maiolica): 1520–1575, 20 works
-- [Maki-e](https://www.paulmartincurry.com/artchive/?q=Maki-e): 1499–1850, 43 works
-- [Malwa school](https://www.paulmartincurry.com/artchive/?q=Malwa%20school): 1635–1686, 16 works
-- [Mannerism](https://www.paulmartincurry.com/artchive/?q=Mannerism): 1527–1607, 122 works
-- [Maruyama-Shijō school](https://www.paulmartincurry.com/artchive/?q=Maruyama-Shij%C5%8D%20school): 1775–1882, 47 works
-- [Mathura art](https://www.paulmartincurry.com/artchive/?q=Mathura%20art): 99–483, 13 works
-- [Maya art](https://www.paulmartincurry.com/artchive/?q=Maya%20art): 530–800, 51 works
-- [Medieval art](https://www.paulmartincurry.com/artchive/?q=Medieval%20art): 1130–1425, 438 works
-- [Mewar school](https://www.paulmartincurry.com/artchive/?q=Mewar%20school): 1645–1815, 35 works
-- [Mingqi (tomb figures)](https://www.paulmartincurry.com/artchive/?q=Mingqi%20%28tomb%20figures%29): 100–725, 15 works
-- [Mir iskusstva](https://www.paulmartincurry.com/artchive/?q=Mir%20iskusstva): 1902–1921, 20 works
-- [Moche culture](https://www.paulmartincurry.com/artchive/?q=Moche%20culture): 100 BC–650, 29 works
-- [Mughal painting](https://www.paulmartincurry.com/artchive/?q=Mughal%20painting): 1569–1760, 136 works
-- [Munich school](https://www.paulmartincurry.com/artchive/?q=Munich%20school): 1870–1890, 12 works
-- [Nabis](https://www.paulmartincurry.com/artchive/?q=Nabis): 1891–1900, 64 works
-- [Nanga](https://www.paulmartincurry.com/artchive/?q=Nanga): 1750–1827, 15 works
-- [Nazarenes](https://www.paulmartincurry.com/artchive/?q=Nazarenes): 1818–1864, 45 works
-- [Nazca culture](https://www.paulmartincurry.com/artchive/?q=Nazca%20culture): 100 BC–550, 31 works
-- [Naïve art](https://www.paulmartincurry.com/artchive/?q=Na%C3%AFve%20art): 1823–1928, 50 works
-- [Neapolitan school](https://www.paulmartincurry.com/artchive/?q=Neapolitan%20school): 1632–1740, 44 works
-- [Neo-Impressionism](https://www.paulmartincurry.com/artchive/?q=Neo-Impressionism): 1886–1909, 66 works
-- [Neo-Pompeian](https://www.paulmartincurry.com/artchive/?q=Neo-Pompeian): 1867–1904, 12 works
-- [Neoclassicism](https://www.paulmartincurry.com/artchive/?q=Neoclassicism): 1761–1835, 151 works
-- [New Objectivity (Neue Sachlichkeit)](https://www.paulmartincurry.com/artchive/?q=New%20Objectivity%20%28Neue%20Sachlichkeit%29): 1919–1929, 52 works
-- [Newar art](https://www.paulmartincurry.com/artchive/?q=Newar%20art): 1082–1775, 46 works
-- [Newlyn School](https://www.paulmartincurry.com/artchive/?q=Newlyn%20School): 1883–1912, 12 works
-- [Nihonga](https://www.paulmartincurry.com/artchive/?q=Nihonga): 1898–1900, 84 works
-- [Noh costume](https://www.paulmartincurry.com/artchive/?q=Noh%20costume): 1650–1850, 20 works
-- [Northern Mannerism](https://www.paulmartincurry.com/artchive/?q=Northern%20Mannerism): 1579–1616, 19 works
-- [Northern Renaissance](https://www.paulmartincurry.com/artchive/?q=Northern%20Renaissance): 1480–1565, 55 works
-- [Néo-Grec](https://www.paulmartincurry.com/artchive/?q=N%C3%A9o-Grec): 1850–1883, 20 works
-- [Official AEF war artists](https://www.paulmartincurry.com/artchive/?q=Official%20AEF%20war%20artists): 1918–1919, 22 works
-- [Orientalism](https://www.paulmartincurry.com/artchive/?q=Orientalism): 1832–1884, 23 works
-- [Ottoman art](https://www.paulmartincurry.com/artchive/?q=Ottoman%20art): 1549–1849, 22 works
-- [Pahari painting](https://www.paulmartincurry.com/artchive/?q=Pahari%20painting): 1700–1830, 85 works
-- [Peredvizhniki (The Wanderers)](https://www.paulmartincurry.com/artchive/?q=Peredvizhniki%20%28The%20Wanderers%29): 1872–1899, 72 works
-- [Persian painting](https://www.paulmartincurry.com/artchive/?q=Persian%20painting): 1400–1650, 160 works
-- [Photochrom](https://www.paulmartincurry.com/artchive/?q=Photochrom): 1895–1901, 61 works
-- [Pictorialism](https://www.paulmartincurry.com/artchive/?q=Pictorialism): 1898–1910, 91 works
-- [Plains art](https://www.paulmartincurry.com/artchive/?q=Plains%20art): 1865–1900, 24 works
-- [Plakatstil](https://www.paulmartincurry.com/artchive/?q=Plakatstil): 1909–1926, 49 works
-- [Pointillism](https://www.paulmartincurry.com/artchive/?q=Pointillism): 1886–1904, 46 works
-- [Pont-Aven School](https://www.paulmartincurry.com/artchive/?q=Pont-Aven%20School): 1888–1898, 107 works
-- [Post-Impressionism](https://www.paulmartincurry.com/artchive/?q=Post-Impressionism): 1887–1902, 268 works
-- [Pre-Columbian art](https://www.paulmartincurry.com/artchive/?q=Pre-Columbian%20art): 50 BC–1300, 107 works
-- [Pre-Raphaelites](https://www.paulmartincurry.com/artchive/?q=Pre-Raphaelites): 1853–1895, 94 works
-- [Proto-Renaissance](https://www.paulmartincurry.com/artchive/?q=Proto-Renaissance): 1303–1330, 13 works
-- [Pueblo pottery](https://www.paulmartincurry.com/artchive/?q=Pueblo%20pottery): 1150–1894, 15 works
-- [Qing court painting](https://www.paulmartincurry.com/artchive/?q=Qing%20court%20painting): 1700–1760, 42 works
-- [Rajput painting](https://www.paulmartincurry.com/artchive/?q=Rajput%20painting): 1635–1815, 205 works
-- [Realism](https://www.paulmartincurry.com/artchive/?q=Realism): 1856–1899, 510 works
-- [Red-figure pottery](https://www.paulmartincurry.com/artchive/?q=Red-figure%20pottery): 475 BC–325 BC, 30 works
-- [Renaissance](https://www.paulmartincurry.com/artchive/?q=Renaissance): 1444–1568, 54 works
-- [Rinpa](https://www.paulmartincurry.com/artchive/?q=Rinpa): 1620–1909, 71 works
-- [Rococo](https://www.paulmartincurry.com/artchive/?q=Rococo): 1720–1780, 196 works
-- [Romanticism](https://www.paulmartincurry.com/artchive/?q=Romanticism): 1799–1864, 522 works
-- [School of Paris](https://www.paulmartincurry.com/artchive/?q=School%20of%20Paris): 1914–1923, 49 works
-- [Section d'Or](https://www.paulmartincurry.com/artchive/?q=Section%20d%27Or): 1912–1917, 12 works
-- [Shin-hanga](https://www.paulmartincurry.com/artchive/?q=Shin-hanga): 1910–1928, 40 works
-- [Sienese school](https://www.paulmartincurry.com/artchive/?q=Sienese%20school): 1325–1506, 123 works
-- [Skagen Painters](https://www.paulmartincurry.com/artchive/?q=Skagen%20Painters): 1877–1902, 38 works
-- [Spanish colonial art](https://www.paulmartincurry.com/artchive/?q=Spanish%20colonial%20art): 1616–1793, 47 works
-- [Stieglitz circle](https://www.paulmartincurry.com/artchive/?q=Stieglitz%20circle): 1909–1928, 36 works
-- [Straight photography](https://www.paulmartincurry.com/artchive/?q=Straight%20photography): 1903–1943, 34 works
-- [Suprematism](https://www.paulmartincurry.com/artchive/?q=Suprematism): 1915–1925, 17 works
-- [Surimono](https://www.paulmartincurry.com/artchive/?q=Surimono): 1812–1867, 23 works
-- [Surrealism](https://www.paulmartincurry.com/artchive/?q=Surrealism): 1929–1930, 20 works
-- [Suzhou prints](https://www.paulmartincurry.com/artchive/?q=Suzhou%20prints): 1698–1765, 17 works
-- [Symbolism](https://www.paulmartincurry.com/artchive/?q=Symbolism): 1880–1910, 506 works
-- [Sèvres porcelain](https://www.paulmartincurry.com/artchive/?q=S%C3%A8vres%20porcelain): 1757–1827, 16 works
-- [Tabriz school](https://www.paulmartincurry.com/artchive/?q=Tabriz%20school): 1335–1530, 22 works
-- [Tang sancai](https://www.paulmartincurry.com/artchive/?q=Tang%20sancai): 700–1020, 27 works
-- [Ten American Painters](https://www.paulmartincurry.com/artchive/?q=Ten%20American%20Painters): 1899–1916, 32 works
-- [The Opponents (Konstnärsförbundet)](https://www.paulmartincurry.com/artchive/?q=The%20Opponents%20%28Konstn%C3%A4rsf%C3%B6rbundet%29): 1889–1909, 18 works
-- [Tibetan Buddhist art](https://www.paulmartincurry.com/artchive/?q=Tibetan%20Buddhist%20art): 1237–1849, 92 works
-- [Tonalism](https://www.paulmartincurry.com/artchive/?q=Tonalism): 1884–1905, 32 works
-- [Tosa school](https://www.paulmartincurry.com/artchive/?q=Tosa%20school): 1550–1775, 19 works
-- [Trompe-l'œil](https://www.paulmartincurry.com/artchive/?q=Trompe-l%27%C5%93il): 1877–1898, 26 works
-- [Ukiyo-e](https://www.paulmartincurry.com/artchive/?q=Ukiyo-e): 1767–1884, 565 works
-- [Utagawa school](https://www.paulmartincurry.com/artchive/?q=Utagawa%20school): 1828–1888, 259 works
-- [Utrecht Caravaggisti](https://www.paulmartincurry.com/artchive/?q=Utrecht%20Caravaggisti): 1593–1628, 32 works
-- [Venetian school](https://www.paulmartincurry.com/artchive/?q=Venetian%20school): 1500–1735, 108 works
-- [Vienna Secession](https://www.paulmartincurry.com/artchive/?q=Vienna%20Secession): 1898–1915, 59 works
-- [West Mexican shaft tomb art](https://www.paulmartincurry.com/artchive/?q=West%20Mexican%20shaft%20tomb%20art): 0–500, 16 works
-- [WPA Federal Art Project](https://www.paulmartincurry.com/artchive/?q=WPA%20Federal%20Art%20Project): 1936–1941, 226 works
-- [Yōga](https://www.paulmartincurry.com/artchive/?q=Y%C5%8Dga): 1894–1922, 13 works
+- [Academic art](https://openartchive.com/?q=Academic%20art): 1848–1895, 91 works
+- [Aestheticism](https://openartchive.com/?q=Aestheticism): 1862–1884, 45 works
+- [Akan art](https://openartchive.com/?q=Akan%20art): 1675–1850, 26 works
+- [Amber and Jaipur school](https://openartchive.com/?q=Amber%20and%20Jaipur%20school): 1745–1815, 49 works
+- [American art pottery](https://openartchive.com/?q=American%20art%20pottery): 1820–1915, 13 works
+- [American folk art](https://openartchive.com/?q=American%20folk%20art): 1796–1898, 94 works
+- [American realism](https://openartchive.com/?q=American%20realism): 1898–1924, 18 works
+- [American Renaissance](https://openartchive.com/?q=American%20Renaissance): 1883–1907, 55 works
+- [Ancient Egyptian art](https://openartchive.com/?q=Ancient%20Egyptian%20art): 1981 BC–112, 173 works
+- [Ancient Greek art](https://openartchive.com/?q=Ancient%20Greek%20art): 588 BC–200 BC, 149 works
+- [Ancient Roman art](https://openartchive.com/?q=Ancient%20Roman%20art): 15 BC–200, 136 works
+- [Armenian manuscript illumination](https://openartchive.com/?q=Armenian%20manuscript%20illumination): 1256–1637, 15 works
+- [Art Deco](https://openartchive.com/?q=Art%20Deco): 1914–1929, 34 works
+- [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau): 1894–1911, 229 works
+- [Art of the American West](https://openartchive.com/?q=Art%20of%20the%20American%20West): 1832–1909, 77 works
+- [Arts and Crafts](https://openartchive.com/?q=Arts%20and%20Crafts%20movement): 1878–1919, 61 works
+- [Ashcan School](https://openartchive.com/?q=Ashcan%20School): 1902–1918, 89 works
+- [Bamboccianti](https://openartchive.com/?q=Bamboccianti): 1646–1661, 14 works
+- [Barbizon school](https://openartchive.com/?q=Barbizon%20school): 1842–1872, 81 works
+- [Baroque](https://openartchive.com/?q=Baroque): 1612–1695, 448 works
+- [Bauhaus](https://openartchive.com/?q=Bauhaus): 1920–1927, 26 works
+- [Benin court art](https://openartchive.com/?q=Benin%20court%20art): 1555–1925, 27 works
+- [Biedermeier](https://openartchive.com/?q=Biedermeier): 1828–1870, 53 works
+- [Bikaner school](https://openartchive.com/?q=Bikaner%20school): 1610–1750, 19 works
+- [Black-figure pottery](https://openartchive.com/?q=Black-figure%20pottery): 540 BC–505 BC, 18 works
+- [Blue-and-white porcelain](https://openartchive.com/?q=Blue-and-white%20porcelain): 1413–1749, 21 works
+- [Bolognese school](https://openartchive.com/?q=Bolognese%20school): 1590–1649, 41 works
+- [Bundi school](https://openartchive.com/?q=Bundi%20school): 1601–1767, 14 works
+- [Byzantine art](https://openartchive.com/?q=Byzantine%20art): 400–1445, 47 works
+- [Caravaggisti](https://openartchive.com/?q=Caravaggisti): 1615–1630, 21 works
+- [Carved lacquer](https://openartchive.com/?q=Carved%20lacquer): 1350–1765, 35 works
+- [Chimú culture](https://openartchive.com/?q=Chim%C3%BA%20culture): 1185–1501, 20 works
+- [Cizhou ware](https://openartchive.com/?q=Cizhou%20ware): 1150–1450, 12 works
+- [Classic Veracruz](https://openartchive.com/?q=Classic%20Veracruz): 450–800, 12 works
+- [Classical Javanese art](https://openartchive.com/?q=Classical%20Javanese%20art): 800–1300, 35 works
+- [Cloisonné](https://openartchive.com/?q=Cloisonn%C3%A9): 1000–1897, 21 works
+- [Cretan school](https://openartchive.com/?q=Cretan%20school): 1495–1725, 12 works
+- [Cubism](https://openartchive.com/?q=Cubism): 1910–1925, 33 works
+- [Danish Golden Age](https://openartchive.com/?q=Danish%20Golden%20Age): 1821–1849, 27 works
+- [Deccan painting](https://openartchive.com/?q=Deccan%20painting): 1590–1710, 21 works
+- [Der Blaue Reiter (The Blue Rider)](https://openartchive.com/?q=Der%20Blaue%20Reiter%20%28The%20Blue%20Rider%29): 1911–1914, 73 works
+- [Die Brücke (The Bridge)](https://openartchive.com/?q=Die%20Br%C3%BCcke%20%28The%20Bridge%29): 1907–1914, 49 works
+- [Diné weaving](https://openartchive.com/?q=Din%C3%A9%20weaving): 1857–1900, 27 works
+- [Dogon art](https://openartchive.com/?q=Dogon%20art): 1600–1925, 17 works
+- [Dutch Golden Age](https://openartchive.com/?q=Dutch%20Golden%20Age): 1628–1670, 295 works
+- [Dvaravati art](https://openartchive.com/?q=Dvaravati%20art): 649–800, 15 works
+- [Early Netherlandish](https://openartchive.com/?q=Early%20Netherlandish): 1435–1512, 108 works
+- [Early Renaissance](https://openartchive.com/?q=Early%20Renaissance): 1430–1494, 82 works
+- [Edo eccentrics](https://openartchive.com/?q=Edo%20eccentrics): 1755–1785, 14 works
+- [Etching revival](https://openartchive.com/?q=Etching%20revival): 1852–1887, 16 works
+- [Ethiopian art](https://openartchive.com/?q=Ethiopian%20art): 1400–1700, 73 works
+- [Etruscan art](https://openartchive.com/?q=Etruscan%20art): 650 BC–150 BC, 16 works
+- [Expressionism](https://openartchive.com/?q=Expressionism): 1907–1924, 384 works
+- [Fayum mummy portraits](https://openartchive.com/?q=Fayum%20mummy%20portraits): 100–227, 17 works
+- [Flemish Baroque](https://openartchive.com/?q=Flemish%20Baroque): 1607–1638, 133 works
+- [Florentine School](https://openartchive.com/?q=Florentine%20School): 1470–1495, 23 works
+- [FSA photography](https://openartchive.com/?q=FSA%20photography): 1936–1943, 52 works
+- [Gandhara art](https://openartchive.com/?q=Gandhara%20art): 127–399, 16 works
+- [German Expressionist cinema](https://openartchive.com/?q=German%20Expressionist%20cinema): 1920–1928, 19 works
+- [German Renaissance](https://openartchive.com/?q=German%20Renaissance): 1497–1537, 245 works
+- [German Romanticism](https://openartchive.com/?q=German%20Romanticism): 1807–1832, 20 works
+- [Glasgow Boys](https://openartchive.com/?q=Glasgow%20Boys): 1882–1900, 14 works
+- [Golden Age of Finnish Art](https://openartchive.com/?q=Golden%20Age%20of%20Finnish%20Art): 1885–1910, 84 works
+- [Golden Age of Illustration](https://openartchive.com/?q=Golden%20Age%20of%20Illustration): 1903–1917, 74 works
+- [Haarlem Mannerists](https://openartchive.com/?q=Haarlem%20Mannerists): 1588–1607, 13 works
+- [Hague School](https://openartchive.com/?q=Hague%20School): 1870–1900, 16 works
+- [Harlem Renaissance](https://openartchive.com/?q=Harlem%20Renaissance): 1924–1927, 16 works
+- [Heidelberg School](https://openartchive.com/?q=Heidelberg%20School): 1887–1896, 31 works
+- [Herat school](https://openartchive.com/?q=Herat%20school): 1425–1525, 22 works
+- [High Renaissance](https://openartchive.com/?q=High%20Renaissance): 1500–1530, 77 works
+- [Hudson River School](https://openartchive.com/?q=Hudson%20River%20School): 1842–1878, 283 works
+- [Ikat](https://openartchive.com/?q=Ikat): 1750–1910, 34 works
+- [Impressionism](https://openartchive.com/?q=Impressionism): 1870–1906, 603 works
+- [Inca art](https://openartchive.com/?q=Inca%20art): 1450–1616, 18 works
+- [International Gothic](https://openartchive.com/?q=International%20Gothic): 1315–1425, 18 works
+- [Islamic art](https://openartchive.com/?q=Islamic%20art): 1027–1888, 146 works
+- [Italian Renaissance](https://openartchive.com/?q=Italian%20Renaissance): 1425–1530, 69 works
+- [Jingdezhen porcelain](https://openartchive.com/?q=Jingdezhen%20porcelain): 1544–1765, 13 works
+- [Jugendstil](https://openartchive.com/?q=Jugendstil): 1896–1912, 39 works
+- [Kalighat painting](https://openartchive.com/?q=Kalighat%20painting): 1875–1890, 28 works
+- [Kanō school](https://openartchive.com/?q=Kan%C5%8D%20school): 1590–1850, 50 works
+- [Kashan lustreware](https://openartchive.com/?q=Kashan%20lustreware): 1150–1300, 12 works
+- [Katsukawa school](https://openartchive.com/?q=Katsukawa%20school): 1769–1789, 15 works
+- [Kesi](https://openartchive.com/?q=Kesi): 1150–1800, 30 works
+- [Khmer art](https://openartchive.com/?q=Khmer%20art): 810–1200, 30 works
+- [Kishangarh school](https://openartchive.com/?q=Kishangarh%20school): 1735–1815, 12 works
+- [Kongo art](https://openartchive.com/?q=Kongo%20art): 1650–1900, 17 works
+- [Kota school](https://openartchive.com/?q=Kota%20school): 1700–1840, 20 works
+- [Leiden fijnschilders](https://openartchive.com/?q=Leiden%20fijnschilders): 1650–1676, 20 works
+- [Les XX](https://openartchive.com/?q=Les%20XX): 1884–1893, 19 works
+- [Literati painting](https://openartchive.com/?q=Literati%20painting): 1270–1490, 15 works
+- [Luminism](https://openartchive.com/?q=Luminism): 1851–1873, 22 works
+- [Maiolica](https://openartchive.com/?q=Maiolica): 1520–1575, 20 works
+- [Maki-e](https://openartchive.com/?q=Maki-e): 1499–1850, 43 works
+- [Malwa school](https://openartchive.com/?q=Malwa%20school): 1635–1686, 16 works
+- [Mannerism](https://openartchive.com/?q=Mannerism): 1527–1607, 122 works
+- [Maruyama-Shijō school](https://openartchive.com/?q=Maruyama-Shij%C5%8D%20school): 1775–1882, 47 works
+- [Mathura art](https://openartchive.com/?q=Mathura%20art): 99–483, 13 works
+- [Maya art](https://openartchive.com/?q=Maya%20art): 530–800, 51 works
+- [Medieval art](https://openartchive.com/?q=Medieval%20art): 1130–1425, 438 works
+- [Mewar school](https://openartchive.com/?q=Mewar%20school): 1645–1815, 35 works
+- [Mingqi (tomb figures)](https://openartchive.com/?q=Mingqi%20%28tomb%20figures%29): 100–725, 15 works
+- [Mir iskusstva](https://openartchive.com/?q=Mir%20iskusstva): 1902–1921, 20 works
+- [Moche culture](https://openartchive.com/?q=Moche%20culture): 100 BC–650, 29 works
+- [Mughal painting](https://openartchive.com/?q=Mughal%20painting): 1569–1760, 136 works
+- [Munich school](https://openartchive.com/?q=Munich%20school): 1870–1890, 12 works
+- [Nabis](https://openartchive.com/?q=Nabis): 1891–1900, 64 works
+- [Nanga](https://openartchive.com/?q=Nanga): 1750–1827, 15 works
+- [Nazarenes](https://openartchive.com/?q=Nazarenes): 1818–1864, 45 works
+- [Nazca culture](https://openartchive.com/?q=Nazca%20culture): 100 BC–550, 31 works
+- [Naïve art](https://openartchive.com/?q=Na%C3%AFve%20art): 1823–1928, 50 works
+- [Neapolitan school](https://openartchive.com/?q=Neapolitan%20school): 1632–1740, 44 works
+- [Neo-Impressionism](https://openartchive.com/?q=Neo-Impressionism): 1886–1909, 66 works
+- [Neo-Pompeian](https://openartchive.com/?q=Neo-Pompeian): 1867–1904, 12 works
+- [Neoclassicism](https://openartchive.com/?q=Neoclassicism): 1761–1835, 151 works
+- [New Objectivity (Neue Sachlichkeit)](https://openartchive.com/?q=New%20Objectivity%20%28Neue%20Sachlichkeit%29): 1919–1929, 52 works
+- [Newar art](https://openartchive.com/?q=Newar%20art): 1082–1775, 46 works
+- [Newlyn School](https://openartchive.com/?q=Newlyn%20School): 1883–1912, 12 works
+- [Nihonga](https://openartchive.com/?q=Nihonga): 1898–1900, 84 works
+- [Noh costume](https://openartchive.com/?q=Noh%20costume): 1650–1850, 20 works
+- [Northern Mannerism](https://openartchive.com/?q=Northern%20Mannerism): 1579–1616, 19 works
+- [Northern Renaissance](https://openartchive.com/?q=Northern%20Renaissance): 1480–1565, 55 works
+- [Néo-Grec](https://openartchive.com/?q=N%C3%A9o-Grec): 1850–1883, 20 works
+- [Official AEF war artists](https://openartchive.com/?q=Official%20AEF%20war%20artists): 1918–1919, 22 works
+- [Orientalism](https://openartchive.com/?q=Orientalism): 1832–1884, 23 works
+- [Ottoman art](https://openartchive.com/?q=Ottoman%20art): 1549–1849, 22 works
+- [Pahari painting](https://openartchive.com/?q=Pahari%20painting): 1700–1830, 85 works
+- [Peredvizhniki (The Wanderers)](https://openartchive.com/?q=Peredvizhniki%20%28The%20Wanderers%29): 1872–1899, 72 works
+- [Persian painting](https://openartchive.com/?q=Persian%20painting): 1400–1650, 160 works
+- [Photochrom](https://openartchive.com/?q=Photochrom): 1895–1901, 61 works
+- [Pictorialism](https://openartchive.com/?q=Pictorialism): 1898–1910, 91 works
+- [Plains art](https://openartchive.com/?q=Plains%20art): 1865–1900, 24 works
+- [Plakatstil](https://openartchive.com/?q=Plakatstil): 1909–1926, 49 works
+- [Pointillism](https://openartchive.com/?q=Pointillism): 1886–1904, 46 works
+- [Pont-Aven School](https://openartchive.com/?q=Pont-Aven%20School): 1888–1898, 107 works
+- [Post-Impressionism](https://openartchive.com/?q=Post-Impressionism): 1887–1902, 268 works
+- [Pre-Columbian art](https://openartchive.com/?q=Pre-Columbian%20art): 50 BC–1300, 107 works
+- [Pre-Raphaelites](https://openartchive.com/?q=Pre-Raphaelites): 1853–1895, 94 works
+- [Proto-Renaissance](https://openartchive.com/?q=Proto-Renaissance): 1303–1330, 13 works
+- [Pueblo pottery](https://openartchive.com/?q=Pueblo%20pottery): 1150–1894, 15 works
+- [Qing court painting](https://openartchive.com/?q=Qing%20court%20painting): 1700–1760, 42 works
+- [Rajput painting](https://openartchive.com/?q=Rajput%20painting): 1635–1815, 205 works
+- [Realism](https://openartchive.com/?q=Realism): 1856–1899, 510 works
+- [Red-figure pottery](https://openartchive.com/?q=Red-figure%20pottery): 475 BC–325 BC, 30 works
+- [Renaissance](https://openartchive.com/?q=Renaissance): 1444–1568, 54 works
+- [Rinpa](https://openartchive.com/?q=Rinpa): 1620–1909, 71 works
+- [Rococo](https://openartchive.com/?q=Rococo): 1720–1780, 196 works
+- [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 522 works
+- [School of Paris](https://openartchive.com/?q=School%20of%20Paris): 1914–1923, 49 works
+- [Section d'Or](https://openartchive.com/?q=Section%20d%27Or): 1912–1917, 12 works
+- [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1928, 40 works
+- [Sienese school](https://openartchive.com/?q=Sienese%20school): 1325–1506, 123 works
+- [Skagen Painters](https://openartchive.com/?q=Skagen%20Painters): 1877–1902, 38 works
+- [Spanish colonial art](https://openartchive.com/?q=Spanish%20colonial%20art): 1616–1793, 47 works
+- [Stieglitz circle](https://openartchive.com/?q=Stieglitz%20circle): 1909–1928, 36 works
+- [Straight photography](https://openartchive.com/?q=Straight%20photography): 1903–1943, 34 works
+- [Suprematism](https://openartchive.com/?q=Suprematism): 1915–1925, 17 works
+- [Surimono](https://openartchive.com/?q=Surimono): 1812–1867, 23 works
+- [Surrealism](https://openartchive.com/?q=Surrealism): 1929–1930, 20 works
+- [Suzhou prints](https://openartchive.com/?q=Suzhou%20prints): 1698–1765, 17 works
+- [Symbolism](https://openartchive.com/?q=Symbolism): 1880–1910, 506 works
+- [Sèvres porcelain](https://openartchive.com/?q=S%C3%A8vres%20porcelain): 1757–1827, 16 works
+- [Tabriz school](https://openartchive.com/?q=Tabriz%20school): 1335–1530, 22 works
+- [Tang sancai](https://openartchive.com/?q=Tang%20sancai): 700–1020, 27 works
+- [Ten American Painters](https://openartchive.com/?q=Ten%20American%20Painters): 1899–1916, 32 works
+- [The Opponents (Konstnärsförbundet)](https://openartchive.com/?q=The%20Opponents%20%28Konstn%C3%A4rsf%C3%B6rbundet%29): 1889–1909, 18 works
+- [Tibetan Buddhist art](https://openartchive.com/?q=Tibetan%20Buddhist%20art): 1237–1849, 92 works
+- [Tonalism](https://openartchive.com/?q=Tonalism): 1884–1905, 32 works
+- [Tosa school](https://openartchive.com/?q=Tosa%20school): 1550–1775, 19 works
+- [Trompe-l'œil](https://openartchive.com/?q=Trompe-l%27%C5%93il): 1877–1898, 26 works
+- [Ukiyo-e](https://openartchive.com/?q=Ukiyo-e): 1767–1884, 565 works
+- [Utagawa school](https://openartchive.com/?q=Utagawa%20school): 1828–1888, 259 works
+- [Utrecht Caravaggisti](https://openartchive.com/?q=Utrecht%20Caravaggisti): 1593–1628, 32 works
+- [Venetian school](https://openartchive.com/?q=Venetian%20school): 1500–1735, 108 works
+- [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1898–1915, 59 works
+- [West Mexican shaft tomb art](https://openartchive.com/?q=West%20Mexican%20shaft%20tomb%20art): 0–500, 16 works
+- [WPA Federal Art Project](https://openartchive.com/?q=WPA%20Federal%20Art%20Project): 1936–1941, 226 works
+- [Yōga](https://openartchive.com/?q=Y%C5%8Dga): 1894–1922, 13 works
