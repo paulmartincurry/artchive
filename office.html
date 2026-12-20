@@ -12,7 +12,7 @@
   The back office (10 Dec 2026). Opened by five quick clicks on the wordmark, behind a password curtain (only a hash is
   here; the repo is public, so the page holds nothing private). Keys, drafts and the issue log live only in the browser
   that typed them (localStorage), and every service it links to has its own login. Sections: Today, Letters, Posts,
-  Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check.
+  Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check. office-ops.js draws the limits and bills table (the ops watch).
 -->
 <style>
 :root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#86827a;
@@ -241,7 +241,7 @@ html.locked #gate{display:flex}
     <div class="stat" id="cLetters"><a class="cap" href="#letters">Letters</a><div class="big" id="lBig">–</div><p id="lText"></p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
     <div class="stat"><span class="cap">The site</span><div class="big" id="sBig">…</div><p id="sWords"></p><p id="sText"></p>
       <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fopenartchive.com%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
-    <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
+    <div class="stat"><a class="cap" href="#health">Health</a><div class="big" id="hBig">–</div><p id="hText">Not checked yet.</p><p id="hOps"></p><div class="links"><a class="cap" href="#health">Open the check</a></div></div>
   </div>
   <div class="desk" id="desk" hidden></div>
   <div class="tops" id="vTop"></div>
@@ -325,6 +325,8 @@ html.locked #gate{display:flex}
 </section>
 
 <section class="sec" id="s-health" hidden>
+  <table class="tbl" id="opsTable" style="margin:0 0 14px"></table>
+  <p class="note" id="opsNote" style="margin-bottom:56px"></p>
   <div class="row"><button id="hRun" class="primary">Check now</button><span class="msg" id="hMsg" style="margin:0"></span></div>
   <table class="tbl" id="hTable"></table>
   <p class="note">Checked from this browser, as a visitor sees it. A quick host check runs nightly; the full sweep runs Sundays at 11:37 pm Chicago time.</p>
@@ -999,6 +1001,7 @@ ${endMark()}
 <script src="office-kit.js"></script>
 <script src="office-desk.js"></script>
 <script src="office-cal.js"></script>
+<script src="office-ops.js"></script>
 <script>
 // Places (13 Dec 2026, Paul: see the weak spots so we know where to look for more)
 (function () {

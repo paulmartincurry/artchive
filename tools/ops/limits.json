@@ -1,0 +1,262 @@
+{
+ "_about": "Every limit, quota, bill and renewal The Open Artchive depends on (20 Dec 2026). tools/ops/nightly.py measures the 'nightly' rows for free in GitHub Actions, the weekly ops watch (a Claude scheduled task, tools/ops/README.md, Mondays) measures the 'weekly' rows with keys, and the office Health tab shows them all. warn is the share of the limit at which a row turns amber (0.8 unless said). Check a limit on the web before changing it here, and write the date you checked in checked.",
+ "rows": [
+  {
+   "id": "pages_size",
+   "name": "GitHub Pages: published site",
+   "how": "nightly",
+   "limit": 1000,
+   "unit": "MB",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+   "note": "Hard: a published Pages site may be no larger than 1 GB. The Guard also checks it on every pull request (warns at 900)."
+  },
+  {
+   "id": "pages_bw",
+   "name": "GitHub Pages: bandwidth (estimate)",
+   "how": "weekly",
+   "limit": 100,
+   "unit": "GB/month",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+   "perVisitMB": 8,
+   "note": "Soft: GitHub emails before it acts. No API reports it, so it is estimated: GoatCounter pageviews x perVisitMB (wall, rest.js, detail.json and search files gzipped, measured 20 Dec 2026; a desktop visit that searches pulls about 25 MB)."
+  },
+  {
+   "id": "pages_deploy",
+   "name": "GitHub Pages: last deploy",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "note": "The last Pages build must have succeeded, or the site is stuck on an older copy."
+  },
+  {
+   "id": "repo_size",
+   "name": "GitHub: repository size",
+   "how": "nightly",
+   "limit": 5000,
+   "unit": "MB",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+   "note": "GitHub asks for repositories under 1 GB ideally and strongly under 5 GB."
+  },
+  {
+   "id": "big_file",
+   "name": "GitHub: biggest file",
+   "how": "nightly",
+   "limit": 100,
+   "unit": "MB",
+   "warn": 0.5,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+   "note": "Hard: a push with a file over 100 MB is refused; GitHub warns from 50 MB."
+  },
+  {
+   "id": "repo_public",
+   "name": "GitHub: repository stays public",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "note": "Public is what keeps Actions minutes unlimited and Pages free. Private would cap Actions at 2,000 minutes a month."
+  },
+  {
+   "id": "idle_days",
+   "name": "GitHub: days since the last change",
+   "how": "nightly",
+   "limit": 60,
+   "unit": "days",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows",
+   "note": "After 60 days with no activity GitHub switches off every scheduled workflow in a public repo, the nightly checks included."
+  },
+  {
+   "id": "workflows",
+   "name": "GitHub Actions: our workflows",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "note": "Every workflow switched on and its last run green (the nightly check, the Guard)."
+  },
+  {
+   "id": "vercel_bw",
+   "name": "Vercel Hobby: data transfer (estimate)",
+   "how": "weekly",
+   "limit": 100,
+   "unit": "GB/month",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://vercel.com/docs/plans/hobby",
+   "perVisitMB": 0.19,
+   "note": "Over it, Hobby pauses the project for up to 30 days: the site goes dark. Hobby has no usage API, so this is GoatCounter pageviews x perVisitMB (the page and site-config.js, measured 20 Dec 2026). The real number is on Vercel's Usage page."
+  },
+  {
+   "id": "vercel_req",
+   "name": "Vercel Hobby: requests (estimate)",
+   "how": "weekly",
+   "limit": 1000000,
+   "unit": "requests/month",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://vercel.com/docs/plans/hobby",
+   "perVisit": 4,
+   "note": "Estimated as pageviews x perVisit (the page, site-config.js, a picture or two through /img/)."
+  },
+  {
+   "id": "r2_size",
+   "name": "Cloudflare R2: storage",
+   "how": "weekly",
+   "limit": 45,
+   "unit": "GB",
+   "warn": 0.8,
+   "bill": "pay as you go",
+   "checked": "2026-12-20",
+   "src": "https://developers.cloudflare.com/r2/pricing/",
+   "note": "First 10 GB free, then $0.0185 per GB-month; no hard cap, it just bills. 45 GB is the budget Paul OK'd for the vault (about 38 GB, roughly $6 a year). Operations (1M writes, 10M reads free a month) are not measured: the R2 key can't read Cloudflare's analytics."
+  },
+  {
+   "id": "buttondown",
+   "name": "Buttondown: subscribers",
+   "how": "weekly",
+   "limit": 100,
+   "unit": "subscribers",
+   "warn": 0.8,
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://buttondown.com/pricing",
+   "note": "Free for the first 100 subscribers; Basic is $9 a month to 1,000. Paul's call before it fills."
+  },
+  {
+   "id": "goatcounter",
+   "name": "GoatCounter: pageviews",
+   "how": "weekly",
+   "limit": null,
+   "unit": "pageviews/month",
+   "bill": "free",
+   "checked": "2026-12-20",
+   "src": "https://www.goatcounter.com/",
+   "note": "Free for reasonable public use, no fixed cap (millions a day is not). Also the yardstick for the two estimates above."
+  },
+  {
+   "id": "keys",
+   "name": "API keys still accepted",
+   "how": "weekly",
+   "state": true,
+   "bill": "free",
+   "note": "Buttondown, GoatCounter, R2, Smithsonian (api.data.gov, 1,000 calls an hour), Harvard, NYPL, BHL. Paris Musées is not pinged: its token has a 1,000-call quota."
+  },
+  {
+   "id": "tasks",
+   "name": "Claude scheduled tasks",
+   "how": "weekly",
+   "state": true,
+   "bill": "Paul's Claude plan",
+   "note": "Each one's last run succeeded and its stored instructions still match CLAUDE.md (site address, steps)."
+  },
+  {
+   "id": "claude_md",
+   "name": "CLAUDE.md: length",
+   "how": "nightly",
+   "limit": 75000,
+   "unit": "characters",
+   "warn": 0.9,
+   "bill": "free",
+   "note": "The brief's own rule (13 Dec 2026 housekeeping): a new session reads about the first 75,000 characters, so past that the end of the brief goes unread. Move history to docs/HISTORY.md and detail to docs/FEATURES.md."
+  },
+  {
+   "id": "claude_md_paths",
+   "name": "CLAUDE.md: files it names",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "ignore": [
+    "data/works.js",
+    "w/api.php"
+   ],
+   "note": "Every repo path CLAUDE.md names in backticks still exists."
+  },
+  {
+   "id": "site_up",
+   "name": "Addresses answer",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "note": "openartchive.com answers; www and theopenartchive.com redirect to it; the old paulmartincurry.com/artchive and github.io addresses send visitors on."
+  },
+  {
+   "id": "tls",
+   "name": "openartchive.com: certificate",
+   "how": "nightly",
+   "limit": 14,
+   "unit": "days left",
+   "bill": "free",
+   "note": "Vercel renews it on its own about 30 days out; under 14 days left means renewal failed."
+  },
+  {
+   "id": "mail_dns",
+   "name": "Mail records (Zoho)",
+   "how": "nightly",
+   "state": true,
+   "bill": "free",
+   "note": "MX at zoho.com, SPF include:zohomail.com, DKIM selector zmail, DMARC. Lose them and curator@ stops receiving."
+  },
+  {
+   "id": "dom_openartchive.com",
+   "name": "Domain: openartchive.com",
+   "how": "nightly",
+   "domain": "openartchive.com",
+   "limit": 30,
+   "unit": "days notice",
+   "bill": "Vercel, auto-renew, card on file",
+   "note": "Bought 19 Dec 2026. Renewal date read from the registry (RDAP)."
+  },
+  {
+   "id": "dom_theopenartchive.com",
+   "name": "Domain: theopenartchive.com",
+   "how": "nightly",
+   "domain": "theopenartchive.com",
+   "limit": 30,
+   "unit": "days notice",
+   "bill": "Vercel, auto-renew, card on file",
+   "note": "Redirects to openartchive.com."
+  },
+  {
+   "id": "dom_paulmartincurry.com",
+   "name": "Domain: paulmartincurry.com",
+   "how": "nightly",
+   "domain": "paulmartincurry.com",
+   "limit": 30,
+   "unit": "days notice",
+   "bill": "Squarespace (Paul's own)",
+   "note": "Old links (/artchive/) redirect through it, and the room pass-through history lives in its repo."
+  },
+  {
+   "id": "zoho",
+   "name": "Zoho Mail Lite (curator@)",
+   "how": "date",
+   "due": "2027-12-18",
+   "limit": 30,
+   "unit": "days notice",
+   "bill": "$12 a year, PayPal",
+   "note": "1 user, renews 18 Dec 2027. Mail Lite holds 5 GB per user; the mailbox size is not measured (no key)."
+  }
+ ],
+ "notWatched": [
+  "Real Vercel and GitHub Pages bandwidth (no API on free plans; estimated from GoatCounter instead)",
+  "R2 operation counts (needs a Cloudflare analytics token)",
+  "Zoho mailbox size (5 GB) and the old curator.theartchive@gmail.com",
+  "Pinterest (we upload a CSV by hand; no account limits apply at our size)",
+  "Google Search Console (Paul's account; nothing to run out of)",
+  "Paul's Claude plan usage and PayPal or card expiry dates"
+ ]
+}
