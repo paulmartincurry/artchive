@@ -53,11 +53,11 @@ filled is left alone, and the desk says so in one line instead of offering it ag
 5. **Searches that came up short.** `python3 tools/desk/misses.py /tmp/desk`. Read the results and keep only real gaps.
    Each item names the search, what came up, and the small round that would answer it at the bar, or "nothing free
    exists" when that's the truth. A gap is never filled with weaker work.
-6. **Curator inbox.** With the Gmail connector: mail to curator@openartchive.com in the last eight days (the Zoho
-   mailbox keeps a copy and forwards one to Paul's Gmail; the old curator.theartchive@gmail.com forwards there too,
-   so search `to:curator@openartchive.com OR to:curator.theartchive@gmail.com`). One line each: who, what, and whether it needs him, in the message to Paul only (desk.json gets a count). Takedown requests and
-   anything about rights go first. Draft replies in Gmail Drafts in his plain voice when one is needed; never send.
-   If nothing forwarded has ever arrived, say once that forwarding isn't set up yet.
+6. **Curator inbox.** The daily inbox watch (`tools/inbox/README.md`) already sorts, labels and drafts the site's mail
+   and tells Paul the same day when something needs him. Here, with the Gmail connector, only sum up the week:
+   `label:open-artchive newer_than:8d`, one line each for Rights, Readers and Creations (Creations are the candidates
+   for the letter's creation slot), in the message to Paul only (desk.json gets a count). Services and Spam are left
+   out. The old curator.theartchive@gmail.com does not forward and is not watched. Never send.
 7. **Public Domain calendar** (first Saturday of the month only). `python3 tools/desk/pdcal.py`. Decide the top makers:
    for each, whether their work clears the bar and is free in the US (published before the US year) or only in Europe,
    and set `status` (todo, held, round, skip) and `why` in `tools/desk/pd/<year>.json`. Commit that through a pull

@@ -267,12 +267,20 @@
    "unit": "days notice",
    "bill": "$12 a year, PayPal",
    "note": "1 user, renews 18 Dec 2027. Mail Lite holds 5 GB per user; the mailbox size is not measured (no key)."
+  },
+  {
+   "id": "inbox",
+   "name": "Inbox watch (curator@ and site mail in Gmail)",
+   "how": "weekly",
+   "state": true,
+   "bill": "free (Paul's Claude plan)",
+   "note": "Daily Claude task 'Artchive inbox watch' (tools/inbox/README.md): curator@ forwards from Zoho to Paul's Gmail, where the task sorts site mail under the Open Artchive labels and drafts replies. If no curator@ mail has arrived in Gmail for 30 days, check Zoho's forwarding (Settings, Email forwarding). The weekly ops watch checks the task's last run."
   }
  ],
  "notWatched": [
   "Live Vercel bandwidth (Hobby has no usage API: a reading from the Usage page through Paul's browser, estimated between readings) and GitHub Pages bandwidth (estimated from GoatCounter)",
   "R2 operation counts (needs a Cloudflare analytics token)",
-  "Zoho mailbox size (5 GB) and the old curator.theartchive@gmail.com",
+  "Zoho mailbox size (5 GB) and the old curator.theartchive@gmail.com (it does not forward; Paul can turn forwarding on in its Gmail settings)",
   "Pinterest (we upload a CSV by hand; no account limits apply at our size)",
   "Google Search Console (Paul's account; nothing to run out of)",
   "Paul's Claude plan usage and PayPal or card expiry dates"
