@@ -82,6 +82,7 @@
   }
 
   function open(w, mode, opt) {
+    if (S.grp === 'adjust') S.grp = '';   // Adjust is a stop for one sitting; a new work opens on its look
     if (opt && opt.grp && FX.some(f => f.g === opt.grp)) { S.grp = opt.grp; S.fx = (S.gfx[opt.grp] && FXM[S.gfx[opt.grp]]) ? S.gfx[opt.grp] : FX.find(f => f.g === opt.grp).id; }
     if (w && w.noPrint && mode === 'print' && !isLit(w)) mode = 'studio';   // works kept off Print (15 Dec 2026)
     W = w; pal = []; pic = null; picErr = false; const t = ++tok;
@@ -319,11 +320,6 @@
       run(C, e, P) { const a = e.ink('a'), b = e.ink('b'), s0 = a.map(v => v * 0.28), m = P.bal / 100, o = O(C.w, C.h);
         for (let p = 0, i = 0; p < C.L.length; p++, i += 4) { const t = C.L[p], c = t < m ? lerp3(s0, a, t / m) : lerp3(a, b, (t - m) / (1 - m)); o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
         return { out: o }; } },
-    { id: 'grad', g: 'tone', n: 'Gradient map', sub: 'Three colors',
-      inks: [{ k: 's', n: 'Shadow', d: (e) => deep(e.dark) }, { k: 'm', n: 'Middle', d: (e) => e.vivid }, { k: 'h', n: 'Light', d: (e) => lum(e.light) > 0.7 ? e.light : LIGHT }], p: [sl('mid', 'Midpoint', 20, 80, 50)],
-      run(C, e, P) { const s = e.ink('s'), m = e.ink('m'), h = e.ink('h'), md = P.mid / 100, o = O(C.w, C.h);
-        for (let p = 0, i = 0; p < C.L.length; p++, i += 4) { const t = C.L[p], c = t < md ? lerp3(s, m, t / md) : lerp3(m, h, (t - md) / (1 - md)); o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
-        return { out: o }; } },
     { id: 'post', g: 'tone', n: 'Posterize', sub: 'Flat steps of tone',
       p: [sl('steps', 'Steps', 2, 8, 4), seg('col', 'Colors', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('edge', 'Edges', [['soft', 'Smoothed'], ['raw', 'Raw']], 'soft')],
       run(C, e, P) { const n = P.steps, r = P.edge === 'soft' ? C.side * 0.003 : 0, R = blur(C.R, C.w, C.h, r), G = blur(C.G, C.w, C.h, r), B = blur(C.B, C.w, C.h, r), o = O(C.w, C.h);
@@ -384,12 +380,6 @@
         const order = inks.map((c, i) => i).sort((x, y) => lum(inks[y]) - lum(inks[x]));
         const plates = order.map((i, k) => { const T = new Float32Array(idx.length); for (let p = 0; p < idx.length; p++) T[p] = idx[p] === i + 1 ? 1 : 0; return { name: 'Ink ' + (i + 1), ink: inks[i], T: blur(T, C.w, C.h, Math.max(1, C.side / 1400)) }; });
         const o = compose(C.w, C.h, e.paper, plates, 'over', P.reg); grainOn(o, C.w, C.h, 14); return { out: o, plates }; } },
-    { id: 'copy', g: 'print', n: 'Photocopy', sub: 'Toner and grit', paper: true,
-      inks: [{ k: 'a', n: 'Toner', d: () => [20, 20, 20] }], p: [sl('dark', 'Darkness', 0, 100, 50), sl('toner', 'Grit', 0, 100, 40)],
-      run(C, e, P) { const L = blur(C.L, C.w, C.h, C.side * 0.0012), c = 0.72 - P.dark * 0.005, g = P.toner / 100, sc = C.side * 0.03, T = new Float32Array(L.length);
-        for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const p = y * C.w + x; let v = clamp01((1 - L[p] - c) * 5 + 0.5);
-          v *= 0.82 + 0.18 * vnoise(x / sc, y / sc); v += (vnoise(x * 0.04, 3.3) - 0.62) * g * 0.6; if (hash(x, y) < g * 0.004) v = 1; T[p] = clamp01(v); }
-        const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
     { id: 'engr', g: 'print', n: 'Engraving', sub: 'Lines that follow tone', paper: true, blackOk: true,
       inks: [{ k: 'a', n: 'Ink', d: lightInk }], p: [sl('lines', 'Lines', 40, 220, 110), sl('wave', 'Wave', 0, 100, 30), sl('ang', 'Angle', 0, 180, 30, '°'), seg('x', 'Cross-hatch', [['on', 'On'], ['off', 'Off']], 'on')],
       run(C, e, P) { const cell = C.side / P.lines, a = P.ang * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), Lb = blur(C.L, C.w, C.h, cell), wv = P.wave / 100, T = new Float32Array(C.L.length);
@@ -400,9 +390,9 @@
           T[p] = c; }
         const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
 
-    { id: 'dith', g: 'pixel', n: 'Dither', sub: 'One bit and friends',
+    { id: 'dith', g: 'craft', n: 'Dither', sub: 'One bit and friends',
       inks: [{ k: 'a', n: 'Dark', d: () => DARKINK, on: (P) => P.col === 'two' }, { k: 'b', n: 'Light', d: () => LIGHT, on: (P) => P.col === 'two' }],
-      p: [seg('alg', 'Pattern', [['atk', 'Atkinson'], ['fs', 'Floyd–Steinberg'], ['b4', 'Bayer 4'], ['b8', 'Bayer 8']], 'atk'), seg('col', 'Colors', [['two', 'Two'], ['pal', 'The palette']], 'two'), sl('px', 'Pixel size', 1, 8, 2)],
+      p: [sl('px', 'Pixel size', 1, 8, 2), seg('col', 'Colors', [['two', 'Two'], ['pal', 'The palette']], 'two'), seg('alg', 'Pattern', [['atk', 'Atkinson'], ['fs', 'Floyd–Steinberg'], ['b4', 'Bayer 4'], ['b8', 'Bayer 8']], 'atk')],
       run(C, e, P) { const ps = P.px, w = C.w, h = C.h, sw = Math.ceil(w / ps), sh = Math.ceil(h / ps), n = sw * sh, R = new Float32Array(n), G = new Float32Array(n), B = new Float32Array(n), N = new Float32Array(n);
         for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const q = ((y / ps) | 0) * sw + ((x / ps) | 0), p = y * w + x; R[q] += C.R[p]; G[q] += C.G[p]; B[q] += C.B[p]; N[q]++; }
         for (let q = 0; q < n; q++) { R[q] = R[q] / N[q] * 255; G[q] = G[q] / N[q] * 255; B[q] = B[q] / N[q] * 255; }
@@ -419,7 +409,7 @@
             K.forEach(([dx, dy, f]) => { const X = x + dx, Y = y + dy; if (X >= 0 && X < sw && Y < sh) { const z = Y * sw + X; R[z] += er[0] * f; G[z] += er[1] * f; B[z] += er[2] * f; } }); } }
         const o = O(w, h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const c = cols[idx[((y / ps) | 0) * sw + ((x / ps) | 0)]], i = (y * w + x) * 4; o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
         return { out: o }; } },
-    { id: 'pix', g: 'pixel', n: 'Pixel', sub: 'Big blocks', svg: true,
+    { id: 'pix', g: 'craft', n: 'Pixel', sub: 'Big blocks', svg: true,
       p: [sl('n', 'Blocks', 12, 200, 60), seg('col', 'Colors', [['own', 'Its own'], ['pal', 'The palette']], 'own'), seg('grid', 'Grid', [['off', 'Off'], ['on', 'On']], 'off')],
       blocks(C, e, P) { const cell = C.side / P.n, bw = Math.ceil(C.w / cell), bh = Math.ceil(C.h / cell), n = bw * bh, S3 = new Float32Array(n * 3), N = new Float32Array(n);
         for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const q = Math.min(bh - 1, (y / cell) | 0) * bw + Math.min(bw - 1, (x / cell) | 0), p = y * C.w + x; S3[q * 3] += C.R[p]; S3[q * 3 + 1] += C.G[p]; S3[q * 3 + 2] += C.B[p]; N[q]++; }
@@ -433,7 +423,7 @@
       svgOf(C, e, P) { const { cell, bw, bh, cols } = this.blocks(C, e, P), parts = [];
         for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) parts.push(`<rect x="${fmt(x * cell)}" y="${fmt(y * cell)}" width="${fmt(cell + 0.3)}" height="${fmt(cell + 0.3)}" fill="${hexOf(cols[y * bw + x])}"${P.grid === 'on' ? ' stroke="rgba(0,0,0,.18)" stroke-width="1"' : ''}/>`);
         return `<svg xmlns="http://www.w3.org/2000/svg" width="${C.w}" height="${C.h}" viewBox="0 0 ${C.w} ${C.h}" shape-rendering="crispEdges">${parts.join('')}</svg>`; } },
-    { id: 'ascii', g: 'pixel', n: 'ASCII', sub: 'Made of type', paper: true, blackOk: true, text: true,
+    { id: 'ascii', g: 'craft', n: 'ASCII', sub: 'Made of type', paper: true, blackOk: true, text: true,
       inks: [{ k: 'a', n: 'Type', d: lightInk, on: (P) => P.col === 'ink' }], p: [sl('cols', 'Columns', 40, 200, 100), seg('col', 'Color', [['ink', 'One ink'], ['own', 'Its own']], 'ink')],
       run(C, e, P) { const ramp = ' .:-=+*#%@', cols = P.cols, cw = C.w / cols, rows = Math.max(1, Math.floor(C.h / (cw * 1.8))), ch = C.h / rows, cells = [];
         for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { let l = 0, R = 0, G = 0, B = 0, n = 0;
@@ -444,7 +434,7 @@
         return { out: o, text: text.join('\n'), draw(x) { x.font = `500 ${Math.min(ch * 0.95, cw / 0.6)}px ui-monospace, "SF Mono", Menlo, Consolas, monospace`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = ink;
           cells.forEach(([chh, c], i) => { if (chh === ' ') return; if (own) x.fillStyle = 'rgb(' + c.map(Math.round).join(',') + ')'; x.fillText(chh, ((i % cols) + 0.5) * cw, (Math.floor(i / cols) + 0.5) * ch); }); } }; } },
     // Maker looks: things people make by hand from a picture
-    { id: 'lino', g: 'make', n: 'Linocut', sub: 'Carved and rolled', paper: true, blackOk: true,
+    { id: 'lino', g: 'craft', n: 'Linocut', sub: 'Carved and rolled', paper: true, blackOk: true,
       inks: [{ k: 'a', n: 'Ink', d: lightInk }], p: [sl('lvl', 'Darks', 10, 90, 45), sl('cut', 'Cuts', 20, 140, 60), sl('ang', 'Gouge angle', 0, 180, 20, '°'), sl('rough', 'Rough edges', 0, 100, 45)],
       run(C, e, P) { const sm = Math.max(1, C.side / 600), Lb = blur(C.L, C.w, C.h, sm * 2), cell = C.side / P.cut, a = P.ang * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), wob = P.rough / 100, s = 1 - P.lvl / 100, band = 0.42, T = new Float32Array(C.L.length);
         for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const p = y * C.w + x; let t = e.onBlack ? Lb[p] : 1 - Lb[p];
@@ -455,30 +445,18 @@
           const taper = 0.75 + 0.25 * vnoise(u * 0.8, v * 2);
           T[p] = clamp01((0.5 * k * taper - Math.abs(fv)) * cell + 0.5); }
         const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
-    { id: 'tattoo', g: 'make', n: 'Tattoo stencil', sub: 'Linework for transfer', paper: true, blackOk: true,
-      inks: [{ k: 'a', n: 'Ink', d: (e) => e.onBlack ? LIGHT : [66, 44, 124] }], p: [sl('det', 'Detail', 1, 10, 5), sl('wt', 'Line weight', 1, 10, 4), seg('sh', 'Shading', [['none', 'None'], ['dots', 'Dots'], ['hatch', 'Hatch']], 'none'), sl('dk', 'Shade level', 10, 90, 40)],
-      note: 'Purple is the color of thermal transfer paper. Pick black or any ink for a plain line drawing.',
-      run(C, e, P) { const sm = Math.max(1, C.side / 600), r1 = Math.max(0.6, sm * (0.9 + (10 - P.det) * 0.28)), A = blur(C.L, C.w, C.h, r1), B = blur(C.L, C.w, C.h, r1 * 2.4), th = 0.006 + (10 - P.det) * 0.003, n = C.L.length;
-        let T = new Float32Array(n); for (let p = 0; p < n; p++) { const d = e.onBlack ? A[p] - B[p] : B[p] - A[p]; T[p] = clamp01((d - th) / 0.01); }
-        const rw = sm * P.wt * 0.3; if (rw >= 0.5) { const Tb = blur(T, C.w, C.h, rw); for (let p = 0; p < n; p++) T[p] = clamp01((Tb[p] - 0.12) * 3.5); }
-        if (P.sh !== 'none') { const thr = 1 - P.dk / 100, g = Math.max(3, sm * 3.2), sp = Math.max(4, sm * 6);
-          for (let y = 0; y < C.h; y++) for (let x = 0; x < C.w; x++) { const p = y * C.w + x, t = e.onBlack ? A[p] : 1 - A[p], k = (t - thr) / (1 - thr); if (k <= 0) continue; let c = 0;
-            if (P.sh === 'dots') { const gx = Math.floor(x / g), gy = Math.floor(y / g); if (hash(gx, gy) < k * 1.1) { const cx = (gx + 0.3 + 0.4 * hash(gy, gx)) * g, cy = (gy + 0.3 + 0.4 * hash(gx + 5, gy)) * g; c = clamp01(sm * 0.85 - Math.hypot(x - cx, y - cy) + 0.5); } }
-            else { const fv = (x + y) / sp - Math.floor((x + y) / sp) - 0.5; c = clamp01((0.18 * Math.min(1, k * 1.4) - Math.abs(fv)) * sp + 0.5); }
-            if (c > T[p]) T[p] = c; } }
-        const o = O(C.w, C.h); fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
-    { id: 'xst', g: 'make', n: 'Cross-stitch', sub: 'A chart with a key', chart: 1, text: true, textLabel: 'Copy key',
+    { id: 'xst', g: 'craft', n: 'Cross-stitch', sub: 'A chart with a key', chart: 1, text: true, textLabel: 'Copy key',
       p: [sl('st', 'Stitches across', 30, 150, 70), sl('nc', 'Colors', 2, 12, 8), seg('src', 'Colors from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'on')],
       note: 'Colors are given as hex. Match them to your own threads.',
       run(C, e, P) { return chartRun(C, e, P, 'x'); } },
-    { id: 'knit', g: 'make', n: 'Knitting chart', sub: 'Colorwork by the stitch', chart: 1, text: true, textLabel: 'Copy key',
-      p: [sl('st', 'Stitches across', 30, 150, 60), sl('nc', 'Colors', 2, 12, 5), seg('src', 'Colors from', [['own', 'The picture'], ['pal', 'Its palette']], 'own'), seg('sym', 'Symbols', [['on', 'On'], ['off', 'Off']], 'off')],
-      note: 'Each cell is one stitch, drawn a little wider than tall, as knit stitches are. Read right to left on knit rows.',
-      run(C, e, P) { return chartRun(C, e, P, 'k'); } },
   ];
   const FXM = {}; FX.forEach(f => { FXM[f.id] = f; });
   // Vector is a group here too (12 Dec 2026, Paul: fold Vector into Studio). Its engine stays in js/vector.js; picking the group hands the work over
-  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['make', 'Maker'], ['pixel', 'Pixel'], ['vector', 'Vector']];
+  // 19 Dec 2026 (Paul, the tool-by-tool pass): three groups of looks (Maker and Pixel became Craft; Gradient map, Photocopy, Tattoo stencil and
+  // Knitting chart were cut as doubles, take them from git history before this date), and Adjust is its own stop, not a fold under every look
+  const GRPS = [['tone', 'Tone'], ['print', 'Print'], ['craft', 'Craft'], ['adjust', 'Adjust'], ['vector', 'Vector']];
+  const CRAFT = ['lino', 'xst', 'pix', 'ascii', 'dith'];
+  const looksOf = (g) => { const L = FX.filter(f => f.g === g); return g === 'craft' ? L.sort((a, b) => CRAFT.indexOf(a.id) - CRAFT.indexOf(b.id)) : L; };
 
   function params(fx) { const o = {}; (fx.p || []).forEach(d => { o[d.k] = d.d; }); const s = S.fp[fx.id] || {}; Object.keys(s).forEach(k => { if (k !== 'inks') o[k] = s[k]; }); return o; }
   function envOf(fx, P) {
@@ -502,6 +480,8 @@
     try { const o = render(PREV); lastOut = o; paintPreview(o.cv); } catch (er) { msg.textContent = 'That look didn’t work in this browser.'; } }); }
 
   function studioPanel() {
+    if (!FXM[S.fx]) { S.fx = 'bw'; S.grp = 'tone'; }   // a look that was cut, kept from an earlier visit
+    if (S.grp !== 'adjust' && !FX.some(f => f.g === S.grp)) S.grp = FXM[S.fx].g;
     const side = el.querySelector('.pv-dx-side'), st = side.scrollTop, fx = FXM[S.fx] || FXM.orig, P = params(fx), grp = S.grp || fx.g;
     const segH = (attr, list, cur) => `<div class="pv-st-seg">${list.map(([v, n]) => `<button type="button" ${attr}="${v}" class="${String(cur) === String(v) ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`;
     const pH = (d) => d.t === 'seg' ? `<div class="pv-st-lab">${esc(d.n)}</div><div class="pv-st-seg">${d.o.map(([v, n]) => `<button type="button" data-pseg="${d.k}" data-v="${v}" class="${P[d.k] === v ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`
@@ -524,13 +504,15 @@
     // one main button and the look's own export; size, JPEG and Copy wait in More
     const own = (fx.plates ? '<button type="button" class="pv-dx-quiet" data-a="szip">Plates (.zip)</button>' : '') + (fx.svg ? '<button type="button" class="pv-dx-quiet" data-a="ssvg">SVG</button>' : '') + (fx.text ? '<button type="button" class="pv-dx-quiet" data-a="stxt">' + esc(fx.textLabel || 'Copy as text') + '</button>' : '');
     const acts = `<button type="button" class="pv-dx-main" data-a="spng">Download</button><div class="pv-st-row">${own}<button type="button" class="pv-dx-quiet" data-cmp>Hold to compare</button></div>`;
-    const saveH = `<div class="pv-dx-h">Save</div><select class="pv-st-sel" data-oszsel aria-label="Size">${Object.keys(OUTS).map(k => `<option value="${k}"${S.osz === k ? ' selected' : ''}>${OUTS[k][0]}, ${OUTS[k][1]} px</option>`).join('')}</select>` +
-      '<div class="pv-st-row pv-st-acts2"><button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button><button type="button" class="pv-dx-quiet" data-a="sreset">Reset</button></div>';
+    const saveH = `<div class="pv-dx-h">Other sizes and formats</div><select class="pv-st-sel" data-oszsel aria-label="Size">${Object.keys(OUTS).map(k => `<option value="${k}"${S.osz === k ? ' selected' : ''}>${OUTS[k][0]}, ${OUTS[k][1]} px</option>`).join('')}</select>` +
+      '<div class="pv-st-row pv-st-acts2"><button type="button" class="pv-dx-quiet" data-a="sjpg">JPEG</button><button type="button" class="pv-dx-quiet" data-a="scopy">Copy</button></div>';
+    const adjust = grp === 'adjust';
     body.innerHTML = `${segH('data-grp', GRPS, grp)}
-      <div class="pv-st-seg pv-st-looks">${FX.filter(f => f.g === grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}" data-tip="${esc(f.sub)}">${esc(f.n)}</button>`).join('')}</div>
-      ${setH}
+      ${adjust ? `<div class="pv-dx-note">On top of ${esc(fx.n)}.</div>${adjH}<div class="pv-dx-h">Crop and turn</div>${frH}<div class="pv-st-row"><button type="button" class="pv-dx-quiet" data-a="sreset">Reset</button></div>`
+        : `<div class="pv-st-seg pv-st-looks">${looksOf(grp).map(f => `<button type="button" data-fx="${f.id}" class="${f.id === fx.id ? 'on' : ''}" data-tip="${esc(f.sub)}">${esc(f.n)}</button>`).join('')}</div>
+      ${setH}`}
       <div class="pv-dx-acts">${acts}</div>
-      ${fold('more', 'More', `${setMore}${inkH}${papH}<div class="pv-dx-h">Adjust</div>${adjH}<div class="pv-dx-h">Crop and turn</div>${frH}${saveH}`)}
+      ${fold('more', 'More', `${adjust ? '' : setMore + inkH + papH}${saveH}`)}
       <div class="pv-dx-note">${esc(credit(W))}${fx.note ? ' ' + esc(fx.note) : ''}${fx.plates ? ' ' + esc(PLATENOTE) : ''}</div>`;
     body.querySelectorAll('.pv-dx-acts button:not([data-cmp]), .pv-st-acts2 button:not([data-a="sreset"])').forEach(b => { b.disabled = !ok; });
     side.scrollTop = st;
@@ -736,7 +718,8 @@
       const fx = fxNow(); let t;
       if ((t = e.target.closest('[data-grp]'))) { const g = t.dataset.grp;
         if (g === 'vector') { const w = W; busy(1); window.pvLoad('vector').then(() => { busy(0); if (el.hidden || W !== w) return; close(); window.pvVector.open(w); }).catch(() => busy(0)); return; }
-        S.grp = g; const first = FX.find(f => f.g === g); S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
+        if (g === 'adjust') { S.grp = g; pick = ''; studioPanel(); return; }
+        S.grp = g; const first = looksOf(g)[0]; S.fx = (S.gfx[g] && FXM[S.gfx[g]]) ? S.gfx[g] : first.id; pick = ''; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-fx]'))) { S.fx = t.dataset.fx; S.grp = FXM[S.fx].g; S.gfx[S.grp] = S.fx; pick = ''; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-pseg]'))) { fpOf(fx.id)[t.dataset.pseg] = t.dataset.v; keep(); studioPanel(); return; }
       if ((t = e.target.closest('[data-slot]'))) { pick = pick === t.dataset.slot ? '' : t.dataset.slot; studioPanel(); return; }
