@@ -1,0 +1,10 @@
+# GitHub Pages builds this repo with Jekyll and publishes every file it holds, and a published Pages site
+# may be no larger than 1 GB (docs.github.com, GitHub Pages limits). The scripts, the raw master record and
+# the long docs are for us, not visitors, so they stay out of the published site (20 Dec 2026).
+# tools/guard/size.py reads this list to measure what gets published.
+# Nothing on the site may load a file from these folders; the back office reads
+# tools/desk/colour_words.json from raw.githubusercontent.com instead.
+exclude:
+  - tools
+  - docs
+  - data/works

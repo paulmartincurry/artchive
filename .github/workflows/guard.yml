@@ -1,7 +1,8 @@
 # The push guard (19 Dec 2026, launch plan). Every pull request into main, and every push to main, runs:
 #   1. tools/guard/check.py: the record rules (pull quotes in their text, no non-commercial or no-derivatives art,
 #      no rightsTier look, unique ids, note length, American spelling). Known failures sit in tools/guard/baseline.json.
-#   2. tools/guard/page.js: the wall, a search and a work load in headless Chromium with no script errors.
+#   2. tools/guard/size.py: the published site stays under GitHub Pages' 1 GB (warns at 900 MB; see size.json).
+#   3. tools/guard/page.js: the wall, a search and a work load in headless Chromium with no script errors.
 # Branch protection on main requires the "guard" check, so a pull request can't merge until it passes.
 name: Guard
 on:
@@ -26,6 +27,8 @@ jobs:
           python-version: '3.12'
       - name: Record rules
         run: python3 tools/guard/check.py
+      - name: Site size
+        run: python3 tools/guard/size.py -v
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
