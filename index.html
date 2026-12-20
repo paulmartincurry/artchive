@@ -9607,6 +9607,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         w.searchTags = ((w.searchTags || '') + ' ' + j[id]).trim(); w._searchIdx = null;
         // the things listed in the work (picture or text) as a set, so a search for one of them counts as found (20 Dec 2026)
         const m = /Things: ([^.]*)\./.exec(j[id]); if (m) w._things = new Set(m[1].split(', ').map(x => normalizeSearchStr(x)));
+        // what the work is about, as against what is merely in it: the picture's description, or a line's pull quote (Paul, 20 Dec 2026)
+        w._about = new Set(normalizeSearchStr((j[id].split(' Things: ')[0] || '') + ' ' + (w.itemType === 'literature' ? (w.hook || '') : '')).split(' '));
       }
       if ((state.query || '').trim()) window.pvRerunSearch(true);
     }).catch(() => {});
@@ -10104,6 +10106,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const nearPh = noSem && rw && rw.near ? rw.text.split(',').map(x => normalizeSearchStr(x)).filter(Boolean) : null;
       const floor = noSem ? 0.001 : (window.pvSemFloor || 0.56), band = window.pvSemBand || 0.12;
       const scored = [];
+      const DETAIL = new Set();   // works found only by a detail in their things list
       let top = 0;
       for (const w of pool) {
         let sem = 0;
@@ -10121,7 +10124,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           if (rawLong && (' ' + idx.low + ' ').includes(' ' + rawN + ' ')) return 0.25;
           if (toks.every(t => has(idx._hi, t))) return 0.2;
           // a thing named in the work's hidden list (a raven in the poem, an umbrella in the crowd): found, ranked by meaning (20 Dec 2026)
-          if (w._things && (w._things.has(phrase) || w._things.has(rawN) || (toks.length === 1 && has(w._things, toks[0])))) return 0.2;
+          // A thing that is the subject (also in the title, the description or the pull quote) counts like a title word; one that is
+          // only a detail (a small crow in an unrelated picture) is still found but sits low, under anything the search is about (Paul, 20 Dec 2026).
+          if (w._things && (w._things.has(phrase) || w._things.has(rawN) || (toks.length === 1 && has(w._things, toks[0])))) {
+            if (toks.every(t => has(idx._hi, t) || (w._about && has(w._about, t)))) return 0.2;
+            DETAIL.add(w.id); return 0.02;
+          }
           // partly in the title or maker ("hokusai red mountain"): graded by how many words land there
           const inHi = toks.filter(t => has(idx._hi, t)).length;
           if (toks.length > 1 && inHi / toks.length >= 0.5) return 0.08 + 0.1 * inHi / toks.length;
@@ -10149,7 +10157,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         scored.push([w, sem, kw]);
       }
       const cut = Math.max(floor, top - band);
-      let keep = scored.filter(x => x[2] >= 0.2 || x[1] >= cut || (x[2] > 0 && x[1] + x[2] >= cut));
+      let keep = scored.filter(x => x[2] >= 0.2 || x[1] >= cut || (x[2] > 0 && x[1] + x[2] >= cut) || DETAIL.has(x[0].id));
       // Enough to choose from: when the band is narrow, go on down the meaning ranking to at least 40, never below the floor.
       if (keep.length < 40 && !noSem) {
         const have = new Set(keep.map(x => x[0].id));
