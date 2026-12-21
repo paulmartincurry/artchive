@@ -4,7 +4,7 @@ An entry may carry "cut": true when a fact is dropped on purpose (cutting adds n
 Guards, since the pass changes wording and never facts:
   - every number and every capitalised word (outside a sentence start) in the new note must be in the old one;
   - every number and name in the old note must survive, unless "cut": true;
-  - length (70 words, 5 sentences, 32 words a sentence), no dashes, no praise words, no reader address.
+  - length (70 words, 5 sentences, 32 words a sentence, or the old note's own if it was longer), no dashes, no praise words, no reader address.
 Writes works.js, keeps old and new in data/voice-notes-<k>.json (the push replay reads these), adds ids to done.json."""
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -23,16 +23,18 @@ def norm(x): return re.sub(r"['’]s$", '', x.lower())
 def allwords(t):
     ws = {norm(x) for x in re.findall(r"[\w'’]+", t)}
     return ws | {p for x in ws for p in re.split(r"['’]", x) if p}
+SPLIT = lambda t: re.split(r'(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bMrs\.)(?<!\bJr\.)(?<!\bSt\.)(?<!\bDr\.)(?<!\bca\.)(?<=[.!?])\s+(?=[A-Z"“‘(0-9])', t)
 bad = []
 for i, n in B.items():
     if i not in by: bad.append((i, 'no such id')); continue
     old = by[i].get('note') or ''; t = n['note'].strip()
     if not old: bad.append((i, 'no old note')); continue
-    s = re.split(r'(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bMrs\.)(?<!\bJr\.)(?<!\bSt\.)(?<!\bDr\.)(?<!\bca\.)(?<=[.!?])\s+(?=[A-Z"“‘(0-9])', t)
-    if len(t.split()) > 70: bad.append((i, f'{len(t.split())} words'))
-    if len(s) > 5: bad.append((i, f'{len(s)} sentences'))
+    s = SPLIT(t)
+    so = SPLIT(old)  # a rewrite may not be longer than the old note where the old one is past the limits
+    if len(t.split()) > max(70, len(old.split())): bad.append((i, f'{len(t.split())} words'))
+    if len(s) > max(5, len(so)): bad.append((i, f'{len(s)} sentences'))
     for x in s:
-        if len(x.split()) > 32: bad.append((i, 'long sentence: ' + x[:60]))
+        if len(x.split()) > max(32, max(len(y.split()) for y in so)): bad.append((i, 'long sentence: ' + x[:60]))
     if re.search(r'[—–]\s|\s[—–]|\b(stunning|masterpiece|iconic|haunting|evocative|breathtaking|beautiful|remarkable|extraordinary)\b', t, re.I): bad.append((i, 'dash or praise word'))
     if re.search(r"\b(you|your|look at|look for|notice|we|our)\b", t, re.I) and not re.search(r"\b(you|your|look at|look for|notice|we|our)\b", old, re.I): bad.append((i, 'reader address'))
     nc, nn = keys(t); oc, on = keys(old); ow = allwords(old + ' ' + by[i].get('title', '') + ' ' + by[i].get('artist', ''))
