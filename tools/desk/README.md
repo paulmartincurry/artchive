@@ -42,6 +42,10 @@ filled is left alone, and the desk says so in one line instead of offering it ag
      more or fewer as the subject asks, each with its note; a Theme letter has at least one line of writing.
    - `intro` is a short draft opening for each letter, one or two plain sentences in the "we" voice (BRAND.md), facts
      only, from the works themselves; Paul edits it before it goes. The Load button puts it in an empty opening.
+     Write it as sharing, a small step warmer than a note (Paul, 20 Dec 2026: a letter is us reaching out, a note is
+     information on a wall someone clicked). "We", "this week", what we pulled together; still facts, no greeting, no
+     chat, about 40 words. Example: "Gauguin printed his first lithographs on bright yellow paper. Twenty years later
+     Kirchner drew a dancing couple on the same color. This week we pulled ten works where yellow does the work."
    - `why` is one plain line for Paul (the hook, the season), never copy for the letter.
 3. **Posts** (the series in BRAND.md): the Color reel uses the week's color and its candidates; one Look closer, only
    on a work whose detail has a real story (the artist's signature move, a hidden object, a fact from its note), with
