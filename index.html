@@ -2708,23 +2708,47 @@
     @media (max-width: 760px) { .pv-pop.pv-pop-wide { width: auto; } }
   </style>
   <style id="oneBar">
-    /* One bar (Paul, 23 Nov 2026): name, All/Art/Writing and the filters, search, then icons. */
-    header { padding: 14px 32px 12px; }
-    header .nav-primary { flex-wrap: nowrap !important; gap: 18px !important; row-gap: 0 !important; }
+    /* Two rows (Paul, 21 Dec 2026, from Ricardo's and Noora's reviews; one bar from 23 Nov 2026 until then). The bar says where you
+       are: name, All/Art/Writing, search, Saved, and the Studio as a button. The row under it narrows the wall: the filters, what is
+       set as chips with the count, then the wall's own controls (shuffle, titles). Tabs are serif, filters are sentence case, so the
+       two never read as one list. Under 900px the tabs move down to the row (placeTabs() in pvScript). */
+    header { padding: 10px 40px 0 !important; }
+    header .nav-primary { flex-wrap: nowrap !important; gap: 0 !important; min-height: 48px; }
     header .brand-cluster { flex: 0 0 auto; }
-    header .pv-toolrow { margin: 0; height: 44px; flex: 0 1 auto; max-width: none; gap: 4px; }
-    /* Set filters with long names must never push the icons off the bar (25 Nov 2026): the row gives way and its chips scroll. */
-    header .pv-toolrow { min-width: 0; }
+    header .pv-show { gap: 22px; margin: 0 0 0 36px; }
+    header .pv-seg { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.32rem !important; line-height: 1; letter-spacing: 0 !important; text-transform: none !important; padding: 10px 0 7px; }
+    header .pv-toolrow { margin: 0 auto; height: 44px; max-width: 1744px; gap: 0; min-width: 0; }
+    header .pv-tools { flex: 0 0 auto; gap: 24px; overflow: visible; }
+    header .pv-tool { height: 32px; font-size: 13px; letter-spacing: 0; text-transform: none; gap: 6px; }
+    header .pv-tool.is-open::after { bottom: 3px; }
+    header .pv-tool .pv-n { color: var(--text); font-variant-numeric: tabular-nums; }
+    header .pv-rule, header .pv-refine { display: none; }
+    header .pv-wallacts { flex: 0 0 auto; display: flex; margin: 0 -11px 0 auto; padding-left: 16px; }
+    /* what is set: chips, the count, Clear */
+    header .pv-read { flex: 1 1 0; min-width: 0; min-height: 0; margin: 0 0 0 28px; flex-wrap: nowrap; justify-content: flex-end; gap: 0; font-size: 13px; letter-spacing: 0; text-transform: none; }
+    .pv-chips { display: flex; gap: 6px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+    .pv-chips::-webkit-scrollbar { display: none; }
+    .pv-chips .pv-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 9px; border: 1px solid var(--accent); font: 400 13px/1 'Inter', sans-serif; color: var(--text); white-space: nowrap; max-width: 280px; }
+    .pv-chips .pv-chip b { font-weight: 400; overflow: hidden; text-overflow: ellipsis; }
+    .pv-chips .pv-chip i { font-style: normal; color: var(--text-muted); font-size: 15px; line-height: 1; }
+    .pv-chips .pv-chip:hover { text-decoration: none; }
+    .pv-chips .pv-chip:hover i { color: var(--text); }
+    .pv-read .pv-count { flex: 0 0 auto; margin: 0 0 0 14px; color: var(--text); font-variant-numeric: tabular-nums; }
+    .pv-read .pv-clear { flex: 0 0 auto; margin-left: 14px; font-size: 13px; letter-spacing: 0; text-decoration: none; }
+    .pv-read .pv-clear:hover { color: var(--text); }
+    /* the Studio is a place to go, not a filter: an outlined button at the end of the bar */
+    header #studioDoorBtn { min-height: 34px; height: 34px; gap: 8px; margin-left: 12px; padding: 0 14px 0 11px !important; border: 1px solid var(--border-active); color: var(--text) !important; }
+    header #studioDoorBtn svg { width: 16px; height: 16px; }
+    header #studioDoorBtn:hover { border-color: var(--text); background: var(--text); color: var(--bg) !important; }
+    header .pv-saved-w { font-size: 0.72rem; }
     /* On a small phone a typed search pushed the clear and picture buttons off the screen (320 px, device test 18 Dec 2026). */
     header .header-search-cluster, header .header-search-box { min-width: 0; }
     /* The thinking line shows at every width: on a phone a first search on a slow line could wait twenty seconds with no sign (18 Dec 2026). */
     header .header-search-box.pv-thinking { position: relative; border-bottom-color: var(--border) !important; }   /* dim the rule so the moving line reads against it */
     header .header-search-box.pv-thinking::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 28%; background: var(--text); opacity: .55; animation: pvThink 1.3s cubic-bezier(.45,0,.55,1) infinite alternate; }
     @keyframes pvThink { from { left: 0; } to { left: 72%; } }
-    header .pv-tools { min-width: 0; flex: 0 1 auto; overflow-x: auto; scrollbar-width: none; }
-    header .pv-tools::-webkit-scrollbar { display: none; }
     header .header-search-cluster, header.is-scrolled .header-search-cluster,
-    header .header-search-cluster:focus-within, header.is-scrolled .header-search-cluster:focus-within { order: 0; flex: 1 1 220px; max-width: 520px; margin: 0 0 0 auto; }
+    header .header-search-cluster:focus-within, header.is-scrolled .header-search-cluster:focus-within { order: 0 !important; flex: 1 1 200px !important; max-width: 520px !important; margin: 0 20px 0 32px !important; }
     /* Search (Paul, 23 Nov 2026): a short plain bar with room around it; it widens while someone types. */
     /* on a phone the Back to wall label sits over the picture: give it a dark chip so it stays readable (27 Nov 2026) */
     @media (max-width: 720px) { #stageBackBtn { background: rgba(8, 8, 8, 0.72) !important; padding: 6px 10px !important; top: 10px !important; left: 10px !important; } }
@@ -2757,23 +2781,85 @@
     .pv-icon svg { width: 18px; height: 18px; }
     .pv-theme { width: 40px; height: 40px; }
     #wallControlsBar #shuffleBtn, #wallControlsBar #densityBtn, #wallControlsBar #pureWallBtn, #wallControlsBar .wall-micro-sep { display: none !important; }
-    .pv-pop { top: 50px; }
-    @media (max-width: 1180px) {
-      header .nav-primary { flex-wrap: wrap !important; row-gap: 6px !important; }
-      header .pv-toolrow { order: 4; flex: 1 1 100%; overflow-x: auto; scrollbar-width: none; }
-      header .header-search-cluster, header.is-scrolled .header-search-cluster { order: 2; flex: 1 1 200px; max-width: none; margin: 0 8px; }
-      header .nav-actions { order: 3; }
+    .pv-pop { top: 44px; }
+    @media (max-width: 1080px) {
+      header { padding: 10px 24px 0 !important; }
+      header .pv-saved-w { display: none; }
+      header .pv-show { margin-left: 26px; gap: 18px; }
     }
-    @media (max-width: 700px) {
-      header { padding: 10px 14px 8px; }
-      header .header-search-cluster, header.is-scrolled .header-search-cluster, header .header-search-cluster:focus-within { order: 4 !important; flex: 1 1 100% !important; margin: 0 !important; }
+    @media (max-width: 900px) {
+      header .pv-toolrow .pv-show { margin: 0 24px 0 0; padding-right: 24px; }
+      header .pv-toolrow .pv-seg { padding: 8px 0 6px; font-size: 1.22rem !important; }
+      header .pv-tools { gap: 18px; }
+      header .pv-read { margin-left: 18px; }
+    }
+    @media (max-width: 720px) {
+      header { padding: 10px 14px 0 !important; }
+      header .nav-primary { flex-wrap: wrap !important; row-gap: 4px !important; min-height: 0; }
+      header .header-search-cluster, header.is-scrolled .header-search-cluster, header .header-search-cluster:focus-within { order: 4 !important; flex: 1 1 100% !important; max-width: none !important; margin: 0 !important; }
       header .nav-actions { order: 2; margin-left: auto; }
-      header .pv-toolrow { order: 5; }
-      header .brand-title { font-size: 1.02rem !important; letter-spacing: 0.22em !important; }
       header .pv-icon, header .pv-theme { width: 34px; height: 36px; }
       header .brand-cluster { flex: 0 1 auto; min-width: 0; }
-      header .pv-show { margin-right: 14px !important; }
       #savedFilterBtn { padding: 0 6px !important; }
+      /* tabs on the left, Refine on the right; the four filters open under them, all in view, so none is lost off the edge */
+      header .pv-toolrow { height: auto; min-height: 44px; flex-wrap: wrap; justify-content: space-between; }
+      header .pv-toolrow .pv-show { margin: 0; padding: 0; gap: 20px; }
+      header .pv-refine { display: inline-flex; align-items: center; gap: 7px; height: 44px; padding: 0; background: none; border: 0; font: 400 14px/1 'Inter', sans-serif; color: var(--text-muted); cursor: pointer; }
+      header .pv-refine.is-on { color: var(--text); }
+      header .pv-refine svg { width: 17px; height: 17px; }
+      header .pv-refine b { font-weight: 400; color: var(--text); }
+      header .pv-refine.has-set::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+      header .pv-tools { display: none; order: 3; flex: 1 1 100%; justify-content: space-between; gap: 0; border-top: 1px solid var(--border); }
+      header .pv-toolrow.is-refining .pv-tools { display: flex; }
+      header .pv-tool { height: 44px; font-size: 14px; }
+      header .pv-wallacts { display: none; }
+      header .pv-read { order: 4; flex: 1 1 100%; margin: 0 0 8px; justify-content: flex-start; }
+      .pv-chips .pv-chip { height: 32px; }
+    }
+    @media (max-width: 360px) { header #studioDoorBtn { font-size: 0 !important; gap: 0; padding: 0 8px !important; margin-left: 6px; } }   /* the mark alone, so the name keeps its line */
+    @media (min-width: 721px) {   /* a tall panel (Region with its countries) scrolls inside the window and keeps its foot in view */
+      .pv-pop { max-height: calc(100vh - 118px); overflow-y: auto; scrollbar-width: thin; }
+      .pv-pop .pv-done { position: sticky; bottom: -18px; margin-bottom: -18px; padding-bottom: 18px; background: inherit; z-index: 1; }
+      .pv-pop .pv-done { padding-top: 12px !important; margin-top: 6px !important; }
+      .pv-pop .pv-map { max-height: 32vh; }
+    }
+    /* Panels (Noora, 21 Dec 2026: hierarchy in the flyouts): a serif title with its hint, the choices as rows with their counts,
+       a caps label only for a second group, and a foot where the count leads and Done is a button. */
+    .pv-pop { padding: 22px 24px 18px; }
+    .pv-pop .pv-ph { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 0 0 14px; }
+    .pv-pop .pv-ph h3 { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.6rem; line-height: 1.1; letter-spacing: 0; text-transform: none; color: var(--text); }
+    .pv-pop .pv-ph p { margin: 0; font-size: 13px; line-height: 1.3; color: var(--text-muted); text-align: right; }
+    .pv-pop h3.pv-subh { margin: 16px 0 6px; padding-top: 16px; font-size: 11px; letter-spacing: 0.08em; }
+    .pv-pop .pv-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+    .pv-pop .pv-rows .pv-opt { justify-content: flex-start; width: 100%; text-align: left; height: 34px; font: 400 14px/1 'Inter', sans-serif; color: var(--text) !important; border-bottom: 1px solid var(--border) !important; box-shadow: none; }
+    .pv-pop .pv-rows .pv-opt em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    .pv-pop .pv-rows .pv-opt:hover { border-bottom-color: var(--border-active) !important; }
+    .pv-pop .pv-rows .pv-opt.is-on { border-bottom-color: var(--accent) !important; }
+    .pv-pop .pv-rows .pv-opt.is-none { opacity: .4; cursor: default; }
+    .pv-pop.pv-pop-list { width: 460px; }
+    .pv-pop .pv-done { margin-top: 18px; padding-top: 0; border-top: 0; font-size: 13px; letter-spacing: 0; text-transform: none; }
+    .pv-pop .pv-done span { color: var(--text); font-variant-numeric: tabular-nums; }
+    .pv-pop .pv-done button { font-size: 13px; letter-spacing: 0; text-transform: none; }
+    .pv-pop .pv-done button[data-pv-close] { height: 32px; padding: 0 16px; border: 1px solid var(--border-active); color: var(--text); }
+    .pv-pop .pv-done button[data-pv-close]:hover { border-color: var(--text); }
+    .pv-pop .pv-map-names { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+    .pv-pop .pv-map-names .pv-map-name { display: flex; align-items: center; height: 34px; padding: 0; font: 400 14px/1 'Inter', sans-serif; color: var(--text); border-bottom: 1px solid var(--border); text-align: left; }
+    .pv-pop .pv-map-names .pv-map-name em { margin-left: auto; font-size: 13px; opacity: 1; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    .pv-pop .pv-map-names .pv-map-name.is-hot { border-bottom-color: var(--border-active); }
+    .pv-pop .pv-map-names .pv-map-name.is-on { box-shadow: none; border-bottom-color: var(--accent); }
+    .pv-pop .pv-cty h4 { font-size: 11px; letter-spacing: 0.08em; }
+    .pv-pop .pv-cty-list .pv-map-name { font: 400 13px/1.3 'Inter', sans-serif; padding: 5px 0; }
+    .pv-pop .pv-cty-list .pv-map-name em { font-size: 12px; opacity: .8; }
+    .pv-pop .pv-cty-hint { font-size: 13px; opacity: 1; }
+    .pv-pop .pv-ctys { border-top: 0; padding-top: 4px; }
+    .pv-pop .pv-fromimg { margin-top: 16px; }
+    .pv-pop .pv-fromimg button { height: 34px; padding: 0 14px; border: 1px solid var(--border-active); }
+    .pv-pop .pv-tl-ticks span { font-size: 11px; letter-spacing: 0; }
+    .pv-pop .pv-vivid-lbl { font-size: 13px; letter-spacing: 0; text-transform: none; }
+    @media (max-width: 720px) {
+      .pv-pop .pv-rows .pv-opt, .pv-pop .pv-map-names .pv-map-name { height: 44px; }
+      .pv-pop .pv-rows, .pv-pop .pv-map-names { gap: 0 18px; }
+      .pv-pop .pv-done button[data-pv-close] { height: 40px; }
     }
   </style>
   <style id="toolsStyles">
@@ -8255,7 +8341,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     { id: 'region', label: 'Region', field: 'place', opts: PLACES.map(r => [r, r]) },
     // Countries live inside the Region panel, never on the row (13 Dec 2026): field `country`, from tools/countries.py.
     { id: 'country', label: 'Country', field: 'country', opts: [] },
-    { id: 'medium', label: 'Medium', field: 'medGroup', only: 'art', opts: MEDGROUPS.map(m => [m, m]) },
+    { id: 'medium', label: 'Medium', field: 'medGroup', only: 'art', opts: MEDGROUPS.map(m => [m, m.replace('Watercolour', 'Watercolor')]) },
     // For design work (19 Dec 2026, Paul: designers start from what a thing is): shelves inside the Medium panel, never on the row.
     // A work's shelves are `dshelf`, a list written by tools/build_pages.py from tools/design/shelves.py.
     { id: 'design', label: 'For design work', get: w => w.dshelf, only: 'art', opts: ['Type & lettering', 'Ornament', 'Pattern', 'Color plates', 'Labels & packaging', 'Wallpaper', 'Bookplates'].map(m => [m, m]) },
@@ -8895,19 +8981,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
 
   // ---- tool row ----
+  // The button keeps its name whatever is set (21 Dec 2026): what was picked shows as chips beside the count, so nothing on the row moves.
   function facetLabel(f) {
-    if (f.id === 'era') return span ? `${esc(spanLabel())}<span class="pv-x" aria-hidden="true">×</span>` : esc(f.label);
-    if (f.id === 'tone' && shade) return `<span class="pv-dot" style="background:${shade.dot || shade.hex}"></span>${esc(shade.label)}<span class="pv-x" aria-hidden="true">×</span>`;
-    if (f.id === 'region' && sel.country.size) {
-      const rc = regionCountries(), names = [...sel.country].concat([...sel.region].filter(r => ![...sel.country].some(c => rc[r] && rc[r].has(c))));
-      return `${names.length === 1 ? esc(names[0]) : `${esc(f.label)} · ${names.length}`}<span class="pv-x" aria-hidden="true">×</span>`;
-    }
-    const s = [...sel[f.id]];
-    if (!s.length) return esc(f.label);
-    const o = f.opts.filter(x => sel[f.id].has(x[0]));
-    const dots = f.id === 'tone' ? o.map(x => `<span class="pv-dot" style="background:${x[2]}"></span>`).join('') : '';
-    const words = o.length === 1 ? esc(o[0][1]) : `${esc(f.label)} · ${o.length}`;   // one name, or a count: two long names pushed the icons off the bar
-    return `${dots}${words}<span class="pv-x" aria-hidden="true">×</span>`;
+    const n = f.id === 'era' ? 0 : f.id === 'tone' ? sel.tone.size : f.id === 'region' ? sel.region.size + sel.country.size : f.id === 'medium' ? sel.medium.size + sel.design.size : sel[f.id].size;
+    return esc(f.label) + (n > 1 ? `<span class="pv-n">${n}</span>` : '');
   }
   function drawTools() {
 
@@ -8918,7 +8995,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     // Arrange and More are off the row (Paul, 23 Nov 2026): search and the filters do that work now; the sun icon is light or dark.
     // Their panels and the views behind them stay in the code, unreachable.
     if (arrange !== 'wall') arrange = 'wall';
+    const n = toolsEl.querySelectorAll('.is-set').length, rb = row.querySelector('.pv-refine');
+    if (rb) { rb.classList.toggle('has-set', n > 0); rb.querySelector('span').textContent = n ? `Refine · ${n}` : 'Refine'; }
   }
+  const popHead = (t, hint) => `<div class="pv-ph"><h3>${esc(t)}</h3>${hint ? `<p>${hint}</p>` : ''}</div>`;
+  const optRow = (o, attr, on, n) => `<button type="button" class="pv-opt${on ? ' is-on' : ''}${!n && !on ? ' is-none' : ''}" ${attr}="${esc(o[0])}" aria-pressed="${on}"${!n && !on ? ' disabled' : ''}>${o[2] ? `<span class="pv-dot" style="background:${o[2]}"></span>` : ''}${esc(o[1])}<em>${n.toLocaleString()}</em></button>`;
   function drawPop() {
     if (!openId) { pop.hidden = true; return; }
     const btn = toolsEl.querySelector(`[data-pv-tool="${openId}"]`);
@@ -8933,7 +9014,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     } else if (openId === 'tone') {
       // Colour is one picker (Paul, 22 Nov 2026): touch any point on the spectrum, slide muted to vivid.
       pickOpen = true;
-      pop.innerHTML = `<h3>Color <span style="letter-spacing:0;text-transform:none;opacity:.7">· touch any color</span></h3>` +
+      pop.innerHTML = popHead('Color', 'Touch any color') +
         `<div class="pv-picker pv-picker-big"><div class="pv-padbox"><canvas class="pv-pad" width="344" height="200" aria-label="Hue and lightness"></canvas><i class="pv-pad-dot"></i></div>` +
           `<div class="pv-vivid"><canvas width="344" height="10" aria-label="Muted to vivid"></canvas><i class="pv-viv-dot"></i></div>` +
           `<div class="pv-vivid-lbl"><span>Muted</span><span>Vivid</span></div></div>` +
@@ -8950,18 +9031,18 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       drawMap();
     } else {
       const f = FACETS.find(x => x.id === openId);
-      pop.innerHTML = `<h3>${esc(f.label)} <span style="letter-spacing:0;text-transform:none;opacity:.7">· pick one or more</span></h3><div class="pv-opts">` + f.opts.map(o =>
-        `<button type="button" class="pv-opt${sel[f.id].has(o[0]) ? ' is-on' : ''}" data-pv-opt="${esc(o[0])}" aria-pressed="${sel[f.id].has(o[0])}">${o[2] ? `<span class="pv-dot" style="background:${o[2]}"></span>` : ''}${esc(o[1])}</button>`
-      ).join('') + `</div>` + (openId === 'medium' ? designRow() : '') + `<div class="pv-done"><span>${state.currentList.length.toLocaleString()} works</span>` +
+      const cn = {}; countBase(f.id).forEach(w => { const v = f.id === 'medium' && isLit(w) ? '' : f.get ? f.get(w) : w[f.field]; if (v) cn[v] = (cn[v] || 0) + 1; });
+      pop.innerHTML = popHead(f.label, 'Pick one or more') + `<div class="pv-rows">` + f.opts.map(o => optRow(o, 'data-pv-opt', sel[f.id].has(o[0]), cn[o[0]] || 0)).join('') + `</div>` + (openId === 'medium' ? designRow() : '') + `<div class="pv-done"><span>${state.currentList.length.toLocaleString()} works</span>` +
         (sel[f.id].size || (openId === 'medium' && sel.design.size) ? `<button type="button" data-pv-clear="1">Clear ${esc(f.label.toLowerCase())}</button>` : '') +
         `<button type="button" data-pv-close="1">Done</button></div>`;
     }
-    pop.classList.toggle('pv-pop-wide', openId === 'era' || openId === 'region');
-    const pw = (openId === 'era' || openId === 'region') ? Math.min(600, rr0().width) : 380;
+    const wide = openId === 'era' || openId === 'region', list = !wide && openId !== 'tone';
+    pop.classList.toggle('pv-pop-wide', wide); pop.classList.toggle('pv-pop-list', list);
+    const pw = Math.min(wide ? 600 : list ? 460 : 380, rr0().width);
     const r = btn.getBoundingClientRect(), rr = rr0();
-    pop.style.left = Math.max(0, Math.min(r.left - rr.left, rr.width - pw)) + 'px';
-    // Under 1180px the row scrolls sideways and would clip the panel, so it sits fixed under the row (11 Dec 2026).
-    if (innerWidth <= 1180) { pop.style.position = 'fixed'; pop.style.setProperty('left', '12px', 'important'); pop.style.right = '12px'; pop.style.width = 'auto'; pop.style.maxWidth = 'none';
+    pop.style.left = Math.max(0, Math.min(r.left - rr.left - 24, rr.width - pw)) + 'px';
+    // On a narrow window the panel sits fixed under the row, as wide as the page (11 Dec 2026).
+    if (innerWidth <= 720) { pop.style.position = 'fixed'; pop.style.setProperty('left', '12px', 'important'); pop.style.right = '12px'; pop.style.width = 'auto'; pop.style.maxWidth = 'none';
       const top = Math.round(rr.bottom + 6); pop.style.top = top + 'px'; pop.style.maxHeight = (innerHeight - top - 12) + 'px'; pop.style.overflowY = 'auto'; }
     else { ['position','right','width','maxWidth','top','maxHeight','overflowY'].forEach(k => pop.style[k] = ''); }
     if (pop.hidden) { pop.hidden = false; if (!reduce) { pop.classList.remove('pv-pop-in'); void pop.offsetWidth; pop.classList.add('pv-pop-in'); } }
@@ -8973,11 +9054,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (!shelfN || shelfAt !== WORKS.length) { shelfN = {}; shelfAt = WORKS.length; WORKS.forEach(w => (w.dshelf || []).forEach(x => shelfN[x] = (shelfN[x] || 0) + 1)); }
     const f = FACETS.find(x => x.id === 'design'), opts = f.opts.filter(o => (shelfN[o[0]] || 0) >= 12 || sel.design.has(o[0]));
     if (!opts.length) return '';
-    return `<h3 class="pv-subh">For design work</h3><div class="pv-opts">` + opts.map(o =>
-      `<button type="button" class="pv-opt${sel.design.has(o[0]) ? ' is-on' : ''}" data-pv-dopt="${esc(o[0])}" aria-pressed="${sel.design.has(o[0])}">${esc(o[1])}</button>`).join('') + `</div>`;
+    const dn = {}; countBase('design').forEach(w => (w.dshelf || []).forEach(x => { dn[x] = (dn[x] || 0) + 1; }));
+    return `<h3 class="pv-subh">For design work</h3><div class="pv-rows">` + opts.map(o => optRow(o, 'data-pv-dopt', sel.design.has(o[0]), dn[o[0]] || 0)).join('') + `</div>`;
   }
   // Counts for a panel: every work that passes the other choices, ignoring this one.
-  const countBase = (skip) => WORKS.filter(w => window.pvPass(w, skip));
+  // With a search on, only what the search finds is counted, so a count is what a tap would show (21 Dec 2026).
+  const countBase = (skip) => { const L = WORKS.filter(w => window.pvPass(w, skip) && (!state.onlySaved || state.savedIds.has(w.id))), q = (state.query || '').trim(); return q ? runFiveStageArchiveSearch(L, q).items : L; };
 
   // ---- the timeline: the collection as a histogram; drag across it to choose a span ----
   const NB = 90;
@@ -8991,7 +9073,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }).join('');
     const ticks = [[-40000, 'Deep past'], [0, 'AD 1'], [1000, '1000'], [1400, '1400'], [1600, '1600'], [1800, '1800'], [1900, '1900'], [2030, 'Now']].map(([y, l]) =>
       `<span style="left:${(yToT(y) * 100).toFixed(2)}%">${l}</span>`).join('');
-    pop.innerHTML = `<h3>Era <span style="letter-spacing:0;text-transform:none;opacity:.7">· drag across the years</span></h3>` +
+    pop.innerHTML = popHead('Era', 'Drag across the years') +
       `<div class="pv-tl"><svg class="pv-tl-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="Works by year. Drag to choose a span.">${bars}</svg>` +
       `<i class="pv-tl-band" hidden></i><div class="pv-tl-ticks">${ticks}</div></div>` +
       `<div class="pv-done"><span data-pv-count="1"></span>` +
@@ -9033,7 +9115,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // ---- the map: click regions on and off, as many as you like ----
   function drawMap() {
     if (!MAP) {
-      pop.innerHTML = `<h3>Region</h3><div class="pv-map-wait"></div>`;
+      pop.innerHTML = popHead('Region', 'Pick one or more') + `<div class="pv-map-wait"></div>`;
       loadMap().then(() => { if (openId === 'region') drawPop(); });
       return;
     }
@@ -9064,7 +9146,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       return `<div class="pv-cty"><h4>${esc(r)}</h4><div class="pv-cty-list">` + cs.map(c => `<button type="button" class="pv-map-name${sel.country.has(c) ? ' is-on' : ''}" data-pv-cty="${esc(c)}" aria-pressed="${sel.country.has(c)}">${esc(c)}<em>${ccnt[r + '|' + c].toLocaleString()}</em></button>`).join('') + `</div></div>`;
     }).join('');
     const n = state.currentList.length;
-    pop.innerHTML = `<h3>Region <span style="letter-spacing:0;text-transform:none;opacity:.7">· choose one or more</span></h3>` +
+    pop.innerHTML = popHead('Region', 'Pick one or more') +
       `<svg class="pv-map${zoom ? ' is-zoom' : ''}" viewBox="${mapVB.map(n => n.toFixed(3)).join(' ')}" aria-label="World map of regions and countries"><path class="pv-map-sphere" d="${MAP.sphere}"></path><g class="pv-map-bg">${bg}</g>${paths}<g class="pv-map-ctys">${cpaths}</g></svg>` +
       `<div class="pv-map-names">${list}</div>` + (ctys ? `<div class="pv-ctys">${ctys}</div>` : `<p class="pv-cty-hint">Pick a region to see its countries.</p>`) +
       `<div class="pv-done"><span data-pv-count="1">${n.toLocaleString()} works</span>` +
@@ -9149,7 +9231,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // ---- the read-back line: what you asked for, and how many works it found ----
   const bar = document.getElementById('wallControlsBar');
   const read = document.createElement('div'); read.className = 'pv-read'; read.id = 'pvRead';
-  if (bar) bar.insertBefore(read, bar.firstChild);
+  if (row) row.insertBefore(read, document.getElementById('pvRoom')); else if (bar) bar.insertBefore(read, bar.firstChild);   // on the filter row since 21 Dec 2026
   // ---- the movement header (19 Dec 2026, Paul picked it from the designer mocks): a search that is a movement by name gets its
   // years, its makers and its colours to copy. It never links off the wall (Paul, 19 Dec 2026: "if we break the wall we break the experience");
   // the m/ pages are for people arriving from search engines. Facts from data/movements.json, written by build_pages
@@ -9191,7 +9273,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const parts = [];
     if (sharedBoard) parts.push(['board', '', `Shared board: ${sharedBoard.name}`]);
     if (picQuery) parts.push(['pic', '', 'Like your picture']);
-    if (show !== 'both') parts.push(['show', '', show === 'art' ? 'Art only' : 'Writing only']);
     if (shade) parts.push(['shade', '', shade.label]);
     const tones = FACETS[0].opts.filter(o => sel.tone.has(o[0]));
     if (tones.length) parts.push(['tone', '', tones.map(o => o[1]).join(' with ')]);
@@ -9204,8 +9285,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (arrange !== 'wall') parts.push(['arr', '', ARRANGE.find(a => a[0] === arrange)[1].toLowerCase()]);
     if (!parts.length) { read.innerHTML = ''; return; }
     const n = state.currentList.length - (window.pvPulled ? window.pvPulled.size : 0);
-    read.innerHTML = parts.map(p => `<button type="button" class="pv-chip" data-k="${p[0]}" data-v="${esc(p[1])}" title="Remove">${p[0] === 'shade' ? `<span class="pv-dot" style="background:${shade.dot || shade.hex};display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px"></span>` : ''}${esc(p[2])}</button>`).join('<span class="pv-sep">·</span>') +
-      `<span class="pv-count">— ${n.toLocaleString()} ${n === 1 ? 'work' : 'works'}</span>` +
+    read.innerHTML = `<span class="pv-chips">` + parts.map(p => `<button type="button" class="pv-chip" data-k="${p[0]}" data-v="${esc(p[1])}" aria-label="Remove ${esc(p[2])}">${p[0] === 'shade' ? `<span class="pv-dot" style="background:${shade.dot || shade.hex};width:11px;height:11px;border-radius:50%"></span>` : ''}<b>${esc(p[2])}</b><i aria-hidden="true">×</i></button>`).join('') + `</span>` +
+      `<span class="pv-count">${n.toLocaleString()} ${n === 1 ? 'work' : 'works'}</span>` +
       (sharedBoard ? `<button type="button" class="pv-clear" data-k="keepboard">Keep this board</button>` : '') +
       `<button type="button" class="pv-clear" data-k="all">Clear</button>`;
   }
@@ -9410,7 +9491,16 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   })();
   (function oneBar() {
     const nav = document.querySelector('header .nav-primary'), srch = document.querySelector('header .header-search-cluster');
-    if (nav && row && srch) nav.insertBefore(row, srch);
+    // the tabs sit in the bar; under 900px they drop to the row, where a phone also gets the Refine button (21 Dec 2026)
+    const showEl = row && row.querySelector('.pv-show'), narrow = matchMedia('(max-width: 900px)');
+    const placeTabs = () => { if (!nav || !srch || !showEl) return; if (narrow.matches) row.insertBefore(showEl, row.firstChild); else nav.insertBefore(showEl, srch); };
+    placeTabs(); if (narrow.addEventListener) narrow.addEventListener('change', placeTabs);
+    if (row) {
+      const rb = document.createElement('button'); rb.type = 'button'; rb.className = 'pv-refine'; rb.setAttribute('aria-expanded', 'false');
+      rb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span>Refine</span>';
+      rb.addEventListener('click', () => { const on = row.classList.toggle('is-refining'); rb.classList.toggle('is-on', on); rb.setAttribute('aria-expanded', String(on)); if (!on && openId) close(); });
+      row.insertBefore(rb, toolsEl);
+    }
     if (!acts) return;
     const icon = (id, label, svg, onClick) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'pv-icon'; b.id = id;
@@ -9423,8 +9513,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const cap = icon('pvCaptions', 'Show or hide titles', SV('<rect x="3.5" y="5" width="17" height="14" rx="1"/><path d="M7 15h6M7 12h10"/>'),
       () => { capBtn.click(); cap.classList.toggle('is-on', !galleryGrid.classList.contains('pure-wall')); });
     cap.classList.toggle('is-on', !galleryGrid.classList.contains('pure-wall'));
-    acts.insertBefore(cap, acts.firstChild); acts.insertBefore(shuf, acts.firstChild);
+    const wa = document.createElement('div'); wa.className = 'pv-wallacts'; wa.append(shuf, cap); (row || acts).appendChild(wa);   // they act on the wall, so they sit on its row
     if (sb) sb.childNodes.forEach(n => { if (n.nodeType === 3) n.nodeValue = n.nodeValue.replace('Saved ', ''); });
+    if (sb) { const sw = document.createElement('span'); sw.className = 'pv-saved-w'; sw.textContent = 'Saved'; sb.insertBefore(sw, sb.firstChild); }
     if (sb) { sb.removeAttribute('title'); sb.dataset.tip = 'Your saved works and boards'; sb.setAttribute('aria-label', 'Saved works'); }
     acts.appendChild(icon('pvAbout', 'About', SV('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.4" fill="currentColor"/>'), () => window.pvWelcome(true)));
   })();
@@ -10911,9 +11002,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   // the header door: Studio beside Saved, always there (Paul's pick A, 20 Dec 2026)
   const savedBtn = document.getElementById('savedFilterBtn');
-  if (savedBtn) { const sb = document.createElement('button'); sb.className = 'text-action'; sb.id = 'studioDoorBtn'; sb.type = 'button'; sb.textContent = 'Studio';
+  if (savedBtn) { const sb = document.createElement('button'); sb.className = 'text-action'; sb.id = 'studioDoorBtn'; sb.type = 'button'; sb.innerHTML = SVGA + '<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio';
     sb.dataset.tip = 'The Studio: bring works from the wall and make things with them';
-    savedBtn.parentNode.insertBefore(sb, savedBtn);
+    savedBtn.parentNode.appendChild(sb);   // last on the bar, as a button (Noora, 21 Dec 2026)
     sb.addEventListener('click', (e) => { e.stopPropagation(); window.pvStudioRoom({}); }); }
   // Collage (the board canvas, js/cut.js) and Contact sheet (the automatic layout, js/details.js), beside Tear sheet in the Saved view
   const tear = document.getElementById('exportTearSheetBtn');
@@ -11356,10 +11447,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   /* one row: the name, Studio, Saved and a More button; shuffle, titles, light and about live in More */
   header #pvShuffle, header #pvCaptions, header .pv-theme, header #pvAbout { display: none !important; }
   header .pv-ph-more { display: inline-flex; width: 40px; height: 44px; }
-  header #savedFilterBtn, header #studioDoorBtn { min-height: 44px; }
-  /* the filter row swipes sideways (the half-cut last word says there is more), so Medium is a swipe away */
-  header .pv-toolrow { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; padding-right: 24px; }   /* no fade mask: a mask would clip the filter sheet inside it */
-  header .pv-toolrow::-webkit-scrollbar { display: none; }
+  header #savedFilterBtn { min-height: 44px; }
   header .header-search-input { font-size: 16px !important; }   /* under 16px Safari zooms the page when the box is touched */
   /* two columns on the wall, tight like a phone gallery; More > One column brings the big single column back */
   .gallery-grid.pv-mason:not(.density-large):not(.pv-column) { column-gap: 8px !important; }
@@ -11367,7 +11455,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   header .nav-primary { flex-wrap: wrap !important; align-items: center; }
   header .brand-title { font-size: clamp(.64rem, 3.25vw, .86rem) !important; }   /* the name and the three buttons share one row down to 320 px */
   header .nav-actions { gap: 0 !important; margin-right: -8px; }
-  header #studioDoorBtn { padding: 0 8px !important; }
+  header #studioDoorBtn { min-height: 32px; height: 32px; margin: 0 4px 0 6px; padding: 0 9px 0 7px !important; gap: 5px; }
   /* scroll areas keep their own bounce and don't drag the page behind them */
   .lightbox, .lightbox-aside, .pv-pop, .pv-dl, .pv-ph-sheet, .pv-dx, .pv-rm-tray { overscroll-behavior: contain; }
 
