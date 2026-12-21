@@ -43,7 +43,9 @@
   const keep = () => { try { const o = Object.assign({}, S); delete o.s; localStorage.setItem('pvVector', JSON.stringify(o)); } catch (e) {} };
   let P = {}, A = {}, fit = {};
   const prm = (id) => P[id] || (P[id] = Object.assign({}, A[id] || LK[id].d));
-  function lookFor(w) { const m = String(w.medium || '') + ' ' + String(w.title || ''); if (/^(Print|Drawing)/.test(String(w.medGroup || '')) || /engrav|etch|woodcut|lithograph|mezzotint|drypoint|\bink\b|drawing|woodblock/i.test(m)) return 'ink'; return 'line'; }
+  // Opens on lines, never on Ink (21 Dec 2026, Ricardo's review: Ink flooded fine plates). Line art for prints and drawings, whose
+  // own lines the trained model thins out; the Drawn version, where there is one, for everything else.
+  function isPrint(w) { const m = String(w.medium || '') + ' ' + String(w.title || ''); if (/^(Print|Drawing)/.test(String(w.medGroup || '')) || /engrav|etch|woodcut|lithograph|mezzotint|drypoint|\bink\b|drawing|woodblock/i.test(m)) return true; return false; }
 
   // ---- image work ----
   function prep(img, L) {
@@ -227,7 +229,8 @@
   function autoTune(look) { const d = Object.assign({}, LK[look].d);
     if (look === 'drawn') { if (DD) { let k = 0; for (let i = 0; i < DD.n; i++) if (DD.lum[i] < 128) k++; const c = k / DD.n; d.weight = c < 0.025 ? 1 : 0; d.clean = c > 0.12 ? 20 : 10; } return d; }
     if (!D) return d; const M = D.M || (D.M = measure(D)), busy = Math.max(0, Math.min(1, (M.tex - 0.08) / 0.22));
-    if (look === 'line') { d.abstract = clamp(25 + busy * 50, 15, 80); d.detail = clamp(62 - busy * 30 + (M.sd < 40 ? 12 : 0), 20, 85); d.clean = clamp(20 + busy * 25, 10, 60); d.bold = 1; d.shadows = 0; d.weight = 2; }
+    if (look === 'line') { d.abstract = clamp(25 + busy * 50, 15, 80); d.detail = clamp(62 - busy * 30 + (M.sd < 40 ? 12 : 0), 20, 85); d.clean = clamp(20 + busy * 25, 10, 60); d.bold = 1; d.shadows = 0; d.weight = 2;
+      if (W && isPrint(W)) { d.abstract = 5; d.detail = 88; d.clean = 8; d.bold = 0; d.weight = 1; } }   // a print is already lines: keep its own, thin
     else if (look === 'ink') { d.abstract = clamp(10 + busy * 35, 5, 55); d.clean = clamp(10 + busy * 25, 5, 50);
       // pick the level so the ink covers a sensible share of the sheet: Otsu's split, nudged when it floods or starves the page
       const g = blur(abstr(D, 'l', D.lum, d.abstract), D.w, D.h, 0.6 * D.sc), t0 = otsu(g), hist = new Float64Array(256); for (let i = 0; i < g.length; i++) hist[Math.max(0, Math.min(255, g[i] | 0))]++;
@@ -241,7 +244,7 @@
   // after the first trace of a look, check how much ink it laid down; if it starved or flooded the page, move once and trace again
   function refit(look, G) { if (fit[look]) return false; fit[look] = 1; const q = P[look], c = G.cov; if (c == null || !q) return false;
     if (look === 'line') { if (c < 0.04 && q.detail < 90) { q.detail = Math.min(92, q.detail + 25); q.abstract = Math.max(5, q.abstract - 15); }
-      else if (c > 0.16) { q.detail = Math.max(8, q.detail - 25); q.abstract = Math.min(90, q.abstract + 20); q.clean = Math.min(70, q.clean + 15); }
+      else if (c > (W && isPrint(W) ? 0.36 : 0.16)) { q.detail = Math.max(8, q.detail - 25); q.abstract = Math.min(90, q.abstract + 20); q.clean = Math.min(70, q.clean + 15); }
       else return false; }
     else if (look === 'outline') { if (c > 0.22 && q.k > 2) { q.k--; q.simplify = Math.min(4, q.simplify + 1); } else return false; }
     else return false;
@@ -292,13 +295,13 @@
   el.querySelector('.pv-dip-x').addEventListener('click', close);
   let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0, DD = null, hasDrawn = false;
   const work = () => { const L = S.fine ? (touch ? 1100 : 1600) : (touch ? 720 : 1000); const k = L; if (!D || Dk !== k) { D = prep(pic, L); Dk = k; Gk = ''; } return D; };
-  function open(w, opt) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = lookFor(w); DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
-    if (opt && typeof opt === 'object') { if (opt.look && LK[opt.look]) LOOK = opt.look; if (opt.ink && /^#[0-9a-f]{6}$/i.test(opt.ink)) S.ink = opt.ink; if (opt.paper && opt.paper in PAPERS) S.paper = opt.paper; }   // a Studio link's settings (20 Dec 2026)
+  function open(w, opt) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = 'line'; let set = false; DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
+    if (opt && typeof opt === 'object') { if (opt.look && LK[opt.look]) { LOOK = opt.look; set = true; } if (opt.ink && /^#[0-9a-f]{6}$/i.test(opt.ink)) S.ink = opt.ink; if (opt.paper && opt.paper in PAPERS) S.paper = opt.paper; }   // a Studio link's settings (20 Dec 2026)
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
     const dP = drawnList().then(L => L && L[w.id] ? loadImg(DRAWN_CDN + w.id + '.png').then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
     const pP = getPic(w).then(i => { pic = i; picErr = !readable(i); }).catch(() => { picErr = true; });
-    Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || LOOK === 'line')) LOOK = 'drawn'; after(); }); }
+    Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || (!set && !isPrint(w)))) LOOK = 'drawn'; after(); }); }
   function after() { if (picErr && !hasDrawn) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
     msg.textContent = ''; cv.style.visibility = ''; const nw = picErr ? DD.w : (pic.naturalWidth || pic.width), nh = picErr ? DD.h : (pic.naturalHeight || pic.height); el.querySelector('.pv-dx-pv').style.setProperty('--ar', (nw / nh).toFixed(4));
     tuneAll(); if (picErr) { pal = []; panel(); run(); return; }

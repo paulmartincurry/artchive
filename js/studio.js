@@ -21,7 +21,7 @@
   const PAPER = [241, 236, 227], INK = [22, 21, 20];
   const SDEF = { look: 'paper', size: 'a3', lay: 'flush', plook: 'paper', fx: '', fp: {}, paper: 'cream', osz: 'screen', grp: '', gfx: {}, folds: {}, psz: '8x10', mat: 'thin', matc: 'white', cap: 'on' };
   const S = (() => { let o = {}; try { o = JSON.parse(localStorage.getItem('pvStudio') || '{}') || {}; } catch (e) {}
-    const s = Object.assign({}, SDEF, o); if (!s.fx) s.fx = { screen: 'scr', bw: 'bw', duo: 'duo', half: 'half' }[o.filter] || 'bw'; if (!o.fx && !o.grp) s.grp = 'tone';   // first open (11 Dec 2026): the most-used look, Black & white
+    const s = Object.assign({}, SDEF, o); if (!s.fx) s.fx = { screen: 'scr', bw: 'bw', duo: 'duo', half: 'half' }[o.filter] || 'orig'; if (!o.fx && !o.grp) s.grp = 'tone';   // first open: the picture as it is (21 Dec 2026)
     if (!s.fp || typeof s.fp !== 'object') s.fp = {}; if (!s.gfx || typeof s.gfx !== 'object') s.gfx = {}; if (!s.folds || typeof s.folds !== 'object') s.folds = {}; return s; })();
   const keep = () => { try { const { look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds, psz, mat, matc, cap } = S; localStorage.setItem('pvStudio', JSON.stringify({ look, size, lay, plook, fx, fp, paper, osz, grp, gfx, folds, psz, mat, matc, cap })); } catch (e) {} };
   let W = null, M = 'colours', pal = [], pic = null, picErr = false, tok = 0;
@@ -480,7 +480,7 @@
     try { const o = render(PREV); lastOut = o; paintPreview(o.cv); } catch (er) { msg.textContent = 'That look didn’t work in this browser.'; } }); }
 
   function studioPanel() {
-    if (!FXM[S.fx]) { S.fx = 'bw'; S.grp = 'tone'; }   // a look that was cut, kept from an earlier visit
+    if (!FXM[S.fx]) { S.fx = 'orig'; S.grp = 'tone'; }   // a look that was cut, kept from an earlier visit
     if (S.grp !== 'adjust' && !FX.some(f => f.g === S.grp)) S.grp = FXM[S.fx].g;
     const side = el.querySelector('.pv-dx-side'), st = side.scrollTop, fx = FXM[S.fx] || FXM.orig, P = params(fx), grp = S.grp || fx.g;
     const segH = (attr, list, cur) => `<div class="pv-st-seg">${list.map(([v, n]) => `<button type="button" ${attr}="${v}" class="${String(cur) === String(v) ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`;
