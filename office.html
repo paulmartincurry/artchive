@@ -518,6 +518,9 @@ html.locked #gate{display:flex}
     return ps.map(p => `<p style="${st}">${txt(p)}</p>`).join(''); };
   const tools = (i, w, it) => !EDIT ? '' : `<div class="tb">${i > 0 ? `<button data-t="up" data-i="${i}" title="Move up">↑</button>` : ''}${i < state.items.length - 1 ? `<button data-t="down" data-i="${i}" title="Move down">↓</button>` : ''}${!isLit(w) && state.layout === 'letter' ? `<button data-t="size" data-i="${i}">${it.small ? 'Make big' : 'Make small'}</button>` : ''}${!isLit(w) && (det(w).note || it.n) ? `<button data-t="note" data-i="${i}">${it.note ? 'Hide note' : 'Show note'}</button>` : ''}<button data-t="reset" data-i="${i}" title="Put back the archive's wording">Reset words</button><button data-t="x" data-i="${i}" title="Take it out">×</button></div>`;
   const val = (it, k, d) => it[k] != null ? it[k] : d;
+  // A planned letter can carry its own wording of a note: the same facts as the site's note, written as sharing, because a
+  // letter reaches out where a note waits on a wall (Paul, 20 Dec 2026). The site's note is the fallback and is never changed.
+  const lnote = id => (state.lnotes || {})[id] || '';
   // In a color letter, a quoted line that names the color wears it on that word only (Paul, 20 Dec 2026: "not a lot, just
   // if we name the color"). A color too close to the ground to read is eased toward the ink until it does.
   const lumOf = h => { const [r, g, b] = rgb(h).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); return .2126 * r + .7152 * g + .0722 * b; };
@@ -539,7 +542,7 @@ html.locked #gate{display:flex}
         <div${ed('m:' + i)} style="${cap}margin-top:16px;">${txt(val(it, 'm', w.artist))}</div>
         <div${ed('c:' + i)} style="font-family:${SANS};font-size:13px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + tr))}</div>`;
     }
-    const note = it.note && (it.n != null || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:${small ? 13 : 14}px;line-height:1.6;color:${c.soft};margin-top:12px;">${txt(val(it, 'n', d.note))}</div>` : '';
+    const note = it.note && (it.n != null || lnote(it.id) || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:${small ? 13 : 14}px;line-height:1.6;color:${c.soft};margin-top:12px;">${txt(val(it, 'n', lnote(it.id) || d.note))}</div>` : '';
     return `<a href="${esc(page(w))}" style="text-decoration:none;"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
       <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)} style="color:${c.ink};">${txt(val(it, 't', w.title))}</span></a></div>
       <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
@@ -905,6 +908,7 @@ ${endMark()}
     else if (L.kind === 'nation') { state.country = L.subject; state.theme = L.subject; }
     else if (L.kind === 'year' && L.span) { state.span = L.span; state.theme = spanLbl(L.span); }
     else state.theme = L.subject || '';
+    if (L.notes) state.lnotes = L.notes; else if (L.when || L.ids) delete state.lnotes;
     if (L.intro && !String(state.intro || '').trim()) state.intro = L.intro;   // the desk's short draft opening, for Paul to edit (19 Dec 2026)
     autoSubject(); drawKind(); drawLook(); draw(); save();
     if (L.when) state.when = L.when;                                            // from the Calendar: the day it is meant for

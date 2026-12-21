@@ -47,6 +47,15 @@ filled is left alone, and the desk says so in one line instead of offering it ag
      chat, about 40 words. Example: "Gauguin printed his first lithographs on bright yellow paper. Twenty years later
      Kirchner drew a dancing couple on the same color. This week we pulled ten works where yellow does the work."
    - `why` is one plain line for Paul (the hook, the season), never copy for the letter.
+   - `notes` is the letter's own wording of each artwork's note, `{"VAULT-…": "…"}`, for every id in `ids` that has a
+     site note (Paul, 20 Dec 2026: the notes in a letter are written as sharing too, for the newsletter only). Start from
+     the site note and keep every fact exactly: add no fact, date, name or reading that the site note does not hold, and
+     never describe what the note does not describe. What changes is the address: lead with what a reader would want
+     to be told, split a long sentence, and now and then point ("Look at the shield at top right", "We know the
+     minute", "Nobody found it until 1958"). At most one such touch a note, and most notes need only a word or two
+     changed. No greeting, no praise words, no questions, about 65 words at most, American spelling. The site's note is
+     never edited from here; a work with no site note gets none. The office shows the letter wording in place of the
+     site note, and Reset words brings it back. Example file: `desk/month-2027-01.json`.
 3. **Posts** (the series in BRAND.md): the Color reel uses the week's color and its candidates; one Look closer, only
    on a work whose detail has a real story (the artist's signature move, a hidden object, a fact from its note), with
    `why`; two Deep cuts (strange or overlooked, still at the bar); two Pairs (an artwork and a line that answer each
