@@ -68,6 +68,19 @@ def thumb(w):
 
 NO_MAKER = re.compile(r'^(?:Maker unknown|Anonymous|Unknown|Traditional|Various)\b', re.I)
 
+def quoted(t):
+    """A line in quotation marks. One that already opens or closes on a mark of its own keeps it, and only a missing
+    partner is added (window.pvQuote in index.html does the same)."""
+    a, b = t[:1] in '"“”', t[-1:] in '"”“'
+    if not t or not (a or b):
+        return f'“{t}”'
+    straight, d = t.count('"') % 2, t.count('“') - t.count('”')
+    if a and not b and (straight or d > 0):
+        return t + ('"' if straight else '”')
+    if b and not a and (straight or d < 0):
+        return ('"' if straight else '“') + t
+    return t
+
 def neighbour(o, same_maker=False):
     """One neighbour as a link to its own page: a picture for art, the start of the pull quote for writing
     (credited to its writer, or to its title when the whole row is one writer)."""
@@ -75,7 +88,7 @@ def neighbour(o, same_maker=False):
     if o.get('itemType') == 'literature':
         hook = ' '.join((o.get('hook') or '').split())
         cut = hook if len(hook) <= 90 else hook[:90].rsplit(' ', 1)[0] + '…'
-        return f'<a class="ln" href="{o["slug"]}.html"><span>“{esc(cut)}”</span> <em>{esc((o.get("title") if same_maker else o.get("artist")) or "")}</em></a>'
+        return f'<a class="ln" href="{o["slug"]}.html"><span>{esc(quoted(cut))}</span> <em>{esc((o.get("title") if same_maker else o.get("artist")) or "")}</em></a>'
     try:
         ar = min(2.2, max(0.5, float(o.get('ar') or 1)))
     except (TypeError, ValueError):
