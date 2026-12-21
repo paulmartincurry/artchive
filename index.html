@@ -2914,6 +2914,7 @@
     #lightboxStage:has(.pv-zoomed) .pv-detail-btn { display: block; }
     .pv-palall { display: block; margin: 10px 0 0; background: none; border: 0; padding: 0; color: var(--text-muted); font: inherit; font-size: var(--fs-ui); cursor: pointer; letter-spacing: 0; text-transform: none; }
     @media (hover: hover) { .pv-palall:hover { color: var(--text); } }
+    .pv-palfiles { display: flex; flex-wrap: wrap; gap: 0 18px; } .pv-palfiles .pv-palall { min-height: 32px; margin-top: 4px; }
     body.pv-dropping::after { content: 'Drop a picture to find works that look like it'; position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.72); color: #eee; font: 400 1.1rem var(--sans); letter-spacing: .02em; pointer-events: none; }
     .pv-dl { width: 270px; }
     .pv-keytoast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 4000; padding: 7px 14px; background: var(--bg, #0b0b0b); color: var(--text, #eee); border: 1px solid var(--hairline, rgba(255,255,255,.18)); font-size: var(--fs-ui); letter-spacing: .02em; opacity: 0; pointer-events: none; transition: opacity var(--t-pop) var(--ease); }
@@ -3218,8 +3219,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 </style>
 <style id="pvRoomStyles">
 /* The Studio room (Paul, 20 Dec 2026: wall, work, studio; js/room.js). Workbench: the tools down the left with their names,
-   the tool's own panel in the middle (picture, then its settings on the right), the table along the bottom. On a phone the
-   tools are a bar at the foot and the table is a sheet that opens from the top bar. */
+   the tool's own panel in the middle (picture, then its settings on the right), Saved along the bottom. On a phone the
+   tools are a bar at the foot and Saved is a sheet that opens from the top bar. */
 .pv-sroom { position: fixed; inset: 0; z-index: 899; background: var(--bg, #0b0b0c); color: var(--text); display: grid; grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: 56px minmax(0, 1fr) 112px; grid-template-areas: "top top" "rail stage" "tray tray"; }
 .pv-sroom[hidden] { display: none; }
 .pv-rm-top { grid-area: top; display: flex; align-items: center; gap: 22px; padding: 0 20px; border-bottom: 1px solid var(--border); min-width: 0; }
@@ -3248,14 +3249,15 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 /* the header's Studio door: pick a picture first (21 Dec 2026) */
 .pv-rm-pick { grid-area: stage; min-width: 0; min-height: 0; overflow-y: auto; padding: 36px 40px 48px; }
 .pv-rm-pick[hidden] { display: none; }
-.pv-rm-ph { display: flex; align-items: baseline; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; }
-.pv-rm-ph h2 { margin: 0; font: 400 var(--fs-title, 1.9rem)/1.15 var(--serif); color: var(--text); }
-.pv-rm-ph input { flex: 0 1 280px; min-width: 0; background: none; border: 0; border-bottom: 1px solid var(--border-active); border-radius: 0; color: var(--text); font: 400 var(--fs-body) var(--sans); padding: 8px 0; }
-.pv-rm-ph input:focus { outline: none; border-bottom-color: var(--text); }
+.pv-rm-ph input { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--border-active); border-radius: 0; color: var(--text); font: 400 var(--fs-serif)/1.3 var(--serif); padding: 10px 0 14px; }
+.pv-rm-ph input:focus, .pv-rm-ph input:focus-visible { outline: none !important; border-bottom-color: var(--text); }
 .pv-rm-pg section { margin-top: 32px; }
 .pv-rm-pg h3 { margin: 0 0 12px; font: 500 var(--fs-label)/1.5 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); }
-.pv-rm-pg section > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 14px; }
-.pv-rm-pg .pv-rm-p { width: 100%; height: auto; aspect-ratio: 1; }
+/* a mini wall: rows of pictures at their own shapes, each row filled edge to edge */
+.pv-rm-pg section > div { --h: 170px; display: flex; flex-wrap: wrap; gap: 12px; }
+.pv-rm-pg section > div > i { flex: 1000 1 0; height: 0; }
+.pv-rm-pg .pv-rm-pw { flex: var(--a) 1 calc(var(--a) * var(--h)); aspect-ratio: var(--a); }
+.pv-rm-pg .pv-rm-p { width: 100%; height: 100%; }
 .pv-sroom.pv-rm-picking { grid-template-rows: 56px minmax(0, 1fr); grid-template-areas: "top top" "rail stage"; }
 .pv-sroom.pv-rm-picking > .pv-rm-tray, .pv-rm-picking .pv-rm-tg, .pv-rm-picking .pv-rm-acts { display: none; }
 .pv-rm-p { display: block; width: 72px; height: 72px; padding: 0; border: 1px solid var(--border); background: var(--bg-elevated, #131316); cursor: pointer; position: relative; overflow: hidden; }
@@ -3263,13 +3265,14 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 @media (hover: hover) { .pv-rm-p:hover { border-color: var(--border-active); } }
 .pv-rm-p.on { outline: 2px solid var(--accent); outline-offset: 2px; }
 .pv-rm-p em { position: absolute; left: 3px; bottom: 3px; font: 500 .5rem/1.3 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; font-style: normal; background: rgba(0,0,0,.72); color: #eceae4; padding: 1px 4px; max-width: calc(100% - 6px); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.pv-rm-rm { position: absolute; top: -7px; right: -7px; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--border-active); background: var(--bg, #0b0b0c); color: var(--text-muted); font-size: .8rem; line-height: 1; cursor: pointer; display: none; padding: 0; }
-.pv-rm-rm:focus-visible { display: block; } @media (hover: hover) { .pv-rm-pw:hover .pv-rm-rm { display: block; } }
 .pv-rm-sep { flex: none; align-self: stretch; display: flex; align-items: center; white-space: nowrap; font: 500 var(--fs-label)/1.3 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); writing-mode: vertical-rl; transform: rotate(180deg); padding: 0 6px; border-right: 1px solid var(--border); margin: 0 2px; }
 .pv-rm-q { flex: none; width: 220px; background: none; border: 0; border-bottom: 1px solid var(--border-active); border-radius: 0; color: var(--text); font: 400 var(--fs-body) var(--sans); padding: 8px 0; }
 .pv-rm-q:focus { outline: none; border-bottom-color: var(--text); }
 .pv-rm-msg { position: fixed; left: 50%; bottom: 128px; transform: translateX(-50%); z-index: 905; background: var(--bg-elevated, #131316); border: 1px solid var(--border); padding: 10px 16px; font-size: var(--fs-ui); color: var(--text); max-width: min(560px, 90vw); text-align: center; }
 .pv-rm-msg[hidden] { display: none; }
+.pv-cut .pv-cut-last, .pv-cut [data-clear] { display: block; margin: 6px 0; padding: 8px 0; min-height: 36px; border: 0; background: none; color: var(--text); font: 400 var(--fs-ui)/1.4 var(--sans); text-align: left; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.pv-cut .pv-cut-last[hidden] { display: none; }
+.pv-cut .pv-dx-msg.pv-cut-empty { top: 50%; bottom: auto; transform: translateY(-50%); padding: 0 12%; color: #55524c; font-size: var(--fs-body); line-height: 1.5; pointer-events: none; }
 /* the tools, inside the room */
 html.pv-in-room .pv-dip:not(.pv-sroom) { top: 56px; left: 84px; right: 0; bottom: 112px; animation: none; }
 html.pv-in-room .pv-dip-x { display: none; }
@@ -3297,11 +3300,9 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
   .pv-rm-mob { display: flex; gap: 18px; }
   .pv-sroom.pv-rm-picking { grid-template-rows: 50px minmax(0, 1fr) 64px; grid-template-areas: "top" "stage" "rail"; }
   .pv-rm-pick { padding: 22px 16px 32px; }
-  .pv-rm-ph input { flex: 1 1 100%; font-size: 16px; }
-  .pv-rm-pg section > div { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .pv-rm-pg section > div { --h: 120px; gap: 8px; }
   .pv-rm-strip { flex: 0 0 100%; }
   .pv-rm-q { flex: 1 1 100%; width: 100%; }
-  .pv-rm-rm { display: block; }
   .pv-rm-msg { bottom: 80px; }
   html.pv-in-room .pv-dip:not(.pv-sroom) { top: 50px; left: 0; bottom: 64px; }
   html.pv-in-room .pv-dx { position: absolute; padding: 14px 14px 20px; }
@@ -9810,7 +9811,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // this and words near it sit closed under quiet headings and open on a tap. Since 9 Dec 2026 (Paul: every artwork
   // opens with all the drop-downs closed) they no longer remember being opened: each work starts closed, except More like
   // this, which is the way on to the next work and stays open (Paul, 21 Dec 2026).
-  function pvFoldOpen(k) { return k === 'like'; }
+  function pvFoldOpen(k) { return k === 'like' || k === 'colours'; }   // a work's colors are in view when it opens (Paul, 21 Dec 2026)
   function pvFoldInit(root) {
     root.querySelectorAll('.pv-fold').forEach(f => { if (!f.dataset.ready) { f.dataset.ready = '1'; f.classList.toggle('is-open', pvFoldOpen(f.dataset.fold)); } });
   }
@@ -9853,12 +9854,19 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       window.scrollTo({ top: 0 });
     }, true);
     // the whole palette at once (2 Dec 2026): works that hold all these colours together
-    const palAll = document.createElement('button'); palAll.type = 'button'; palAll.className = 'pv-palall'; palAll.textContent = 'All these colors together';
+    const palAll = document.createElement('button'); palAll.type = 'button'; palAll.className = 'pv-palall'; palAll.textContent = 'Find works in these colors';
     lbPal.insertAdjacentElement('afterend', palAll);
     // 12 Dec 2026 (Paul: fold the tools): the Colours panel opens from here and from the Download card, not its own icon
-    const palMore = document.createElement('button'); palMore.type = 'button'; palMore.className = 'pv-palall'; palMore.textContent = 'Swatch card, .ase, .css';
+    // 21 Dec 2026 (Paul: colors are information, not a tool): no panel and no place in the Studio, the files come straight from here
+    const palMore = document.createElement('div'); palMore.className = 'pv-palfiles';
+    palMore.innerHTML = [['hex', 'Copy hex', 'All of them, to paste'], ['card', 'Swatch card', 'A picture of the work with its colors'], ['ase', '.ase', 'For Illustrator, Photoshop and InDesign'], ['css', '.css', 'As CSS variables']].map(([k, n, t]) => `<button type="button" class="pv-palall" data-pf="${k}" data-tip="${t}">${n}</button>`).join('');
     palAll.insertAdjacentElement('afterend', palMore);
-    palMore.addEventListener('click', (e) => { e.stopPropagation(); const w = state.currentList[state.activeWorkIndex]; if (w) window.pvStudioRoom({ w, tool: 'colors' }); });
+    palMore.addEventListener('click', async (e) => {
+      e.stopPropagation(); const b = e.target.closest('[data-pf]'), w = state.currentList[state.activeWorkIndex]; if (!b || !w || b.disabled) return;
+      const t = b.textContent, k = b.dataset.pf; b.disabled = true; let ok = false;
+      try { await window.pvLoad('studio'); ok = await window.pvStudio.colorFile(w, k); } catch (er) {}
+      b.textContent = ok ? (k === 'hex' ? 'Copied' : 'Saved') : 'Couldn’t'; setTimeout(() => { b.textContent = t; b.disabled = false; }, 1500);
+    });
     palAll.addEventListener('click', (e) => {
       e.stopPropagation();
       const w = state.currentList[state.activeWorkIndex];
@@ -9868,7 +9876,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       usePalette(hx, 'Palette of ' + (w ? (w.title.length > 30 ? w.title.slice(0, 28) + '…' : w.title) : 'this work'));
       window.scrollTo({ top: 0 });
     });
-    new MutationObserver(() => { palAll.style.display = lbPal.querySelectorAll('.swatch-dot').length > 1 ? '' : 'none'; })
+    new MutationObserver(() => { palAll.style.display = palMore.style.display = lbPal.querySelectorAll('.swatch-dot').length > 1 ? '' : 'none'; })
       .observe(lbPal, { childList: true });
     new MutationObserver(() => lbPal.querySelectorAll('.swatch-dot').forEach(d => {
       const hex = (d.dataset.hex || '').toUpperCase(), nm = nearPigment(d.dataset.hex || '', 0.15);
@@ -10707,7 +10715,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       card.innerHTML = '<div class="pv-sc-h">Download<button type="button" class="pv-card-x" aria-label="Close">×</button></div>' +
         list.map(s => `<button type="button" class="pv-sc-b pv-tc-act" data-u="${esc(s.url)}" data-k="${s.k}"><span>${s.label}</span><span class="pv-dl-n" data-n="${s.k}">${esc(s.note)}</span></button>`).join('') +
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="wall"><span>Frame it</span><span class="pv-dl-n">16:9, 9:16, 4:5, 1:1, phone</span></button>' +
-        '<button type="button" class="pv-sc-b pv-tc-act" data-k="cols"><span>Colors</span><span class="pv-dl-n">Swatch card, .ase, .css</span></button>' +   // 12 Dec 2026: Colours left the icon row
+        '<button type="button" class="pv-sc-b pv-tc-act" data-k="cols"><span>Colors</span><span class="pv-dl-n">Swatch card, .png</span></button>' +   // 12 Dec 2026: Colours left the icon row
         '<button type="button" class="pv-sc-b pv-tc-act" data-k="credit"><span>Copy credit</span><span class="pv-dl-n">C</span></button>' +
         `<div class="pv-sc-sub" style="margin:8px 0 0">${esc(credit(w))}</div>` +
         '<a class="pv-sc-sub pv-dl-use" href="rights.html#video" target="_blank" rel="noopener">Using these in a video or post</a>';   // 12 Dec 2026
@@ -10750,7 +10758,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       e.stopPropagation();
       const b = e.target.closest('[data-k]'); if (!b) return; const w = cur(); if (!w) return;
       if (b.dataset.k === 'wall') { card.hidden = true; wallpaper(w); return; }
-      if (b.dataset.k === 'cols') { card.hidden = true; window.pvStudioRoom({ w, tool: 'colors' }); return; }
+      if (b.dataset.k === 'cols') { card.hidden = true; window.pvLoad('studio').then(() => window.pvStudio.colorFile(w, 'card')).then(ok => { if (!ok) throw 0; }).catch(() => { if (window.pvToast) window.pvToast('The swatch card didn’t save. Try again.'); }); return; }
       if (b.dataset.k === 'credit') { const n = b.querySelector('.pv-dl-n'); copyCredit(w).then(ok => { n.textContent = ok ? 'Copied' : 'Couldn\u2019t copy'; setTimeout(() => { n.textContent = 'C'; }, 1600); }); return; }
       const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
       const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'), ours(w, b.dataset.k));
@@ -10964,7 +10972,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="92c5cd8d42">
+<script id="pvDoors" data-jsv="cfdd6c5e5c">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
@@ -10998,7 +11006,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // The Studio room (Paul, 20 Dec 2026: wall, work, studio). Every making tool lives in js/room.js's room; this opens it.
   // o: { w, tool, crops, board, set }. Writing never goes in: it keeps its own Pair and Print.
   window.pvStudioRoom = function (o) { return window.pvLoad('room').then(() => window.pvSRoom.open(o || {})).catch(() => {}); };
-  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['colors', 'Colors'], ['details', 'Details'], ['pair', 'Pair'], ['collage', 'Collage']];
+  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['details', 'Details'], ['pair', 'Pair'], ['collage', 'Collage']];
   // writing's icons (art has the Studio door instead): icon, tip, what a click does
   const ICONS = [
     ['lbPairBtn', '<rect x="2.5" y="5" width="8.5" height="14"/><path d="M2.5 16l3-3.2 2.4 2.4L11 12.4"/><rect x="13" y="5" width="8.5" height="14"/><path d="M15.5 9.5h3.5M15.5 12.2h3.5M15.5 14.9h2"/>',
@@ -11022,7 +11030,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     // art: one Studio door, and the tools inside it named as shortcuts (Paul's pick A, 20 Dec 2026)
     const door = document.createElement('div'); door.className = 'footer-row pv-studiodoor';
-    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, colors, details, pair, collage">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
+    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, details, pair, collage">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
       <span class="pv-sd-tools">${ROOM_TOOLS.map(([k, n]) => `<button type="button" data-room="${k}">${n}</button>`).join('<span aria-hidden="true">·</span>')}</span>`;
     foot.insertBefore(door, row.nextSibling);
     door.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation(); const w = cur(); if (!w) return;
@@ -11107,33 +11115,143 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       return out.slice().sort((a, b) => (pos.has(a.id) ? pos.get(a.id) : 1e9) - (pos.has(b.id) ? pos.get(b.id) : 1e9));
     };
   }
-  const canMove = () => state.onlySaved && state.activeStack && state.activeStack !== 'ALL' && !(state.query || '').trim();
-  function addMovers() {
-    document.querySelectorAll('#galleryGrid .pv-ord').forEach(el => el.remove());
-    if (!canMove()) return;
-    const ids = state.stacks[state.activeStack] || [];
-    if (ids.length < 2) return;
-    document.querySelectorAll('#galleryGrid .art-piece[data-wid]').forEach(el => {
-      const id = el.dataset.wid, i = ids.indexOf(id); if (i < 0) return;
-      const d = document.createElement('div'); d.className = 'pv-ord';
-      d.innerHTML = `<button type="button" data-d="-1" aria-label="Move earlier"${i === 0 ? ' disabled' : ''}>‹</button><button type="button" data-d="1" aria-label="Move later"${i === ids.length - 1 ? ' disabled' : ''}>›</button>`;
-      el.appendChild(d);
+  // Arrange and remove, right on the tiles, in All Saved and in a board (Paul, 21 Dec 2026). Drag with a mouse, hold and drag
+  // with a finger; the ‹ › pair is there for the keyboard. The × takes a work out of the board in view, or out of Saved
+  // (and so out of every board) in All Saved, with Undo.
+  const grid = document.getElementById('galleryGrid'), saved = () => state.onlySaved && !(state.query || '').trim();
+  const onBoard = () => state.activeStack && state.activeStack !== 'ALL' && state.stacks[state.activeStack] ? state.activeStack : '';
+  const tiles = () => [...grid.querySelectorAll('.art-piece[data-wid]')];
+  const keepAll = () => { if (typeof persistStacks === 'function') persistStacks(); if (typeof updateSavedCounter === 'function') updateSavedCounter(); };
+  function setOrder(ids) {   // ids is the whole list, in its new order
+    if (onBoard()) state.stacks[onBoard()] = ids; else { state.savedIds.clear(); ids.forEach(id => state.savedIds.add(id)); }
+    keepAll();
+  }
+  const say = document.createElement('div'); say.className = 'pv-undo'; say.setAttribute('role', 'status'); say.hidden = true; document.body.appendChild(say);
+  let sayT = 0, undo = null;
+  function offer(text, back) {
+    undo = back; say.innerHTML = '<span></span><button type="button">Undo</button>'; say.firstChild.textContent = text; say.hidden = false;
+    clearTimeout(sayT); sayT = setTimeout(() => { say.hidden = true; undo = null; }, 8000);
+  }
+  say.addEventListener('click', (e) => { if (!e.target.closest('button') || !undo) return; const f = undo; undo = null; say.hidden = true; f(); });
+  const relay = () => { tiles().forEach((el, k) => { el.dataset.idx = k; delete el.dataset.mc; }); window.pvMasonLayout(); };
+  let glideT = 0;
+  function glide() { grid.classList.add('pv-arranging'); clearTimeout(glideT); if (!D || !D.on) glideT = setTimeout(() => { if (!D) grid.classList.remove('pv-arranging'); }, 320); }
+  function removeWork(id) {
+    const b = onBoard(), w = state.currentList.find(x => x.id === id), was = { saved: [...state.savedIds], stacks: JSON.parse(JSON.stringify(state.stacks || {})) };
+    const inBoards = Object.keys(state.stacks || {}).filter(k => (state.stacks[k] || []).includes(id));
+    if (b) state.stacks[b] = state.stacks[b].filter(x => x !== id);
+    else { state.savedIds.delete(id); inBoards.forEach(k => { state.stacks[k] = state.stacks[k].filter(x => x !== id); }); }
+    keepAll();
+    const el = tiles().find(t => t.dataset.wid === id);
+    state.currentList = state.currentList.filter(x => x.id !== id); if (el) { el.remove(); state.renderedCount--; }
+    if (!state.currentList.length) filterWorks(false); else { glide(); relay(); updateCountDisplay(); addTools(); }
+    const n = w && w.title ? '“' + w.title + '”' : 'It';
+    offer(b ? n + ' is off this board. It’s still in Saved.' : n + ' is out of Saved' + (inBoards.length ? ' and ' + (inBoards.length === 1 ? 'its board' : inBoards.length + ' boards') : '') + '.', () => {
+      state.savedIds.clear(); was.saved.forEach(x => state.savedIds.add(x)); state.stacks = was.stacks; keepAll(); if (state.onlySaved) filterWorks(false);
+    });
+  }
+  // the visible works take the places they held in the whole list, in their new order (a filter may be hiding some)
+  function commit() {
+    const vis = state.currentList.map(w => w.id), set = new Set(vis); let k = 0;
+    setOrder(ordered().map(id => set.has(id) ? vis[k++] : id));
+  }
+  function move(id, j) {   // to place j on the wall
+    const L = state.currentList, T = tiles(), i = L.findIndex(w => w.id === id), el = T[i]; if (i < 0 || !el || j < 0 || j >= T.length || j === i) return false;
+    L.splice(j, 0, L.splice(i, 1)[0]);
+    grid.insertBefore(el, j > i ? T[j].nextSibling : T[j]); glide(); relay(); return true;
+  }
+  function addTools() {
+    const on = saved(), T = tiles(); grid.classList.toggle('pv-arrange', on);
+    const hint = document.getElementById('pvArrHint'); if (hint) hint.hidden = !on || T.length < 2;
+    T.forEach((el, k) => {
+      let d = el.querySelector('.pv-ord');
+      if (!on) { if (d) d.remove(); return; }
+      if (!d) {
+        d = document.createElement('div'); d.className = 'pv-ord'; const w = state.currentList[k], t = (w && w.title) || 'this';
+        d.innerHTML = '<button type="button" data-d="-1">‹</button><button type="button" data-d="1">›</button><button type="button" class="pv-ord-x" data-x>×</button>';
+        ['Move earlier: ', 'Move later: ', onBoard() ? 'Take off this board: ' : 'Remove from Saved: '].forEach((s, n) => d.children[n].setAttribute('aria-label', s + t));
+        d.lastChild.dataset.tip = onBoard() ? 'Take it off this board. It stays in Saved.' : 'Remove from Saved';
+        el.appendChild(d);
+      }
+      d.children[0].disabled = k === 0; d.children[1].disabled = k === T.length - 1;
     });
   }
   document.addEventListener('click', (e) => {
     const b = e.target.closest('.pv-ord button'); if (!b) return;
     e.preventDefault(); e.stopPropagation();
-    const tile = b.closest('.art-piece'); const id = tile && tile.dataset.wid; if (!id || !canMove()) return;
-    const ids = state.stacks[state.activeStack]; const i = ids.indexOf(id), j = i + Number(b.dataset.d);
-    if (i < 0 || j < 0 || j >= ids.length) return;
-    ids.splice(i, 1); ids.splice(j, 0, id);
-    if (typeof persistStacks === 'function') persistStacks();
-    if (typeof filterWorks === 'function') filterWorks(true);
+    const tile = b.closest('.art-piece'), id = tile && tile.dataset.wid; if (!id || !saved()) return;
+    if (b.hasAttribute('data-x')) { removeWork(id); return; }
+    const i = tiles().indexOf(tile);
+    if (move(id, i + Number(b.dataset.d))) { commit(); addTools(); (b.disabled ? tile.querySelector('.pv-ord button:not(:disabled)') : b).focus(); }
   }, true);
-  if (typeof renderGalleryInitial === 'function') {
-    const r0 = renderGalleryInitial;
-    renderGalleryInitial = function () { const r = r0.apply(this, arguments); try { addMovers(); } catch (e) {} return r; };
+
+  // ---- the drag ----
+  let D = null, noClick = 0;
+  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function lift() {
+    D.on = true; const r = D.el.getBoundingClientRect(), f = D.el.querySelector('.art-frame, .pocket-poet-cover') || D.el;
+    const g = document.createElement('div'); g.className = 'pv-ghost'; g.appendChild(f.cloneNode(true)); g.style.width = r.width + 'px';
+    g.querySelectorAll('img').forEach(i => { i.classList.remove('img-loading'); i.loading = 'eager'; });
+    D.g = g; D.dx = D.x - r.left; D.dy = D.y - r.top; document.body.appendChild(g); D.el.classList.add('pv-lifted');
+    document.documentElement.classList.add('pv-dragging'); grid.classList.add('pv-arranging');
+    if (D.touch && window.pvTick) window.pvTick();
+    place(); edge();
   }
+  function place() { D.g.style.transform = `translate(${D.x - D.dx}px, ${D.y - D.dy}px)`; }
+  function over() {
+    if (D.sx != null && Math.hypot(D.x - D.sx, D.y + scrollY - D.sy) < 24) return;   // let the last move settle before the next
+    const G = grid.getBoundingClientRect(), x = D.x - G.left, y = D.y - G.top; let best = null, bd = 90;
+    const T = tiles();
+    T.forEach((el, k) => {   // where each tile is going, not where it is mid-glide
+      if (!el.offsetHeight) return;
+      const l = parseFloat(el.style.left) || 0, t = parseFloat(el.style.top) || 0, d = Math.hypot(Math.max(l - x, 0, x - l - el.offsetWidth), Math.max(t - y, 0, y - t - el.offsetHeight));
+      if (d < bd) { bd = d; best = k; }
+    });
+    if (best == null || T[best] === D.el) return;
+    if (move(D.id, best)) { D.sx = D.x; D.sy = D.y + scrollY; D.moved = true; }
+  }
+  function edge() {   // near the top or bottom of the screen the page scrolls along
+    if (!D || !D.on) return; const m = 90, v = D.y < m ? D.y - m : D.y > innerHeight - m ? D.y - innerHeight + m : 0;
+    if (v) { const y0 = scrollY; window.scrollBy({ top: v / 5, behavior: 'instant' }); if (scrollY !== y0) over(); }
+    D.raf = requestAnimationFrame(edge);
+  }
+  function drop(cancel) {
+    if (!D) return; const d = D; clearTimeout(d.hold); cancelAnimationFrame(d.raf);
+    if (!d.on) { D = null; return; }
+    noClick = Date.now(); document.documentElement.classList.remove('pv-dragging');
+    if (cancel && d.moved) move(d.id, d.from);
+    else if (d.moved) commit();
+    D = null; addTools(); glide();
+    const r = grid.getBoundingClientRect(), done = () => { d.g.remove(); d.el.classList.remove('pv-lifted'); };
+    if (calm()) return done();
+    d.g.classList.add('pv-land'); d.g.style.transform = `translate(${r.left + (parseFloat(d.el.style.left) || 0)}px, ${r.top + (parseFloat(d.el.style.top) || 0)}px)`; setTimeout(done, 230);
+  }
+  grid.addEventListener('pointerdown', (e) => {
+    if (D || e.button || !e.isPrimary || !saved() || e.target.closest('.pv-ord')) return;
+    const el = e.target.closest('.art-piece[data-wid]'), T = tiles(); if (!el || T.length < 2) return;
+    D = { el, id: el.dataset.wid, from: T.indexOf(el), pid: e.pointerId, touch: e.pointerType === 'touch', x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY };
+    if (D.touch) D.hold = setTimeout(() => { if (D && !D.on) lift(); }, 380);
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!D || e.pointerId !== D.pid) return; D.x = e.clientX; D.y = e.clientY;
+    if (!D.on) { const far = Math.hypot(D.x - D.x0, D.y - D.y0); if (D.touch) { if (far > 10) drop(); return; } if (far < 6) return; lift(); }
+    place(); over();
+  });
+  window.addEventListener('pointerup', (e) => { if (D && e.pointerId === D.pid) drop(); });
+  window.addEventListener('pointercancel', (e) => { if (D && e.pointerId === D.pid) drop(true); });
+  window.addEventListener('blur', () => drop(true));
+  grid.addEventListener('touchmove', (e) => { if (D && D.on) e.preventDefault(); }, { passive: false });   // a held tile moves; the page does not
+  grid.addEventListener('dragstart', (e) => { if (saved()) e.preventDefault(); });
+  grid.addEventListener('contextmenu', (e) => { if (D && D.touch) e.preventDefault(); });
+  window.addEventListener('click', (e) => { if (Date.now() - noClick < 350 && grid.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && D && D.on) { e.preventDefault(); e.stopImmediatePropagation(); drop(true); } }, true);
+
+  if (typeof appendNextBatch === 'function') {
+    const a0 = appendNextBatch;
+    appendNextBatch = function () { const r = a0.apply(this, arguments); try { addTools(); } catch (e) {} return r; };
+  }
+  const nb = document.getElementById('toggleNewStackBtn');
+  if (nb) { const h = document.createElement('span'); h.id = 'pvArrHint'; h.hidden = true; h.textContent = matchMedia('(hover: none)').matches ? 'Hold and drag to arrange' : 'Drag to arrange'; nb.parentNode.insertBefore(h, nb); }
   const sb = document.getElementById('savedFilterBtn');
   if (sb) sb.addEventListener('click', () => {
     if (state.onlySaved || !(state.query || '').trim()) return;   // about to open Saved with a search still set
@@ -11144,12 +11262,22 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
 })();
 </script>
 <style id="boardOrderStyles">
-.art-piece .pv-ord{position:absolute;left:8px;bottom:8px;display:flex;gap:4px;opacity:0;transition:opacity var(--t-pop) var(--ease);z-index:5}
-.art-piece:focus-within .pv-ord {opacity:1} @media (hover: hover) { .art-piece:hover .pv-ord {opacity:1} }
-@media (hover:none){.art-piece .pv-ord{opacity:1}}
-.pv-ord button{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);background:rgba(11,11,12,.72);color:#eae8e3;font:400 var(--fs-body)/1 var(--sans);cursor:pointer;padding:0}
-.pv-ord button:disabled{opacity:.3;cursor:default}
-@media (hover: hover) { .pv-ord button:not(:disabled):hover {border-color:#eae8e3} }
+.pv-ord button{position:absolute;z-index:5;width:30px;height:30px;padding:0;border:1px solid rgba(255,255,255,.35);background:rgba(11,11,12,.72);color:#eae8e3;font:400 var(--fs-body)/1 var(--sans);cursor:pointer;opacity:0;transition:opacity var(--t-pop) var(--ease)}
+.pv-ord [data-d]{bottom:8px;left:8px;pointer-events:none} .pv-ord [data-d="1"]{left:42px}   /* for the keyboard; a mouse or finger drags */
+.pv-ord:has([data-d]:focus-visible) [data-d]{opacity:1;pointer-events:auto}
+.pv-ord button:disabled{opacity:0 !important}
+.pv-ord-x{top:8px;right:8px} .pv-ord-x:focus-visible{opacity:1}
+@media (hover: hover) { .art-piece:hover .pv-ord-x{opacity:1} .pv-ord button:not(:disabled):hover{border-color:#eae8e3} }
+@media (hover: none) { .pv-ord-x{opacity:.85} .pv-ord-x::after{content:"";position:absolute;inset:-8px} .pv-arrange .art-piece{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} }
+.pv-arranging .art-piece{transition:left .24s var(--ease),top .24s var(--ease)}
+.pv-lifted{opacity:.22}
+.pv-ghost{position:fixed;left:0;top:0;z-index:3000;pointer-events:none;box-shadow:0 18px 44px rgba(0,0,0,.5)} .pv-ghost.pv-land{transition:transform .22s var(--ease);box-shadow:none}
+html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;-webkit-user-select:none}
+.pv-undo{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:3500;display:flex;align-items:center;gap:20px;max-width:min(560px,calc(100vw - 32px));padding:6px 8px 6px 18px;background:var(--bg-elevated);border:1px solid var(--border-active);color:var(--text);font:400 var(--fs-ui)/1.4 var(--sans)}
+.pv-undo[hidden]{display:none}
+.pv-undo button{flex:none;min-height:40px;padding:0 12px;border:0;background:none;color:var(--text);font:500 var(--fs-ui)/1 var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#pvArrHint{color:var(--text-muted);font:400 var(--fs-ui)/1.4 var(--sans);margin-right:10px} #pvArrHint[hidden]{display:none}
+@media (prefers-reduced-motion: reduce) { .pv-arranging .art-piece{transition:none} }
 </style>
 <script id="boardToolsScript">
 // Present a board, and pull one palette from a whole board (persona test, 11 Dec 2026: the teacher wanted to project a

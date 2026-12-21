@@ -29,6 +29,11 @@
   K.pieces = []; ['themes', 'saved', 'count', 'pal'].forEach(k => delete K[k]);   // the ready-cut deal is gone (20 Dec 2026)
   let BOARD = 'ALL', dirty = 0, PB = {};
   try { PB = JSON.parse(localStorage.getItem('pvCanvas') || '{}') || {}; } catch (e) { PB = {}; }
+  // pieces from the old ready-cut deal go, wherever they were left (Paul, 21 Dec 2026: "a bunch of stuff already cut out that's unrelated")
+  Object.keys(PB).forEach(k => { PB[k] = (Array.isArray(PB[k]) ? PB[k] : []).filter(p => p && p.whole); });
+  // '*' is the loose sheet, any other key is a board's own ('ALL' is All saved). A visit to the Studio starts a clean loose sheet;
+  // the one before it is kept under '*last' and offered by name. LIVE: this visit's sheet is under way.
+  let LIVE = false;
   const packP = (p) => ({ id: p.id, x: +(+p.x).toFixed(4), y: +(+p.y).toFixed(4), s: +(+p.s).toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, lock: p.lock ? 1 : 0, whole: p.whole ? 1 : 0 });
   let LINK = false;   // a collage opened from a Studio link is not saved over the visitor's own
   const save = () => { if (LINK) return; try {
@@ -78,14 +83,14 @@
   }
 
   /* the board */
-  const boardName = () => BOARD === 'ALL' ? 'All saved' : BOARD;
-  function boardIds() { try { const L = BOARD === 'ALL' ? [...(state.savedIds || [])] : ((state.stacks && state.stacks[BOARD]) || []); return L.filter(id => isArt(byId().get(id))); } catch (e) { return []; } }
+  const boardName = () => BOARD === '*' ? '' : BOARD === 'ALL' ? 'All saved' : BOARD;
+  function boardIds() { try { const L = BOARD === 'ALL' || BOARD === '*' ? [...(state.savedIds || [])] : ((state.stacks && state.stacks[BOARD]) || []); return L.filter(id => isArt(byId().get(id))); } catch (e) { return []; } }
   const inBoard = (id) => boardIds().includes(id);
   function keep(id) {   /* puts a dealt or searched piece on the board itself, at its end */
-    try { state.savedIds.add(id); if (BOARD !== 'ALL') { const L = state.stacks[BOARD] || (state.stacks[BOARD] = []); if (!L.includes(id)) L.push(id); persistStacks(); } updateSavedCounter(); dirty = 1; } catch (e) { console.warn(e); }
+    try { state.savedIds.add(id); if (BOARD !== 'ALL' && BOARD !== '*') { const L = state.stacks[BOARD] || (state.stacks[BOARD] = []); if (!L.includes(id)) L.push(id); persistStacks(); } updateSavedCounter(); dirty = 1; } catch (e) { console.warn(e); }
   }
 
-  const colOf = (id) => (CUTS[id] && CUTS[id].c) || ((byId().get(id) || {}).palette || [])[0] || '#777777';
+  const colOf = (id) => (CUTS && CUTS[id] && CUTS[id].c) || ((byId().get(id) || {}).palette || [])[0] || '#777777';
   function hexRgb(h) { const m = /^#?([0-9a-f]{6})$/i.exec(String(h || '')); if (!m) return null; const n = parseInt(m[1], 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
 
   /* layouts give each slot a centre (x, y as fractions), a size s (long side as a share of the short side) and a turn */
@@ -142,7 +147,7 @@
   function shade(h) { const c = hexRgb(h) || [120, 120, 120]; const l = lum(h); const k = l > .6 ? .82 : l < .18 ? 1.6 : 1; const m = c.map(v => clamp(Math.round(v * k * .9 + 128 * .1), 0, 255)); return '#' + m.map(v => v.toString(16).padStart(2, '0')).join(''); }
 
   let root, cv, cbody, cmsg, sel = -1, drawing = 0, again = 0;
-  const msg = (t) => { cmsg.textContent = t || ''; cmsg.hidden = !t; };
+  const msg = (t) => { cmsg.textContent = t || ''; cmsg.hidden = !t; cmsg.classList.toggle('pv-cut-empty', !!t && t === EMPTY() && !['dark', 'hero'].includes(K.ground)); };
   async function draw() {
     if (!root || root.hidden) return; if (drawing) { again = 1; return; } drawing = 1;
     try {
@@ -182,14 +187,15 @@
   }
 
   /* side panel */
-  const EMPTY = 'Search for pictures to add, or tap one on the table.';
+  const EMPTY = () => matchMedia('(max-width: 720px)').matches ? 'Search below, or tap Saved, to add a picture.' : 'Tap a picture in the row below, or search, to add it.';
   function side() {
     if (!root || root.hidden) return;
-    if (!K.pieces.length && cmsg.hidden) msg(EMPTY); else if (K.pieces.length && cmsg.textContent === EMPTY) msg('');
+    if (!K.pieces.length && cmsg.hidden) msg(EMPTY()); else if (K.pieces.length && cmsg.textContent === EMPTY()) msg('');
+    const last = cbody.querySelector('.pv-cut-last'); last.hidden = BOARD !== '*' || LINK || !(PB['*last'] || []).length || K.pieces.length > 1;
     root.querySelector('.pv-cut-board').textContent = boardName();
     const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
     cbody.querySelector('.pv-cut-opts').innerHTML =
-      (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1">Rearrange</button><div class="pv-dx-note">Lays the pieces out for you. Tap again for another way.</div>` : '') +
+      (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1">Rearrange</button><div class="pv-dx-note">Lays the pieces out for you. Tap again for another way.</div><button type="button" class="pv-dx-quiet" data-clear="1">Clear the sheet</button>` : '') +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
       `<div class="pv-cut-tg"><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
@@ -209,12 +215,12 @@
   async function add(id, whole, toBoard) {
     if (!(await sprite(id, whole))) { msg('That picture’s host won’t let the browser cut it.'); return; }
     if (toBoard && !inBoard(id)) keep(id);
-    K.pieces.push({ id, x: rnd(.4, .6), y: rnd(.4, .6), s: .42, r: 0, f: 0, whole: whole ? 1 : 0 }); sel = K.pieces.length - 1; save(); draw(); side();
+    const one = !K.pieces.length; K.pieces.push({ id, x: one ? .5 : rnd(.35, .65), y: one ? .5 : rnd(.35, .65), s: one ? .72 : .42, r: 0, f: 0, whole: whole ? 1 : 0 }); sel = K.pieces.length - 1; save(); draw(); side();
   }
 
   /* the Cut room */
   async function credits() { return K.pieces.map((p, i) => { const w = byId().get(p.id); if (!w) return ''; const l = window.pvCreditLine ? window.pvCreditLine(w) : [w.title, w.artist, w.date, w.museum].filter(Boolean).join(', '); return (i + 1) + '. ' + l; }).filter(Boolean).join('\n'); }
-  function fname(ext) { return (clean(boardName()).slice(0, 40) || 'Saved') + ' board (collage).' + ext; }   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
+  function fname(ext) { const n = clean(boardName()).slice(0, 40); return (n ? n + ' board (collage).' : 'Collage (collage).').replace('Collage (collage)', 'Collage') + ext; }   // 19 Dec 2026 (Paul): a file is named like the work's label, Title, Maker, Date, then what it is; nothing of ours
   async function exportCanvas() { await fonts(); const [, W, H] = FMT[K.fmt]; const c = document.createElement('canvas'); c.width = W; c.height = H; await render(c.getContext('2d'), W, H, { mark: 1 }); return c; }
   async function room(a, b) {
     if (!K.pieces.length) { flash(b, 'Add pieces first'); return; }
@@ -225,8 +231,8 @@
         flash(b, 'Packing…'); const files = []; const enc = new TextEncoder();
         for (let i = 0; i < K.pieces.length; i++) { const p = K.pieces[i], sp = await spr(p); if (!sp) continue; const bl = await toBlob(sp.c, 'image/png');
           files.push({ name: String(i + 1).padStart(2, '0') + ' ' + clean((sp.w.artist ? sp.w.artist + ' - ' : '') + sp.w.title).slice(0, 80) + '.png', data: new Uint8Array(await bl.arrayBuffer()) }); }
-        files.push({ name: 'credits.txt', data: enc.encode('Pieces from The Open Artchive, board: ' + boardName() + '. Every picture is free to use.\n\n' + await credits() + '\n') });
-        download(makeZip(files), fname('zip').replace('(collage).zip', '(pieces).zip')); flash(b, 'Saved');
+        files.push({ name: 'credits.txt', data: enc.encode('Pieces from The Open Artchive' + (boardName() ? ', board: ' + boardName() : '') + '. Every picture is free to use.\n\n' + await credits() + '\n') });
+        download(makeZip(files), fname('zip').replace(/( \(collage\))?\.zip$/, ' (pieces).zip')); flash(b, 'Saved');
       }
       else if (a === 'pdf') { flash(b, 'Laying out…'); const c = await cutSheet(); const bl = await toBlob(c, 'image/jpeg', .9); await window.pvLoad('studio'); download(await window.pvStudio.pdfOf(new Uint8Array(await bl.arrayBuffer()), 595.28, 841.89, c.width, c.height, 'Cut sheet - The Open Artchive'), fname('pdf').replace('.pdf', ' - cut sheet.pdf')); flash(b, 'Saved'); }
     } catch (e) { flash(b, 'Couldn’t'); console.warn(e); }
@@ -259,6 +265,7 @@
       <div class="pv-dx-side"><div class="pv-st-title">Collage</div><div class="pv-st-tabs"><span class="pv-st-mode pv-cut-board"></span></div><div class="pv-st-body">
 <input type="search" class="pv-cut-q" placeholder="Search to add: hats, hands, gold" aria-label="Search the archive for pictures to add" autocomplete="off" enterkeyhint="search">
         <div class="pv-cut-res" role="list"></div>
+        <button type="button" class="pv-dx-quiet pv-cut-last" data-last="1" hidden>Open your last collage</button>
         <div class="pv-dx-note pv-cut-qn" hidden></div><button type="button" class="pv-dx-quiet pv-cut-qm" data-qmore="1" hidden>Show more</button>
         <div class="pv-dx-note">${TOUCH ? 'Drag a piece to move it. Drag a corner to size it and the knob to turn it, or pinch.' : 'Drag a piece to move it. Drag a corner to size it, the knob on top to turn it.'}</div>
         <div class="pv-cut-piece" hidden></div>
@@ -279,6 +286,8 @@
       if (b.dataset.cut) { cutBox(b.dataset.cut, b.dataset.cutn); return; }
       if (b.dataset.qmore) { QN += 12; results(); return; }
       if (b.dataset.re) { const ks = Object.keys(LAYOUTS); K.layout = K.arranged ? ks[(ks.indexOf(K.layout) + 1) % ks.length] : (LAYOUTS[K.layout] ? K.layout : 'hero'); K.arranged = 1; relayAll(); save(); draw(); side(); return; }
+      if (b.dataset.last) { const L = PB['*last'] || []; if (K.pieces.length > 1) PB['*last'] = K.pieces.map(packP); else delete PB['*last']; lay(L); return; }
+      if (b.dataset.clear) { if (BOARD === '*') PB['*last'] = K.pieces.map(packP); K.pieces = []; sel = -1; save(); draw(); side(); return; }
       if (b.dataset.r) return room(b.dataset.r, b);
       if (b.dataset.o) { const k = b.dataset.o, v = b.dataset.v; K[k] = v; save();
         if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else { draw(); side(); } return; }
@@ -423,24 +432,27 @@
 
   // opt (20 Dec 2026, the Studio room): a collage from a Studio link, { k: its settings, pieces: [{ id, x, y, s, r, f, w }] }.
   // It opens on All saved and is not kept over the visitor's own layout (LINK) unless they open a board of their own again.
-  async function open(name, opt) {
+  async function lay(L) { msg('Opening it…'); const ok = []; for (const p of L) { if (byId().get(p.id) && await spr(p)) ok.push(Object.assign({}, p)); } K.pieces = ok; sel = -1; msg(''); save(); draw(); side(); }
+  async function open(name, opt, carry) {
     if (!root) build(); loadBoxes();
-    let b = name || (typeof state !== 'undefined' && state.activeStack) || localStorage.getItem('pvCanvasLast') || 'ALL';
-    try { if (b !== 'ALL' && !(state.stacks && state.stacks[b])) b = 'ALL'; } catch (e) { b = 'ALL'; }
+    let b = name || '*';
+    try { if (b !== 'ALL' && b !== '*' && !(state.stacks && state.stacks[b])) b = 'ALL'; } catch (e) { b = 'ALL'; }
     LINK = !!(opt && Array.isArray(opt.pieces));
-    if (LINK) { b = 'ALL'; if (opt.k && typeof opt.k === 'object') Object.keys(opt.k).forEach(n => { if (n in K && !['pieces', 'themes', 'saved'].includes(n)) K[n] = opt.k[n]; });
+    if (LINK) { b = '*'; if (opt.k && typeof opt.k === 'object') Object.keys(opt.k).forEach(n => { if (n in K && !['pieces', 'themes', 'saved'].includes(n)) K[n] = opt.k[n]; });
       if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero'; }
+    if (b === '*' && !LINK && !LIVE) { LIVE = true; if ((PB['*'] || []).length) PB['*last'] = PB['*']; PB['*'] = []; }
     BOARD = b; K.pieces = LINK ? opt.pieces.filter(p => p && typeof p.id === 'string').slice(0, 40).map(p => ({ id: p.id, x: +p.x || .5, y: +p.y || .5, s: +p.s || .4, r: +p.r || 0, f: p.f ? 1 : 0, whole: p.w ? 1 : 0 })) : (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; dirty = 0;
     Q = ''; QL = null; { const qe = root.querySelector('.pv-cut-q'); if (qe) qe.value = ''; results(); }
     root.hidden = false; document.documentElement.style.overflow = 'hidden';
     try { if (location.hash !== '#cut') history.replaceState(history.state, '', location.pathname + location.search + '#cut'); } catch (e) {}
     root.querySelector('.pv-cut-board').textContent = boardName();
-    msg('Laying out the board…'); draw();
-    await Promise.resolve(window.__pvRestP); await loadCuts();
+    if (K.pieces.length || b !== '*' || carry) msg('Laying it out…'); else msg(''); draw();
+    await Promise.resolve(window.__pvRestP); if (K.pieces.some(p => !p.whole)) await loadCuts();   // only an old link can carry a ready-cut piece
     try { if (typeof ensureDetail === 'function') ensureDetail(); } catch (e) {}
     BY = null; msg(''); side();
     const ok = []; for (const p of K.pieces) { if (byId().get(p.id) && await spr(p)) ok.push(p); }
     K.pieces = ok;
+    if (b === '*') { draw(); side(); if (carry && !LINK && !K.pieces.some(p => { const w = byId().get(p.id); return p.id === carry || (w && w.detailOf === carry); })) await add(carry, true, false); return; }
     if (!K.pieces.length) {   /* a first visit lays the board's own works out */
       const ids = boardIds();
       for (const id of ids) { if (K.pieces.length >= 9) break; if (await sprite(id, true)) K.pieces.push({ id, whole: 1, f: 0, r: 0 }); }
@@ -453,6 +465,6 @@
     try { if (location.hash === '#cut') history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
     if (dirty) { dirty = 0; try { if (state.onlySaved) filterWorks(true); } catch (e) {} }
   }
-  window.pvCut = { open, close, add, state: () => K, board: () => BOARD, sprite };
+  window.pvCut = { done: () => { LIVE = false; }, open, close, add, state: () => K, board: () => BOARD, sprite };
   // #cut arrivals open the Studio room on Collage (20 Dec 2026): pvDoors routes them to js/room.js
 })();

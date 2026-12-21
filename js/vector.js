@@ -391,7 +391,7 @@
 
   // the icon is in pvDoors (index.html); this file loads on the first click
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  // the Studio room's "Put on the table": the drawing on its paper, about 1,400 px on its long side (20 Dec 2026)
+  // the Studio room's "Save this": the drawing on its paper, about 1,400 px on its long side (20 Dec 2026)
   async function result() { if (!G || !W) return null; const k = Math.min(2, 1400 / Math.max(G.w, G.h)), c = document.createElement('canvas'); c.width = Math.round(G.w * k); c.height = Math.round(G.h * k); const x = c.getContext('2d'); x.fillStyle = '#f1ece3'; x.fillRect(0, 0, c.width, c.height);
     bg(x, c.width, c.height, G.look); draw(x, k); return { cv: c, tag: 'Vector ' + LK[LOOK].n.toLowerCase() }; }
   window.pvVector = { result, _trace: (m, w, h, sm) => pathOf(loops(m, w, h), sm), open, close, svg: svgOf, get state() { return { look: LOOK, S, G, P, A, M: D && D.M, D: D && { w: D.w, h: D.h } }; }, LOOKS };
