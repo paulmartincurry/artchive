@@ -362,7 +362,7 @@ footer a{{margin-left:10px}}
         if ds: r['dshelf'] = ds
         # Our own copy (20 Dec 2026): works on holders the rooms can't redraw are read from the R2 screen copy
         # (pvCors in index.html). data/copies.json is written by tools/r2/mirror.py manifest.
-        if w['id'] in COPIES and any(h in (r.get('imageUrl') or '') for h in NOCORS_HOSTS):
+        if 's' in COPIES.get(w['id'], '') and any(h in (r.get('imageUrl') or '') for h in NOCORS_HOSTS):
             r['cp'] = 1
         if w['id'] in FOH: r['foh'] = FOH[w['id']]
         # Image hosts that are down for visitors (checked in a real browser): their works start hidden, as if

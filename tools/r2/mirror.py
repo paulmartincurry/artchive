@@ -13,8 +13,8 @@ Usage:
 
 Runs in chunks: it stops starting new work after --budget seconds, and a rerun skips what the bucket holds.
 Failures are kept in ~/.cache/artchive-copy/<tier>-fail.json with the reason, and retried on the next run
-only with --retry. Caps: the bucket may not pass CAP_GB[tier] in total (screen keeps everything under the
-free 10 GB; vault is the paid tier Paul agreed to). Keys as in upload.py.
+only with --retry. Caps: the bucket may not pass CAP_GB[tier] in total (45 GB, the budget Paul agreed to
+with the vault; the bucket held 42 GB when the vault was filled on 20 Dec 2026). Keys as in upload.py.
 """
 import io, json, os, re, sys, time, threading, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -25,10 +25,10 @@ import upload
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.abspath(os.path.dirname(__file__) + '/../..')
-TIERS = {'screen': dict(px=1600, fmt='WEBP', ext='webp', kw=dict(quality=80, method=4), src=('imageUrl',)),
+TIERS = {'screen': dict(px=1600, fmt='WEBP', ext='webp', kw=dict(quality=80, method=4), src=('imageUrl', 'highResUrl')),
          'vault': dict(px=4000, fmt='JPEG', ext='jpg', kw=dict(quality=85, optimize=True, progressive=True),
                        src=('highResUrl', 'imageUrl'))}
-CAP_GB = {'screen': 8.0, 'vault': 45.0}
+CAP_GB = {'screen': 45.0, 'vault': 45.0}   # the whole bucket; Paul's budget since the vault (20 Dec 2026)
 SITE = 'https://openartchive.com/'
 UA = 'OpenArtchiveCopy/1.0 (https://openartchive.com/; curator@openartchive.com)'
 STATE = os.path.expanduser('~/.cache/artchive-copy')
@@ -39,10 +39,19 @@ def works():
     arr = json.loads(t[t.index('['):t.rindex(']') + 1])
     return [w for w in arr if w.get('itemType') != 'literature' and w.get('imageUrl')]
 
-def source(w, tier):
+def sources(w, tier):
+    """Every address the tier may be made from, best first. When the big file won't load (a 403, a 404, over
+    200 MB), the vault copy is made from the next one down: the largest file we could get, never enlarged."""
+    out = []
     for f in TIERS[tier]['src']:
         u = w.get(f)
-        if u: return u if u.startswith('http') else urljoin(SITE, u)
+        if u:
+            u = u if u.startswith('http') else urljoin(SITE, u)
+            if u not in out: out.append(u)
+    return out
+
+def source(w, tier):
+    return (sources(w, tier) or [None])[0]
 
 WM = re.compile(r'^https://upload\.wikimedia\.org/wikipedia/(commons|en)/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)(?:/(?:lossy-)?(?:page\d+-)?(\d+)px-[^/]+)?$')
 WM_STEPS = {'screen': (1920, 1280, 960), 'vault': (3840, 1920, 1280, 960)}
@@ -105,14 +114,18 @@ def main():
         if f"{tier}/{w['id']}.{T['ext']}" in have: continue
         if only and h not in only or h in skip: continue
         if w['id'] in fail and '--retry' not in a: continue
-        todo.append((w['id'], u))
+        todo.append((w['id'], u, sources(w, tier)[1:]))
     print(f'{tier}: bucket {total/1e9:.2f} GB, {len(todo)} to copy')
     lock = threading.Lock(); st = {'ok': 0, 'bytes': 0, 'fail': 0}
     def one(x):
-        i, u = x
+        i, u, alts = x
         if time.time() - t0 > budget: return
         try:
-            body, size = make(fetch(u, tier), tier)
+            try: raw = fetch(u, tier)
+            except Exception:
+                if not alts: raise
+                raw = fetch(alts[0], tier)
+            body, size = make(raw, tier)
             with lock:
                 if (total + st['bytes'] + len(body)) / 1e9 > CAP_GB[tier]: raise RuntimeError('cap')
                 st['bytes'] += len(body)
