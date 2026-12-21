@@ -33,9 +33,12 @@ jobs:
         with:
           node-version: '20'
       - name: Browser
+        # The runner's Microsoft apt mirror sometimes answers 403 and fails the whole install
+        # (PR 128, 21 Dec 2026). Chromium's packages come from Ubuntu, so drop that source and retry once.
         run: |
           npm install --no-save --no-package-lock playwright@1.63.0
-          npx playwright install --with-deps chromium
+          sudo grep -l 'packages.microsoft.com' /etc/apt/sources.list.d/* 2>/dev/null | xargs -r sudo rm -f
+          npx playwright install --with-deps chromium || { sleep 20; npx playwright install --with-deps chromium; }
       - name: Page loads
         run: |
           python3 -m http.server 8765 >/dev/null 2>&1 &
