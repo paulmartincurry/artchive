@@ -518,12 +518,24 @@ html.locked #gate{display:flex}
     return ps.map(p => `<p style="${st}">${txt(p)}</p>`).join(''); };
   const tools = (i, w, it) => !EDIT ? '' : `<div class="tb">${i > 0 ? `<button data-t="up" data-i="${i}" title="Move up">↑</button>` : ''}${i < state.items.length - 1 ? `<button data-t="down" data-i="${i}" title="Move down">↓</button>` : ''}${!isLit(w) && state.layout === 'letter' ? `<button data-t="size" data-i="${i}">${it.small ? 'Make big' : 'Make small'}</button>` : ''}${!isLit(w) && (det(w).note || it.n) ? `<button data-t="note" data-i="${i}">${it.note ? 'Hide note' : 'Show note'}</button>` : ''}<button data-t="reset" data-i="${i}" title="Put back the archive's wording">Reset words</button><button data-t="x" data-i="${i}" title="Take it out">×</button></div>`;
   const val = (it, k, d) => it[k] != null ? it[k] : d;
+  // In a color letter, a quoted line that names the color wears it on that word only (Paul, 20 Dec 2026: "not a lot, just
+  // if we name the color"). A color too close to the ground to read is eased toward the ink until it does.
+  const lumOf = h => { const [r, g, b] = rgb(h).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); return .2126 * r + .7152 * g + .0722 * b; };
+  const ratio = (a, b) => { const x = lumOf(a), y = lumOf(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  function readable(hx, c) { let h = hx; const a = rgb(hx), b = rgb(c.ink);
+    for (let t = 0; t <= 1 && ratio(h, c.bg) < 3; t += .1) h = '#' + a.map((x, i) => Math.round(x + (b[i] - x) * t).toString(16).padStart(2, '0')).join('');
+    return h; }
+  let CW = null; fetch('https://raw.githubusercontent.com/paulmartincurry/artchive/main/tools/desk/colour_words.json?o' + v).then(r => r.json()).then(j => { delete j._; CW = j; if (state.kind === 'colour' && state.items.length) try { render(); } catch (e) {} }).catch(() => {});
+  function tintQ(t) {
+    const re = state.kind === 'colour' && state.hex && wordsRe(state.hex, state.cname, 'gi'); if (!re) return txt(t);
+    const col = readable(state.hex, L());
+    return txt(String(t || '').replace(re, m => '\u0001' + m + '\u0002')).replace(/\u0001/g, `<span style="color:${col};">`).replace(/\u0002/g, '</span>'); }
   function inner(it, i, small, hero) {
     const w = byId[it.id], c = L(), d = det(w);
     const cap = `font-family:${SANS};font-size:${small ? 10 : 11}px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (isLit(w)) {
       const tr = d.translator ? ` · tr. ${d.translator}` : '';
-      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};display:block;"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${txt(val(it, 'q', w.hook))}</div></a>
+      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};display:block;"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${tintQ(val(it, 'q', w.hook))}</div></a>
         <div${ed('m:' + i)} style="${cap}margin-top:16px;">${txt(val(it, 'm', w.artist))}</div>
         <div${ed('c:' + i)} style="font-family:${SANS};font-size:13px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + tr))}</div>`;
     }
@@ -568,7 +580,7 @@ html.locked #gate{display:flex}
     if (state.kind === 'colour') { const hx = (state.hex || '#b33a2c').toUpperCase();
       const band = `<tr><td bgcolor="${hx}" style="height:120px;line-height:120px;font-size:0;background:${hx};">&nbsp;</td></tr><tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
       const name = state.cname || EDIT ? `<div${ed('cname', 'The color’s name')} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.cname)}</div>` : '';
-      return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:11px;letter-spacing:2px;color:${c.cap};margin-top:8px;">${hx}</div></td></tr>`; }
+      return band + `<tr><td style="padding:0 0 28px;">${name}<div style="font-family:${SANS};font-size:12px;letter-spacing:.4px;line-height:1.5;color:${c.cap};margin-top:10px;">Artworks in The Open Artchive featuring the color of the week: <span style="letter-spacing:1.5px;color:${c.ink};">${hx}</span></div></td></tr>`; }
     return state.theme || EDIT ? `<tr><td style="padding:0 0 24px;"><div${ed('theme', 'The ' + state.kind)} style="font-family:${SERIF};font-size:40px;line-height:1.1;color:${c.ink};">${txt(state.theme)}</div></td></tr>` : '';
   }
   // Colour letters end on a link to the wall in that colour; Theme letters on the creation and the invitation.
@@ -671,11 +683,12 @@ ${endMark()}
     const lines = colourLines(hx, state.cname);
     fillWith(ranked.slice(0, 60 - lines.length).concat(lines), 'Closest to ' + hx + (lines.length ? ', and ' + lines.length + ' line' + (lines.length > 1 ? 's' : '') + ' that name it' : '') + '. '); };
   // A Color of the Week letter takes writing only when the line names that color or a close one (Paul, 19 Dec 2026).
-  let CW = null; fetch('https://raw.githubusercontent.com/paulmartincurry/artchive/main/tools/desk/colour_words.json?o' + v).then(r => r.json()).then(j => { delete j._; CW = j; }).catch(() => {});
-  function colourLines(hx, name) {
-    if (!CW) return []; const c = rgb(hx), named = norm(name || '').split(/\s+/);
+  function wordsRe(hx, name, flags) {
+    if (!CW) return null; const c = rgb(hx), named = norm(name || '').split(/\s+/);
     const words = Object.keys(CW).filter(k => named.includes(k) || Math.hypot(...rgb(CW[k]).map((x, i) => x - c[i])) < 60);
-    if (!words.length) return []; const re = new RegExp('\\b(' + words.join('|') + ')\\b', 'i');
+    return words.length ? new RegExp('\\b(' + words.join('|') + ')\\b', flags) : null; }
+  function colourLines(hx, name) {
+    const re = wordsRe(hx, name, 'i'); if (!re) return [];
     return W.filter(w => isLit(w) && re.test(String(w.hook || '')) && !state.items.some(i => i.id === w.id))
       .sort((a, b) => (b.fame || 0) - (a.fame || 0)).slice(0, 12); }
   // Nation: the country at the head of a work's place (its country field once there is one). Year: works dated that year.
