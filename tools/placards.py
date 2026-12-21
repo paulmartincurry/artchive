@@ -284,7 +284,11 @@ EXTRA_MAKERS = [('Mary Oliver', 1935, 2019), ('Ocean Vuong', 1988, None), ('Anne
                 ('Bob Kaufman', 1925, 1986), ('Christopher Okigbo', 1932, 1967), ('Mariama Bâ', 1929, 1981), ('Ama Ata Aidoo', 1940, 2023),
                 ('Ben Okri', 1959, None), ('Tayeb Salih', 1929, 2009), ('Amos Tutuola', 1920, 1997), ('Bessie Head', 1937, 1986),
                 ('Nawal El Saadawi', 1931, 2021), ('Camara Laye', 1928, 1980), ('Thomas Mofolo', 1876, 1948), ('Kofi Awoonor', 1935, 2013),
-                ('Dambudzo Marechera', 1952, 1987)]
+                ('Dambudzo Marechera', 1952, 1987),
+                # new kinds of work (19 Dec 2026): names held out of those rounds because their work is still in copyright.
+                # Dates read from their Wikipedia articles (21 Dec 2026). Marty, Erté and Ferriss already have free work on the site, so they get no card.
+                ('Georges Lepape', 1887, 1971), ('Erté', 1892, 1990), ('Pierre Brissaud', 1885, 1964), ('Hugh Ferriss', 1889, 1962),
+                ('Yakov Chernikhov', 1889, 1951), ('Lotte Reiniger', 1899, 1981)]
 
 # Makers who worked for the US government (FSA, OWI): much of their work is free, so no "not free" claim.
 GOV_MAKERS = {'gordon parks', 'jack delano', 'esther bubley', 'john vachon', 'marjory collins', 'arthur rothstein',
