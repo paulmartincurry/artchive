@@ -169,7 +169,7 @@
       msg('');
       if (tool === 'looks' || tool === 'colors') {
         await window.pvLoad('studio'); if (t !== R.tok) return;
-        if (tool === 'looks' && set) applyLooks(set);
+        if (tool === 'looks') { if (set) applyLooks(set); else if (R.fresh) { window.pvStudio.state.fx = 'orig'; window.pvStudio.state.grp = 'tone'; } R.fresh = false; }   // each visit starts on the picture as it is; a look picked in this visit stays (21 Dec 2026)
         window.pvStudio.open(w, tool === 'looks' ? 'studio' : 'colours');
       } else if (tool === 'vector') {
         await window.pvLoad('vector'); if (t !== R.tok) return;
@@ -218,7 +218,7 @@
   // ---- open and close ----
   async function open(o) {
     o = o || {}; build();
-    if (!R.open) { R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
+    if (!R.open) { R.fresh = true; R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
     let w = o.w || (o.id && byId().get(o.id)) || null;
     if (!w && !o.keepWork) w = R.w && isArt(R.w) ? R.w : pickStart();
     if (o.keepWork && !w) w = R.w || pickStart();
