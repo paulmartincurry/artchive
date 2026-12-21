@@ -240,7 +240,7 @@
   }
 
   // ---- drawing ----
-  function drawRail() { if (!rail) return; rail.querySelectorAll('[data-tool]').forEach(b => { const on = b.dataset.tool === R.tool; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }); }
+  function drawRail() { if (!rail) return; root.dataset.now = R.tool; rail.querySelectorAll('[data-tool]').forEach(b => { const on = b.dataset.tool === R.tool; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }); }
   function drawTop() {
     if (!root) return;
     let lb = false; try { lb = document.getElementById('lightbox').classList.contains('open'); } catch (e) {}

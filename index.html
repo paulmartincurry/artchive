@@ -3258,8 +3258,8 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 .pv-rm-pg section > div > i { flex: 1000 1 0; height: 0; }
 .pv-rm-pg .pv-rm-pw { flex: var(--a) 1 calc(var(--a) * var(--h)); aspect-ratio: var(--a); }
 .pv-rm-pg .pv-rm-p { width: 100%; height: 100%; }
-.pv-sroom.pv-rm-picking { grid-template-rows: 56px minmax(0, 1fr); grid-template-areas: "top top" "rail stage"; }
-.pv-sroom.pv-rm-picking > .pv-rm-tray, .pv-rm-picking .pv-rm-tg, .pv-rm-picking .pv-rm-acts { display: none; }
+.pv-sroom.pv-rm-picking.pv-rm-picking { grid-template-rows: 56px minmax(0, 1fr); grid-template-areas: "top top" "rail stage"; }
+.pv-sroom.pv-rm-picking > .pv-rm-tray { display: none; }
 .pv-rm-p { display: block; width: 72px; height: 72px; padding: 0; border: 1px solid var(--border); background: var(--bg-elevated, #131316); cursor: pointer; position: relative; overflow: hidden; }
 .pv-rm-p img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (hover: hover) { .pv-rm-p:hover { border-color: var(--border-active); } }
@@ -3319,6 +3319,116 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
 @media (hover: hover) { .pv-sd-tools button:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; } }
 #studioDoorBtn { display: inline-flex !important; align-items: center; min-height: 44px; padding: 0 10px !important; font-size: var(--fs-label) !important; letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted) !important; }
 @media (hover: hover) { #studioDoorBtn:hover { color: var(--text) !important; } }
+/* One spacing system for every tool, in the room and out (Print, the writing poster) (Paul, 21 Dec 2026: "some stuff is tight, some stuff is open"). Every tool has the same
+   panel: docked right, the same width, starting at the top. In it: 20px between groups, 10px from a label to its controls,
+   8px between controls, 40px controls. The rail, the panel and the bottom row share the same column lines. */
+.pv-sroom, html:root { --rm-side: clamp(288px, 23vw, 348px); --rm-pad: 28px; --rm-rail: 88px; --rm-top: 0px; --rm-tray: 0px; }   /* Print and the other full-screen panels: no bars around them */
+.pv-sroom, html.pv-in-room { --rm-top: 56px; --rm-tray: 104px; }
+.pv-sroom { grid-template-columns: var(--rm-rail) minmax(0, 1fr); grid-template-rows: var(--rm-top) minmax(0, 1fr) var(--rm-tray); }
+.pv-sroom.pv-rm-picking > .pv-rm-top > .pv-rm-tg, .pv-sroom.pv-rm-picking > .pv-rm-top > .pv-rm-desk { visibility: hidden; }
+.pv-rm-back, .pv-rm-a, .pv-rm-x { font-size: var(--fs-label); }
+.pv-rm-x { font-size: 1.5rem; }
+.pv-rm-p.on { outline-width: 1px; outline-offset: 3px; }
+html:root .pv-dx-side { width: auto; gap: 0; }
+html:root .pv-st-title { font-size: var(--fs-serif); line-height: 1.2; margin-bottom: 24px; }
+html:root .pv-st-title span { margin-top: 6px; }
+html:root .pv-st-tabs { border: 0; margin: -10px 0 24px; }
+html:root .pv-st-mode { border: 0; margin: 0; padding: 0; color: var(--text-muted); }
+html.pv-in-room .pv-st-tabs { display: none; }   /* the rail already says it */
+html.pv-in-room .pv-cut .pv-st-tabs:not(:has(.pv-cut-board:empty)) { display: block; border: 0; margin: -14px 0 20px; }
+html:root :is(.pv-st-body, .pv-dx-side:not(:has(.pv-st-body))) { display: flex; flex-direction: column; gap: 20px; }
+html:root .pv-dx-side :is(.pv-dx-h, .pv-st-lab) { margin: 0 0 -10px; line-height: 1.2; }
+html:root .pv-dx-side :is(.pv-st-looks, .pv-dx-acts, .pv-de-strip, .pv-de-sm, .pv-cut-res, .pv-cut-qm, .pv-cut-q, .pv-cut-spin, .pv-mark-tg, .pv-cut-tg, .pv-cut-piece) { margin: 0; }
+html:root .pv-dx-side .pv-dx-note { margin: 0; min-height: 0; line-height: 1.5; }
+html:root .pv-dx-side .pv-dx-note:empty { display: none; }
+/* the kinds of look are tabs, the looks themselves are buttons: two levels, so they no longer read as one heap of boxes */
+html:root .pv-dx-side .pv-st-seg:has(> [data-grp]) { gap: 0 20px; border-bottom: 1px solid var(--border); }
+html:root .pv-dx-side .pv-st-seg > button[data-grp] { flex: none; min-height: 0; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; padding: 0 0 12px; font-size: var(--fs-ui); }
+html:root .pv-dx-side .pv-st-seg > button[data-grp].on { border-bottom-color: var(--accent); }
+html:root .pv-dx-side :is(.pv-st-seg, .pv-st-inks, .pv-dx-g) { gap: 8px; }
+html:root .pv-dx-side .pv-st-looks { display: grid; grid-template-columns: 1fr 1fr; padding: 0; border: 0; }
+html:root .pv-dx-side :is(.pv-st-seg > button, .pv-dx-g > button) { flex: 1 1 auto; min-height: 40px; padding: 6px 8px; align-items: center; justify-content: center; text-align: center; }
+html:root .pv-dx-side .pv-st-ink { min-height: 40px; padding: 0 12px 0 10px; }
+html:root .pv-dx-side :is(.pv-st-sel, .pv-de-board, .pv-de-new) { width: 100%; height: 40px; padding: 0 12px; }
+html:root .pv-dx-side .pv-st-sl { grid-template-columns: 84px 1fr 40px; gap: 12px; }
+html:root .pv-dx-side .pv-st-pick { gap: 20px; padding: 20px 0 0; }
+html:root .pv-dx-side .pv-st-sws { gap: 8px; }
+html:root .pv-dx-side .pv-st-sws button { width: 24px; height: 24px; }
+html:root .pv-dx-side .pv-dx-acts { gap: 12px; }
+html:root .pv-dx-side .pv-dx-acts > button:not(.pv-dx-quiet) { min-height: 44px; padding: 0 12px; }
+html:root .pv-dx-side .pv-st-row { gap: 4px 20px; }
+html:root .pv-dx-side .pv-st-fold { padding: 0; margin: 0; }
+html:root .pv-dx-side .pv-st-fold:not([open]) { margin-bottom: -8px; }
+html:root .pv-dx-side .pv-st-fold summary { padding: 16px 0; }
+html:root .pv-dx-side .pv-st-fold[open] > :not(summary) { margin: 0 0 20px; }
+html:root .pv-dx-side .pv-st-fold[open] > :is(.pv-dx-h, .pv-st-lab) { margin-bottom: 10px; }
+html:root .pv-dx-side .pv-st-fold[open] > :last-child { margin-bottom: 0; }
+/* Collage: the piece in hand is a group like any other, not a box of boxes; one search, the one that finds things inside pictures */
+html:root .pv-cut-opts { display: contents; }
+html:root .pv-cut .pv-st-body > .pv-dx-acts { order: 1; }   /* Download, then the folds, as in every other tool */
+html:root .pv-cut .pv-dx-side [data-cfold] { order: 2; margin-bottom: -20px; }
+html:root .pv-cut .pv-dx-side [data-cfold][open] { margin-bottom: 0; }
+html:root .pv-cut .pv-st-body > .pv-st-fold { order: 3; }
+html:root .pv-cut .pv-st-body > .pv-dx-note:last-child { order: 4; }
+html:root .pv-cut .pv-cut-none > :is(.pv-dx-acts, .pv-st-fold, .pv-dx-note:last-child) { display: none; }   /* an empty sheet has nothing to save yet */
+html:root .pv-cut .pv-cut-none [data-cfold] { border-top: 0; margin-top: -12px; }
+html:root .pv-cut-q { font-size: var(--fs-body); padding: 0 0 12px; border-bottom-color: var(--border-active); }
+html:root .pv-cut-piece { border: 0; border-top: 1px solid var(--border); padding: 20px 0 0; }
+html:root .pv-cut-piece b { font-size: var(--fs-body); line-height: 1.35; }
+html:root .pv-cut-piece span { opacity: 1; color: var(--text-muted); margin: 4px 0 14px; }
+html:root .pv-cut-piece .pv-dx-g { grid-template-columns: 1fr 1fr; }
+html:root .pv-dx-g:not([style], .pv-de-g3, .pv-de-g5) > button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+html:root .pv-cut-spin { min-height: 40px; padding: 0; border-color: var(--border-active); }
+html:root .pv-cut :is(.pv-cut-last, [data-clear]) { margin: -8px 0; }
+.pv-sroom[data-now="collage"] .pv-rm-q { display: none; }
+html:root .pv-dx-side .pv-st-body > * { flex: none; }
+html:root .pv-cut .pv-cut-res { gap: 8px; max-height: none; }
+html:root .pv-cut .pv-cut-qm { align-self: flex-start; }
+html:root .pv-cut .pv-cut-spin + .pv-dx-note { margin-top: -8px; }
+html:root :is(.pv-cut-q, .pv-rm-q):is(:focus, :focus-visible) { outline: none !important; border-bottom-color: var(--text); }
+:is(.pv-cut-q, .pv-rm-q, .pv-rm-ph input)::-webkit-search-cancel-button { filter: grayscale(1) opacity(.6); cursor: pointer; }
+html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
+/* Pair keeps the room's margins */
+html:root .pv-dip-lock { min-height: 32px; padding: 0 12px; }
+html:root .pv-dip-lock.on { color: var(--text); }
+@media (min-width: 721px) {
+  .pv-rm-top { padding: 0 var(--rm-pad); gap: 28px; }
+  .pv-rm-rail { padding-top: 16px; }
+  .pv-rm-t { gap: 8px; padding: 14px 2px 14px 0; }
+  .pv-rm-tray { gap: 0; padding: 0; }
+  .pv-rm-th { width: var(--rm-rail); text-align: center; }
+  .pv-rm-strip { gap: 12px; padding: 8px var(--rm-pad); }
+  .pv-rm-p { width: 68px; height: 68px; }
+  .pv-rm-q { width: calc(var(--rm-side) - var(--rm-pad) * 2); margin: 0 var(--rm-pad); font-size: var(--fs-ui); }
+  .pv-rm-pick { padding: 32px var(--rm-pad) 48px; }
+  .pv-rm-ph input { padding: 4px 0 16px; }
+  html.pv-in-room .pv-dip:not(.pv-sroom) { top: var(--rm-top); left: var(--rm-rail); bottom: var(--rm-tray); }
+  html:root .pv-dx { padding: 0; }
+  html:root .pv-dx-in { max-width: none; gap: 0; align-items: stretch; }
+  html:root .pv-dx-pv { padding: 40px var(--rm-pad); box-sizing: border-box; border-right: 1px solid var(--border); }
+  html:root .pv-dx-pv canvas, html:root .pv-de-wrap { --h: calc(100vh - var(--rm-top) - var(--rm-tray) - 80px); max-height: var(--h); width: min(100%, calc(var(--h) * var(--ar, 1))); }
+  html:root .pv-dx-msg:not(.pv-cut-empty) { bottom: 12px; padding: 0 var(--rm-pad); }
+  html:root .pv-dip .pv-dx-side { width: var(--rm-side); box-sizing: border-box; max-height: none; padding: 32px var(--rm-pad); overflow-y: auto; scrollbar-width: thin; }
+  html:not(.pv-in-room) .pv-dip .pv-dx-side { margin-top: 56px; padding-top: 0; }   /* clear of the × */
+  html:root .pv-dip-lock { top: 24px; left: var(--rm-pad); }
+  html:root .pv-dip-side { padding: 72px 48px 24px; }
+  html:root .pv-dip-cred > div { padding: 0 var(--rm-pad) 24px; }
+  html:root .pv-dip-words, html:root .pv-dip-cred > div + div { border-left: 1px solid var(--border); }
+  html:root .pv-dip-note:empty { display: none; }
+  html:root .pv-dip-bar { min-height: 72px; padding: 0 var(--rm-pad); gap: 24px; }
+}
+@media (max-width: 720px) {
+  .pv-sroom, .pv-sroom.pv-rm-picking.pv-rm-picking { grid-template-columns: minmax(0, 1fr); grid-template-rows: 50px minmax(0, 1fr) 64px; grid-template-areas: "top" "stage" "rail"; }
+  html.pv-in-room .pv-dx { padding-left: 18px; padding-right: 18px; }
+  html:root .pv-dip .pv-dx-side { width: 100%; padding: 0; }
+  html:root .pv-dx-msg:not(.pv-cut-empty) { position: static; margin-top: 10px; }
+  html:root .pv-dx-msg:empty { display: none; }
+  html:root .pv-dx-pv { flex-direction: column; }
+  .pv-rm-pick { padding: 20px 18px 40px; }
+  html:root .pv-dip-lock { left: 18px; }
+  html:root .pv-dip-sep { flex: 0 0 100%; height: 0; }
+  html:root .pv-dip-side { padding-top: 60px; }
+}
 </style>
 </head>
 <body>
@@ -10972,7 +11082,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="cfdd6c5e5c">
+<script id="pvDoors" data-jsv="f34b96bcee">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
