@@ -29,6 +29,11 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#0b0b0c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Open Artchive">
   <meta name="description" content="Iconic art and short, powerful writing for creative people.">
   <meta name="p:domain_verify" content="f28ee957559c5b48d77086632e125ede"/>
   <link rel="canonical" href="https://openartchive.com/">
@@ -4498,7 +4503,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
       if (state.largeDensity) {
         return w <= 900 ? 1 : 2;
       }
-      if (w <= 560) return 1;
+      if (w <= 560) return 2;   // phones: two columns (21 Dec 2026, phone pass); More > Wall layout gives one
       if (w <= 900) return 2;
       if (w <= 1300) return 3;
       return 4;
@@ -5010,6 +5015,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
     // anything 2.2 times wider (then it is the full width). One column stays one column. A wide work waits up to
     // three places for two neighbouring columns that end near the same height, so it does not leave a hole.
     function masonSpan(w, cols) {
+      if (w && w.itemType === 'literature' && cols === 2 && window.innerWidth <= 560) return 2;   // phones: a line of writing gets the full width (21 Dec 2026)
       if (!w || w.itemType === 'literature' || !(w.ar > 0)) return 1;
       if (cols >= 3 && w.ar >= 1.7) return 2;
       if (cols === 2 && w.ar >= 2.2) return 2;
@@ -11312,6 +11318,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const v = s.dx / Math.max(1, performance.now() - s.t), W = Math.min(innerWidth, stage.clientWidth || innerWidth), go = Math.abs(s.dx) > W * 0.28 || Math.abs(v) > 0.45;
     if (!go) { settle(s.el, 220, '', '').then(() => { if (!sw || !sw.on) lb.classList.remove('pv-swiping'); }); return; }
     const dir = s.dx < 0 ? 1 : -1, n = state.currentList.length; busy = true;
+    if (window.pvTick) window.pvTick();
     settle(s.el, 150, `translateX(${-dir * W * 0.9}px)`, '0').then(() => {
       if (!isOpen()) { s.el.style.transform = ''; s.el.style.opacity = ''; lb.classList.remove('pv-swiping'); busy = false; return; }
       s.el.style.transform = ''; s.el.style.opacity = '';
@@ -11332,6 +11339,311 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     save.addEventListener('click', () => { const w = cur(); if (w && !before && state.savedIds.has(w.id) && navigator.vibrate) { try { navigator.vibrate(8); } catch (e) {} } });
   }
   window.pvPolish = { standIn, clearStand, endFly };
+})();
+</script>
+<style id="pvPhoneStyles">
+/* Phone (Paul, 21 Dec 2026: "a big focus on just mobile optimized ... only change the phone stuff"). Everything here is
+   inside a phone-width or touch-only query, so a desktop browser sees none of it. See docs/FEATURES.md, Phone. */
+.pv-ph-more, .pv-ph-bar, .pv-ph-sheet, .pv-ph-scrim { display: none; }
+@media (max-width: 720px) {
+  /* the header tucks away while the wall scrolls down and comes back the moment it scrolls up */
+  header { transition: transform .34s cubic-bezier(.22, 1, .36, 1); }
+  html.pv-ph-tuck header { transform: translateY(calc(-100% - 4px)); }
+  /* one row: the name, Studio, Saved and a More button; shuffle, titles, light and about live in More */
+  header #pvShuffle, header #pvCaptions, header .pv-theme, header #pvAbout { display: none !important; }
+  header .pv-ph-more { display: inline-flex; width: 40px; height: 44px; }
+  header #savedFilterBtn, header #studioDoorBtn { min-height: 44px; }
+  /* the filter row swipes sideways (the half-cut last word says there is more), so Medium is a swipe away */
+  header .pv-toolrow { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; padding-right: 24px; }   /* no fade mask: a mask would clip the filter sheet inside it */
+  header .pv-toolrow::-webkit-scrollbar { display: none; }
+  header .header-search-input { font-size: 16px !important; }   /* under 16px Safari zooms the page when the box is touched */
+  /* two columns on the wall, tight like a phone gallery; More > One column brings the big single column back */
+  .gallery-grid.pv-mason:not(.density-large):not(.pv-column) { column-gap: 8px !important; }
+  .gallery-grid.pv-mason:not(.density-large):not(.pv-column) .masonry-col { row-gap: 8px !important; }
+  header .nav-primary { flex-wrap: wrap !important; align-items: center; }
+  header .brand-title { font-size: clamp(.64rem, 3.25vw, .86rem) !important; }   /* the name and the three buttons share one row down to 320 px */
+  header .nav-actions { gap: 0 !important; margin-right: -8px; }
+  header #studioDoorBtn { padding: 0 8px !important; }
+  /* scroll areas keep their own bounce and don't drag the page behind them */
+  .lightbox, .lightbox-aside, .pv-pop, .pv-dl, .pv-ph-sheet, .pv-dx, .pv-rm-tray { overscroll-behavior: contain; }
+
+  /* bottom sheets: the filter panels, Download and More rise from the bottom with a handle and drag down to close */
+  header .pv-pop:not([hidden]), .pv-ph-sheet { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto !important; max-width: none !important; margin: 0 !important; max-height: 78vh; overflow-y: auto; border-radius: 14px 14px 0 0 !important; border: 0 !important; border-top: 1px solid var(--border-rule, var(--border)) !important; padding: 26px 20px calc(22px + env(safe-area-inset-bottom, 0px)) !important; z-index: 3001 !important; box-shadow: 0 -18px 50px rgba(0, 0, 0, .5) !important; animation: pvPhUp .32s cubic-bezier(.22, 1, .36, 1); }
+  .pv-dl:not([hidden]) { left: 0 !important; right: 0 !important; bottom: 0 !important; border-radius: 14px 14px 0 0; padding-top: 26px; padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px)); animation: pvPhUp .32s cubic-bezier(.22, 1, .36, 1); }
+  .pv-ph-grab { position: absolute; left: 0; right: 0; top: 0; height: 24px; display: flex; justify-content: center; align-items: center; touch-action: none; cursor: grab; }
+  .pv-ph-grab::before { content: ""; width: 38px; height: 4px; border-radius: 2px; background: var(--text-muted); opacity: .45; }
+  .pv-ph-scrim { position: fixed; inset: 0; z-index: 3000; background: rgba(0, 0, 0, .42); animation: pvPhFade .25s ease; }
+  html.pv-ph-sheeton .pv-ph-scrim { display: block; }
+  html.pv-ph-sheeton header { z-index: 3002 !important; transform: none !important; }   /* the filter panels live inside the header */
+  .pv-ph-sheet:not([hidden]) { display: block; background: var(--bg-elevated, #141413); color: var(--text); }
+  .pv-ph-sheet h3 { margin: 0 0 6px; font: 500 .62rem/1.2 Inter, sans-serif; letter-spacing: var(--ui-track, .16em); text-transform: uppercase; color: var(--text-muted); }
+  .pv-ph-row { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--text); font: 400 1rem/1.2 Inter, sans-serif; text-align: left; padding: 0; cursor: pointer; }
+  .pv-ph-row:last-child { border-bottom: 0; }
+  .pv-ph-row small { color: var(--text-muted); font-size: .8rem; }
+
+  /* the open work: a bar of the main things along the bottom, big enough for a thumb */
+  .lightbox.open .pv-ph-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--bg, #0b0b0c); border-top: 1px solid var(--border); padding: 0 4px env(safe-area-inset-bottom, 0px); }
+  .pv-ph-bar button { flex: 1 1 0; min-width: 0; height: 58px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: none; border: 0; color: var(--text-muted); font: 500 .54rem/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+  .pv-ph-bar button[hidden] { display: none; }
+  .pv-ph-bar svg { width: 21px; height: 21px; }
+  .pv-ph-bar button.is-on { color: var(--text); }
+  .pv-ph-bar button.is-on svg path:first-child { fill: currentColor; }
+  .lightbox.open .lightbox-aside { padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px)) !important; }
+  .lightbox .aside-top #lbSaveBtn, .lightbox .aside-top #lbCloseBtn { display: none !important; }
+  .lightbox .aside-top button { min-height: 44px; }
+  #lightbox #lbHighResLink, #lightbox #lbShareBtn, #lightbox #lbPrintOut, #lightbox .pv-icrow { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important; clip-path: inset(50%); padding: 0 !important; margin: 0 !important; border: 0 !important; }
+  #stageBackBtn { min-height: 40px; padding: 0 14px !important; display: inline-flex !important; align-items: center; }
+  .pv-sd-tools button { padding: 12px 0 !important; }
+  /* pulling the picture down closes the work, like a photo on a phone */
+  .lightbox.pv-ph-pulling { transition: none !important; }
+
+  /* the Studio: every tool, Print included, fits the bar without a sideways scroll */
+  .pv-rm-rail { overflow-x: hidden !important; }
+  .pv-rm-t, .pv-rm-print { flex: 1 1 0 !important; min-width: 0 !important; margin: 0 !important; padding-left: 0 !important; padding-right: 0 !important; font-size: .5rem !important; letter-spacing: .08em !important; }
+  .pv-rm-print svg { display: inline-block; }
+  html.pv-in-room .pv-dx { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important; }
+  /* the picture stays pinned at the top while the settings scroll under it, so every tap shows its result (photo editors work this way) */
+  html.pv-in-room .pv-dx-pv { position: sticky; top: -14px; z-index: 3; background: var(--bg, #0b0b0c); padding: 14px 0 10px; margin-top: -14px; box-shadow: 0 10px 14px -10px rgba(0, 0, 0, .55); }
+  html.pv-in-room .pv-dx-pv canvas { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
+  html.pv-in-room .pv-de-wrap { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
+}
+/* a finger gets an answer: controls dim and sink a little while pressed, with no grey flash and no double-tap zoom */
+@media (hover: none) and (pointer: coarse) {
+  button, a, [role="button"], .pv-tool, .pv-seg, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .pv-ph-bar button, .pv-icon, .pv-theme, .text-action, .quiet-link, .pv-seg, .pv-tool, .pv-opt, .pv-rm-t, .pv-rm-print, .pv-sd-btn, .pv-ph-row, .pv-st-sel, .pv-dip button { transition: transform .22s cubic-bezier(.22, 1, .36, 1), opacity .22s ease; }
+  .pv-ph-bar button:active, .pv-icon:active, .pv-theme:active, .text-action:active, .quiet-link:active, .pv-seg:active, .pv-tool:active, .pv-opt:active, .pv-rm-t:active, .pv-rm-print:active, .pv-sd-btn:active, .pv-ph-row:active, .pv-dip button:active { transform: scale(.94); opacity: .7; transition-duration: .06s; }
+  header, .pv-ph-bar, .pv-rm-rail, .pv-rm-top, .pv-toolrow { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+}
+@keyframes pvPhUp { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes pvPhFade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  header { transition: none !important; }
+  .pv-pop, .pv-dl, .pv-ph-sheet, .pv-ph-scrim { animation: none !important; }
+}
+</style>
+<script id="pvPhone">
+// Phone (Paul, 21 Dec 2026). Phone widths only (720 px and under, the width the Studio room already switches at); a desktop
+// browser never runs past the first test below except pvTick, which does nothing without a touch screen.
+(function pvPhone() {
+  const phone = () => matchMedia('(max-width: 720px)').matches;
+  const touch = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const html = document.documentElement;
+
+  // ---- one small tick: Android vibrates; Safari on iPhone ticks when a switch control flips (iOS 17.4 on; Apple may have
+  // closed this in a later iOS, in which case it does nothing). The switch is hidden and its clicks never reach the page.
+  let lab = null;
+  window.pvTick = function () {
+    if (!touch) return;
+    try {
+      if (navigator.vibrate) { navigator.vibrate(8); return; }
+      if (!lab) {
+        lab = document.createElement('label'); lab.setAttribute('aria-hidden', 'true');
+        lab.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;';
+        const i = document.createElement('input'); i.type = 'checkbox'; i.setAttribute('switch', ''); i.tabIndex = -1;
+        lab.appendChild(i); lab.addEventListener('click', e => e.stopPropagation()); document.body.appendChild(lab);
+      }
+      lab.click();
+    } catch (e) {}
+  };
+
+  // ---- a sheet that drags down to close (the filter panels, Download, More) ----
+  const scrim = document.createElement('div'); scrim.className = 'pv-ph-scrim'; document.body.appendChild(scrim);
+  function grabbable(sheet, close, anywhere) {
+    if (sheet.__pvGrab) return; sheet.__pvGrab = true;
+    const put = () => { if (!sheet.querySelector(':scope > .pv-ph-grab')) { const g = document.createElement('div'); g.className = 'pv-ph-grab'; g.setAttribute('aria-hidden', 'true'); sheet.insertBefore(g, sheet.firstChild); } };
+    put(); new MutationObserver(put).observe(sheet, { childList: true });
+    let d = null;
+    sheet.addEventListener('touchstart', e => {
+      if (!phone() || e.touches.length !== 1) return;
+      const onGrab = e.target.closest('.pv-ph-grab');
+      if (!onGrab && sheet.scrollTop > 0) return;                        // a scrolled sheet scrolls first
+      if (!onGrab && (!anywhere || e.target.closest('input, canvas, svg, [data-pv-drag]'))) {   // a filter panel only drags from its top: its pickers, map and timeline keep the finger
+        if (anywhere || e.touches[0].clientY - sheet.getBoundingClientRect().top > 56) return;
+      }
+      d = { y: e.touches[0].clientY, x: e.touches[0].clientX, t: performance.now(), dy: 0, on: false, grab: !!onGrab };
+    }, { passive: true });
+    sheet.addEventListener('touchmove', e => {
+      if (!d) return;
+      const dy = e.touches[0].clientY - d.y, dx = e.touches[0].clientX - d.x;
+      if (!d.on) {
+        if (Math.abs(dy) < 8 && Math.abs(dx) < 8) return;
+        if (dy <= 0 || Math.abs(dx) > Math.abs(dy)) { d = null; return; }
+        d.on = true; sheet.style.animation = 'none'; sheet.style.transition = 'none';
+      }
+      e.preventDefault(); d.dy = dy;
+      sheet.style.transform = `translateY(${Math.max(0, dy)}px)`;
+      scrim.style.opacity = String(Math.max(0, 1 - dy / 400));
+    }, { passive: false });
+    const end = () => {
+      if (!d) return; const s = d; d = null; if (!s.on) return;
+      const v = s.dy / Math.max(1, performance.now() - s.t);
+      sheet.style.transition = calm() ? 'none' : 'transform .26s cubic-bezier(.22, 1, .36, 1)';
+      if (s.dy > Math.min(140, sheet.offsetHeight * 0.3) || v > 0.6) {
+        sheet.style.transform = 'translateY(100%)'; window.pvTick();
+        setTimeout(() => { close(); sheet.style.transform = ''; sheet.style.transition = ''; sheet.style.animation = ''; scrim.style.opacity = ''; }, calm() ? 0 : 230);
+      } else { sheet.style.transform = ''; scrim.style.opacity = ''; setTimeout(() => { sheet.style.transition = ''; }, 280); }
+    };
+    sheet.addEventListener('touchend', end); sheet.addEventListener('touchcancel', end);
+  }
+  // the scrim shows while any sheet is up; a tap on it closes the sheet
+  const sheets = [];   // [element, close]
+  const anyUp = () => phone() && sheets.some(([el]) => !el.hidden && el.isConnected && getComputedStyle(el).display !== 'none');
+  const syncScrim = () => html.classList.toggle('pv-ph-sheeton', anyUp());
+  function sheet(el, close, anywhere) { sheets.push([el, close]); grabbable(el, close, anywhere); new MutationObserver(syncScrim).observe(el, { attributes: true, attributeFilter: ['hidden', 'style'] }); }
+  scrim.addEventListener('click', e => { e.stopPropagation(); for (const [el, close] of sheets) if (!el.hidden && getComputedStyle(el).display !== 'none') close(); syncScrim(); });
+
+  const pop = document.getElementById('pvPop');
+  if (pop) sheet(pop, () => { const b = document.querySelector('#pvTools .pv-tool.is-open'); if (b) b.click(); else pop.hidden = true; syncScrim(); });
+  const dl = document.querySelector('.pv-dl');
+  if (dl) sheet(dl, () => { dl.hidden = true; syncScrim(); }, true);
+
+  // ---- More: shuffle, titles, light or dark, one column or two, about ----
+  const acts = document.querySelector('header .nav-actions');
+  const more = document.createElement('div'); more.className = 'pv-ph-sheet'; more.hidden = true; more.setAttribute('role', 'dialog'); more.setAttribute('aria-label', 'More');
+  document.body.appendChild(more);
+  const closeMore = () => { more.hidden = true; syncScrim(); };
+  sheet(more, closeMore, true);
+  const ONE = 'pvOneCol';
+  const isLight = () => document.body.classList.contains('light-wall');
+  const titlesOn = () => !galleryGrid.classList.contains('pure-wall');
+  const oneCol = () => !!state.largeDensity;
+  function drawMore() {
+    more.innerHTML = `<h3>More</h3>
+      <button type="button" class="pv-ph-row" data-k="shuffle">Shuffle the wall</button>
+      <button type="button" class="pv-ph-row" data-k="cols">Wall layout <small>${oneCol() ? 'One column' : 'Two columns'}</small></button>
+      <button type="button" class="pv-ph-row" data-k="titles">Titles under pictures <small>${titlesOn() ? 'On' : 'Off'}</small></button>
+      <button type="button" class="pv-ph-row" data-k="light">Wall <small>${isLight() ? 'Light' : 'Dark'}</small></button>
+      <button type="button" class="pv-ph-row" data-k="about">About The Open Artchive</button>`;
+  }
+  more.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if (!b) return; e.stopPropagation(); const k = b.dataset.k;
+    const click = id => { const el = document.getElementById(id) || document.querySelector(id); if (el) el.click(); };
+    if (k === 'shuffle') { closeMore(); click('pvShuffle'); window.pvTick(); return; }
+    if (k === 'about') { closeMore(); if (window.pvWelcome) window.pvWelcome(true); return; }
+    if (k === 'cols') { click('densityBtn'); try { localStorage.setItem(ONE, oneCol() ? '1' : '0'); } catch (x) {} }
+    if (k === 'titles') click('pvCaptions');
+    if (k === 'light') click('header .pv-theme');
+    window.pvTick(); drawMore();
+  });
+  if (acts) {
+    const mb = document.createElement('button'); mb.type = 'button'; mb.className = 'pv-icon pv-ph-more'; mb.setAttribute('aria-label', 'More');
+    mb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="5.5" cy="12" r=".9" fill="currentColor"/><circle cx="12" cy="12" r=".9" fill="currentColor"/><circle cx="18.5" cy="12" r=".9" fill="currentColor"/></svg>';
+    mb.addEventListener('click', e => { e.stopPropagation(); drawMore(); more.hidden = false; syncScrim(); });
+    acts.appendChild(mb);
+  }
+  // a phone that chose one column keeps it
+  try { if (phone() && localStorage.getItem(ONE) === '1' && !state.largeDensity) document.getElementById('densityBtn').click(); } catch (e) {}
+
+  // ---- the header tucks away going down the wall and comes back going up ----
+  const head = document.querySelector('header');
+  let lastY = scrollY, acc = 0;
+  const lbOpen = () => { const l = document.getElementById('lightbox'); return l && l.classList.contains('open'); };
+  function untuck() { html.classList.remove('pv-ph-tuck'); acc = 0; }
+  addEventListener('scroll', () => {
+    const y = scrollY, dy = y - lastY; lastY = y;
+    if (!phone() || !head || lbOpen()) return;
+    if (y < head.offsetHeight + 40 || (pop && !pop.hidden) || document.activeElement === document.getElementById('searchInput')) { untuck(); return; }
+    if ((dy > 0) !== (acc > 0)) acc = 0; acc += dy;
+    if (acc > 24) html.classList.add('pv-ph-tuck');
+    else if (acc < -14) untuck();
+  }, { passive: true });
+  ['focusin', 'pvAfterFilter'].forEach(ev => document.addEventListener(ev, e => { if (ev !== 'focusin' || (head && head.contains(e.target))) untuck(); }));
+
+  // the Studio's tool bar and the wall's All / Art / Writing tick as they change
+  document.addEventListener('click', e => { if (phone() && e.target.closest && e.target.closest('.pv-rm-t:not(.on), .pv-seg:not(.is-on)')) window.pvTick(); }, true);
+
+  // ---- the open work: a thumb bar, and pull the picture down to close ----
+  const lb = document.getElementById('lightbox');
+  if (!lb) return;
+  const cur = () => state.currentList[state.activeWorkIndex];
+  const SV = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const SLOTS = [
+    ['save', 'Save', SV('<path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/>'), () => document.getElementById('lbSaveBtn')],
+    ['dl', 'Download', SV('<path d="M12 4v11M7 10.5l5 5 5-5"/><path d="M4.5 19.5h15"/>'), () => document.getElementById('lbHighResLink')],
+    ['studio', 'Studio', SV('<path d="M5 20V11a7 7 0 0 1 14 0v9"/><path d="M8.5 15.5h7"/>'), () => document.getElementById('lbStudioBtn')],
+    ['pair', 'Pair', SV('<rect x="2.5" y="5" width="8.5" height="14"/><rect x="13" y="5" width="8.5" height="14"/><path d="M15.5 9.5h3.5M15.5 12.2h3.5"/>'), () => document.getElementById('lbPairBtn')],
+    ['print', 'Print', SV('<rect x="3.5" y="3.5" width="17" height="17"/><rect x="7.5" y="7.5" width="9" height="9"/>'), () => document.getElementById(isLit(cur()) ? 'lbPrintBtn' : 'lbPrintOut')],
+    ['share', 'Share', SV('<path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M6 11H4.5v9.5h15V11H18"/>'), () => document.getElementById('lbShareBtn')],
+  ];
+  function isLit(w) { return !!(w && w.itemType === 'literature'); }
+  const bar = document.createElement('div'); bar.className = 'pv-ph-bar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'This work');
+  bar.innerHTML = SLOTS.map(([k, l, svg]) => `<button type="button" data-k="${k}" aria-label="${l}" hidden>${svg}<span>${l}</span></button>`).join('');
+  lb.appendChild(bar);
+  const shown = el => !!(el && el.style.display !== 'none' && !el.hidden);
+  function syncBar() {
+    const w = cur(); if (!w) return;
+    for (const [k, , , src] of SLOTS) {
+      const b = bar.querySelector(`[data-k="${k}"]`), el = src();
+      let on = shown(el);
+      if (k === 'dl') on = on && !isLit(w) && !!(w.highResUrl || w.imageUrl);
+      if (k === 'studio') on = on && !isLit(w);
+      if (k === 'pair') on = on && isLit(w);
+      b.hidden = !on;
+    }
+    const saved = state.savedIds && state.savedIds.has(w.id), sb = bar.querySelector('[data-k="save"]');
+    sb.classList.toggle('is-on', !!saved); sb.lastChild.textContent = saved ? 'Saved' : 'Save';
+  }
+  bar.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if (!b) return; e.stopPropagation();
+    const slot = SLOTS.find(s => s[0] === b.dataset.k), el = slot && slot[3](); if (!el) return;
+    const w = cur(), was = !!(w && state.savedIds && state.savedIds.has(w.id));
+    el.click();
+    if (b.dataset.k === 'save') { syncBar(); if (w && !was && state.savedIds.has(w.id) && !navigator.vibrate) window.pvTick(); }
+  });
+  if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); try { syncBar(); lb.scrollTop = 0; } catch (e) {} return r; }; }
+  const sv = document.getElementById('lbSaveBtn'); if (sv) sv.addEventListener('click', () => setTimeout(syncBar, 0));
+  // a work opened by a link (#w/) or by another script's copy of openLightbox still gets its bar: follow the title
+  const ttl = document.getElementById('lbTitle'); if (ttl) new MutationObserver(() => { try { syncBar(); } catch (e) {} }).observe(ttl, { childList: true, characterData: true, subtree: true });
+  syncBar();
+
+  // pull down on the picture (at the top of the work, not zoomed) and let go to close
+  const stage = document.getElementById('lightboxStage'), wrap = document.getElementById('stageImageWrap'), reading = document.getElementById('stageReadingWrap');
+  const zoomed = () => wrap && (wrap.classList.contains('pv-zoomed') || (window.pvZoom && window.pvZoom.get().s > 1.01));
+  let pd = null;
+  if (stage) {
+    stage.addEventListener('touchstart', e => {
+      pd = null;
+      if (!phone() || !lb.classList.contains('open') || e.touches.length !== 1 || zoomed() || lb.scrollTop > 2) return;
+      if (e.target.closest('button, a, input')) return;
+      const t = e.touches[0]; pd = { x: t.clientX, y: t.clientY, t: performance.now(), dy: 0, on: false };
+    }, { passive: true });
+    stage.addEventListener('touchmove', e => {
+      if (!pd) return;
+      if (e.touches.length !== 1 || zoomed()) { reset(); return; }
+      const t = e.touches[0], dx = t.clientX - pd.x, dy = t.clientY - pd.y;
+      if (!pd.on) {
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+        if (dy <= 0 || Math.abs(dy) < Math.abs(dx) * 1.3 || lb.scrollTop > 2) { pd = null; return; }
+        pd.on = true; pd.el = (reading && getComputedStyle(reading).display !== 'none' && getComputedStyle(wrap).display === 'none') ? reading : wrap;
+        lb.classList.add('pv-ph-pulling');
+      }
+      e.preventDefault(); pd.dy = dy;
+      const k = Math.min(1, dy / (innerHeight * 0.6));
+      pd.el.style.transition = 'none';
+      pd.el.style.transform = `translate(${dx * 0.3}px, ${dy}px) scale(${1 - k * 0.25})`;
+      lb.style.backgroundColor = `rgba(11, 11, 12, ${1 - k * 0.85})`;
+      lb.querySelector('.lightbox-aside').style.opacity = String(1 - k * 1.6);
+    }, { passive: false });
+    const reset = () => {
+      if (!pd) return; const el = pd.el; pd = null; if (!el) return;
+      el.style.transition = 'transform .28s cubic-bezier(.22, 1, .36, 1)'; el.style.transform = '';
+      lb.style.backgroundColor = ''; lb.querySelector('.lightbox-aside').style.opacity = '';
+      lb.classList.remove('pv-ph-pulling'); setTimeout(() => { el.style.transition = ''; }, 300);
+    };
+    const end = () => {
+      if (!pd) return; if (!pd.on) { pd = null; return; }
+      const v = pd.dy / Math.max(1, performance.now() - pd.t);
+      if (pd.dy > 120 || v > 0.55) {
+        const el = pd.el; pd = null; window.pvTick();
+        const back = document.getElementById('stageBackBtn');
+        lb.classList.remove('pv-ph-pulling');
+        if (back) back.click(); else if (typeof closeLightbox === 'function') closeLightbox();
+        setTimeout(() => { el.style.transform = ''; el.style.transition = ''; lb.style.backgroundColor = ''; lb.querySelector('.lightbox-aside').style.opacity = ''; }, 60);
+      } else reset();
+    };
+    stage.addEventListener('touchend', end); stage.addEventListener('touchcancel', end);
+  }
 })();
 </script>
 </body>
