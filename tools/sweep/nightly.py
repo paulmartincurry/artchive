@@ -13,7 +13,7 @@ STREAK_TO_ACT = 3     # nights down in a row before the Sunday sweep acts on a h
 REFERER = 'https://openartchive.com/'
 # Hosts whose bot wall refuses the GitHub runner while visitors load them fine (the Art Institute's
 # Cloudflare answers 403). Still sampled and logged, but marked 'refused', never 'down'.
-REFUSES_CHECKER = {'www.artic.edu'}
+REFUSES_CHECKER = {'www.artic.edu', 'iip.smk.dk', 'img.webumenia.sk'}  # SMK and the Slovak gallery's img. host block cloud machines; visitors load them fine (Dec 2026)
 UA = 'ArtchiveHealthCheck/1.0 (+https://github.com/paulmartincurry/artchive)'
 
 site_js, log_path = sys.argv[1], sys.argv[2]
