@@ -3,8 +3,8 @@
 // pieces along the bottom. Print stays outside: it is the exit. The tools themselves are the same files as before
 // (js/studio.js, vector.js, details.js, diptych.js, cut.js); while the room is open, html.pv-in-room moves their full-screen
 // panels into the room's stage, hides their own close buttons, and the room opens and closes them as you switch.
-// Two doors: Studio on an open work (the work goes on the table) and Studio in the header (starts from the table, Saved,
-// or today's wall). Addresses: #studio, #studio/<slug>/<tool>, and #studio/<slug>/<tool>/<settings> where settings is
+// Two doors: Studio on an open work (the work goes on the table) and Studio in the header, which asks for a picture first
+// (the table, Saved, the wall, or a search). It never reopens the last visit's picture (Paul, 21 Dec 2026). Addresses: #studio, #studio/<slug>/<tool>, and #studio/<slug>/<tool>/<settings> where settings is
 // base64url JSON that the tool reads back (the room's Copy link writes it). #cut and #d= still work and land in the room.
 // The table is localStorage pvTable (ids, newest first, at most 30). "Put on the table" keeps a Looks or Vector result as a
 // made piece: a saved detail record (isDetail, detailOf, made) with the picture as a JPEG data address, so every tool,
@@ -64,11 +64,6 @@
     let L = []; try { L = (state.currentList && state.currentList.length ? state.currentList : SEED_WORKS) || []; } catch (e) { L = []; }
     return L.filter(w => isArt(w) && !w.isDetail).slice(0, 12);
   }
-  function pickStart() {
-    let id = ''; try { id = localStorage.getItem('pvRoomLast') || ''; } catch (e) {}
-    const last = id && byId().get(id);
-    return (isArt(last) && last) || tableWorks()[0] || savedWorks()[0] || todayWorks()[0] || null;
-  }
   function thumb(w) {
     const u = w.imageUrl || '';
     if (/^data:/.test(u)) return u;
@@ -78,7 +73,7 @@
 
   // ---- state ----
   const R = { open: false, tool: 'looks', w: null, back: '', tok: 0, switching: 0, chk: 0, q: '', tray: false };
-  let root = null, rail, strip, trayEl, msgEl, backEl, qEl, putBtns = [], countEls = [];
+  let root = null, rail, strip, trayEl, msgEl, backEl, qEl, pickEl, pickQ, pickG, putBtns = [], countEls = [];
 
   function build() {
     if (root) return;
@@ -90,6 +85,7 @@
       <button type="button" class="pv-rm-x" data-act="close" aria-label="Close the Studio">×</button></div>
       <nav class="pv-rm-rail" aria-label="Tools">${TOOLS.map(([k, n, tip]) => `<button type="button" class="pv-rm-t" data-tool="${k}" data-tip="${esc(tip)}">${SVGA}${IC[k]}</svg><b>${n}</b></button>`).join('')}
         <button type="button" class="pv-rm-t pv-rm-print" data-act="print" data-tip="Leave the Studio for Print: frame sizes, a mat, a print PDF">${SVGA}${IC.print}</svg><b>Print ↗</b></button></nav>
+      <div class="pv-rm-pick" hidden><div class="pv-rm-ph"><h2>Pick a picture to start</h2><input type="search" placeholder="Search for one" aria-label="Search the archive for a picture to start with" autocomplete="off"></div><div class="pv-rm-pg"></div></div>
       <div class="pv-rm-tray"><div class="pv-rm-th"><span class="pv-rm-tl">On the table</span>${acts('pv-rm-mob')}</div>
         <div class="pv-rm-strip" role="list"></div>
         <input type="search" class="pv-rm-q" placeholder="Bring any work: search" aria-label="Search the archive for a work to bring to the table" autocomplete="off"></div>
@@ -99,15 +95,20 @@
     msgEl = root.querySelector('.pv-rm-msg'); document.body.appendChild(msgEl); backEl = root.querySelector('.pv-rm-bk'); qEl = root.querySelector('.pv-rm-q');
     putBtns = [...root.querySelectorAll('.pv-rm-put')]; countEls = [...root.querySelectorAll('.pv-rm-tg b')];
     root.addEventListener('click', onClick);
-    let qt = 0; qEl.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { R.q = qEl.value.trim(); drawTray(); const q = R.q; try { const S = window.pvSem; if (q.length >= 3 && S && S.embedQuery) Promise.resolve(S.embedQuery(q, true)).then(() => { if (R.q === q && R.open) drawTray(); }).catch(() => {}); } catch (e) {} }, 200); });
-    qEl.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); if (qEl.value) { qEl.value = ''; R.q = ''; drawTray(); } else qEl.blur(); } });
+    pickEl = root.querySelector('.pv-rm-pick'); pickQ = pickEl.querySelector('input'); pickG = pickEl.querySelector('.pv-rm-pg');
+    const redraw = () => { drawTray(); drawPick(); };
+    let qt = 0;
+    [qEl, pickQ].forEach(box => {
+      box.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { R.q = box.value.trim(); redraw(); const q = R.q; try { const S = window.pvSem; if (q.length >= 3 && S && S.embedQuery) Promise.resolve(S.embedQuery(q, true)).then(() => { if (R.q === q && R.open) redraw(); }).catch(() => {}); } catch (e) {} }, 200); });
+      box.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); if (box.value) { box.value = ''; R.q = ''; redraw(); } else box.blur(); } });
+    });
   }
 
   function onClick(e) {
     const t = e.target.closest('[data-tool]');
     if (t) { if (mob()) setTray(false); if (t.dataset.tool !== R.tool || !visTool()) use(t.dataset.tool); return; }
     const rm = e.target.closest('[data-rm]');
-    if (rm) { e.stopPropagation(); offTable(rm.dataset.rm); drawTray(); return; }
+    if (rm) { e.stopPropagation(); offTable(rm.dataset.rm); drawTray(); drawPick(); return; }
     const p = e.target.closest('[data-id]');
     if (p) { const w = byId().get(p.dataset.id); if (w) pickPiece(w); return; }
     const a = e.target.closest('[data-act]'); if (!a) return;
@@ -124,8 +125,9 @@
     if (R.tool === 'collage' && window.pvCut && window.pvCut.add) {   // Collage: a piece from the table goes onto the sheet
       window.pvCut.add(w.id, true, true); flash('Added to the collage.'); return;
     }
-    R.w = w; onTable(w.id); try { localStorage.setItem('pvRoomLast', w.id); } catch (e) {}
+    R.w = w; onTable(w.id);
     if (mob()) setTray(false);
+    if (R.q) { R.q = ''; qEl.value = ''; }
     drawTray(); use(R.tool);
   }
 
@@ -142,6 +144,7 @@
     return 'pair';
   }
   function closeTools() {
+    try { window.pvDiptych && window.pvDiptych.cancel(); } catch (e) {}
     document.querySelectorAll('.pv-dip:not([hidden])').forEach(el => {
       const k = kindOf(el);
       try {
@@ -165,8 +168,8 @@
     R.switching++;
     try {
       closeTools();
-      if (!w && tool !== 'collage') { msg('Nothing on the table yet. Bring a work from the tray below, or search for one.'); return; }
-      msg('');
+      msg(''); drawPick(); drawTray();
+      if (picking()) { hashNow(); return; }
       if (tool === 'looks' || tool === 'colors') {
         await window.pvLoad('studio'); if (t !== R.tok) return;
         if (tool === 'looks') { if (set) applyLooks(set); else if (R.fresh) { window.pvStudio.state.fx = 'orig'; window.pvStudio.state.grp = 'tone'; } R.fresh = false; }   // each visit starts on the picture as it is; a look picked in this visit stays (21 Dec 2026)
@@ -185,7 +188,8 @@
       } else if (tool === 'collage') {
         await window.pvLoad('cut'); if (t !== R.tok) return;
         let b = o.board; try { if (!b) b = state.activeStack || undefined; } catch (e) {}
-        window.pvCut.open(b, set && set.pieces ? set : null);
+        const laid = window.pvCut.open(b, set && set.pieces ? set : null);
+        if (o.bring && w) laid.then(() => { if (t === R.tok && R.open && !window.pvCut.state().pieces.some(p => p.id === w.id)) window.pvCut.add(w.id, true, false); }).catch(() => {});   // the work brought in lands on the sheet, whatever was laid out before
       }
       await until(() => visTool() || t !== R.tok, 10000);
     } catch (e) { if (t === R.tok) msg('That tool didn’t load. Check the connection and try again.'); }
@@ -204,10 +208,10 @@
 
   // the room notices when a tool closes itself (its Esc, a link out) and when a tool opens another
   const mo = new MutationObserver(() => {
-    if (!R.open || R.switching) return;
+    if (!R.open || R.switching || picking()) return;
     clearTimeout(R.chk);
     R.chk = setTimeout(() => {
-      if (!R.open || R.switching) return;
+      if (!R.open || R.switching || picking()) return;
       const v = visTool(), k = kindOf(v);
       if (!v) close();
       else if (k === 'print' || k === 'sheet') close({ keep: true });
@@ -219,17 +223,13 @@
   async function open(o) {
     o = o || {}; build();
     if (!R.open) { R.fresh = true; R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
-    let w = o.w || (o.id && byId().get(o.id)) || null;
-    if (!w && !o.keepWork) w = R.w && isArt(R.w) ? R.w : pickStart();
-    if (o.keepWork && !w) w = R.w || pickStart();
-    if (w && !isArt(w)) w = pickStart();
-    R.w = w;
-    if (w && (o.w || o.id)) { onTable(w.id); try { localStorage.setItem('pvRoomLast', w.id); } catch (e) {} }
+    const w = o.w || (o.id && byId().get(o.id)) || null;
+    R.w = isArt(w) ? w : null;   // only the work that was brought in; with none, the room asks
+    if (R.w) onTable(w.id);
     R.open = true; root.hidden = false; setTray(false);
     document.documentElement.classList.add('pv-in-room'); document.documentElement.style.overflow = 'hidden';
     drawTray();
-    await use(o.tool || (R.tool && TOOL[R.tool] ? R.tool : 'looks'), o.set, o);
-    if (!w) drawTray();
+    await use(o.tool || 'looks', o.set, Object.assign({ bring: !o.set }, o));   // no tool named: Looks, not whatever tool was used last
     return true;
   }
   function close(o) {
@@ -240,7 +240,7 @@
     if (!(o && o.keep)) document.documentElement.style.overflow = '';
     const b = /^#(studio|cut|d=)/.test(R.back || '') ? '' : (R.back || '');
     try { history.replaceState(history.state, '', location.pathname + location.search + b); } catch (e) {}
-    R.q = ''; if (qEl) qEl.value = '';
+    R.w = null; R.q = ''; if (qEl) qEl.value = ''; if (pickQ) pickQ.value = '';
   }
   function toPrint() {
     const w = R.w; if (!w) return;
@@ -275,6 +275,16 @@
       if (terms.every(t => h.includes(t))) { out.push(w); if (out.length >= 24) break; }
     }
     return out;
+  }
+  // no picture in the room yet: the stage is a choice of them (every tool but Collage works on one picture)
+  const picking = () => R.open && !R.w && R.tool !== 'collage';
+  function drawPick() {
+    if (!pickEl) return;
+    const on = picking(); pickEl.hidden = !on; root.classList.toggle('pv-rm-picking', on);
+    if (!on) return;
+    const seen = new Set(), sec = (n, L, rm) => { L = L.filter(w => !seen.has(w.id) && seen.add(w.id)); return L.length ? `<section><h3>${n}</h3><div>${L.map(w => piece(w, '', rm)).join('')}</div></section>` : ''; };
+    if (R.q) { const L = search(R.q); pickG.innerHTML = sec('Found', L, false) || '<section><h3>Nothing found</h3></section>'; }
+    else pickG.innerHTML = sec('On the table', tableWorks(), true) + sec('Saved', savedWorks().slice(0, 40), false) + sec('On the wall', todayWorks(), false);
   }
   function drawTray() {
     if (!strip) return;
@@ -367,15 +377,15 @@
     // slugs arrive with data/detail.json; a link that lands cold waits for it
     if (sl && !w && window.pvEnsureDetail) { try { await window.pvEnsureDetail(); } catch (e) {} BS = null; w = bySlug(sl); }
     const set = m[3] ? b64d(m[3]) : null;
-    const tool = TOOL[m[2]] ? m[2] : (R.tool || 'looks');
-    if (R.open) { if (w) R.w = w; return use(tool, set); }
+    const tool = TOOL[m[2]] ? m[2] : 'looks';
+    if (R.open) { R.w = isArt(w) ? w : null; if (R.w) onTable(R.w.id); return use(tool, set); }
     return open({ w: w || undefined, tool, set });
   }
   // a pair opened from a #d= link is taken into the room around it
   function adoptPair(artId) {
     build(); const w = byId().get(artId);
     if (R.open) return;
-    R.back = ''; R.w = isArt(w) ? w : pickStart(); if (R.w) onTable(R.w.id);
+    R.back = ''; R.w = isArt(w) ? w : null; if (R.w) onTable(R.w.id);
     R.open = true; R.tool = 'pair'; root.hidden = false; setTray(false);
     mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true });
     document.documentElement.classList.add('pv-in-room'); document.documentElement.style.overflow = 'hidden';
@@ -387,7 +397,7 @@
     if (e.key === 'Escape' && !visTool()) { e.preventDefault(); close(); }
   });
   window.addEventListener('hashchange', () => { if (/^#(studio|cut)\b/.test(location.hash)) fromHash(); });
-  document.addEventListener('artchive:rest', () => { BY = null; if (R.open) drawTray(); });
+  document.addEventListener('artchive:rest', () => { BY = null; if (R.open) { drawTray(); drawPick(); } });
 
   window.pvSRoom = { open, close, use, fromHash, adoptPair, put, get state() { return { open: R.open, tool: R.tool, w: R.w }; }, table: () => T.get(), link: () => addr(true), TOOLS };
 })();

@@ -295,12 +295,12 @@
   el.querySelector('.pv-dip-x').addEventListener('click', close);
   let W = null, pic = null, picErr = false, tok = 0, LOOK = 'line', D = null, Dk = '', G = null, Gk = '', pal = [], cmp = false, timer = 0, DD = null, hasDrawn = false;
   const work = () => { const L = S.fine ? (touch ? 1100 : 1600) : (touch ? 720 : 1000); const k = L; if (!D || Dk !== k) { D = prep(pic, L); Dk = k; Gk = ''; } return D; };
-  function open(w, opt) { if (!w || isLit(w)) return; W = w; const t = ++tok; pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = 'line'; let set = false; DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
+  function open(w, opt) { if (!w || isLit(w)) return; W = w; const t = ++tok; clearTimeout(timer); pic = null; picErr = false; D = null; G = null; Gk = ''; pal = []; LOOK = 'line'; let set = false; DD = null; hasDrawn = false; P = {}; A = {}; fit = {}; if (!S.inkMine) S.ink = '#161514';
     if (opt && typeof opt === 'object') { if (opt.look && LK[opt.look]) { LOOK = opt.look; set = true; } if (opt.ink && /^#[0-9a-f]{6}$/i.test(opt.ink)) S.ink = opt.ink; if (opt.paper && opt.paper in PAPERS) S.paper = opt.paper; }   // a Studio link's settings (20 Dec 2026)
     ttl.innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     el.hidden = false; document.documentElement.style.overflow = 'hidden'; msg.textContent = 'Loading the picture…'; cv.style.visibility = 'hidden'; panel();
     const dP = drawnList().then(L => L && L[w.id] ? loadImg(DRAWN_CDN + w.id + '.png').then(i => { if (t === tok) { DD = prep(i, 5000); hasDrawn = true; } }).catch(() => {}) : null);
-    const pP = getPic(w).then(i => { pic = i; picErr = !readable(i); }).catch(() => { picErr = true; });
+    const pP = getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); }).catch(() => { if (t === tok) picErr = true; });   // a slow picture from the last work must not land in this one (21 Dec 2026)
     Promise.all([dP, pP]).then(() => { if (t !== tok) return; if (hasDrawn && (picErr || (!set && !isPrint(w)))) LOOK = 'drawn'; after(); }); }
   function after() { if (picErr && !hasDrawn) { msg.textContent = 'This museum’s server won’t let the picture be redrawn here. The picture itself is still free to download from its page.'; panel(); return; }
     msg.textContent = ''; cv.style.visibility = ''; const nw = picErr ? DD.w : (pic.naturalWidth || pic.width), nh = picErr ? DD.h : (pic.naturalHeight || pic.height); el.querySelector('.pv-dx-pv').style.setProperty('--ar', (nw / nh).toFixed(4));
@@ -333,8 +333,8 @@
   function noteText() { const s = G ? esc(G.count.toLocaleString() + ' shapes · about ' + Math.max(1, Math.round(svgOf().length / 1024)).toLocaleString() + ' KB') + '<br>' : '';
     return s + (G && G.look === 'drawn' ? 'Lines drawn ahead of time by a trained line-drawing model (Chan, Durand and Isola, 2022), then traced here.<br>' : 'A look you pick, not a copy of the picture. Prints and engravings trace closest.<br>') + esc(credit()); }
   function schedule(ms) { clearTimeout(timer); dx.classList.add('pv-busy'); timer = setTimeout(run, ms == null ? 180 : ms); }
-  function run() { const ok = LOOK === 'drawn' ? !!DD : (pic && !picErr); if (!ok || el.hidden) { dx.classList.remove('pv-busy'); return; } dx.classList.add('pv-busy');
-    setTimeout(() => { try { const Dd = LOOK === 'drawn' ? DD : work(), q = prm(LOOK), key = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || '');
+  function run() { const ok = LOOK === 'drawn' ? !!DD : (pic && !picErr); if (!ok || el.hidden) { dx.classList.remove('pv-busy'); return; } dx.classList.add('pv-busy'); const t = tok;
+    setTimeout(() => { if (t !== tok) return; try { const Dd = LOOK === 'drawn' ? DD : work(), q = prm(LOOK), key = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || '');
         if (key !== Gk) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = key;
           if (refit(LOOK, G)) { G = geometry(Dd, LOOK, q); G.look = LOOK; G.w = Dd.w; G.h = Dd.h; Gk = LOOK + JSON.stringify(q) + (LOOK === 'drawn' ? 'dd' : Dk) + (S.corners || ''); panel(); } }
         paint(); const nt = el.querySelector('.pv-vec-note'); if (nt) nt.innerHTML = noteText(); } catch (e) { msg.textContent = 'That didn’t work in this browser.'; }

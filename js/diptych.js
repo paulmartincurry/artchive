@@ -152,8 +152,9 @@
     draw();
   }
   let backHash = '';
+  let oTok = 0;   // a pair still loading when the visitor moves on must not open over the next tool
   async function open(w, other) {
-    await load(); if (!D) return;
+    const t = ++oTok; await load(); if (!D || t !== oTok) return;
     backHash = backHash || (location.hash.startsWith('#d=') ? '' : location.hash);
     S.seed = isLit(w) ? 'lit' : 'art'; S[S.seed] = w; S[S.seed === 'art' ? 'lit' : 'art'] = null;
     S.lock = { art: S.seed === 'art', lit: S.seed === 'lit' };
@@ -415,6 +416,6 @@
     window.__pvRestP.then(() => { const a = work(m[1]), l = work(m[2]); if (a && l) { backHash = ''; open(a, l); } });
   }
   fromHash(); window.addEventListener('hashchange', fromHash);
-  window.pvDiptych = { open, quote, close, state: S, spin, openSheet, closeSheet, prepare, paint, renderFinal, record, X,
+  window.pvDiptych = { cancel: () => { oTok++; }, open, quote, close, state: S, spin, openSheet, closeSheet, prepare, paint, renderFinal, record, X,
     render: () => renderFinal(X.fmt, X.look) };
 })();

@@ -92,6 +92,7 @@
     const name = { colours: 'Colors', studio: 'Looks', poster: 'Print', print: 'Print' }[M];   // the room is the Studio now; its effects are Looks (20 Dec 2026)
     tabs.innerHTML = `<span class="pv-st-mode">${name}</span>`; el.setAttribute('aria-label', name);
     el.classList.toggle('pv-st-isstudio', M === 'studio');
+    clearPreview(); if (M === 'studio') standIn(w, t);   // never the last work's picture under this one's name (21 Dec 2026)
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     if (!lit) {
       getPic(w).then(i => { if (t !== tok) return; pic = i; picErr = !readable(i); if (M === 'studio' || M === 'print') drawTab(); if (M === 'print') biggerPic(w, t); }, () => { if (t !== tok) return; picErr = true; if (M === 'studio' || M === 'print') drawTab(); if (M === 'print') biggerPic(w, t); });
@@ -121,7 +122,17 @@
     body.querySelectorAll('.pv-dx-acts button').forEach(b => { b.disabled = !pal.length; });
     renderCard(true).then(c => { if (c) paintPreview(c); });
   }
-  function paintPreview(c) { pvc.width = c.width; pvc.height = c.height; pvc.getContext('2d').drawImage(c, 0, 0); setAr(c.width / c.height); }
+  let painted = false;   // has this work's own preview been drawn yet
+  function paintPreview(c) { painted = true; pvc.width = c.width; pvc.height = c.height; pvc.getContext('2d').drawImage(c, 0, 0); setAr(c.width / c.height); pvc.style.visibility = ''; }
+  function clearPreview() { painted = false; lastOut = null; pvc.width = pvc.height = 10; pvc.style.visibility = 'hidden'; }
+  // the wall's copy, which the browser already has, holds the place until the big file is ready to work on; nothing is saved from it
+  function standIn(w, t) {
+    const i = new Image(); i.onload = () => {
+      if (t !== tok || painted || picErr || !i.naturalWidth) return;
+      const k = Math.min(1, PREV / Math.max(i.naturalWidth, i.naturalHeight)); pvc.width = Math.round(i.naturalWidth * k); pvc.height = Math.round(i.naturalHeight * k);
+      pvc.getContext('2d').drawImage(i, 0, 0, pvc.width, pvc.height); setAr(pvc.width / pvc.height); pvc.style.visibility = '';
+    }; i.src = w.imageUrl;
+  }
   // a 4:5 card: the picture above, the five colours as bands, hex and pigment under each, then the label
   async function renderCard(preview) {
     const w = W, t = tok, K = LOOK[S.look], CW = 1600, CH = 2000; await fonts();
