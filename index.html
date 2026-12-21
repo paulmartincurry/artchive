@@ -3744,7 +3744,7 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
   </div>
 
 
-  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=449789934e') + '"><\/script>');</script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=4d3fb7cfe1') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -6391,8 +6391,9 @@ html.pv-in-room .pv-studio [data-grp="vector"], html.pv-in-room .pv-vec .pv-st-s
         btn.textContent = `Fetching ${i + 1} of ${free.length}…`;
         const url = pileUrl(w);
         try {
-          // Try the large rendering, then the holder's full file, then the screen-size image.
-          const tries = [...new Set([url, w.highResUrl, w.imageUrl].filter(Boolean))];
+          // Try the large rendering, then the holder's full file, then the screen-size image, then our own
+          // vault copy (20 Dec 2026: a 4,000 px copy of every work in the bucket, for when the holder says no).
+          const tries = [...new Set([url, w.highResUrl, w.imageUrl, window.pvFiles && /^VAULT-\d+$/.test(w.id) ? window.pvFiles + 'vault/' + w.id + '.jpg' : null].filter(Boolean))];
           let r = null;
           for (const u of tries) {
             try {
@@ -10580,16 +10581,23 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       return Promise.resolve(false);
     }
     window.pvTools.copyCredit = () => { const w = cur(); if (!w || w.itemType === 'literature') return null; return copyCredit(w); };
-    async function save(url, name) {
-      try {
-        const r = await fetch(url, { mode: 'cors' }); if (!r.ok) throw 0;
+    // Our own copy of a work (20 Dec 2026, tools/r2/mirror.py): the vault file (at most 4,000 px) stands in when the
+    // holder's server refuses the browser or is down, and the screen copy for the Web size. Same picture, same credit.
+    const ours = (w, k) => window.pvFiles && /^VAULT-\d+$/.test(w.id) ? window.pvFiles + (k === 'web' ? 'screen/' + w.id + '.webp' : 'vault/' + w.id + '.jpg') : null;
+    async function save(url, name, alt) {
+      const get = async (u) => {
+        const r = await fetch(u, { mode: 'cors' }); if (!r.ok) throw 0;
         if (+r.headers.get('content-length') > 150e6) throw 0;
         const b = await r.blob(); if (!/^image\//.test(b.type)) throw 0;
+        return b;
+      };
+      try {
+        let b; try { b = await get(url); } catch (e) { if (!alt || alt === url) throw e; b = await get(alt); }
         const ext = (b.type.split('/')[1] || 'jpg').replace('jpeg', 'jpg').replace(/\+.*/, '');
         const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name + '.' + ext;
         document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
         return true;
-      } catch (e) { window.open(url, '_blank', 'noopener'); return false; }   // the holder's server refuses the browser: open the file instead
+      } catch (e) { window.open(url, '_blank', 'noopener'); return false; }   // neither the holder nor our copy answered: open the file instead
     }
     function open() { const w = cur(); if (!w || w.itemType === 'literature') return; lift(card, host); draw(); card.hidden = false; }
     hi.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; e.preventDefault(); e.stopPropagation(); if (card.hidden) open(); else card.hidden = true; });
@@ -10600,7 +10608,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (b.dataset.k === 'cols') { card.hidden = true; window.pvStudioRoom({ w, tool: 'colors' }); return; }
       if (b.dataset.k === 'credit') { const n = b.querySelector('.pv-dl-n'); copyCredit(w).then(ok => { n.textContent = ok ? 'Copied' : 'Couldn\u2019t copy'; setTimeout(() => { n.textContent = 'C'; }, 1600); }); return; }
       const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
-      const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'));
+      const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'), ours(w, b.dataset.k));
       n.textContent = ok ? 'Saved' : 'Opened'; setTimeout(() => { n.textContent = was; }, 1600);
     });
     document.addEventListener('click', (e) => { if (e.isTrusted && !card.hidden && !card.contains(e.target) && e.target !== hi) card.hidden = true; });
