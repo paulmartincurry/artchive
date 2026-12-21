@@ -1,21 +1,21 @@
 {
- "at": "2026-12-20T21:28:12Z",
+ "at": "2026-12-21T19:00:46Z",
  "rows": [
   {
    "id": "pages_size",
-   "used": 1139,
-   "state": "over",
+   "used": 454,
+   "state": "ok",
    "note": ""
   },
   {
    "id": "pages_deploy",
    "used": null,
    "state": "ok",
-   "note": "built 2026-12-20"
+   "note": "built 2026-12-21"
   },
   {
    "id": "repo_size",
-   "used": 1554,
+   "used": 1592,
    "state": "ok",
    "note": ""
   },
@@ -35,7 +35,7 @@
    "id": "idle_days",
    "used": 0,
    "state": "ok",
-   "note": "last change on main 20 Dec 2026"
+   "note": "last change on main 21 Dec 2026"
   },
   {
    "id": "workflows",
@@ -45,15 +45,15 @@
   },
   {
    "id": "claude_md",
-   "used": 98924,
-   "state": "over",
+   "used": 67398,
+   "state": "ok",
    "note": ""
   },
   {
    "id": "claude_md_paths",
-   "used": 1,
-   "state": "warn",
-   "note": "tools/grow_kit.py"
+   "used": 0,
+   "state": "ok",
+   "note": ""
   },
   {
    "id": "site_up",
@@ -63,7 +63,7 @@
   },
   {
    "id": "tls",
-   "used": 89,
+   "used": 88,
    "state": "ok",
    "note": "expires 20 Mar 2027"
   },
@@ -75,25 +75,25 @@
   },
   {
    "id": "dom_openartchive.com",
-   "used": 364,
+   "used": 363,
    "state": "ok",
    "note": "renews by 19 Dec 2027"
   },
   {
    "id": "dom_theopenartchive.com",
-   "used": 364,
+   "used": 363,
    "state": "ok",
    "note": "renews by 19 Dec 2027"
   },
   {
    "id": "dom_paulmartincurry.com",
-   "used": 117,
+   "used": 116,
    "state": "ok",
    "note": "renews by 17 Apr 2027"
   },
   {
    "id": "zoho",
-   "used": 362,
+   "used": 361,
    "state": "ok",
    "note": "due 18 Dec 2027"
   }
@@ -103,17 +103,29 @@
    [
     "2026-12-20",
     1139
+   ],
+   [
+    "2026-12-21",
+    454
    ]
   ],
   "repo_size": [
    [
     "2026-12-20",
     1554
+   ],
+   [
+    "2026-12-21",
+    1592
    ]
   ],
   "big_file": [
    [
     "2026-12-20",
+    20.7
+   ],
+   [
+    "2026-12-21",
     20.7
    ]
   ],
@@ -121,48 +133,80 @@
    [
     "2026-12-20",
     0
+   ],
+   [
+    "2026-12-21",
+    0
    ]
   ],
   "claude_md": [
    [
     "2026-12-20",
     98924
+   ],
+   [
+    "2026-12-21",
+    67398
    ]
   ],
   "claude_md_paths": [
    [
     "2026-12-20",
     1
+   ],
+   [
+    "2026-12-21",
+    0
    ]
   ],
   "tls": [
    [
     "2026-12-20",
     89
+   ],
+   [
+    "2026-12-21",
+    88
    ]
   ],
   "dom_openartchive.com": [
    [
     "2026-12-20",
     364
+   ],
+   [
+    "2026-12-21",
+    363
    ]
   ],
   "dom_theopenartchive.com": [
    [
     "2026-12-20",
     364
+   ],
+   [
+    "2026-12-21",
+    363
    ]
   ],
   "dom_paulmartincurry.com": [
    [
     "2026-12-20",
     117
+   ],
+   [
+    "2026-12-21",
+    116
    ]
   ],
   "zoho": [
    [
     "2026-12-20",
     362
+   ],
+   [
+    "2026-12-21",
+    361
    ]
   ]
  }
