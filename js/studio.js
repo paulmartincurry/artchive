@@ -806,7 +806,16 @@
   }, true);
 
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
-  // the Studio room's "Put on the table": the look as it stands, about 1,400 px on its long side (20 Dec 2026)
+  // the Studio room's "Save this": the look as it stands, about 1,400 px on its long side (20 Dec 2026)
   function result() { if (M !== 'studio' || !W || !pic || picErr) return null; try { const o = render(1400); return o && o.cv ? { cv: o.cv, tag: o.fx.n } : null; } catch (e) { return null; } }
-  window.pvStudio = { open, close, result, state: S, renderCard, render, posterCanvas, printCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
+  // the open work's Colors fold (21 Dec 2026): its files, with no panel to open
+  async function colorFile(w, k) {
+    const p = await getPalette(w); if (!p.length) return false;
+    if (k === 'hex') { try { await navigator.clipboard.writeText(p.join(' ')); return true; } catch (e) { return false; } }
+    if (k === 'ase') download(ase([w.title, w.artist].filter(Boolean).join(' — ').slice(0, 100), p), fname(w, 'palette', 'ase'));
+    else if (k === 'css') download(new Blob([css(w, p)], { type: 'text/css' }), fname(w, 'palette', 'css'));
+    else { if (!el.hidden) return false; W = w; pal = p; pic = null; ++tok; const c = await renderCard(); if (el.hidden) W = null; if (!c) return false; download(await toBlob(c, 'image/png'), fname(w, 'palette', 'png')); }
+    return true;
+  }
+  window.pvStudio = { colorFile, open, close, result, state: S, renderCard, render, posterCanvas, printCanvas, pdfOf, ase, css, LOOKS: FX, get palette() { return pal; } };
 })();
