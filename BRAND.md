@@ -53,11 +53,26 @@ Dark is the default. Light is the sun icon. Every colour is a variable in the fi
 
 ## 5. Type
 
-- **Cormorant Garamond** (serif): the wordmark, titles, pull quotes, the search field. Asian and Arabic scripts fall back to Noto Serif KR, JP, SC and Noto Naskh Arabic.
-- **Inter** (sans): everything else: labels, notes, controls.
-- **Controls** are small tracked capitals: about 0.62 to 0.72rem, `letter-spacing: var(--ui-track)` (0.16em), uppercase.
+Paul, 21 Dec 2026, from Ricardo's design review: two new faces on the site and a short scale. **Decided.**
+
+- **Instrument Serif:** titles, pull quotes, reading text, All / Art / Writing, panel titles. It has one weight: never ask it for bold. Asian and Arabic scripts fall back to Noto; Cyrillic falls back to Cormorant.
+- **Instrument Sans:** everything else. Never lighter than 400.
+- **Cormorant Garamond 500** is the wordmark, everywhere. Cormorant and Inter also stay on what leaves the site (Pair cards, posters, swatch cards, sheets, letters, social), as picked on 19 Dec 2026. Pair's line is shown in Cormorant because that is the file you get.
+
+| Role | Variable | Size | Used for |
+|---|---|---|---|
+| Label | `--fs-label` | 11px, 500, capitals, tracked `--ui-track` (0.06em) | headings of folds, buttons in capitals, form and maker on a card |
+| UI | `--fs-ui` | 13px | filters, counts, maker and date, controls |
+| Body | `--fs-body` | 15px over 1.55 | notes |
+| Reading | `--fs-read` | 19px serif | passages, long card quotes, the search field |
+| Small serif | `--fs-serif` | 22px serif | card quotes, tabs, panel titles |
+| Title | `--fs-title` | 34px serif | the open work's title, one-line cards |
+| Quote | `--fs-quote` | 38px serif italic | a pull quote on its own |
+
+- `--serif` and `--sans` name the faces. A new size needs a reason; use a role first.
 - No bold for emphasis. No italics in the interface (pull quotes may be italic).
-- Work pages (`w/`) and movement pages (`m/`) load the same two faces. **Decided.**
+- Work pages (`w/`), the Questions page and the 404 page use the same faces and sizes.
+- **Quotation marks:** a line that already carries its own marks keeps them and never gets a second pair (`window.pvQuote`).
 
 ## 6. Words
 
@@ -83,7 +98,9 @@ The label is the brand's most repeated sentence. One order, everywhere: **Title.
 
 Square corners everywhere. Hairline borders, never shadows for structure. Panels ease in; the wall dips and fades rather than flashing.
 
-**Motion (19 Dec 2026, Paul's picks).** Things travel from where they were: the tapped tile grows into the open work and returns to its place, a swipe carries the picture under the finger, and a pressed tile sinks to 97%. Nothing waits on an empty frame: the wall's copy of a picture stands in until the big file lands. Moves are 150 to 320 ms on `cubic-bezier(.22,1,.36,1)`, never bouncy, and off under reduced motion. One haptic only: an 8 ms tick on Save, Android only. The long name, THE OPEN ART ARCHIVE, appears once, folding into the wordmark on a first visit's loading screen.
+**Motion (19 Dec 2026, Paul's picks).** Things travel from where they were: the tapped tile grows into the open work and returns to its place, a swipe carries the picture under the finger, and a pressed tile sinks to 97%. Nothing waits on an empty frame: the wall's copy of a picture stands in until the big file lands. One curve, `--ease` (`cubic-bezier(.22,1,.36,1)`), and three speeds (Paul, 21 Dec 2026): `--t-press` 140 ms for a press or a color, `--t-pop` 200 ms for a popover, `--t-panel` 320 ms for a panel or a card. A popover grows from the control that opened it. Arrow keys step at once. Under reduced motion short fades stay and nothing moves. Hover styles only apply where there is a mouse. One haptic only: an 8 ms tick on Save, Android only. The long name, THE OPEN ART ARCHIVE, appears once, folding into the wordmark on a first visit's loading screen.
+
+**The header (21 Dec 2026, Ricardo's and Noora's reviews). Decided.** Two rows. The first says where you are: the name, All / Art / Writing in serif, search, Saved, and Studio as an outlined button at the end. The second narrows the wall: the filters in sentence case, what is set as chips beside the count, then shuffle and titles. On a phone the filters open from Refine. A filter panel has a serif title, rows with counts, and Done as a button.
 
 **One button family, four kinds. Decided.**
 
@@ -109,13 +126,14 @@ Every icon is a line drawing on the same grid so they read as one set:
 |---|---|---|
 | Search | search bar | a circle and a handle |
 | Search with a picture | search bar | a frame with a mountain and a sun |
-| Shuffle | header | two crossing arrows |
-| Titles on/off | header | a frame with two lines of text |
+| Shuffle | the wall's row | two crossing arrows |
+| Titles on/off | the wall's row | a frame with two lines of text |
 | Saved | header | a bookmark (drawn in CSS, fills oxblood when anything is saved) |
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
 | Pair | open work (art and writing) | two frames side by side, a picture and lines of text |
-| Studio | open work (art only) | three slider lines with knobs |
+| Studio | header, open work (art only) | an A-frame on a line |
+| Refine | the wall's row, phone only | three lines, each shorter |
 | Details | open work (art only) | a square inside four corner marks |
 | Print | open work (art; on writing it sets the line as a poster) | a square inside a square |
 
