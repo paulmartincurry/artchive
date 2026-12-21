@@ -117,6 +117,7 @@
     if (!wandC || wandC.id !== w.id) wandC = null;
     ar = Number(w.ar) > 0 ? Number(w.ar) : 1; wrap.style.setProperty('--ar', ar);
     img.onload = () => { if (img.naturalWidth && img.naturalHeight) { ar = img.naturalWidth / img.naturalHeight; wrap.style.setProperty('--ar', ar); } };
+    if (img.getAttribute('src') !== w.imageUrl) img.removeAttribute('src');   // the last work's picture goes before this one arrives
     img.src = w.imageUrl; img.alt = w.title || '';
     el.querySelector('.pv-st-title').innerHTML = esc(w.title) + '<span>' + esc([w.artist, yearOf(w)].filter(Boolean).join(', ')) + '</span>';
     if (D.board && D.board !== '__new' && !boardNames().includes(D.board)) D.board = '';
