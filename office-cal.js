@@ -114,7 +114,7 @@
     el.innerHTML = `<h3>${esc(head)}</h3><ul class="cl">${li.join('') || '<li class="none"><div>Nothing on this day.</div></li>'}</ul>`
       + (past ? '' : `<div class="row cp"><div class="seg" id="cpK">${['colour', 'theme', 'nation', 'year', 'note'].map((k, i) => `<button data-k="${k}"${i === 1 ? ' class="on"' : ''}>${k === 'note' ? 'Note' : KIND[k]}</button>`).join('')}</div><input id="cpQ" placeholder="Plan a letter here: its subject" aria-label="Subject"><button id="cpGo">Plan it</button></div>`);
   }
-  const startFrom = (x, fill) => { const L = { kind: x.kind, why: x.why || x.t || '', when: sel + AT, fill, ids: x.ids, intro: x.intro };
+  const startFrom = (x, fill) => { const L = { kind: x.kind, why: x.why || x.t || '', when: sel + AT, fill, ids: x.ids, intro: x.intro, notes: x.notes };
     if (x.kind === 'colour') { L.name = x.name || x.q || ''; L.hex = x.hex; L.fill = fill && !!x.hex; }
     else if (x.kind === 'year') { const yr = x.span || (/^-?\d{1,4}$/.test(String(x.q || x.subject)) ? [+(x.q || x.subject), +(x.q || x.subject)] : null); L.span = yr; L.fill = fill && !!yr; }
     else L.subject = x.subject || x.q || '';
