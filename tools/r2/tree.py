@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from upload import client, inventory, BUCKET
 
-CAP_GB = 45.0
+CAP_GB = 60.0   # Paul raised the budget from 45 GB on 21 Dec 2026
 
 def main():
     if len(sys.argv) < 2: sys.exit(__doc__)

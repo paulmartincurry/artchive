@@ -124,13 +124,13 @@
    "id": "r2_size",
    "name": "Cloudflare R2: storage",
    "how": "weekly",
-   "limit": 45,
+   "limit": 60,
    "unit": "GB",
    "warn": 0.8,
    "bill": "pay as you go",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "src": "https://developers.cloudflare.com/r2/pricing/",
-   "note": "First 10 GB free, then $0.0185 per GB-month; no hard cap, it just bills. 45 GB is the budget Paul OK'd for the vault (about 38 GB, roughly $6 a year). Operations (1M writes, 10M reads free a month) are not measured: the R2 key can't read Cloudflare's analytics."
+   "note": "First 10 GB free, then $0.0185 per GB-month; no hard cap, it just bills. 60 GB is Paul's budget (raised from 45 GB on 21 Dec 2026, when the bucket held 42 GB; about $0.93 a month at full). Operations (1M writes, 10M reads free a month) are not measured: the R2 key can't read Cloudflare's analytics."
   },
   {
    "id": "cf_dns",

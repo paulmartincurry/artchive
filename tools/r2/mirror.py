@@ -13,8 +13,8 @@ Usage:
 
 Runs in chunks: it stops starting new work after --budget seconds, and a rerun skips what the bucket holds.
 Failures are kept in ~/.cache/artchive-copy/<tier>-fail.json with the reason, and retried on the next run
-only with --retry. Caps: the bucket may not pass CAP_GB[tier] in total (45 GB, the budget Paul agreed to
-with the vault; the bucket held 42 GB when the vault was filled on 20 Dec 2026). Keys as in upload.py.
+only with --retry. Caps: the bucket may not pass CAP_GB[tier] in total (60 GB since 21 Dec 2026; 45 GB, the budget Paul agreed to
+with the vault, before that; the bucket held 42 GB when the vault was filled on 20 Dec 2026). Keys as in upload.py.
 """
 import io, json, os, re, sys, time, threading, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -28,7 +28,7 @@ ROOT = os.path.abspath(os.path.dirname(__file__) + '/../..')
 TIERS = {'screen': dict(px=1600, fmt='WEBP', ext='webp', kw=dict(quality=80, method=4), src=('imageUrl', 'highResUrl')),
          'vault': dict(px=4000, fmt='JPEG', ext='jpg', kw=dict(quality=85, optimize=True, progressive=True),
                        src=('highResUrl', 'imageUrl'))}
-CAP_GB = {'screen': 45.0, 'vault': 45.0}   # the whole bucket; Paul's budget since the vault (20 Dec 2026)
+CAP_GB = {'screen': 60.0, 'vault': 60.0}   # the whole bucket; Paul's budget, raised from 45 GB on 21 Dec 2026
 SITE = 'https://openartchive.com/'
 UA = 'OpenArtchiveCopy/1.0 (https://openartchive.com/; curator@openartchive.com)'
 STATE = os.path.expanduser('~/.cache/artchive-copy')
