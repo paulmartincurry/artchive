@@ -10009,7 +10009,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     qVec.set(k, out.data);
     if (!quiet && normQ(state.query || '') === k) { const before = snap(); filterWorks(false); play(before); drawRead(); }
   }
-  // Search waits for the typing to pause (about 0.45 s, or Enter), works out the meaning first, then changes the wall once,
+  // Search waits for the typing to pause (a quarter of a second; Enter only skips the wait, the answer is the same), works out the meaning first, then changes the wall once,
   // with the same crossfade as a filter, instead of reshuffling on every letter (Paul, 23 Nov 2026).
   let settleTimer = null, settleSeq = 0, shownQ = normQ(state.query || '');
   async function settleNow(val) {
@@ -10022,7 +10022,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (k.length >= 3 && !qVec.has(k)) {
       const p = embedQuery(val, true);
       const box = document.querySelector('header .header-search-box'); if (box) box.classList.add('pv-thinking');
-      const ok = await Promise.race([p.then(() => true), new Promise(r => setTimeout(() => r(false), LEAN ? 0 : ex ? 1400 : WARM ? 3500 : 600))]);
+      const ok = await Promise.race([p.then(() => true), new Promise(r => setTimeout(() => r(false), LEAN ? 0 : ex ? 1400 : WARM ? 3500 : PHONE ? 600 : 1500))]);
       if (box) box.classList.remove('pv-thinking');
       if (seq !== settleSeq) return;
       if (!ok) late = p;
@@ -10063,12 +10063,12 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   window.pvSyncQ = syncQ;
   window.pvSearchSettle = function (val, now) {
     clearTimeout(settleTimer);
-    settleTimer = setTimeout(() => settleNow(val), now ? 0 : 450);
+    settleTimer = setTimeout(() => settleNow(val), now ? 0 : 250);
   };
   const inp = document.querySelector('.header-search-input');
   if (inp) {
     inp.addEventListener('focus', () => { loadLex(); window.__pvRestP.then(() => { if (semOK()) { loadModel(); loadVec(); } }); }, { once: true });
-    inp.addEventListener('input', () => { clearTimeout(semTimer); const q = inp.value; semTimer = setTimeout(() => embedQuery(q, true), 250); });   // start the meaning early, quietly
+    inp.addEventListener('input', () => { clearTimeout(semTimer); const q = inp.value; semTimer = setTimeout(() => embedQuery(q, true), 120); });   // start the meaning early, quietly
   }
   if (typeof runFiveStageArchiveSearch === 'function') {
     const origSearch = runFiveStageArchiveSearch;
@@ -10117,13 +10117,15 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       else if (/\b(jazz age|roaring twenties)\b/.test(rawLow)) { decSpan = [1918, 1932]; decToks = toks.filter(t => ['jazz', 'age', 'roaring', 'twenties'].includes(t)); }
       else { const t = toks.find(t => DEC_WORDS[t]); if (t) { decSpan = [DEC_WORDS[t], DEC_WORDS[t] + 9]; decToks = [t]; } }
       const onlyDecade = !!decSpan && decToks.length >= toks.length;
-      if (noSem && !(rw || plac || cNames.length || decSpan || mvSet.has(rawN) || wideMv.size)) return r;
+      // One engine (21 Dec 2026, Ricardo's review: 399 works while typing, 37 after Enter). Every search takes this path now; without
+      // the model it keeps only what a word really found, so the first answer is the same tight size as the one the meaning gives.
       // without the model a placard's neighbour list ("self-portrait with flowers, ex-voto, pain, Posada") is read as phrases: one of
       // two words or more in a title or maker, or anywhere at a lower score; a single word only as a maker's name ("Posada"),
       // since loose words like "pain" would find any title or note that says so
       const nearPh = noSem && rw && rw.near ? rw.text.split(',').map(x => normalizeSearchStr(x)).filter(Boolean) : null;
       const floor = noSem ? 0.001 : (window.pvSemFloor || 0.56), band = window.pvSemBand || 0.12;
       const scored = [];
+      const wordPos = noSem && !rw && !plac ? new Map(r.items.slice(0, 400).map((w, i) => [w.id, i])) : null;   // the word search's own order breaks ties while there is no meaning score
       const DETAIL = new Set();   // works found only by a detail in their things list
       let top = 0;
       for (const w of pool) {
@@ -10133,6 +10135,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
           const o = i * D; for (let d = 0; d < D; d++) sem += VEC[o + d] * v[d]; sem /= 127;
           if (HUB) sem -= HUB[i];
         }
+        if (wordPos && wordPos.has(w.id)) sem += 0.15 * (1 - wordPos.get(w.id) / 400);
         const idx = getWorkSearchIndex(w);
         if (!idx._hi) { idx._hi = new Set(idx.highWords); idx._lo = new Set((idx.mid + ' ' + idx.low).split(' ')); }
         const kwOf = (toks) => {
@@ -10175,7 +10178,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         scored.push([w, sem, kw]);
       }
       const cut = Math.max(floor, top - band);
-      let keep = scored.filter(x => x[2] >= 0.2 || x[1] >= cut || (x[2] > 0 && x[1] + x[2] >= cut) || DETAIL.has(x[0].id));
+      const strictWords = noSem && !(rw || plac || onlyColour || (decSpan && onlyDecade));
+      let keep = scored.filter(x => strictWords ? x[2] >= 0.2 || DETAIL.has(x[0].id) : x[2] >= 0.2 || x[1] >= cut || (x[2] > 0 && x[1] + x[2] >= cut) || DETAIL.has(x[0].id));
       // Enough to choose from: when the band is narrow, go on down the meaning ranking to at least 40, never below the floor.
       if (keep.length < 40 && !noSem) {
         const have = new Set(keep.map(x => x[0].id));
@@ -10196,7 +10200,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         const seen = new Set(r.items.map(w => w.id));
         return { ...r, items: r.items.concat(items.filter(w => !seen.has(w.id))).slice(0, 400) };
       }
-      if (items.length < 4 && r.items.length) return r;
+      if (items.length < 4 && r.items.length) return { ...r, items: r.items.slice(0, 40) };
       const relaxEl = document.getElementById('relaxedSearchBadge'); if (relaxEl) { relaxEl.textContent = ''; relaxEl.classList.remove('visible'); }
       return { items, relaxed: false, matchedTokens: r.totalTokens, totalTokens: r.totalTokens };
     };
