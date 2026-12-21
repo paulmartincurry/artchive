@@ -199,6 +199,7 @@
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
       `<div class="pv-cut-tg"><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
+    const any = K.pieces.length > 0; cbody.querySelector('.pv-cut-tip').hidden = !any; cbody.classList.toggle('pv-cut-none', !any);   // an empty sheet has nothing to drag or save
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};
@@ -267,7 +268,7 @@
         <div class="pv-cut-res" role="list"></div>
         <button type="button" class="pv-dx-quiet pv-cut-last" data-last="1" hidden>Open your last collage</button>
         <div class="pv-dx-note pv-cut-qn" hidden></div><button type="button" class="pv-dx-quiet pv-cut-qm" data-qmore="1" hidden>Show more</button>
-        <div class="pv-dx-note">${TOUCH ? 'Drag a piece to move it. Drag a corner to size it and the knob to turn it, or pinch.' : 'Drag a piece to move it. Drag a corner to size it, the knob on top to turn it.'}</div>
+        <div class="pv-dx-note pv-cut-tip" hidden>${TOUCH ? 'Drag a piece to move it. Drag a corner to size it and the knob to turn it, or pinch.' : 'Drag a piece to move it. Drag a corner to size it, the knob on top to turn it.'}</div>
         <div class="pv-cut-piece" hidden></div>
         <div class="pv-cut-opts"></div>
                 <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-r="png">Download</button></div>
