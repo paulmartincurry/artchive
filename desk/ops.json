@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T21:35:32Z",
+ "at": "2026-12-21T10:26:11Z",
  "rows": [
   {
    "id": "goatcounter",
@@ -17,13 +17,13 @@
    "id": "vercel_bw",
    "used": 33,
    "state": "ok",
-   "note": "read from the Usage page 0 days ago"
+   "note": "read from the Usage page 1 day ago"
   },
   {
    "id": "vercel_req",
    "used": 504000,
    "state": "ok",
-   "note": "read from the Usage page 0 days ago"
+   "note": "read from the Usage page 1 day ago"
   },
   {
    "id": "buttondown",
@@ -33,15 +33,15 @@
   },
   {
    "id": "r2_size",
-   "used": 2.94,
-   "state": "ok",
-   "note": "38,849 objects; over 10 GB it bills $0.0185 a GB-month (about $0.00 a month now)"
+   "used": 42.2,
+   "state": "warn",
+   "note": "68,086 objects; over 10 GB it bills $0.0185 a GB-month (about $0.60 a month now)"
   },
   {
    "id": "keys",
    "used": null,
    "state": "ok",
-   "note": "Buttondown, GoatCounter accepted"
+   "note": "Buttondown, GoatCounter, Smithsonian, Harvard, NYPL, BHL accepted"
   },
   {
    "id": "tasks",
