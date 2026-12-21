@@ -252,7 +252,8 @@ def main():
             if img and w.get('rightsTier') == 'free':
                 # Google Images' licence details (image license metadata): the rights page says what anyone may do with it
                 ld['image'] = {'@type': 'ImageObject', 'contentUrl': img, 'license': f'{SITE}rights.html', 'acquireLicensePage': f'{SITE}rights.html',
-                               'creditText': w.get('photoCredit') or w.get('museum') or None,
+                               # the photo credit, else the holder, else the maker (Search Console flagged pages with none, 21 Dec 2026)
+                               'creditText': w.get('photoCredit') or w.get('museum') or (maker if named else None),
                                # Search Console asked for these (20 Dec 2026): the maker (or the holder when no maker is named)
                                # and the rights line the page itself shows
                                'creator': {'@type': 'Person', 'name': maker} if named else ({'@type': 'Organization', 'name': w['museum']} if w.get('museum') else None),
