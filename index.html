@@ -2493,7 +2493,10 @@
     .pv-like-row button { border: 0; padding: 0; background: none; cursor: pointer; height: 72px; opacity: .85; }
     .pv-like-row button:hover { opacity: 1; }
     .pv-like-row img { height: 72px; width: auto; max-width: 140px; object-fit: cover; display: block; }
-    .pv-like-word { height: 72px; max-width: 140px; padding: 8px !important; font-size: 0.72rem; line-height: 1.25; color: var(--text-muted); border: 1px solid var(--border) !important; text-align: left; font-style: italic; overflow: hidden; }
+    /* More like this is open on every work: a strip of six, one line, so it never pushes the panel around (Ricardo's review, 21 Dec 2026) */
+    .pv-like-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+    .pv-like-strip button { height: auto; aspect-ratio: 3 / 4; opacity: 1; overflow: hidden; }
+    .pv-like-strip img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
     .pv-like-lines { display: flex; flex-direction: column; gap: 10px; }
     .pv-like-lines button { background: none; border: 0; padding: 0; text-align: left; cursor: pointer; color: var(--text); font: inherit; font-size: 0.92rem; line-height: 1.4; }
     .pv-like-lines button em { display: block; font-style: normal; font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
@@ -9743,13 +9746,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const sim = await loadSim(); if (!sim || showLike.tok !== tok) return;
     const by = new Map(WORKS.map(x => [x.id, x]));
     const nb = (sim.get(w.id) || []).map(id => by.get(id)).filter(x => x && !x._broken);
-    if (!nb.length || state.currentList[state.activeWorkIndex] !== w) return;
-    const lit = isLit(w);
+    const lit = isLit(w), pics = nb.filter(x => !isLit(x)).slice(0, 6);
+    if (!(lit ? nb : pics).length || state.currentList[state.activeWorkIndex] !== w) return;
     more.innerHTML = `<div class="pv-fold" data-fold="like"><button type="button" class="pv-like-h pv-fold-h">More like this</button>` + (lit
-      ? `<div class="pv-like-lines">` + nb.slice(0, 4).map(x => `<button type="button" data-id="${x.id}"><span>“${esc((x.hook || '').slice(0, 90))}${(x.hook || '').length > 90 ? '…' : ''}”</span><em>${esc(x.artist || '')}</em></button>`).join('') + `</div>`
-      : `<div class="pv-like-row">` + nb.slice(0, 8).map(x => isLit(x)
-          ? `<button type="button" class="pv-like-word" data-id="${x.id}">“${esc((x.hook || '').slice(0, 40))}…”</button>`
-          : `<button type="button" data-id="${x.id}"><img loading="lazy" alt="${esc(x.title)}" src="${esc(thumbUrl(x))}"></button>`).join('') + `</div>`) + `</div>`;
+      ? `<div class="pv-like-lines">` + nb.slice(0, 3).map(x => `<button type="button" data-id="${x.id}"><span>“${esc((x.hook || '').slice(0, 90))}${(x.hook || '').length > 90 ? '…' : ''}”</span><em>${esc(x.artist || '')}</em></button>`).join('') + `</div>`
+      : `<div class="pv-like-row pv-like-strip">` + pics.map(x => `<button type="button" data-id="${x.id}" style="background:${esc((x.palette || [])[0] || 'var(--border)')}"><img alt="${esc(x.title)}" src="${esc(thumbUrl(x))}"></button>`).join('') + `</div>`) + `</div>`;
     pvFoldInit(more);
     more.querySelectorAll('img').forEach(im => im.addEventListener('error', () => { im.closest('button').remove(); }));
     // Pictures near these words / words near this picture: chosen by the meaning vectors, shown only when the match is strong
@@ -9765,8 +9766,9 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   }
   // Folds (Paul, 23 Nov 2026): the open work leads with the picture, the label and the note; credit, colours, more like
   // this and words near it sit closed under quiet headings and open on a tap. Since 9 Dec 2026 (Paul: every artwork
-  // opens with all the drop-downs closed) they no longer remember being opened: each work starts closed.
-  function pvFoldOpen(k) { return false; }
+  // opens with all the drop-downs closed) they no longer remember being opened: each work starts closed, except More like
+  // this, which is the way on to the next work and stays open (Paul, 21 Dec 2026).
+  function pvFoldOpen(k) { return k === 'like'; }
   function pvFoldInit(root) {
     root.querySelectorAll('.pv-fold').forEach(f => { if (!f.dataset.ready) { f.dataset.ready = '1'; f.classList.toggle('is-open', pvFoldOpen(f.dataset.fold)); } });
   }
@@ -11040,7 +11042,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (window.pvClosePop) window.pvClosePop();
       document.querySelectorAll('.pv-savecard, .pv-recent, .pv-keys').forEach(c => { c.hidden = true; });
       document.querySelectorAll('.pv-peekcard.show').forEach(c => c.classList.remove('show'));
-      document.querySelectorAll('#lightbox .pv-fold.is-open, .pv-fold.is-open').forEach(f => f.classList.remove('is-open'));
+      document.querySelectorAll('.pv-fold.is-open:not([data-fold="like"])').forEach(f => f.classList.remove('is-open'));
       const dr = document.getElementById('specsDrawer'), ic = document.getElementById('specsToggleIcon');
       if (dr && dr.classList.contains('open')) { dr.classList.remove('open'); if (ic) { ic.textContent = '+'; ic.style.transform = 'rotate(0deg)'; } }
     } catch (e) {}
