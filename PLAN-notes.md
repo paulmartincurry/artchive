@@ -105,3 +105,5 @@ Kit in `tools/notes/voice/`: `flag.py` queues notes with the tells (passive with
 
 Log:
 - 21 Dec 2026: 2,822 candidates (2,227 art, 595 writing). Most famous works read fine already; about one in three flagged notes is rewritten.
+- 21 Dec 2026: queue finished. 875 notes rewritten, 771 art and 104 writing (PRs 126 to 129, then part 5). Art notes changed about one in three; writing notes mostly read well already and changed about one in six, almost all "was published by X" turned round. Notes shared by many cards (the Qur'an, Aesop, Teasdale, Grant) were turned once and the same wording applied to each.
+- apply.py's length limits are relative: a rewrite may be as long as the old note where the old one was already past 70 words, 5 sentences or 32 words a sentence. Run guard/check.py before committing; it caught one British spelling ("mould") that apply.py doesn't.
