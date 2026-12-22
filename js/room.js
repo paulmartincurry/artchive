@@ -252,7 +252,7 @@
     countEls.forEach(b => { b.textContent = String(savedWorks().length); });
   }
   function piece(w, wall) {   // wall: at its own shape, for the mini wall (Paul, 21 Dec 2026)
-    const tag = w.made ? esc(w.made) : w.isDetail ? 'Detail' : '';
+    const tag = w.made === 'Original' ? '' : w.made ? esc(w.made) : w.isDetail ? 'Detail' : '';
     const lab = [w.title, w.isDetail ? '' : w.artist].filter(Boolean).join(', ');
     return `<div class="pv-rm-pw" role="listitem"${wall ? ` style="--a:${Math.max(.55, Math.min(2.4, +w.ar || .8)).toFixed(3)}"` : ''}><button type="button" class="pv-rm-p${R.w && R.w.id === w.id ? ' on' : ''}" data-id="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async">${tag ? `<em>${tag}</em>` : ''}</button></div>`;
   }
@@ -303,6 +303,10 @@
     let r = null;
     try { r = R.tool === 'looks' ? (window.pvStudio.result && window.pvStudio.result()) : (window.pvVector.result && await window.pvVector.result()); } catch (e) { r = null; }
     if (!r || !r.cv) { flash(R.tool === 'looks' ? 'This picture’s host won’t let the browser redraw it, so it can’t be saved.' : 'Still tracing. Try again in a moment.'); return; }
+    if (r.same) {   // nothing was changed: keep the work itself, not a copy of it called Original (21 Dec 2026)
+      state.savedIds.add(w.id); try { updateSavedCounter(); } catch (e) {}
+      drawTray(); drawTop(); flash('“' + w.title + '” is in Saved.'); return;
+    }
     let c = r.cv; const k = Math.min(1, 1400 / Math.max(c.width, c.height));
     if (k < 1) { const s = document.createElement('canvas'); s.width = Math.round(c.width * k); s.height = Math.round(c.height * k); const x = s.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(c, 0, 0, s.width, s.height); c = s; }
     let d = ''; try { d = c.toDataURL('image/jpeg', 0.88); } catch (e) { flash('This picture’s host won’t let the browser keep a copy.'); return; }

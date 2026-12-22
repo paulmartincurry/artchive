@@ -807,7 +807,7 @@
 
   if (typeof closeLightbox === 'function') { const c = closeLightbox; closeLightbox = function () { if (!el.hidden) close(); return c.apply(this, arguments); }; }
   // the Studio room's "Save this": the look as it stands, about 1,400 px on its long side (20 Dec 2026)
-  function result() { if (M !== 'studio' || !W || !pic || picErr) return null; try { const o = render(1400); return o && o.cv ? { cv: o.cv, tag: o.fx.n } : null; } catch (e) { return null; } }
+  function result() { if (M !== 'studio' || !W || !pic || picErr) return null; try { const o = render(1400); const same = o && o.fx.id === 'orig' && !Object.keys(A0).some(k => A[k] !== A0[k]) && !Object.keys(FR0).some(k => FR[k] !== FR0[k]); return o && o.cv ? { cv: o.cv, tag: o.fx.id === 'orig' ? 'Adjusted' : o.fx.n, same } : null; } catch (e) { return null; } }
   // the open work's Colors fold (21 Dec 2026): its files, with no panel to open
   async function colorFile(w, k) {
     const p = await getPalette(w); if (!p.length) return false;

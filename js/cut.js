@@ -22,7 +22,7 @@
 
   const FMT = { '45': ['4:5', 2400, 3000], 'sq': ['Square', 3000, 3000], '916': ['9:16', 1688, 3000], 'wide': ['16:10', 3000, 1875] };
   const GROUNDS = { paper: ['Paper', '#f1ece3'], white: ['White', '#ffffff'], dark: ['Dark', '#0b0b0c'], hero: ['From the work', null] };
-  const LAYOUTS = { hero: ['Hero', 'one big, the rest around'], specimen: ['Specimen', 'a labelled grid'], strip: ['Strip', 'in a line'], scatter: ['Scatter', 'loose and tilted'] };
+  const LAYOUTS = { hero: ['Hero', 'one big, the rest around'], specimen: ['Specimen', 'a plain grid'], strip: ['Strip', 'in a line'], scatter: ['Scatter', 'loose and tilted'] };
   let K = { fmt: '45', ground: 'paper', layout: 'hero', shadow: true, pieces: [] };
   try { Object.assign(K, JSON.parse(localStorage.getItem('pvCut') || '{}')); } catch (e) {}
   if (!FMT[K.fmt]) K.fmt = '45'; if (!GROUNDS[K.ground]) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero';
@@ -127,10 +127,6 @@
       x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); if (p.f) x.scale(-1, 1);
       if (K.shadow) { x.shadowColor = dark ? 'rgba(0,0,0,.55)' : 'rgba(0,0,0,.26)'; x.shadowBlur = short * .012; x.shadowOffsetY = short * .006; }
       x.drawImage(sp.c, -dw / 2, -dh / 2, dw, dh); x.restore();
-      if (K.layout === 'specimen') {
-        x.save(); x.fillStyle = fg; x.globalAlpha = .7; x.font = '400 ' + Math.round(short * .016) + 'px Inter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'top';
-        const t = (i + 1) + '. ' + (sp.w.title || ''); x.fillText(ellipsize(x, t, short * .3), p.x * W, p.y * H + Math.max(dh, dw * .2) / 2 + short * .018); x.restore();
-      }
       if (opt && opt.sel === i) {
         x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); x.setLineDash([6 * (opt.dpr || 1), 5 * (opt.dpr || 1)]); x.lineWidth = 1.2 * (opt.dpr || 1); x.strokeStyle = dark ? 'rgba(236,234,228,.8)' : 'rgba(22,21,20,.7)';
         x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8);
@@ -195,11 +191,12 @@
     root.querySelector('.pv-cut-board').textContent = boardName();
     const g = (key, map) => Object.entries(map).map(([k, v]) => `<button type="button" class="${String(K[key]) === String(k) ? 'on' : ''}" data-o="${key}" data-v="${k}">${esc(Array.isArray(v) ? v[0] : v)}${Array.isArray(v) && typeof v[1] === 'string' && key === 'layout' ? `<span>${esc(v[1])}</span>` : ''}</button>`).join('');
     cbody.querySelector('.pv-cut-opts').innerHTML =
-      (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1">Rearrange</button><div class="pv-dx-note">Lays the pieces out for you. Tap again for another way.</div><button type="button" class="pv-dx-quiet" data-clear="1">Clear the sheet</button>` : '') +
+      (K.pieces.length > 1 ? `<button type="button" class="pv-cut-spin" data-re="1" data-tip="Lays the pieces out for you. Again for another way.">Rearrange</button><button type="button" class="pv-dx-quiet" data-clear="1">Clear the sheet</button>` : '') +
       `<details class="pv-st-fold" data-cfold${optOpen ? ' open' : ''}><summary>More settings</summary><div class="pv-dx-h">Format</div><div class="pv-dx-g" style="grid-template-columns:repeat(4,1fr)">${g('fmt', FMT)}</div>` +
       `<div class="pv-dx-h">Ground</div><div class="pv-dx-g">${g('ground', GROUNDS)}</div>` +
       `<div class="pv-cut-tg"><label><input type="checkbox" data-c="shadow"${K.shadow ? ' checked' : ''}> Shadow</label></div>${window.pvMarkHtml ? window.pvMarkHtml() : ''}</details>`;
-    const any = K.pieces.length > 0; cbody.querySelector('.pv-cut-tip').hidden = !any; cbody.classList.toggle('pv-cut-none', !any);   // an empty sheet has nothing to drag or save
+    const any = K.pieces.length > 0; cbody.querySelector('.pv-cut-tip').hidden = K.pieces.length !== 1;   // how to handle a piece: said once, with the first one
+     cbody.classList.toggle('pv-cut-none', !any);   // an empty sheet has nothing to drag or save
     const pc = cbody.querySelector('.pv-cut-piece'); const p = K.pieces[sel];
     if (p) {
       const w = byId().get(p.id) || {};
@@ -396,9 +393,9 @@
     if (!QL) { QL = find(Q);
       // the meaning order, as on the wall: words first, then the same search again once the model has read the query
       const q = Q; try { const S = window.pvSem; if (S && S.embedQuery && Q.length >= 3) Promise.resolve(S.embedQuery(q, true)).then(() => { if (Q === q && !root.hidden) { const L = find(q); if (L.length) { QL = L; results(); } } }).catch(() => {}); } catch (e) {} }
-    el.innerHTML = BH.map(boxTile).join('') + QL.slice(0, QN).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
+    el.innerHTML = BH.map(boxTile).join('') + QL.slice(0, Math.max(4, QN - BH.length)).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
     nt.hidden = QL.length + BH.length > 0; nt.textContent = QL.length + BH.length ? '' : 'Nothing found for that. Try one plain word.';
-    mb.hidden = QL.length <= QN;
+    mb.hidden = QL.length <= Math.max(4, QN - BH.length);
   }
 
   /* Cut a detail (20 Dec 2026, Paul): the piece's picture opens in Details; what is cut there takes the piece's place */
