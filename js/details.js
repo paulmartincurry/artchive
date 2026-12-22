@@ -45,26 +45,28 @@
   }
 
   // ================= Details =================
-  // Select modes: Box, Draw and Wand (pick by colour). Draw (20 Dec 2026, Paul's pick) is the old Lasso and Points in one: drag for a freehand line, or click to drop corners. A free shape saves as a true cutout.
+  // Select modes: Box, Draw and Cut out (22 Dec 2026; it took the place of the colour-picking Wand). Draw (20 Dec 2026, Paul's pick) is the old Lasso and Points in one: drag for a freehand line, or click to drop corners. A free shape saves as a true cutout.
   const SHAPES = [['free', 'Free', 0], ['1', '1:1', 1], ['45', '4:5', 4 / 5], ['32', '3:2', 3 / 2], ['916', '9:16', 9 / 16]];
-  const MODES = [['box', 'Box'], ['draw', 'Draw'], ['wand', 'Wand']];
+  const MODES = [['box', 'Box'], ['draw', 'Draw'], ['cut', 'Cut out']];
   const MAXB = 12;
   const el = document.createElement('div'); el.className = 'pv-dip pv-studio pv-details'; el.hidden = true;
   el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Details');
-  el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><div class="pv-de-wrap"><img alt=""><svg class="pv-de-svg" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"></svg><div class="pv-de-ov"></div><div class="pv-de-dots"></div></div><div class="pv-dx-msg"></div></div>
+  el.innerHTML = `<div class="pv-dx"><div class="pv-dx-in"><div class="pv-dx-pv"><div class="pv-de-wrap"><img alt=""><svg class="pv-de-svg" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"></svg><div class="pv-de-ov"></div><div class="pv-de-dots"></div><div class="pv-de-tip" hidden></div></div><div class="pv-dx-msg"></div></div>
     <div class="pv-dx-side"><div class="pv-st-title"></div><div class="pv-st-tabs"><span class="pv-st-mode">Details</span></div><div class="pv-st-body"></div></div></div></div>
     <button type="button" class="pv-dip-x" aria-label="Close">×</button>`;
   document.body.appendChild(el);
-  const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), svg = wrap.querySelector('.pv-de-svg'), dotsEl = wrap.querySelector('.pv-de-dots'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
-  const D = { shape: 'free', board: '', mode: 'box', tol: 32, smooth: false };
+  const wrap = el.querySelector('.pv-de-wrap'), img = wrap.querySelector('img'), ov = wrap.querySelector('.pv-de-ov'), svg = wrap.querySelector('.pv-de-svg'), dotsEl = wrap.querySelector('.pv-de-dots'), tip = wrap.querySelector('.pv-de-tip'), body = el.querySelector('.pv-st-body'), msg = el.querySelector('.pv-dx-msg');
+  const D = { shape: 'free', board: '', mode: 'box', smooth: false };
   try { const o = JSON.parse(localStorage.getItem('pvDetails') || '{}'); if (o.shape) D.shape = o.shape; if (typeof o.board === 'string') D.board = o.board;
-    if (o.mode === 'lasso' || o.mode === 'points') o.mode = 'draw'; if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; if (o.tol >= 4 && o.tol <= 96) D.tol = +o.tol; D.smooth = !!o.smooth; } catch (e) {}
-  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, tol: D.tol, smooth: D.smooth })); } catch (e) {} };
-  // boxes[i] is the bounding box; polys[i] is null for a plain box, else the outline as picture fractions; seeds[i] is the wand's click
-  let W = null, boxes = [], polys = [], seeds = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false, pend = [], hover = null, wandC = null;
+    if (o.mode === 'lasso' || o.mode === 'points') o.mode = 'draw'; if (o.mode === 'wand') o.mode = 'cut'; if (MODES.some(m => m[0] === o.mode)) D.mode = o.mode; D.smooth = !!o.smooth; } catch (e) {}
+  const keepD = () => { try { localStorage.setItem('pvDetails', JSON.stringify({ shape: D.shape, board: D.board, mode: D.mode, smooth: D.smooth })); } catch (e) {} };
+  // boxes[i] is the bounding box; polys[i] is null for a plain box, else the outline as picture fractions
+  let W = null, boxes = [], polys = [], sel = -1, ar = 1, drag = null, note = '', lastBoard = null, busy = false, pend = [], hover = null;
+  // things: what is known to be in this picture, smallest first; over: the one under the mouse; tell: a line under the picture while the cutter works
+  let things = [], over = null, tell = '', cutting = 0;
   const ratio = () => (SHAPES.find(s => s[0] === D.shape) || SHAPES[0])[2];
-  const reset = () => { boxes = []; polys = []; seeds = []; sel = -1; pend = []; hover = null; };
-  const drop = (i) => { boxes.splice(i, 1); polys.splice(i, 1); seeds.splice(i, 1); sel = Math.min(sel, boxes.length - 1); };
+  const reset = () => { boxes = []; polys = []; sel = -1; pend = []; hover = null; over = null; };
+  const drop = (i) => { boxes.splice(i, 1); polys.splice(i, 1); sel = Math.min(sel, boxes.length - 1); };
   const bboxOf = (p) => { let x0 = 1, y0 = 1, x1 = 0, y1 = 0; for (const q of p) { if (q[0] < x0) x0 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[0] > x1) x1 = q[0]; if (q[1] > y1) y1 = q[1]; } return [x0, y0, x1, y1]; };
   function inPoly(p, poly) { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const a = poly[i], b = poly[j];
     if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
@@ -87,12 +89,11 @@
     return s.length >= 3 ? s : p;
   }
   const shaped = (raw) => { const p = D.smooth ? smoothPoly(raw) : raw.map(v => v.slice()); p.raw = raw; return p; };
-  function addShape(raw, seed, at) {
+  function addShape(raw) {
     const poly = shaped(raw), bb = bboxOf(poly);
     if (bb[2] - bb[0] < 0.015 || bb[3] - bb[1] < 0.015) { note = 'Too small to keep. Draw a little larger.'; return false; }
-    if (at >= 0 && boxes[at]) { boxes[at] = bb; polys[at] = poly; seeds[at] = seed || null; sel = at; return true; }
     if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; return false; }
-    boxes.push(bb); polys.push(poly); seeds.push(seed || null); sel = boxes.length - 1; note = ''; return true;
+    boxes.push(bb); polys.push(poly); sel = boxes.length - 1; note = ''; return true;
   }
   // the outline relative to its own box, which is what a saved detail keeps
   function rel(i) { const p = polys[i]; if (!p) return null; const c = boxes[i], wf = c[2] - c[0], hf = c[3] - c[1];
@@ -112,9 +113,9 @@
   let PICK = null;
   function open(w, crops, pick) {
     PICK = pick && typeof pick.use === 'function' ? pick : null;
-    W = w; reset(); (crops || []).filter(Boolean).forEach(c => { boxes.push(c.slice()); polys.push(null); seeds.push(null); }); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
+    W = w; reset(); (crops || []).filter(Boolean).forEach(c => { boxes.push(c.slice()); polys.push(null); }); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
     if (crops && crops.length && D.mode !== 'box') { D.mode = 'box'; keepD(); }
-    if (!wandC || wandC.id !== w.id) wandC = null;
+    things = []; tell = ''; cutting = 0; tok++; findThings(w);
     ar = Number(w.ar) > 0 ? Number(w.ar) : 1; wrap.style.setProperty('--ar', ar);
     img.onload = () => { if (img.naturalWidth && img.naturalHeight) { ar = img.naturalWidth / img.naturalHeight; wrap.style.setProperty('--ar', ar); } };
     if (img.getAttribute('src') !== w.imageUrl) img.removeAttribute('src');   // the last work's picture goes before this one arrives
@@ -124,7 +125,7 @@
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     draw(); side();
   }
-  function close() { if (PICK) { const p = PICK; PICK = null; try { p.cancel && p.cancel(); } catch (e) {} } el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; }
+  function close() { if (PICK) { const p = PICK; PICK = null; try { p.cancel && p.cancel(); } catch (e) {} } el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; things = []; over = null; tok++; }
   el.querySelector('.pv-dip-x').addEventListener('click', close);
 
   // a box is [x0, y0, x1, y1] as fractions of the picture; a shape is width over height in the picture's own pixels
@@ -146,7 +147,7 @@
   const scr = () => { const r = wrap.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
   const near = (a, b, px) => { const [sw, sh] = scr(); return Math.hypot((a[0] - b[0]) * sw, (a[1] - b[1]) * sh) <= px; };
   function closePend() {
-    if (pend.length >= 3) { addShape(pend.slice(), null, -1); }
+    if (pend.length >= 3) { addShape(pend.slice()); }
     else if (pend.length) note = 'Three points at least to make a shape.';
     pend = []; hover = null; draw(); side();
   }
@@ -154,7 +155,7 @@
     if (e.button > 0 || !W) return;
     const t = e.target, bx = t.closest('.pv-de-box'), p = pt(e);
     if (t.closest('.pv-de-x')) { drop(+bx.dataset.i); note = ''; draw(); side(); e.preventDefault(); return; }
-    e.preventDefault();
+    e.preventDefault(); setOver(null); if (!cutting) tell = '';
     // a shape being dotted: keep dotting, close on the first dot
     if (D.mode === 'draw' && pend.length) {
       if (pend.length >= 3 && near(p, pend[0], touch ? 20 : 12)) { closePend(); return; }
@@ -170,58 +171,107 @@
     if (bx && !polys[i]) { sel = i; drag = { k: 'move', i, p, c: boxes[i].slice() }; draw(); return; }
     if (boxes.length >= MAXB) { note = 'Twelve at a time. Save these, then select more.'; side(); return; }
     if (D.mode === 'draw') { drag = { k: 'lasso', pts: [p] }; drawLive(); }
-    else if (D.mode === 'wand') { runWand(p, -1); }
     else { drag = { k: 'new', p, i: -1 }; draw(); }
   });
   wrap.addEventListener('pointermove', (e) => {
-    if (!drag) { if (D.mode === 'draw' && pend.length) { hover = pt(e); drawLive(); } return; }
+    if (!drag) { if (D.mode === 'draw') { if (pend.length) { hover = pt(e); drawLive(); } } else if (e.pointerType === 'mouse') setOver(e.target.closest('.pv-de-x, .pv-de-h') ? null : thingAt(pt(e))); return; }
     const p = pt(e);
+    if (!drag.moved && drag.p) { if (near(p, drag.p, touch ? 8 : 4)) return; drag.moved = true; }   // a press that stays put is a click, not a drag
     if (drag.k === 'lasso') { const L = drag.pts[drag.pts.length - 1]; if (!near(p, L, 3)) { drag.pts.push(p); drawLive(); } return; }
     if (drag.k === 'pmove') { const b = drag.bb, dx = clamp(p[0] - drag.p[0], -b[0], 1 - b[2]), dy = clamp(p[1] - drag.p[1], -b[1], 1 - b[3]);
-      polys[drag.i] = drag.poly.map(q => [q[0] + dx, q[1] + dy]); polys[drag.i].raw = drag.raw.map(q => [q[0] + dx, q[1] + dy]); boxes[drag.i] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]; seeds[drag.i] = null; drag.moved = true; draw(); return; }
+      polys[drag.i] = drag.poly.map(q => [q[0] + dx, q[1] + dy]); polys[drag.i].raw = drag.raw.map(q => [q[0] + dx, q[1] + dy]); boxes[drag.i] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]; draw(); return; }
     if (drag.k === 'move') { const c = drag.c, wf = c[2] - c[0], hf = c[3] - c[1], x0 = clamp(c[0] + p[0] - drag.p[0], 0, 1 - wf), y0 = clamp(c[1] + p[1] - drag.p[1], 0, 1 - hf); boxes[drag.i] = [x0, y0, x0 + wf, y0 + hf]; }
     else if (drag.k === 'size') { const c = boxes[drag.i]; boxes[drag.i] = fit(c[0], c[1], Math.max(p[0], c[0] + 0.01), Math.max(p[1], c[1] + 0.01)); }
-    else { const c = fit(drag.p[0], drag.p[1], p[0], p[1]); if (drag.i < 0) { if (c[2] - c[0] < 0.012 && c[3] - c[1] < 0.012) return; boxes.push(c); polys.push(null); seeds.push(null); drag.i = sel = boxes.length - 1; } else boxes[drag.i] = c; }
+    else if (D.mode === 'cut') { drag.c = [Math.min(drag.p[0], p[0]), Math.min(drag.p[1], p[1]), Math.max(drag.p[0], p[0]), Math.max(drag.p[1], p[1])]; drawLive(); return; }
+    else { const c = fit(drag.p[0], drag.p[1], p[0], p[1]); if (drag.i < 0) { if (c[2] - c[0] < 0.012 && c[3] - c[1] < 0.012) return; boxes.push(c); polys.push(null); drag.i = sel = boxes.length - 1; } else boxes[drag.i] = c; }
     draw();
   });
-  const end = () => {
+  const end = (e) => {
     if (!drag) return; const d = drag; drag = null;
-    if (d.k === 'lasso') { if (d.pts.every(q => near(q, d.pts[0], touch ? 12 : 8))) { pend = [d.pts[0]]; hover = null; note = ''; drawLive(); return; } const [sw, sh] = scr(); const s = simplify(d.pts, 1.5, sw, sh); if (s.length >= 3) addShape(s, null, -1); else note = d.pts.length > 2 ? 'Too small to keep. Draw a little larger.' : ''; draw(); side(); return; }
+    if (d.p && !d.moved && d.k !== 'size') { if (e.type === 'pointerup') clickAt(d); else { draw(); side(); } return; }
+    if (d.k === 'new' && d.c) { if (e.type === 'pointerup' && d.c[2] - d.c[0] > .015 && d.c[3] - d.c[1] > .015) cutAt({ box: d.c }); else draw(); return; }
+    if (d.k === 'lasso') { if (d.pts.every(q => near(q, d.pts[0], touch ? 12 : 8))) { pend = [d.pts[0]]; hover = null; note = ''; drawLive(); return; } const [sw, sh] = scr(); const s = simplify(d.pts, 1.5, sw, sh); if (s.length >= 3) addShape(s); else note = d.pts.length > 2 ? 'Too small to keep. Draw a little larger.' : ''; draw(); side(); return; }
     if (d.k === 'pmove') { draw(); side(); return; }
     const i = d.i; if (i >= 0 && boxes[i] && !polys[i] && (boxes[i][2] - boxes[i][0] < 0.015 || boxes[i][3] - boxes[i][1] < 0.015)) { drop(i); sel = boxes.length - 1; }
     note = ''; draw(); side();
   };
   wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', end);
+  wrap.addEventListener('pointerleave', () => setOver(null));
   wrap.addEventListener('dblclick', (e) => { if (D.mode === 'draw' && pend.length) { e.preventDefault(); closePend(); } });
 
-  // ---- the wand: pick everything near the clicked colour, keep the part touching the click, trace its outline ----
-  async function wandCanvas(w) {
-    if (wandC && wandC.id === w.id) return wandC;
-    let im = null; try { im = await loadImg(w.imageUrl, 15000); if (!readable(im)) im = null; } catch (e) { im = null; }
-    if (!im) im = await source(w);
-    if (!im) { wandC = { id: w.id, bad: true }; return wandC; }
-    const s = Math.min(1, 360 / Math.max(im.naturalWidth, im.naturalHeight)), cw = Math.max(8, Math.round(im.naturalWidth * s)), ch = Math.max(8, Math.round(im.naturalHeight * s));
-    const c = document.createElement('canvas'); c.width = cw; c.height = ch; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, cw, ch);
-    let data; try { data = x.getImageData(0, 0, cw, ch).data; } catch (e) { wandC = { id: w.id, bad: true }; return wandC; }
-    wandC = { id: w.id, w: cw, h: ch, data }; return wandC;
+  // ---- things in the picture (22 Dec 2026, Paul: click a thing and it's selected). Their outlines were worked out ahead of time
+  // (window.pvCutout, tools/cutouts/masks.py); what isn't known is found by the model in this browser, in Cut out only ----
+  // the outline of a score map's biggest part, or of the part at `on`, as picture fractions. c: the region the map covers
+  function outline(o, c, on) {
+    const C = window.pvCutout, G = 384, m = new Uint8Array(G * G), lab = new Int32Array(G * G), st = new Int32Array(G * G); let best = 0, size = 0;
+    for (let j = 0, k = 0; j < G; j++) for (let i = 0; i < G; i++, k++) m[k] = C.at(o, (i + .5) / G, (j + .5) / G) > 0 ? 1 : 0;
+    const want = on ? clamp(Math.floor((on[1] - c[1]) / (c[3] - c[1]) * G), 0, G - 1) * G + clamp(Math.floor((on[0] - c[0]) / (c[2] - c[0]) * G), 0, G - 1) : -1;
+    for (let s = 0, n = 0; s < m.length; s++) { if (!m[s] || lab[s]) continue; n++; let h = 0, t = 0, hit = false; st[h++] = s; lab[s] = n;
+      while (h) { const q = st[--h], x = q % G; t++; if (q === want) hit = true;
+        for (const r of [x ? q - 1 : -1, x < G - 1 ? q + 1 : -1, q - G, q + G]) if (r >= 0 && r < m.length && m[r] && !lab[r]) { lab[r] = n; st[h++] = r; } }
+      if (hit) t = G * G + 1; if (t > size) { size = t; best = n; } }
+    if (!best) return null;
+    for (let k = 0; k < m.length; k++) m[k] = lab[k] === best ? 1 : 0;
+    const pts = trace(m, G, G); let eps = .6, s = simplify(pts, eps, G, G);
+    while (s.length > 260 && eps < 40) { eps *= 1.4; s = simplify(pts, eps, G, G); }
+    return s.length < 3 ? null : s.map(q => [clamp(c[0] + q[0] * (c[2] - c[0]), 0, 1), clamp(c[1] + q[1] * (c[3] - c[1]), 0, 1)]);
   }
-  function flood(m, w, h, sx, sy) {
-    const out = new Uint8Array(w * h); if (!m[sy * w + sx]) return { out, n: 0 };
-    const st = [sy * w + sx]; out[st[0]] = 1; let n = 0;
-    while (st.length) { const k = st.pop(); n++; const x = k % w, y = (k - x) / w;
-      if (x > 0 && m[k - 1] && !out[k - 1]) { out[k - 1] = 1; st.push(k - 1); }
-      if (x < w - 1 && m[k + 1] && !out[k + 1]) { out[k + 1] = 1; st.push(k + 1); }
-      if (y > 0 && m[k - w] && !out[k - w]) { out[k - w] = 1; st.push(k - w); }
-      if (y < h - 1 && m[k + w] && !out[k + w]) { out[k + w] = 1; st.push(k + w); } }
-    return { out, n };
+  const areaOf = (b) => (b[2] - b[0]) * (b[3] - b[1]);
+  const iou = (a, b) => { const w = Math.min(a[2], b[2]) - Math.max(a[0], b[0]), h = Math.min(a[3], b[3]) - Math.max(a[1], b[1]); return w > 0 && h > 0 ? w * h / (areaOf(a) + areaOf(b) - w * h) : 0; };
+  let tok = 0;
+  async function findThings(w) {
+    const t = tok, out = [];
+    try {
+      await window.pvLoad('cutout'); const C = window.pvCutout, j = await C.ready(w.id); if (!j || t !== tok) return;
+      for (const n of Object.keys(j).sort((a, b) => (a === '*') - (b === '*'))) {   // the main subject last: it often is one of the named things
+        if (!(j[n].q >= .6)) continue;
+        const poly = outline(await C.open('data:image/webp;base64,' + j[n].m), j[n].c); if (t !== tok) return; if (!poly) continue;
+        const bb = bboxOf(poly); if (bb[2] - bb[0] < .015 || bb[3] - bb[1] < .015 || out.some(x => iou(x.bb, bb) > .85)) continue;
+        out.push({ n: n === '*' ? '' : n, poly, bb });
+      }
+    } catch (e) { return; }
+    if (t !== tok || !W) return;
+    things = out.sort((a, b) => areaOf(a.bb) - areaOf(b.bb)); draw();
   }
-  function morph(m, w, h, grow) {
-    const o = new Uint8Array(w * h);
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = grow ? 0 : 1;
-      for (let dy = -1; dy <= 1 && (grow ? !v : v); dy++) for (let dx = -1; dx <= 1; dx++) { const X = x + dx, Y = y + dy;
-        const s = X < 0 || Y < 0 || X >= w || Y >= h ? 0 : m[Y * w + X]; if (grow && s) { v = 1; break; } if (!grow && !s) { v = 0; break; } }
-      o[y * w + x] = v; }
-    return o;
+  const taken = (x) => boxes.some(b => iou(b, x.bb) > .75);
+  // the smallest known thing at a point, with a little give for small ones and for fingers
+  function thingAt(p, under) {
+    const [sw, sh] = scr(), g = touch ? 14 : 5, ring = [[0, 0], [g, 0], [-g, 0], [0, g], [0, -g]].map(d => [p[0] + d[0] / sw, p[1] + d[1] / sh]);
+    const ok = things.filter(x => !taken(x) && (under == null || areaOf(x.bb) < under));
+    return ok.find(x => inPoly(p, x.poly)) || ok.find(x => ring.some(q => inPoly(q, x.poly))) || null;
+  }
+  function setOver(x) {
+    if (x && boxes.length >= MAXB) x = null;
+    if (x === over) return; over = x; wrap.classList.toggle('pv-de-hit', !!x); drawLive();
+  }
+  function take(x) {
+    if (D.mode === 'cut') { addShape(x.poly); return; }
+    const px = (x.bb[2] - x.bb[0]) * .03, py = (x.bb[3] - x.bb[1]) * .03;   // a little air round it
+    boxes.push(reshape([clamp(x.bb[0] - px, 0, 1), clamp(x.bb[1] - py, 0, 1), clamp(x.bb[2] + px, 0, 1), clamp(x.bb[3] + py, 0, 1)])); polys.push(null); sel = boxes.length - 1; note = '';
+  }
+  function clickAt(d) {
+    const own = d.i >= 0 && d.k !== 'new', x = D.mode === 'draw' || boxes.length >= MAXB ? null : thingAt(d.p, own ? areaOf(boxes[d.i]) : null);
+    if (x) take(x); else if (!own && D.mode === 'cut') { cutAt({ pt: d.p }); return; }
+    draw(); side();
+  }
+  async function cutAt(ask) {
+    if (cutting) return;
+    if (ask.box) { const x = things.find(v => iou(v.bb, ask.box) > .7 && !taken(v)); if (x) { take(x); draw(); side(); return; } }
+    const w = W, t = tok; cutting = 1; tell = 'Looking for its outline…'; draw();
+    const fail = (m) => { tell = m; };
+    try {
+      await window.pvLoad('cutout'); const C = window.pvCutout, im = await source(w); if (t !== tok) return;
+      if (!im) fail('This holder doesn’t let the browser read its picture. Box and Draw still work.');
+      else {
+        const k = Math.min(1, 1600 / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement('canvas'); c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+        const all = [0, 0, 1, 1], r = await C.live(c, 'details-' + w.id, all, ask, (s, n) => { if (t !== tok) return; tell = s === 'load' ? 'Loading the cutter, ' + Math.min(51, Math.round(n / 1e6)) + ' of 51 MB. First time only.' : 'Looking for its outline…'; msg.textContent = tell; });
+        if (t !== tok) return;
+        const poly = outline(C.tidy(r.m), all, ask.pt), bb = poly && bboxOf(poly);
+        if (!poly || areaOf(bb) > .97 || !addShape(poly)) fail('No clean outline there. Draw lets you go round it by hand.'); else tell = '';
+        note = '';
+      }
+    } catch (e) { console.warn(e); if (t === tok) fail('The cutter didn’t load. Box and Draw still work.'); }
+    if (t !== tok) return; cutting = 0; draw(); side();
   }
   // Moore-neighbour tracing of the outer edge of a single component
   function trace(m, w, h) {
@@ -239,54 +289,39 @@
     }
     return pts.map(p => [(p[0] + 0.5) / w, (p[1] + 0.5) / h]);
   }
-  async function runWand(p, at, quiet) {
-    const w = W; if (!w) return;
-    if (!quiet) { note = 'Picking…'; side(); }
-    const C = await wandCanvas(w); if (W !== w) return;
-    if (C.bad) { note = 'This holder doesn’t let the browser read its pixels, so the wand can’t work here. Box and Draw still do.'; draw(); side(); return; }
-    const { w: cw, h: ch, data } = C, sx = clamp(Math.floor(p[0] * cw), 0, cw - 1), sy = clamp(Math.floor(p[1] * ch), 0, ch - 1);
-    let r = 0, g = 0, b = 0, n = 0; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const X = clamp(sx + dx, 0, cw - 1), Y = clamp(sy + dy, 0, ch - 1), k = (Y * cw + X) * 4; r += data[k]; g += data[k + 1]; b += data[k + 2]; n++; }
-    r /= n; g /= n; b /= n; const th = (D.tol * 2) * (D.tol * 2), m = new Uint8Array(cw * ch);
-    for (let k = 0, j = 0; k < m.length; k++, j += 4) { const dr = data[j] - r, dg = data[j + 1] - g, db = data[j + 2] - b; m[k] = dr * dr + dg * dg + db * db <= th ? 1 : 0; }
-    let reg = flood(m, cw, ch, sx, sy).out; reg = morph(morph(reg, cw, ch, true), cw, ch, false);
-    const f = flood(reg, cw, ch, sx, sy);
-    const msgOut = (t) => { note = t; if (quiet) { const nb = body.querySelector('.pv-dx-note'); if (nb) nb.innerHTML = t; } };
-    if (f.n < 30) { msgOut('Nothing to pick there. Try a higher tolerance.'); if (!quiet) { draw(); side(); } return; }
-    let pts = trace(f.out, cw, ch), eps = 0.7; let s = simplify(pts, eps, cw, ch);
-    while (s.length > 220 && eps < 40) { eps *= 1.5; s = simplify(pts, eps, cw, ch); }
-    if (s.length < 3) { msgOut('Nothing to pick there. Try a higher tolerance.'); if (!quiet) { draw(); side(); } return; }
-    const ok = addShape(s, p, at);
-    if (quiet) { msgOut(ok ? '' : note); draw(); } else { if (ok) note = ''; draw(); side(); }
-  }
-
   const ptsAttr = (p) => p.map(q => q[0].toFixed(4) + ',' + q[1].toFixed(4)).join(' ');
   function liveSvg() {
     let s = '';
     if (drag && drag.k === 'lasso' && drag.pts.length > 1) s += `<polyline points="${ptsAttr(drag.pts)}" class="u"/><polyline points="${ptsAttr(drag.pts)}" class="t"/>`;
+    if (drag && drag.k === 'new' && drag.c) { const c = drag.c, q = ptsAttr([[c[0], c[1]], [c[2], c[1]], [c[2], c[3]], [c[0], c[3]]]); s += `<polygon points="${q}" class="u"/><polygon points="${q}" class="t"/>`; }
+    if (over && !drag) { const c = over.bb, q = ptsAttr(D.mode === 'cut' ? over.poly : [[c[0], c[1]], [c[2], c[1]], [c[2], c[3]], [c[0], c[3]]]); s += `<polygon points="${q}" class="u"/><polygon points="${q}" class="t h"/>`; }
     if (pend.length) { const pp = hover ? pend.concat([hover]) : pend; if (pp.length > 1) s += `<polyline points="${ptsAttr(pp)}" class="u"/><polyline points="${ptsAttr(pp)}" class="t"/>`; }
     return s;
   }
   function drawLive() {
     const g = svg.querySelector('.pv-de-live'); if (g) g.innerHTML = liveSvg();
+    const nm = over && !drag && over.n; tip.hidden = !nm; if (nm) { tip.textContent = over.n; tip.style.left = over.bb[0] * 100 + '%'; tip.style.top = over.bb[1] * 100 + '%'; tip.classList.toggle('in', over.bb[1] < .06); }
     const can = pend.length >= 3;
     dotsEl.innerHTML = pend.map((q, i) => `<span class="pv-de-dot${i === 0 && can ? ' on' : ''}" style="left:${q[0] * 100}%;top:${q[1] * 100}%"></span>`).join('');
     if (pend.length || (drag && drag.k === 'lasso')) msg.textContent = '';
   }
-  const HINT = {
-    box: touch ? 'Drag on the picture to box a detail.' : 'Drag on the picture to box a detail. Drag a box to move it, its corner to resize.',
-    draw: touch ? 'Draw round a detail with your finger, or tap to drop corners and tap the first one to close.' : 'Drag to draw round a detail, or click to drop corners. Click the first corner or double-click to close.',
-    wand: touch ? 'Tap a part of the picture to select everything near that color.' : 'Click a part of the picture to select everything near that color.'
-  };
+  const hint = () => D.mode === 'draw' ? (touch ? 'Draw round a detail with your finger, or tap to drop corners and tap the first one to close.' : 'Drag to draw round a detail, or click to drop corners. Click the first corner or double-click to close.')
+    : D.mode === 'cut' ? (touch ? 'Tap a thing to cut it out, or drag a box round it.' : 'Click a thing to cut it out, or drag a box round it.')
+    : things.length ? (touch ? 'Tap a thing to select it, or drag to box anything.' : 'Click a thing to select it, or drag to box anything.')
+    : 'Drag on the picture to box a detail.';
+  // a free shape's × sits on its own upper right edge, not on the corner of a box nobody sees
+  function xAt(i) { const c = boxes[i], w = c[2] - c[0], h = c[3] - c[1]; let b = polys[i][0]; for (const q of polys[i]) if ((q[0] - c[0]) / w - (q[1] - c[1]) / h > (b[0] - c[0]) / w - (b[1] - c[1]) / h) b = q;
+    return ` style="left:${(b[0] - c[0]) / w * 100}%;top:${(b[1] - c[1]) / h * 100}%"`; }
   function draw() {
     ov.innerHTML = boxes.map((c, i) => `<div class="pv-de-box${polys[i] ? ' sh' : ''}${i === sel ? ' on' : ''}" data-i="${i}" style="left:${c[0] * 100}%;top:${c[1] * 100}%;width:${(c[2] - c[0]) * 100}%;height:${(c[3] - c[1]) * 100}%">`
-      + `<span class="pv-de-n">${i + 1}</span><button type="button" class="pv-de-x" aria-label="Remove ${i + 1}">×</button>${polys[i] ? '' : '<span class="pv-de-h" aria-hidden="true"></span>'}</div>`).join('');
+      + (polys[i] ? '' : `<span class="pv-de-n">${i + 1}</span>`) + `<button type="button" class="pv-de-x" aria-label="Remove ${i + 1}"${polys[i] ? xAt(i) : ''}>×</button>${polys[i] ? '' : '<span class="pv-de-h" aria-hidden="true"></span>'}</div>`).join('');
     const holes = boxes.map((c, i) => polys[i] ? `<polygon points="${ptsAttr(polys[i])}" fill="#000"/>` : `<rect x="${c[0]}" y="${c[1]}" width="${c[2] - c[0]}" height="${c[3] - c[1]}" fill="#000"/>`).join('');
     const outl = boxes.map((c, i) => polys[i] ? `<polygon points="${ptsAttr(polys[i])}" class="u"/><polygon points="${ptsAttr(polys[i])}" class="t${i === sel ? ' on' : ''}"/>` : '').join('');
     svg.innerHTML = `<defs><mask id="pvDeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1" height="1"><rect x="0" y="0" width="1" height="1" fill="#fff"/>${holes}</mask></defs>`
       + (boxes.length ? '<rect x="0" y="0" width="1" height="1" fill="rgba(0,0,0,.18)" mask="url(#pvDeMask)"/>' : '') + outl + `<g class="pv-de-live">${liveSvg()}</g>`;
     el.dataset.mode = D.mode;
     wrap.classList.toggle('pv-de-empty', !boxes.length);
-    msg.textContent = boxes.length || pend.length ? '' : HINT[D.mode] || HINT.box;
+    msg.textContent = tell || (boxes.length || pend.length ? '' : hint());
     drawLive();
     const strip = body.querySelector('.pv-de-strip'); if (strip) strip.innerHTML = thumbs();
   }
@@ -306,7 +341,6 @@
     body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g3">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
       ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div></details>` : ''}
       ${box ? '' : `<label class="pv-de-sm" data-tip="Rounds off a shaky line and sharp corners. Turn it off to get your line back."><input type="checkbox" class="pv-de-smooth"${D.smooth ? ' checked' : ''}> Smooth edges</label>`}
-      ${D.mode === 'wand' ? `<label class="pv-st-sl">Tolerance<input type="range" class="pv-de-tol" min="4" max="96" step="2" value="${D.tol}"><output>${D.tol}</output></label>` : ''}
       <div class="pv-de-strip">${thumbs()}</div>
       ${PICK ? `<div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-a="use"${n && !busy ? '' : ' disabled'}>${busy ? 'Cutting…' : esc(PICK.label || 'Use it')}</button>
       <button type="button" class="pv-dx-quiet" data-a="back">${esc(PICK.back || 'Back')}</button>
@@ -319,18 +353,13 @@
       <div class="pv-dx-note">${note}</div>`;
     const ni = body.querySelector('.pv-de-new'); if (ni) { ni.value = D.newName || ''; ni.addEventListener('input', () => { D.newName = ni.value; }); if (isNew && !D.newName) setTimeout(() => ni.focus(), 0); }
   }
-  let tolT = 0;
-  body.addEventListener('input', (e) => {
-    if (!e.target.matches('.pv-de-tol')) return; D.tol = +e.target.value; const o = e.target.parentNode.querySelector('output'); if (o) o.textContent = D.tol; keepD();
-    clearTimeout(tolT); tolT = setTimeout(() => { if (sel >= 0 && seeds[sel]) runWand(seeds[sel], sel, true); }, 60);
-  });
   body.addEventListener('change', (e) => {
     if (e.target.matches('.pv-de-smooth')) { D.smooth = e.target.checked; keepD();
       polys.forEach((p, i) => { if (!p) return; const raw = p.raw || p, q = shaped(raw); polys[i] = q; boxes[i] = bboxOf(q); }); draw(); side(); return; }
     if (e.target.matches('.pv-de-board')) { D.board = e.target.value; keepD(); note = ''; side(); } });
   body.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b || !W) return;
-    if (b.dataset.mode) { D.mode = b.dataset.mode; keepD(); pend = []; hover = null; note = ''; draw(); side(); return; }
+    if (b.dataset.mode) { D.mode = b.dataset.mode; keepD(); pend = []; hover = null; note = ''; if (!cutting) tell = ''; draw(); side(); return; }
     if (b.dataset.shape) { D.shape = b.dataset.shape; keepD(); boxes = boxes.map((c, i) => polys[i] ? c : reshape(c)); draw(); side(); return; }
     if (b.dataset.open !== undefined) { const name = b.dataset.open; close(); if (typeof closeLightbox === 'function') closeLightbox(); openBoard(name); return; }
     const a = b.dataset.a;
