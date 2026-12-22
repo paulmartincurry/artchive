@@ -174,8 +174,8 @@
         // a board brings its own works; anything else gets the loose sheet, with only the work in the room on it (21 Dec 2026)
         if (o.board) R.board = o.board;
         const carry = !R.board && w && R.carried !== w.id ? w.id : ''; R.carried = w ? w.id : R.carried;
-        window.pvCut.open(R.board || '*', set && set.pieces ? set : null, carry);
-        if (o.canvas) await window.pvCut.openSheet(o.canvas);
+        const up = window.pvCut.open(R.board || '*', set && set.pieces ? set : null, carry);
+        if (o.canvas) { await up; if (t !== R.tok) return; await window.pvCut.openSheet(o.canvas); }
       }
       await until(() => visTool() || t !== R.tok, 10000);
     } catch (e) { if (t === R.tok) msg('That tool didn’t load. Check the connection and try again.'); }

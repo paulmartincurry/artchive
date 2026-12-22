@@ -115,7 +115,7 @@
     const pr = (async () => {
       const w = byId().get(id); if (!isArt(w)) return null;
       const src = w.imageUrl; let img = null;
-      for (const s of /^data:/.test(src) ? [src] : [src, src + (src.includes('?') ? '&' : '?') + 'pvcut=1']) {
+      for (const s of /^data:/.test(src) ? [src] : [src, src + (src.includes('?') ? '&' : '?') + 'pvcut=1', ...(/^VAULT-\d+$/.test(id) ? [(window.pvFiles || 'https://files.openartchive.com/') + 'screen/' + id + '.webp'] : [])]) {   // the last is our own copy, for a holder that is slow or refuses
         try { const i = await loadImg(s, 15000); if (readable(i)) { img = i; break; } } catch (e) {}
       }
       if (!img) { BAD.add(id); return null; }
@@ -737,7 +737,7 @@
   async function forLink() { const out = []; for (const p of K.pieces) out.push(p.k && window.pvCutout ? Object.assign({}, p.k, { m: window.pvCutout.pack(await window.pvCutout.open(p.k.m), 96) }) : undefined); return out; }
   // opt (20 Dec 2026, the Studio room): a collage from a Studio link, { k: its settings, pieces: [{ id, x, y, s, r, f, w }] }.
   // It opens on All saved and is not kept over the visitor's own layout (LINK) unless they open a board of their own again.
-  async function lay(L) { msg('Opening it…'); const ok = []; for (const p of L) { if (byId().get(p.id) && await spr(p)) ok.push(Object.assign({}, p)); } K.pieces = ok; sel = -1; msg(''); save(); draw(); side(); }
+  async function lay(L) { msg('Opening it…'); const ok = []; let gone = 0; for (const p of L) { if (!byId().get(p.id)) continue; if (!(await spr(p))) gone++; ok.push(Object.assign({}, p)); } K.pieces = ok; sel = -1; msg(''); save(); draw(); side(); if (gone) note(gone > 1 ? gone + ' pictures didn’t load. They are still on the sheet; open it again later.' : 'One picture didn’t load. It is still on the sheet; open it again later.'); }   // a picture that didn't load keeps its place, or saving again would lose it
   async function open(name, opt, carry) {
     if (!root) build(); loadBoxes();
     let b = name || '*';
@@ -755,7 +755,7 @@
     await Promise.resolve(window.__pvRestP); if (K.pieces.some(p => !p.whole)) await loadCuts();   // only an old link can carry a ready-cut piece
     try { if (typeof ensureDetail === 'function') ensureDetail(); } catch (e) {}
     BY = null; msg(''); side();
-    const ok = []; for (const p of K.pieces) { if (byId().get(p.id) && await spr(p)) ok.push(p); }
+    const ok = []; for (const p of K.pieces) { if (byId().get(p.id)) { await spr(p); ok.push(p); } }
     K.pieces = ok; mark();
     if (b === '*') { draw(); side(); if (carry && !LINK && !K.pieces.some(p => { const w = byId().get(p.id); return p.id === carry || (w && w.detailOf === carry); })) await add(carry, true, false); return; }
     if (!K.pieces.length) {   /* a first visit lays the board's own works out */
