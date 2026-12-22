@@ -5,7 +5,7 @@ The back office reads desk/desk.json and desk/pins.csv from the site. Each Satur
 unused week just goes away (Paul: "they just reset"). Also adds this week's pins to desk/pinned.json so no work is
 pinned twice. Commit the folder through a pull request afterwards (the guard runs), then merge.
 
-  python3 tools/desk/publish.py desk.json [pins.csv] [plan-YYYY-MM.md] [month-YYYY-MM.json]
+  python3 tools/desk/publish.py desk.json [pins.csv] [plan-YYYY-MM.md] [month-YYYY-MM.json] [posts-YYYY-MM.json]
 """
 import csv, json, os, re, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -25,7 +25,7 @@ for a in args[1:]:
             m = re.search(r'/w/([^/?#]+)\.html', row.get('Link', ''))
             if m: pinned.setdefault(m.group(1), d['week'])
         json.dump(pinned, open(pf, 'w'), indent=0, sort_keys=True); print('desk/pinned.json', len(pinned))
-    elif re.match(r'(plan-\d{4}-\d{2}\.md|month-\d{4}-\d{2}\.json)$', name):
+    elif re.match(r'(plan-\d{4}-\d{2}\.md|(month|posts)-\d{4}-\d{2}\.json)$', name):
         shutil.copy(a, os.path.join(OUT, name)); print('desk/' + name)
     else:
         sys.exit('unknown file ' + a)

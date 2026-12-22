@@ -110,6 +110,13 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .cl { list-style:none; margin:0; padding:0; } .cl li { display:flex; gap:16px; align-items:baseline; padding:12px 0; border-top:1px solid var(--border); font-size:.9rem; }
 .cl li > .cap { width:104px; flex:none; } .cl li > div { flex:1; min-width:0; } .cl li.dn > div { color:var(--text-muted); } .cl li.none { color:var(--text-muted); }
 .cl small { display:block; font-size:.78rem; color:var(--text-muted); margin-top:3px; line-height:1.45; }
+.cd i.po { border-left:2px solid var(--text-faint); color:var(--text-muted); padding-left:7px; } .cd i.po.lk { border-left-color:var(--text); color:var(--text); } .cd i.po.in { border-left-color:var(--text); background:rgba(127,127,127,.16); color:var(--text); } .cd i.po.bad { border-left-color:var(--accent); color:var(--text); }
+#calPost { margin-top:44px; border-top:1px solid var(--border-rule); padding-top:26px; } #calPost:empty { display:none; } #calPost h3 { text-align:left; margin:0 0 6px; min-width:0; }
+.so { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; margin-top:22px; } @media (max-width:980px) { .so { grid-template-columns:1fr; gap:36px; } }
+.so textarea { min-height:230px; font-size:.92rem; } .so label.cap { display:block; margin:24px 0 6px; } .so label.cap:first-child { margin-top:0; }
+.so .ch3 { display:flex; gap:14px; align-items:center; padding:9px 0; border-top:1px solid var(--border); font-size:.86rem; } .so .ch3 input[type=checkbox] { width:auto; accent-color:var(--accent); } .so .ch3 span { flex:1; } .so .ch3 input[type=time] { width:auto; color-scheme:dark; font-size:.86rem; }
+.so select { background:var(--bg); color:var(--text); border:0; border-bottom:1px solid var(--border-rule); font:inherit; font-size:.86rem; padding:6px 0; width:100%; }
+.shots { display:flex; gap:10px; overflow-x:auto; padding-bottom:10px; } .shots canvas { height:400px; width:auto; flex:none; border:1px solid var(--border); }
 .cp { margin-top:22px; } .cp input { flex:1; min-width:180px; width:auto; }
 .row.bar #kAuto { margin-left:auto; }
     .pv-tl { position: relative; padding: 6px 0 22px; cursor: crosshair; touch-action: none; user-select: none; }
@@ -344,6 +351,8 @@ html.locked #gate{display:flex}
     <input id="bdKey" type="password" autocomplete="off" aria-label="Buttondown API key"><div class="row"><button id="bdSave">Keep</button><button id="bdForget" class="quiet">Forget</button></div><div class="msg" id="kMsg"></div></div>
   <div class="stat"><span class="cap">GoatCounter token</span><p>Needs Read statistics. Kept in this browser.</p>
     <input id="gcKey" type="password" autocomplete="off" aria-label="GoatCounter API token"><div class="row"><button id="gcSave">Keep</button><button id="gcForget" class="quiet">Forget</button></div><div class="msg" id="gMsg"></div></div>
+  <div class="stat"><span class="cap">Buffer key</span><p>Sends locked posts to Instagram, TikTok and Pinterest. Kept in this browser.</p>
+    <input id="bfKey" type="password" autocomplete="off" aria-label="Buffer API key"><div class="row"><button id="bfSave">Keep</button><button id="bfForget" class="quiet">Forget</button></div><div class="msg" id="bMsg"></div></div>
 </div>
 </section>
 </div>
@@ -1012,6 +1021,7 @@ ${endMark()}
 </script>
 <script src="office-kit.js"></script>
 <script src="office-desk.js"></script>
+<script src="office-social.js"></script>
 <script src="office-cal.js"></script>
 <script src="office-ops.js"></script>
 <script>

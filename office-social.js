@@ -1,0 +1,248 @@
+// Posts on the Calendar (Paul, 22 Dec 2026: "a calendar with a built in social media manager ... once it's locked in the
+// cal it's done, I never have to open other apps"). Suggested posts for the month come from desk/posts-YYYY-MM.json
+// (written by the month prep, tools/desk/README.md); a month without one gets a few drawn from its letters and maker
+// days. Click one: its slides and caption are made, to take, change, swap or throw out. "New post" starts from nothing.
+// Lock it and it is done: the slides are drawn here, uploaded to Buffer and scheduled on each network (Buffer, free
+// plan: Paul's pick, 22 Dec 2026). The free plan holds ten waiting posts a channel, so the rest wait here, locked, and
+// go up in date order each time the Calendar opens. Without a Buffer key a locked post just waits.
+// What Paul changed or locked is kept with the Calendar's other marks (CAL.social in office-cal.js, which travels in
+// the Buttondown newsletter's metadata); untouched suggestions are not stored.
+// Buffer's servers refuse calls from other sites' pages, so they go through openartchive.com/_bf/ (two rewrites in
+// tools/vercel/openartchive.vercel.json). Times are Chicago's.
+(function () {
+  const O = window.OFF; if (!O || !O.kit) return;
+  const $ = id => document.getElementById(id), esc = O.esc, store = O.store, K = O.kit;
+  const FILES = 'https://files.openartchive.com/', TZ = 'America/Chicago', DUE = 40, MAX = 10, MAXT = { ig: 2200, tt: 4000, pin: 500 };
+  const SERIES = { hits: 'Greatest hits', lookcloser: 'Look closer', colour: 'Color', deepcut: 'Deep cut', own: 'Post' };
+  const NET = { ig: ['Instagram', 'instagram'], tt: ['TikTok', 'tiktok'], pin: ['Pinterest', 'pinterest'] };
+  const BOARDS = ['Dark and dramatic art', 'Vintage posters', 'Japanese woodblock prints', 'Botanical and natural history illustration', 'Art Nouveau', 'Pattern and ornament', 'Old maps and charts', 'Storybook illustration', 'Landscape and sea paintings', 'Portraits in art', 'Myths, saints and monsters', 'Art by color', 'Public domain art to print'];
+  const FILE = {}; let open = null, msg = '', busy = false, BUF = null, drawN = 0;
+  const saved = () => (O.cal.state.social = O.cal.state.social || {});
+  const clone = x => JSON.parse(JSON.stringify(x));
+  const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+  const t12 = t => { const [h, m] = t.split(':').map(Number); return ((h + 11) % 12 + 1) + (m ? ':' + String(m).padStart(2, '0') : '') + (h < 12 ? ' am' : ' pm'); };
+  // a wall time in Chicago as an instant, whatever clock this browser keeps
+  function due(date, time) { const want = Date.parse(date + 'T' + time + ':00Z'); let t = want;
+    for (let i = 0; i < 2; i++) { const p = {}; new Intl.DateTimeFormat('en-US', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(t)).forEach(x => p[x.type] = x.value);
+      t += want - Date.parse(`${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:00Z`); }
+    return new Date(t); }
+
+  // ---- what is suggested ----
+  function need(ms, jobs, get) { ms.forEach(m => { if (!(m in FILE)) { FILE[m] = null; jobs.push(get('desk/posts-' + m + '.json').then(j => { FILE[m] = (j && j.posts) || []; })); } }); }
+  const art = ids => (ids || []).filter(i => O.byId[i] && !O.isLit(O.byId[i]));
+  // no file for the month: the color letters, and up to one maker day a week with enough work to show
+  function auto(m) { const out = [], weeks = {};
+    O.cal.letters().filter(l => l.date.slice(0, 7) === m && l.kind === 'colour' && l.hex && art(l.ids).length > 3).forEach(l => out.push({ id: l.date + '-colour', date: l.date, at: '18:00', tt: '19:00', series: 'colour', title: l.name, hex: l.hex, ids: art(l.ids).slice(0, 8), board: 'Art by color',
+      caption: `The color of the week is ${String(l.name).toLowerCase()}, ${l.hex}.\n\nSee every work in this color at openartchive.com`, why: 'The evening of the letter.' }));
+    for (let d = 1; d <= 31; d++) { const s = m + '-' + String(d).padStart(2, '0'), w = O.cal.weekOf(s); if (weeks[w]) continue;
+      const x = O.cal.specials(s).find(e => e.c === 'maker' && e.q); if (!x) continue;
+      const ids = O.W.filter(a => !O.isLit(a) && !a.isDetail && !a.euFree && !O.det(a).euFree && O.norm(a.artist) === O.norm(x.q)).sort((a, b) => (b.taste || 0) - (a.taste || 0)).slice(0, 6).map(a => a.id); if (ids.length < 4) continue;
+      weeks[w] = 1; out.push({ id: s + '-hits', date: s, at: '09:00', tt: '19:00', series: 'hits', title: x.q, ids, caption: x.t + '.\n\nAll of these are free to use, full size, at openartchive.com', why: 'A maker day.' }); }
+    return out; }
+  function all() { const S = saved(), out = {};
+    Object.keys(FILE).forEach(m => { const f = FILE[m]; if (f) (f.length ? f : O.W.length ? auto(m) : []).forEach(p => out[p.id] = p); });
+    Object.keys(S).forEach(id => { if (S[id].gone) delete out[id]; else out[id] = S[id]; });
+    return Object.values(out); }
+  const norm = p => { p = clone(p); p.on = p.on || { ig: 1, tt: 1, pin: 1 }; p.at = p.at || '09:00'; p.tt = p.tt || p.at; p.pin = p.pin || p.at; p.ids = p.ids || []; p.board = p.board || BOARDS[BOARDS.length - 1]; return p; };
+  const find = id => { const p = all().find(x => x.id === id); return p ? norm(p) : null; };
+  const nets = p => Object.keys(NET).filter(n => p.on[n]);
+  // idea · locked (waiting) · in (every network has it) · sent · bad
+  function state(p) { if (!p.lock) return 'idea'; if (p.err) return 'bad'; const b = p.bf || {}, n = nets(norm(p)).filter(x => b[x] || !BUF || BUF.ch[x]);   // a network that isn't connected doesn't hold it up
+    if (n.length && n.every(x => b[x])) return n.every(x => p.st && p.st[x] === 'sent') ? 'sent' : 'in'; return 'locked'; }
+  const WORD = { idea: 'Suggested', locked: 'Locked', in: 'Scheduled', sent: 'Posted', bad: 'Needs a look' };
+  const on = d => all().filter(p => p.date === d && (p.lock || d >= today())).sort((a, b) => a.at < b.at ? -1 : 1);
+  const name = p => SERIES[p.series] + ': ' + (p.title || 'untitled');
+  function cell(d) { return on(d).map(p => { const s = state(p); return `<i class="po ${{ idea: '', locked: 'lk', in: 'in', sent: 'in', bad: 'bad' }[s]}" data-po="${esc(p.id)}" title="${esc(WORD[s] + ' · ' + t12(p.at) + ' · ' + name(p))}">${s === 'idea' ? '' : s === 'bad' ? '! ' : '✓ '}${esc(p.title || 'Post')}</i>`; }).join(''); }
+  function week(w) { const e = new Date(Date.parse(w) + 6 * 864e5).toISOString().slice(0, 10), a = all().filter(p => p.date >= w && p.date <= e), l = a.filter(p => p.lock).length; return a.length ? `${l}/${a.length} posts` : ''; }
+  function day(d) { return on(d).map(p => { const s = state(p); return `<li><span class="cap">${WORD[s]} · ${t12(p.at)}</span><div>${esc(name(p))}<small>${esc(p.err || p.why || '')}</small></div><button data-po="${esc(p.id)}"${open && open.id === p.id ? ' class="on"' : ''}>Open</button></li>`; }); }
+
+  // ---- the slides ----
+  const W = 1080, H = 1350, cache = {};
+  function pic(w, big) { const k = w.id + (big ? 'v' : ''); return cache[k] || (cache[k] = (big ? K.loadImg(FILES + 'vault/' + w.id + '.jpg', 40000).catch(() => pic(w)) : K.loadImg(FILES + 'screen/' + w.id + '.webp').catch(() => K.loadImg(O.img(w)))).catch(e => { delete cache[k]; throw e; })); }
+  const cv = (w, h, bg) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.fillStyle = bg || '#0b0b0c'; x.fillRect(0, 0, w, h); x.textBaseline = 'alphabetic'; return [c, x]; };
+  const inkOn = hex => { const [r, g, b] = O.rgb(hex); return (0.299 * r + 0.587 * g + 0.114 * b) / 255 > 0.55 ? '#161514' : '#f1ece3'; };
+  const mark = (x, w, h, col) => { x.fillStyle = col || '#eceae4'; x.font = '500 22px "Cormorant Garamond"'; K.track(x, 'THE OPEN ARTCHIVE', w - 60, h - 58, 6, 'right'); };
+  // brand book, 12: the work whole, matted on black, its label under it at the left, the wordmark at the right
+  async function plate(w, w0, h0, hex) { const im = await pic(w), [c, x] = cv(w0, h0), foot = 176;
+    K.contain(x, im, 60, 60, w0 - 120, h0 - 60 - foot - 30);
+    let lx = 60; if (hex) { x.fillStyle = hex; x.fillRect(60, h0 - foot + 22, 34, 34); if (inkOn(hex) !== '#161514') { x.strokeStyle = '#6b6760'; x.lineWidth = 1; x.strokeRect(60.5, h0 - foot + 22.5, 33, 33); } lx = 112; }
+    x.fillStyle = '#eceae4'; x.font = '500 37px "Cormorant Garamond"'; let tl = K.wrap(x, w.title, w0 - lx - 60); if (tl.length > 1) { let s = tl[0]; while (x.measureText(s + '…').width > w0 - lx - 60) s = s.slice(0, -1); tl = [s.replace(/[\s,;:(—–-]+$/, '') + '…']; }
+    x.fillText(tl[0], lx, h0 - foot + 52);
+    x.fillStyle = '#9e9a92'; x.font = '400 20px Inter'; const by = K.wrap(x, [w.artist, w.dateLabel].filter(Boolean).join(' · '), w0 - lx - 60)[0]; x.fillText(by, lx, h0 - foot + 86);
+    if (w.museum) x.fillText(K.wrap(x, w.museum, w0 - lx - 400)[0].replace(/,$/, ''), lx, h0 - 58);
+    mark(x, w0, h0); return c; }
+  async function words(w, w0, h0) { const [c, x] = cv(w0, h0); let fs = 66, ls; const text = String(w.hook || '').trim().replace(/\s*--\s*/g, '—');
+    do { fs -= 3; x.font = `500 ${fs}px "Cormorant Garamond"`; ls = K.wrap(x, text, w0 - 180); } while (fs > 30 && ls.length * fs * 1.3 > h0 - 520);
+    x.fillStyle = '#eceae4'; let y = (h0 - 150 - ls.length * fs * 1.3) / 2 + fs; ls.forEach(l => { x.fillText(l, 90, y); y += fs * 1.3; });
+    const d = O.det(w); x.fillStyle = '#9e9a92'; x.font = '400 21px Inter'; y += 26; x.fillText([w.artist, w.title].filter(Boolean).join(' · ').slice(0, 78), 90, y);
+    const tr = w.translator || d.translator; if (tr) x.fillText('Translated by ' + tr, 90, y + 32);
+    mark(x, w0, h0); return c; }
+  async function fieldCover(p, w0, h0) { const [c, x] = cv(w0, h0, p.hex), ink = inkOn(p.hex); x.fillStyle = ink;
+    x.font = '500 22px Inter'; K.track(x, p.hex.toUpperCase() + '  ·  COLOR OF THE WEEK', 70, h0 * 0.62 - 110, 4);
+    x.font = '500 104px "Cormorant Garamond"'; K.wrap(x, p.title, w0 - 140).slice(0, 3).forEach((l, i) => x.fillText(l, 70, h0 * 0.62 + i * 108));
+    x.font = '500 26px "Cormorant Garamond"'; K.track(x, 'THE OPEN ARTCHIVE', 70, h0 - 70, 7); return c; }
+  async function crop(w, b, i, n) { const im = await pic(w, true), iw = im.naturalWidth, ih = im.naturalHeight, [c, x] = cv(W, H), band = 72, r = W / (H - band);
+    let sw = b[2] * iw, sh = b[3] * ih; const cx = (b[0] + b[2] / 2) * iw, cy = (b[1] + b[3] / 2) * ih; if (sw / sh > r) sh = sw / r; else sw = sh * r;
+    const k = Math.min(1, iw / sw, ih / sh); sw *= k; sh *= k;
+    x.imageSmoothingQuality = 'high'; x.drawImage(im, Math.max(0, Math.min(iw - sw, cx - sw / 2)), Math.max(0, Math.min(ih - sh, cy - sh / 2)), sw, sh, 0, 0, W, H - band);
+    x.fillStyle = '#9e9a92'; x.font = '400 19px Inter'; x.fillText(K.wrap(x, `${i} of ${n}  ·  ${w.title}`, 580)[0], 50, H - 28);
+    x.fillStyle = '#eceae4'; x.font = '500 22px "Cormorant Garamond"'; K.track(x, 'THE OPEN ARTCHIVE', W - 50, H - 28, 6, 'right'); return c; }
+  async function own(u, w0, h0) { const im = await (cache[u] || (cache[u] = K.loadImg(u))), [c, x] = cv(w0, h0); K.contain(x, im, 60, 60, w0 - 120, h0 - 200); mark(x, w0, h0); return c; }
+  const works = p => p.ids.map(i => O.byId[i]).filter(Boolean);
+  // each entry draws one slide; Instagram takes ten through Buffer, so the works give way, never the end card
+  function plan(p) { const ws = works(p), L = [];
+    if (p.series === 'colour' && p.hex) L.push(() => fieldCover(p, W, H));
+    (p.pics || []).forEach(u => L.push(() => own(u, W, H)));
+    ws.forEach(w => { L.push(() => O.isLit(w) ? words(w, W, H) : plate(w, W, H, p.series === 'colour' ? p.hex : ''));
+      if (p.series === 'lookcloser' && w === ws[0]) (p.boxes || []).forEach((b, i) => L.push(() => crop(w, b, i + 1, p.boxes.length))); });
+    const out = L.slice(0, MAX - 1); if (out.length) out.push(() => K.endCard(W, H)); return out; }
+  async function pinCard(p) { await K.fontsReady(); if (p.series === 'colour' && p.hex) { const [c, x] = cv(1000, 1500), good = [];
+      for (const w of works(p).filter(w => !O.isLit(w)).slice(0, 6)) { const im = await pic(w).catch(() => null); if (im) good.push(im); }
+      x.fillStyle = p.hex; x.fillRect(60, 60, 110, 110); x.fillStyle = '#eceae4'; x.font = '500 64px "Cormorant Garamond"'; x.fillText(p.title, 200, 122); x.fillStyle = '#9e9a92'; x.font = '400 20px Inter'; K.track(x, p.hex.toUpperCase() + '  ·  COLOR OF THE WEEK', 200, 162, 3);
+      const cols = 2, rows = Math.max(1, Math.ceil(good.length / cols)), g = 24, tw = (880 - g) / cols, th = (1500 - 220 - 110 - (rows - 1) * g) / rows;
+      good.forEach((im, i) => K.contain(x, im, 60 + (i % cols) * (tw + g), 220 + Math.floor(i / cols) * (th + g), tw, th)); mark(x, 1000, 1500); return c; }
+    if (p.pics && p.pics.length) return own(p.pics[0], 1000, 1500);
+    const w = works(p)[0]; return O.isLit(w) ? words(w, 1000, 1500) : plate(w, 1000, 1500); }
+  // credits a licence asks for always go out with the words, whatever the caption says
+  const credits = p => [...new Set(works(p).map(w => { const c = O.det(w).photoCredit || w.photoCredit; return c ? 'Photo: ' + c : ''; }).filter(Boolean))].join('\n');
+  const text = (p, max) => { const c = credits(p), room = max - (c ? c.length + 2 : 0), s = String(p.caption || '').trim(); return (s.length > room ? s.slice(0, room - 1).replace(/\s+\S*$/, '') + '…' : s) + (c ? '\n\n' + c : ''); };
+  // a pin is one card, so a post about several works sends the first one with its label, never a caption that says "swipe"
+  const lone = p => p.series !== 'colour' && works(p).length > 1 && !(p.pics && p.pics.length);
+  const pinTitle = p => (lone(p) ? works(p)[0].title : p.title || '').slice(0, 100);
+  const label = w => [w.title, w.artist, w.dateLabel, w.museum].filter(Boolean).join(', ') + '.';
+  const words4 = (p, n) => n === 'pin' && lone(p) ? text({ ids: [p.ids[0]], caption: label(works(p)[0]) + '\n\nFree to use, full size, at openartchive.com' }, MAXT.pin) : text(p, MAXT[n]);
+  const linkOf = p => { const w = works(p)[0]; return p.series === 'colour' && p.hex ? O.SITE + '#c=' + p.hex.slice(1) : w ? O.page(w) : O.SITE; };
+
+  // ---- Buffer ----
+  const bfKey = () => store.get('officeBfKey', '') || '';
+  const BF = '/_bf/';
+  async function gql(query, variables) { let r; try { r = await fetch(BF + 'api', { method: 'POST', headers: { Authorization: 'Bearer ' + bfKey(), 'Content-Type': 'application/json' }, body: JSON.stringify({ query, variables }) }); } catch (e) { throw 'Buffer did not answer'; }
+    const j = await r.json().catch(() => null); if (r.status === 401 || (j && j.errors && /UNAUTH/.test(JSON.stringify(j.errors)))) throw 'Buffer said no to the key';
+    if (r.status === 429) throw 'Buffer asks for a pause; try again in a while'; if (!r.ok || !j || j.errors) throw (j && j.errors && j.errors[0].message) || 'Buffer answered ' + r.status; return j.data; }
+  async function connect() { const org = (await gql('{ account { organizations { id limits { scheduledPosts } } } }')).account.organizations[0]; if (!org) throw 'Buffer has no organization on this key';
+    const list = (await gql('query($o: OrganizationId!) { channels(input: { organizationId: $o }) { id name service type isDisconnected isLocked metadata { ... on PinterestMetadata { boards { serviceId name } } } } }', { o: org.id })).channels, ch = {};
+    Object.keys(NET).forEach(n => { ch[n] = list.find(c => c.service === NET[n][1] && !c.isDisconnected && !c.isLocked) || null; });
+    BUF = { org: org.id, cap: (org.limits && org.limits.scheduledPosts) || 10, ch, posts: {} }; return BUF; }
+  async function readPosts() { BUF.posts = {}; BUF.wait = {}; let after = null, n = 0;
+    do { const r = (await gql('query($i: PostsInput!, $a: String) { posts(first: 50, after: $a, input: $i) { edges { node { id status dueAt channelId text error { message } } } pageInfo { hasNextPage endCursor } } }',
+      { a: after, i: { organizationId: BUF.org, filter: { startDate: new Date(Date.now() - DUE * 864e5).toISOString() } } })).posts;
+      r.edges.forEach(({ node }) => { BUF.posts[node.id] = node; if (node.status === 'scheduled') BUF.wait[node.channelId] = (BUF.wait[node.channelId] || 0) + 1; });
+      after = r.pageInfo.hasNextPage ? r.pageInfo.endCursor : null; } while (after && ++n < 10); }
+  const b64 = s => btoa(unescape(encodeURIComponent(s)));
+  async function upload(canvas, file) { const b = await K.blobOf(canvas, 'image/jpeg', 0.92);
+    const r = await fetch(BF + 'up/uploads', { method: 'POST', headers: { Authorization: 'Bearer ' + bfKey(), 'Tus-Resumable': '1.0.0', 'Content-Type': 'application/offset+octet-stream', 'Upload-Length': String(b.size), 'Upload-Metadata': `filename ${b64(file)},organizationId ${b64(BUF.org)}` }, body: b }).catch(() => null);
+    const j = r && await r.json().catch(() => null); if (!r || !r.ok || !j || !j.id) throw r && r.status === 403 ? 'The Buffer key needs permission to upload media' : 'A slide did not upload' + (r ? ' (' + r.status + ')' : ''); return j.id; }
+  async function place(p, n) { const c = BUF.ch[n], file = K.ascii(p.title || p.id), alt = w => [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ').slice(0, 480);
+    if (n === 'ig' && c.type === 'profile') throw 'Instagram is a personal account. Switch it to business or creator.';
+    let assets;
+    if (n === 'pin') assets = [{ image: { id: await upload(await pinCard(p), file + '-pin.jpg'), metadata: { altText: works(p)[0] ? alt(works(p)[0]) : p.title || 'The Open Artchive' } } }];
+    else { if (!p._up) { const L = plan(p); p._up = []; for (let i = 0; i < L.length; i++) p._up.push(await upload(await L[i](), file + '-' + (i + 1) + '.jpg')); }
+      assets = p._up.map((id, i) => ({ image: { id, metadata: { altText: `${p.title || 'The Open Artchive'}, picture ${i + 1} of ${p._up.length}` } } })); }
+    const metadata = {};
+    if (n === 'ig') metadata.instagram = { type: 'post', shouldShareToFeed: true };
+    if (n === 'tt') { metadata.tiktok = { title: String(p.title || '').slice(0, 90) }; }
+    if (n === 'pin') { const B = (c.metadata && c.metadata.boards) || [], b = B.find(x => x.name === p.board) || B[0]; if (!b) throw 'Pinterest has no board to pin to'; metadata.pinterest = { boardServiceId: b.serviceId, title: pinTitle(p), url: linkOf(p) }; }
+    const r = (await gql('mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }',
+      { i: { channelId: c.id, text: words4(p, n), schedulingType: 'automatic', mode: 'customScheduled', dueAt: due(p.date, n === 'ig' ? p.at : p[n]).toISOString(), assets, metadata } })).createPost;
+    if (!r.post) throw r.__typename === 'LimitReachedError' ? 'full' : r.message || 'Buffer refused the post'; return r.post.id; }
+  const put = p => { const q = clone(p); delete q._up; saved()[p.id] = q; };
+  // read what went out, then send up locked posts in date order while there is room
+  let again = false;
+  async function sync() { if (!bfKey() || !O.W.length || !O.D || !O.cal.synced) return; if (busy) { again = true; return; } busy = true; say('Reading Buffer…');
+    try { await connect(); await readPosts(); const S = saved(); let ch = false, left = 0;
+      Object.values(S).forEach(p => { if (!p.bf) return; Object.keys(p.bf).forEach(n => { const b = BUF.posts[p.bf[n]]; if (!b) return; p.st = p.st || {}; if (p.st[n] !== b.status) { p.st[n] = b.status; ch = true; }
+        const e = b.status === 'error' ? NET[n][0] + ': ' + ((b.error && b.error.message) || 'did not go out') : ''; if (e && p.err !== e) { p.err = e; ch = true; } }); });
+      if (ch) O.cal.keep();
+      const q = Object.values(S).filter(p => p.lock && !p.gone && !p.err).sort((a, b) => a.date < b.date ? -1 : 1);
+      for (const raw of q) { const p = norm(raw);
+        for (const n of nets(p)) { if (p.bf && p.bf[n]) continue; const c = BUF.ch[n]; if (!c) continue;
+          if (due(p.date, n === 'ig' ? p.at : p[n]) < Date.now() + 3e5) { p.err = NET[n][0] + ': its time passed before it went up. Pick another day.'; put(p); O.cal.keep(); break; }
+          if ((BUF.wait[c.id] || 0) >= BUF.cap) { left++; continue; }
+          say(`Sending ${p.title || 'a post'} to ${NET[n][0]}…`);
+          // already there (another tab, or a page closed halfway): take that one, never post twice
+          const at = due(p.date, n === 'ig' ? p.at : p[n]).getTime(), used = new Set([].concat(...Object.values(S).map(x => Object.values(x.bf || {})))), twin = Object.values(BUF.posts).find(b => b.channelId === c.id && !used.has(b.id) && Math.abs(Date.parse(b.dueAt) - at) < 6e4 && b.text === words4(p, n));
+          try { const id = twin ? twin.id : await place(p, n); p.bf = Object.assign({}, p.bf, { [n]: id }); BUF.wait[c.id] = (BUF.wait[c.id] || 0) + 1; }
+          catch (e) { if (e === 'full') { BUF.wait[c.id] = BUF.cap; left++; continue; } p.err = NET[n][0] + ': ' + (typeof e === 'string' ? e : 'the slides could not be made'); }
+          // unlocked or changed while it was going up: take it back out
+          const now = saved()[p.id]; if (!now || !now.lock) { if (p.bf && p.bf[n]) await drop({ [n]: p.bf[n] }).catch(() => {}); break; }
+          put(p); O.cal.keep(); if (p.err) break; } }
+      const off = Object.keys(NET).filter(n => !BUF.ch[n]).map(n => NET[n][0]);
+      say((off.length ? off.join(' and ') + (off.length > 1 ? ' are' : ' is') + ' not connected in Buffer. ' : '') + (left ? 'Buffer is full for now. The other locked posts go up by themselves when this page is open.' : ''));
+    } catch (e) { say(typeof e === 'string' ? e + '.' : 'Buffer could not be read.'); }
+    busy = false; if (again) { again = false; sync(); } }
+  async function drop(bf) { for (const n of Object.keys(bf)) { const r = (await gql('mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on MutationError { message } } }', { i: { id: bf[n] } })).deletePost;
+    if (r && r.message && r.__typename !== 'NotFoundError') throw r.message; } }
+  function say(t) { msg = t; const m = $('soMsg'); if (m) m.textContent = t; }
+
+  // ---- the editor, under the day ----
+  function draw() { const el = $('calPost'); if (!el) return; if (!open) { el.innerHTML = ''; return; }
+    const p = open, s = state(p), ro = !!p.lock, dis = ro ? ' disabled' : '';
+    el.innerHTML = `<div class="row bar"><h3>${esc(name(p))}</h3><button class="quiet" id="soX">Close</button></div>${p.why ? `<p class="note" style="margin:0">${esc(p.why)}</p>` : ''}
+      <div class="so"><div><div class="shots" id="soShots"></div><div class="msg" id="soPic">Making the slides…</div>
+        <div class="items">${works(p).map((w, i) => `<div class="item">${O.isLit(w) ? '<div class="qq">“</div>' : `<img src="${FILES}screen/${w.id}.webp" alt="">`}<div class="tx">${esc(w.title)}<div>${esc(w.artist)}</div></div>${ro ? '' : `<button data-up="${i}" aria-label="Earlier" title="Earlier"${i ? '' : ' disabled'}>↑</button><button data-x="${i}" aria-label="Take out" title="Take out">×</button>`}</div>`).join('')}${(p.pics || []).map((u, i) => `<div class="item"><img src="${esc(u)}" alt=""><div class="tx">Your picture</div>${ro ? '' : `<button data-px="${i}" aria-label="Take out">×</button>`}</div>`).join('')}</div>
+        ${ro ? '' : `<div class="row"><input id="soFind" style="flex:1;min-width:180px" placeholder="Add a work or a line" aria-label="Add a work or a line"><button class="quiet" id="soUp" title="Use a picture of your own">Upload</button><input id="soFile" type="file" accept="image/png,image/jpeg,image/webp" hidden></div><div class="results" id="soRes"></div>`}</div>
+      <div><label class="cap" for="soTitle">Title</label><input id="soTitle" value="${esc(p.title || '')}"${dis}>
+        <label class="cap" for="soCap">Caption</label><textarea id="soCap"${dis}>${esc(p.caption || '')}</textarea>${credits(p) ? `<p class="note">Added when it goes out: ${esc(credits(p))}</p>` : ''}
+        <label class="cap" for="soDate">Day</label><input id="soDate" type="date" style="color-scheme:dark;width:auto" value="${p.date}"${dis}>
+        <label class="cap">Where, and when (Chicago)</label>${Object.keys(NET).map(n => { const k = n === 'ig' ? 'at' : n; return `<div class="ch3"><input type="checkbox" id="so_${n}" data-n="${n}"${p.on[n] ? ' checked' : ''}${dis}><span><label for="so_${n}">${NET[n][0]}</label></span><input type="time" data-t="${k}" value="${p[k]}" aria-label="${NET[n][0]} time"${dis}></div>`; }).join('')}
+        <label class="cap" for="soBoard">Pinterest board</label><select id="soBoard"${dis}>${BOARDS.map(b => `<option${b === p.board ? ' selected' : ''}>${esc(b)}</option>`).join('')}</select>
+        <div class="row send">${ro ? (s === 'sent' ? '' : `<button id="soUnlock" title="Takes it back out of Buffer so you can change it">Unlock</button>`) : `<button id="soLock" class="primary" title="Done: it goes out by itself">Lock it</button><button id="soKeep" class="quiet" title="Keep the changes without locking">Save</button><button id="soGone" class="quiet">Drop it</button>`}<button id="soZip" class="quiet" title="The slides and caption as a .zip">Download</button></div>
+        <div class="msg" id="soMsg">${p.err ? esc(p.err) : esc(msg) || (ro && !bfKey() ? 'Locked. <a href="#settings">Add the Buffer key</a> and it goes out by itself.' : '')}</div></div></div>`;
+    shots(); }
+  async function shots() { const n = ++drawN, el = $('soShots'), p = open; if (!el || !p) return;
+    if (!O.W.length || !O.D) { setTimeout(() => { if (n === drawN) draw(); }, 600); return; }
+    await K.fontsReady(); const L = plan(p); let bad = 0; if (n !== drawN) return;
+    if (!L.length) { $('soPic').textContent = 'Add a work, a line or a picture of your own.'; return; }
+    for (let i = 0; i < L.length; i++) { const c = await L[i]().catch(() => null); if (n !== drawN) return; if (c) el.appendChild(c); else bad++; }
+    const pin = p.on.pin && await pinCard(p).catch(() => null); if (n !== drawN) return; if (pin) { pin.title = 'The pin'; el.appendChild(pin); }
+    const over = works(p).length + (p.pics || []).length + (p.boxes || []).length + (p.series === 'colour' ? 1 : 0) + 1 - MAX;
+    $('soPic').textContent = L.length - bad + ' slides' + (pin ? ', then the pin.' : '.') + (bad ? ' ' + bad + ' would not load; take it out or try again.' : '') + (over > 0 ? ' Ten is the most a post can hold, so the last ' + over + ' stay off.' : ''); }
+  const show = id => { open = find(id); msg = ''; if (!open) return; O.cal.go(open.date); const e = $('calPost'); if (e) e.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
+  function read() { const p = open; p.title = $('soTitle').value.trim(); p.caption = $('soCap').value; p.date = $('soDate').value || p.date; p.board = $('soBoard').value;
+    document.querySelectorAll('#calPost [data-n]').forEach(c => p.on[c.dataset.n] = c.checked ? 1 : 0); document.querySelectorAll('#calPost [data-t]').forEach(c => { if (c.value) p[c.dataset.t] = c.value; }); return p; }
+  // a line still in copyright, or free for non-commercial use only, never goes out as a picture (same lock as the poster)
+  const mayGo = w => !O.isLit(w) || !/^(q|nc)$/.test(O.det(w).wr || '');
+  let ft = 0;
+  function search() { const q = O.norm($('soFind').value.trim()), el = $('soRes'); if (!q) { el.innerHTML = ''; return; } const ws = q.split(/\s+/);
+    const hit = O.W.filter(w => !w.isDetail && mayGo(w) && ws.every(x => O.norm([w.title, w.artist, w.aliases, w.movements, O.isLit(w) ? w.hook : ''].join(' ')).includes(x))).sort((a, b) => (b.taste || b.fame || 0) - (a.taste || a.fame || 0)).slice(0, 24);
+    el.innerHTML = hit.map(w => `<div class="res" data-add="${w.id}">${O.isLit(w) ? `<div class="q">${esc(String(w.hook || '').slice(0, 120))}</div>` : `<img loading="lazy" src="${FILES}screen/${w.id}.webp" alt="">`}<div class="t">${esc(w.title)}, ${esc(w.artist)}</div></div>`).join('') || '<div class="msg">Nothing found.</div>'; }
+  document.addEventListener('input', e => { if (e.target.id === 'soFind') { clearTimeout(ft); ft = setTimeout(search, 250); } });
+  document.addEventListener('change', e => { if (e.target.id !== 'soFile' || !e.target.files[0]) return; const fd = new FormData(); fd.append('image', e.target.files[0]); read(); const p = open; say('Uploading…');
+    fetch('https://api.buttondown.com/v1/images', { method: 'POST', headers: { Authorization: 'Token ' + O.key() }, body: fd }).then(r => r.ok ? r.json() : Promise.reject()).then(j => { msg = ''; (p.pics = p.pics || []).push(j.image); if (open === p) draw(); }, () => say('That picture did not upload. The Buttondown key is needed for it.')); });
+  document.addEventListener('click', async e => { const cal = $('cal'); if (!cal || !cal.contains(e.target)) return;
+    const po = e.target.closest('[data-po]'); if (po) { e.stopPropagation(); show(po.dataset.po); return; }
+    const b = e.target.closest('button'), ad = e.target.closest('[data-add]');
+    if (b && b.id === 'soNew') { const d = O.cal.sel; open = norm({ id: d + '-own-' + Date.now().toString(36), date: d, at: '09:00', tt: '19:00', series: 'own', title: '', ids: [], caption: '' }); msg = ''; draw(); $('calPost').scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    if (!open) return; const p = open;
+    if (ad) { read(); if (!p.ids.includes(ad.dataset.add)) p.ids.push(ad.dataset.add); draw(); return; }
+    if (!b || !$('calPost').contains(b)) return;
+    if (b.dataset.up != null) { read(); const i = +b.dataset.up; p.ids.splice(i - 1, 0, p.ids.splice(i, 1)[0]); if (i === 1) delete p.boxes; return draw(); }
+    if (b.dataset.x != null) { read(); const i = +b.dataset.x; p.ids.splice(i, 1); if (!i) delete p.boxes; return draw(); }      // the details belong to the first work
+    if (b.dataset.px != null) { read(); p.pics.splice(+b.dataset.px, 1); return draw(); }
+    if (b.id === 'soX') { open = null; return O.cal.draw(); }
+    if (b.id === 'soUp') { if (!O.key()) return say('Uploading needs the Buttondown key, in Settings.'); return $('soFile').click(); }
+    if (b.id === 'soKeep') { read(); msg = 'Saved.'; put(p); O.cal.keep(); return O.cal.go(p.date); }
+    if (b.id === 'soGone') { saved()[p.id] = { gone: 1, date: p.date }; open = null; return O.cal.keep(); }
+    if (b.id === 'soLock') { read(); if (!nets(p).length) return say('Pick at least one place for it.'); if (!plan(p).length) return say('It has no pictures yet.');
+      if (nets(p).some(n => due(p.date, n === 'ig' ? p.at : p[n]) < Date.now() + 6e5)) return say('That time has passed. Pick a later one.');
+      p.lock = 1; delete p.err; delete p.bf; delete p.st; msg = ''; put(p); O.cal.keep(); O.cal.go(p.date); return sync(); }
+    if (b.id === 'soUnlock') { const cur = saved()[p.id] || p; if (cur.bf && Object.keys(cur.bf).length) { if (!bfKey()) return say('Unlocking takes it out of Buffer, which needs the key.'); b.disabled = true; say('Taking it out of Buffer…');
+        const live = {}; Object.keys(cur.bf).forEach(n => { if (!(cur.st && cur.st[n] === 'sent')) live[n] = cur.bf[n]; });
+        try { await drop(live); } catch (x) { b.disabled = false; return say((typeof x === 'string' ? x : 'Buffer did not answer') + '. It is still scheduled.'); } }
+      // a network that already has it stays off, so locking again never posts it twice
+      Object.keys(cur.st || {}).forEach(n => { if (cur.st[n] === 'sent') p.on[n] = 0; });
+      delete p.lock; delete p.bf; delete p.st; delete p.err; msg = ''; put(p); O.cal.keep(); return; }
+    if (b.id === 'soZip') { if (!p.lock) read(); say('Making the .zip…'); try { await K.fontsReady(); const L = plan(p), files = []; for (let i = 0; i < L.length; i++) files.push({ name: String(i + 1).padStart(2, '0') + '.jpg', data: await K.bytes(await K.blobOf(await L[i]())) });
+        files.push({ name: 'pinterest.jpg', data: await K.bytes(await K.blobOf(await pinCard(p))) }, { name: 'caption.txt', data: new TextEncoder().encode(text(p, 4000) + '\n') }); K.save(K.zip(files), 'post-' + p.date + '-' + K.ascii(p.title || 'post') + '.zip'); say(files.length - 2 + ' slides, a pin and the caption.'); } catch (x) { say('A picture would not load.'); } }
+  }, true);
+  // old posts fall out of what is kept once they are well past
+  function tidy() { const S = saved(), cut = new Date(Date.now() - DUE * 864e5).toISOString().slice(0, 10); Object.keys(S).forEach(k => { if ((S[k].date || k) < cut) delete S[k]; }); }
+
+  // ---- the key ----
+  if ($('bfSave')) { $('bfKey').value = bfKey();
+    $('bfSave').onclick = async () => { const v = $('bfKey').value.trim(); if (!v) return; store.set('officeBfKey', v); $('bMsg').textContent = 'Checking…';
+      try { await connect(); const yes = Object.keys(NET).filter(n => BUF.ch[n]).map(n => NET[n][0]); $('bMsg').textContent = 'It works. Connected: ' + (yes.join(', ') || 'nothing yet') + '.' + (BUF.ch.ig && BUF.ch.ig.type === 'profile' ? ' Instagram is a personal account; switch it to business or creator.' : ''); } catch (x) { $('bMsg').textContent = (typeof x === 'string' ? x : 'Buffer did not answer') + '.'; } };
+    $('bfForget').onclick = () => { try { localStorage.removeItem('officeBfKey'); } catch (e) {} $('bfKey').value = ''; $('bMsg').textContent = 'Forgotten.'; }; }
+  ['off:works', 'off:detail'].forEach(k => document.addEventListener(k, () => { if (O.cal && !$('s-calendar').hidden) { O.cal.draw(); sync(); } }));
+  O.social = { need, cell, day, week, draw, sync() { tidy(); return sync(); }, show, plan, due, all };
+})();

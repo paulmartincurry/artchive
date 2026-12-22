@@ -8,7 +8,8 @@ to Saturday, by Chicago's clock), and the back office Calendar's own marks, whic
 (officeCal): Posts marked as loaded for a week, and letters Paul planned by hand. Prints one line a week and, with
 --json, the same as JSON. The rule for the desk: a week with two letters scheduled gets no letters from the desk; with
 one, only the kind that is missing; a week whose Posts are marked gets no posts. A day Paul planned by hand is his
-subject: prep that letter, never a different one in its place.
+subject: prep that letter, never a different one in its place. Posts on the Calendar (officeCal.social, 22 Dec 2026): the
+ones Paul locked, changed, made or dropped are listed with their day, and are his; never write over them or repeat them.
 """
 import datetime as dt, json, os, sys, urllib.request
 from zoneinfo import ZoneInfo
@@ -36,10 +37,13 @@ while w <= b:
     if len(L) == 1 and not kinds[0]: missing = ['one more']
     weeks.append({'week': w.isoformat(), 'letters': L, 'prep_letters': missing, 'posts_done': bool((cal.get('posts') or {}).get(w.isoformat())),
                   'planned': {d: (cal.get('plans') or {})[d] for d in days if d in (cal.get('plans') or {})}})
+    weeks[-1]['social'] = [{'id': i, 'date': p.get('date'), 'title': p.get('title', ''), 'state': 'dropped' if p.get('gone') else 'locked' if p.get('lock') else 'changed'}
+                           for i, p in sorted((cal.get('social') or {}).items()) if p.get('date') in days]
     w += dt.timedelta(7)
 if '--json' in sys.argv: print(json.dumps(weeks, indent=1))
 else:
     for x in weeks:
         print(f"week of {x['week']}: {len(x['letters'])} letter(s) in" + ''.join(f"\n    {m['date']} {m['status']}: {m['subject']}" for m in x['letters'])
               + f"\n    letters to prep: {', '.join(x['prep_letters']) or 'none, leave it alone'}; posts: {'marked done, leave them alone' if x['posts_done'] else 'prep'}"
-              + ''.join(f"\n    planned by Paul on {d}: " + '; '.join((p.get('kind') or '') + ' ' + (p.get('q') or '') for p in ps) for d, ps in x['planned'].items()))
+              + ''.join(f"\n    planned by Paul on {d}: " + '; '.join((p.get('kind') or '') + ' ' + (p.get('q') or '') for p in ps) for d, ps in x['planned'].items())
+              + ''.join(f"\n    post {p['date']} {p['state']} by Paul: {p['title'] or p['id']}" for p in x['social']))
