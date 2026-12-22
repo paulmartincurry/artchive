@@ -3151,10 +3151,6 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 .pv-cut-kit button.lk{border-color:var(--accent,#b33a2c)}
 .pv-cut-kit button.sel{outline:1px solid #eceae4;outline-offset:1px}
 .pv-cut-kit button.lk::after{content:'';position:absolute;left:3px;bottom:3px;width:6px;height:6px;background:var(--accent,#b33a2c)}
-.pv-cut-piece{border:1px solid rgba(236,234,228,.18);padding:10px;margin:8px 0 4px}
-.pv-cut-piece b{display:block;font:500 var(--fs-ui) var(--sans);margin-bottom:2px}
-.pv-cut-piece span{display:block;font:400 var(--fs-ui) var(--sans);opacity:.6;margin-bottom:8px}
-.pv-cut-piece .pv-dx-g{grid-template-columns:repeat(3,1fr)}
 .pv-cut-tg{display:flex;gap:14px;margin-top:8px;font:400 var(--fs-ui) var(--sans)}
 .pv-cut-tg label{display:flex;gap:6px;align-items:center;cursor:pointer;opacity:.85}
 .pv-cut-tg input{accent-color:var(--accent,#b33a2c)}
@@ -3221,7 +3217,7 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 .pv-rm-msg[hidden] { display: none; }
 .pv-cut .pv-cut-last, .pv-cut [data-clear] { display: block; margin: 6px 0; padding: 8px 0; min-height: 36px; border: 0; background: none; color: var(--text); font: 400 var(--fs-ui)/1.4 var(--sans); text-align: left; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .pv-cut .pv-cut-last[hidden] { display: none; }
-.pv-cut .pv-dx-msg.pv-cut-empty { top: 50%; bottom: auto; transform: translateY(-50%); padding: 0 12%; color: #55524c; font-size: var(--fs-body); line-height: 1.5; pointer-events: none; }
+.pv-cut .pv-dx-msg.pv-cut-empty { top: 50%; bottom: auto; transform: translateY(-50%); max-width: 210px; margin: 0 auto; padding: 0; color: #55524c; font-size: var(--fs-body); line-height: 1.5; pointer-events: none; }
 /* the tools, inside the room */
 html.pv-in-room .pv-dip:not(.pv-sroom) { top: 56px; left: 84px; right: 0; bottom: 112px; animation: none; }
 html.pv-in-room .pv-dip-x { display: none; }
@@ -3312,7 +3308,7 @@ html:root .pv-dx-side .pv-st-fold summary { padding: 16px 0; }
 html:root .pv-dx-side .pv-st-fold[open] > :not(summary) { margin: 0 0 20px; }
 html:root .pv-dx-side .pv-st-fold[open] > :is(.pv-dx-h, .pv-st-lab) { margin-bottom: 10px; }
 html:root .pv-dx-side .pv-st-fold[open] > :last-child { margin-bottom: 0; }
-/* Collage: the piece in hand is a group like any other, not a box of boxes; one search, the one that finds things inside pictures */
+/* Canvas (Collage until 21 Dec 2026): one search, the one that finds things inside pictures */
 html:root .pv-cut-opts { display: contents; }
 html:root .pv-cut .pv-st-body > .pv-dx-acts { order: 1; }   /* Download, then the folds, as in every other tool */
 html:root .pv-cut .pv-dx-side [data-cfold] { order: 2; margin-bottom: -20px; }
@@ -3322,15 +3318,56 @@ html:root .pv-cut .pv-st-body > .pv-dx-note:last-child { order: 4; }
 html:root .pv-cut .pv-cut-none > :is(.pv-dx-acts, .pv-st-fold, .pv-dx-note:last-child) { display: none; }   /* an empty sheet has nothing to save yet */
 html:root .pv-cut .pv-cut-none [data-cfold] { border-top: 0; margin-top: -12px; }
 html:root .pv-cut-q { font-size: var(--fs-body); padding: 0 0 12px; border-bottom-color: var(--border-active); }
-html:root .pv-cut-piece { border: 0; border-top: 1px solid var(--border); padding: 20px 0 0; }
-html:root .pv-cut-piece b { font-size: var(--fs-body); line-height: 1.35; }
-html:root .pv-cut-piece span { opacity: 1; color: var(--text-muted); margin: 4px 0 14px; }
-html:root .pv-cut-piece .pv-dx-g { grid-template-columns: 1fr 1fr; }
 html:root .pv-dx-g:not([style], .pv-de-g3, .pv-de-g5) > button:last-child:nth-child(odd) { grid-column: 1 / -1; }
 html:root .pv-cut-spin { min-height: 40px; padding: 0; border-color: var(--border-active); }
 html:root .pv-cut :is(.pv-cut-last, [data-clear]) { margin: -8px 0; }
 .pv-sroom[data-now="collage"] .pv-rm-q { display: none; }
 html:root .pv-dx-side .pv-st-body > * { flex: none; }
+/* Canvas (Paul, 21 Dec 2026): the panel says what can be added, the bar under the sheet what can be done to the piece in hand.
+   The bar has its own place, so nothing covers the sheet and nothing moves when a piece is picked */
+.pv-cv-bar { container-type: inline-size; flex: none; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; transition: opacity var(--t-pop) var(--ease); }
+.pv-cv-bar.pv-cv-off { opacity: 0; pointer-events: none; }
+.pv-cv-cap { margin: 0; max-width: 100%; height: 1.4em; font: 400 var(--fs-ui)/1.4 var(--sans); color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-cv-has .pv-cv-cap { color: var(--text); }
+.pv-cv-acts { display: flex; align-items: center; justify-content: center; min-height: 52px; max-width: 100%; }
+.pv-cv-g { display: flex; align-items: center; }
+.pv-cv-hist { margin-right: 12px; padding-right: 12px; border-right: 1px solid var(--border); }
+.pv-cv-g > button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 64px; height: 52px; padding: 0 4px; background: none; border: 0; color: var(--text-muted); cursor: pointer; transition: color var(--t-press) var(--ease), opacity var(--t-press) var(--ease); }
+.pv-cv-g > button svg { width: 20px; height: 20px; }
+.pv-cv-g > button b { font: 400 var(--fs-label)/1 var(--sans); }
+.pv-cv-has .pv-cv-g:not(.pv-cv-hist) > button { color: var(--text); }
+.pv-cv-g > button:disabled { opacity: .35; cursor: default; }
+@media (hover: hover) { .pv-cv-g > button:not(:disabled):hover { color: var(--text); } .pv-cv-has .pv-cv-g:not(.pv-cv-hist) > button:hover { color: var(--text-muted); } }
+.pv-cv-ink { display: flex; gap: 10px; padding: 0 14px; }
+.pv-cv-ink button { width: 24px; height: 24px; padding: 0; border: 1px solid var(--border-active); background: var(--c); cursor: pointer; }
+.pv-cv-ink button.on { outline: 1px solid var(--accent); outline-offset: 3px; }
+html:root .pv-cut .pv-mark-tg, html:root .pv-cut .pv-cut-tg label { gap: 10px; margin: 0; font: 400 var(--fs-ui)/1.4 var(--sans); letter-spacing: 0; text-transform: none; color: var(--text); opacity: 1; }
+html:root .pv-dx-side .pv-cut-opts .pv-st-fold[open] > .pv-cut-tg { margin-bottom: 12px; }
+.pv-cv-bg { display: flex; flex-wrap: wrap; gap: 10px; }
+html:root .pv-dx-side .pv-cv-bg > * { flex: none; box-sizing: border-box; width: 32px; height: 32px; min-height: 0; padding: 0; border: 1px solid var(--border-active); background: var(--c); cursor: pointer; }
+html:root .pv-cv-bg > .on { outline: 1px solid var(--accent); outline-offset: 3px; }
+html:root .pv-dx-side .pv-cv-bg > .pv-cv-any { position: relative; background: conic-gradient(#c8452f, #d9b23a, #4f8a4c, #3b7f95, #4a4c9b, #a2457f, #c8452f); }
+.pv-cv-any input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+html:root .pv-cut .pv-cv-chk { background: repeating-conic-gradient(#d9d9d6 0 25%, #fff 0 50%) 0 0 / 16px 16px; }
+.pv-cut .pv-dx-pv { flex-direction: column; gap: 16px; }
+html:root .pv-cut .pv-cv-kind { gap: 0 20px; margin: -4px 0 0; }
+html:root .pv-cut .pv-cut-res .pv-cv-line { grid-column: 1 / -1; padding: 0 0 16px; border-bottom: 1px solid var(--border); }
+html:root .pv-cut .pv-cut-res:has(.pv-cv-line) { gap: 16px; }
+.pv-cv-line q { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; quotes: none; margin-bottom: 8px; font: 400 var(--fs-serif)/1.25 var(--serif); font-size: 1.2rem; color: var(--text); }
+@media (hover: hover) { .pv-cut-res .pv-cv-line:hover { border-bottom-color: var(--text-muted); } }
+.pv-rm-pl { padding: 6px; box-sizing: border-box; border: 1px solid var(--border); background: none; overflow: hidden; text-align: left; vertical-align: top; }
+.pv-rm-pl q { display: block; height: 100%; overflow: hidden; quotes: none; font: 400 .72rem/1.15 var(--serif); color: var(--text); }
+@media (min-width: 721px) { html:root .pv-cut .pv-dx-pv { padding: 28px var(--rm-pad) 16px; justify-content: space-between; } html:root .pv-cut .pv-dx-pv canvas { --h: calc(100vh - var(--rm-top) - var(--rm-tray) - 144px); margin: auto 0; } }
+@container (max-width: 600px) {   /* a phone, or a narrow window: the row has to fit */
+  .pv-cv-hist { margin-right: 4px; padding-right: 4px; }
+  .pv-cv-has .pv-cv-hist > button:last-child, .pv-cv-w [data-a="copy"], .pv-cv-ink button:nth-child(n+4) { display: none; }
+  .pv-cv-acts { width: 100%; }
+  .pv-cv-g { flex: 0 1 auto; justify-content: space-around; } .pv-cv-hist { flex: 0 0 auto; }
+  .pv-cv-g > button { min-width: 46px; padding: 0; }
+  .pv-cv-ink { gap: 8px; padding: 0 6px; } .pv-cv-ink button { width: 22px; height: 22px; }
+}
+@container (max-width: 400px) { .pv-cv-g:not(.pv-cv-hist) { flex: 1 1 auto; } .pv-cv-g > button { min-width: 40px; } }
+@media (max-width: 720px) { html.pv-in-room .pv-cut .pv-dx-side { max-height: none; } .pv-cv-bar.pv-cv-off { display: none; } .pv-cv-bar { gap: 4px; } .pv-cut .pv-dx-pv { gap: 8px; } }
 /* Collage results (Paul, 21 Dec 2026): each one whole, with its name under it; a detail opens big beside the artwork it is from */
 html:root .pv-cut .pv-cut-res { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 20px 12px; }
 html:root .pv-cut .pv-cut-res:empty { display: none; }
@@ -11051,7 +11088,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="bc60d933e1">
+<script id="pvDoors" data-jsv="72c3c7a2ea">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #studio and
@@ -11085,7 +11122,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // The Studio room (Paul, 20 Dec 2026: wall, work, studio). Every making tool lives in js/room.js's room; this opens it.
   // o: { w, tool, crops, board, set }. Writing never goes in: it has Print, for its poster.
   window.pvStudioRoom = function (o) { return window.pvLoad('room').then(() => window.pvSRoom.open(o || {})).catch(() => {}); };
-  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['details', 'Details'], ['collage', 'Collage']];
+  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['details', 'Details'], ['collage', 'Canvas']];
   // writing's icon (art has the Studio door instead): icon, tip, what a click does
   const ICONS = [
     ['lbPrintBtn', '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>',
@@ -11106,7 +11143,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     // art: one Studio door, and the tools inside it named as shortcuts (Paul's pick A, 20 Dec 2026)
     const door = document.createElement('div'); door.className = 'footer-row pv-studiodoor';
-    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, details, collage">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
+    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, details, canvas">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
       <span class="pv-sd-tools">${ROOM_TOOLS.map(([k, n]) => `<button type="button" data-room="${k}">${n}</button>`).join('<span aria-hidden="true">·</span>')}</span>`;
     foot.insertBefore(door, row.nextSibling);
     door.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation(); const w = cur(); if (!w) return;
@@ -11137,7 +11174,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   // Collage (the board canvas, js/cut.js) and Contact sheet (the automatic layout, js/details.js), beside Tear sheet in the Saved view
   const tear = document.getElementById('exportTearSheetBtn');
   if (tear) { const bc = document.createElement('button'); bc.className = 'text-action'; bc.id = 'boardCanvasBtn'; bc.type = 'button'; bc.textContent = 'Open in Studio';
-    bc.dataset.tip = 'Opens this board in the Studio, on Collage: lay its works and cut details out by hand, add ready-cut pieces, save it as one picture.';
+    bc.dataset.tip = 'Opens this board in the Studio, on the Canvas: lay its works out by hand, add details and lines of writing, save it as one picture.';
     tear.parentNode.insertBefore(bc, tear.nextSibling);
     bc.addEventListener('click', (e) => { e.stopPropagation(); window.pvStudioRoom({ tool: 'collage', board: (typeof state !== 'undefined' && state.activeStack) || 'ALL' }); });   // the board's collage is the Studio's Collage tool now (20 Dec 2026)
     const cb = document.createElement('button'); cb.className = 'text-action'; cb.id = 'collageBtn'; cb.type = 'button'; cb.textContent = 'Tear sheet';
