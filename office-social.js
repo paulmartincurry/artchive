@@ -132,16 +132,24 @@
   async function upload(canvas, file) { const b = await K.blobOf(canvas, 'image/jpeg', 0.92);
     const r = await fetch(BF + 'up/uploads', { method: 'POST', headers: { Authorization: 'Bearer ' + bfKey(), 'Tus-Resumable': '1.0.0', 'Content-Type': 'application/offset+octet-stream', 'Upload-Length': String(b.size), 'Upload-Metadata': `filename ${b64(file)},organizationId ${b64(BUF.org)}` }, body: b }).catch(() => null);
     const j = r && await r.json().catch(() => null); if (!r || !r.ok || !j || !j.id) throw r && r.status === 403 ? 'The Buffer key needs permission to upload media' : 'A slide did not upload' + (r ? ' (' + r.status + ')' : ''); return j.id; }
+  // the board by its name; Pinterest gets it made the first time a pin needs it
+  async function boardOf(c, name) { c.metadata = c.metadata || {}; const same = B => (B || []).find(x => x.name.trim().toLowerCase() === name.toLowerCase());
+    let b = same(c.metadata.boards); if (b) return b;
+    const r = (await gql('mutation($i: CreatePinterestBoardInput!) { createPinterestBoard(input: $i) { __typename ... on CreatePinterestBoardSuccess { board { serviceId name } } ... on MutationError { message } } }', { i: { channelId: c.id, name } })).createPinterestBoard;
+    if (r.board) { c.metadata.boards = (c.metadata.boards || []).concat(r.board); return r.board; }
+    // made on Pinterest itself since Buffer last looked
+    const f = (await gql('mutation($i: RefreshPinterestBoardsInput!) { refreshPinterestBoards(input: $i) { __typename ... on RefreshPinterestBoardsSuccess { boards { serviceId name } } ... on MutationError { message } } }', { i: { channelId: c.id } })).refreshPinterestBoards;
+    if (f.boards) c.metadata.boards = f.boards; b = same(f.boards); if (b) return b; throw 'the board ' + name + ' could not be made. ' + (r.message || ''); }
   async function place(p, n) { const c = BUF.ch[n], file = K.ascii(p.title || p.id), alt = w => [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ').slice(0, 480);
     if (n === 'ig' && c.type === 'profile') throw 'Instagram is a personal account. Switch it to business or creator.';
-    let assets;
+    const board = n === 'pin' ? await boardOf(c, p.board) : null; let assets;
     if (n === 'pin') assets = [{ image: { id: await upload(await pinCard(p), file + '-pin.jpg'), metadata: { altText: works(p)[0] ? alt(works(p)[0]) : p.title || 'The Open Artchive' } } }];
     else { if (!p._up) { const L = plan(p); p._up = []; for (let i = 0; i < L.length; i++) p._up.push(await upload(await L[i](), file + '-' + (i + 1) + '.jpg')); }
       assets = p._up.map((id, i) => ({ image: { id, metadata: { altText: `${p.title || 'The Open Artchive'}, picture ${i + 1} of ${p._up.length}` } } })); }
     const metadata = {};
     if (n === 'ig') metadata.instagram = { type: 'post', shouldShareToFeed: true };
     if (n === 'tt') { metadata.tiktok = { title: String(p.title || '').slice(0, 90) }; }
-    if (n === 'pin') { const B = (c.metadata && c.metadata.boards) || [], b = B.find(x => x.name === p.board) || B[0]; if (!b) throw 'Pinterest has no board to pin to'; metadata.pinterest = { boardServiceId: b.serviceId, title: pinTitle(p), url: linkOf(p) }; }
+    if (n === 'pin') { metadata.pinterest = { boardServiceId: board.serviceId, title: pinTitle(p), url: linkOf(p) }; }
     const r = (await gql('mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }',
       { i: { channelId: c.id, text: words4(p, n), schedulingType: 'automatic', mode: 'customScheduled', dueAt: due(p.date, n === 'ig' ? p.at : p[n]).toISOString(), assets, metadata } })).createPost;
     if (!r.post) throw r.__typename === 'LimitReachedError' ? 'full' : r.message || 'Buffer refused the post'; return r.post.id; }
@@ -166,8 +174,9 @@
           // unlocked or changed while it was going up: take it back out
           const now = saved()[p.id]; if (!now || !now.lock) { if (p.bf && p.bf[n]) await drop({ [n]: p.bf[n] }).catch(() => {}); break; }
           put(p); O.cal.keep(); if (p.err) break; } }
+      const now = open && saved()[open.id]; if (now && now.lock && now.err) { open.err = now.err; say(now.err); } else {
       const off = Object.keys(NET).filter(n => !BUF.ch[n]).map(n => NET[n][0]);
-      say((off.length ? off.join(' and ') + (off.length > 1 ? ' are' : ' is') + ' not connected in Buffer. ' : '') + (left ? 'Buffer is full for now. The other locked posts go up by themselves when this page is open.' : ''));
+      say((off.length ? off.join(' and ') + (off.length > 1 ? ' are' : ' is') + ' not connected in Buffer. ' : '') + (left ? 'Buffer is full for now. The other locked posts go up by themselves when this page is open.' : '')); }
     } catch (e) { say(typeof e === 'string' ? e + '.' : 'Buffer could not be read.'); }
     busy = false; if (again) { again = false; sync(); } }
   async function drop(bf) { for (const n of Object.keys(bf)) { const r = (await gql('mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on MutationError { message } } }', { i: { id: bf[n] } })).deletePost;
