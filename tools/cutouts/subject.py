@@ -5,7 +5,7 @@ marks what stands out; SAM 2.1 tiny is asked for the thing in that spot; where t
 Where they don't, nothing is kept and the Canvas goes by the boxes.
 
   python3 tools/cutouts/subject.py U2NET.onnx MODEL_DIR OUT_DIR --part 0/3      # resumable: a work whose file exists is skipped
-  python3 tools/cutouts/subject.py --merge SUBJECT_DIR MASK_DIR OUT_DIR         # one file a work, ready for the bucket's cut/
+  python3 tools/cutouts/subject.py --merge DIR [DIR ...] OUT_DIR                 # one file a work, ready for the bucket's cut/
 
 Writes OUT_DIR/<id>.json: {} or {"*": {"c": region, "b": the subject's box, "q": how far the two agree, "m": base64 WebP}}, as masks.py does.
 """
@@ -49,12 +49,13 @@ def subject(im, U, enc, dec):
     return {'c': [round(c[0] / W, 4), round(c[1] / H, 4), round(c[2] / W, 4), round(c[3] / H, 4)], 'b': [round(float(t), 4) for t in b], 'q': round(q, 2), 'm': base64.b64encode(buf.getvalue()).decode()}
 
 
-def merge(sub, masks, out):
-    n = 0
-    for f in sorted(set(os.listdir(sub)) | set(os.listdir(masks))):
+def merge(*dirs):
+    # the workflow's parts too: a work's subject and its boxed things can sit in two different parts, so never upload a part alone
+    *dirs, out = dirs; n = 0; os.makedirs(out, exist_ok=True)
+    for f in sorted(set().union(*map(os.listdir, dirs))):
         if not f.endswith('.json'): continue
         r = {}
-        for d in (sub, masks):
+        for d in dirs:
             p = os.path.join(d, f)
             if os.path.exists(p): r.update({k: v for k, v in json.load(open(p)).items() if 'm' in v})
         t = json.dumps(r, separators=(',', ':')); p = os.path.join(out, f)
@@ -63,7 +64,7 @@ def merge(sub, masks, out):
 
 
 def main():
-    if sys.argv[1:2] == ['--merge']: return merge(*sys.argv[2:5])
+    if sys.argv[1:2] == ['--merge']: return merge(*sys.argv[2:])
     import onnxruntime as ort
     a = argparse.ArgumentParser(); a.add_argument('u2net'); a.add_argument('models'); a.add_argument('out')
     a.add_argument('--part', default='0/1'); a.add_argument('--threads', type=int, default=1); a.add_argument('--limit', type=int, default=0); a.add_argument('--ids', default=''); a.add_argument('--new', action='store_true')
