@@ -3139,19 +3139,15 @@ body.light-wall .pv-pile-menu{border-color:rgba(0,0,0,.16)}@media (hover: hover)
 .pv-cut-chip:disabled{opacity:.25;cursor:default}
 .pv-cut-q{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid rgba(236,234,228,.3);color:inherit;font:400 var(--fs-ui) var(--sans);padding:7px 0;outline:none;margin-top:4px}
 .pv-cut-q:focus{border-bottom-color:rgba(236,234,228,.7)}
-.pv-cut-res,.pv-cut-kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:4px;margin-top:8px}
-.pv-cut-res{grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:5px;max-height:280px;overflow-y:auto}
-.pv-cut-res button img{width:100%;height:100%;object-fit:cover;display:block}
-.pv-cut-res button{overflow:hidden}
-.pv-cut-res button.pv-cut-bx{box-shadow:inset 0 0 0 1px rgba(236,234,228,.28)}
+.pv-cut-kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:4px;margin-top:8px}
 .pv-cut-qm{margin-top:8px;background:none;border:0;color:var(--text-muted);font:500 var(--fs-label)/1 var(--sans);letter-spacing: var(--ui-track);text-transform:uppercase;padding:6px 0;cursor:pointer}
 @media (hover: hover) { .pv-cut-qm:hover {color:var(--text,#eceae4)} }
 .pv-cut.pv-cut-away{display:none}
-.pv-cut-res:empty,.pv-cut-kit:empty{display:none}
-.pv-cut-res button,.pv-cut-kit button{position:relative;aspect-ratio:1;padding:0;border:1px solid transparent;background:#1a1a1a center/cover no-repeat;cursor:pointer}
-@media (hover: hover) { .pv-cut-res button:hover, .pv-cut-kit button:hover {border-color:rgba(236,234,228,.5)} }
+.pv-cut-kit:empty{display:none}
+.pv-cut-kit button{position:relative;aspect-ratio:1;padding:0;border:1px solid transparent;background:#1a1a1a center/cover no-repeat;cursor:pointer}
+@media (hover: hover) { .pv-cut-kit button:hover {border-color:rgba(236,234,228,.5)} }
 .pv-cut-kit button.on{box-shadow:inset 0 -2px 0 rgba(236,234,228,.85)}
-.pv-cut-res button.cx::after,.pv-cut-kit button.cx::after{content:'';position:absolute;right:3px;top:3px;width:5px;height:5px;border-radius:50%;background:rgba(236,234,228,.85)}
+.pv-cut-kit button.cx::after{content:'';position:absolute;right:3px;top:3px;width:5px;height:5px;border-radius:50%;background:rgba(236,234,228,.85)}
 .pv-cut-kit button.lk{border-color:var(--accent,#b33a2c)}
 .pv-cut-kit button.sel{outline:1px solid #eceae4;outline-offset:1px}
 .pv-cut-kit button.lk::after{content:'';position:absolute;left:3px;bottom:3px;width:6px;height:6px;background:var(--accent,#b33a2c)}
@@ -3335,7 +3331,43 @@ html:root .pv-cut-spin { min-height: 40px; padding: 0; border-color: var(--borde
 html:root .pv-cut :is(.pv-cut-last, [data-clear]) { margin: -8px 0; }
 .pv-sroom[data-now="collage"] .pv-rm-q { display: none; }
 html:root .pv-dx-side .pv-st-body > * { flex: none; }
-html:root .pv-cut .pv-cut-res { gap: 8px; max-height: none; }
+/* Collage results (Paul, 21 Dec 2026): each one whole, with its name under it; a detail opens big beside the artwork it is from */
+html:root .pv-cut .pv-cut-res { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 20px 12px; }
+html:root .pv-cut .pv-cut-res:empty { display: none; }
+.pv-cut-gh { grid-column: 1 / -1; font: 500 var(--fs-label)/1.2 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); }
+.pv-cut-gh ~ .pv-cut-gh { padding-top: 20px; border-top: 1px solid var(--border); }
+.pv-cut-res button { display: block; min-width: 0; padding: 0; background: none; border: 0; color: inherit; text-align: left; cursor: pointer; }
+.pv-cut-fr { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; margin-bottom: 8px; padding: 6px; box-sizing: border-box; border: 1px solid var(--border); }
+.pv-cut-fr > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pv-cut-cr { position: relative; display: block; overflow: hidden; }
+.pv-cut-cr img { position: absolute; max-width: none; object-fit: fill; }
+.pv-cut-res b, .pv-cut-from b { display: block; font: 500 var(--fs-ui)/1.35 var(--sans); color: var(--text); }
+.pv-cut-res b { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.pv-cut-res i, .pv-cut-from i { display: block; font: 400 var(--fs-ui)/1.35 var(--sans); color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (hover: hover) { .pv-cut-res button:hover .pv-cut-fr { border-color: var(--text-muted); } }
+.pv-cut-look { position: absolute; inset: 0; right: var(--rm-side); z-index: 7; display: flex; align-items: center; justify-content: center; padding: 28px; background: rgba(0,0,0,.72); animation: pvFoldIn var(--t-pop) var(--ease); }
+.pv-cut-look[hidden] { display: none; }
+.pv-cut-lk { position: relative; display: flex; gap: 28px; align-items: stretch; max-width: 100%; padding: 28px; box-sizing: border-box; background: var(--bg, #0b0b0c); border: 1px solid var(--border); }
+.pv-cut-lx { position: absolute; top: 6px; right: 8px; z-index: 1; width: 36px; height: 36px; padding: 0; background: none; border: 0; color: var(--text-muted); font: 1.4rem/1 var(--sans); cursor: pointer; }
+.pv-cut-big, .pv-cut-sm { position: relative; display: block; flex: none; padding: 0; border: 0; background: none; overflow: hidden; cursor: pointer; aspect-ratio: var(--a); }
+.pv-cut-big { width: min(420px, 40vw, calc(52vh * var(--a))); align-self: center; }
+.pv-cut-big img { position: absolute; max-width: none; }
+.pv-cut-sm { width: min(180px, calc(24vh * var(--a))); }
+.pv-cut-sm img { display: block; width: 100%; height: 100%; }
+.pv-cut-sm span { position: absolute; box-shadow: 0 0 0 1px #fff, 0 0 0 2px rgba(0,0,0,.6), 0 0 0 2000px rgba(0,0,0,.45); }
+.pv-cut-from { width: 200px; display: flex; flex-direction: column; gap: 20px; padding-top: 20px; }
+.pv-cut-from em { display: block; margin-bottom: 6px; font: 500 var(--fs-label)/1.2 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); }
+.pv-cut-from i { white-space: normal; }
+.pv-cut-from .pv-dx-acts { margin-top: auto; gap: 8px; }
+.pv-cut-from .pv-dx-acts button { min-height: 40px; }
+@media (max-width: 720px) {
+  .pv-cut-look { position: fixed; right: 0; bottom: 64px; padding: 14px; }
+  .pv-cut-lk { flex-direction: column; gap: 18px; width: 100%; max-height: 100%; overflow-y: auto; padding: 44px 20px 20px; }
+  .pv-cut-big { width: min(100%, calc(34vh * var(--a))); }
+  .pv-cut-from { width: 100%; display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; padding-top: 0; }
+  .pv-cut-sm { width: min(110px, calc(16vh * var(--a))); }
+  .pv-cut-from .pv-dx-acts { grid-column: 1 / -1; margin: 0; }
+}
 html:root .pv-cut .pv-cut-qm { align-self: flex-start; }
 html:root .pv-cut .pv-cut-spin + .pv-dx-note { margin-top: -8px; }
 html:root :is(.pv-cut-q, .pv-rm-q):is(:focus, :focus-visible) { outline: none !important; border-bottom-color: var(--text); }
@@ -3354,6 +3386,7 @@ html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
   .pv-rm-ph input { padding: 4px 0 16px; }
   html.pv-in-room .pv-dip:not(.pv-sroom) { top: var(--rm-top); left: var(--rm-rail); bottom: var(--rm-tray); }
   html:root .pv-dx { padding: 0; }
+  html:root .pv-cut .pv-cut-res { max-height: 50vh; overflow-y: auto; scrollbar-width: thin; }   /* the settings for the chosen piece stay in reach */
   html:root .pv-dx-in { max-width: none; gap: 0; align-items: stretch; }
   html:root .pv-dx-pv { padding: 40px var(--rm-pad); box-sizing: border-box; border-right: 1px solid var(--border); }
   html:root .pv-dx-pv canvas, html:root .pv-de-wrap { --h: calc(100vh - var(--rm-top) - var(--rm-tray) - 80px); max-height: var(--h); width: min(100%, calc(var(--h) * var(--ar, 1))); }
@@ -11018,7 +11051,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="8111b5e395">
+<script id="pvDoors" data-jsv="bc60d933e1">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #studio and

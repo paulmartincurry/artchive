@@ -281,7 +281,7 @@
     cbody.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.add) { add(b.dataset.add, true, false); return; }
-      if (b.dataset.cut) { cutBox(b.dataset.cut, b.dataset.cutn); return; }
+      if (b.dataset.cut) { lookAt(b.dataset.cut, b.dataset.cutn); return; }
       if (b.dataset.qmore) { QN += 12; results(); return; }
       if (b.dataset.re) { const ks = Object.keys(LAYOUTS); K.layout = K.arranged ? ks[(ks.indexOf(K.layout) + 1) % ks.length] : (LAYOUTS[K.layout] ? K.layout : 'hero'); K.arranged = 1; relayAll(); save(); draw(); side(); return; }
       if (b.dataset.last) { const L = PB['*last'] || []; if (K.pieces.length > 1) PB['*last'] = K.pieces.map(packP); else delete PB['*last']; lay(L); return; }
@@ -291,6 +291,7 @@
         if (k === 'layout' || k === 'fmt') { relayAll(); save(); draw(); side(); } else { draw(); side(); } return; }
       if (b.dataset.a) return act(b.dataset.a);
     });
+    cbody.querySelector('.pv-cut-res').addEventListener('error', (e) => { const b = e.target.closest && e.target.closest('button'); if (b) b.remove(); }, true);   // a picture that won't load can't come in either
     let qt = 0; const qel = cbody.querySelector('.pv-cut-q');
     qel.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { Q = qel.value.trim(); QN = 12; QL = null; results(); }, 220); });
     cbody.addEventListener('change', (e) => { const c = e.target.dataset && e.target.dataset.c; if (c) { K[c] = e.target.checked; save(); draw(); } });
@@ -370,18 +371,45 @@
     for (const v of L) { const w = byId().get(v[0]); if (!isArt(w) || BAD.has(v[0]) || seen.has(v[0])) continue; seen.add(v[0]); out.push(v); if (out.length >= 8) break; }
     return out;
   }
-  function boxTile(v) {
-    const w = byId().get(v[0]), [x0, y0, x1, y1] = v[2], ar = +w.ar || 1, bw = x1 - x0, bh = y1 - y0;
-    // the whole picture, scaled so the box covers the square tile
-    let W, H; if (bw * ar >= bh) { H = 1 / bh; W = H * ar; } else { W = 1 / bw; H = W / ar; }
-    const L = -x0 * W + (1 - bw * W) / 2, T = -y0 * H + (1 - bh * H) / 2, f = (n) => (n * 100).toFixed(2) + '%';
-    const lab = `The ${v[1]}, from ${w.title || ''}`;
-    return `<button type="button" role="listitem" class="pv-cut-bx" data-cut="${esc(v[0])}" data-cutn="${esc(v[1])}" data-tip="${esc(lab)}" aria-label="Cut out ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async" style="position:absolute;width:${f(W)};height:${f(H)};left:${f(L)};top:${f(T)};max-width:none;object-fit:fill"></button>`;
+  // the piece a tap brings in: the thing with a little room round it
+  function boxCrop(b) { const [x0, y0, x1, y1] = b, px = (x1 - x0) * .06, py = (y1 - y0) * .06; return [Math.max(0, x0 - px), Math.max(0, y0 - py), Math.min(1, x1 + px), Math.min(1, y1 + py)]; }
+  // Every result shows whole, never cropped to a square, with its title and maker under it (Paul, 21 Dec 2026: "make it easier to see what artwork you are bringing in")
+  function tile(w, attr, say, pic) {
+    return `<button type="button" role="listitem" ${attr} aria-label="${esc(say)}"><span class="pv-cut-fr">${pic}</span><b>${esc(w.title || 'Untitled')}</b><i>${esc(w.artist || '')}</i></button>`;
   }
+  function boxTile(v) {
+    const w = byId().get(v[0]), c = boxCrop(v[2]), bw = c[2] - c[0], bh = c[3] - c[1], a = bw * (+w.ar || 1) / bh, f = (n) => (n * 100).toFixed(2) + '%';
+    const src = Math.min(bw, bh) < .4 ? w.imageUrl : thumb(w);   // a small part of a small picture is a smear, so those read the larger file
+    return tile(w, `data-cut="${esc(v[0])}" data-cutn="${esc(v[1])}"`, `The ${v[1]} from ${[w.title, w.artist].filter(Boolean).join(', ')}`,
+      `<span class="pv-cut-cr" style="width:${f(Math.min(1, a))};height:${f(Math.min(1, 1 / a))}"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" style="width:${f(1 / bw)};height:${f(1 / bh)};left:${f(-c[0] / bw)};top:${f(-c[1] / bh)}"></span>`);
+  }
+  // A detail opens first (Paul, 21 Dec 2026): the thing big, the full artwork small beside it with the spot marked, and either one can come in
+  let look = null, lookV = null;
+  function lookHide() { if (look) look.hidden = true; lookV = null; }
+  function lookAt(id, name) {
+    const w = byId().get(id), v = ((BOX || {})[name] || []).find(x => x[0] === id); if (!w || !v) return;
+    if (!look) {
+      look = document.createElement('div'); look.className = 'pv-cut-look'; look.hidden = true; look.setAttribute('role', 'dialog');
+      root.querySelector('.pv-dx').appendChild(look);
+      look.addEventListener('click', (e) => { const b = e.target.closest('[data-look]'), V = lookV; if (!b && e.target !== look) return; lookHide();
+        if (b && V) { if (b.dataset.look === 'cut') cutBox(V[0], V[1]); else if (b.dataset.look === 'whole') add(V[0], true, false); } });
+    }
+    lookV = v; const c = boxCrop(v[2]), bw = c[2] - c[0], bh = c[3] - c[1], ar = +w.ar || 1, f = (n) => (n * 100).toFixed(2) + '%';
+    const im = `style="width:${f(1 / bw)};height:${f(1 / bh)};left:${f(-c[0] / bw)};top:${f(-c[1] / bh)}"`;
+    look.setAttribute('aria-label', `The ${v[1]}, from ${w.title || ''}`);
+    look.innerHTML = `<div class="pv-cut-lk"><button type="button" class="pv-cut-lx" data-look="no" aria-label="Close">×</button>
+      <button type="button" class="pv-cut-big" data-look="cut" aria-label="Add the ${esc(v[1])}" style="--a:${(bw * ar / bh).toFixed(4)}"><img src="${esc(w.imageUrl)}" alt="" ${im}></button>
+      <div class="pv-cut-from"><button type="button" class="pv-cut-sm" data-look="whole" aria-label="Add the whole artwork" style="--a:${ar}"><img src="${esc(thumb(w))}" alt=""><span style="left:${f(c[0])};top:${f(c[1])};width:${f(bw)};height:${f(bh)}"></span></button>
+        <div><em>From</em><b>${esc(w.title || 'Untitled')}</b><i>${esc([w.artist, w.dateLabel || w.date].filter(Boolean).join(', '))}</i></div>
+        <div class="pv-dx-acts"><button type="button" class="pv-dx-main" data-look="cut">Add the ${esc(v[1])}</button><button type="button" data-look="whole">Add the whole artwork</button></div></div></div>`;
+    look.hidden = false; try { look.querySelector('.pv-dx-main').focus({ preventScroll: true }); } catch (e) {}
+    // the larger file, when there is one, replaces the first picture once it has arrived
+    try { const big = window.pvBigSrc && window.pvBigSrc(w, 1); if (big && big !== w.imageUrl) { const n = new Image(); n.onload = () => { if (lookV === v && Math.abs(n.naturalWidth / n.naturalHeight / ar - 1) < .02) look.querySelector('.pv-cut-big img').src = big; }; n.src = big; } } catch (e) {}
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && look && !look.hidden && root && !root.hidden) { e.preventDefault(); e.stopImmediatePropagation(); lookHide(); } }, true);
   async function cutBox(id, name) {
     const w = byId().get(id), v = (BOX[name] || []).find(x => x[0] === id); if (!w || !v || !window.pvDetailSave) return;
-    const [x0, y0, x1, y1] = v[2], px = (x1 - x0) * .06, py = (y1 - y0) * .06;
-    const c = [Math.max(0, x0 - px), Math.max(0, y0 - py), Math.min(1, x1 + px), Math.min(1, y1 + py)];
+    const c = boxCrop(v[2]);
     const d = await window.pvDetailSave(w, c, ((c[2] - c[0]) * (+w.ar || 1)) / (c[3] - c[1]));
     if (!d || typeof d !== 'object') { msg(d === 'full' ? 'Your saved details are full. Remove a few and try again.' : 'That picture’s host won’t let the browser cut it.'); return; }
     BY = null; add(d.id, true, false);
@@ -393,7 +421,11 @@
     if (!QL) { QL = find(Q);
       // the meaning order, as on the wall: words first, then the same search again once the model has read the query
       const q = Q; try { const S = window.pvSem; if (S && S.embedQuery && Q.length >= 3) Promise.resolve(S.embedQuery(q, true)).then(() => { if (Q === q && !root.hidden) { const L = find(q); if (L.length) { QL = L; results(); } } }).catch(() => {}); } catch (e) {} }
-    el.innerHTML = BH.map(boxTile).join('') + QL.slice(0, Math.max(4, QN - BH.length)).map(w => { const lab = [w.title, w.artist].filter(Boolean).join(', '); return `<button type="button" role="listitem" data-add="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="Add ${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async"></button>`; }).join('');
+    const whole = QL.slice(0, Math.max(4, QN - BH.length));
+    const hd = (t) => `<div class="pv-cut-gh" role="presentation">${esc(t)}</div>`;
+    // two kinds of result, said plainly: the thing cut out of a picture, and the picture itself
+    el.innerHTML = (BH.length ? hd('Just the ' + (BH.every(v => v[1] === BH[0][1]) ? BH[0][1] : sing(Q))) + BH.map(boxTile).join('') : '')
+      + (whole.length ? (BH.length ? hd('The whole artwork') : '') + whole.map(w => tile(w, `data-add="${esc(w.id)}"`, 'Add ' + [w.title, w.artist].filter(Boolean).join(', '), `<img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async">`)).join('') : '');
     nt.hidden = QL.length + BH.length > 0; nt.textContent = QL.length + BH.length ? '' : 'Nothing found for that. Try one plain word.';
     mb.hidden = QL.length <= Math.max(4, QN - BH.length);
   }
@@ -459,7 +491,7 @@
     } else { draw(); side(); }
   }
   function close() {
-    if (!root || root.hidden) return; root.hidden = true; root.classList.remove('pv-cut-away'); document.documentElement.style.overflow = ''; sel = -1;
+    if (!root || root.hidden) return; lookHide(); root.hidden = true; root.classList.remove('pv-cut-away'); document.documentElement.style.overflow = ''; sel = -1;
     try { if (location.hash === '#cut') history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
     if (dirty) { dirty = 0; try { if (state.onlySaved) filterWorks(true); } catch (e) {} }
   }
