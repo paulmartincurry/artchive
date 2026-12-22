@@ -111,7 +111,7 @@ Square corners everywhere. Hairline borders, never shadows for structure. Panels
 | Chip | a choice | hairline box, sentence case; **oxblood line when on** | Tone, 8 × 10, Paper |
 | Text | leave, or a quiet extra | tracked caps, no box | Source record |
 
-A choice that is on gets the oxblood line and stays in the text colour. In the open work (**decided** 20 Dec 2026) art shows one Studio button (outlined, the A-frame icon) with the tool names under it as text shortcuts (Looks · Vector · Details · Collage), then Download (filled), Print and Share (outlined), Source record (text); writing has Print. (Pair was removed on 21 Dec 2026, Paul.) In the room a tool that is on gets the oxblood line on the rail, as every other choice.
+A choice that is on gets the oxblood line and stays in the text colour. In the open work (**decided** 20 Dec 2026) art shows one Studio button (outlined, the A-frame icon) with the tool names under it as text shortcuts (Looks · Vector · Details · Canvas), then Download (filled), Print and Share (outlined), Source record (text); writing has Print. (Pair was removed on 21 Dec 2026, Paul.) In the room a tool that is on gets the oxblood line on the rail, as every other choice.
 
 ## 9. Icons
 

@@ -1,5 +1,5 @@
 // The Studio room (Paul, 19 Dec 2026: "wall, then the artwork, then the studio of the artwork"). One room holds every making
-// tool: Looks (the old Studio effects), Vector, Details and Collage, down a rail on the left, with what the
+// tool: Looks (the old Studio effects), Vector, Details and the Canvas (Collage until 21 Dec 2026), down a rail on the left, with what the
 // visitor has saved along the bottom. Print stays outside: it is the exit. The tools themselves are the same files as before
 // (js/studio.js, vector.js, details.js, cut.js); while the room is open, html.pv-in-room moves their full-screen
 // panels into the room's stage, hides their own close buttons, and the room opens and closes them as you switch.
@@ -7,7 +7,7 @@
 // (Saved, the wall, or a search). It never reopens the last visit's picture (Paul, 21 Dec 2026). Addresses: #studio, #studio/<slug>/<tool>, and #studio/<slug>/<tool>/<settings> where settings is
 // base64url JSON that the tool reads back (the room's Copy link writes it). #cut still works and lands in the room.
 // Along the bottom is Saved, the same list as the Saved view. "Save this" keeps a Looks or Vector result there as a made piece:
-// a saved detail record (isDetail, detailOf, made) with the picture as a JPEG data address, so every tool, boards and Collage
+// a saved detail record (isDetail, detailOf, made) with the picture as a JPEG data address, so every tool, boards and the Canvas
 // can use it. Like saved details, made pieces live in this browser only.
 (function () {
   if (window.pvSRoom) return;
@@ -16,14 +16,14 @@
     looks: '<path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/>',
     vector: '<path d="M5 19C8 9 16 15 19 5"/><rect x="3" y="17" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/><path d="M9 8h6"/>',
     details: '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><rect x="9" y="9" width="6" height="6"/>',
-    collage: '<rect x="3" y="5" width="10" height="9" transform="rotate(-6 8 9.5)"/><rect x="10" y="10" width="11" height="9" transform="rotate(5 15.5 14.5)"/>',
+    collage: '<path d="M4 3h16v18H4z"/><path d="M7.500 6.500h6v7h-6zM11 17h5.500M16.500 9v4.500"/>',
     print: '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>'
   };
   const TOOLS = [
     ['looks', 'Looks', 'Effects and print looks: riso, halftone, stencil, dither, cross-stitch and more'],
     ['vector', 'Vector', 'Trace the picture into shapes or lines, as SVG'],
     ['details', 'Details', 'Cut parts of the picture out and keep them on a board'],
-    ['collage', 'Collage', 'Lay pieces out on one sheet, from a board, Saved or a search']
+    ['collage', 'Canvas', 'Put art, details and lines of writing on one sheet']   // the key stays `collage` in code; links say canvas and old ones still open
   ];
   const TOOL = Object.fromEntries(TOOLS.map(t => [t[0], t]));
   const MAKERS = { looks: 1, vector: 1 };   // tools whose result can be saved as a piece
@@ -49,7 +49,9 @@
 
   // ---- what is at hand: Saved, or today's wall ----
   try { localStorage.removeItem('pvTable'); } catch (e) {}   // the table is gone (Paul, 21 Dec 2026); Saved does its job
-  function savedWorks() { try { return [...(state.savedIds || [])].reverse().map(id => byId().get(id)).filter(isArt); } catch (e) { return []; } }
+  // the Canvas takes saved lines of writing too; the other tools work on pictures
+  const isLine = (w) => !!(w && w.itemType === 'literature' && (w.hook || w.quote));
+  function savedWorks(all) { try { return [...(state.savedIds || [])].reverse().map(id => byId().get(id)).filter(w => isArt(w) || (all && isLine(w))); } catch (e) { return []; } }
   function todayWorks() {
     let L = []; try { L = (state.currentList && state.currentList.length ? state.currentList : SEED_WORKS) || []; } catch (e) { L = []; }
     return L.filter(w => isArt(w) && !w.isDetail).slice(0, 60);
@@ -110,8 +112,8 @@
   function setTray(on) { R.tray = !!on; root.classList.toggle('pv-rm-trayon', R.tray); root.querySelectorAll('.pv-rm-tg').forEach(b => b.setAttribute('aria-expanded', R.tray ? 'true' : 'false')); }
 
   function pickPiece(w) {
-    if (R.tool === 'collage' && window.pvCut && window.pvCut.add) {   // Collage: a saved piece goes onto the sheet
-      window.pvCut.add(w.id, true, false); flash('Added to the collage.'); return;
+    if (R.tool === 'collage' && window.pvCut && window.pvCut.add) {   // Canvas: a saved piece goes onto the sheet
+      window.pvCut.add(w.id, true, false); flash('Added to the canvas.'); return;
     }
     R.w = w;
     if (mob()) setTray(false);
@@ -245,6 +247,7 @@
   function piece(w, wall) {   // wall: at its own shape, for the mini wall (Paul, 21 Dec 2026)
     const tag = w.made === 'Original' ? '' : w.made ? esc(w.made) : w.isDetail ? 'Detail' : '';
     const lab = [w.title, w.isDetail ? '' : w.artist].filter(Boolean).join(', ');
+    if (isLine(w)) return `<div class="pv-rm-pw" role="listitem"><button type="button" class="pv-rm-p pv-rm-pl" data-id="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="${esc(lab)}"><q>${esc(window.pvQuote ? window.pvQuote(w.hook || w.quote, 60) : w.title)}</q></button></div>`;
     return `<div class="pv-rm-pw" role="listitem"${wall ? ` style="--a:${Math.max(.55, Math.min(2.4, +w.ar || .8)).toFixed(3)}"` : ''}><button type="button" class="pv-rm-p${R.w && R.w.id === w.id ? ' on' : ''}" data-id="${esc(w.id)}" data-tip="${esc(lab)}" aria-label="${esc(lab)}"><img src="${esc(thumb(w))}" alt="" loading="lazy" decoding="async">${tag ? `<em>${tag}</em>` : ''}</button></div>`;
   }
   function search(q) {
@@ -258,7 +261,7 @@
     }
     return out;
   }
-  // no picture in the room yet: the stage is a choice of them (every tool but Collage works on one picture)
+  // no picture in the room yet: the stage is a choice of them (every tool but the Canvas works on one picture)
   const picking = () => R.open && !R.w && R.tool !== 'collage';
   function drawPick() {
     if (!pickEl) return;
@@ -276,7 +279,7 @@
       lab.textContent = L.length ? 'Found' : 'Nothing found';
       strip.innerHTML = L.map(w => piece(w)).join('');
     } else {
-      const sv = savedWorks().slice(0, 60), L = sv.length ? sv : todayWorks().slice(0, 12);
+      const sv = savedWorks(R.tool === 'collage').slice(0, 60), L = sv.length ? sv : todayWorks().slice(0, 12);
       const html = L.map(w => piece(w)).join('');
       lab.textContent = R.tool === 'collage' ? 'Tap to add' : sv.length ? 'Saved' : 'On the wall';
       strip.innerHTML = html;
@@ -330,17 +333,17 @@
       if (t === 'collage') {
         const K = window.pvCut.state(), k = {};
         Object.keys(K).forEach(n => { if (n !== 'pieces' && n !== 'themes' && n !== 'saved') k[n] = K[n]; });
-        return { k, pieces: K.pieces.filter(p => shareable(p.id)).map(p => ({ id: p.id, x: r4(p.x), y: r4(p.y), s: r4(p.s), r: Math.round(p.r || 0), f: p.f ? 1 : 0, w: p.whole ? 1 : 0 })) };
+        return { k, pieces: K.pieces.filter(p => shareable(p.id)).map(p => ({ id: p.id, x: r4(p.x), y: r4(p.y), s: r4(p.s), r: Math.round(p.r || 0), f: p.f ? 1 : 0, w: p.whole ? 1 : 0, t: p.t ? 1 : undefined, n: p.n ? Math.round(p.n * 10) / 10 : undefined, c: p.c || undefined })) };
       }
     } catch (e) {}
     return null;
   }
   function addr(withSet) {
     const s = withSet ? snap() : null;
-    const head = R.tool === 'collage' && !R.w ? '#studio/-/collage' : '#studio/' + slugOf(R.w) + '/' + R.tool;
+    const head = R.tool === 'collage' ? '#studio/' + (R.w ? slugOf(R.w) : '-') + '/canvas' : '#studio/' + slugOf(R.w) + '/' + R.tool;
     return head + (s ? '/' + b64e(s) : '');
   }
-  function hashNow() { if (!R.open) return; try { if (!/^#cut/.test(location.hash)) history.replaceState(history.state, '', location.pathname + location.search + addr(false)); } catch (e) {} }
+  function hashNow() { if (!R.open) return; try { history.replaceState(history.state, '', location.pathname + location.search + addr(false)); } catch (e) {} }
   async function copyLink(btn) {
     const host = /(^|\.)openartchive\.com$/.test(location.hostname) || /^(localhost|127\.)/.test(location.hostname) ? location.origin + location.pathname : 'https://openartchive.com/';
     const u = host + addr(true);
@@ -359,7 +362,7 @@
     // slugs arrive with data/detail.json; a link that lands cold waits for it
     if (sl && !w && window.pvEnsureDetail) { try { await window.pvEnsureDetail(); } catch (e) {} BS = null; w = bySlug(sl); }
     const set = m[3] ? b64d(m[3]) : null;
-    const tool = TOOL[m[2]] ? m[2] : 'looks';
+    const tool = m[2] === 'canvas' ? 'collage' : TOOL[m[2]] ? m[2] : 'looks';
     if (R.open) { R.w = isArt(w) ? w : null; return use(tool, set); }
     return open({ w: w || undefined, tool, set });
   }
