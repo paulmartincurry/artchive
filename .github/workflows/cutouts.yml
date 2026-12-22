@@ -3,17 +3,25 @@
 name: Cutouts
 on:
   workflow_dispatch:
+    inputs:
+      parts:
+        description: Which of the 24 parts to run, as a list
+        default: '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]'
+      redo:
+        description: Work out works the bucket already has as well
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
   cut:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 300   # a slow runner took 200 for twice this much, and a job that is cut off loses its part
     strategy:
       fail-fast: false
       max-parallel: 12
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+        part: ${{ fromJSON(inputs.parts) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,11 +36,13 @@ jobs:
           echo "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491  /tmp/u2net.onnx" | sha256sum -c
           ls -la /tmp/m
       - name: Cut
+        env:
+          NEW: ${{ inputs.redo && ' ' || '--new' }}
         run: |
           for t in 0 1 2 3; do
-            P=$(( ${{ matrix.part }} * 4 + t ))/48
-            ( python3 tools/cutouts/subject.py /tmp/u2net.onnx /tmp/m /tmp/sub --part $P --threads 1 --new
-              python3 tools/cutouts/masks.py /tmp/m /tmp/box --part $P --threads 1 --new ) &
+            P=$(( ${{ matrix.part }} * 4 + t ))/96
+            ( python3 tools/cutouts/subject.py /tmp/u2net.onnx /tmp/m /tmp/sub --part $P --threads 1 $NEW
+              python3 tools/cutouts/masks.py /tmp/m /tmp/box --part $P --threads 1 $NEW ) &
           done
           wait
           python3 tools/cutouts/subject.py --merge /tmp/sub /tmp/box /tmp/cut
