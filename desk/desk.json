@@ -136,16 +136,6 @@
   "deepcut": [
    "VAULT-2226",
    "VAULT-20738"
-  ],
-  "pair": [
-   [
-    "VAULT-7222",
-    "LIT-2603"
-   ],
-   [
-    "VAULT-7268",
-    "LIT-333"
-   ]
   ]
  },
  "pins": {

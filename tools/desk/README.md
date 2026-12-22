@@ -58,8 +58,7 @@ filled is left alone, and the desk says so in one line instead of offering it ag
      site note, and Reset words brings it back. Example file: `desk/month-2027-01.json`.
 3. **Posts** (the series in BRAND.md): the Color reel uses the week's color and its candidates; one Look closer, only
    on a work whose detail has a real story (the artist's signature move, a hidden object, a fact from its note), with
-   `why`; two Deep cuts (strange or overlooked, still at the bar); two Pairs (an artwork and a line that answer each
-   other; `data/pairs.json` has the site's own pairings).
+   `why`; two Deep cuts (strange or overlooked, still at the bar).
 4. **Pins.** About 35 artworks for the coming week, by eye: strong at phone size, vertical or square first, a spread
    of boards from `boards.json`, none in `desk/pinned.json` (its keys are slugs: `python3 -c "import json;print(*json.load(open('desk/pinned.json')))" > used.txt`, then `candidates.py pins --used used.txt`). `python3 tools/desk/pins.py picks.json pins.csv`. The words are
    the label only. publish.py adds them to `desk/pinned.json`.
@@ -108,7 +107,7 @@ filled is left alone, and the desk says so in one line instead of offering it ag
              {"kind": "nation", "subject": "Japan", "ids": [], "why": ""},
              {"kind": "year", "span": [1889, 1889], "ids": [], "why": ""}],
  "posts": {"colour": {"name": "Oxblood", "hex": "#6b1f1a", "ids": []}, "lookcloser": {"id": "VAULT-…", "why": ""},
-           "deepcut": ["VAULT-…"], "pair": [["VAULT-…", "LIT-…"]]},
+           "deepcut": ["VAULT-…"]},
  "pins": {"count": 35, "boards": ["…"]},
  "plan": {"month": "2027-01", "file": "plan-2027-01.md"},
  "report": [{"h": "Searches that came up short", "items": ["…"]}, {"h": "Curator inbox", "items": []},

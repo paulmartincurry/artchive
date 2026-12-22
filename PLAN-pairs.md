@@ -1,5 +1,7 @@
 # Diptych: pairing words and pictures (plan, 9 Dec 2026)
 
+**Closed 21 Dec 2026: Paul had the Pair tool removed. Kept as a record.**
+
 Paul, 9 Dec 2026: build a tool that sets a line of writing beside a picture as a diptych (picture on one side, line on the other, credits under both). The pairing decides whether people use it or ignore it. His gut, and the plan: the "secret sauce" is a mix of signals, a fingerprint, not one label. "Don't forget we need that kind of nuance around the written works too": art and writing get the same fingerprint, so they can be compared directly.
 
 ## Why the current data isn't enough
