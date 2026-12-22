@@ -110,12 +110,13 @@
 
   // pick (20 Dec 2026, Collage's Cut a detail): { label, back, use(details), cancel() }. The panel then offers one button that
   // hands what was cut back to the caller instead of saving to a board.
-  let PICK = null;
+  let PICK = null, held = false;
   function open(w, crops, pick) {
     PICK = pick && typeof pick.use === 'function' ? pick : null;
     W = w; reset(); (crops || []).filter(Boolean).forEach(c => { boxes.push(c.slice()); polys.push(null); }); sel = boxes.length - 1; note = ''; lastBoard = null; busy = false;
     if (crops && crops.length && D.mode !== 'box') { D.mode = 'box'; keepD(); }
     things = []; tell = ''; cutting = 0; tok++; findThings(w);
+    held = PICK && D.mode === 'cut'; if (held) D.mode = 'box';   // the Canvas has its own Cut out, so its Crop is Box and Draw
     ar = Number(w.ar) > 0 ? Number(w.ar) : 1; wrap.style.setProperty('--ar', ar);
     img.onload = () => { if (img.naturalWidth && img.naturalHeight) { ar = img.naturalWidth / img.naturalHeight; wrap.style.setProperty('--ar', ar); } };
     if (img.getAttribute('src') !== w.imageUrl) img.removeAttribute('src');   // the last work's picture goes before this one arrives
@@ -125,7 +126,7 @@
     el.hidden = false; document.documentElement.style.overflow = 'hidden';
     draw(); side();
   }
-  function close() { if (PICK) { const p = PICK; PICK = null; try { p.cancel && p.cancel(); } catch (e) {} } el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; things = []; over = null; tok++; }
+  function close() { if (held) { held = false; D.mode = 'cut'; keepD(); } if (PICK) { const p = PICK; PICK = null; try { p.cancel && p.cancel(); } catch (e) {} } el.hidden = true; document.documentElement.style.overflow = ''; W = null; drag = null; pend = []; things = []; over = null; tok++; }
   el.querySelector('.pv-dip-x').addEventListener('click', close);
 
   // a box is [x0, y0, x1, y1] as fractions of the picture; a shape is width over height in the picture's own pixels
@@ -337,8 +338,8 @@
   document.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-defold')) shapeOpen = e.target.open; }, true);
   function side() {
     if (!W) return;
-    const n = boxes.length, bn = boardNames(), isNew = D.board === '__new', box = D.mode === 'box';
-    body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g3">${MODES.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
+    const modes = MODES.filter(m => !PICK || m[0] !== 'cut'), n = boxes.length, bn = boardNames(), isNew = D.board === '__new', box = D.mode === 'box';
+    body.innerHTML = `<div class="pv-dx-h">Select</div><div class="pv-dx-g pv-de-g3"${PICK ? ' style="grid-template-columns:1fr 1fr"' : ''}>${modes.map(m => `<button type="button" data-mode="${m[0]}" class="${D.mode === m[0] ? 'on' : ''}">${m[1]}</button>`).join('')}</div>
       ${box ? `<details class="pv-st-fold" data-defold${shapeOpen || D.shape !== 'free' ? ' open' : ''}><summary>Shape${D.shape !== 'free' ? ' · ' + (SHAPES.find(x => x[0] === D.shape) || [0, ''])[1] : ''}</summary><div class="pv-dx-g pv-de-g5">${SHAPES.map(s => `<button type="button" data-shape="${s[0]}" class="${D.shape === s[0] ? 'on' : ''}">${s[1]}</button>`).join('')}</div></details>` : ''}
       ${box ? '' : `<label class="pv-de-sm" data-tip="Rounds off a shaky line and sharp corners. Turn it off to get your line back."><input type="checkbox" class="pv-de-smooth"${D.smooth ? ' checked' : ''}> Smooth edges</label>`}
       <div class="pv-de-strip">${thumbs()}</div>

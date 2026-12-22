@@ -340,11 +340,6 @@
           if (cols) { const l = 0.2126 * R[p] + 0.7152 * G[p] + 0.0722 * B[p], c = cols[Math.min(n - 1, Math.floor(l * n))]; o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; }
           else { o[i] = q(R[p]); o[i + 1] = q(G[p]); o[i + 2] = q(B[p]); } }
         return { out: o }; } },
-    { id: 'sten', g: 'tone', n: 'Stencil', sub: 'One cut, one ink', paper: true, blackOk: true,
-      inks: [{ k: 'a', n: 'Ink', d: lightInk }], p: [sl('lvl', 'Level', 10, 90, 50), sl('edge', 'Rounding', 0, 10, 3)],
-      run(C, e, P) { const L = blur(C.L, C.w, C.h, P.edge * C.side * 0.0015), t = P.lvl / 100, T = new Float32Array(L.length), o = O(C.w, C.h);
-        for (let p = 0; p < L.length; p++) T[p] = clamp01((t - L[p]) / 0.03 + 0.5);
-        fillO(o, e.paper); overlay(o, T, e.ink('a')); return { out: o }; } },
     { id: 'half', g: 'print', n: 'Halftone', sub: 'One screen of dots', paper: true, blackOk: true, svg: true,
       inks: [{ k: 'a', n: 'Ink', d: (e) => e.onBlack ? LIGHT : (lum(e.dark) < 0.3 ? e.dark : DARKINK) }],
       p: [seg('shape', 'Dot', [['round', 'Round'], ['square', 'Square'], ['line', 'Line']], 'round'), sl('lines', 'Lines', 30, 200, 90), sl('ang', 'Angle', 0, 90, 45, '°')],
