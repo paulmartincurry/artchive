@@ -13,6 +13,7 @@ import argparse, base64, io, json, os, sys, time, urllib.request
 import numpy as np, onnxruntime as ort
 from PIL import Image
 
+FILES = 'https://files.openartchive.com/'
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MEAN, STD = np.array([.485, .456, .406], np.float32), np.array([.229, .224, .225], np.float32)
 PAD = .2
@@ -29,9 +30,15 @@ def order():
     return lambda i: -taste.get(i, 0)
 
 
+def there(i):
+    """True when the bucket already has this work's outlines."""
+    try: return urllib.request.urlopen(urllib.request.Request(FILES + f'cut/{i}.json', method='HEAD', headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).status == 200
+    except Exception: return False
+
+
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument('models'); a.add_argument('out'); a.add_argument('--part', default='0/1'); a.add_argument('--threads', type=int, default=2); a.add_argument('--limit', type=int, default=0)
+    a.add_argument('models'); a.add_argument('out'); a.add_argument('--part', default='0/1'); a.add_argument('--threads', type=int, default=2); a.add_argument('--limit', type=int, default=0); a.add_argument('--new', action='store_true', help='skip works the bucket already has')
     a = a.parse_args(); k, n = map(int, a.part.split('/'))
     so = ort.SessionOptions(); so.intra_op_num_threads = a.threads
     enc = ort.InferenceSession(os.path.join(a.models, 'vision_encoder_q4.onnx'), so)
@@ -41,7 +48,7 @@ def main():
     done, t0 = 0, time.time()
     for i in ids:
         f = os.path.join(a.out, i + '.json')
-        if os.path.exists(f): continue
+        if os.path.exists(f) or a.new and there(i): continue
         try:
             r = urllib.request.Request(f'https://files.openartchive.com/screen/{i}.webp', headers={'User-Agent': 'Mozilla/5.0'})
             im = Image.open(io.BytesIO(urllib.request.urlopen(r, timeout=30).read())).convert('RGB')

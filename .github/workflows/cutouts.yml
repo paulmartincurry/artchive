@@ -1,0 +1,44 @@
+# Outlines for Cut it out on the Canvas, worked out ahead of time (docs/FEATURES.md, Cut it out). Run by hand after a round.
+# It reads our own copies from the bucket and leaves the results as artifacts; uploading them is done by a session with the keys.
+name: Cutouts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q numpy pillow onnxruntime
+      - name: Models
+        run: |
+          mkdir -p /tmp/m /tmp/sub /tmp/box /tmp/cut
+          for f in vision_encoder_q4.onnx prompt_encoder_mask_decoder_q4.onnx; do for x in $f ${f}_data; do curl -sfL -o /tmp/m/$x https://files.openartchive.com/models/sam2.1-tiny/onnx/$x || rm -f /tmp/m/$x; done; done
+          curl -sfL -o /tmp/u2net.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx
+          echo "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491  /tmp/u2net.onnx" | sha256sum -c
+          ls -la /tmp/m
+      - name: Cut
+        run: |
+          for t in 0 1 2 3; do
+            P=$(( ${{ matrix.part }} * 4 + t ))/48
+            ( python3 tools/cutouts/subject.py /tmp/u2net.onnx /tmp/m /tmp/sub --part $P --threads 1 --new
+              python3 tools/cutouts/masks.py /tmp/m /tmp/box --part $P --threads 1 --new ) &
+          done
+          wait
+          python3 tools/cutouts/subject.py --merge /tmp/sub /tmp/box /tmp/cut
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cut-${{ matrix.part }}
+          path: /tmp/cut
+          retention-days: 7
