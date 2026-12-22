@@ -21,7 +21,6 @@
     if (P.colour) parts.push(`<li>Color reel: ${esc(P.colour.name || P.colour.hex)} <button class="quiet" data-dp="colour">Load</button></li>`);
     if (P.lookcloser) parts.push(`<li>Look closer: ${t(O.byId[P.lookcloser.id])}${P.lookcloser.why ? '. ' + esc(P.lookcloser.why) : ''} <button class="quiet" data-dp="lc">Load</button></li>`);
     (P.deepcut || []).forEach(id => parts.push(`<li>Deep cut: <a href="${esc(page(id))}" target="_blank" rel="noopener">${t(O.byId[id])}</a></li>`));
-    (P.pair || []).forEach(([a, l]) => parts.push(`<li>Pair: <a href="${esc(page(a))}" target="_blank" rel="noopener">${t(O.byId[a])}</a> with ${t(O.byId[l])}</li>`));
     const pins = D.pins && D.pins.count ? `<div><p class="cap">Pinterest</p><h3>${D.pins.count} pins</h3><p>Scheduled across the coming week, on ${(D.pins.boards || []).length} boards. Upload under Settings, Bulk create Pins.</p><button class="quiet" id="dkPins">Download pins.csv</button></div>` : '';
     const R = (D.report || []).map(r => `<div><p class="cap">${esc(r.h)}</p><ul>${(r.items || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>Nothing this week.</li>'}</ul></div>`).join('');
     el.innerHTML = `<span class="cap">This week's desk · made ${new Date(D.made).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</span>${D.plan && D.plan.file ? ` <a class="cap" href="https://github.com/paulmartincurry/artchive/blob/main/desk/${esc(D.plan.file)}" target="_blank" rel="noopener">This month's plan</a>` : ''}

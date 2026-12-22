@@ -1,5 +1,5 @@
 // Loaded on demand by window.pvLoad (pvDoors in index.html). Its icon, tips and routing live in pvDoors.
-// Colours and Studio (Paul, 10 Dec 2026). Two icons beside Pair in the open work. Colours (four squares): the five
+// Colours and Studio (Paul, 10 Dec 2026). Two icons in the open work. Colours (four squares): the five
 // colours as hex, a swatch card, .ase and .css. Studio (sliders): sixteen looks in three groups (tone, print, pixel),
 // each with its own settings, inks and paper, then Adjust, Crop and turn, Hold to compare and three export sizes.
 // For writing the sliders open the Poster (A3 or 18 x 24, print-ready PDF). All drawn by hand in the browser.

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <script>if(self===top&&location.hostname.endsWith("github.io"))location.replace("https://openartchive.com"+location.pathname.replace(/^\/artchive/,"")+location.search+location.hash)</script>
+  <script id="pvOldLinks">(function(){var m=location.hash.match(/^#d=([A-Z]+-\d+)/);if(m)history.replaceState(null,"",location.pathname+location.search+"#w/"+m[1])})()</script>
   <script id="pvQuoteMarks">
   // A pull quote in quotation marks. About 130 lines already open or close on a mark of their own (somebody speaking), and a second
   // pair doubled them (““…””), so those keep their own marks and only a missing partner is added. The text itself is never changed.
@@ -2934,45 +2935,11 @@
     .pv-wall-shapes button { color: var(--text-muted) !important; }
     .pv-wall-shapes button.on { color: var(--text) !important; border-bottom: 1px solid var(--accent); }
     @media (max-width: 720px) { .pv-wall-bar { flex-wrap: wrap; white-space: normal; justify-content: center; gap: 10px 14px; } }
-    /* the diptych: a picture and a line side by side (9 Dec 2026; pairs from data/diptych.json, tools/pairs/) */
-#lbPairBtn.pv-pair-ic { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: 0; padding: 0; color: var(--text-muted); }
     .header-search-icon svg { width: 16px; height: 16px; display: block; }
-@media (hover: hover) { #lbPairBtn.pv-pair-ic:hover { color: var(--text); } }
-    #lbPairBtn.pv-pair-ic svg { width: 24px; height: 24px; }
     .pv-dip { position: fixed; inset: 0; z-index: 900; background: var(--bg, #0b0b0c); display: flex; flex-direction: column; animation: pvFoldIn var(--t-pop) var(--ease); }
     .pv-dip[hidden] { display: none; }
     .pv-dip-x { position: absolute; top: 14px; right: 18px; background: none; border: 0; color: var(--text-muted); font-size: 1.5rem; cursor: pointer; z-index: 2; }
-    .pv-dip-stage { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
-    .pv-dip-side { position: relative; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 56px 48px 24px; }
-    .pv-dip-art img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; transition: opacity var(--t-pop) var(--ease); }
-    .pv-dip-words { flex-direction: column; align-items: flex-start; justify-content: center; }
-    .pv-dip-q { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.3rem, 2.4vw, 2.2rem); line-height: 1.3; color: var(--text); white-space: pre-line; max-width: 34em; max-height: 70vh; overflow: auto; transition: opacity var(--t-pop) var(--ease); }
-    .pv-dip-lock { position: absolute; top: 16px; left: 20px; background: none; border: 1px solid var(--border); color: var(--text-muted); font: 500 var(--fs-label)/1 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; padding: 6px 9px; cursor: pointer; }
-    .pv-dip-lock.on { border-color: var(--accent); color: var(--accent); }
-    .pv-dip-cred { display: grid; grid-template-columns: 1fr 1fr; font-size: var(--fs-ui); color: var(--text-muted); line-height: 1.5; }
-    .pv-dip-cred > div { padding: 0 48px 10px; }
-    .pv-dip-cred b { font-weight: 500; color: var(--text); }
-    .pv-dip-bar { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; justify-content: center; padding: 12px 20px 18px; border-top: 1px solid var(--border); }
-    .pv-dip-bar button { background: none; border: 0; color: var(--text-muted); font: 500 var(--fs-label)/1 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; cursor: pointer; padding: 6px 2px; }
-    @media (hover: hover) { .pv-dip-bar button:hover { color: var(--text); } }
-    .pv-dip-bar .on { color: var(--text); box-shadow: inset 0 -1px 0 var(--accent); }   /* 19 Dec 2026, one button family: a choice that is on gets the oxblood line, never oxblood words */
-    .pv-dip-sep { width: 1px; height: 14px; background: var(--border); }
-    .pv-dip-bar .pv-dip-spin { border: 1px solid var(--text); color: var(--text); padding: 10px 26px; font-size: var(--fs-ui); }
-    @media (hover: hover) { .pv-dip-bar .pv-dip-spin:hover { background: var(--text); color: var(--bg, #0b0b0c); } }
-    .pv-dip-bar .pv-dip-spin:disabled { opacity: .35; cursor: default; background: none; color: var(--text); }
-    .pv-dip-note { text-align: center; font-size: var(--fs-ui); color: var(--text-muted); min-height: 1.1em; padding: 0 20px 4px; }
     /* motion and the export sheet (10 Dec 2026) */
-    .pv-dip-art img.pv-out { opacity: 0; transition: opacity var(--t-pop) var(--ease); }
-    .pv-dip-art img.pv-in { animation: pvDiIn 900ms cubic-bezier(.2,.7,.2,1) both; }
-    @keyframes pvDiIn { from { opacity: 0; transform: scale(1.025); } to { opacity: 1; transform: none; } }
-    .pv-dip-q.pv-out { opacity: 0; transform: translateY(-4px); transition: opacity var(--t-pop) var(--ease), transform var(--t-pop) var(--ease); }
-    .pv-dq-l { display: block; }
-    .pv-dip-q.pv-anim .pv-dq-w { display: inline-block; animation: pvDqW 700ms cubic-bezier(.2,.7,.2,1) backwards; }
-    @keyframes pvDqW { from { opacity: 0; transform: translateY(.3em); } to { opacity: 1; transform: none; } }
-    .pv-dip-cred > div { transition: opacity 600ms ease; }
-    .pv-dip-cred > div.pv-out { opacity: 0; transition: opacity 200ms ease; }
-    .pv-dip-bar .pv-dip-spin { transition: transform var(--t-press) var(--ease), background var(--t-press) var(--ease), color var(--t-press) var(--ease); }
-    .pv-dip-bar .pv-dip-spin:active { transform: scale(.97); }
     .pv-dx { position: absolute; inset: 0; z-index: 5; background: var(--bg, #0b0b0c); display: flex; align-items: center; justify-content: center; padding: 28px; animation: pvFoldIn var(--t-pop) var(--ease); }
     .pv-dx[hidden] { display: none; }
     .pv-dx-in { display: flex; gap: 44px; align-items: center; max-width: 1180px; width: 100%; height: 100%; }
@@ -2999,10 +2966,6 @@
     .pv-dip.pv-dx-on .pv-dip-x, .pv-studio .pv-dip-x { z-index: 6; }
     .pv-card-x { position: absolute; top: -8px; right: -8px; background: none; border: 0; color: var(--text-muted); font: 1.1rem/1 var(--sans); padding: 6px 8px; cursor: pointer; }
     @media (hover: hover) { .pv-card-x:hover { color: var(--text); } }
-    @media (prefers-reduced-motion: reduce) {
-      .pv-dip-art img.pv-in, .pv-dip-q.pv-anim .pv-dq-w { animation: none; }
-      .pv-dip-art img.pv-out, .pv-dip-q.pv-out, .pv-dip-cred > div.pv-out { transition: none; }
-    }
     @media (max-width: 720px) {
       .pv-dip { overflow: auto; }
       .pv-dx { position: fixed; padding: 52px 16px 16px; overflow: auto; align-items: flex-start; }
@@ -3010,16 +2973,6 @@
       .pv-dx-pv { height: auto; width: 100%; }
       .pv-dx-pv canvas { width: min(100%, calc(56vh * var(--ar, 1))); max-height: 56vh; }
       .pv-dx-side { width: 100%; }
-      .pv-dip-stage, .pv-dip-cred { grid-template-columns: 1fr; }
-      .pv-dip-stage { overflow-y: auto; align-content: start; }   /* on a phone the picture and a long line could not both fit: the picture slid up over its Lock button. Now the pair scrolls (17 Dec 2026) */
-      .pv-dip-stage { grid-auto-rows: max-content; }
-      .pv-dip-side { padding: 48px 18px 14px; min-height: 0; }
-      .pv-dip-art { display: block; }
-      .pv-dip-art img { margin: 0 auto; }
-      .pv-dip-art img { max-height: 30vh; }   /* was 46vh: small enough that the line shows under the picture without a scroll (17 Dec 2026) */
-      .pv-dip-q { max-height: none; font-size: 1.3rem; }
-      .pv-dip-cred > div { padding: 0 18px 8px; }
-      .pv-dip-lock { top: 10px; left: 12px; }
     }
     /* Details and Collage (11 Dec 2026) */
     .pv-de-wrap { position: relative; width: min(100%, calc(80vh * var(--ar, 1))); aspect-ratio: var(--ar, 1); max-height: 80vh; touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; }
@@ -3388,9 +3341,6 @@ html:root .pv-cut .pv-cut-spin + .pv-dx-note { margin-top: -8px; }
 html:root :is(.pv-cut-q, .pv-rm-q):is(:focus, :focus-visible) { outline: none !important; border-bottom-color: var(--text); }
 :is(.pv-cut-q, .pv-rm-q, .pv-rm-ph input)::-webkit-search-cancel-button { filter: grayscale(1) opacity(.6); cursor: pointer; }
 html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
-/* Pair keeps the room's margins */
-html:root .pv-dip-lock { min-height: 32px; padding: 0 12px; }
-html:root .pv-dip-lock.on { color: var(--text); }
 @media (min-width: 721px) {
   .pv-rm-top { padding: 0 var(--rm-pad); gap: 28px; }
   .pv-rm-rail { padding-top: 16px; }
@@ -3410,12 +3360,6 @@ html:root .pv-dip-lock.on { color: var(--text); }
   html:root .pv-dx-msg:not(.pv-cut-empty) { bottom: 12px; padding: 0 var(--rm-pad); }
   html:root .pv-dip .pv-dx-side { width: var(--rm-side); box-sizing: border-box; max-height: none; padding: 32px var(--rm-pad); overflow-y: auto; scrollbar-width: thin; }
   html:not(.pv-in-room) .pv-dip .pv-dx-side { margin-top: 56px; padding-top: 0; }   /* clear of the × */
-  html:root .pv-dip-lock { top: 24px; left: var(--rm-pad); }
-  html:root .pv-dip-side { padding: 72px 48px 24px; }
-  html:root .pv-dip-cred > div { padding: 0 var(--rm-pad) 24px; }
-  html:root .pv-dip-words, html:root .pv-dip-cred > div + div { border-left: 1px solid var(--border); }
-  html:root .pv-dip-note:empty { display: none; }
-  html:root .pv-dip-bar { min-height: 72px; padding: 0 var(--rm-pad); gap: 24px; }
 }
 @media (max-width: 720px) {
   .pv-sroom, .pv-sroom.pv-rm-picking.pv-rm-picking { grid-template-columns: minmax(0, 1fr); grid-template-rows: 50px minmax(0, 1fr) 64px; grid-template-areas: "top" "stage" "rail"; }
@@ -3425,9 +3369,6 @@ html:root .pv-dip-lock.on { color: var(--text); }
   html:root .pv-dx-msg:empty { display: none; }
   html:root .pv-dx-pv { flex-direction: column; }
   .pv-rm-pick { padding: 20px 18px 40px; }
-  html:root .pv-dip-lock { left: 18px; }
-  html:root .pv-dip-sep { flex: 0 0 100%; height: 0; }
-  html:root .pv-dip-side { padding-top: 60px; }
 }
 </style>
 </head>
@@ -3984,7 +3925,7 @@ html:root .pv-dip-lock.on { color: var(--text); }
   </div>
 
 
-  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=3360dbee0a') + '"><\/script>');</script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=053ee57849') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -4191,7 +4132,7 @@ html:root .pv-dip-lock.on { color: var(--text); }
     // a key, a scroll or the mouse moving, so a visit that ends at a glance does not pay for it. A link to a work or a search
     // still starts it at once. A work opened before it lands gets its own small file (data/d/<n>.json, 64 of them, about
     // 75 KB each; build_pages.py) and shows its note straight away.
-    if (/#w\/|#b=|#d=|#cut|#studio|[?&]q=/.test(location.href)) setTimeout(ensureDetail, 0);
+    if (/#w\/|#b=|#cut|#studio|[?&]q=/.test(location.href)) setTimeout(ensureDetail, 0);
     else {
       const EV = ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart', 'scroll'];
       const go = () => { EV.forEach(e => removeEventListener(e, go, true)); setTimeout(ensureDetail, 400); };
@@ -4236,7 +4177,7 @@ html:root .pv-dip-lock.on { color: var(--text); }
     // Public-domain swap (Paul, 12 Dec 2026): a line quoted from a translation still in copyright keeps the famous
     // wording by default. Where the record holds a public-domain translation of the same passage (pdHook from its
     // olderText, see tools/rights/pd_swap.py), the open work offers a button that swaps it in: pull quote, longer
-    // passage, translator, source and rights line all change, so Poster, Quote as image, Pair, the tear sheet and the
+    // passage, translator, source and rights line all change, so Poster, the tear sheet and the
     // download pile use the free version too. The choice is kept per work in this browser (localStorage pvPdSwap).
     const PD_KEY = 'pvPdSwap';
     const pdSaved = () => { try { return new Set(JSON.parse(localStorage.getItem(PD_KEY) || '[]')); } catch (e) { return new Set(); } };
@@ -4637,9 +4578,6 @@ html:root .pv-dip-lock.on { color: var(--text); }
       pigmentHex: '',
       selectedSwatchHex: '#134074',
       eyedropperActive: false,
-      diptychCreamMat: false,
-      diptychSlotAId: 'VAULT-124',
-      diptychSlotBId: 'LIT-219',
       materialPivotKey: '',
       activeTrailKey: '',
       timelineActive: false,
@@ -4663,8 +4601,7 @@ html:root .pv-dip-lock.on { color: var(--text); }
       constellationTrail: ['VAULT-144'],
       weatherRadarX: 0.45,
       weatherRadarY: 0.42,
-      weatherQuadrant: 'ALL',
-      diptychTurn: 'A'
+      weatherQuadrant: 'ALL'
     };
 
     const MATERIAL_PIVOTS = [
@@ -10791,8 +10728,6 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { if (inp.value) remember(inp.value); return o.apply(this, arguments); }; }
   }
 
-  // ---- quotes as images: since 12 Dec 2026 this is Pair's Line only look (js/diptych.js, pvDiptych.quote); the old
-  // hidden Quote as image card was removed in the 13 Dec 2026 housekeeping ----
   const shareBtn = document.getElementById('lbShareBtn');
   if (shareBtn) shareBtn.parentNode.style.position = 'relative';
 
@@ -10878,7 +10813,8 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) { e.stopPropagation(); card.hidden = true; } }, true);
     if (typeof openLightbox === 'function') { const o = openLightbox; openLightbox = function () { const r = o.apply(this, arguments); card.hidden = true; hi.textContent = 'Download'; endWall(); return r; }; }
     hi.textContent = 'Download';
-    window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { if (w.hook) window.pvLoad('diptych').then(() => window.pvDiptych.quote(w)).catch(() => {}); return; } if (card.hidden) open(); else card.hidden = true; };
+    window.pvTools.download = () => { const w = cur(); if (!w) return; if (w.itemType === 'literature') { if (w.hook) window.pvLoad('studio').then(() => window.pvStudio.open(w, 'print')).catch(() => {}); return; }   // a line downloads as its poster
+      if (card.hidden) open(); else card.hidden = true; };
 
     // Frame it (12 Dec 2026, for creators): a frame at a video or social shape over the picture,
     // dragged and sized to the crop wanted, cut from the largest file the holder lets the page read.
@@ -11082,10 +11018,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="bcc952992e">
-// The doors (12 Dec 2026, the cleanup pass). Every tool room (Pair, Colours, Studio, Print, Details, Contact sheet, the
+<script id="pvDoors" data-jsv="8111b5e395">
+// The doors (12 Dec 2026, the cleanup pass). Every tool room (Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
-// there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #d= and
+// there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #studio and
 // #cut addresses, and window.pvLoad(name), which fetches js/<name>.js once (the version stamp is data-jsv, written by
 // tools/build_pages.py). A room file keeps its own window.pv* entry point; call it after pvLoad resolves.
 (function doors() {
@@ -11100,7 +11036,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     });
     return loads[name];
   };
-  // The wordmark on what leaves (Paul, 19 Dec 2026, design explore pick 14): on by default on Pair cards, posters, swatch cards and
+  // The wordmark on what leaves (Paul, 19 Dec 2026, design explore pick 14): on by default on posters, swatch cards and
   // collages, with one quiet switch to take it off. One setting for every room (localStorage pvMark = '0' is off). A room puts
   // window.pvMarkHtml() in its export panel and redraws on the document event artchive:mark. Prints never carry our name.
   window.pvMark = function () { try { return localStorage.getItem('pvMark') !== '0'; } catch (e) { return true; } };
@@ -11114,14 +11050,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
   const cur = () => (lb && lb.classList.contains('open') ? state.currentList[state.activeWorkIndex] : null);
   const SVGA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   // The Studio room (Paul, 20 Dec 2026: wall, work, studio). Every making tool lives in js/room.js's room; this opens it.
-  // o: { w, tool, crops, board, set }. Writing never goes in: it keeps its own Pair and Print.
+  // o: { w, tool, crops, board, set }. Writing never goes in: it has Print, for its poster.
   window.pvStudioRoom = function (o) { return window.pvLoad('room').then(() => window.pvSRoom.open(o || {})).catch(() => {}); };
-  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['details', 'Details'], ['pair', 'Pair'], ['collage', 'Collage']];
-  // writing's icons (art has the Studio door instead): icon, tip, what a click does
+  const ROOM_TOOLS = [['looks', 'Looks'], ['vector', 'Vector'], ['details', 'Details'], ['collage', 'Collage']];
+  // writing's icon (art has the Studio door instead): icon, tip, what a click does
   const ICONS = [
-    ['lbPairBtn', '<rect x="2.5" y="5" width="8.5" height="14"/><path d="M2.5 16l3-3.2 2.4 2.4L11 12.4"/><rect x="13" y="5" width="8.5" height="14"/><path d="M15.5 9.5h3.5M15.5 12.2h3.5M15.5 14.9h2"/>',
-      ['Pair with a picture', 'Set this line beside a picture, or save the line on its own as an image'],
-      (w) => window.pvLoad('diptych').then(() => window.pvDiptych.open(w))],
     ['lbPrintBtn', '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>',
       ['Print', 'Set this line as a poster to print'],
       (w) => window.pvLoad('studio').then(() => window.pvStudio.open(w, 'print'))],
@@ -11140,7 +11073,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     }
     // art: one Studio door, and the tools inside it named as shortcuts (Paul's pick A, 20 Dec 2026)
     const door = document.createElement('div'); door.className = 'footer-row pv-studiodoor';
-    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, details, pair, collage">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
+    door.innerHTML = `<button type="button" class="pv-sd-btn" id="lbStudioBtn" data-tip="Take this work to the Studio" data-tip2="Every making tool in one room: looks, vector, details, collage">${SVGA}<path d="M6 21l5-17h2l5 17M8.5 13h7"/><path d="M4 21h16"/></svg>Studio</button>
       <span class="pv-sd-tools">${ROOM_TOOLS.map(([k, n]) => `<button type="button" data-room="${k}">${n}</button>`).join('<span aria-hidden="true">·</span>')}</span>`;
     foot.insertBefore(door, row.nextSibling);
     door.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation(); const w = cur(); if (!w) return;
@@ -11178,14 +11111,11 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     cb.dataset.tip = 'The board on one sheet: a picture laid out edge to edge or as a numbered reference, or a printable page with every label and note.';
     bc.parentNode.insertBefore(cb, bc.nextSibling);
     cb.addEventListener('click', (e) => { e.stopPropagation(); window.pvLoad('details').then(() => window.pvCollage.open()).catch(() => {}); }); }
-  // addresses: #d=<art>~<line> opens a pair, #cut the last board's canvas; each room reads the hash itself when it loads
-  // #studio… and #cut open the Studio room (js/room.js reads the hash); a #d= pair opens itself and the room is drawn round it
+  // #studio… and #cut open the Studio room (js/room.js reads the hash). Pair is gone (Paul, 21 Dec 2026): an old #d=<art>~<line>
+  // link opens the artwork (pvOldLinks in the head turns it into #w/ before anything reads it; this one is for a link pasted later)
   function route() {
-    const h = location.hash;
-    if (/^#d=/.test(h)) { const id = (h.match(/^#d=([\w-]+)/) || [])[1];
-      Promise.all([window.pvLoad('diptych'), window.pvLoad('room')]).then(() => { const t0 = Date.now(); (function wait() {
-        const el = [...document.querySelectorAll('.pv-dip:not([hidden])')].find(x => !x.className.includes('pv-studio') && !x.classList.contains('pv-sroom'));
-        if (el) return window.pvSRoom.adoptPair(id); if (Date.now() - t0 < 15000) setTimeout(wait, 150); })(); }).catch(() => {}); }
+    const h = location.hash, d = h.match(/^#d=([A-Z]+-\d+)/);
+    if (d) { location.replace('#w/' + d[1]); return; }
     if (/^#(studio|cut)\b/.test(h)) window.pvLoad('room').then(() => window.pvSRoom.fromHash()).catch(() => {});
   }
   route(); window.addEventListener('hashchange', route);
@@ -11941,7 +11871,6 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
     ['save', 'Save', SV('<path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/>'), () => document.getElementById('lbSaveBtn')],
     ['dl', 'Download', SV('<path d="M12 4v11M7 10.5l5 5 5-5"/><path d="M4.5 19.5h15"/>'), () => document.getElementById('lbHighResLink')],
     ['studio', 'Studio', SV('<path d="M5 20V11a7 7 0 0 1 14 0v9"/><path d="M8.5 15.5h7"/>'), () => document.getElementById('lbStudioBtn')],
-    ['pair', 'Pair', SV('<rect x="2.5" y="5" width="8.5" height="14"/><rect x="13" y="5" width="8.5" height="14"/><path d="M15.5 9.5h3.5M15.5 12.2h3.5"/>'), () => document.getElementById('lbPairBtn')],
     ['print', 'Print', SV('<rect x="3.5" y="3.5" width="17" height="17"/><rect x="7.5" y="7.5" width="9" height="9"/>'), () => document.getElementById(isLit(cur()) ? 'lbPrintBtn' : 'lbPrintOut')],
     ['share', 'Share', SV('<path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M6 11H4.5v9.5h15V11H18"/>'), () => document.getElementById('lbShareBtn')],
   ];
@@ -11957,7 +11886,6 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
       let on = shown(el);
       if (k === 'dl') on = on && !isLit(w) && !!(w.highResUrl || w.imageUrl);
       if (k === 'studio') on = on && !isLit(w);
-      if (k === 'pair') on = on && isLit(w);
       b.hidden = !on;
     }
     const saved = state.savedIds && state.savedIds.has(w.id), sb = bar.querySelector('[data-k="save"]');

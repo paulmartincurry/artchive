@@ -57,7 +57,7 @@ Paul, 21 Dec 2026, from Ricardo's design review: two new faces on the site and a
 
 - **Instrument Serif:** titles, pull quotes, reading text, All / Art / Writing, panel titles. It has one weight: never ask it for bold. Asian and Arabic scripts fall back to Noto; Cyrillic falls back to Cormorant.
 - **Instrument Sans:** everything else. Never lighter than 400.
-- **Cormorant Garamond 500** is the wordmark, everywhere. Cormorant and Inter also stay on what leaves the site (Pair cards, posters, swatch cards, sheets, letters, social), as picked on 19 Dec 2026. Pair's line is shown in Cormorant because that is the file you get.
+- **Cormorant Garamond 500** is the wordmark, everywhere. Cormorant and Inter also stay on what leaves the site (posters, swatch cards, sheets, letters, social), as picked on 19 Dec 2026.
 
 | Role | Variable | Size | Used for |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Paul, 21 Dec 2026, from Ricardo's design review: two new faces on the site and a
 The label is the brand's most repeated sentence. One order, everywhere: **Title. Maker, date, medium. Holder. Rights.**
 
 - **In the open work: two lines under the title. Decided.** Line one: maker · date · medium. Line two: holder · the short rights line (Free to use / Free to use with credit / Free to use in the US). Size, place, the movement (a button that searches it) and the full rights line are in the Credit fold. Works shown for study only keep their whole credit line in view.
-- **On an export** (Pair card, slide, swatch card): title in Cormorant, then maker · date · holder small in Inter.
+- **On an export** (slide, swatch card): title in Cormorant, then maker · date · holder small in Inter.
 - **As a file name: Title, Maker, Date, then what it is in brackets. Decided.** `Isle of the Dead, Arnold Böcklin, 1880 (8x10 print).pdf`. A board is `Islands board (deck).zip`. No brand in a file name.
 
 ## 8. Lines, shapes and buttons
@@ -109,9 +109,9 @@ Square corners everywhere. Hairline borders, never shadows for structure. Panels
 | Filled | the thing to do here; one per screen | cream fill, dark tracked caps | Download |
 | Outlined | something else you can do | hairline box, tracked caps | Share, Spin, Copy image |
 | Chip | a choice | hairline box, sentence case; **oxblood line when on** | Tone, 8 × 10, Paper |
-| Text | leave, or a quiet extra | tracked caps, no box | Source record, Back to the pair |
+| Text | leave, or a quiet extra | tracked caps, no box | Source record |
 
-A choice that is on gets the oxblood line and stays in the text colour. In the open work the tool row is four icons, each with its name under it (Pair, Studio, Details, Print), then Download (filled), Share (outlined), Source record (text). **Decided.** Changed 20 Dec 2026 when the Studio became its own room: art shows one Studio button (outlined, the A-frame icon) with the tool names under it as text shortcuts (Looks · Vector · Colors · Details · Pair · Collage), then Download (filled), Print and Share (outlined), Source record (text); writing keeps Pair and Print. In the room a tool that is on gets the oxblood line on the rail, as every other choice.
+A choice that is on gets the oxblood line and stays in the text colour. In the open work (**decided** 20 Dec 2026) art shows one Studio button (outlined, the A-frame icon) with the tool names under it as text shortcuts (Looks · Vector · Details · Collage), then Download (filled), Print and Share (outlined), Source record (text); writing has Print. (Pair was removed on 21 Dec 2026, Paul.) In the room a tool that is on gets the oxblood line on the rail, as every other choice.
 
 ## 9. Icons
 
@@ -131,7 +131,6 @@ Every icon is a line drawing on the same grid so they read as one set:
 | Saved | header | a bookmark (drawn in CSS, fills oxblood when anything is saved) |
 | Light / dark | header | a sun |
 | About | header | an i in a circle |
-| Pair | open work (art and writing) | two frames side by side, a picture and lines of text |
 | Studio | header, open work (art only) | an A-frame on a line |
 | Refine | the wall's row, phone only | three lines, each shorter |
 | Details | open work (art only) | a square inside four corner marks |
@@ -146,9 +145,8 @@ Adding one: draw it on the same grid and stroke, give it a label and a tip, and 
 The work isn't ours and what people make is theirs, so our name is a signature, never a stamp.
 
 - **Prints carry nothing of ours. Decided.** The caption is the work's own label.
-- **Pair cards, posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Open Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
-- **No accent colour on exports.** Looks are Dark (the site's black), Paper (`#f1ece3` with `#161514`) and, for Pair, Full bleed and Line only.
-- **Pair card:** picture, line in Cormorant italic, writer in tracked caps, one hairline, credits small, wordmark right. Sizes are the platforms' own: 1080 × 1920, 1080 × 1350, 1080 × 1080, 2400 × 1500.
+- **Posters, swatch cards and collages carry the wordmark at the foot, on by default, with one quiet switch to remove it** ("Show 'The Open Artchive'", one setting for every room: `window.pvMark()`, `localStorage pvMark`). **Decided.**
+- **No accent colour on exports.** Looks are Dark (the site's black) and Paper (`#f1ece3` with `#161514`).
 - **Swatch card:** five colours as tall bands with hex and nearest pigment, the work's title in Cormorant, its label small.
 - **Poster:** Flush (big upright Cormorant, ranged left) or Centered (italic on the middle), credits in tracked caps under a hairline.
 - The picture-only Frame it crop in the open work is raw material and stays bare.
@@ -172,7 +170,7 @@ Open Letters, twice a week, sent from The Open Artchive through Buttondown (`cla
 
 ## 12. Social
 
-Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Instagram, TikTok and Pinterest. They should look like one hand made them without looking like a template.
+Five series (Color, Look closer, Deep cut, Collage, Greatest hits; Pair went with its tool on 21 Dec 2026) on Instagram, TikTok and Pinterest. They should look like one hand made them without looking like a template.
 
 - **The picture is whole. Decided.** A picture post is matted on black: the work uncropped, its label under it at the left, the wordmark at the right. Never full bleed (the exception is a Look closer detail, which is a crop on purpose and carries a slim black band with its count, the title and the wordmark).
 - **Credit and wordmark on every frame. Decided.**
@@ -187,7 +185,7 @@ Six series (Color, Look closer, Deep cut, Collage, Pair, Greatest hits) on Insta
 |---|---|
 | Colours, type, buttons | first `<style>` block and `toolsStyles` in index.html |
 | Tool icons and the wordmark switch | `<script id="pvDoors">` in index.html |
-| Export drawing | `js/diptych.js`, `js/studio.js`, `js/cut.js`, `js/details.js` |
+| Export drawing | `js/studio.js`, `js/cut.js`, `js/details.js` |
 | Short holder names, "ca." | `tools/design/holders.py` |
 | Work and movement page type | `tools/build_pages.py`, `tools/design/movement_pages.py` |
 | Letter template | `office.html` (`masthead`, `headBlock`, `stack`, `endMark`) |
