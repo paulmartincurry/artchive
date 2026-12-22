@@ -3358,6 +3358,17 @@ html:root .pv-cut .pv-cut-res:has(.pv-cv-line) { gap: 16px; }
 .pv-rm-pl { padding: 6px; box-sizing: border-box; border: 1px solid var(--border); background: none; overflow: hidden; text-align: left; vertical-align: top; }
 .pv-rm-pl q { display: block; height: 100%; overflow: hidden; quotes: none; font: 400 .72rem/1.15 var(--serif); color: var(--text); }
 @media (min-width: 721px) { html:root .pv-cut .pv-dx-pv { padding: 28px var(--rm-pad) 16px; justify-content: space-between; } html:root .pv-cut .pv-dx-pv canvas { --h: calc(100vh - var(--rm-top) - var(--rm-tray) - 144px); margin: auto 0; } }
+/* while a piece is being cut: two sliders and a way out, in the same place */
+.pv-cv-edit .pv-cv-acts { gap: 28px; width: 100%; } .pv-cv-ask .pv-cv-acts { justify-content: center; }
+.pv-cv-sl { display: grid; gap: 10px; flex: 0 1 180px; font: 400 var(--fs-label)/1 var(--sans); color: var(--text); }
+.pv-cv-sl input { width: 100%; height: 20px; margin: 0; accent-color: var(--text); cursor: pointer; }
+.pv-cv-ok { display: flex; align-items: center; gap: 20px; }
+.pv-cv-tx { padding: 0; min-height: 40px; background: none; border: 0; color: var(--text-muted); font: 400 var(--fs-ui)/1.2 var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; white-space: nowrap; }
+.pv-cv-done { min-height: 40px; padding: 0 20px; background: none; border: 1px solid var(--border-active); color: var(--text); font: 500 var(--fs-ui)/1 var(--sans); cursor: pointer; }
+.pv-cv-busy .pv-cv-cap { animation: pvCvWait 1.6s var(--ease) infinite alternate; }
+.pv-cv-busy .pv-cv-acts { opacity: .5; }
+@keyframes pvCvWait { to { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .pv-cv-busy .pv-cv-cap { animation: none; } }
 @container (max-width: 600px) {   /* a phone, or a narrow window: the row has to fit */
   .pv-cv-hist { margin-right: 4px; padding-right: 4px; }
   .pv-cv-has .pv-cv-hist > button:last-child, .pv-cv-w [data-a="copy"], .pv-cv-ink button:nth-child(n+4) { display: none; }
@@ -3366,6 +3377,7 @@ html:root .pv-cut .pv-cut-res:has(.pv-cv-line) { gap: 16px; }
   .pv-cv-g > button { min-width: 46px; padding: 0; }
   .pv-cv-ink { gap: 8px; padding: 0 6px; } .pv-cv-ink button { width: 22px; height: 22px; }
 }
+@container (max-width: 480px) { .pv-cv-edit .pv-cv-acts { gap: 14px; } .pv-cv-sl { flex: 1 1 0; } .pv-cv-ok { gap: 12px; } .pv-cv-done { padding: 0 14px; } }
 @container (max-width: 400px) { .pv-cv-g:not(.pv-cv-hist) { flex: 1 1 auto; } .pv-cv-g > button { min-width: 40px; } }
 @media (max-width: 720px) { html.pv-in-room .pv-cut .pv-dx-side { max-height: none; } .pv-cv-bar.pv-cv-off { display: none; } .pv-cv-bar { gap: 4px; } .pv-cut .pv-dx-pv { gap: 8px; } }
 /* Collage results (Paul, 21 Dec 2026): each one whole, with its name under it; a detail opens big beside the artwork it is from */
@@ -11088,7 +11100,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="72c3c7a2ea">
+<script id="pvDoors" data-jsv="f0170d427c">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #studio and

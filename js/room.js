@@ -333,7 +333,7 @@
       if (t === 'collage') {
         const K = window.pvCut.state(), k = {};
         Object.keys(K).forEach(n => { if (n !== 'pieces' && n !== 'themes' && n !== 'saved') k[n] = K[n]; });
-        return { k, pieces: K.pieces.filter(p => shareable(p.id)).map(p => ({ id: p.id, x: r4(p.x), y: r4(p.y), s: r4(p.s), r: Math.round(p.r || 0), f: p.f ? 1 : 0, w: p.whole ? 1 : 0, t: p.t ? 1 : undefined, n: p.n ? Math.round(p.n * 10) / 10 : undefined, c: p.c || undefined })) };
+        return { k, pieces: K.pieces.filter(p => shareable(p.id)).map(p => ({ id: p.id, x: r4(p.x), y: r4(p.y), s: r4(p.s), r: Math.round(p.r || 0), f: p.f ? 1 : 0, w: p.whole ? 1 : 0, t: p.t ? 1 : undefined, n: p.n ? Math.round(p.n * 10) / 10 : undefined, c: p.c || undefined, k: (R.cuts && R.cuts[K.pieces.indexOf(p)]) || undefined })) };
       }
     } catch (e) {}
     return null;
@@ -346,6 +346,7 @@
   function hashNow() { if (!R.open) return; try { history.replaceState(history.state, '', location.pathname + location.search + addr(false)); } catch (e) {} }
   async function copyLink(btn) {
     const host = /(^|\.)openartchive\.com$/.test(location.hostname) || /^(localhost|127\.)/.test(location.hostname) ? location.origin + location.pathname : 'https://openartchive.com/';
+    try { R.cuts = R.tool === 'collage' && window.pvCut ? await window.pvCut.forLink() : null; } catch (e) { R.cuts = null; }
     const u = host + addr(true);
     let ok = false; try { await navigator.clipboard.writeText(u); ok = true; } catch (e) {}
     if (btn) { const o = btn.textContent; btn.textContent = ok ? 'Link copied' : 'Couldn’t copy'; setTimeout(() => { btn.textContent = o; }, 1600); }

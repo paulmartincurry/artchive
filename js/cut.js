@@ -43,12 +43,12 @@
   let LIVE = false;
   // a line of writing is a piece too: t marks it, n is how wide it runs in ems, c its color when one was picked
   const packP = (p) => { const o = { id: p.id, x: +(+p.x).toFixed(4), y: +(+p.y).toFixed(4), s: +(+p.s).toFixed(4), r: +(p.r || 0).toFixed(2), f: p.f ? 1 : 0, whole: p.whole ? 1 : 0 };
-    if (p.t) { o.t = 1; if (p.n) o.n = +(+p.n).toFixed(1); if (p.c) o.c = p.c; } return o; };
+    if (p.t) { o.t = 1; if (p.n) o.n = +(+p.n).toFixed(1); if (p.c) o.c = p.c; } if (p.k) o.k = p.k; return o; };   // k: how it is cut out, see js/cutout.js
   /* undo: every saved state of the sheet, in order */
   let HIST = [], HP = -1;
   const shot = () => JSON.stringify({ p: K.pieces.map(packP), fmt: K.fmt, ground: K.ground, shadow: K.shadow });
   function mark() { const t = shot(); if (t === HIST[HP]) return; HIST.length = HP + 1; HIST.push(t); if (HIST.length > 80) HIST.shift(); HP = HIST.length - 1; }
-  function step(d) { const t = HIST[HP + d]; if (!t) return; HP += d; const o = JSON.parse(t); K.pieces = o.p; K.fmt = o.fmt; K.ground = o.ground; K.shadow = o.shadow; sel = -1; save(); draw(); side(); }
+  function step(d) { const t = HIST[HP + d]; if (!t) return; HP += d; const o = JSON.parse(t); K.pieces = o.p; K.fmt = o.fmt; K.ground = o.ground; K.shadow = o.shadow; sel = -1; EDIT = false; save(); draw(); side(); }
   let LINK = false;   // a collage opened from a Studio link is not saved over the visitor's own
   const save = () => { mark(); if (LINK) return; try {
     PB[BOARD] = K.pieces.map(packP); localStorage.setItem('pvCanvas', JSON.stringify(PB)); localStorage.setItem('pvCanvasLast', BOARD);
@@ -68,7 +68,17 @@
 
   /* sprites: each piece cut once on its own canvas */
   const SPR = new Map(), BAD = new Set();
-  const spr = (p, col) => p.t ? words(p, col) : sprite(p.id, p.whole);
+  const spr = (p, col) => p.t ? words(p, col) : p.k ? cutSpr(p) : sprite(p.id, p.whole);
+  /* a piece that has been cut out: its picture through its mask, kept for the last few settings */
+  const CSP = new Map();
+  function cutSpr(p) {
+    const C = window.pvCutout, key = [p.id, p.whole ? 1 : 0, p.k.m.length, p.k.m.slice(60, 90), p.k.m.slice(-40), p.k.b, p.k.e, p.k.f].join('|');
+    if (CSP.has(key)) return CSP.get(key);
+    const pr = (async () => { const b = await sprite(p.id, p.whole); if (!b) return null; if (!C) await window.pvLoad('cutout');
+      try { const c = await window.pvCutout.cut(b.c, p.k); return { c, ar: c.width / c.height, hit: hitOf(c), w: b.w, cut: true, out: true, col: b.col }; } catch (e) { return b; } })();
+    if (CSP.size > 30) CSP.delete(CSP.keys().next().value); CSP.set(key, pr); return pr;
+  }
+  function hitOf(c) { const k = 128 / Math.max(c.width, c.height), w = Math.max(1, Math.round(c.width * k)), h = Math.max(1, Math.round(c.height * k)), t = document.createElement('canvas'); t.width = w; t.height = h; const x = t.getContext('2d'); x.drawImage(c, 0, 0, w, h); try { return { w, h, d: x.getImageData(0, 0, w, h).data }; } catch (e) { return null; } }
   /* a line of writing, drawn once per width and color. Sizes are in ems: s is 12 ems as a share of the sheet's short side,
      so a line keeps its type size when it is made to run wider. The words are the pull quote as the edition prints it, with who wrote it under it. */
   const isLit = (w) => !!(w && w.itemType === 'literature' && (w.hook || w.quote));
@@ -118,9 +128,7 @@
       if (!polys && Array.isArray(w.shape) && w.shape.length > 2) polys = [w.shape.map(q => [+q[0], +q[1]])];   /* a detail cut with lasso, dots or wand */
       if (polys) { x.beginPath(); polys.forEach(p => { p.forEach(([u, v], i) => i ? x.lineTo(u * cw, v * ch) : x.moveTo(u * cw, v * ch)); x.closePath(); }); x.clip('evenodd'); }
       x.drawImage(img, sx, sy, sw, sh, 0, 0, cw, ch);
-      const hk = 128 / Math.max(cw, ch), hw = Math.max(1, Math.round(cw * hk)), hh = Math.max(1, Math.round(ch * hk));
-      const hc = document.createElement('canvas'); hc.width = hw; hc.height = hh; const hx = hc.getContext('2d'); hx.drawImage(c, 0, 0, hw, hh);
-      let hit = null; try { hit = { w: hw, h: hh, d: hx.getImageData(0, 0, hw, hh).data }; } catch (e) {}
+      const hit = hitOf(c);
       return { c, ar: cw / ch, hit, polys, w, cut: !!cut, col: (cut && cut.c) || (w.palette && w.palette[0]) || '#777777' };
     })();
     SPR.set(key, pr); return pr;
@@ -196,11 +204,14 @@
       if (p.t) {   // reads on whatever it sits on: light or dark by itself, with a soft shade behind it over a busy picture
         const [l, busy] = under(x, p.x * W, p.y * H, dw, dh), col = p.c || (l < (busy ? .62 : .5) ? '#f1ece3' : '#161514');
         if (busy) halo = lum(col) > .5 ? 'rgba(8,8,8,.85)' : 'rgba(250,247,240,.9)'; sp = await words(p, col, dw / sp.we) || sp; }
-      x.save(); x.imageSmoothingQuality = 'high'; x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); if (p.f && !p.t) x.scale(-1, 1);
-      if (K.shadow && !p.t) { x.shadowColor = dark ? 'rgba(0,0,0,.55)' : 'rgba(0,0,0,.26)'; x.shadowBlur = short * .012; x.shadowOffsetY = short * .006; }
+      if (opt && opt.edit && opt.sel === i && p.k) { const full = await sprite(p.id, p.whole), b = p.k.b; if (full) {   // while it is being cut, the rest of the picture shows faintly, to tap on
+        const fw = dw / (b[2] - b[0]), fh = dh / (b[3] - b[1]); x.save(); x.globalAlpha = .26; x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); if (p.f) x.scale(-1, 1); x.drawImage(full.c, -dw / 2 - b[0] * fw, -dh / 2 - b[1] * fh, fw, fh); x.restore(); } }
+      const ask = opt && opt.edit && opt.sel === i && !p.k;   // nothing kept yet: the whole picture faint, waiting for a tap
+      x.save(); if (ask) x.globalAlpha = .5; else if (opt && opt.edit && opt.sel !== i) x.globalAlpha = .12; x.imageSmoothingQuality = 'high'; x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); if (p.f && !p.t) x.scale(-1, 1);
+      if (K.shadow && !p.t && !ask && !(opt && opt.edit && opt.sel !== i)) { x.shadowColor = dark ? 'rgba(0,0,0,.55)' : 'rgba(0,0,0,.26)'; x.shadowBlur = short * .012; x.shadowOffsetY = short * .006; }
       if (halo) { x.shadowColor = halo; x.shadowBlur = dw / sp.we * .7; x.drawImage(sp.c, -dw / 2, -dh / 2, dw, dh); x.drawImage(sp.c, -dw / 2, -dh / 2, dw, dh); x.shadowBlur = dw / sp.we * .16; }
       x.drawImage(sp.c, -dw / 2, -dh / 2, dw, dh); x.restore();
-      if (opt && opt.sel === i) {
+      if (opt && opt.sel === i && !opt.edit) {
         x.save(); x.translate(p.x * W, p.y * H); x.rotate((p.r || 0) * Math.PI / 180); x.setLineDash([6 * (opt.dpr || 1), 5 * (opt.dpr || 1)]); x.lineWidth = 1.2 * (opt.dpr || 1); x.strokeStyle = dark ? 'rgba(236,234,228,.8)' : 'rgba(22,21,20,.7)';
         x.strokeRect(-dw / 2 - 4, -dh / 2 - 4, dw + 8, dh + 8);
         /* handles: a square on each corner sizes the piece, the knob above it turns it */
@@ -221,7 +232,7 @@
   }
   function lum(h) { const c = hexRgb(h) || [0, 0, 0]; return (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255; }
 
-  let root, cv, cbody, cmsg, bar, sel = -1, drawing = 0, again = 0, guide = null;
+  let root, cv, cbody, cmsg, bar, sel = -1, drawing = 0, again = 0, guide = null, EDIT = false, busy = '', cutTok = 0;
   const msg = (t) => { cmsg.textContent = t || ''; cmsg.hidden = !t; cmsg.classList.toggle('pv-cut-empty', !!t && t === EMPTY() && !(groundOf() && lum(groundOf()) < .45)); };
   async function draw() {
     if (!root || root.hidden) return; if (drawing) { again = 1; return; } drawing = 1;
@@ -230,7 +241,7 @@
       const r = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
       const W = Math.max(50, Math.round(r.width * dpr)), H = Math.max(50, Math.round(W * FH / FW));
       if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
-      await render(cv.getContext('2d'), W, H, { sel, dpr, guide });
+      await render(cv.getContext('2d'), W, H, { sel, dpr, guide, edit: EDIT });
     } finally { drawing = 0; }
     if (again) { again = 0; draw(); }
   }
@@ -270,6 +281,7 @@
     undo: '<path d="M8 5L4 9l4 4"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H9"/>', redo: '<path d="M16 5l4 4-4 4"/><path d="M20 9H9.500a5.5 5.5 0 0 0 0 11H15"/>',
     detail: '<path d="M7 3v14h14M3 7h14v14"/>', flip: '<path d="M12 3v18M9 7L3 18h6zM15 7l6 11h-6z"/>',
     front: '<path d="M12 14V4M8 8l4-4 4 4M4 14l8 5 8-5"/>', back: '<path d="M12 10v10M8 16l4 4 4-4M4 10l8-5 8 5"/>',
+    cut: '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.600 7.600L20 17M8.600 16.400L20 7"/>',
     copy: '<rect x="8" y="8" width="12" height="12"/><path d="M16 8V4H4v12h4"/>', del: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
     lay: '<rect x="3" y="3" width="8" height="11"/><rect x="14" y="3" width="7" height="6"/><rect x="14" y="12" width="7" height="9"/><path d="M3 18h8v3H3z"/>',
     mid: '<path d="M4 5h16M7 10h10M4 15h16M8 20h8"/>', left: '<path d="M4 5h16M4 10h10M4 15h16M4 20h8"/>'
@@ -278,14 +290,23 @@
   function inks() { const out = ['#161514', '#f1ece3']; K.pieces.forEach(p => { if (!p.t) ((byId().get(p.id) || {}).palette || []).forEach(h => { if (out.length < 5 && /^#[0-9a-f]{6}$/i.test(h) && !out.some(o => { const a = hexRgb(o), b = hexRgb(h); return Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 90; })) out.push(h); }); }); return out; }
   const grounds = () => [...Object.entries(GROUNDS).map(([k, v]) => [k, v[0], v[1]]), ...inks().slice(2).map(h => [h, 'From the picture, ' + h, h])];
   function drawBar() {
+    if (!K.pieces[sel]) EDIT = false;
+    bar.classList.toggle('pv-cv-busy', !!busy); bar.classList.toggle('pv-cv-edit', EDIT); if (!EDIT) bar.classList.remove('pv-cv-ask');
+    if (EDIT) {   // the bar turns into the two sliders while a piece is being cut
+      const k = K.pieces[sel].k || {}, on = !!k.m, sl = (n, t, lo, hi, v) => `<label class="pv-cv-sl"><span>${t}</span><input type="range" data-k="${n}" min="${lo}" max="${hi}" step="0.5" value="${v}"></label>`;
+      bar.querySelector('.pv-cv-cap').textContent = busy || (on ? (TOUCH ? 'Tap' : 'Click') + ' a faded part to add it, a kept part to take it away' : (TOUCH ? 'Tap' : 'Click') + ' the thing you want to keep');
+      bar.classList.toggle('pv-cv-ask', !on);
+      if (on !== !!bar.querySelector('.pv-cv-sl') || !bar.querySelector('.pv-cv-ok')) bar.querySelector('.pv-cv-acts').innerHTML = !on ? '<div class="pv-cv-ok"><button type="button" class="pv-cv-done" data-a="done">Cancel</button></div>' : `${sl('e', 'How close', -8, 8, k.e || 0)}${sl('f', 'How soft', 0, 24, k.f || 0)}<div class="pv-cv-ok"><button type="button" class="pv-cv-tx" data-a="uncut">Undo cut</button><button type="button" class="pv-cv-done" data-a="done">Done</button></div>`;
+      return;
+    }
     const p = K.pieces[sel], w = p && (byId().get(p.id) || {}), B = (a, t, off, tip) => `<button type="button" data-a="${a}"${off ? ' disabled' : ''}${tip ? ` data-tip="${esc(tip)}"` : ''}>${SV(IC[a === 'align' ? (p.f ? 'left' : 'mid') : a])}<b>${t}</b></button>`;
     const any = K.pieces.length > 0;
     let h = `<div class="pv-cv-g pv-cv-hist">${B('undo', 'Undo', HP < 1)}${B('redo', 'Redo', HP >= HIST.length - 1)}</div><div class="pv-cv-g">`;
     if (p && p.t) h += `<div class="pv-cv-ink" role="group" aria-label="Color">${inks().map(c => `<button type="button" data-ink="${c}" class="${p.c === c ? 'on' : ''}" style="--c:${c}" aria-label="Color ${c}"></button>`).join('')}</div>` + B('align', p.f ? 'Left' : 'Center') + B('front', 'Front') + B('back', 'Back') + B('copy', 'Copy') + B('del', 'Remove');
-    else if (p) h += B('detail', 'Crop', 0, 'Keep only a part of it: a box, or drawn by hand') + B('flip', 'Flip') + B('front', 'Front') + B('back', 'Back') + B('copy', 'Copy') + B('del', 'Remove');
+    else if (p) h += B('cut', p.k ? 'Edge' : 'Cut out', busy, p.k ? 'Move or soften its edge, or change what is kept' : 'Finds the thing in the picture and cuts round it') + B('detail', 'Crop', 0, 'Keep only a part of it: a box, or drawn by hand') + B('flip', 'Flip') + B('front', 'Front') + B('back', 'Back') + B('copy', 'Copy') + B('del', 'Remove');
     else if (any) h += (K.pieces.length > 1 || K.pieces[0].t ? B('lay', 'Rearrange', 0, 'Lays everything out for you. Again for another way.') : '') + B('clear', 'Clear');
     bar.querySelector('.pv-cv-acts').innerHTML = h + '</div>';
-    bar.querySelector('.pv-cv-cap').textContent = p ? [w.title, w.artist].filter(Boolean).join(', ') : any ? (TOUCH ? 'Tap a piece to change it' : 'Click a piece to change it') : '';
+    bar.querySelector('.pv-cv-cap').textContent = busy ? busy : p ? [w.title, w.artist].filter(Boolean).join(', ') : any ? (TOUCH ? 'Tap a piece to change it' : 'Click a piece to change it') : '';
     bar.classList.toggle('pv-cv-has', !!p); bar.classList.toggle('pv-cv-w', !!(p && p.t)); bar.classList.toggle('pv-cv-off', !any && HIST.length < 2);
   }
   IC.clear = IC.del;
@@ -352,10 +373,15 @@
     for (let i = 0; i < n; i++) {
       const sp = await spr(K.pieces[i]); if (!sp) continue; const cx = M + cw * (i % cols) + cw / 2, cy = M + rh * Math.floor(i / cols) + rh / 2;
       const k = Math.min((cw - 70) / sp.c.width, (rh - 90) / sp.c.height), dw = sp.c.width * k, dh = sp.c.height * k, x0 = cx - dw / 2, y0 = cy - dh / 2;
+      if (sp.out) {   // cut out already: a line round its own shape, to cut along
+        const t = document.createElement('canvas'); t.width = Math.ceil(dw) + 24; t.height = Math.ceil(dh) + 24; const y = t.getContext('2d');
+        for (let q = 0; q < 24; q++) y.drawImage(sp.c, 12 + 9 * Math.cos(q * Math.PI / 12), 12 + 9 * Math.sin(q * Math.PI / 12), dw, dh); y.globalCompositeOperation = 'source-in'; y.fillStyle = '#777'; y.fillRect(0, 0, t.width, t.height);
+        y.globalCompositeOperation = 'source-over'; const w = document.createElement('canvas'); w.width = t.width; w.height = t.height; const z = w.getContext('2d'); for (let q = 0; q < 24; q++) z.drawImage(sp.c, 12 + 6 * Math.cos(q * Math.PI / 12), 12 + 6 * Math.sin(q * Math.PI / 12), dw, dh); z.globalCompositeOperation = 'source-in'; z.fillStyle = '#fff'; z.fillRect(0, 0, w.width, w.height);
+        y.drawImage(w, 0, 0); x.drawImage(t, x0 - 12, y0 - 12); }
       x.drawImage(sp.c, x0, y0, dw, dh);
       x.save(); x.setLineDash([16, 12]); x.lineWidth = 3; x.strokeStyle = 'rgba(0,0,0,.55)';
       if (sp.polys) { x.beginPath(); sp.polys.forEach(p => { p.forEach(([u, v], j) => j ? x.lineTo(x0 + u * dw, y0 + v * dh) : x.moveTo(x0 + u * dw, y0 + v * dh)); x.closePath(); }); x.stroke(); }
-      else x.strokeRect(x0, y0, dw, dh);
+      else if (!sp.out) x.strokeRect(x0, y0, dw, dh);
       x.restore(); x.fillStyle = '#161514'; x.font = '500 34px Inter, sans-serif'; x.fillText(String(i + 1), x0 - 10, y0 - 14);
     }
     let y = H - M - foot + 70; x.fillStyle = '#161514'; x.font = '500 26px Inter, sans-serif'; tracked(x, 'CUT SHEET', M, y, 4, 'left'); if (!window.pvMark || window.pvMark()) { x.font = '500 34px "Cormorant Garamond", Georgia, serif'; tracked(x, 'THE OPEN ARTCHIVE', W - M, y, 34 * .3, 'right'); } y += 60;
@@ -385,6 +411,8 @@
     bar.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b || b.disabled) return; const p = K.pieces[sel];
       if (b.dataset.ink) { if (p) { p.c = p.c === b.dataset.ink ? '' : b.dataset.ink; save(); draw(); side(); } return; }   // the same color again: back to reading on its own
       act(b.dataset.a); });
+    bar.addEventListener('input', (e) => { const p = K.pieces[sel], n = e.target.dataset && e.target.dataset.k; if (!n || !p || !p.k) return; p.k = Object.assign({}, p.k, { [n]: +e.target.value }); draw(); });
+    bar.addEventListener('change', (e) => { if (e.target.dataset && e.target.dataset.k) save(); });
     root.querySelector('.pv-dip-x').addEventListener('click', close);
     // 12 Dec 2026 (Paul: no more options than people use): count, format, ground and the toggles wait in More settings
     cbody.addEventListener('toggle', (e) => { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-cfold')) optOpen = e.target.open; }, true);
@@ -418,6 +446,7 @@
       cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, at(e));
       if (pts.size === 2 && drag && drag.i >= 0) { const [a, b2] = [...pts.values()]; drag.pinch = { d: Math.hypot(a[0] - b2[0], a[1] - b2[1]), a: Math.atan2(b2[1] - a[1], b2[0] - a[0]), s: K.pieces[drag.i].s, r: K.pieces[drag.i].r || 0 }; return; }
       const [px, py] = at(e);
+      if (EDIT) { drag = null; pick(px, py); return; }
       const h = await handleAt(px, py);
       if (h) { const p = K.pieces[sel], cx = p.x * cv.width, cy = p.y * cv.height; cv.classList.add('pv-cut-drag');
         drag = h === 'wide' ? { i: sel, wide: { sx: px, sy: py, r: (p.r || 0) * Math.PI / 180, we: (await spr(p)).we, x: p.x, y: p.y, side: ((px - cx) * Math.cos((p.r || 0) * Math.PI / 180) + (py - cy) * Math.sin((p.r || 0) * Math.PI / 180)) < 0 ? -1 : 1 } } : h === 'turn' ? { i: sel, turn: { a: Math.atan2(py - cy, px - cx), r: p.r || 0 } } : { i: sel, size: { d: Math.max(1, Math.hypot(px - cx, py - cy)), s: p.s } }; return; }
@@ -445,16 +474,18 @@
 
     document.addEventListener('keydown', (e) => {
       if (root.hidden || root.classList.contains('pv-cut-away')) return;
-      if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); e.target.blur(); } return; }
+      if (e.target.closest && e.target.closest('input, select')) { if (e.key === 'Enter' && EDIT) act('done'); else if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); e.target.blur(); } return; }
       const p = K.pieces[sel]; let h = true;
       if (e.metaKey || e.ctrlKey) { const k = e.key.toLowerCase(), go = k === 'z' ? (e.shiftKey ? 'redo' : 'undo') : k === 'y' ? 'redo' : k === 'd' && p ? 'copy' : ''; if (go) { e.preventDefault(); e.stopImmediatePropagation(); act(go); } return; }
-      if (e.key === 'Escape') { if (sel >= 0) { sel = -1; draw(); side(); } else close(); }
+      if (e.key === 'Escape') { if (EDIT) act('done'); else if (sel >= 0) { sel = -1; draw(); side(); } else close(); }
       else if (p && (e.key === '[' || e.key === ']')) { p.r = (p.r || 0) + (e.key === '[' ? -5 : 5); }
       else if (p && (e.key === '+' || e.key === '=')) p.s = clamp(p.s * 1.08, .05, MAXS);
       else if (p && (e.key === '-' || e.key === '_')) p.s = clamp(p.s / 1.08, .05, MAXS);
       else if (p && e.key.startsWith('Arrow')) { const d = e.shiftKey ? .04 : .01; if (e.key === 'ArrowLeft') p.x -= d; if (e.key === 'ArrowRight') p.x += d; if (e.key === 'ArrowUp') p.y -= d; if (e.key === 'ArrowDown') p.y += d; }
       else if (p && (e.key === 'Delete' || e.key === 'Backspace')) { act('del'); }
       else if (p && e.key === 'f') p.f = !p.f;
+      else if (p && e.key === 'x') { act('cut'); return void (e.preventDefault(), e.stopImmediatePropagation()); }
+      else if (EDIT && e.key === 'Enter') { act('done'); return void (e.preventDefault(), e.stopImmediatePropagation()); }
       else if (p && e.key === 'k') { act('keep'); return void (e.preventDefault(), e.stopImmediatePropagation()); }
       else h = ['j', 'k', 's', 'd', '/', '?', 'c', 'Delete', 'Backspace', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key) ? 'swallow' : false;
       if (h) { e.preventDefault(); e.stopImmediatePropagation(); if (h === true) { save(); draw(); drawBar(); } }
@@ -587,13 +618,82 @@
       use: async (ds) => {
         back(); BY = null; const at = K.pieces.indexOf(p); let n = 0;
         for (const d of ds) { if (!d || !d.id || !(await sprite(d.id, true))) continue;
-          if (!n && at >= 0) { p.id = d.id; p.whole = 1; } else K.pieces.push({ id: d.id, x: clamp(p.x + .06 * n, .08, .92), y: clamp(p.y + .06 * n, .08, .92), s: p.s, r: 0, f: 0, whole: 1 });
+          if (!n && at >= 0) { p.id = d.id; p.whole = 1; delete p.k; } else K.pieces.push({ id: d.id, x: clamp(p.x + .06 * n, .08, .92), y: clamp(p.y + .06 * n, .08, .92), s: p.s, r: 0, f: 0, whole: 1 });
           n++; }
         sel = n > 1 ? K.pieces.length - 1 : at; dirty = 1; save(); draw(); side();
       } });
   }
 
+  /* ---- Cut it out ----
+     The picture's own subject first, from the outlines worked out ahead of time (window.pvCutout.ready), else its biggest figure, else
+     it asks for a tap on the thing to keep. What isn't worked out ahead is found by the model in this browser. Then a tap adds or takes away a part, and two sliders move and soften the edge. */
+  const say = (t) => { busy = t || ''; drawBar(); };
+  const telling = (tok) => (k, n) => { if (tok !== cutTok) return; say(k === 'load' ? `Loading the cutter, ${Math.min(51, Math.round(n / 1e6))} of 51 MB. First time only` : 'Looking for its outline…'); };
+  // the artwork behind a piece, and where the piece sits in it
+  function rootOf(p) { const w = byId().get(p.id) || {}, r = w.detailOf || w.id, c = w.isDetail && Array.isArray(w.crop) && w.crop.length === 4 ? w.crop.map(Number) : [0, 0, 1, 1]; return { id: r, c }; }
+  async function known(p) {   // outlines already worked out, moved into the piece's own frame: [{ c, m, q, box }]
+    const { id, c } = rootOf(p), [j] = await Promise.all([window.pvCutout.ready(id), loadBoxes()]); if (!j) return [];
+    const inn = (r) => [(r[0] - c[0]) / (c[2] - c[0]), (r[1] - c[1]) / (c[3] - c[1]), (r[2] - c[0]) / (c[2] - c[0]), (r[3] - c[1]) / (c[3] - c[1])];
+    return Object.keys(j).map(n => { if (n === '*') return { n, q: j[n].q, c: inn(j[n].c), box: inn(j[n].b), m: 'data:image/webp;base64,' + j[n].m }; const v = ((BOX || {})[n] || []).find(x => x[0] === id); return v && { n, q: j[n].q, c: inn(j[n].c), box: inn(v[2]), m: 'data:image/webp;base64,' + j[n].m }; }).filter(Boolean);
+  }
+  const area = (b) => Math.max(0, b[2] - b[0]) * Math.max(0, b[3] - b[1]);
+  const over = (a, b) => { const i = area([Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])]); return i / (area(a) + area(b) - i || 1); };
+  // the piece keeps its place and size on the sheet when its frame goes from box a to box b of its picture
+  function reframe(p, sp, a, b) {
+    const [, W, H] = FMT[K.fmt], w = sp.c.width, h = sp.c.height, k = p.s / Math.max((a[2] - a[0]) * w, (a[3] - a[1]) * h), r = (p.r || 0) * Math.PI / 180, short = Math.min(W, H);
+    const dx = ((b[0] + b[2] - a[0] - a[2]) / 2) * w * k * short * (p.f ? -1 : 1), dy = ((b[1] + b[3] - a[1] - a[3]) / 2) * h * k * short;
+    p.x += (dx * Math.cos(r) - dy * Math.sin(r)) / W; p.y += (dx * Math.sin(r) + dy * Math.cos(r)) / H; p.s = Math.max((b[2] - b[0]) * w, (b[3] - b[1]) * h) * k;
+  }
+  const ALL = [0, 0, 1, 1];
+  async function setMask(p, sp, o, c) {   // o: scores over region c of the piece's picture
+    const C = window.pvCutout, bb = C.bounds(o); if (!bb) return false;
+    const w = c[2] - c[0], h = c[3] - c[1], b = [clamp(c[0] + bb[0] * w, 0, 1), clamp(c[1] + bb[1] * h, 0, 1), clamp(c[0] + bb[2] * w, 0, 1), clamp(c[1] + bb[3] * h, 0, 1)]; if (b[2] - b[0] < .01 || b[3] - b[1] < .01) return false;
+    const was = p.k; reframe(p, sp, was ? was.b : ALL, b);
+    p.k = { m: C.pack(o), c: c.map(v => +v.toFixed(4)), b: b.map(v => +v.toFixed(4)), e: was ? was.e : 1, f: was ? was.f : 1 }; return true;
+  }
+  const WHO = /\b(wom[ae]n|m[ae]n|girl|boy|child|baby|figure|person|couple|nude|angel|saint|king|queen|soldier|dancer|cat|dog|horse|bird|lion|tiger)$/;   // who a picture is of, before what they wear
+  async function cutOut() {
+    const p = K.pieces[sel]; if (!p || p.t || busy) return; const tok = ++cutTok;
+    if (p.k) { EDIT = true; drawBar(); draw(); return; }
+    say('Looking for its outline…');
+    try {
+      await window.pvLoad('cutout'); const C = window.pvCutout, sp = await sprite(p.id, p.whole); if (!sp) throw new Error('picture');
+      const { c } = rootOf(p), whole = area(c) > .98, L = await known(p); let o, r;
+      // a detail is cut to the thing it was cut for; a whole picture to its biggest thing that is not the picture itself
+      const fit = L.filter(k => k.q >= .75).map(k => ({ k, v: whole ? (k.n === '*' ? 9 : WHO.test(k.n) && area(k.box) < .85 ? area(k.box) : 0) : k.n === '*' ? 0 : over(k.box, [.05, .05, .95, .95]) })).filter(x => x.v > (whole ? .08 : .55)).sort((a, b) => b.v - a.v)[0];
+      if (fit) { o = C.tidy((await C.open(fit.k.m)).slice()); r = fit.k.c; }
+      else {
+        let box = whole ? null : [.05, .05, .95, .95], best = .08;
+        if (whole && BOX) { const id = rootOf(p).id; for (const n in BOX) if (WHO.test(n)) for (const v of BOX[n]) if (v[0] === id && area(v[2]) > best && area(v[2]) < .85) { best = area(v[2]); box = v[2]; } }
+        if (!box) { if (tok !== cutTok || !K.pieces.includes(p)) return; sel = K.pieces.indexOf(p); EDIT = true; busy = ''; drawBar(); draw(); return; }   // no clear subject: ask for a tap
+        const m = await C.live(sp.c, p.id + (p.whole ? 'w' : ''), ALL, { box }, telling(tok)); o = C.tidy(m.m); r = ALL;
+      }
+      if (tok !== cutTok || !K.pieces.includes(p)) return;
+      if (!(await setMask(p, sp, o, r))) throw new Error('nothing');
+      sel = K.pieces.indexOf(p); EDIT = true; busy = ''; save(); drawBar(); draw(); side();
+    } catch (e) { console.warn(e); if (tok === cutTok) { busy = ''; drawBar(); note('No clean outline in this one. Crop lets you draw round it by hand.'); } }
+  }
+  let nT = 0; function note(t) { msg(t); clearTimeout(nT); nT = setTimeout(() => { if (cmsg.textContent === t) msg(''); }, 5000); }
+  async function pick(px, py) {   // a tap while cutting: keep a part, or drop one
+    const p = K.pieces[sel]; if (!p || p.t || busy) return; const tok = ++cutTok, C = window.pvCutout, sp = await sprite(p.id, p.whole), now = await spr(p); if (!sp || !now) return;
+    const W = cv.width, H = cv.height, [dw, dh] = dims(p, now, Math.min(W, H)), a = -(p.r || 0) * Math.PI / 180, dx = px - p.x * W, dy = py - p.y * H, rx = (dx * Math.cos(a) - dy * Math.sin(a)) * (p.f ? -1 : 1), ry = dx * Math.sin(a) + dy * Math.cos(a), b = p.k ? p.k.b : ALL;
+    const u = b[0] + (rx / dw + .5) * (b[2] - b[0]), v = b[1] + (ry / dh + .5) * (b[3] - b[1]); if (u < 0 || v < 0 || u > 1 || v > 1) { act('done'); return; }   // a tap outside the picture finishes
+    say('Looking for its outline…');
+    try {
+      const have = p.k && await C.open(p.k.m), c = p.k && p.k.c, on = (o, r) => { const x = (u - r[0]) / (r[2] - r[0]), y = (v - r[1]) / (r[3] - r[1]); return x >= 0 && y >= 0 && x <= 1 && y <= 1 && C.at(o, x, y) > 0; }, less = !!have && on(have, c);
+      let o = null, r = ALL; const L = (await known(p)).filter(k => k.n !== '*' && k.q >= .8 && area(k.box) < .85 && u > k.box[0] && u < k.box[2] && v > k.box[1] && v < k.box[3]).sort((x, y) => area(x.box) - area(y.box));
+      if (!less) for (const k of L) { const t = C.tidy((await C.open(k.m)).slice()); if (on(t, k.c)) { o = t; r = k.c; break; } }
+      if (!o) { const m = await C.live(sp.c, p.id + (p.whole ? 'w' : ''), ALL, { pt: [u, v] }, telling(tok)); o = m.m; }
+      if (tok !== cutTok || !K.pieces.includes(p)) return;
+      const j = have ? C.join(have, c, o, r, less) : { o: C.tidy(o), c: r }; if (!j || !(await setMask(p, sp, j.o, j.c))) note(have ? 'That would leave nothing.' : 'Couldn’t find a part there. Try another spot.');
+      busy = ''; save(); drawBar(); draw();
+    } catch (e) { console.warn(e); if (tok === cutTok) { busy = ''; drawBar(); note('Couldn’t find a part there. Try another spot.'); } }
+  }
+
   async function act(a) {
+    if (a === 'cut') return cutOut();
+    if (a === 'done') { EDIT = false; cutTok++; busy = ''; drawBar(); draw(); return; }
+    if (a === 'uncut') { const p = K.pieces[sel], sp = p && p.k && await sprite(p.id, p.whole); if (sp) { reframe(p, sp, p.k.b, ALL); delete p.k; } EDIT = false; cutTok++; busy = ''; save(); draw(); side(); return; }
     if (a === 'undo' || a === 'redo') return step(a === 'undo' ? -1 : 1);
     if (a === 'clear') { if (BOARD === '*') PB['*last'] = K.pieces.map(packP); K.pieces = []; sel = -1; save(); draw(); side(); return; }
     if (a === 'lay') {   // each press is another way
@@ -612,6 +712,10 @@
     save(); draw(); side();
   }
 
+  // a cut that came in a link: only what a cut is made of, and only a picture address
+  function okCut(k) { const four = (a) => Array.isArray(a) && a.length === 4 && a.every(v => isFinite(v)); return k && /^data:image\/(webp|png);base64,[\w+/=]+$/.test(k.m || '') && k.m.length < 60000 && four(k.c) && four(k.b) ? { m: k.m, c: k.c, b: k.b, e: +k.e || 0, f: +k.f || 0 } : undefined; }
+  // small copies of the outlines, for a link
+  async function forLink() { const out = []; for (const p of K.pieces) out.push(p.k && window.pvCutout ? Object.assign({}, p.k, { m: window.pvCutout.pack(await window.pvCutout.open(p.k.m), 96) }) : undefined); return out; }
   // opt (20 Dec 2026, the Studio room): a collage from a Studio link, { k: its settings, pieces: [{ id, x, y, s, r, f, w }] }.
   // It opens on All saved and is not kept over the visitor's own layout (LINK) unless they open a board of their own again.
   async function lay(L) { msg('Opening it…'); const ok = []; for (const p of L) { if (byId().get(p.id) && await spr(p)) ok.push(Object.assign({}, p)); } K.pieces = ok; sel = -1; msg(''); save(); draw(); side(); }
@@ -623,7 +727,7 @@
     if (LINK) { b = '*'; if (opt.k && typeof opt.k === 'object') Object.keys(opt.k).forEach(n => { if (n in K && !['pieces', 'themes', 'saved'].includes(n)) K[n] = opt.k[n]; });
       if (!FMT[K.fmt]) K.fmt = '45'; if (!okGround(K.ground)) K.ground = 'paper'; if (!LAYOUTS[K.layout]) K.layout = 'hero'; }
     if (b === '*' && !LINK && !LIVE) { LIVE = true; if ((PB['*'] || []).length) PB['*last'] = PB['*']; PB['*'] = []; }
-    BOARD = b; K.pieces = LINK ? opt.pieces.filter(p => p && typeof p.id === 'string').slice(0, 40).map(p => ({ id: p.id, x: +p.x || .5, y: +p.y || .5, s: +p.s || .4, r: +p.r || 0, f: p.f ? 1 : 0, whole: p.w ? 1 : 0, t: p.t ? 1 : 0, n: +p.n || 0, c: /^#[0-9a-f]{6}$/i.test(p.c || '') ? p.c : '' })) : (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; dirty = 0; HIST = []; HP = -1;
+    BOARD = b; K.pieces = LINK ? opt.pieces.filter(p => p && typeof p.id === 'string').slice(0, 40).map(p => ({ id: p.id, x: +p.x || .5, y: +p.y || .5, s: +p.s || .4, r: +p.r || 0, f: p.f ? 1 : 0, whole: p.w ? 1 : 0, t: p.t ? 1 : 0, n: +p.n || 0, c: /^#[0-9a-f]{6}$/i.test(p.c || '') ? p.c : '', k: okCut(p.k) })) : (PB[b] || []).map(p => Object.assign({}, p)); sel = -1; EDIT = false; busy = ''; cutTok++; dirty = 0; HIST = []; HP = -1;
     Q = ''; QL = null; KIND = 'art'; optOpen = !PHONE(); { const qe = root.querySelector('.pv-cut-q'); if (qe) qe.value = ''; results(); }
     root.hidden = false; document.documentElement.style.overflow = 'hidden';
     root.querySelector('.pv-cut-board').textContent = boardName();
@@ -645,6 +749,6 @@
     if (!root || root.hidden) return; lookHide(); root.hidden = true; root.classList.remove('pv-cut-away'); document.documentElement.style.overflow = ''; sel = -1;
     if (dirty) { dirty = 0; try { if (state.onlySaved) filterWorks(true); } catch (e) {} }
   }
-  window.pvCut = { done: () => { LIVE = false; }, open, close, add, state: () => K, board: () => BOARD, sprite };
+  window.pvCut = { done: () => { LIVE = false; }, open, close, add, state: () => K, board: () => BOARD, sprite, forLink };
   // #cut arrivals open the Studio room on Collage (20 Dec 2026): pvDoors routes them to js/room.js
 })();
