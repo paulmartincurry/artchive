@@ -30,7 +30,7 @@ def subject(im, U, enc, dec):
     x = np.asarray(im.resize((320, 320), 2), np.float32); x = ((x / max(x.max(), 1) - MEAN) / STD).transpose(2, 0, 1)[None]
     s = U.run(None, {U.get_inputs()[0].name: x})[0][0, 0]; s = (s - s.min()) / (np.ptp(s) + 1e-6)
     ys, xs = np.where(s > .5)
-    if not 200 < len(xs) < 320 * 320 * .8: return None
+    if not 3000 < len(xs) < 320 * 320 * .8: return None   # a scrap, or nearly the whole picture
     b = [np.quantile(xs, .005) / 320, np.quantile(ys, .005) / 320, (np.quantile(xs, .995) + 1) / 320, (np.quantile(ys, .995) + 1) / 320]
     B = [b[0] * W, b[1] * H, b[2] * W, b[3] * H]; p = PAD * max(B[2] - B[0], B[3] - B[1])
     c = [max(0, int(B[0] - p)), max(0, int(B[1] - p)), min(W, int(B[2] + p)), min(H, int(B[3] + p))]; cw, ch = c[2] - c[0], c[3] - c[1]
