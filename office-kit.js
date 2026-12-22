@@ -167,6 +167,9 @@
   function contain(ctx, im, x, y, w, h) { const r = Math.min(w / im.naturalWidth, h / im.naturalHeight), dw = im.naturalWidth * r, dh = im.naturalHeight * r;
     ctx.drawImage(im, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); return [x + (w - dw) / 2, y + (h - dh) / 2, dw, dh]; }
 
+  // shared with the Calendar's posts (office-social.js, 22 Dec 2026)
+  O.kit = { zip, blobOf, bytes, save, ascii, loadImg, fontsReady, LOOK, wrap, track, contain, endCard: (w, h) => endCard(w, h) };
+
   // ---------- post kit: tabs ----------
   document.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-pk]').forEach(x => x.classList.toggle('on', x === b));
     $('pk-colour').hidden = b.dataset.pk !== 'colour'; $('pk-look').hidden = b.dataset.pk !== 'look'; if (b.dataset.pk === 'look') drawStage(); });

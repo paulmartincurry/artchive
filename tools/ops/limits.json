@@ -281,6 +281,7 @@
   "Live Vercel bandwidth (Hobby has no usage API: a reading from the Usage page through Paul's browser, estimated between readings) and GitHub Pages bandwidth (estimated from GoatCounter)",
   "R2 operation counts (needs a Cloudflare analytics token)",
   "Zoho mailbox size (5 GB) and the old curator.theartchive@gmail.com (it does not forward; Paul can turn forwarding on in its Gmail settings)",
+  "Buffer (22 Dec 2026, free plan: 3 channels, 10 posts waiting on each, 1,000 API requests a channel a month; $0). The key lives only in Paul's browser, so nothing here can ask it; the office Calendar shows its errors. A fourth channel or more than 10 waiting posts is a paid plan, from $5 a channel a month",
   "Pinterest (we upload a CSV by hand; no account limits apply at our size)",
   "Google Search Console (Paul's account; nothing to run out of)",
   "Paul's Claude plan usage and PayPal or card expiry dates"

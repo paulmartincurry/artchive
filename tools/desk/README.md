@@ -7,7 +7,7 @@ morning. Nothing stacks up: each Saturday replaces the last, so an unused week j
 
 Everything lands in the `desk/` folder on main, through one pull request a week (the guard runs, then merge):
 `desk.json`, `pins.csv`, `pinned.json` (every work ever put in a pins file, so none repeats), `plan-YYYY-MM.md`
-(the month's content plan), `month-YYYY-MM.json` (the month's letters on their days, for the Calendar) and
+(the month's content plan), `month-YYYY-MM.json` (the month's letters on their days, for the Calendar), `posts-YYYY-MM.json` (its posts) and
 `dates-YYYY.json` (the year's special dates, from `dates.py`). The API can't make a side branch from a session, so the folder is the way. **The folder
 is public** (GitHub Pages serves it): nothing from the curator inbox beyond a count goes in desk.json; who wrote and
 what they want go only in the message to Paul.
@@ -86,6 +86,20 @@ filled is left alone, and the desk says so in one line instead of offering it ag
    lines first, each one read against the subject, more than ten so a repeated maker has a stand-in. Nation and Year
    may go without, since the office matches those exactly. `why` is the hook in one line. Pass the file to publish.py. Each later Saturday
    may rewrite the slots still open (a better hook, a thin search) and must not touch a day already scheduled.
+   **And the month's posts** (22 Dec 2026): `posts-YYYY-MM.json`, which the Calendar shows as suggestions beside the
+   letters, each already made into slides (`office-social.js`). Copy the shape of `desk/posts-2027-01.json`: `{"month",
+   "made", "note", "posts": [{"id": "<date>-<series>", "date", "at", "tt", "series", "title", "ids", "caption", "why",
+   "hex", "board", "boxes"}]}`. About four a week: a Color on the evening of its letter, a Look closer on Sunday, one or
+   two of Greatest hits (an artist's birthday, a theme) and Deep cut. `at` is Instagram and Pinterest, `tt` TikTok,
+   Chicago time. Times to start from (Buffer's 2026 study of 52 million posts): Instagram weekdays 9 am or 6 pm, Thursday
+   9 am best, Friday worst; TikTok Sunday 9 am best, then weekday evenings. Once Buffer has a month of our own numbers,
+   go by those. `why` is one plain line on why that day. Captions follow the letters' voice, two to five short
+   sentences, every fact from the work's note or a page you fetched, ending on openartchive.com; no hashtags. Nothing
+   with `euFree` or `noPrint`, no writing still in copyright (`wr` in detail.json), a wide berth on days of mourning
+   (nothing on 27 January). Look closer needs `boxes`, two or three details as [x, y, w, h] fractions of the picture,
+   about 4:5; only details with a real story. Look at every slide before publishing (open the Calendar in the headless
+   browser) and drop a scan with a color bar or a crop that misses. Don't repeat a work within three months, and leave
+   alone what `covered.py` lists as Paul's. In January also add a Class of 2027 post once it has landed.
    In December also run `python3 tools/desk/dates.py <next year>` (and `makers_dates.py` first if many makers were
    added) and commit `desk/dates-<year>.json`.
    Also write next month's `plan-YYYY-MM.md`: for each week, the Color of
@@ -94,7 +108,7 @@ filled is left alone, and the desk says so in one line instead of offering it ag
 9. **The guard.** `gh api repos/paulmartincurry/artchive/actions/workflows/guard.yml/runs?branch=main&per_page=5`:
    say if the last run on main failed and what.
 10. **Publish.** Write `desk.json` (shape below), then `python3 tools/desk/publish.py desk.json [pins.csv]
-    [plan-YYYY-MM.md]`, which copies them into `desk/` and adds this week's pins to `desk/pinned.json`. Commit on the
+    [plan-YYYY-MM.md] [month-YYYY-MM.json] [posts-YYYY-MM.json]`, which copies them into `desk/` and adds this week's pins to `desk/pinned.json`. Commit on the
     session's branch, open a pull request, wait for the guard, merge. Then post one short message for Paul: the desk is ready,
     the week's color and subjects, anything from the inbox that needs him, and any new break. No file paths.
 

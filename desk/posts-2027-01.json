@@ -1,0 +1,384 @@
+{
+ "month": "2027-01",
+ "made": "2026-12-22T23:30:00Z",
+ "note": "Nothing on Wed 27 Jan, Holocaust Remembrance Day.",
+ "posts": [
+  {
+   "id": "2027-01-01-hits",
+   "date": "2027-01-01",
+   "at": "09:00",
+   "series": "hits",
+   "title": "The Open Artchive is open",
+   "ids": [
+    "VAULT-261",
+    "VAULT-001",
+    "VAULT-199",
+    "VAULT-392",
+    "VAULT-363",
+    "VAULT-519"
+   ],
+   "caption": "Today is Public Domain Day, when another year of art and writing becomes free to use. It's also the day we open.\n\nThe Open Artchive is iconic art and short, powerful writing for creative people. Search it, save what hits you, download it full size and make something.\n\nopenartchive.com",
+   "why": "Launch day and Public Domain Day. Six pictures nearly everyone knows, so the first post explains the site by itself.",
+   "tt": "19:00"
+  },
+  {
+   "id": "2027-01-03-lookcloser",
+   "date": "2027-01-03",
+   "at": "09:00",
+   "series": "lookcloser",
+   "title": "The Hunters in the Snow",
+   "ids": [
+    "VAULT-353"
+   ],
+   "caption": "Look closer at Bruegel's The Hunters in the Snow, 1565.\n\nIt belongs to a series on the times of the year and stands for December and January. The sign on the inn has come loose, and one letter has worn away. The jagged peaks at the back are found nowhere in the Low Countries.\n\nSee the whole thing full size at openartchive.com",
+   "why": "The picture stands for December and January. Sunday 9 am is the best single slot in the TikTok data.",
+   "boxes": [
+    [
+     0.04,
+     0.3,
+     0.14,
+     0.2458
+    ],
+    [
+     0.78,
+     0.1,
+     0.2,
+     0.3512
+    ],
+    [
+     0.66,
+     0.49,
+     0.18,
+     0.3161
+    ]
+   ],
+   "board": "Landscape and sea paintings"
+  },
+  {
+   "id": "2027-01-05-colour",
+   "date": "2027-01-05",
+   "at": "18:00",
+   "series": "colour",
+   "title": "Lapis",
+   "ids": [
+    "VAULT-3316",
+    "VAULT-263",
+    "VAULT-3074",
+    "VAULT-866",
+    "VAULT-2200",
+    "VAULT-3415",
+    "VAULT-3490"
+   ],
+   "caption": "The color of the week is lapis, #26619c.\n\nVermeer, Van Gogh, ferns printed in blue by Anna Atkins, and Giotto's sky. Seven works that lean on it.\n\nSee every work in this color at openartchive.com",
+   "why": "Goes out the evening of the Lapis letter, so the two push each other. Epiphany is tomorrow.",
+   "tt": "19:00",
+   "hex": "#26619c",
+   "board": "Art by color"
+  },
+  {
+   "id": "2027-01-07-hits",
+   "date": "2027-01-07",
+   "at": "09:00",
+   "series": "hits",
+   "title": "Albert Bierstadt",
+   "ids": [
+    "VAULT-093",
+    "VAULT-493",
+    "VAULT-2929",
+    "VAULT-2681",
+    "VAULT-20376"
+   ],
+   "caption": "Albert Bierstadt was born on this day in 1830.\n\nHe sketched the West with a government survey party, then changed what he saw to make it more dramatic. In 1865 one of these sold for $25,000, then a record for an American painting. Another was glued to a wall of someone's house in 1941.\n\nAll five are free to use, full size, at openartchive.com",
+   "why": "His birthday, on a Thursday at 9 am, the best Instagram slot in the data.",
+   "tt": "19:00",
+   "board": "Landscape and sea paintings"
+  },
+  {
+   "id": "2027-01-10-lookcloser",
+   "date": "2027-01-10",
+   "at": "09:00",
+   "series": "lookcloser",
+   "title": "Hell, by Hieronymus Bosch",
+   "ids": [
+    "VAULT-1385"
+   ],
+   "caption": "Look closer at Bosch's hell, the right wing of The Garden of Earthly Delights.\n\nA man with a broken eggshell for a body looks back over his shoulder. People are tortured on giant musical instruments. A bird-headed monster swallows a man whole.\n\nThe panel is a little over seven feet tall. See it full size at openartchive.com",
+   "why": "The most detail of anything on the site, and the kind of picture people stop on.",
+   "boxes": [
+    [
+     0.23,
+     0.2,
+     0.55,
+     0.2826
+    ],
+    [
+     0,
+     0.53,
+     0.5,
+     0.2569
+    ],
+    [
+     0.57,
+     0.597,
+     0.42,
+     0.2158
+    ]
+   ],
+   "board": "Dark and dramatic art"
+  },
+  {
+   "id": "2027-01-12-colour",
+   "date": "2027-01-12",
+   "at": "18:00",
+   "series": "colour",
+   "title": "Kite red",
+   "ids": [
+    "VAULT-3109",
+    "VAULT-2266",
+    "VAULT-526",
+    "VAULT-1804",
+    "VAULT-839",
+    "VAULT-13813"
+   ],
+   "caption": "The color of the week is kite red, #c8382b.\n\nWe start with an actual kite: a warrior and the demon painted on it, by Totoya Hokkei. Then Hokusai's dragon, Mondrian and Malevich.\n\nSee every work in this color at openartchive.com",
+   "why": "The evening of the Kite red letter. Makar Sankranti, the kite festival, is this week.",
+   "tt": "19:00",
+   "hex": "#c8382b",
+   "board": "Art by color"
+  },
+  {
+   "id": "2027-01-13-deepcut",
+   "date": "2027-01-13",
+   "at": "18:00",
+   "series": "deepcut",
+   "title": "A snowflake",
+   "ids": [
+    "VAULT-2226"
+   ],
+   "caption": "Wilson Bentley photographed his first snowflake in 1885, when he was nineteen. He lived in Jericho, Vermont.\n\nHis mother had given him an old microscope at fifteen. He fixed a camera to it.\n\nThis one is free to use, full size, at openartchive.com",
+   "why": "Deep winter, and a story in one picture. Wednesday is the strongest Instagram day overall.",
+   "tt": "20:00",
+   "board": "Botanical and natural history illustration"
+  },
+  {
+   "id": "2027-01-14-hits",
+   "date": "2027-01-14",
+   "at": "09:00",
+   "series": "hits",
+   "title": "Berthe Morisot",
+   "ids": [
+    "VAULT-411",
+    "VAULT-106",
+    "VAULT-107",
+    "VAULT-5866",
+    "VAULT-8535"
+   ],
+   "caption": "Berthe Morisot was born on this day in 1841.\n\nShe painted her sister Edma again and again. The Cradle shows Edma and her daughter Blanche. It hung in the first Impressionist exhibition in 1874, priced at 800 francs, and didn't sell.\n\nThe last picture here is by Manet. The seated woman is Morisot.\n\nAll of them are at openartchive.com",
+   "why": "Her birthday, on the best Instagram slot of the week.",
+   "tt": "19:00",
+   "board": "Portraits in art"
+  },
+  {
+   "id": "2027-01-17-lookcloser",
+   "date": "2027-01-17",
+   "at": "09:00",
+   "series": "lookcloser",
+   "title": "The Ambassadors",
+   "ids": [
+    "VAULT-260"
+   ],
+   "caption": "Look closer at Holbein's The Ambassadors, 1533.\n\nThe long pale shape on the floor is a skull, stretched. Both men's ages are written into the picture: 29 on the dagger, 25 on the book.\n\nSee it full size at openartchive.com",
+   "why": "A hidden skull is the best reason there is to swipe.",
+   "boxes": [
+    [
+     0.27,
+     0.44,
+     0.47,
+     0.56
+    ],
+    [
+     0.11,
+     0.465,
+     0.17,
+     0.2157
+    ],
+    [
+     0.61,
+     0.25,
+     0.14,
+     0.1776
+    ]
+   ],
+   "board": "Portraits in art"
+  },
+  {
+   "id": "2027-01-18-hits",
+   "date": "2027-01-18",
+   "at": "09:00",
+   "series": "hits",
+   "title": "Aaron Douglas and Augusta Savage",
+   "ids": [
+    "VAULT-23018",
+    "VAULT-23021",
+    "VAULT-23022",
+    "VAULT-23019",
+    "VAULT-23017"
+   ],
+   "caption": "Two artists of the Harlem Renaissance.\n\nAaron Douglas drew these for The New Negro, Alain Locke's anthology of 1925. He had meant only to pass through Harlem that year on his way to Paris.\n\nAugusta Savage modeled Gamin around 1929. Recent research shows the boy is her nephew.\n\nMore at openartchive.com",
+   "why": "Martin Luther King Jr. Day in the US. Work by Black artists, and no quote from the speech, which is still in copyright.",
+   "tt": "19:00"
+  },
+  {
+   "id": "2027-01-19-colour",
+   "date": "2027-01-19",
+   "at": "18:00",
+   "series": "colour",
+   "title": "Raven",
+   "ids": [
+    "VAULT-3619",
+    "VAULT-1506",
+    "VAULT-1529",
+    "VAULT-1998",
+    "VAULT-942",
+    "VAULT-1173"
+   ],
+   "caption": "Edgar Allan Poe was born on this day in 1809, so the color of the week is raven, #2c2f3a.\n\nManet's lithograph is for a French edition of The Raven. The black cat is Aubrey Beardsley's, for Poe's tales.\n\nSee every work in this color at openartchive.com",
+   "why": "Poe's birthday and the Raven letter on the same day.",
+   "tt": "19:00",
+   "hex": "#2c2f3a",
+   "board": "Dark and dramatic art"
+  },
+  {
+   "id": "2027-01-20-deepcut",
+   "date": "2027-01-20",
+   "at": "18:00",
+   "series": "deepcut",
+   "title": "Victor Hugo drew, too",
+   "ids": [
+    "VAULT-13029",
+    "VAULT-2121"
+   ],
+   "caption": "Victor Hugo, who wrote Les Misérables, also drew.\n\nHe worked in ink and wash. For the castle he cut a paper stencil to get the outline. Between 1848 and 1851 drawing was his only creative outlet.\n\nBoth are free to use at openartchive.com",
+   "why": "A name everyone knows, doing something most people never heard about.",
+   "tt": "20:00",
+   "board": "Dark and dramatic art"
+  },
+  {
+   "id": "2027-01-21-hits",
+   "date": "2027-01-21",
+   "at": "09:00",
+   "series": "hits",
+   "title": "Dreams",
+   "ids": [
+    "VAULT-363",
+    "VAULT-928",
+    "VAULT-184",
+    "VAULT-005",
+    "VAULT-940",
+    "VAULT-871",
+    "VAULT-24199"
+   ],
+   "caption": "Seven pictures of sleep and what turns up in it.\n\nFuseli put a demon on the sleeper's chest in 1781. In Winsor McCay's comic strip, the bed itself tips the dreamer out into the night.\n\nTomorrow's letter is all dreams. Sign up at openartchive.com",
+   "why": "The day before the Dreams letter, on the best Instagram slot, to bring in sign-ups.",
+   "tt": "19:00",
+   "board": "Dark and dramatic art"
+  },
+  {
+   "id": "2027-01-24-lookcloser",
+   "date": "2027-01-24",
+   "at": "09:00",
+   "series": "lookcloser",
+   "title": "A Bar at the Folies-Bergère",
+   "ids": [
+    "VAULT-379"
+   ],
+   "caption": "Look closer at Manet's A Bar at the Folies-Bergère, 1882.\n\nThose green shoes in the top corner belong to a trapeze artist. The bottles with the red triangle are Bass Pale Ale. The barmaid worked at the real Folies-Bergère, but Manet posed her in his studio.\n\nSee it full size at openartchive.com",
+   "why": "Manet's birthday was yesterday, the 23rd. The feet in the corner are the swipe.",
+   "boxes": [
+    [
+     0,
+     0,
+     0.13,
+     0.2176
+    ],
+    [
+     0.86,
+     0.7,
+     0.135,
+     0.226
+    ],
+    [
+     0.4,
+     0.02,
+     0.21,
+     0.3515
+    ]
+   ],
+   "board": "Portraits in art"
+  },
+  {
+   "id": "2027-01-25-hits",
+   "date": "2027-01-25",
+   "at": "09:00",
+   "series": "hits",
+   "title": "Burns Night",
+   "ids": [
+    "VAULT-21216",
+    "LIT-521",
+    "LIT-645",
+    "LIT-767"
+   ],
+   "caption": "It's Burns Night. Robert Burns, painted by his close friend Alexander Nasmyth in 1787, and three of his lines.\n\nRead them in full at openartchive.com",
+   "why": "Burns Night, the same day as the Scotland letter. The one post this month led by writing.",
+   "tt": "19:00",
+   "board": "Portraits in art"
+  },
+  {
+   "id": "2027-01-28-colour",
+   "date": "2027-01-28",
+   "at": "09:00",
+   "series": "colour",
+   "title": "Ink black",
+   "ids": [
+    "VAULT-2289",
+    "VAULT-267",
+    "VAULT-211",
+    "VAULT-1929",
+    "VAULT-215",
+    "VAULT-212",
+    "VAULT-204"
+   ],
+   "caption": "Seven works in ink from China and Japan, the oldest from about 750.\n\nHasegawa Tōhaku painted his pines on paper coarser than usual, and no one knows what brush he used. Perhaps several tips bound together, or bundled straw.\n\nThe color of the week is ink black, #1b1b1b. More at openartchive.com",
+   "why": "The day before the Ink black letter, because Friday is the weakest Instagram day in the data.",
+   "tt": "19:00",
+   "hex": "#1b1b1b",
+   "board": "Japanese woodblock prints"
+  },
+  {
+   "id": "2027-01-31-lookcloser",
+   "date": "2027-01-31",
+   "at": "09:00",
+   "series": "lookcloser",
+   "title": "Netherlandish Proverbs",
+   "ids": [
+    "VAULT-355"
+   ],
+   "caption": "Look closer at Bruegel's Netherlandish Proverbs, 1559.\n\nAlmost everyone in it is acting out a saying. A man bangs his head on a wall. A woman hangs a blue cloak on her husband. About 126 proverbs have been found so far.\n\nHow many do you know? openartchive.com",
+   "why": "It asks people to look and to comment, which is what gets a post shown further.",
+   "boxes": [
+    [
+     0.125,
+     0.735,
+     0.12,
+     0.2118
+    ],
+    [
+     0.4,
+     0.625,
+     0.13,
+     0.2295
+    ]
+   ]
+  }
+ ]
+}

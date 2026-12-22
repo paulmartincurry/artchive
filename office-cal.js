@@ -28,6 +28,7 @@
     const jobs = [], ys = new Set([view.getFullYear()]), ms = [];
     for (let i = -1; i <= 1; i++) { const d = new Date(view.getFullYear(), view.getMonth() + i, 1); ys.add(d.getFullYear()); ms.push(d.getFullYear() + '-' + pad(d.getMonth() + 1)); }
     ys.forEach(y => { if (!(y in DATES)) { DATES[y] = {}; jobs.push(get('desk/dates-' + y + '.json').then(j => { DATES[y] = (j && j.days) || {}; })); } });
+    if (O.social) O.social.need(ms, jobs, get);
     ms.forEach(m => { if (!(m in MONTH)) { MONTH[m] = []; jobs.push(get('desk/month-' + m + '.json').then(j => { MONTH[m] = (j && j.letters) || []; })); } });
     if (jobs.length) Promise.all(jobs).then(draw);
   }
@@ -44,8 +45,8 @@
         e => { mailErr = String(e); draw(); });
     // hand plans and Posts marks travel with the newsletter, so another browser and the Saturday desk see them
     bd('newsletters').then(j => { NEWS = (j.results || [])[0] || null; const r = NEWS && NEWS.metadata && NEWS.metadata.officeCal;
-      if (r && (r.at || 0) > (CAL.at || 0)) { CAL = r; CAL.plans = CAL.plans || {}; CAL.posts = CAL.posts || {}; store.set('officeCal', CAL); draw(); }
-      else if ((CAL.at || 0) > ((r && r.at) || 0)) push(); }).catch(() => {});
+      if (r && (r.at || 0) > (CAL.at || 0)) { CAL = r; CAL.social = CAL.social || {}; CAL.plans = CAL.plans || {}; CAL.posts = CAL.posts || {}; store.set('officeCal', CAL); draw(); }
+      else if ((CAL.at || 0) > ((r && r.at) || 0)) push(); if (O.social) O.social.sync(); }).catch(() => {});
   }
   let pt = 0;
   function push() { clearTimeout(pt); pt = setTimeout(() => { if (!NEWS || !O.key()) return;
@@ -88,18 +89,19 @@
           + mail.map(e => `<i class="ok${e.sent ? ' sent' : ''}" title="${e.sent ? 'Sent' : 'Scheduled'} · ${esc(e.at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }))}">${esc(e.subject)}</i>`).join('')
           + draftsOn(s).map(e => `<i class="dr" title="Draft, not scheduled yet">${esc(e.subject)}</i>`).join('')
           + sl.filter(x => !x.done && !x.drafted).map(x => `<i class="${x.kind === 'note' ? 'nt' : 'todo'}" title="${esc(x.why || (x.kind === 'note' ? '' : 'To schedule'))}">${esc(label(x))}</i>`).join('')
+          + (O.social ? O.social.cell(s) : '')
           + sp.slice(0, 2).map(x => `<span class="sp c-${esc(x.c)}" title="${esc(x.why || '')}">${esc(x.t)}</span>`).join('') + (sp.length > 2 ? `<span class="sp">+${sp.length - 2}</span>` : '') + '</div>'; }
       const past = iso(new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 6)) < t;
       rows += cells + `<div class="cw${past ? ' past' : ''}"><span class="${n >= PER_WEEK ? 'full' : ''}" title="Letters scheduled or sent this week, of ${PER_WEEK}">${n} of ${PER_WEEK}</span>`
-        + `<button class="quiet${CAL.posts[wk] ? ' on' : ''}" data-pw="${wk}" title="Mark this week's posts as loaded. The Saturday desk then leaves them alone.">Posts${CAL.posts[wk] ? ' ✓' : ''}</button></div>`;
+        + `<button class="quiet${CAL.posts[wk] ? ' on' : ''}" data-pw="${wk}" title="Mark this week's posts as loaded. The Saturday desk then leaves them alone.">${O.social && O.social.week(wk) || 'Posts'}${CAL.posts[wk] ? ' ✓' : ''}</button></div>`;
     }
     open.sort((a, b) => a[0] < b[0] ? -1 : 1);
     const nx = open[0], fmt = s => day(s).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
     const sum = mailErr === 'key' ? '<a href="#settings">Add the Buttondown key</a> to see what is scheduled.' : mailErr ? esc(mailErr) + '.' : MAIL == null ? 'Reading Buttondown…'
       : open.length ? `${open.length} to schedule. Next: <a href="#" data-go="${nx[0]}">${esc(fmt(nx[0]))}, ${esc(label(nx[1]))}</a>` : 'Nothing waiting this month.';
     el.innerHTML = `<div class="row bar ch"><div class="row" style="margin:0"><button class="quiet" data-mv="-1" aria-label="Previous month">‹</button><h3>${MN[m]} ${y}</h3><button class="quiet" data-mv="1" aria-label="Next month">›</button><button class="quiet" data-mv="0">Today</button></div><p class="msg" style="margin:0">${sum}</p></div>`
-      + `<div class="cgw"><div class="cg">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', ''].map(d => `<div class="cap chd">${d}</div>`).join('')}${rows}</div></div><div id="calDay"></div>`;
-    drawDay();
+      + `<div class="cgw"><div class="cg">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', ''].map(d => `<div class="cap chd">${d}</div>`).join('')}${rows}</div></div><div id="calDay"></div><div id="calPost"></div>`;
+    drawDay(); if (O.social) O.social.draw();
   }
   function drawDay() {
     const el = $('calDay'); if (!el) return; const d = sel, mail = mailOn(d), sl = slotsOn(d), sp = specials(d), past = d < today();
@@ -111,8 +113,9 @@
       + (x.kind !== 'note' && !x.done && !past ? `<button data-sl="${i}" title="Opens Letters with this one filled and the day set">Build it</button>` : '') + (x.src === 'hand' ? `<button class="quiet" data-rm="${x.i}">Remove</button>` : '') + '</li>'); });
     sp.forEach((x, i) => li.push(`<li><span class="cap">${esc({ holiday: 'Holiday', nation: 'National day', fun: 'Day', month: 'All month', maker: 'Maker', pd: 'Public domain' }[x.c] || x.c)}</span><div>${esc(x.t)}${x.why || x.n ? `<small>${esc(x.why || '')}${x.n ? (x.why ? ' ' : '') + x.n.toLocaleString() + ' works.' : ''}</small>` : ''}</div>`
       + (x.kind && !past ? `<button class="quiet" data-sp="${i}" title="${esc(KIND[x.kind] + ': ' + x.q)}. Opens Letters with it filled and this day set.">Start a letter</button><button class="quiet" data-pl="${i}" title="Put it on the calendar to build later">Plan it</button>` : '') + '</li>'));
+    if (O.social) li.unshift(...O.social.day(d));
     el.innerHTML = `<h3>${esc(head)}</h3><ul class="cl">${li.join('') || '<li class="none"><div>Nothing on this day.</div></li>'}</ul>`
-      + (past ? '' : `<div class="row cp"><div class="seg" id="cpK">${['colour', 'theme', 'nation', 'year', 'note'].map((k, i) => `<button data-k="${k}"${i === 1 ? ' class="on"' : ''}>${k === 'note' ? 'Note' : KIND[k]}</button>`).join('')}</div><input id="cpQ" placeholder="Plan a letter here: its subject" aria-label="Subject"><button id="cpGo">Plan it</button></div>`);
+      + (past ? '' : `<div class="row cp"><div class="seg" id="cpK">${['colour', 'theme', 'nation', 'year', 'note'].map((k, i) => `<button data-k="${k}"${i === 1 ? ' class="on"' : ''}>${k === 'note' ? 'Note' : KIND[k]}</button>`).join('')}</div><input id="cpQ" placeholder="Plan a letter here: its subject" aria-label="Subject"><button id="cpGo">Plan it</button><button class="quiet" id="soNew" title="Make a post for this day from scratch">New post</button></div>`);
   }
   const startFrom = (x, fill) => { const L = { kind: x.kind, why: x.why || x.t || '', when: sel + AT, fill, ids: x.ids, intro: x.intro, notes: x.notes };
     if (x.kind === 'colour') { L.name = x.name || x.q || ''; L.hex = x.hex; L.fill = fill && !!x.hex; }
@@ -139,6 +142,7 @@
   document.addEventListener('keydown', e => { if (e.key !== 'Enter') return; if (e.target.id === 'cpQ') plan(); else if (e.target.classList && e.target.classList.contains('cd')) e.target.click(); });
   document.addEventListener('off:section', e => { if (e.detail === 'calendar') { need(); loadMail(); draw(); } });
   document.addEventListener('off:log', () => { if (!$('s-calendar').hidden) setTimeout(loadMail, 1500); });
+  O.cal = { get state() { return CAL; }, reload: loadMail, keep, draw, weekOf, letters: () => [].concat(...Object.values(MONTH)), specials, get months() { return Object.keys(MONTH); }, get sel() { return sel; }, get synced() { return !!NEWS || !O.key(); },
+    go(d) { sel = d; if (d.slice(0, 7) !== iso(view).slice(0, 7)) view = new Date(+d.slice(0, 4), +d.slice(5, 7) - 1, 1); need(); draw(); } };
   if (!$('s-calendar').hidden) { need(); loadMail(); draw(); }
-  O.cal = { get state() { return CAL; }, reload: loadMail };
 })();
