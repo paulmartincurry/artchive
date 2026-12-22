@@ -20,7 +20,7 @@
     print: '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>'
   };
   const TOOLS = [
-    ['looks', 'Looks', 'Effects and print looks: riso, halftone, stencil, dither, cross-stitch and more'],
+    ['looks', 'Looks', 'Effects and print looks: riso, halftone, linocut, dither, cross-stitch and more'],
     ['vector', 'Vector', 'Trace the picture into shapes or lines, as SVG'],
     ['details', 'Details', 'Cut parts of the picture out and keep them on a board'],
     ['collage', 'Canvas', 'Put art, details and lines of writing on one sheet']   // the key stays `collage` in code; links say canvas and old ones still open
@@ -45,7 +45,7 @@
   }
   const rootOf = (w) => (w && w.detailOf && byId().get(w.detailOf)) || w;
   const slugOf = (w) => { const r = rootOf(w); return (r && (r.slug || r.id)) || '-'; };
-  const shareable = (id) => !/-DETAIL-|-MADE-/.test(id || '');
+  const shareable = (id) => !/-DETAIL-|-MADE-|-CANVAS-/.test(id || '');
 
   // ---- what is at hand: Saved, or today's wall ----
   try { localStorage.removeItem('pvTable'); } catch (e) {}   // the table is gone (Paul, 21 Dec 2026); Saved does its job
@@ -53,7 +53,7 @@
   const isLine = (w) => !!(w && w.itemType === 'literature' && (w.hook || w.quote));
   function savedWorks(all) { try { return [...(state.savedIds || [])].reverse().map(id => byId().get(id)).filter(w => isArt(w) || (all && isLine(w))); } catch (e) { return []; } }
   function todayWorks() {
-    let L = []; try { L = (state.currentList && state.currentList.length ? state.currentList : SEED_WORKS) || []; } catch (e) { L = []; }
+    let L = []; try { L = (!state.onlySaved && state.currentList && state.currentList.length ? state.currentList : SEED_WORKS) || []; } catch (e) { L = []; }
     return L.filter(w => isArt(w) && !w.isDetail).slice(0, 60);
   }
   function thumb(w) {
@@ -65,13 +65,13 @@
 
   // ---- state ----
   const R = { open: false, tool: 'looks', board: '', carried: '', w: null, back: '', tok: 0, switching: 0, chk: 0, q: '', tray: false };
-  let root = null, rail, strip, trayEl, msgEl, backEl, qEl, pickEl, pickQ, pickG, putBtns = [], countEls = [];
+  let root = null, rail, strip, trayEl, msgEl, backEl, pickEl, pickQ, pickG, putBtns = [], countEls = [];
 
   function build() {
     if (root) return;
     root = document.createElement('div'); root.className = 'pv-sroom'; root.hidden = true;
     root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'Studio');
-    const acts = (cls) => `<div class="pv-rm-acts ${cls}"><button type="button" class="pv-rm-a pv-rm-put" data-act="put" data-tip="Keeps what you made in Saved, to use in another tool or on a board">Save this</button><button type="button" class="pv-rm-a" data-act="link" data-tip="Copies a link to this work in this tool, with these settings">Copy link</button></div>`;
+    const acts = (cls) => `<div class="pv-rm-acts ${cls}"><button type="button" class="pv-rm-a pv-rm-swap" data-act="swap" data-tip="Pick another picture for this tool">Change picture</button><button type="button" class="pv-rm-a pv-rm-put" data-act="put" data-tip="Keeps what you made in Saved, to use in another tool or on a board">Save this</button><button type="button" class="pv-rm-a" data-act="link" data-tip="Copies a link to this work in this tool, with these settings">Copy link</button></div>`;
     root.innerHTML = `<div class="pv-rm-top"><button type="button" class="pv-rm-back" data-act="close"><span aria-hidden="true">←</span> <span class="pv-rm-bk"></span></button>
       <span class="pv-rm-name">Studio</span>${acts('pv-rm-desk')}<button type="button" class="pv-rm-a pv-rm-tg" data-act="tray" aria-expanded="false">Saved · <b>0</b></button>
       <button type="button" class="pv-rm-x" data-act="close" aria-label="Close the Studio">×</button></div>
@@ -79,18 +79,17 @@
         <button type="button" class="pv-rm-t pv-rm-print" data-act="print" data-tip="Leave the Studio for Print: frame sizes, a mat, a print PDF">${SVGA}${IC.print}</svg><b>Print ↗</b></button></nav>
       <div class="pv-rm-pick" hidden><div class="pv-rm-ph"><input type="search" placeholder="Search for a picture to start with" aria-label="Search for a picture to start with" autocomplete="off" enterkeyhint="search"></div><div class="pv-rm-pg"></div></div>
       <div class="pv-rm-tray"><div class="pv-rm-th"><span class="pv-rm-tl">Saved</span>${acts('pv-rm-mob')}</div>
-        <div class="pv-rm-strip" role="list"></div>
-        <input type="search" class="pv-rm-q" placeholder="Bring any work: search" aria-label="Search the archive for a work to bring in" autocomplete="off"></div>
+        <div class="pv-rm-strip" role="list"></div></div>
       <div class="pv-rm-msg" role="status" hidden></div>`;
     document.body.appendChild(root);   // the message goes on body so it shows above the open tool
     rail = root.querySelector('.pv-rm-rail'); strip = root.querySelector('.pv-rm-strip'); trayEl = root.querySelector('.pv-rm-tray');
-    msgEl = root.querySelector('.pv-rm-msg'); document.body.appendChild(msgEl); backEl = root.querySelector('.pv-rm-bk'); qEl = root.querySelector('.pv-rm-q');
+    msgEl = root.querySelector('.pv-rm-msg'); document.body.appendChild(msgEl); backEl = root.querySelector('.pv-rm-bk');
     putBtns = [...root.querySelectorAll('.pv-rm-put')]; countEls = [...root.querySelectorAll('.pv-rm-tg b')];
     root.addEventListener('click', onClick);
     pickEl = root.querySelector('.pv-rm-pick'); pickQ = pickEl.querySelector('input'); pickG = pickEl.querySelector('.pv-rm-pg');
     const redraw = () => { drawTray(); drawPick(); };
     let qt = 0;
-    [qEl, pickQ].forEach(box => {
+    [pickQ].forEach(box => {
       box.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { R.q = box.value.trim(); redraw(); const q = R.q; try { const S = window.pvSem; if (q.length >= 3 && S && S.embedQuery) Promise.resolve(S.embedQuery(q, true)).then(() => { if (R.q === q && R.open) redraw(); }).catch(() => {}); } catch (e) {} }, 200); });
       box.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); if (box.value) { box.value = ''; R.q = ''; redraw(); } else box.blur(); } });
     });
@@ -105,19 +104,21 @@
     const k = a.dataset.act;
     if (k === 'close') close();
     else if (k === 'tray') setTray(!R.tray);
-    else if (k === 'put') put(a);
+    else if (k === 'swap') { R.prev = R.w; R.w = null; setTray(false); drawTray(); use(R.tool); }
+    else if (k === 'put') R.tool === 'collage' ? putSheet(a) : put(a);
     else if (k === 'link') copyLink(a);
     else if (k === 'print') toPrint();
   }
   function setTray(on) { R.tray = !!on; root.classList.toggle('pv-rm-trayon', R.tray); root.querySelectorAll('.pv-rm-tg').forEach(b => b.setAttribute('aria-expanded', R.tray ? 'true' : 'false')); }
 
   function pickPiece(w) {
+    if (w.sheet) { if (mob()) setTray(false); R.w = null; R.board = ''; use('collage', null, { canvas: w }); return; }   // a saved canvas opens as it was left
     if (R.tool === 'collage' && window.pvCut && window.pvCut.add) {   // Canvas: a saved piece goes onto the sheet
       window.pvCut.add(w.id, true, false); flash('Added to the canvas.'); return;
     }
     R.w = w;
     if (mob()) setTray(false);
-    if (R.q) { R.q = ''; qEl.value = ''; }
+    if (R.q) { R.q = ''; pickQ.value = ''; }
     drawTray(); use(R.tool);
   }
 
@@ -174,6 +175,7 @@
         if (o.board) R.board = o.board;
         const carry = !R.board && w && R.carried !== w.id ? w.id : ''; R.carried = w ? w.id : R.carried;
         window.pvCut.open(R.board || '*', set && set.pieces ? set : null, carry);
+        if (o.canvas) await window.pvCut.openSheet(o.canvas);
       }
       await until(() => visTool() || t !== R.tok, 10000);
     } catch (e) { if (t === R.tok) msg('That tool didn’t load. Check the connection and try again.'); }
@@ -208,7 +210,8 @@
     o = o || {}; build();
     if (!R.open) { R.fresh = true; R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
     const w = o.w || (o.id && byId().get(o.id)) || null;
-    R.w = isArt(w) ? w : null;   // only the work that was brought in; with none, the room asks
+    if (w && w.sheet) o = { tool: 'collage', canvas: w };
+    R.w = isArt(w) && !w.sheet ? w : null;   // only the work that was brought in; with none, the room asks
     R.open = true; root.hidden = false; setTray(false);
     document.documentElement.classList.add('pv-in-room'); document.documentElement.style.overflow = 'hidden';
     drawTray();
@@ -224,7 +227,7 @@
     const b = /^#(studio|cut|d=)/.test(R.back || '') ? '' : (R.back || '');
     try { history.replaceState(history.state, '', location.pathname + location.search + b); } catch (e) {}
     R.w = null; R.board = ''; R.carried = ''; try { window.pvCut && window.pvCut.done(); } catch (e) {}
-    R.q = ''; if (qEl) qEl.value = ''; if (pickQ) pickQ.value = '';
+    R.q = ''; R.prev = null; if (pickQ) pickQ.value = '';
   }
   function toPrint() {
     const w = R.w; if (!w) return;
@@ -239,8 +242,9 @@
     let lb = false; try { lb = document.getElementById('lightbox').classList.contains('open'); } catch (e) {}
     const r = R.w && rootOf(R.w);
     backEl.textContent = lb && r ? r.title : 'Wall';
-    const can = !!(R.w && MAKERS[R.tool]);
+    let can = !!(R.w && MAKERS[R.tool]); if (R.tool === 'collage') try { can = !!window.pvCut.state().pieces.length; } catch (e) { can = false; }
     putBtns.forEach(b => { b.hidden = !can; });
+    root.querySelectorAll('.pv-rm-swap').forEach(b => { b.hidden = !R.w || R.tool === 'collage'; });
     const pr = rail.querySelector('.pv-rm-print'); if (pr) pr.hidden = !R.w || !!(R.w && R.w.noPrint);
     countEls.forEach(b => { b.textContent = String(savedWorks().length); });
   }
@@ -269,21 +273,15 @@
     if (!on) return;
     const seen = new Set(), sec = (n, L) => { L = L.filter(w => !seen.has(w.id) && seen.add(w.id)); return L.length ? `<section><h3>${n}</h3><div>${L.map(w => piece(w, 1)).join('')}<i></i></div></section>` : ''; };
     if (R.q) { const L = search(R.q); pickG.innerHTML = sec('Found', L) || '<section><h3>Nothing found</h3></section>'; }
-    else pickG.innerHTML = sec('Saved', savedWorks().slice(0, 40)) + sec('On the wall', todayWorks());
+    else pickG.innerHTML = sec('Just now', R.prev ? [R.prev] : []) + sec('Saved', savedWorks().slice(0, 40)) + sec('On the wall', todayWorks());
   }
   function drawTray() {
     if (!strip) return;
     const lab = root.querySelector('.pv-rm-tl');
-    if (R.q) {
-      const L = search(R.q);
-      lab.textContent = L.length ? 'Found' : 'Nothing found';
-      strip.innerHTML = L.map(w => piece(w)).join('');
-    } else {
-      const sv = savedWorks(R.tool === 'collage').slice(0, 60), L = sv.length ? sv : todayWorks().slice(0, 12);
-      const html = L.map(w => piece(w)).join('');
-      lab.textContent = R.tool === 'collage' ? 'Tap to add' : sv.length ? 'Saved' : 'On the wall';
-      strip.innerHTML = html;
-    }
+    // only what is saved: with nothing saved there is no row, and the picture gets the room (22 Dec 2026)
+    const sv = savedWorks(R.tool === 'collage').slice(0, 60), bare = !sv.length, was = document.documentElement.classList.contains('pv-rm-bare');
+    lab.textContent = 'Saved'; strip.innerHTML = sv.map(w => piece(w)).join('');
+    document.documentElement.classList.toggle('pv-rm-bare', bare); if (was !== bare) window.dispatchEvent(new Event('resize'));
     countEls.forEach(b => { b.textContent = String(savedWorks().length); });
     const on = strip.querySelector('.pv-rm-p.on'); if (on && on.scrollIntoView) try { on.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {}
   }
@@ -292,6 +290,14 @@
   function flash(t) { msg(t); clearTimeout(mt); mt = setTimeout(() => msg(''), 2600); }
 
   // ---- keep what was made ----
+  async function putSheet(btn) {
+    let r = 'refused'; try { r = await window.pvCut.keep(); } catch (e) { console.warn(e); }
+    if (r === 'empty') return flash('Add something first.');
+    if (r === 'full') return flash('This browser is out of room. Remove a made piece or a detail from Saved and try again.');
+    if (r === 'refused') return flash('Couldn’t save this one.');
+    drawTray(); drawTop(); btn.textContent = 'Saved'; clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = 'Save this'; }, 1600);
+    if (mob()) flash('“' + r.title + '” is in Saved. Open it there to go on with it.');   // with the row in view, the new tile says it
+  }
   async function put(btn) {
     const w = R.w; if (!w || !MAKERS[R.tool]) return;
     let r = null;
@@ -372,6 +378,7 @@
     if (e.key === 'Escape' && !visTool()) { e.preventDefault(); close(); }
   });
   window.addEventListener('hashchange', () => { if (/^#(studio|cut)\b/.test(location.hash)) fromHash(); });
+  document.addEventListener('artchive:sheet', () => { if (R.open && R.tool === 'collage') drawTop(); });
   document.addEventListener('artchive:rest', () => { BY = null; if (R.open) { drawTray(); drawPick(); } });
 
   window.pvSRoom = { open, close, use, fromHash, put, get state() { return { open: R.open, tool: R.tool, w: R.w }; }, link: () => addr(true), TOOLS };
