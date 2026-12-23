@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179017/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 496: \"Ringelreihen\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #989898",
+   "Search Color #fba86c",
+   "Search Color #795025",
+   "Search Color #117b48"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Josef (József) von Diveky (Divéky) (1887—1951)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/135"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,5×9 cm"
+  ],
+  "Literature": [
+   "Traum und Wirklichkeit. Wien 1870-1930, Hauptautor: Robert Waissenberger (Hg.), 1985, Abb. S. 392, Kat.-Nr. 13/10/5/12",
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 178"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Childhood"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Josef (József) von Diveky (Divéky)",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/J%C3%B3zsef_Div%C3%A9ky (fetched 23 Dec 2026):
+ Gottfried August Bürger: Des Freiherrn von Münchhausen wunderbare Reisen und Abenteuer, Reihe „Schaffsteins Volksbücher für die Jugend“, Band 16, Hermann & Friedrich Schaffstein Köln o. J. (1905). * Ernst Theodor Amadeus Hoffmann: Klein Zaches genannt Zinnober, Brüder Rosenbaum Wien Leipzig o. J. (1911). * Heinrich Heine, Der Doktor Faust, ein Tanzpoem, Morawe & Scheffelt Verlag Berlin 1912, 400 Exemplare. * Gottfried August Bürger, Des Freiherrn von Münch
+
+Evidence strings:
+Ringelreihen
+Ernst Theodor Amadeus Hoffmann: Klein Zaches genannt Zinnober

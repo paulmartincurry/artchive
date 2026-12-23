@@ -1,0 +1,81 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2268615/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 856: Modekarte",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #593d1d",
+   "Search Color #795025",
+   "Search Color #d87f2d",
+   "Search Color #fba86c",
+   "Search Color #e6a5c0",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Otto Lendecke (1886—1918)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311372"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 264"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Fashion"
+  ],
+  "Subjects": [
+   "dress, gown",
+   "woman"
+  ],
+  "Iconclass Codes": [
+   "41D211"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Otto Lendecke",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+(Simplicissimus, 1913)]] Otto Friedrich Carl Lendecke (geboren 4. Mai 1886 in Lemberg, Österreich-Ungarn; gestorben 17. Oktober 1918 in Wien) war ein österreichischer Maler, und Illustrator. == Leben == Otto Lendecke wurde als Sohn von Otto Heinrich Moritz Lendecke und Mari
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+(Simplicissimus, 1913)]] Otto Friedrich Carl Lendecke (geboren 4. Mai 1886 in Lemberg, Österreich-Ungarn; gestorben 17. Oktober 1918 in Wien) war ein österreichischer Maler, und Illustrator. == Leben == Otto Lendecke wurde als Sohn von Otto Heinrich Moritz Lendecke und Maria Caroline Hailig von Hailingen geboren. Er schlug zunächst die So
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+bersiedelte er nach Budapest und 1915 nach Wien. Lendecke fertigte 1914/15 Aquarelle und Linolschnitte für die Wiener Mode, 1916 wurde er in den künstlerischen Beirat der Modezeitschrift aufgenommen. 1917 leitete er die neugegründete Modezeitschrift Die Damenwelt. Im selben Jahr zählte er zu den prominenten Vertretern der Österreichischen Kunstausstellung in der Liljevalchs konsthall in Stockholm, bei der er mit 20 Kunstwerken direkt im Raum nach Klimt vertre
+
+Evidence strings:
+Modekarte
+geboren 4. Mai 1886
+gestorben 17. Oktober 1918 in Wien
+1917 leitete er die neugegründete Modezeitschrift Die Damenwelt

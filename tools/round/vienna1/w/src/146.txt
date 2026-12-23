@@ -1,0 +1,52 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/104081/), fetched 23 Dec 2026:
+{
+ "title": "Plakat der \"Kriegsausstellung Wien 1916 Mai-Oktober K.K. Prater Kaisergarten\"",
+ "F": {
+  "Color": [
+   "Search Color #d87f2d",
+   "Search Color #0d3b5a",
+   "Search Color #593d1d",
+   "Search Color #795025",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [
+   "Unknown"
+  ],
+  "Inventory number": [
+   "41042"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "graphic prints",
+   "lithography"
+  ],
+  "Date": [
+   "1916"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 95×62,7 cm"
+  ],
+  "Literature": [
+   "In den Prater! Wiener Vergnügungen seit 1766, 2016, S. 163"
+  ],
+  "Themes": [
+   "Prater",
+   "World War 1",
+   "Fine Arts"
+  ],
+  "Exhibitions": [
+   "War and War Events",
+   "2nd District: Leopoldstadt"
+  ]
+ }
+}
+
+Evidence strings:
+Kriegsausstellung Wien 1916 Mai-Oktober K.K. Prater Kaisergarten

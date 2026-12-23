@@ -1,0 +1,70 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/176954/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 65: Glückwunschkarte mit Blumenkorb",
+ "F": {
+  "Color": [
+   "Search Color #000000",
+   "Search Color #fecea4",
+   "Search Color #795025",
+   "Search Color #007a67",
+   "Search Color #007079",
+   "Search Color #593d1d",
+   "Search Color #44aa8b"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Gustav Kalhammer (1886—1919)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/20"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Info/Text": [
+   "Variante ohne den Aufdruck “Herzlichen Glückwunsch zum Namenstag”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 65"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "flowers"
+  ],
+  "Iconclass Codes": [
+   "25G41"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Gustav Kalhammer",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Variante ohne den Aufdruck “Herzlichen Glückwunsch zum Namenstag”

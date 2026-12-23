@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229200/), fetched 23 Dec 2026:
+{
+ "title": "Plakat \"Schwarz-gelbe Redoute\" im Konzerthaus",
+ "F": {
+  "Color": [
+   "Search Color #f5d628",
+   "Search Color #333333",
+   "Search Color #fbf5c8",
+   "Search Color #5a5528",
+   "Search Color #77733d",
+   "Search Color #fbf0a5"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Leopold Forstner (1878—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129105/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1914"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 53,5 cm"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "3rd District: Landstraße"
+  ],
+  "Subjects": [
+   "dress, gown"
+  ],
+  "Iconclass Codes": [
+   "41D211"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Leopold Forstner"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Leopold_Forstner (fetched 23 Dec 2026):
+alter. Forstner besuchte die Volksschule in Leonfelden und anschließend die Kaiser-Franz-Josef Bürgerschule und Staatshandwerksschule in Linz. Gefördert durch seinen geistlichen Onkel Anton Forstner, absolvierte er eine Lehre in der Tiroler Glasmalerei- und Mosaikanstalt in Innsbruck und studierte ab 1899 an der k.k. Kunstgewerbeschule des k.k. Österreichischen Museums für Kunst und Industrie, wo er von Karl Karger und seinem späteren Mentor Koloman Moser unterrichtet wurde. Im A
+
+Evidence strings:
+Schwarz-gelbe Redoute
+absolvierte er eine Lehre in der Tiroler Glasmalerei- und Mosaikanstalt in Innsbruck

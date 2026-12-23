@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228877/), fetched 23 Dec 2026:
+{
+ "title": "Plakat \"Der blaue Bienenkorb\" (Grete Wiesenthal, Karl Etlinger, Franz Höllering)",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #007079",
+   "Search Color #333333",
+   "Search Color #989898",
+   "Search Color #94c8bd",
+   "Search Color #acd0a9"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Franz Wacik (1883—1938)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129095/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1918"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 52 cm"
+  ],
+  "Themes": [
+   "Dance",
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "bee-hive",
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "47I242",
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Franz Wacik"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Grete_Wiesenthal (fetched 23 Dec 2026):
+ber 1885 in Wien, Österreich-Ungarn; † 22. Juni 1970 in Wien, Österreich) war eine österreichische Tänzerin, Schauspielerin, Choreografin und Tanzpädagogin. == Leben == === Ausbildung und Anfänge === Bereits im Alter von zehn Jahren wurde sie in die Ballettschule der damaligen Wiener Hofoper aufgenommen, wo sie klassisches Ballett lernte. Von 1901 bis 1907 wirkte sie dort als Tänzerin. 1905 wurde sie zur Koryphäe des Wiener Hofopernballetts ernannt und spielte 1907 die Titelrolle in Die Stumme von P
+
+From https://de.wikipedia.org/wiki/Grete_Wiesenthal (fetched 23 Dec 2026):
+ lernte. Von 1901 bis 1907 wirkte sie dort als Tänzerin. 1905 wurde sie zur Koryphäe des Wiener Hofopernballetts ernannt und spielte 1907 die Titelrolle in Die Stumme von Portici. Trotz ihrer Erfolge verließ sie 1907 die Oper und gründete 1908 mit ihren Schwestern Elsa und Bertha eine unabhängige Tanzgruppe, in der sie einen neuen, unklassischen Tanzstil entwickelte, der sich durch besondere Schwungtechniken auszeichnete.
+
+Evidence strings:
+Der blaue Bienenkorb
+Bereits im Alter von zehn Jahren wurde sie in die Ballettschule der damaligen Wiener Hofoper aufgenommen
+verließ sie 1907 die Oper

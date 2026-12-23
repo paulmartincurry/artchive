@@ -1,0 +1,77 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/818485/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 36: Blumenkorb",
+ "F": {
+  "Color": [
+   "Search Color #000000",
+   "Search Color #feefdb",
+   "Search Color #82b872",
+   "Search Color #78211d",
+   "Search Color #d4c228",
+   "Search Color #bea4c3",
+   "Search Color #68ab59"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Leopoldine Kolbe (1870—1912)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "310968"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 57"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "Vienna Workshop",
+   "female artists"
+  ],
+  "Subjects": [
+   "flowers"
+  ],
+  "Iconclass Codes": [
+   "25G41"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Leopoldine_Kolbe (fetched 23 Dec 2026):
+ere mögliche Einflussquelle des Designs ins Spiel: Die Scherenschnitte und die Papiermosaiken, wie sie in Franz Čižeks Kinder-Kursen gelehrt wurden. Die stilisierten Blüten und Blätter auf den Karten wirken wie ausgeschnitten und bewusst unzusammenhängend aufgeklebt. Heute sind sie Teil der Sammlung im Museum für Angewandte Kunst Wien, im Victoria & Albert Museum und im Metropolitan Museum of Art. <gallery perrow="7" caption="Postkartenentwürfe für die Wiener We
+
+From https://de.wikipedia.org/wiki/Leopoldine_Kolbe (fetched 23 Dec 2026):
+he Grafikerin und Zeichenlehrerin. == Leben und Werk == Sie war die Tochter von Josefa Kolbe, geborene Nick. Ihr Vater war der Tischlermeister Franz Kolbe. Im Atelier des Wiener Frauen-Erwerb-Vereins besuchte Leopoldine Kolbe den Zeichenunterricht von Franz Čižek. Zwischen 1902 und 1907 oder zwischen 1901 und 1908 besuchte sie in der Kunstgewerbeschule Wien die Fachklasse Malerei bei Koloman Moser, das Spezial-Atelier für Kunstweberei und Restaurierung von Le
+
+From https://de.wikipedia.org/wiki/Leopoldine_Kolbe (fetched 23 Dec 2026):
+te, den Gitterkörben von Josef Hoffmann und Kolo Moser, angesehen. Megan Brandow-Faller brachte eine weitere mögliche Einflussquelle des Designs ins Spiel: Die Scherenschnitte und die Papiermosaiken, wie sie in Franz Čižeks Kinder-Kursen gelehrt wurden. Die stilisierten Blüten und Blätter auf den Karten wirken wie ausgeschnitten und bewusst unzusammenhängend aufgeklebt. Heute sind sie Teil der Sammlung im Museum für Angewandte Kunst Wien, im Victor
+
+Evidence strings:
+Blumenkorb
+wirken wie ausgeschnitten und bewusst unzusammenhängend aufgeklebt
+besuchte Leopoldine Kolbe den Zeichenunterricht von Franz Čižek
+wie sie in Franz Čižeks Kinder-Kursen gelehrt wurden

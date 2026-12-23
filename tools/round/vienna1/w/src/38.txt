@@ -1,0 +1,79 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/104092/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die \"Kunstschau\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #d4c228",
+   "Search Color #989898",
+   "Search Color #007079",
+   "Search Color #214e77"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Rudolf Kalvach (1883—1932)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129089/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1908"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 136,8×63,5 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, S. 84, Abb. S. 86, Kat.-Nr. 37"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Vienna around 1900",
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Rudolf Kalvach"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Kunstschau_Wien_1908 (fetched 23 Dec 2026):
+the Wiener Konzerthaus (engl: Vienna Concert Hall) in Vienna, Austria. The show was one of dozens of events and festivities marking the 60th anniversary of the reign of Emperor Franz Joseph I. It was organized by Austrian artist Gustav Klimt and the community of avant-garde artists surrounding him, including most notably Koloman Moser, Alfred Roller, Carl Otto Czeschka, Otto Prutscher, and Josef Hoffmann. Despite organizing the workshop, considered to be a ground-br
+
+From https://en.wikipedia.org/wiki/Kunstschau_Wien_1908 (fetched 23 Dec 2026):
+of today's Wiener Konzerthaus, built in 1913. In just a few months, the artists erected a wooden building designed by Josef Hoffmann, and curated the surrounding grounds, some 6,500 square meters and had 54 exhibition rooms, to include a café, courtyards, gardens, and a small cemetery. The exhibitions featured more than 170 artists, especially faculty and student artists from the Vienna School of Arts and Crafts, the Ar
+
+From https://de.wikipedia.org/wiki/Rudolf_Kalvach (fetched 23 Dec 2026):
+e Klarer in Triest, wo vier Tage später ihre Tochter Olga zur Welt kam. Da Kalvachs Familie in Triest lebte, pendelte der Künstler regelmäßig zwischen Wien und der damals österreichischen Hafenstadt. Für die Kunstschau 1908 in Wien entwarf Rudolf Kalvach sein berühmtes Plakat. 1909/10 belegte Kalvach bis 1912 als Hospitant an der Kunstgewerbeschule den Sonderkurs für Emailarbeiten bei Adele von Stark. Am 1. September 1909 wurde Sohn Enrico in Triest geboren, starb aber be
+
+Evidence strings:
+organized by Austrian artist Gustav Klimt and the community of avant-g
+had 54 exhibition rooms
+Für die Kunstschau 1908 in Wien entwarf Rudolf Kalvach sein berühmtes Plakat

@@ -1,0 +1,57 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228079/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Ausstellung christliche Kunst in der Secession",
+ "F": {
+  "Color": [
+   "Search Color #593d1d",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #77733d",
+   "Search Color #bababa"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute"
+  ],
+  "Inventory number": [
+   "129078/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1905"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63 cm",
+   "Breite 43 cm"
+  ],
+  "Themes": [
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+Evidence strings:
+Ausstellung christliche Kunst in der Secession

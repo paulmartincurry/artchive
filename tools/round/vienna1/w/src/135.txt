@@ -1,0 +1,62 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/565552/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für Richard Teschners Figurentheater, Gersthofer Straße 105",
+ "F": {
+  "Color": [
+   "Search Color #fdfbde",
+   "Search Color #333333",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #82b872",
+   "Search Color #214e77"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Richard Teschner (1879—1948)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "98037"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1930"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 25,2 cm",
+   "Breite 20,4 cm"
+  ],
+  "Themes": [
+   "Theatre",
+   "18th District: Währing"
+  ],
+  "Subjects": [
+   "dragon"
+  ],
+  "Iconclass Codes": [
+   "25FF411"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Richard Teschner"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Richard_Teschner (fetched 23 Dec 2026):
+m Februar 1912 in das sogenannte Pekarekhaus (benannt nach dem dort befindlichen Teegeschäft) in eine großzügige Wohnung in Wien-Gersthof (Währing) Messerschmidtgasse 48 / Ecke Gersthofer Straße 105. Seit 1912 arbeitete Teschner erstmals mit Stabpuppen in seinem Figurentheater, in dem Der Goldene Schrein als Bühnenkasten bespielt wurde. Der junge Kunstakademiker Bartholomäus Stefferl war sein erster Assistent. Der Goldene Schrein samt verschiedenen Figuren wurde vom Bildhauer Max Domenig geschnitzt. Mit Max Domenig entstand ein fre
+
+Evidence strings:
+Richard Teschners Figurentheater
+Seit 1912 arbeitete Teschner erstmals mit Stabpuppen in seinem Figurentheater, in dem Der Goldene Schrein als Bühnenkasten bespielt wurde

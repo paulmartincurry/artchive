@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/578582/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 857: Modekarte",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #d87f2d",
+   "Search Color #ed796b",
+   "Search Color #ffffff",
+   "Search Color #f8aba4"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Otto Lendecke (1886—1918)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "116040"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 265"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Fashion"
+  ],
+  "Subjects": [
+   "dress, gown",
+   "head-gear"
+  ],
+  "Iconclass Codes": [
+   "41D211",
+   "41D221"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Otto Lendecke",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+fer Blätter sowie Licht und Schatten. Der S. Fischer Verlag in Berlin beauftragte ihn mit dem Design von Buchumschlägen zu Die griechische Tänzerin von Arthur Schnitzler und Dolores von J. V. Jensen. Er zeichnete mehr als 70 Beiträge für den Simplicissimus. 1913 dekorierte er den Londoner Schönheitssalon der Helena Rubinstein mit Ölgemälden. Bei Kriegsausbruch 1914 übersiedelte er nach Budapest und 1915 nach Wien. Lendecke fertigte 1914/15 Aquarelle un
+
+Evidence strings:
+Modekarte
+Er zeichnete mehr als 70 Beiträge für den Simplicissimus

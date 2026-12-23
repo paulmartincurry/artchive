@@ -1,0 +1,60 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2547660/), fetched 23 Dec 2026:
+{
+ "title": "Tischkarte der Wiener Werkstätte Nr. 686: Dame mit Schmetterling",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #dcdcdc",
+   "Search Color #e84b34",
+   "Search Color #fecea4",
+   "Search Color #ce709d",
+   "Search Color #666666",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Arnold Nechansky (1888—1938)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "311551"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "graphic prints"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 9×7,2 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 228"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Arnold Nechansky"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+ für die WW-Postkarten kaufen: einen schwarzen Holzrahmen und eine Billiglösung mit Glasscheibe, Karton und Klebeband. Und es gab etliche quadratische Motive: Das eignete sich auch für das Format der Tischkarten, die ebenfalls produziert wurden. Hergestellt wurden die Karten von der bereits erwähnten Druckerei Berger, der Druckerei Brüder Rosenbaum und der Gesellschaft für graphische Industrie. Überspringe den Bilder Slider Fritzi Berger: P
+
+Evidence strings:
+Tischkarte der Wiener Werkstätte Nr. 686: Dame mit Schmetterling
+Tischkarten, die ebenfalls produziert wurden

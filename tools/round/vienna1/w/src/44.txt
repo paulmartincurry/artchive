@@ -1,0 +1,64 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2277642/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 298: Wien, Belvedere",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #795025",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Franz Bernhard Kuhn (1889—1952)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311479"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1910"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 122"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "3rd District: Landstraße"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Bernhard Kuhn",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Belvedere%2C_Vienna (fetched 23 Dec 2026):
+gstrasse in 1888–89. == Belvedere and Franz Ferdinand == Following the relocation of the imperial collections, both of the Belvedere Palaces ceased to be public museums for a while at least. In 1896, Emperor Franz Joseph I decided that the Upper Belvedere should serve as the official residence for the heir to the throne, his nephew Franz Ferdinand. His unofficial residence was Konopiště in Bohemia. The heir presumptive had the palace remodeled under the supervision of the architect Emil von Förster, who was also imperial undersecretary, and it
+
+Evidence strings:
+Wien, Belvedere
+Emperor Franz Joseph I decided that the Upper Belvedere should serve as the official residence for the heir to the throne, his nephew Franz Ferdinand

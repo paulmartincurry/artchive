@@ -1,0 +1,60 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/224297/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Ausstellung \"Franz Metzner\" in der Secession",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #593d1d",
+   "Search Color #d87f2d",
+   "Search Color #fecea4",
+   "Search Color #795025",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Secession Ges.m.b.H.",
+   "printing press",
+   "Franz Metzner (1870—1919)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129012/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1921",
+   "– 1922"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 53 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "hoofed animals: bison",
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "25F24(BISON)",
+   "49L1"
+  ]
+ }
+}
+
+Evidence strings:
+Ausstellung "Franz Metzner" in der Secession
+Franz Metzner (1870—1919)

@@ -1,0 +1,71 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226721/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Secession 50. Ausstellung 1918",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #e84b34",
+   "Search Color #333333",
+   "Search Color #989898",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Otto Friedrich (1862—1937)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "printing press"
+  ],
+  "Inventory number": [
+   "129034/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1918"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63 cm",
+   "Breite 47,5 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Otto Friedrich",
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Otto_Friedrich_%28Maler%29 (fetched 23 Dec 2026):
+r und Carl Müller sowie an der Münchener Akademie bei Wilhelm von Lindenschmidt. In den Jahren von 1891 bis 1894 unternahm er ausgedehnte Studienreisen, ehe er sich 1896 dauerhaft in Wien niederließ. Hier gehörte er 1897 zu den Gründungsmitgliedern der Wiener Secession. Er war auch Schriftleiter von deren Zeitschrift Ver Sacrum. Beruflich war Otto Friedrich Lehrer an der Wiener Frauenakademie. Otto Friedrich ist ein heute nur mehr wen
+
+From https://de.wikipedia.org/wiki/Wiener_Secession (fetched 23 Dec 2026):
+er einlädt, um Ausstellungen eigens für die Secession zu erarbeiten. Gegenwärtig werden so bis zu 12 künstlerische Positionen pro Jahr kuratiert und ausgestellt. == Geschichte == Die Wiener Secession wurde am 3. April 1897 von Gustav Klimt, Koloman Moser, Josef Hoffmann, Joseph Maria Olbrich, Max Kurzweil, Josef Engelhart, Ernst Stöhr, Wilhelm List, Adolf Hölzel, Anton Nowak und anderen Künstlern als Abspaltung (Secess
+
+Evidence strings:
+Plakat: Secession 50. Ausstellung 1918
+Hier gehörte er 1897 zu den Gründungsm
+wurde am 3. April 1897

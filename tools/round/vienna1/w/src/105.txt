@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/172092/), fetched 23 Dec 2026:
+{
+ "title": "Plakat der Herbstausstellung des Hagenbundes",
+ "F": {
+  "Color": [
+   "Search Color #44aa8b",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #5a5528",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Christoph Reisser's Söhne",
+   "printing press",
+   "Ferdinand Michl (1877—1951)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "100471"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1910"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 51,5 cm",
+   "Breite 40 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "trees",
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "25G3",
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Ferdinand Michl"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Hagenbund (fetched 23 Dec 2026):
+ Austritt und damit die Erlangung der Selbständigkeit. 1901 folgten Ausstellungen in der renommierten Wiener Galerie Miethke und in München. 1902 wurde die erste Ausstellung im eigenen Haus eröffnet, einem Teil einer etwa 1870 erbauten Markthalle in Wien 1, Zedlitzgasse. Joseph Urban adaptierte die Räumlichkeiten und schmückte sie im Sinne des Jugendstils. Dort befindet sich ein Umspannwerk der Wiener Elektrizitätswerke. Maßgebliche Stilrichtungen in diesen Jahren w
+
+Evidence strings:
+Plakat der Herbstausstellung des Hagenbundes
+einem Teil einer etwa 1870 erbauten Markthalle in Wien 1, Zedlitzgasse

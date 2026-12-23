@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2278617/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 445: Berlin, Märkisches Museum",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #fecea4",
+   "Search Color #ededed",
+   "Search Color #795025",
+   "Search Color #007079"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Franz Bernhard Kuhn (1889—1952)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311485"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 163"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "museum"
+  ],
+  "Iconclass Codes": [
+   "48A821"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Bernhard Kuhn",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/M%C3%A4rkisches_Museum (fetched 23 Dec 2026):
+n. Founded in 1874 as the museum of the city of Berlin and its political region, the March of Brandenburg, it occupies a building on the northern edge of Köllnischer Park, facing the Spree, which was designed by Ludwig Hoffmann and completed in 1908. It is now the main facility of the Stiftung Stadtmuseum Berlin, Landesmuseum für Kultur und Geschichte Berlins, the City of Berlin museum foundation, which also operates four other sites. The museum
+
+From https://en.wikipedia.org/wiki/M%C3%A4rkisches_Museum (fetched 23 Dec 2026):
+ placed in storage and some shown in temporary quarters on the first floor of one of the city's covered markets, until 1904. Hoffmann designed the museum as a complex of six differing buildings which echo Brandenburg brick architecture of periods from the Gothic to the Renaissance in a "historical collage", in order to reflect the contents of the museum and evoke the "atmosphere" of various times and types of building. Part of his reasoning was that Berlin no longer had much o
+
+Evidence strings:
+Berlin, Märkisches Museum
+designed by Ludwig Hoffmann and completed in 1908
+echo Brandenburg brick architecture of periods from the Gothic to the Renaissance

@@ -1,0 +1,65 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229573/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: \"Abbazia Winter Curort und Seebad\"",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #333333",
+   "Search Color #d87f2d",
+   "Search Color #666666",
+   "Search Color #feefdb",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Stefanie Glax (1865—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129136/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 96 cm",
+   "Breite 64 cm"
+  ],
+  "Themes": [
+   "female artists",
+   "Recreation and Leisure",
+   "Travel and Tourism"
+  ],
+  "Subjects": [
+   "sea"
+  ],
+  "Iconclass Codes": [
+   "25H2322"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Stefanie Glax"
+  ]
+ }
+}
+
+Evidence strings:
+Abbazia Winter Curort und Seebad
+Stefanie Glax (1865—1936)

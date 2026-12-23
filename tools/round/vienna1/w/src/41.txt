@@ -1,0 +1,79 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/818517/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 137: Wien, Aus Schönbrunn",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #77733d",
+   "Search Color #795025",
+   "Search Color #5385bd"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Urban Janke (1887—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311003"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1908"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×8,9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 83"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "13th District: Hietzing"
+  ],
+  "Subjects": [
+   "ornamental fountain",
+   "lay-out of garden",
+   "public gardens, park"
+  ],
+  "Iconclass Codes": [
+   "25I151",
+   "41A63",
+   "25I13"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Urban Janke",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Urban_Janke (fetched 23 Dec 2026):
+Urban Janke (* 12. Februar 1887 in Blottendorf, Böhmen; † 1915 vermisst an der Ostfront) war ein österreichischer Grafiker und Designer. == Leben == Janke studierte von 1903 bis 1908 an der Wiener Kunstgewerbeschule bei Bertold Löffler und Rudolf von Larisch. Er gestaltete Plakate und Glasobjekte für Lobmeyr, trug Illustrationen zur Zeitschrift Erdgeist bei und schuf Bilder für die Wiener Werkstätte. Ab 1908 leh
+
+From https://de.wikipedia.org/wiki/Urban_Janke (fetched 23 Dec 2026):
+Urban Janke (* 12. Februar 1887 in Blottendorf, Böhmen; † 1915 vermisst an der Ostfront) war ein österreichischer Grafiker und Designer. == Leben == Janke studierte von 1903 bis 1908 an der Wiener Kunstgewerbeschule bei Bertold Löffler und Rudolf von Larisch. Er gestaltete Plakate und G
+
+Evidence strings:
+Wien, Aus Schönbrunn
+Janke studierte von 1903 bis 1908 an der Wiener Kunstgewerbeschule
+† 1915 vermisst an der Ostfront

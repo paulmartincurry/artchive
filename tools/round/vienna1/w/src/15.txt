@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366824/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 52: \"Gespräch eines Redakteurs mit einem Staatsmann\"",
+ "F": {
+  "Color": [
+   "Search Color #000000",
+   "Search Color #feefdb",
+   "Search Color #d87f2d",
+   "Search Color #989898",
+   "Search Color #78211d",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197350"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 61"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+y works every year. His works could be found in Ver Sacrum, (one of the most important publications in Vienna's art scene of the time), Erdgeist, Der Ruf, in the sports review of the Fremdenblatt and in the social democratic satirical magazine Die Glühlichter publishing socially critical caricatures under "a variety of aliases", such as Simon Mölzlagl or – in reference to his birthplace – Nikolaus Burger. At the 1908 art show, Jung was rep
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+me), Erdgeist, Der Ruf, in the sports review of the Fremdenblatt and in the social democratic satirical magazine Die Glühlichter publishing socially critical caricatures under "a variety of aliases", such as Simon Mölzlagl or – in reference to his birthplace – Nikolaus Burger. At the 1908 art show, Jung was represented with three works in the poster room, curated by Bertold Löffler. After 1910, Jung moved to Berlin to wor
+
+Evidence strings:
+Gespräch eines Redakteurs mit einem Staatsmann
+in the social democratic satirical magazine
+such as Simon Mölzlagl or

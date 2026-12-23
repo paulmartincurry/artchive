@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/27441/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 1. Kunstausstellung veranstaltet von den in Klosterneuburg heimischen Künstlern, Stift Klosterneuburg",
+ "F": {
+  "Color": [
+   "Search Color #666666",
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Max Kahrer (1878—1937)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "Printer"
+  ],
+  "Inventory number": [
+   "200569"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "around",
+   "1910",
+   "questionable"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95,4 cm",
+   "Breite 63 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Max Kahrer",
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Max_Kahrer (fetched 23 Dec 2026):
+am machte. Später lebte er in München (1913/1914) und Klosterneuburg. Dort gründete er 1906 die Künstlervereinigung „Verein heimischer Künstler in Klosterneuburg“, deren Vorsitz er zeitweilig führte. Bei der ersten Ausstellung des Vereins im Jahre 1908 war Kahrer mit 22 Bildern vertreten. Unter den Besuchern war auch Egon Schiele zu finden. 1908 eröffnete Kahrer eine Malschule, die er aber nach zwei Jahren wieder schließen musste. Sein größter Förderer war der Kunsthändler Heinrich Neumann. Kahrer malte Landschaften mit Mo
+
+Evidence strings:
+1. Kunstausstellung veranstaltet von den in Klosterneuburg heimischen Künstlern
+Bei der ersten Ausstellung des Vereins im Jahre 1908 war Kahrer mit 22 Bildern vertreten. Unter den Besuchern war auch Egon Schi

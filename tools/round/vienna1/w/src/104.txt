@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/571872/), fetched 23 Dec 2026:
+{
+ "title": "Plakat der XI. Ausstellung des Hagenbundes, Zedlitzgasse 6",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #666666",
+   "Search Color #989898",
+   "Search Color #0d3b5a",
+   "Search Color #333333",
+   "Search Color #bababa",
+   "Search Color #cee5c8"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Christoph Reisser's Söhne",
+   "printing press",
+   "Hans (Johann) Rathausky (1858—1912)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "115824"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1904"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 110 cm",
+   "Breite 81,2 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 80, Kat.-Nr. 33"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Hagenbund (fetched 23 Dec 2026):
+in nicht nach der Figur der Nibelungensage, sondern nach dem Wiener Hotelier (Hotel Victoria in der Favoritenstrasse 11) und Besitzer eines Gasthauses (Zum Blauen Freihaus in der Gumpendorferstrasse) namens Josef Haagen (1846–1918). In dessen Lokalität trafen sich ab den 1870er Jahren jüngere Maler, Bildhauer und Architekten zum Erfahrungsaustausch und nannten sich „Haagengesellschaft“. Aus einem Großteil dieser Kün
+
+From https://de.wikipedia.org/wiki/Hagenbund (fetched 23 Dec 2026):
+ungensage, sondern nach dem Wiener Hotelier (Hotel Victoria in der Favoritenstrasse 11) und Besitzer eines Gasthauses (Zum Blauen Freihaus in der Gumpendorferstrasse) namens Josef Haagen (1846–1918). In dessen Lokalität trafen sich ab den 1870er Jahren jüngere Maler, Bildhauer und Architekten zum Erfahrungsaustausch und nannten sich „Haagengesellschaft“. Aus einem Großteil dieser Künstler entstand 1897 die „Wiener Secession“ und 1900 der „Hagenbund“. == Vereinsgeschichte == === Gründung u
+
+Evidence strings:
+Plakat der XI. Ausstellung des Hagenbundes
+namens Josef Haagen
+In dessen Lokalität trafen sich ab den 1870er Jahren jüngere Maler, Bildhauer und Architekten

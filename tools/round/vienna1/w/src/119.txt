@@ -1,0 +1,49 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/415521/), fetched 23 Dec 2026:
+{
+ "title": "Plakatentwurf für das Musik und Theaterfest der Stadt Wien 1924",
+ "F": {
+  "Color": [
+   "Search Color #666666",
+   "Search Color #333333",
+   "Search Color #f8aba4",
+   "Search Color #593d1d",
+   "Search Color #795025",
+   "Search Color #bababa",
+   "Search Color #acd0a9"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Julius Klinger (1876—1942)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "46043"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1924"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Dimensions": [
+   "Höhe×Breite: ca. 53×36 cm"
+  ],
+  "Themes": [
+   "Public Festivals and Celebrations",
+   "Music",
+   "Theatre"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Julius_Klinger (fetched 23 Dec 2026):
+Julius Klinger (geboren 22. Mai 1876 in Dornbach, Österreich-Ungarn; ermordet 9. Juni 1942 im Vernichtungslager Maly Trostinez) war ein österreichischer Maler jüdischer Abstammung, Zeichner, Illustrator, Gebrauchsgrafiker, Typograph und Schriftsteller. Klinger wurde ein Opfer des Holocaust. == Erste Arbeiten in Wien und Münc
+
+Evidence strings:
+Musik und Theaterfest der Stadt Wien 1924
+ermordet 9. Juni 1942 im Vernichtungslager Maly Trostinez

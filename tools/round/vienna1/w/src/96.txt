@@ -1,0 +1,65 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226808/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Plakatausstellung in der Secession",
+ "F": {
+  "Color": [
+   "Search Color #d87f2d",
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #bababa",
+   "Search Color #989898",
+   "Search Color #77733d",
+   "Search Color #d63b2e"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Richard Harlfinger (1873—1948)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129042/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "printing"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 62,4×47 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Richard_Harlfinger (fetched 23 Dec 2026):
+de als Sohn des Lehrers Richard Harlfinger und seiner Frau Berta, geborene Kießlich, 1873 in Mailand geboren. Wenig später übersiedelte die Familie nach Wien, hier besuchte der Sohn das Gymnasium und studierte vorerst Mathematik und Physik. In den Jahren von 1892 bis 1894 war Harlfinger Schüler der privaten Malschule Strehblow in Wien. In weiterer Folge studierte er an der Akademie der bildenden Künste in München bei Nikolaus Gysis und
+
+Evidence strings:
+Plakat für die Plakatausstellung in der Secession
+studierte vorerst Mathematik und Physik

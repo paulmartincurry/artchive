@@ -1,0 +1,69 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179028/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 541: Nikolo- und Krampuskarte",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #e84b34",
+   "Search Color #333333",
+   "Search Color #d4c228",
+   "Search Color #989898",
+   "Search Color #117b48",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Unknown",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/146"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 190"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "Krampus"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Krampus (fetched 23 Dec 2026):
+ the night of 5 December (Krampusnacht; "Krampus Night"), immediately before the Feast of St. Nicholas on 6 December. In this tradition, Saint Nicholas rewards well-behaved children with small gifts, while Krampus punishes badly behaved ones with birch rods. The origin of the figure is unclear; some folklorists and anthropologists have postulated that it may have pre-Christian origins, although historians generally consider this unlikely, as it is not a
+
+From https://en.wikipedia.org/wiki/Krampus (fetched 23 Dec 2026):
+The Krampus () is a horned anthropomorphic figure who, in the Central and Eastern Alpine folkloric tradition, is said to accompany Saint Nicholas on visits to children during the night of 5 December (Krampusnacht; "Krampus Night"), immediately before the Feast of St. Nicholas on 6 December. In this tradition, Saint Nicholas rewards well-behaved children with small gifts, while Krampus punishes b
+
+Evidence strings:
+Nikolo- und Krampuskarte
+while Krampus punishes badly behaved ones with birch rods
+during the night of 5 December

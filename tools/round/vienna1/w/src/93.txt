@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228053/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 27. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #593d1d",
+   "Search Color #666666",
+   "Search Color #989898",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Jettmar (1869—1939)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "printing press"
+  ],
+  "Inventory number": [
+   "129069/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1906"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63,3 cm",
+   "Breite 45 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Vienna around 1900",
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "Secession"
+  ],
+  "Iconclass Codes": [
+   "61F(SECESSION)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Jettmar",
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Rudolf_Jettmar (fetched 23 Dec 2026):
+estböhmen zurück. Jettmar begann bereits als Kind mit dem Zeichnen, Malen und Musizieren (Geige, Flöte und Orgel). Er besuchte Schulen in Libotschan bei Saaz, Tschischkowitz bei Lobositz und Komotau. Eigentlich wollte er Musiker werden. Nach dem Abschluss der Gymnasien in Böhmisch-Leipa und Eger kam er 1886 nach Wien besuchte eine Malschule und begann 1887 ein Studium der Malerei bei Franz Rumpler, Christian Griepenkerl und August 
+
+From https://de.wikipedia.org/wiki/Rudolf_Jettmar (fetched 23 Dec 2026):
+ ab dem Frühling 1893 eine Wanderung durch den Schwarzwald, die Schweiz und über die Alpen nach Italien. Er wirkte von 1894 vier Monate lang als Dekorationsmaler in Leipzig und lebte 1895 in Dresden. 1895 wurde er in Wien mit dem Rompreis prämiert und verbrachte mithilfe des Stipendiums ein halbes Jahr in Rom, Neapel, Florenz und Venedig. Von 1897 bis 1898 absolvierte er ein Akademiestudium in Wien an der Meisterschule für Graphische Künste be
+
+Evidence strings:
+Plakat für die 27. Ausstellung der Secession
+Eigentlich wollte er Musiker werden
+1895 wurde er in Wien mit dem Rompreis prämiert

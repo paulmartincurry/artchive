@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/818526/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 254: Frau am Brunnen",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #795025",
+   "Search Color #77733d",
+   "Search Color #fecea4",
+   "Search Color #989898",
+   "Search Color #007a67"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Carl Krenek (1880—1948)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311069"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1909"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 111"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "utilitarian, public pump or water fountain",
+   "woman"
+  ],
+  "Iconclass Codes": [
+   "44E14"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Carl Krenek",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+stätte Maßstäbe gesetzt hat: Gab es Nachahmer? US Der Verlag Brüder Kohn Wien hat zum Beispiel Stoffmuster der Wiener Werkstätte als Sujets verwendet. Aber das Besondere an der Wiener Werkstätte war, dass die Kunstwerke ja extra für die Postkarten geschaffen wurden. Bis dahin gab es zwar Postkarten von Kunstwerken, also Reproduktionen, aber das ist etwas grundsätzlich Anderes. Man konnte auch zwei unterschiedliche Rahmen für die WW-Postkarten kaufen: einen schw
+
+Evidence strings:
+Frau am Brunnen
+dass die Kunstwerke ja extra für die Postkarten geschaffen wurden

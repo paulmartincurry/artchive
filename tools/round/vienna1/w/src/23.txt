@@ -1,0 +1,84 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/330223/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 532: \"Wiener Café: Der Litterat \"",
+ "F": {
+  "Color": [
+   "Search Color #989898",
+   "Search Color #dcdcdc",
+   "Search Color #333333",
+   "Search Color #fee6c7",
+   "Search Color #593d1d",
+   "Search Color #fba86c",
+   "Search Color #795025"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "165065"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Traum und Wirklichkeit. Wien 1870-1930, Hauptautor: Robert Waissenberger (Hg.), 1985, Kat.-Nr. 12/11/3",
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 188"
+  ],
+  "Themes": [
+   "Cafés",
+   "Hotel and Restaurant Industry",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Vienna Workshop"
+  ],
+  "Subjects": [
+   "inn, coffee-house, public house, etc.",
+   "writer, poet, author"
+  ],
+  "Iconclass Codes": [
+   "43B31",
+   "48C91"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+s soon as he had recovered, he had to go back to the front and was killed in the winter-long Carpathian Battle on March 11, 1915, on the Manilowa Heights near the village of Łubne, south of Baligród. He was only 29 at the time but received recognition in numerous obituaries such as those in the Prager Tagblatt and Fremden-Blatt newspapers. The latter said of him: "Jung was one of the most gifted caricaturists of the modern
+
+From https://de.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+Mölzlagl. Für die Wiener Werkstätte entwarf er Postkarten und Bilderfolgen. Er starb als Soldat an der Karpatenfront. Der Kunstkritiker, Publizist, Verleger und Ausstellungsorganisator Arthur Rössler veröffentlichte Teile von Jungs Kriegstagebuch in der Arbeiter-Zeitung und in Westermanns Monatsheften. == Literatur == * * Wien um 1900. Kunst und Kultur, Wien 1985 S. 518f == Weblinks == * [https://www.wiener-werkstaette-postkarten.com/liste.php?auction=1&categorie=5 
+
+Evidence strings:
+Wiener Café: Der Litterat
+He was only 29 at the time
+veröffentlichte Teile von Jungs Kriegstagebuch in der Arbeiter-Zeitung

@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/192562/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 344: \"Die berühmte Vogelmeute des Herzogs von Gramatneiss\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #28a4b3",
+   "Search Color #000000",
+   "Search Color #5a5528",
+   "Search Color #acd0a9",
+   "Search Color #00535a",
+   "Search Color #92cce0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "119119/5"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 135"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "birds",
+   "aircraft, aeroplane"
+  ],
+  "Iconclass Codes": [
+   "25F3",
+   "46C36"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+ind: Von Moriz Jung etwa Männer mit Zigarre, oder Flugzeuge, die durch phantasievolle Gegenden sausen, oder auch seine Serie der „Varieté-Nummern“, die teilweise sehr schräg sind. Grundsätzlich gilt: Je ausgefallener die Motive, desto weniger wurden sie gekauft – daher war auch die Auflage entsprechend klein. Überspringe den Bilder Slider Oskar Kokoschka: Postkarte der Wiener Werkstätte Nr. 77: Mädchen mit Lamm, von zwei Räubern bedroht, 1907, Wien Museum Moriz Jung: Postkarte der Wiener Werkstätte Nr. 5
+
+Evidence strings:
+Die berühmte Vogelmeute des Herzogs von Gramatneiss
+Je ausgefallener die Motive, desto weniger wurden sie gekauft – daher war auch die Auflage entsprechend klein

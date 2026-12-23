@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229320/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für Tirolergold, Flaschenwein-Spezialität (Alois Wolf, Bozen)",
+ "F": {
+  "Color": [
+   "Search Color #f8e26c",
+   "Search Color #78211d",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #77733d",
+   "Search Color #bea4c3",
+   "Search Color #427eb0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Hans Kalmsteiner (1882—1914)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute"
+  ],
+  "Inventory number": [
+   "129111/4"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1913"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 70 cm",
+   "Breite 50 cm"
+  ],
+  "Themes": [
+   "Advertisment",
+   "Animals",
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "beasts of prey, predatory animals: wolf",
+   "predatory birds: eagle"
+  ],
+  "Iconclass Codes": [
+   "25F23(WOLF)",
+   "Greifvögel: Adler"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Hans Kalmsteiner",
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+Evidence strings:
+Tirolergold, Flaschenwein-Spezialität (Alois Wolf, Bozen)
+Hans Kalmsteiner (1882—1914)

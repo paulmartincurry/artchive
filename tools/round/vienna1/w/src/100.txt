@@ -1,0 +1,55 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228115/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für eine Ausstellung der Secession München",
+ "F": {
+  "Color": [
+   "Search Color #fdfbde",
+   "Search Color #333333",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Secession Ges.m.b.H.",
+   "printing press",
+   "Franz von Stuck (1863—1928)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129085/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1921"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 53 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz von Stuck"
+  ]
+ }
+}
+
+Evidence strings:
+Plakat für eine Ausstellung der Secession München
+Franz von Stuck (1863—1928)

@@ -172,6 +172,10 @@ for w in d:
         for tag, pat, win in world.GROUPS_BY_MAKER:
             if re.search(pat, art) and tag not in t and world.group_ok(win, w, y):
                 t.append(tag); why['group'] += 1
+    # work made or shown under a group's own name, whoever drew it (Vienna round, 23 Dec 2026: Wiener Werkstätte cards, Secession and Hagenbund posters)
+    if w.get('grow') == 'vienna1':
+        for tag, pat in (('Wiener Werkstätte', r'Wiener Werkstätte'), ('Vienna Secession', r'(?:of|at) the Vienna Secession|^Vienna Secession'), ('Hagenbund', r'\bHagenbund\b')):
+            if tag not in t and re.search(pat, w['title'] + ' | ' + w['medium']) and (y is None or y <= 1932): t.append(tag); why['work'] += 1
     for tag in world.culture_tags(w):
         if tag not in t: t.append(tag); why['world'] += 1
     if 'Etching revival' in t and w.get('medGroup') != 'Print': t.remove('Etching revival')

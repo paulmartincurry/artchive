@@ -1,0 +1,69 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226827/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Frühjahrsausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #f8aba4",
+   "Search Color #666666",
+   "Search Color #bababa",
+   "Search Color #989898",
+   "Search Color #d63b2e"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Franz Wacik (1883—1938)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129044/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1913"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63 cm",
+   "Breite 47,5 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "woman",
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Franz Wacik"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Franz_Wacik (fetched 23 Dec 2026):
+nn, Hugo von Hofmannsthal, Clemens Brentano, auch das Volksbuch von Till Eulenspiegel u. v. a. Für die Buchreihe Österreichs Ruhmeshalle übernahm er die Bände zu Franz Schubert und Franz Grillparzer, für die Wochenzeitschrift Die Muskete verfertigte er hunderte von Farbillustrationen, auch zur Zeitschrift Jugendrotkreuz trug er bei. Besonders ragen hervor seine Arbeiten für die ambitionierte Reihe Gerlach's Jugendbücherei, z. B. erneut mit Andersens Märchen und Illustrationen zu 
+
+Evidence strings:
+Plakat für die Frühjahrsausstellung der Secession
+für die Wochenzeitschrift Die Muskete verfertigte er hunderte von Farbillustrationen

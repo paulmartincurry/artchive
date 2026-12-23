@@ -1,0 +1,66 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229876/), fetched 23 Dec 2026:
+{
+ "title": "Tourismusplakat \"Lázně Bělohrad\"",
+ "F": {
+  "Color": [
+   "Search Color #77733d",
+   "Search Color #00535a",
+   "Search Color #fba86c",
+   "Search Color #fbf5c8",
+   "Search Color #d63b2e",
+   "Search Color #989898",
+   "Search Color #82b872"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Stefanie Glax (1865—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129176/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95 cm",
+   "Breite 63 cm"
+  ],
+  "Themes": [
+   "female artists",
+   "Travel and Tourism"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Stefanie Glax"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/L%C3%A1zn%C4%9B_B%C4%9Blohrad (fetched 23 Dec 2026):
+part of Bělohrad. In 1871, the railway was built and Bělohrad developed rapidly. In 1880, the spa was founded, and in 1885, first spa buildings were built. ==Demographics== ==Economy== Lázně Bělohrad is known for its sulfur peat spa, which is among the largest employers in the town. The spa focuses on the treatment of musculoskeletal disorders, gynecological, neurological and skin diseases. ==Transport== Lázně Bělohrad is locate
+
+From https://en.wikipedia.org/wiki/L%C3%A1zn%C4%9B_B%C4%9Blohrad (fetched 23 Dec 2026):
+again acquired by the Waldstein family. In 1722, it was promoted to a market town by Charles VI, and Nová Ves became a part of Bělohrad. In 1871, the railway was built and Bělohrad developed rapidly. In 1880, the spa was founded, and in 1885, first spa buildings were built. ==Demographics== ==Economy== Lázně Bělohrad is known for its sulfur peat spa, which is among the largest employers in the town. The spa focuses on the tr
+
+Evidence strings:
+Lázně Bělohrad
+is known for its sulfur peat spa
+In 1880, the spa was founded

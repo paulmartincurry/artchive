@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229752/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für Karlsbader Wasser-Zwieback, Marke \"Sprudel\"",
+ "F": {
+  "Color": [
+   "Search Color #007079",
+   "Search Color #541f0e",
+   "Search Color #bababa",
+   "Search Color #666666",
+   "Search Color #3c1d59",
+   "Search Color #73a0d1",
+   "Search Color #94c8bd"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Maximilian Liebenwein (1869—1926)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129163/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 61,5 cm",
+   "Breite 37 cm"
+  ],
+  "Themes": [
+   "Advertisment",
+   "Eat and Drink"
+  ],
+  "Subjects": [
+   "hoofed animals: stag"
+  ],
+  "Iconclass Codes": [
+   "25F24(STAG)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Maximilian Liebenwein"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Maximilian_Liebenwein (fetched 23 Dec 2026):
+f Mathias Trenkwald, dann wechselte er nach Karlsruhe zu Caspar Ritter und Heinrich Zügel, dessen Meisterschüler er 1895–1897 in München war. Ab 1897 lebte er als selbständiger Maler in München, 1899 übersiedelte er in einen Turm der Burg von Burghausen/Salzach, den er als Gesamtkunstwerk ausstattete. Damals fand er die für ihn charakteristische Form des Jugendstils. 1900 war er Preisträger eines Preisausschreibens von Ludwig Stollwerck um Entwürfe für ein 
+
+Evidence strings:
+Karlsbader Wasser-Zwieback, Marke "Sprudel"
+übersiedelte er in einen Turm der Burg von Burghausen/Salzach

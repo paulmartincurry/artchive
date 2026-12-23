@@ -1,0 +1,59 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229270/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Wiener Künstlerspiele im Elysee, 1., Walfischgasse 11",
+ "F": {
+  "Color": [
+   "Search Color #00535a",
+   "Search Color #fdfbde",
+   "Search Color #75b9a0",
+   "Search Color #989898",
+   "Search Color #44aa8b",
+   "Search Color #bababa",
+   "Search Color #ed796b"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Franz Wacik (1883—1938)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129107/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1914"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95 cm",
+   "Breite 63 cm"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Franz Wacik"
+  ]
+ }
+}
+
+Evidence strings:
+Wiener Künstlerspiele im Elysee
+1914

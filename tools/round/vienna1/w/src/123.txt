@@ -1,0 +1,81 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229884/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Abbazia Sport Woche 4.-12. Mai 1912",
+ "F": {
+  "Color": [
+   "Search Color #fbf5c8",
+   "Search Color #0d3b5a",
+   "Search Color #795025",
+   "Search Color #82b872",
+   "Search Color #214e77",
+   "Search Color #d63b2e",
+   "Search Color #427eb0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Stefanie Glax (1865—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129177/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "graphic prints",
+   "lithography"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95,5 cm",
+   "Breite 63 cm"
+  ],
+  "Literature": [
+   "Österreichische Riviera. Wien entdeckt das Meer, Christian Rapp; Nadia Rapp-Wimberger; Wien, 2013, S. 238, Abb. S. 101, Kat.-Nr. 4.1.7"
+  ],
+  "Themes": [
+   "Travel and Tourism",
+   "Media and Communication",
+   "Sports",
+   "Public Festivals and Celebrations",
+   "Advertisment",
+   "Fine Arts",
+   "female artists"
+  ],
+  "Subjects": [
+   "sea",
+   "ships (in general)",
+   "poster",
+   "public festivities"
+  ],
+  "Iconclass Codes": [
+   "25H2322",
+   "46C21",
+   "46B353",
+   "43A4"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Stefanie Glax"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Opatija (fetched 23 Dec 2026):
+7, Heinrich von Littrow established the "Union Yacht Club Quarnero" in Opatija (founded in June/July 1886); this was the first sailing club on the Adriatic coast. In 1889 the Cisleithanian government officially declared Abbazia (Opatija) the first climatic seaside resort (Seebad) on the Austrian Riviera, rivalled by Brioni, Duino, Grado, and Portorož. After the hotels, the building of villas started, for the needs of more demanding noble guests. The first Villa Amali
+
+Evidence strings:
+Abbazia Sport Woche 4.-12. Mai 1912
+officially declared Abbazia (Opatija) the first climatic seaside resort
+Stefanie Glax (1865—1936)

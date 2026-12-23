@@ -1,0 +1,70 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/103065/), fetched 23 Dec 2026:
+{
+ "title": "Plakat der Egon Schiele-Ausstellung in der Galerie Arnot",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #d87f2d",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #77733d",
+   "Search Color #fbf5c8"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Egon Schiele (1890—1918)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "95466"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "drawings"
+  ],
+  "Date": [
+   "1915"
+  ],
+  "Material": [
+   "Indian ink",
+   "gouache",
+   "paper"
+  ],
+  "Technique": [
+   "drawing",
+   "drawing"
+  ],
+  "Dimensions": [
+   "Rahmenmaß 77×62,3×3 cm Originalrahmen",
+   "Blattmaß 65×48,7 cm"
+  ],
+  "Info/Text": [
+   "Werkverzeichnis Jane Kallir D 1659"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 96, Kat.-Nr. 45",
+   "Egon Schiele. Leben und Werk, Hauptautor: Alfred May (Hg.), 1968, S. 37, Abb. S. Abb. 22, Kat.-Nr. 117"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "the martyr Sebastian; possible attributes: arrow(s), bow, tree-trunk",
+   "man"
+  ],
+  "Iconclass Codes": [
+   "11H(SEBASTIAN)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Egon Schiele"
+  ]
+ }
+}
+
+Evidence strings:
+Plakat der Egon Schiele-Ausstellung in der Galerie Arnot
+Indian ink

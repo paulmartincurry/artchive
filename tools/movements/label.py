@@ -159,7 +159,10 @@ BYHAND = {'Édouard Manet': 'Realism', 'Henri Fantin-Latour': 'Realism', 'Freder
   # design collection, round two (19 Dec 2026): from the English Wikipedia articles on Plakatstil and on each maker
   'Hans Rudi Erdt': 'Plakatstil', 'Ludwig Hohlwein': 'Plakatstil', 'Julius Klinger': 'Plakatstil', 'Paul Scheurich': 'Plakatstil',
   'Henri Privat-Livemont': 'Art Nouveau', 'Paul Berthon': 'Art Nouveau', 'Georges de Feure': 'Art Nouveau', 'Gustav Klutsis': 'Constructivism',
-  'Maurice Pillard Verneuil': 'Art Nouveau', 'Anton Seder': 'Jugendstil', 'Giovanni Maria Mataloni': 'Art Nouveau'}
+  'Maurice Pillard Verneuil': 'Art Nouveau', 'Anton Seder': 'Jugendstil', 'Giovanni Maria Mataloni': 'Art Nouveau',
+  # Vienna round (23 Dec 2026): from the German and English Wikipedia articles on each maker
+  'Josef Maria Auchentaller': 'Jugendstil', 'Leopold Forstner': 'Jugendstil', 'Hans Unger': 'Jugendstil', 'Hans Müller-Dachau': 'Jugendstil',
+  'Julius Diez': 'Jugendstil', 'Heinrich Lefler': 'Jugendstil', 'Maximilian Liebenwein': 'Jugendstil', 'Adolf Hohenstein': 'Art Nouveau', 'Georges Gaudy': 'Art Nouveau'}
 LWIN = {'Rococo': (1700, 1795), 'Neoclassicism': (1750, 1860), 'Romanticism': (1770, 1880), 'German Romanticism': (1790, 1860),
   'Realism': (1830, 1915), 'Symbolism': (1860, 1930), 'Academic art': (1780, 1930), 'Baroque': (1580, 1770), 'Flemish Baroque': (1580, 1770),
   'Italian Baroque': (1580, 1770), 'Spanish Baroque': (1580, 1770), 'Dutch Golden Age painting': (1580, 1720), 'Mannerism': (1515, 1620),

@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/818506/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 108: \"Harmonie\"",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #333333",
+   "Search Color #68ab59",
+   "Search Color #d63b2e",
+   "Search Color #427eb0",
+   "Search Color #795025"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Kalvach (1883—1932)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "116246/4"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Info/Text": [
+   "Variante ohne Aufdruck: “Harmonie”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 75"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Kalvach",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+ungsjahre nachzuvollziehen? US Die Rückseiten hatten je nach Jahr unterschiedliche Farben, 1907 gelb, 1908 blau, dann grün und schwarz. Die Nummerierung der Karten ist allerdings nicht chronologisch. Es gab Karten, auf deren Vorderseite ein Text gleich mitgedruckt war, und solche ohne Text – also ein Motiv in unterschiedlichen Varianten. Überspringe den Bilder Slider Bertold Löffler: Postkarte der Wiener Werkstätte Nr. 159: Osterkarte (ohne gedruckten Ostergruß), 1908, Wien Museum Bert
+
+Evidence strings:
+Variante ohne Aufdruck
+Es gab Karten, auf deren Vorderseite ein Text gleich mitgedruckt war, und solche ohne Text
