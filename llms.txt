@@ -4,8 +4,8 @@
 
 Iconic art and short, powerful writing for creative people.
 
-- 24,090 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,061 pieces of writing.
-- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,821 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- 24,342 artworks held by 756 museums, libraries, archives and collections, from 210 countries and territories, and 5,061 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 20,073 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://openartchive.com/?q=<words> opens the collection with that search.
 - Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
 - What you may do with the pictures and the words: https://openartchive.com/rights.html
@@ -280,11 +280,11 @@ Each opens the collection searched for that movement.
 - [Art Deco](https://openartchive.com/?q=Art%20Deco): 1917–1929, 40 works
 - [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau): 1894–1911, 235 works
 - [Art of the American West](https://openartchive.com/?q=Art%20of%20the%20American%20West): 1832–1909, 77 works
-- [Arts and Crafts](https://openartchive.com/?q=Arts%20and%20Crafts%20movement): 1878–1919, 61 works
+- [Arts and Crafts](https://openartchive.com/?q=Arts%20and%20Crafts%20movement): 1878–1919, 64 works
 - [Ashcan School](https://openartchive.com/?q=Ashcan%20School): 1902–1918, 89 works
 - [Bamboccianti](https://openartchive.com/?q=Bamboccianti): 1646–1661, 14 works
 - [Barbizon school](https://openartchive.com/?q=Barbizon%20school): 1842–1872, 81 works
-- [Baroque](https://openartchive.com/?q=Baroque): 1612–1695, 448 works
+- [Baroque](https://openartchive.com/?q=Baroque): 1612–1695, 450 works
 - [Bauhaus](https://openartchive.com/?q=Bauhaus): 1920–1927, 26 works
 - [Benin court art](https://openartchive.com/?q=Benin%20court%20art): 1555–1925, 27 works
 - [Biedermeier](https://openartchive.com/?q=Biedermeier): 1828–1870, 53 works
@@ -294,6 +294,7 @@ Each opens the collection searched for that movement.
 - [Bolognese school](https://openartchive.com/?q=Bolognese%20school): 1590–1649, 41 works
 - [Bundi school](https://openartchive.com/?q=Bundi%20school): 1601–1767, 14 works
 - [Byzantine art](https://openartchive.com/?q=Byzantine%20art): 400–1445, 47 works
+- [Camden Town Group](https://openartchive.com/?q=Camden%20Town%20Group): 1908–1914, 12 works
 - [Caravaggisti](https://openartchive.com/?q=Caravaggisti): 1615–1630, 21 works
 - [Carved lacquer](https://openartchive.com/?q=Carved%20lacquer): 1350–1765, 35 works
 - [Chimú culture](https://openartchive.com/?q=Chim%C3%BA%20culture): 1185–1501, 20 works
@@ -326,7 +327,7 @@ Each opens the collection searched for that movement.
 - [German Expressionist cinema](https://openartchive.com/?q=German%20Expressionist%20cinema): 1920–1928, 19 works
 - [German Renaissance](https://openartchive.com/?q=German%20Renaissance): 1497–1537, 245 works
 - [German Romanticism](https://openartchive.com/?q=German%20Romanticism): 1803–1832, 21 works
-- [Glasgow Boys](https://openartchive.com/?q=Glasgow%20Boys): 1882–1900, 14 works
+- [Glasgow Boys](https://openartchive.com/?q=Glasgow%20Boys): 1882–1900, 15 works
 - [Golden Age of Finnish Art](https://openartchive.com/?q=Golden%20Age%20of%20Finnish%20Art): 1885–1910, 84 works
 - [Golden Age of Illustration](https://openartchive.com/?q=Golden%20Age%20of%20Illustration): 1903–1917, 74 works
 - [Haarlem Mannerists](https://openartchive.com/?q=Haarlem%20Mannerists): 1588–1607, 13 works
@@ -360,8 +361,8 @@ Each opens the collection searched for that movement.
 - [Maiolica](https://openartchive.com/?q=Maiolica): 1520–1575, 20 works
 - [Maki-e](https://openartchive.com/?q=Maki-e): 1499–1850, 43 works
 - [Malwa school](https://openartchive.com/?q=Malwa%20school): 1635–1686, 16 works
-- [Mannerism](https://openartchive.com/?q=Mannerism): 1527–1607, 122 works
-- [Maruyama-Shijō school](https://openartchive.com/?q=Maruyama-Shij%C5%8D%20school): 1775–1882, 47 works
+- [Mannerism](https://openartchive.com/?q=Mannerism): 1527–1607, 123 works
+- [Maruyama-Shijō school](https://openartchive.com/?q=Maruyama-Shij%C5%8D%20school): 1775–1882, 48 works
 - [Mathura art](https://openartchive.com/?q=Mathura%20art): 99–483, 13 works
 - [Maya art](https://openartchive.com/?q=Maya%20art): 530–800, 51 works
 - [Medieval art](https://openartchive.com/?q=Medieval%20art): 1137–1422, 450 works
@@ -376,14 +377,14 @@ Each opens the collection searched for that movement.
 - [Nazarenes](https://openartchive.com/?q=Nazarenes): 1818–1864, 45 works
 - [Nazca culture](https://openartchive.com/?q=Nazca%20culture): 100 BC–550, 31 works
 - [Naïve art](https://openartchive.com/?q=Na%C3%AFve%20art): 1823–1928, 50 works
-- [Neapolitan school](https://openartchive.com/?q=Neapolitan%20school): 1632–1740, 44 works
+- [Neapolitan school](https://openartchive.com/?q=Neapolitan%20school): 1632–1740, 45 works
 - [Neo-Impressionism](https://openartchive.com/?q=Neo-Impressionism): 1886–1909, 66 works
 - [Neo-Pompeian](https://openartchive.com/?q=Neo-Pompeian): 1867–1904, 12 works
 - [Neoclassicism](https://openartchive.com/?q=Neoclassicism): 1761–1835, 151 works
 - [New Objectivity (Neue Sachlichkeit)](https://openartchive.com/?q=New%20Objectivity%20%28Neue%20Sachlichkeit%29): 1919–1929, 52 works
 - [Newar art](https://openartchive.com/?q=Newar%20art): 1082–1775, 46 works
-- [Newlyn School](https://openartchive.com/?q=Newlyn%20School): 1883–1912, 12 works
-- [Nihonga](https://openartchive.com/?q=Nihonga): 1898–1900, 84 works
+- [Newlyn School](https://openartchive.com/?q=Newlyn%20School): 1883–1912, 13 works
+- [Nihonga](https://openartchive.com/?q=Nihonga): 1898–1900, 85 works
 - [Noh costume](https://openartchive.com/?q=Noh%20costume): 1650–1850, 20 works
 - [Northern Mannerism](https://openartchive.com/?q=Northern%20Mannerism): 1579–1616, 19 works
 - [Northern Renaissance](https://openartchive.com/?q=Northern%20Renaissance): 1480–1565, 55 works
@@ -400,9 +401,9 @@ Each opens the collection searched for that movement.
 - [Plakatstil](https://openartchive.com/?q=Plakatstil): 1910–1926, 50 works
 - [Pointillism](https://openartchive.com/?q=Pointillism): 1886–1904, 46 works
 - [Pont-Aven School](https://openartchive.com/?q=Pont-Aven%20School): 1888–1898, 107 works
-- [Post-Impressionism](https://openartchive.com/?q=Post-Impressionism): 1887–1902, 268 works
+- [Post-Impressionism](https://openartchive.com/?q=Post-Impressionism): 1887–1902, 269 works
 - [Pre-Columbian art](https://openartchive.com/?q=Pre-Columbian%20art): 50 BC–1300, 107 works
-- [Pre-Raphaelites](https://openartchive.com/?q=Pre-Raphaelites): 1853–1895, 94 works
+- [Pre-Raphaelites](https://openartchive.com/?q=Pre-Raphaelites): 1853–1895, 96 works
 - [Proto-Renaissance](https://openartchive.com/?q=Proto-Renaissance): 1303–1330, 13 works
 - [Pueblo pottery](https://openartchive.com/?q=Pueblo%20pottery): 1150–1894, 15 works
 - [Qing court painting](https://openartchive.com/?q=Qing%20court%20painting): 1700–1760, 42 works
@@ -412,17 +413,17 @@ Each opens the collection searched for that movement.
 - [Renaissance](https://openartchive.com/?q=Renaissance): 1444–1568, 55 works
 - [Rinpa](https://openartchive.com/?q=Rinpa): 1620–1909, 71 works
 - [Rococo](https://openartchive.com/?q=Rococo): 1720–1780, 196 works
-- [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 523 works
+- [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 526 works
 - [School of Paris](https://openartchive.com/?q=School%20of%20Paris): 1914–1923, 49 works
 - [Section d'Or](https://openartchive.com/?q=Section%20d%27Or): 1912–1917, 12 works
-- [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1928, 40 works
+- [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1928, 41 works
 - [Sienese school](https://openartchive.com/?q=Sienese%20school): 1325–1506, 123 works
 - [Skagen Painters](https://openartchive.com/?q=Skagen%20Painters): 1877–1902, 38 works
 - [Spanish colonial art](https://openartchive.com/?q=Spanish%20colonial%20art): 1616–1793, 47 works
 - [Stieglitz circle](https://openartchive.com/?q=Stieglitz%20circle): 1909–1928, 36 works
 - [Straight photography](https://openartchive.com/?q=Straight%20photography): 1903–1943, 36 works
 - [Suprematism](https://openartchive.com/?q=Suprematism): 1915–1925, 17 works
-- [Surimono](https://openartchive.com/?q=Surimono): 1810–1867, 24 works
+- [Surimono](https://openartchive.com/?q=Surimono): 1800–1867, 26 works
 - [Surrealism](https://openartchive.com/?q=Surrealism): 1929–1930, 20 works
 - [Suzhou prints](https://openartchive.com/?q=Suzhou%20prints): 1698–1765, 17 works
 - [Symbolism](https://openartchive.com/?q=Symbolism): 1880–1910, 508 works
@@ -435,8 +436,8 @@ Each opens the collection searched for that movement.
 - [Tonalism](https://openartchive.com/?q=Tonalism): 1884–1905, 32 works
 - [Tosa school](https://openartchive.com/?q=Tosa%20school): 1550–1775, 19 works
 - [Trompe-l'œil](https://openartchive.com/?q=Trompe-l%27%C5%93il): 1877–1898, 26 works
-- [Ukiyo-e](https://openartchive.com/?q=Ukiyo-e): 1767–1884, 565 works
-- [Utagawa school](https://openartchive.com/?q=Utagawa%20school): 1828–1888, 259 works
+- [Ukiyo-e](https://openartchive.com/?q=Ukiyo-e): 1767–1883, 575 works
+- [Utagawa school](https://openartchive.com/?q=Utagawa%20school): 1828–1888, 267 works
 - [Utrecht Caravaggisti](https://openartchive.com/?q=Utrecht%20Caravaggisti): 1593–1628, 32 works
 - [Venetian school](https://openartchive.com/?q=Venetian%20school): 1500–1735, 108 works
 - [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1899–1915, 96 works
