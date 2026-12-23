@@ -1,11 +1,14 @@
 // Build data/vec.bin (meaning vectors, int8, one row per work in the order of data/similar.json ids)
 // and data/similar.json ("More like this": picture neighbours for art, meaning neighbours for writing).
 // Needs @huggingface/transformers (npm i in this folder; node_modules is not committed) and the picture
-// embeddings in <vis>/emb.json from embed.mjs.   Run: node tools/search/vectors.mjs [/home/claude/vis]
+// embeddings in <vis>/emb.json from embed.mjs.   Run: node tools/search/vectors.mjs [/home/claude/vis] [--new]
+// --new keeps the meaning vectors already in data/vec.bin and only reads the text of works that have none (minutes
+// saved after a small round); run it without the flag after notes or tags have changed across the library.
 import { pipeline, env } from '@huggingface/transformers';
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const VIS = process.argv[2] || '/home/claude/vis';
+const NEW = process.argv.includes('--new');
+const VIS = process.argv.slice(2).find(x => !x.startsWith('--')) || '/home/claude/vis';
 env.cacheDir = path.join(VIS, 'models');
 const raw = fs.readFileSync(path.join(ROOT, 'data/works.js'), 'utf8');
 const works = JSON.parse(raw.slice(raw.indexOf('['), raw.lastIndexOf(']') + 1));
@@ -17,11 +20,22 @@ const docText = w => isLit(w)
 const ex = await pipeline('feature-extraction', 'Xenova/bge-small-en-v1.5', { dtype: 'q8' });
 const ids = works.map(w => w.id); const N = ids.length; let D = 384;
 const T = new Float32Array(N * D);
-for (let i = 0; i < N; i += 32) {
-  const batch = works.slice(i, i + 32).map(docText);
-  const out = await ex(batch, { pooling: 'cls', normalize: true });
-  T.set(out.data, i * D);
-  if (i % 640 === 0) console.log('text', i);
+const todo = []; let old = null;
+if (NEW) {
+  const ids0 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/similar.json'), 'utf8')).ids;
+  const buf = fs.readFileSync(path.join(ROOT, 'data/vec.bin'));
+  if (buf.length !== ids0.length * D) throw new Error('vec.bin and similar.json do not match: run without --new');
+  old = { at: new Map(ids0.map((id, i) => [id, i])), v: new Int8Array(buf.buffer, buf.byteOffset, buf.length) };
+}
+for (let i = 0; i < N; i++) {
+  const o = old ? old.at.get(ids[i]) : undefined;
+  if (o === undefined) todo.push(i); else for (let k = 0; k < D; k++) T[i * D + k] = old.v[o * D + k] / 127;
+}
+for (let i = 0; i < todo.length; i += 32) {
+  const at = todo.slice(i, i + 32);
+  const out = await ex(at.map(j => docText(works[j])), { pooling: 'cls', normalize: true });
+  at.forEach((j, r) => T.set(out.data.subarray(r * D, (r + 1) * D), j * D));
+  if (i % 640 === 0) console.log('text', i, 'of', todo.length);
 }
 const q = new Int8Array(N * D); for (let k = 0; k < q.length; k++) q[k] = Math.max(-127, Math.min(127, Math.round(T[k] * 127)));
 fs.writeFileSync(path.join(ROOT, 'data/vec.bin'), Buffer.from(q.buffer));

@@ -4,8 +4,8 @@
 
 Iconic art and short, powerful writing for creative people.
 
-- 23,864 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,061 pieces of writing.
-- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,595 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- 23,865 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,061 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,596 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://openartchive.com/?q=<words> opens the collection with that search.
 - Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
 - What you may do with the pictures and the words: https://openartchive.com/rights.html
@@ -270,14 +270,14 @@ Each opens the collection searched for that movement.
 - [Akan art](https://openartchive.com/?q=Akan%20art): 1675–1850, 26 works
 - [Amber and Jaipur school](https://openartchive.com/?q=Amber%20and%20Jaipur%20school): 1745–1815, 49 works
 - [American art pottery](https://openartchive.com/?q=American%20art%20pottery): 1820–1915, 13 works
-- [American folk art](https://openartchive.com/?q=American%20folk%20art): 1796–1898, 94 works
+- [American folk art](https://openartchive.com/?q=American%20folk%20art): 1796–1898, 95 works
 - [American realism](https://openartchive.com/?q=American%20realism): 1898–1924, 18 works
 - [American Renaissance](https://openartchive.com/?q=American%20Renaissance): 1883–1907, 55 works
 - [Ancient Egyptian art](https://openartchive.com/?q=Ancient%20Egyptian%20art): 1981 BC–112, 173 works
 - [Ancient Greek art](https://openartchive.com/?q=Ancient%20Greek%20art): 588 BC–200 BC, 149 works
 - [Ancient Roman art](https://openartchive.com/?q=Ancient%20Roman%20art): 15 BC–200, 136 works
 - [Armenian manuscript illumination](https://openartchive.com/?q=Armenian%20manuscript%20illumination): 1256–1637, 15 works
-- [Art Deco](https://openartchive.com/?q=Art%20Deco): 1914–1929, 34 works
+- [Art Deco](https://openartchive.com/?q=Art%20Deco): 1917–1929, 40 works
 - [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau): 1894–1911, 229 works
 - [Art of the American West](https://openartchive.com/?q=Art%20of%20the%20American%20West): 1832–1909, 77 works
 - [Arts and Crafts](https://openartchive.com/?q=Arts%20and%20Crafts%20movement): 1878–1919, 61 works
@@ -325,7 +325,7 @@ Each opens the collection searched for that movement.
 - [Gandhara art](https://openartchive.com/?q=Gandhara%20art): 127–399, 16 works
 - [German Expressionist cinema](https://openartchive.com/?q=German%20Expressionist%20cinema): 1920–1928, 19 works
 - [German Renaissance](https://openartchive.com/?q=German%20Renaissance): 1497–1537, 245 works
-- [German Romanticism](https://openartchive.com/?q=German%20Romanticism): 1807–1832, 20 works
+- [German Romanticism](https://openartchive.com/?q=German%20Romanticism): 1803–1832, 21 works
 - [Glasgow Boys](https://openartchive.com/?q=Glasgow%20Boys): 1882–1900, 14 works
 - [Golden Age of Finnish Art](https://openartchive.com/?q=Golden%20Age%20of%20Finnish%20Art): 1885–1910, 84 works
 - [Golden Age of Illustration](https://openartchive.com/?q=Golden%20Age%20of%20Illustration): 1903–1917, 74 works
@@ -340,7 +340,7 @@ Each opens the collection searched for that movement.
 - [Impressionism](https://openartchive.com/?q=Impressionism): 1870–1906, 603 works
 - [Inca art](https://openartchive.com/?q=Inca%20art): 1450–1616, 18 works
 - [International Gothic](https://openartchive.com/?q=International%20Gothic): 1315–1425, 18 works
-- [Islamic art](https://openartchive.com/?q=Islamic%20art): 1027–1888, 146 works
+- [Islamic art](https://openartchive.com/?q=Islamic%20art): 1027–1888, 149 works
 - [Italian Renaissance](https://openartchive.com/?q=Italian%20Renaissance): 1425–1530, 69 works
 - [Jingdezhen porcelain](https://openartchive.com/?q=Jingdezhen%20porcelain): 1544–1765, 13 works
 - [Jugendstil](https://openartchive.com/?q=Jugendstil): 1896–1912, 39 works
@@ -364,7 +364,7 @@ Each opens the collection searched for that movement.
 - [Maruyama-Shijō school](https://openartchive.com/?q=Maruyama-Shij%C5%8D%20school): 1775–1882, 47 works
 - [Mathura art](https://openartchive.com/?q=Mathura%20art): 99–483, 13 works
 - [Maya art](https://openartchive.com/?q=Maya%20art): 530–800, 51 works
-- [Medieval art](https://openartchive.com/?q=Medieval%20art): 1130–1425, 438 works
+- [Medieval art](https://openartchive.com/?q=Medieval%20art): 1137–1422, 450 works
 - [Mewar school](https://openartchive.com/?q=Mewar%20school): 1645–1815, 35 works
 - [Mingqi (tomb figures)](https://openartchive.com/?q=Mingqi%20%28tomb%20figures%29): 100–725, 15 works
 - [Mir iskusstva](https://openartchive.com/?q=Mir%20iskusstva): 1902–1921, 20 works
@@ -393,9 +393,9 @@ Each opens the collection searched for that movement.
 - [Ottoman art](https://openartchive.com/?q=Ottoman%20art): 1549–1849, 22 works
 - [Pahari painting](https://openartchive.com/?q=Pahari%20painting): 1700–1830, 85 works
 - [Peredvizhniki (The Wanderers)](https://openartchive.com/?q=Peredvizhniki%20%28The%20Wanderers%29): 1872–1899, 72 works
-- [Persian painting](https://openartchive.com/?q=Persian%20painting): 1400–1650, 160 works
+- [Persian painting](https://openartchive.com/?q=Persian%20painting): 1350–1650, 162 works
 - [Photochrom](https://openartchive.com/?q=Photochrom): 1895–1901, 61 works
-- [Pictorialism](https://openartchive.com/?q=Pictorialism): 1898–1910, 91 works
+- [Pictorialism](https://openartchive.com/?q=Pictorialism): 1898–1910, 92 works
 - [Plains art](https://openartchive.com/?q=Plains%20art): 1865–1900, 24 works
 - [Plakatstil](https://openartchive.com/?q=Plakatstil): 1909–1926, 49 works
 - [Pointillism](https://openartchive.com/?q=Pointillism): 1886–1904, 46 works
@@ -409,10 +409,10 @@ Each opens the collection searched for that movement.
 - [Rajput painting](https://openartchive.com/?q=Rajput%20painting): 1635–1815, 205 works
 - [Realism](https://openartchive.com/?q=Realism): 1856–1899, 510 works
 - [Red-figure pottery](https://openartchive.com/?q=Red-figure%20pottery): 475 BC–325 BC, 30 works
-- [Renaissance](https://openartchive.com/?q=Renaissance): 1444–1568, 54 works
+- [Renaissance](https://openartchive.com/?q=Renaissance): 1444–1568, 55 works
 - [Rinpa](https://openartchive.com/?q=Rinpa): 1620–1909, 71 works
 - [Rococo](https://openartchive.com/?q=Rococo): 1720–1780, 196 works
-- [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 522 works
+- [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 523 works
 - [School of Paris](https://openartchive.com/?q=School%20of%20Paris): 1914–1923, 49 works
 - [Section d'Or](https://openartchive.com/?q=Section%20d%27Or): 1912–1917, 12 works
 - [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1928, 40 works
@@ -420,9 +420,9 @@ Each opens the collection searched for that movement.
 - [Skagen Painters](https://openartchive.com/?q=Skagen%20Painters): 1877–1902, 38 works
 - [Spanish colonial art](https://openartchive.com/?q=Spanish%20colonial%20art): 1616–1793, 47 works
 - [Stieglitz circle](https://openartchive.com/?q=Stieglitz%20circle): 1909–1928, 36 works
-- [Straight photography](https://openartchive.com/?q=Straight%20photography): 1903–1943, 34 works
+- [Straight photography](https://openartchive.com/?q=Straight%20photography): 1903–1943, 36 works
 - [Suprematism](https://openartchive.com/?q=Suprematism): 1915–1925, 17 works
-- [Surimono](https://openartchive.com/?q=Surimono): 1812–1867, 23 works
+- [Surimono](https://openartchive.com/?q=Surimono): 1810–1867, 24 works
 - [Surrealism](https://openartchive.com/?q=Surrealism): 1929–1930, 20 works
 - [Suzhou prints](https://openartchive.com/?q=Suzhou%20prints): 1698–1765, 17 works
 - [Symbolism](https://openartchive.com/?q=Symbolism): 1880–1910, 506 works

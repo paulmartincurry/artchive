@@ -4004,7 +4004,7 @@ html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
   </div>
 
 
-  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=053ee57849') + '"><\/script>');</script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=3154304407') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -7563,11 +7563,14 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const EMOJI_WORDS = {"🌊": "wave", "🐱": "cat", "🐈": "cat", "💀": "skull", "🌹": "rose", "🌸": "blossom", "🌙": "moon", "☀": "sun", "🔥": "fire", "❤": "heart", "🐉": "dragon", "🐎": "horse", "🦋": "butterfly", "🌳": "tree", "⛰": "mountain", "🐦": "bird", "🐟": "fish", "🌻": "sunflower", "⭐": "star", "👻": "ghost", "🐍": "snake", "🦉": "owl", "🐺": "wolf", "🌧": "rain", "❄": "snow", "🍎": "apple", "🐶": "dog", "🐕": "dog", "🌈": "rainbow", "💐": "flowers", "🗻": "fuji", "🎭": "mask", "🌌": "stars", "🕯": "candle", "⚓": "anchor", "🚢": "ship", "🐘": "elephant", "🐅": "tiger", "🦁": "lion", "🐻": "bear"};
     const deEmoji = s => /[\u2600-\u27bf\u2b00-\u2bff\u{1f300}-\u{1faff}]/u.test(s) ? s.replace(/\ufe0f/g, '').replace(/[\u2600-\u27bf\u2b00-\u2bff\u{1f300}-\u{1faff}]/gu, ch => EMOJI_WORDS[ch] ? ' ' + EMOJI_WORDS[ch] + ' ' : ' ') : s;
     window.pvDeEmoji = deEmoji;
+    const SPELL_FOLD = { colour: 'color', jewellery: 'jewelry', aluminium: 'aluminum', fibre: 'fiber', armour: 'armor', harbour: 'harbor', mould: 'mold', plough: 'plow' };
     function normalizeSearchStr(str) {
       if (!str) return '';
       let s = deEmoji(String(str));
       s = s.replace(/[øØæÆœŒßłŁđĐðÐþÞ]/g, ch => FOLD_GLYPH_MAP[ch] || ch);
       s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      // British and American spellings are one word to search (22 Dec 2026): medium lines are American, titles keep the holder's spelling.
+      s = s.replace(/colour|jewellery|aluminium|fibre|armour|harbour|mould|plough/g, x => SPELL_FOLD[x]);
       return s.replace(/['’`“”—–\-/.,:;!?()[\]{}+&]+/g, ' ').replace(/\s+/g, ' ').trim();
     }
 
