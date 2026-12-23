@@ -174,6 +174,7 @@ Five series (Color, Look closer, Deep cut, Collage, Greatest hits; Pair went wit
 
 - **The picture is whole. Decided.** A picture post is matted on black: the work uncropped, its label under it at the left, the wordmark at the right. Never full bleed (the exception is a Look closer detail, which is a crop on purpose and carries a slim black band with its count, the title and the wordmark).
 - **Credit and wordmark on every frame. Decided.**
+- **In a video** every work keeps its label, and the name comes once, on the last shot, instead of on every frame (Paul's take 4: "so the name shows once").
 - **Series cover: a field of the colour. Decided.** The name large in Cormorant, hex and series in tracked caps above it, wordmark at the foot.
 - **Last frame: the arch, then the wordmark, on black. Decided.** Ready-made in `images/social/end-card-1080x1350.png`, `-1080x1920.png` and `-1080x1080.png`; the back office adds it to every slide set.
 - **Look closer** only runs when the detail has a story: the whole work, two or three details, the note, the end card.

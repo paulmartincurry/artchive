@@ -87,7 +87,9 @@ filled is left alone, and the desk says so in one line instead of offering it ag
    may go without, since the office matches those exactly. `why` is the hook in one line. Pass the file to publish.py. Each later Saturday
    may rewrite the slots still open (a better hook, a thin search) and must not touch a day already scheduled.
    **And the month's posts** (22 Dec 2026): `posts-YYYY-MM.json`, which the Calendar shows as suggestions beside the
-   letters, each already made into slides (`office-social.js`). Copy the shape of `desk/posts-2027-01.json`: `{"month",
+   letters, each already made into slides (`office-social.js`). Add `"kind": "video"` for a reel
+   (one Color or Look closer a week is a good share, since TikTok and Instagram both favor video); `secs`, `move`, `say`, `cov`, `fold` and
+   `end` shape it (docs/FEATURES.md, Videos on the Calendar), and with none of them it still comes out right. Keep it under 15 seconds. Copy the shape of `desk/posts-2027-01.json`: `{"month",
    "made", "note", "posts": [{"id": "<date>-<series>", "date", "at", "tt", "series", "title", "ids", "caption", "why",
    "hex", "board", "boxes"}]}`. About four a week: a Color on the evening of its letter, a Look closer on Sunday, one or
    two of Greatest hits (an artist's birthday, a theme) and Deep cut. `at` is Instagram and Pinterest, `tt` TikTok,

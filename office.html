@@ -117,6 +117,9 @@ textarea { resize:vertical; min-height:70px; line-height:1.55; }
 .so .ch3 { display:flex; gap:14px; align-items:center; padding:9px 0; border-top:1px solid var(--border); font-size:.86rem; } .so .ch3 input[type=checkbox] { width:auto; accent-color:var(--accent); } .so .ch3 span { flex:1; } .so .ch3 input[type=time] { width:auto; color-scheme:dark; font-size:.86rem; }
 .so select { background:var(--bg); color:var(--text); border:0; border-bottom:1px solid var(--border-rule); font:inherit; font-size:.86rem; padding:6px 0; width:100%; }
 .shots { display:flex; gap:10px; overflow-x:auto; padding-bottom:10px; } .shots canvas { height:400px; width:auto; flex:none; border:1px solid var(--border); }
+.shots .vp { flex:none; width:300px; } .shots .vp canvas { width:100%; height:auto; display:block; cursor:pointer; } .shots video { height:533px; flex:none; background:#000; } .vp .pl { gap:10px; margin-top:8px; flex-wrap:nowrap; } .vp .pl input { flex:1; min-width:0; padding:0; border:0; accent-color:var(--accent); } .vp .pl .cap { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.row.kd { gap:18px; margin:0 0 14px; } .row.kd .on { color:var(--text); box-shadow:inset 0 -1px 0 var(--accent); }
+.so .item .tx input:not([type=checkbox]):not([type=radio]):not([type=number]) { width:100%; font-size:.82rem; padding:5px 0; } .vo { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:6px; font-size:.76rem; color:var(--text-muted); } .vo.end { margin:14px 0; } .vo label { display:flex; align-items:center; gap:6px; } .vo input { width:auto; accent-color:var(--accent); } .vo input[type=number] { width:52px; padding:2px 0; font-size:.8rem; color-scheme:dark; }
 .cp { margin-top:22px; } .cp input { flex:1; min-width:180px; width:auto; }
 .row.bar #kAuto { margin-left:auto; }
     .pv-tl { position: relative; padding: 6px 0 22px; cursor: crosshair; touch-action: none; user-select: none; }
@@ -1021,6 +1024,7 @@ ${endMark()}
 </script>
 <script src="office-kit.js"></script>
 <script src="office-desk.js"></script>
+<script src="office-film.js"></script>
 <script src="office-social.js"></script>
 <script src="office-cal.js"></script>
 <script src="office-ops.js"></script>
