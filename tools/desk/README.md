@@ -99,7 +99,8 @@ filled is left alone, and the desk says so in one line instead of offering it ag
    (nothing on 27 January). Look closer needs `boxes`, two or three details as [x, y, w, h] fractions of the picture,
    about 4:5; only details with a real story. Look at every slide before publishing (open the Calendar in the headless
    browser) and drop a scan with a color bar or a crop that misses. Don't repeat a work within three months, and leave
-   alone what `covered.py` lists as Paul's. In January also add a Class of 2027 post once it has landed.
+   alone what `covered.py` lists as Paul's. In January also add a Class of 2027 post once it has landed. Never remove or
+   rewrite a post with `from: "launch"` or `"pin"`: those are Paul's, from his launch doc (22 Dec 2026).
    In December also run `python3 tools/desk/dates.py <next year>` (and `makers_dates.py` first if many makers were
    added) and commit `desk/dates-<year>.json`.
    Also write next month's `plan-YYYY-MM.md`: for each week, the Color of
