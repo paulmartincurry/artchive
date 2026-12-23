@@ -168,7 +168,7 @@
     ctx.drawImage(im, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); return [x + (w - dw) / 2, y + (h - dh) / 2, dw, dh]; }
 
   // shared with the Calendar's posts (office-social.js, 22 Dec 2026)
-  O.kit = { zip, blobOf, bytes, save, ascii, loadImg, fontsReady, LOOK, wrap, track, contain, endCard: (w, h) => endCard(w, h) };
+  O.kit = { zip, blobOf, bytes, save, ascii, loadImg, fontsReady, LOOK, wrap, track, contain, endCard: (w, h, line) => endCard(w, h, line) };
 
   // ---------- post kit: tabs ----------
   document.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-pk]').forEach(x => x.classList.toggle('on', x === b));
@@ -177,12 +177,15 @@
 
   // The end card (Paul, 19 Dec 2026, design explore pick 11): the last frame of every set and reel is the arch, then the wordmark.
   let archP = null;
-  async function endCard(Wd, Ht) {
+  // `line` (posts on the Calendar): a line that names the site stands in for the wordmark; any other sits above the arch and the wordmark finishes it.
+  async function endCard(Wd, Ht, line) {
     await fontsReady(); try { await document.fonts.load('500 40px "Cormorant Garamond"'); } catch (e) {}
     const cv = document.createElement('canvas'), ctx = cv.getContext('2d'); cv.width = Wd; cv.height = Ht; ctx.fillStyle = '#0b0b0c'; ctx.fillRect(0, 0, Wd, Ht);
     const a = Math.round(Wd * 0.13), im = await (archP || (archP = loadImg('favicon.svg').catch(() => null)));
     if (im) ctx.drawImage(im, (Wd - a) / 2, Ht / 2 - a, a, a);
-    ctx.fillStyle = '#eceae4'; ctx.textBaseline = 'alphabetic'; const fs = Math.round(Wd * 0.03); ctx.font = `500 ${fs}px "Cormorant Garamond"`; track(ctx, 'THE OPEN ARTCHIVE', Wd / 2, Ht / 2 + Math.round(Wd * 0.085), fs * 0.3, 'center');
+    ctx.fillStyle = '#eceae4'; ctx.textBaseline = 'alphabetic';
+    if (line) { ctx.font = `500 ${Math.round(Wd * 0.054)}px "Cormorant Garamond"`; ctx.textAlign = 'center'; const named = /the open artchive/i.test(line); ctx.fillText(line, Wd / 2, named ? Ht / 2 + Math.round(Wd * 0.1) : Ht / 2 - a - Math.round(Wd * 0.06)); ctx.textAlign = 'left'; if (named) return cv; }
+    const fs = Math.round(Wd * 0.03); ctx.font = `500 ${fs}px "Cormorant Garamond"`; track(ctx, 'THE OPEN ARTCHIVE', Wd / 2, Ht / 2 + Math.round(Wd * 0.085), fs * 0.3, 'center');
     return cv;
   }
   // ---------- Colour of the Week ----------

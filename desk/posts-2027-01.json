@@ -19,7 +19,376 @@
    ],
    "caption": "Today is Public Domain Day, when another year of art and writing becomes free to use. It's also the day we open.\n\nThe Open Artchive is iconic art and short, powerful writing for creative people. Search it, save what hits you, download it full size and make something.\n\nopenartchive.com",
    "why": "Launch day and Public Domain Day. Six pictures nearly everyone knows, so the first post explains the site by itself.",
-   "tt": "19:00"
+   "tt": "19:00",
+   "from": "desk"
+  },
+  {
+   "id": "2027-01-01-launch-ig",
+   "date": "2027-01-01",
+   "at": "09:00",
+   "series": "own",
+   "from": "launch",
+   "title": "Free as of today",
+   "ids": [
+    "new:nolde",
+    "new:carnival",
+    "new:phone",
+    "new:nouveau",
+    "new:cathedral",
+    "new:critics",
+    "new:poster"
+   ],
+   "recs": {
+    "new:nolde": {
+     "title": "Red-Haired Girl",
+     "artist": "Emil Nolde",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/60dfae2d-9ab3-f468-a7a6-c00443f35246/full/843,/0/default.jpg"
+    },
+    "new:carnival": {
+     "title": "Carnival in Arcueil",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1911",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/63f330b7-1015-96a5-ffa9-f1dbceb354d4/full/843,/0/default.jpg"
+    },
+    "new:phone": {
+     "title": "By the Phone",
+     "artist": "Alexander Rodchenko",
+     "dateLabel": "1928, printed 1950s",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/cafc3330-5618-8ff2-9dd9-eee9993e9a07/full/843,/0/default.jpg"
+    },
+    "new:nouveau": {
+     "title": "L'Art Nouveau, Grafton Galleries",
+     "artist": "Frank Brangwyn",
+     "dateLabel": "1899",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/fa04c3bc-3f20-fcc5-eed7-367e85967e8f/full/843,/0/default.jpg"
+    },
+    "new:cathedral": {
+     "title": "Cathedral",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1919–23",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/61b62591-156c-8f3a-c81a-1ef44ebe9d66/full/843,/0/default.jpg"
+    },
+    "new:critics": {
+     "title": "Art Critics",
+     "artist": "Max Beerbohm",
+     "dateLabel": "1909",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/b9258d10-7514-501f-80c6-50cafaf81fe3/full/843,/0/default.jpg"
+    },
+    "new:poster": {
+     "title": "Frankenstein, Teaser Poster",
+     "artist": "Karoly Grosz",
+     "dateLabel": "1931",
+     "museum": "",
+     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Frankenstein_(1931_teaser_poster_-_Style_B).jpg"
+    }
+   },
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "caption": "Happy Public Domain Day.\nThe Open Artchive is open.\nLink in bio.",
+   "why": "Instagram, your caption. The seven works join the site that morning, so check they landed before 9. The doc also has a reel of these; the calendar sends still pictures only, so this is the carousel."
+  },
+  {
+   "id": "2027-01-01-launch-tt",
+   "date": "2027-01-01",
+   "at": "19:00",
+   "tt": "19:00",
+   "series": "own",
+   "from": "launch",
+   "title": "Every January 1, copyright runs out.",
+   "ids": [
+    "card:1",
+    "new:nolde",
+    "new:carnival",
+    "new:laurencin",
+    "new:phone",
+    "new:dracula",
+    "new:lobby",
+    "card:2"
+   ],
+   "recs": {
+    "card:1": {
+     "card": "Every January 1, copyright runs out."
+    },
+    "new:nolde": {
+     "title": "Red-Haired Girl",
+     "artist": "Emil Nolde",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/60dfae2d-9ab3-f468-a7a6-c00443f35246/full/843,/0/default.jpg"
+    },
+    "new:carnival": {
+     "title": "Carnival in Arcueil",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1911",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/63f330b7-1015-96a5-ffa9-f1dbceb354d4/full/843,/0/default.jpg"
+    },
+    "new:laurencin": {
+     "title": "Head of a Young Woman",
+     "artist": "Marie Laurencin",
+     "dateLabel": "1926",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/b9db31ec-fbcf-2155-5de1-b1992cc3f2f8/full/843,/0/default.jpg"
+    },
+    "new:phone": {
+     "title": "By the Phone",
+     "artist": "Alexander Rodchenko",
+     "dateLabel": "1928, printed 1950s",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/cafc3330-5618-8ff2-9dd9-eee9993e9a07/full/843,/0/default.jpg"
+    },
+    "new:dracula": {
+     "title": "Dracula, Publicity Photograph (Bela Lugosi as Dracula)",
+     "artist": "Universal Pictures",
+     "dateLabel": "1931",
+     "museum": "",
+     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula,_anonymous_photograph_from_1931,_Universal_Studios.jpg"
+    },
+    "new:lobby": {
+     "title": "Frankenstein Lobby Card: The Laboratory",
+     "artist": "Universal Pictures",
+     "dateLabel": "1931",
+     "museum": "",
+     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Frankenstein1931Karloff.jpg/960px-Frankenstein1931Karloff.jpg"
+    },
+    "card:2": {
+     "card": "And more."
+    }
+   },
+   "say": {
+    "new:nolde": "Artists who died in 1956.",
+    "new:dracula": "Films from 1931."
+   },
+   "end": "Yours now in",
+   "on": {
+    "ig": 0,
+    "tt": 1,
+    "pin": 0
+   },
+   "caption": "Happy Public Domain Day.",
+   "why": "TikTok, take 4. It was written as a video; the calendar sends still pictures only, so the same lines are on swipeable slides. That format is Claude's pick, and so are the Laurencin and the lobby card, since the doc doesn't say which."
+  },
+  {
+   "id": "2027-01-01-launch-pin1",
+   "date": "2027-01-01",
+   "at": "11:00",
+   "pin": "11:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Free public domain art: 23,000+ artworks to download and use",
+   "ids": [
+    "new:nolde"
+   ],
+   "recs": {
+    "new:nolde": {
+     "title": "Red-Haired Girl",
+     "artist": "Emil Nolde",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/60dfae2d-9ab3-f468-a7a6-c00443f35246/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "The Open Artchive is a free archive of iconic art and short, powerful writing for creative people. Every picture is free to use, client work included. Opened January 1, 2027, Public Domain Day.",
+   "why": "Pin 1 of 6. It links to the home page.",
+   "link": "https://openartchive.com/"
+  },
+  {
+   "id": "2027-01-01-launch-pin2",
+   "date": "2027-01-01",
+   "at": "14:00",
+   "pin": "14:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Emil Nolde, Red-Haired Girl (1919) | Expressionist portrait, public domain",
+   "ids": [
+    "new:nolde"
+   ],
+   "recs": {
+    "new:nolde": {
+     "title": "Red-Haired Girl",
+     "artist": "Emil Nolde",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/60dfae2d-9ab3-f468-a7a6-c00443f35246/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "Public domain as of January 1, 2027. It hung in the museum at Hannover from 1924 until the Nazis took it in 1937 for the Degenerate Art show. Yellow, green and red, thick paint, a hard stare straight out. Free to download at The Open Artchive.",
+   "why": "Pin 2 of 6. It links to the work's page, so lock it once the January 1 works are on the site."
+  },
+  {
+   "id": "2027-01-01-launch-pin3",
+   "date": "2027-01-01",
+   "at": "17:00",
+   "pin": "17:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Lyonel Feininger, Carnival in Arcueil (1911) | Public domain painting",
+   "ids": [
+    "new:carnival"
+   ],
+   "recs": {
+    "new:carnival": {
+     "title": "Carnival in Arcueil",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1911",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/63f330b7-1015-96a5-ffa9-f1dbceb354d4/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "Masked revelers under a red viaduct, south of Paris. Feininger left it behind when he fled Nazi Germany in 1937, and his heirs won it back in 1984. Free to use since January 1, 2027.",
+   "why": "Pin 3 of 6. It links to the work's page, so lock it once the January 1 works are on the site."
+  },
+  {
+   "id": "2027-01-02-launch",
+   "date": "2027-01-02",
+   "at": "09:00",
+   "series": "lookcloser",
+   "from": "launch",
+   "title": "The Swing",
+   "ids": [
+    "VAULT-931"
+   ],
+   "say": {
+    "VAULT-931": "Look closer at the bushes."
+   },
+   "boxes": [
+    [
+     0.05,
+     0.7,
+     0.28,
+     0.24
+    ],
+    [
+     0.7,
+     0.68,
+     0.22,
+     0.22
+    ]
+   ],
+   "end": "Full size and free in The Open Artchive.",
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "board": "Portraits in art",
+   "caption": "The man who ordered The Swing wanted a bishop pushing it.",
+   "why": "Instagram carousel, locked by you in the doc on December 20. Nothing here goes out until you lock it."
+  },
+  {
+   "id": "2027-01-02-launch-pin4",
+   "date": "2027-01-02",
+   "at": "11:00",
+   "pin": "11:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Alexander Rodchenko, By the Phone (1928) | Constructivist photography",
+   "ids": [
+    "new:phone"
+   ],
+   "recs": {
+    "new:phone": {
+     "title": "By the Phone",
+     "artist": "Alexander Rodchenko",
+     "dateLabel": "1928, printed 1950s",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/cafc3330-5618-8ff2-9dd9-eee9993e9a07/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "A woman on the telephone, shot from straight above. Rodchenko liked angles that make you look twice. Public domain from January 1, 2027, free to download at The Open Artchive.",
+   "why": "Pin 4 of 6. It links to the work's page, so lock it once the January 1 works are on the site."
+  },
+  {
+   "id": "2027-01-02-launch-pin5",
+   "date": "2027-01-02",
+   "at": "14:00",
+   "pin": "14:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Frank Brangwyn, L’Art Nouveau poster (1899) | Vintage Art Nouveau poster",
+   "ids": [
+    "new:nouveau"
+   ],
+   "recs": {
+    "new:nouveau": {
+     "title": "L'Art Nouveau, Grafton Galleries",
+     "artist": "Frank Brangwyn",
+     "dateLabel": "1899",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/fa04c3bc-3f20-fcc5-eed7-367e85967e8f/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "A woman in a long red dress beside lettering for Tiffany glass. Siegfried Bing hired Brangwyn to decorate the front of his Paris gallery, L’Art Nouveau. Free to use since January 1, 2027.",
+   "why": "Pin 5 of 6. It links to the work's page, so lock it once the January 1 works are on the site."
+  },
+  {
+   "id": "2027-01-02-launch-pin6",
+   "date": "2027-01-02",
+   "at": "17:00",
+   "pin": "17:00",
+   "series": "own",
+   "from": "pin",
+   "title": "Lyonel Feininger, Cathedral woodcut | Bauhaus print, public domain",
+   "ids": [
+    "new:cathedral"
+   ],
+   "recs": {
+    "new:cathedral": {
+     "title": "Cathedral",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1919–23",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/61b62591-156c-8f3a-c81a-1ef44ebe9d66/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 0,
+    "tt": 0,
+    "pin": 1
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "A church with three spires in a burst of sharp rays. Feininger cut a cathedral for the cover of the Bauhaus manifesto in 1919 and was the school’s first teacher. Free to download at The Open Artchive.",
+   "why": "Pin 6 of 6. It links to the work's page, so lock it once the January 1 works are on the site."
   },
   {
    "id": "2027-01-03-lookcloser",
@@ -52,7 +421,57 @@
      0.3161
     ]
    ],
-   "board": "Landscape and sea paintings"
+   "board": "Landscape and sea paintings",
+   "from": "desk"
+  },
+  {
+   "id": "2027-01-03-launch",
+   "date": "2027-01-03",
+   "at": "12:00",
+   "series": "own",
+   "from": "launch",
+   "title": "Pine Trees",
+   "ids": [
+    "VAULT-267"
+   ],
+   "solo": 1,
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "board": "Japanese woodblock prints",
+   "caption": "“Learn about the pine from the pine.” Matsuo Bashō, as his student Hattori Dohō recorded it. Translated by Hiroaki Sato.\n\nPine Trees. Hasegawa Tōhaku, 16th century. Ink on paper, a pair of six-panel folding screens. Tokyo National Museum.\n\nFull size and free in The Open Artchive.",
+   "why": "Written as a Pair, and that tool is gone. The single picture with the line in the caption is Claude's pick. The site holds the left screen only."
+  },
+  {
+   "id": "2027-01-04-launch",
+   "date": "2027-01-04",
+   "at": "09:00",
+   "series": "own",
+   "from": "launch",
+   "title": "Town at the World's End",
+   "ids": [
+    "new:town",
+    "LIT-3745"
+   ],
+   "recs": {
+    "new:town": {
+     "title": "Town at the World's End",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/736dc6f0-dc3c-62ad-22d3-accca0b4e10f/full/843,/0/default.jpg"
+    }
+   },
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "board": "Public Domain Day 2027",
+   "caption": "Walter de la Mare, the poet who wrote “The Listeners.” Lyonel Feininger, the painter who taught at the Bauhaus. Both died in 1956, and their work is public domain as of January 1.",
+   "why": "Written as a Pair, and that tool is gone. The etching first, then the line on its own slide, is Claude's pick. The Feininger joins the site on January 1."
   },
   {
    "id": "2027-01-05-colour",
@@ -73,7 +492,35 @@
    "why": "Goes out the evening of the Lapis letter, so the two push each other. Epiphany is tomorrow.",
    "tt": "19:00",
    "hex": "#26619c",
-   "board": "Art by color"
+   "board": "Art by color",
+   "from": "desk"
+  },
+  {
+   "id": "2027-01-05-launch",
+   "date": "2027-01-05",
+   "at": "09:00",
+   "series": "colour",
+   "from": "launch",
+   "title": "Gold",
+   "hex": "#C9A23F",
+   "ids": [
+    "VAULT-2170",
+    "VAULT-392",
+    "VAULT-381",
+    "VAULT-7323",
+    "VAULT-904",
+    "VAULT-8527",
+    "VAULT-934",
+    "VAULT-185"
+   ],
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "board": "Art by color",
+   "caption": "Gustav Klimt, golden period. The Three Ages of Woman, 1905.",
+   "why": "Written as a reel; the calendar sends still pictures only, so this is a carousel, Claude's pick. The other works come from the gold letter, which goes out December 29. This day's letter is Lapis."
   },
   {
    "id": "2027-01-07-hits",

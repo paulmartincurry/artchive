@@ -16,6 +16,8 @@
   const SERIES = { hits: 'Greatest hits', lookcloser: 'Look closer', colour: 'Color', deepcut: 'Deep cut', own: 'Post' };
   const NET = { ig: ['Instagram', 'instagram'], tt: ['TikTok', 'tiktok'], pin: ['Pinterest', 'pinterest'] };
   const BOARDS = ['Dark and dramatic art', 'Vintage posters', 'Japanese woodblock prints', 'Botanical and natural history illustration', 'Art Nouveau', 'Pattern and ornament', 'Old maps and charts', 'Storybook illustration', 'Landscape and sea paintings', 'Portraits in art', 'Myths, saints and monsters', 'Art by color', 'Public domain art to print'];
+  // where a suggestion came from, when a day holds more than one kind (Paul, 22 Dec 2026: his launch-week posts beside the desk's)
+  const FROM = { launch: ['Launch', 'From your launch doc'], pin: ['Pin', 'From your launch doc, not reviewed yet'], desk: ['Desk', "The desk's earlier suggestion"] };
   const FILE = {}; let open = null, msg = '', busy = false, BUF = null, drawN = 0;
   const saved = () => (O.cal.state.social = O.cal.state.social || {});
   const clone = x => JSON.parse(JSON.stringify(x));
@@ -44,6 +46,12 @@
     Object.keys(S).forEach(id => { if (S[id].gone) delete out[id]; else out[id] = S[id]; });
     return Object.values(out); }
   const norm = p => { p = clone(p); p.on = p.on || { ig: 1, tt: 1, pin: 1 }; p.at = p.at || '09:00'; p.tt = p.tt || p.at; p.pin = p.pin || p.at; p.ids = p.ids || []; p.board = p.board || BOARDS[BOARDS.length - 1]; return p; };
+  // a post may name works that are not on the site yet (`recs`: id → {title, artist, dateLabel, museum, imageUrl}); once a
+  // work with that title and maker lands, the site's own record takes over. A rec with `card` is a slide of words alone.
+  const landed = {};
+  function work(p, i) { const own = O.byId[i], r = (p.recs || {})[i]; if (own || !r || r.card) return own || (r && Object.assign({ id: i, title: r.card, artist: '' }, r));
+    const w = landed[i] || O.W.find(w => !O.isLit(w) && w.title === r.title && w.artist === r.artist); if (w) return landed[i] = w; return Object.assign({ id: i, soon: 1 }, r); }
+  const thumb = w => w.soon ? w.imageUrl : FILES + 'screen/' + w.id + '.webp';
   const find = id => { const p = all().find(x => x.id === id); return p ? norm(p) : null; };
   const nets = p => Object.keys(NET).filter(n => p.on[n]);
   // idea · locked (waiting) · in (every network has it) · sent · bad
@@ -52,19 +60,20 @@
   const WORD = { idea: 'Suggested', locked: 'Locked', in: 'Scheduled', sent: 'Posted', bad: 'Needs a look' };
   const on = d => all().filter(p => p.date === d && (p.lock || d >= today())).sort((a, b) => a.at < b.at ? -1 : 1);
   const name = p => SERIES[p.series] + ': ' + (p.title || 'untitled');
-  function cell(d) { return on(d).map(p => { const s = state(p); return `<i class="po ${{ idea: '', locked: 'lk', in: 'in', sent: 'in', bad: 'bad' }[s]}" data-po="${esc(p.id)}" title="${esc(WORD[s] + ' · ' + t12(p.at) + ' · ' + name(p))}">${s === 'idea' ? '' : s === 'bad' ? '! ' : '✓ '}${esc(p.title || 'Post')}</i>`; }).join(''); }
+  function cell(d) { return on(d).map(p => { const s = state(p); return `<i class="po ${{ idea: '', locked: 'lk', in: 'in', sent: 'in', bad: 'bad' }[s]}" data-po="${esc(p.id)}" title="${esc(WORD[s] + ' · ' + t12(p.at) + ' · ' + name(p))}">${s === 'idea' ? '' : s === 'bad' ? '! ' : '✓ '}${FROM[p.from] ? FROM[p.from][0] + ': ' : ''}${esc(p.title || 'Post')}</i>`; }).join(''); }
   function week(w) { const e = new Date(Date.parse(w) + 6 * 864e5).toISOString().slice(0, 10), a = all().filter(p => p.date >= w && p.date <= e), l = a.filter(p => p.lock).length; return a.length ? `${l}/${a.length} posts` : ''; }
-  function day(d) { return on(d).map(p => { const s = state(p); return `<li><span class="cap">${WORD[s]} · ${t12(p.at)}</span><div>${esc(name(p))}<small>${esc(p.err || p.why || '')}</small></div><button data-po="${esc(p.id)}"${open && open.id === p.id ? ' class="on"' : ''}>Open</button></li>`; }); }
+  function day(d) { return on(d).map(p => { const s = state(p); return `<li><span class="cap">${WORD[s]} · ${t12(p.at)}</span><div>${esc(name(p))}<small>${esc([FROM[p.from] ? FROM[p.from][1] + '.' : '', p.err || p.why || ''].filter(Boolean).join(' '))}</small></div><button data-po="${esc(p.id)}"${open && open.id === p.id ? ' class="on"' : ''}>Open</button></li>`; }); }
 
   // ---- the slides ----
   const W = 1080, H = 1350, cache = {};
-  function pic(w, big) { const k = w.id + (big ? 'v' : ''); return cache[k] || (cache[k] = (big ? K.loadImg(FILES + 'vault/' + w.id + '.jpg', 40000).catch(() => pic(w)) : K.loadImg(FILES + 'screen/' + w.id + '.webp').catch(() => K.loadImg(O.img(w)))).catch(e => { delete cache[k]; throw e; })); }
+  function pic(w, big) { if (w.soon) return cache[w.id] || (cache[w.id] = K.loadImg(w.imageUrl).catch(e => { delete cache[w.id]; throw e; })); const k = w.id + (big ? 'v' : ''); return cache[k] || (cache[k] = (big ? K.loadImg(FILES + 'vault/' + w.id + '.jpg', 40000).catch(() => pic(w)) : K.loadImg(FILES + 'screen/' + w.id + '.webp').catch(() => K.loadImg(O.img(w)))).catch(e => { delete cache[k]; throw e; })); }
   const cv = (w, h, bg) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.fillStyle = bg || '#0b0b0c'; x.fillRect(0, 0, w, h); x.textBaseline = 'alphabetic'; return [c, x]; };
   const inkOn = hex => { const [r, g, b] = O.rgb(hex); return (0.299 * r + 0.587 * g + 0.114 * b) / 255 > 0.55 ? '#161514' : '#f1ece3'; };
   const mark = (x, w, h, col) => { x.fillStyle = col || '#eceae4'; x.font = '500 22px "Cormorant Garamond"'; K.track(x, 'THE OPEN ARTCHIVE', w - 60, h - 58, 6, 'right'); };
   // brand book, 12: the work whole, matted on black, its label under it at the left, the wordmark at the right
-  async function plate(w, w0, h0, hex) { const im = await pic(w), [c, x] = cv(w0, h0), foot = 176;
-    K.contain(x, im, 60, 60, w0 - 120, h0 - 60 - foot - 30);
+  async function plate(w, w0, h0, hex, say) { const im = await pic(w), [c, x] = cv(w0, h0), foot = 176; let top = 60;
+    if (say) { x.fillStyle = '#eceae4'; x.font = '500 58px "Cormorant Garamond"'; K.wrap(x, say, w0 - 120).forEach(l => { x.fillText(l, 60, top + 48); top += 66; }); top += 24; }
+    K.contain(x, im, 60, top, w0 - 120, h0 - top - foot - 30);
     let lx = 60; if (hex) { x.fillStyle = hex; x.fillRect(60, h0 - foot + 22, 34, 34); if (inkOn(hex) !== '#161514') { x.strokeStyle = '#6b6760'; x.lineWidth = 1; x.strokeRect(60.5, h0 - foot + 22.5, 33, 33); } lx = 112; }
     x.fillStyle = '#eceae4'; x.font = '500 37px "Cormorant Garamond"'; let tl = K.wrap(x, w.title, w0 - lx - 60); if (tl.length > 1) { let s = tl[0]; while (x.measureText(s + '…').width > w0 - lx - 60) s = s.slice(0, -1); tl = [s.replace(/[\s,;:(—–-]+$/, '') + '…']; }
     x.fillText(tl[0], lx, h0 - foot + 52);
@@ -77,6 +86,7 @@
     const d = O.det(w); x.fillStyle = '#9e9a92'; x.font = '400 21px Inter'; y += 26; x.fillText([w.artist, w.title].filter(Boolean).join(' · ').slice(0, 78), 90, y);
     const tr = w.translator || d.translator; if (tr) x.fillText('Translated by ' + tr, 90, y + 32);
     mark(x, w0, h0); return c; }
+  async function card(t, w0, h0) { const [c, x] = cv(w0, h0); x.fillStyle = '#eceae4'; x.font = '500 92px "Cormorant Garamond"'; const ls = K.wrap(x, t, w0 - 180); let y = (h0 - ls.length * 108) / 2 + 80; ls.forEach(l => { x.fillText(l, 90, y); y += 108; }); return c; }
   async function fieldCover(p, w0, h0) { const [c, x] = cv(w0, h0, p.hex), ink = inkOn(p.hex); x.fillStyle = ink;
     x.font = '500 22px Inter'; K.track(x, p.hex.toUpperCase() + '  ·  COLOR OF THE WEEK', 70, h0 * 0.62 - 110, 4);
     x.font = '500 104px "Cormorant Garamond"'; K.wrap(x, p.title, w0 - 140).slice(0, 3).forEach((l, i) => x.fillText(l, 70, h0 * 0.62 + i * 108));
@@ -88,30 +98,31 @@
     x.fillStyle = '#9e9a92'; x.font = '400 19px Inter'; x.fillText(K.wrap(x, `${i} of ${n}  ·  ${w.title}`, 580)[0], 50, H - 28);
     x.fillStyle = '#eceae4'; x.font = '500 22px "Cormorant Garamond"'; K.track(x, 'THE OPEN ARTCHIVE', W - 50, H - 28, 6, 'right'); return c; }
   async function own(u, w0, h0) { const im = await (cache[u] || (cache[u] = K.loadImg(u))), [c, x] = cv(w0, h0); K.contain(x, im, 60, 60, w0 - 120, h0 - 200); mark(x, w0, h0); return c; }
-  const works = p => p.ids.map(i => O.byId[i]).filter(Boolean);
+  const works = p => p.ids.map(i => work(p, i)).filter(Boolean), real = p => works(p).filter(w => !w.card);
+  // `say` {id: words over that work's slide}, `end` a line on the end card, `solo` no end card
   // each entry draws one slide; Instagram takes ten through Buffer, so the works give way, never the end card
   function plan(p) { const ws = works(p), L = [];
     if (p.series === 'colour' && p.hex) L.push(() => fieldCover(p, W, H));
     (p.pics || []).forEach(u => L.push(() => own(u, W, H)));
-    ws.forEach(w => { L.push(() => O.isLit(w) ? words(w, W, H) : plate(w, W, H, p.series === 'colour' ? p.hex : ''));
+    ws.forEach(w => { L.push(() => w.card ? card(w.card, W, H) : O.isLit(w) ? words(w, W, H) : plate(w, W, H, p.series === 'colour' ? p.hex : '', p.say && p.say[p.ids.find(i => work(p, i) === w || i === w.id)]));
       if (p.series === 'lookcloser' && w === ws[0]) (p.boxes || []).forEach((b, i) => L.push(() => crop(w, b, i + 1, p.boxes.length))); });
-    const out = L.slice(0, MAX - 1); if (out.length) out.push(() => K.endCard(W, H)); return out; }
+    const out = L.slice(0, MAX - 1); if (out.length && !p.solo) out.push(() => K.endCard(W, H, p.end)); return out; }
   async function pinCard(p) { await K.fontsReady(); if (p.series === 'colour' && p.hex) { const [c, x] = cv(1000, 1500), good = [];
       for (const w of works(p).filter(w => !O.isLit(w)).slice(0, 6)) { const im = await pic(w).catch(() => null); if (im) good.push(im); }
       x.fillStyle = p.hex; x.fillRect(60, 60, 110, 110); x.fillStyle = '#eceae4'; x.font = '500 64px "Cormorant Garamond"'; x.fillText(p.title, 200, 122); x.fillStyle = '#9e9a92'; x.font = '400 20px Inter'; K.track(x, p.hex.toUpperCase() + '  ·  COLOR OF THE WEEK', 200, 162, 3);
       const cols = 2, rows = Math.max(1, Math.ceil(good.length / cols)), g = 24, tw = (880 - g) / cols, th = (1500 - 220 - 110 - (rows - 1) * g) / rows;
       good.forEach((im, i) => K.contain(x, im, 60 + (i % cols) * (tw + g), 220 + Math.floor(i / cols) * (th + g), tw, th)); mark(x, 1000, 1500); return c; }
     if (p.pics && p.pics.length) return own(p.pics[0], 1000, 1500);
-    const w = works(p)[0]; return O.isLit(w) ? words(w, 1000, 1500) : plate(w, 1000, 1500); }
+    const w = real(p)[0]; return O.isLit(w) ? words(w, 1000, 1500) : plate(w, 1000, 1500); }
   // credits a licence asks for always go out with the words, whatever the caption says
   const credits = p => [...new Set(works(p).map(w => { const c = O.det(w).photoCredit || w.photoCredit; return c ? 'Photo: ' + c : ''; }).filter(Boolean))].join('\n');
   const text = (p, max) => { const c = credits(p), room = max - (c ? c.length + 2 : 0), s = String(p.caption || '').trim(); return (s.length > room ? s.slice(0, room - 1).replace(/\s+\S*$/, '') + '…' : s) + (c ? '\n\n' + c : ''); };
   // a pin is one card, so a post about several works sends the first one with its label, never a caption that says "swipe"
-  const lone = p => p.series !== 'colour' && works(p).length > 1 && !(p.pics && p.pics.length);
-  const pinTitle = p => (lone(p) ? works(p)[0].title : p.title || '').slice(0, 100);
+  const lone = p => p.series !== 'colour' && real(p).length > 1 && !(p.pics && p.pics.length);
+  const pinTitle = p => (lone(p) ? real(p)[0].title : p.title || '').slice(0, 100);
   const label = w => [w.title, w.artist, w.dateLabel, w.museum].filter(Boolean).join(', ') + '.';
-  const words4 = (p, n) => n === 'pin' && lone(p) ? text({ ids: [p.ids[0]], caption: label(works(p)[0]) + '\n\nFree to use, full size, at openartchive.com' }, MAXT.pin) : text(p, MAXT[n]);
-  const linkOf = p => { const w = works(p)[0]; return p.series === 'colour' && p.hex ? O.SITE + '#c=' + p.hex.slice(1) : w ? O.page(w) : O.SITE; };
+  const words4 = (p, n) => n === 'pin' && lone(p) ? text({ ids: [real(p)[0].id], recs: p.recs, caption: label(real(p)[0]) + '\n\nFree to use, full size, at openartchive.com' }, MAXT.pin) : text(p, MAXT[n]);
+  const linkOf = p => { const w = real(p)[0]; return p.link ? p.link : p.series === 'colour' && p.hex ? O.SITE + '#c=' + p.hex.slice(1) : w ? O.page(w) : O.SITE; };
 
   // ---- Buffer ----
   const bfKey = () => store.get('officeBfKey', '') || '';
@@ -143,7 +154,7 @@
   async function place(p, n) { const c = BUF.ch[n], file = K.ascii(p.title || p.id), alt = w => [w.title, w.artist, w.dateLabel].filter(Boolean).join(', ').slice(0, 480);
     if (n === 'ig' && c.type === 'profile') throw 'Instagram is a personal account. Switch it to business or creator.';
     const board = n === 'pin' ? await boardOf(c, p.board) : null; let assets;
-    if (n === 'pin') assets = [{ image: { id: await upload(await pinCard(p), file + '-pin.jpg'), metadata: { altText: works(p)[0] ? alt(works(p)[0]) : p.title || 'The Open Artchive' } } }];
+    if (n === 'pin') assets = [{ image: { id: await upload(await pinCard(p), file + '-pin.jpg'), metadata: { altText: real(p)[0] ? alt(real(p)[0]) : p.title || 'The Open Artchive' } } }];
     else { if (!p._up) { const L = plan(p); p._up = []; for (let i = 0; i < L.length; i++) p._up.push(await upload(await L[i](), file + '-' + (i + 1) + '.jpg')); }
       assets = p._up.map((id, i) => ({ image: { id, metadata: { altText: `${p.title || 'The Open Artchive'}, picture ${i + 1} of ${p._up.length}` } } })); }
     const metadata = {};
@@ -186,25 +197,26 @@
   // ---- the editor, under the day ----
   function draw() { const el = $('calPost'); if (!el) return; if (!open) { el.innerHTML = ''; return; }
     const p = open, s = state(p), ro = !!p.lock, dis = ro ? ' disabled' : '';
-    el.innerHTML = `<div class="row bar"><h3>${esc(name(p))}</h3><button class="quiet" id="soX">Close</button></div>${p.why ? `<p class="note" style="margin:0">${esc(p.why)}</p>` : ''}
+    el.innerHTML = `<div class="row bar"><h3>${esc(name(p))}</h3><button class="quiet" id="soX">Close</button></div>${p.why || FROM[p.from] ? `<p class="note" style="margin:0">${esc([FROM[p.from] ? FROM[p.from][1] + '.' : '', p.why].filter(Boolean).join(' '))}</p>` : ''}
       <div class="so"><div><div class="shots" id="soShots"></div><div class="msg" id="soPic">Making the slides…</div>
-        <div class="items">${works(p).map((w, i) => `<div class="item">${O.isLit(w) ? '<div class="qq">“</div>' : `<img src="${FILES}screen/${w.id}.webp" alt="">`}<div class="tx">${esc(w.title)}<div>${esc(w.artist)}</div></div>${ro ? '' : `<button data-up="${i}" aria-label="Earlier" title="Earlier"${i ? '' : ' disabled'}>↑</button><button data-x="${i}" aria-label="Take out" title="Take out">×</button>`}</div>`).join('')}${(p.pics || []).map((u, i) => `<div class="item"><img src="${esc(u)}" alt=""><div class="tx">Your picture</div>${ro ? '' : `<button data-px="${i}" aria-label="Take out">×</button>`}</div>`).join('')}</div>
+        <div class="items">${works(p).map((w, i) => `<div class="item">${O.isLit(w) || w.card ? '<div class="qq">“</div>' : `<img src="${esc(thumb(w))}" alt="">`}<div class="tx">${esc(w.title)}<div>${esc(w.card ? 'Words' : w.artist + (w.soon ? ' · not on the site yet' : ''))}</div></div>${ro ? '' : `<button data-up="${i}" aria-label="Earlier" title="Earlier"${i ? '' : ' disabled'}>↑</button><button data-x="${i}" aria-label="Take out" title="Take out">×</button>`}</div>`).join('')}${(p.pics || []).map((u, i) => `<div class="item"><img src="${esc(u)}" alt=""><div class="tx">Your picture</div>${ro ? '' : `<button data-px="${i}" aria-label="Take out">×</button>`}</div>`).join('')}</div>
         ${ro ? '' : `<div class="row"><input id="soFind" style="flex:1;min-width:180px" placeholder="Add a work or a line" aria-label="Add a work or a line"><button class="quiet" id="soUp" title="Use a picture of your own">Upload</button><input id="soFile" type="file" accept="image/png,image/jpeg,image/webp" hidden></div><div class="results" id="soRes"></div>`}</div>
       <div><label class="cap" for="soTitle">Title</label><input id="soTitle" value="${esc(p.title || '')}"${dis}>
         <label class="cap" for="soCap">Caption</label><textarea id="soCap"${dis}>${esc(p.caption || '')}</textarea>${credits(p) ? `<p class="note">Added when it goes out: ${esc(credits(p))}</p>` : ''}
         <label class="cap" for="soDate">Day</label><input id="soDate" type="date" style="color-scheme:dark;width:auto" value="${p.date}"${dis}>
         <label class="cap">Where, and when (Chicago)</label>${Object.keys(NET).map(n => { const k = n === 'ig' ? 'at' : n; return `<div class="ch3"><input type="checkbox" id="so_${n}" data-n="${n}"${p.on[n] ? ' checked' : ''}${dis}><span><label for="so_${n}">${NET[n][0]}</label></span><input type="time" data-t="${k}" value="${p[k]}" aria-label="${NET[n][0]} time"${dis}></div>`; }).join('')}
-        <label class="cap" for="soBoard">Pinterest board</label><select id="soBoard"${dis}>${BOARDS.map(b => `<option${b === p.board ? ' selected' : ''}>${esc(b)}</option>`).join('')}</select>
+        <label class="cap" for="soBoard">Pinterest board</label><select id="soBoard"${dis}>${(BOARDS.includes(p.board) ? BOARDS : [p.board, ...BOARDS]).map(b => `<option${b === p.board ? ' selected' : ''}>${esc(b)}</option>`).join('')}</select>
         <div class="row send">${ro ? (s === 'sent' ? '' : `<button id="soUnlock" title="Takes it back out of Buffer so you can change it">Unlock</button>`) : `<button id="soLock" class="primary" title="Done: it goes out by itself">Lock it</button><button id="soKeep" class="quiet" title="Keep the changes without locking">Save</button><button id="soGone" class="quiet">Drop it</button>`}<button id="soZip" class="quiet" title="The slides and caption as a .zip">Download</button></div>
         <div class="msg" id="soMsg">${p.err ? esc(p.err) : esc(msg) || (ro && !bfKey() ? 'Locked. <a href="#settings">Add the Buffer key</a> and it goes out by itself.' : '')}</div></div></div>`;
     shots(); }
   async function shots() { const n = ++drawN, el = $('soShots'), p = open; if (!el || !p) return;
     if (!O.W.length || !O.D) { setTimeout(() => { if (n === drawN) draw(); }, 600); return; }
-    await K.fontsReady(); const L = plan(p); let bad = 0; if (n !== drawN) return;
-    if (!L.length) { $('soPic').textContent = 'Add a work, a line or a picture of your own.'; return; }
+    await K.fontsReady(); const P0 = plan(p), L = nets(p).join() === 'pin' && P0.length ? [] : P0; let bad = 0; if (n !== drawN) return;
+    if (!P0.length) { $('soPic').textContent = 'Add a work, a line or a picture of your own.'; return; }
     for (let i = 0; i < L.length; i++) { const c = await L[i]().catch(() => null); if (n !== drawN) return; if (c) el.appendChild(c); else bad++; }
     const pin = p.on.pin && await pinCard(p).catch(() => null); if (n !== drawN) return; if (pin) { pin.title = 'The pin'; el.appendChild(pin); }
     const over = works(p).length + (p.pics || []).length + (p.boxes || []).length + (p.series === 'colour' ? 1 : 0) + 1 - MAX;
+    if (!L.length) { $('soPic').textContent = pin ? 'The pin.' : 'The picture would not load. Try again.'; return; }
     $('soPic').textContent = L.length - bad + ' slides' + (pin ? ', then the pin.' : '.') + (bad ? ' ' + bad + ' would not load; take it out or try again.' : '') + (over > 0 ? ' Ten is the most a post can hold, so the last ' + over + ' stay off.' : ''); }
   const show = id => { open = find(id); msg = ''; if (!open) return; O.cal.go(open.date); const e = $('calPost'); if (e) e.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
   function read() { const p = open; p.title = $('soTitle').value.trim(); p.caption = $('soCap').value; p.date = $('soDate').value || p.date; p.board = $('soBoard').value;
@@ -233,6 +245,7 @@
     if (b.id === 'soKeep') { read(); msg = 'Saved.'; put(p); O.cal.keep(); return O.cal.go(p.date); }
     if (b.id === 'soGone') { saved()[p.id] = { gone: 1, date: p.date }; open = null; return O.cal.keep(); }
     if (b.id === 'soLock') { read(); if (!nets(p).length) return say('Pick at least one place for it.'); if (!plan(p).length) return say('It has no pictures yet.');
+      if (p.on.pin && !p.link && real(p)[0] && real(p)[0].soon) return say('A pin links to the work’s page, and that page isn’t on the site yet. Lock this one after the January 1 works land.');
       if (nets(p).some(n => due(p.date, n === 'ig' ? p.at : p[n]) < Date.now() + 6e5)) return say('That time has passed. Pick a later one.');
       p.lock = 1; delete p.err; delete p.bf; delete p.st; msg = ''; put(p); O.cal.keep(); O.cal.go(p.date); return sync(); }
     if (b.id === 'soUnlock') { const cur = saved()[p.id] || p; if (cur.bf && Object.keys(cur.bf).length) { if (!bfKey()) return say('Unlocking takes it out of Buffer, which needs the key.'); b.disabled = true; say('Taking it out of Buffer…');
