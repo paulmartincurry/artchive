@@ -95,7 +95,99 @@
     "pin": 0
    },
    "caption": "Happy Public Domain Day.\nThe Open Artchive is open.\nLink in bio.",
-   "why": "Instagram, your caption. The seven works join the site that morning, so check they landed before 9. The doc also has a reel of these; the calendar sends still pictures only, so this is the carousel."
+   "why": "Instagram, your caption. The seven works join the site that morning, so check they landed before 9. The reel of the same works is below, for noon."
+  },
+  {
+   "id": "2027-01-01-launch-reel",
+   "date": "2027-01-01",
+   "at": "12:00",
+   "series": "own",
+   "from": "launch",
+   "title": "Free as of today, the reel",
+   "ids": [
+    "new:nolde",
+    "new:carnival",
+    "new:phone",
+    "new:nouveau",
+    "new:cathedral",
+    "new:critics",
+    "new:poster"
+   ],
+   "recs": {
+    "new:nolde": {
+     "title": "Red-Haired Girl",
+     "artist": "Emil Nolde",
+     "dateLabel": "1919",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/60dfae2d-9ab3-f468-a7a6-c00443f35246/full/843,/0/default.jpg"
+    },
+    "new:carnival": {
+     "title": "Carnival in Arcueil",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1911",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/63f330b7-1015-96a5-ffa9-f1dbceb354d4/full/843,/0/default.jpg"
+    },
+    "new:phone": {
+     "title": "By the Phone",
+     "artist": "Alexander Rodchenko",
+     "dateLabel": "1928, printed 1950s",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/cafc3330-5618-8ff2-9dd9-eee9993e9a07/full/843,/0/default.jpg"
+    },
+    "new:nouveau": {
+     "title": "L'Art Nouveau, Grafton Galleries",
+     "artist": "Frank Brangwyn",
+     "dateLabel": "1899",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/fa04c3bc-3f20-fcc5-eed7-367e85967e8f/full/843,/0/default.jpg"
+    },
+    "new:cathedral": {
+     "title": "Cathedral",
+     "artist": "Lyonel Feininger",
+     "dateLabel": "1919–23",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/61b62591-156c-8f3a-c81a-1ef44ebe9d66/full/843,/0/default.jpg"
+    },
+    "new:critics": {
+     "title": "Art Critics",
+     "artist": "Max Beerbohm",
+     "dateLabel": "1909",
+     "museum": "Art Institute of Chicago",
+     "imageUrl": "https://www.artic.edu/iiif/2/b9258d10-7514-501f-80c6-50cafaf81fe3/full/843,/0/default.jpg"
+    },
+    "new:poster": {
+     "title": "Frankenstein, Teaser Poster",
+     "artist": "Karoly Grosz",
+     "dateLabel": "1931",
+     "museum": "",
+     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Frankenstein_(1931_teaser_poster_-_Style_B).jpg"
+    }
+   },
+   "on": {
+    "ig": 1,
+    "tt": 0,
+    "pin": 0
+   },
+   "caption": "Happy Public Domain Day.\nThe Open Artchive is open.\nLink in bio.",
+   "why": "The reel your doc pairs with the carousel: the name, the same seven works, the arch. You wrote one caption for both. Noon is Claude’s pick; drop it if one Instagram post that day is enough.",
+   "kind": "video",
+   "say": {
+    "new:nolde": "Free as of today"
+   },
+   "fold": {
+    "open": 1
+   },
+   "cov": "new:nolde",
+   "secs": {
+    "new:nolde": 0.8,
+    "new:carnival": 0.8,
+    "new:phone": 0.8,
+    "new:nouveau": 0.8,
+    "new:cathedral": 0.8,
+    "new:critics": 0.8,
+    "new:poster": 0.8
+   }
   },
   {
    "id": "2027-01-01-launch-tt",
@@ -176,7 +268,22 @@
     "pin": 0
    },
    "caption": "Happy Public Domain Day.",
-   "why": "TikTok, take 4. It was written as a video; the calendar sends still pictures only, so the same lines are on swipeable slides. That format is Claude's pick, and so are the Laurencin and the lobby card, since the doc doesn't say which."
+   "why": "TikTok, take 4, as the video you wrote. The Laurencin and the lobby card are Claude’s picks, since the doc doesn’t say which, and so is the Nolde as the cover. It has no sound; add a file with Sound.",
+   "kind": "video",
+   "fold": {
+    "end": 1
+   },
+   "cov": "new:nolde",
+   "secs": {
+    "card:1": 2.0,
+    "new:nolde": 0.9,
+    "new:carnival": 0.7,
+    "new:laurencin": 0.7,
+    "new:phone": 0.7,
+    "new:dracula": 1.2,
+    "new:lobby": 1.2,
+    "card:2": 1.1
+   }
   },
   {
    "id": "2027-01-01-launch-pin1",
@@ -520,7 +627,22 @@
    },
    "board": "Art by color",
    "caption": "Gustav Klimt, golden period. The Three Ages of Woman, 1905.",
-   "why": "Written as a reel; the calendar sends still pictures only, so this is a carousel, Claude's pick. The other works come from the gold letter, which goes out December 29. This day's letter is Lapis."
+   "why": "The gold reel, in the order you wrote it. The other works come from the gold letter, which goes out December 29. This day’s letter is Lapis. It has no sound; add a file with Sound.",
+   "kind": "video",
+   "move": {
+    "VAULT-2170": "across"
+   },
+   "cov": "VAULT-2170",
+   "secs": {
+    "VAULT-2170": 5.5,
+    "VAULT-392": 0.8,
+    "VAULT-381": 0.8,
+    "VAULT-7323": 0.8,
+    "VAULT-904": 0.8,
+    "VAULT-8527": 0.8,
+    "VAULT-934": 0.8,
+    "VAULT-185": 0.8
+   }
   },
   {
    "id": "2027-01-07-hits",
