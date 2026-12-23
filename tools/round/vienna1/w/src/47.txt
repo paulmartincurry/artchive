@@ -1,0 +1,78 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2246613/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 460: Budapest, Franz Josefsbrücke",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #666666",
+   "Search Color #795025",
+   "Search Color #28a4b3"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Franz Bernhard Kuhn (1889—1952)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311159"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 168"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "bridge"
+  ],
+  "Iconclass Codes": [
+   "46C112"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Bernhard Kuhn",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Liberty_Bridge_%28Budapest%29 (fetched 23 Dec 2026):
+ imitates the general outline of a chain-type bridge, which was considered an aesthetically preferable form at the time of construction. The bridge was opened in the presence of Emperor Franz Joseph; the last silver rivet on the Pest abutment was inserted into the iron structure by the Emperor himself, and the bridge was originally named after him. ==Dimensions and decorations== The bridge is 333.6 m in length and 20.1 m in width. The top of the four masts are decorated with large bronze statues o
+
+From https://en.wikipedia.org/wiki/Liberty_Bridge_%28Budapest%29 (fetched 23 Dec 2026):
+e northeastern house contains a museum on the bridges of Budapest. The bridge was the first in the city to be rebuilt after suffering heavy damage during World War II. ==Construction== The bridge was built between 1894 and 1896 to the plans of János Feketeházy. Although radically different in structure (it is a cantilever truss bridge with a suspended middle span), the bridge imitates the general outline of a chain-type bri
+
+From https://en.wikipedia.org/wiki/Liberty_Bridge_%28Budapest%29 (fetched 23 Dec 2026):
+by the Emperor himself, and the bridge was originally named after him. ==Dimensions and decorations== The bridge is 333.6 m in length and 20.1 m in width. The top of the four masts are decorated with large bronze statues of the Turul, a falcon-like bird, prominent in ancient Hungarian mythology. ==Traffic== A number of trams cross the bridge as well as other road vehicles, but there is an initiative to convert it to a pedestrian-
+
+Evidence strings:
+Budapest, Franz Josefsbrücke
+the last silver rivet on the Pest abutment was inserted into the iron structure by the Emperor himself
+built between 1894 and 1896
+large bronze statues of the Turul

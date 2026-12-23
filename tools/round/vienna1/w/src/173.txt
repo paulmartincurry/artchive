@@ -1,0 +1,61 @@
+Museum record (https://sammlung.mak.at/en/collect/geschaeftskarte-der-wiener-werkstaette_191695), fetched 23 Dec 2026:
+Geschäftskarte der Wiener Werkstätte
+(given title)
+Collection
+ephemera
+,
+Hugo Kirsch estate
+Production
+design:
+Koloman Moser
+,
+Vienna
+, 1911 - 1918
+printing plant:
+Chwala's Druck (Wien)
+,
+Vienna
+, 1904
+client / customer:
+Wiener Werkstätte
+,
+Vienna
+, 1904
+Material | Technique
+cardboard
+,
+printing block
+Measurements
+height:
+14 cm
+width:
+9 cm
+folder -
+height:
+50 cm
+folder -
+width:
+35 cm
+Inventory number
+KI 15854-18-1
+Acquisition
+purchase
+, 2008
+Department
+Library and Works on Paper Collection
+Inscriptions
+text on object: WW [monogr.] / Wie / ner / Werk / staette / Vienna / Workshops / Produktive / Society of / Artists and / Craftsmen / Vienna / 7 / Neustiftgasse / 32
+Iconclass
+33A1311
+49L1
+
+From https://en.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte (fetched 23 Dec 2026):
+ Wiener Werkstatte were stamped with a number of different marks: the trademark of the Wiener Werkstatte, the monogram of the designer and that of the craftsman, who created it. The Wiener Werkstatte had about 100 employees in 1905, of whom 37 were masters of their trade. The seat of the venture was in Neustiftgasse 32–34, where a new building was adapted to their requirements. Eventually the project exhausted Wärndorfer's fort
+
+From https://en.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte (fetched 23 Dec 2026):
+demark of the Wiener Werkstatte, the monogram of the designer and that of the craftsman, who created it. The Wiener Werkstatte had about 100 employees in 1905, of whom 37 were masters of their trade. The seat of the venture was in Neustiftgasse 32–34, where a new building was adapted to their requirements. Eventually the project exhausted Wärndorfer's fortune. The circle of customers of the Wiener Werkstatte and Josef Hoffmann mainly consisted
+
+Evidence strings:
+Geschäftskarte der Wiener Werkstätte
+had about 100 employees in 1905
+The seat of the venture was in Neustiftgasse 32

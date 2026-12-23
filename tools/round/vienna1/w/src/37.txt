@@ -1,0 +1,76 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366883/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 89: \"Serpentinentanz\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #82b872",
+   "Search Color #f5d628",
+   "Search Color #214e77",
+   "Search Color #117b48"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Kalvach (1883—1932)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197372"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 71"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Dance"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Kalvach",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Loie_Fuller (fetched 23 Dec 2026):
+vements and playing with the ways it could reflect light. === Career === By 1891, Fuller was combining her choreography with silk costumes illuminated by multi-coloured lighting of her own design and created the "Serpentine Dance". Fuller created gels that she colored to create different effects with the lighting. She attached the gels to revolving lamps to allow herself to change the colors at whim. This usage of gels to illu
+
+From https://en.wikipedia.org/wiki/Loie_Fuller (fetched 23 Dec 2026):
+ows she experimented with a long skirt, choreographing its movements and playing with the ways it could reflect light. === Career === By 1891, Fuller was combining her choreography with silk costumes illuminated by multi-coloured lighting of her own design and created the "Serpentine Dance". Fuller created gels that she colored to create different effects with the lighting. She attached the gels to revolving lamps to allow herself to 
+
+From https://en.wikipedia.org/wiki/Loie_Fuller (fetched 23 Dec 2026):
+ her piece, which he named "The Serpentine", between the acts of a comedy entitled Uncle Celestine and she received rave reviews. After a dispute with Aronson she moved to the Madison Square Theatre. Almost immediately, she was replaced by imitators (originally Minnie "Renwood" Bemis). Fuller's innovative choreography led to legal challenges as she sought to protect her work. In 1892, she filed a lawsuit against imitator Minnie Renwood Bemis in 
+
+Evidence strings:
+Serpentinentanz
+created the "Serpentine Dance"
+illuminated by multi-coloured lighting
+Almost immediately, she was replaced by imitators

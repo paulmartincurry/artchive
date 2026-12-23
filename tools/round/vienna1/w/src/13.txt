@@ -1,0 +1,67 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366887/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 92: \"Varieténummer 8: Gottlieb Säuselin der Improvisator\"",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #d4c228",
+   "Search Color #5a5528",
+   "Search Color #989898",
+   "Search Color #fbf0a5",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197375"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 72"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+ill a student at the Kunstgewerbeschule, Jung began contributing designs for the Wiener Werkstätte's 63 postcards which now form the bulk of his surviving works. Jung's career was short but prolific: he published 10 works at age 18 and continued to produce many works every year. His works could be found in Ver Sacrum, (one of the most important publications in Vienna's art scene of the time), Erdgeist, Der Ruf, in the sports re
+
+Evidence strings:
+Gottlieb Säuselin der Improvisator
+he published 10 works at age 18

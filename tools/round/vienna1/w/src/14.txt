@@ -1,0 +1,61 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366905/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 98: \"Varieténummer 10: Mensch oder Reptil oder Rasiermesser? Das groesste Wunder des Alterthums des Mittelalters und der Neuzeit! Kommt und staunt!\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #000000",
+   "Search Color #795025",
+   "Search Color #989898",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197380"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 73"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Mensch oder Reptil oder Rasiermesser?

@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2217698/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 408: Restaurant Staatsbahnhof Wien X, Josef Pohl",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #593d1d",
+   "Search Color #77733d",
+   "Search Color #d87f2d",
+   "Search Color #795025",
+   "Search Color #acd0a9",
+   "Search Color #117b48"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Gustav Kalhammer (1886—1919)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311134"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,4×9,2 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 153"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Hotel and Restaurant Industry"
+  ],
+  "Subjects": [
+   "restaurant"
+  ],
+  "Iconclass Codes": [
+   "43B311"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Gustav Kalhammer",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+otiv gedruckt. Motive, die gängiger waren, erlebten mehrere Auflagen. Die Karten hatten auch eine spezielle Rückseite mit dem Wiener Werkstätte-Logo, dem berühmten Doppel-W, gestaltet von Kolo Moser. Damit waren die Karten zugleich auch Werbemittel für die Wiener Werkstätte. Man darf übrigens nicht vergessen, dass Ansichtskarten nicht nur verschickt, sondern schon damals auch sehr häufig gesammelt wurden. Rückseite der WW-Postkarte Nr. 159, 1908, Wien Museum PS Ist es h
+
+Evidence strings:
+Restaurant Staatsbahnhof Wien X, Josef Pohl
+Damit waren die Karten zugleich auch Werbemittel für die Wiener Werkstätte

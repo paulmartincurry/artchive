@@ -1,0 +1,65 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366894/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 97: \"Varieténummer 3: 132. Hungertag A. Lucci der berühmte Hungerkünstler\"",
+ "F": {
+  "Color": [
+   "Search Color #000000",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #d4c228"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197379"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 73"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/A_Hunger_Artist (fetched 23 Dec 2026):
+"A Hunger Artist" (German: "Ein Hungerkünstler") is a short story by Franz Kafka first published in Die neue Rundschau in 1922. The story was also included in the collection A Hunger Artist (Ein Hungerkünstler), the last book Kafka prepared for publication, which was printed by Verlag Die Schmiede shortly after his death. Th
+
+Evidence strings:
+132. Hungertag A. Lucci der berühmte Hungerkünstler
+first published in Die neue Rundschau in 1922

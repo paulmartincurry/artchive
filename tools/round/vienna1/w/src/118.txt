@@ -1,0 +1,57 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/1034741/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Teufel, der über der Stadt Wien steht und mit der Klaue auf den Stephansdom weist (obere Hälfte)",
+ "F": {
+  "Color": [
+   "Search Color #fbf0a5",
+   "Search Color #333333",
+   "Search Color #77733d",
+   "Search Color #5a5528",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #8b6ea0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Fritz Gareis (1872—1925)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "238479/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "around",
+   "1920"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "printing"
+  ],
+  "Dimensions": [
+   "Blattmaß 95×53,3 cm"
+  ],
+  "Subjects": [
+   "devil(s) and demons",
+   "Vienna"
+  ],
+  "Iconclass Codes": [
+   "11K",
+   "61E(WIEN)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Fritz Gareis"
+  ]
+ }
+}
+
+Evidence strings:
+Teufel, der über der Stadt Wien steht und mit der Klaue auf den Stephansdom weist

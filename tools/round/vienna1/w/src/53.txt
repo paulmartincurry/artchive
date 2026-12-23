@@ -1,0 +1,74 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/178665/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 189: Osterkarte",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Josef (József) von Diveky (Divéky) (1887—1951)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/62"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1909"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 96"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "the usual house or row of houses",
+   "Easter",
+   "Easter card"
+  ],
+  "Iconclass Codes": [
+   "41A141",
+   "11Q763"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Josef (József) von Diveky (Divéky)",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/J%C3%B3zsef_Div%C3%A9ky (fetched 23 Dec 2026):
+József Divéky, auch Josef von Divéky, (geboren 28. September 1887 in Farmos, Gemeinde Nagykáta, Österreich-Ungarn; gestorben 9. September 1951 in Sopron) war ein ungarischer Grafiker und Designer. == Leben == Nach dem Besuch einer privaten Malschule studierte Divéky 1905–1907 an der Akademie d
+
+From https://de.wikipedia.org/wiki/J%C3%B3zsef_Div%C3%A9ky (fetched 23 Dec 2026):
+ September 1887 in Farmos, Gemeinde Nagykáta, Österreich-Ungarn; gestorben 9. September 1951 in Sopron) war ein ungarischer Grafiker und Designer. == Leben == Nach dem Besuch einer privaten Malschule studierte Divéky 1905–1907 an der Akademie der Bildenden Künste Wien bei Alois Delug und 1907–1910 an der Wiener Kunstgewerbeschule. Beruflich war Divéky als Gebrauchsgrafiker in Wien, Zürich, Brüssel und Budapest erfolgreich tätig. Ab 1919 lebte er in der Schweiz, ab
+
+Evidence strings:
+in Farmos, Gemeinde Nagykáta
+studierte Divéky 1905–1907 an der Akademie der Bildenden Künste Wien

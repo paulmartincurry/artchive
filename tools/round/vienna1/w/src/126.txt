@@ -1,0 +1,76 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229861/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Service d'Automobiles Trieste Abbazia",
+ "F": {
+  "Color": [
+   "Search Color #fba86c",
+   "Search Color #593d1d",
+   "Search Color #fbf5c8",
+   "Search Color #5a5528",
+   "Search Color #77733d",
+   "Search Color #fecea4",
+   "Search Color #795025"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Stefanie Glax (1865—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129174/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "graphic prints",
+   "lithography"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95,5 cm",
+   "Breite 63 cm"
+  ],
+  "Literature": [
+   "Österreichische Riviera. Wien entdeckt das Meer, Christian Rapp; Nadia Rapp-Wimberger; Wien, 2013, S. 238, Abb. S. 102, Kat.-Nr. 4.1.6"
+  ],
+  "Themes": [
+   "Travel and Tourism",
+   "Media and Communication",
+   "Advertisment",
+   "Fine Arts",
+   "female artists"
+  ],
+  "Subjects": [
+   "poster",
+   "automobile",
+   "man",
+   "woman",
+   "head-gear",
+   "headscarf"
+  ],
+  "Iconclass Codes": [
+   "46B353",
+   "46C161",
+   "41D221",
+   "41D221(KOPFTUCH)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Stefanie Glax"
+  ]
+ }
+}
+
+Evidence strings:
+Service d'Automobiles Trieste Abbazia

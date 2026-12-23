@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228888/), fetched 23 Dec 2026:
+{
+ "title": "Plakat \"Blumennacht Künstlerfest\" im Künstlerhaus",
+ "F": {
+  "Color": [
+   "Search Color #78211d",
+   "Search Color #44aa8b",
+   "Search Color #ed796b",
+   "Search Color #fdfbde",
+   "Search Color #989898",
+   "Search Color #acd0a9",
+   "Search Color #593d1d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Secession Ges.m.b.H.",
+   "printing press",
+   "Franz Wacik (1883—1938)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129096/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1920"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 53,3 cm"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "the (nude) human figure; 'Corpo humano' (Ripa)",
+   "flowers"
+  ],
+  "Iconclass Codes": [
+   "31A",
+   "25G41"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Wacik"
+  ]
+ }
+}
+
+Evidence strings:
+Blumennacht Künstlerfest

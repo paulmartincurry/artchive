@@ -1,0 +1,66 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229615/), fetched 23 Dec 2026:
+{
+ "title": "Schriftplakat: Arthur Schnitzler \"Professor Bernhardi\", Komödie in 5. Akten, am Vorlesetisch Ferd. Onno, im Festsaal des Architektenvereins, Eschenbachgasse 7",
+ "F": {
+  "Color": [
+   "Search Color #fdfbde",
+   "Search Color #333333",
+   "Search Color #68ab59",
+   "Search Color #666666",
+   "Search Color #117b48",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press"
+  ],
+  "Inventory number": [
+   "129145/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 43 cm",
+   "Breite 53,5 cm"
+  ],
+  "Themes": [],
+  "Literature": [
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Professor_Bernhardi (fetched 23 Dec 2026):
+ (im Beisein des Autors) am 28. November 1912 im Kleinen Theater, Berlin, mit Bruno Decarli als Bernhardi und Alfred Abel als Kaplan erfolgreich uraufgeführt wurde. Wegen des systemkritischen Inhalts waren Aufführungen in der Donaumonarchie bis zu deren Zerfall, 1918, verboten. Das Stück kam nach Kriegsende, am 21. Dezember 1918, in der Regie von Alfred Bernau am Deutschen Volkstheater in Wien zur Aufführung. == Inhalt == Um 1900 befindet sich die junge Philomena Bejer inf
+
+From https://de.wikipedia.org/wiki/Professor_Bernhardi (fetched 23 Dec 2026):
+Professor Bernhardi ist ein Drama Arthur Schnitzlers, das (im Beisein des Autors) am 28. November 1912 im Kleinen Theater, Berlin, mit Bruno Decarli als Bernhardi und Alfred Abel als Kaplan erfolgreich uraufgeführt wurde. Wegen des systemkritischen Inhalts waren Aufführungen in der Donaumonarchie bis 
+
+Evidence strings:
+Professor Bernhardi
+waren Aufführungen in der Donaumonarchie bis zu deren Zerfall, 1918, verboten
+28. November 1912

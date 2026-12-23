@@ -1,0 +1,62 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366880/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 87: \"Varieténummer 5: Der Rächer seiner Ehre oder: Aug' um Auge Zahn um Zahn Kopf um Kopf Arm um Arm Bein um Bein Ohr um Ohr u.s.w. Drama in einem Aufzug\"",
+ "F": {
+  "Color": [
+   "Search Color #78211d",
+   "Search Color #000000",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #bababa"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197370"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 70"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Aug' um Auge Zahn um Zahn Kopf um Kopf Arm um Arm Bein um Bein Ohr um Ohr u.s.w. Drama in einem Aufzug

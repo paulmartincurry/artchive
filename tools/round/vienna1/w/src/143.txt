@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/104069/), fetched 23 Dec 2026:
+{
+ "title": "Schriftplakat für den Vortrag \"Ornament und Verbrechen\" von Adolf Loos",
+ "F": {
+  "Color": [
+   "Search Color #205c31",
+   "Search Color #fdfbde",
+   "Search Color #68ab59",
+   "Search Color #82b872",
+   "Search Color #acd0a9",
+   "Search Color #666666",
+   "Search Color #77733d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "Printer",
+   "Österreichischer Ingenieur- und Architekten-Verein",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129180/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1913"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 84×53 cm",
+   "Rahmenmaß 88,7×57,4×2,1 cm"
+  ],
+  "Themes": [
+   "Architecture",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Österreichischer Ingenieur- und Architekten-Verein"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Ornament_and_Crime (fetched 23 Dec 2026):
+"Ornament and Crime" is an essay and lecture by modernist architect Adolf Loos that criticizes ornament in useful objects. == History == Contrary to popular belief that it was composed in 1908, Adolf Loos first gave the lecture in 1910 at the Akademischer Verband für Literatur und Musik in Vienna. The essay was then published in 1913 in in French as . Only in 1929 was the essay published in German in the , as . It was the architect
+
+Evidence strings:
+Ornament und Verbrechen
+Adolf Loos first gave the lecture in 1910

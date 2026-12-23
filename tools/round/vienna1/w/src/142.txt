@@ -1,0 +1,64 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179029/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 542: Krampuskarte",
+ "F": {
+  "Color": [
+   "Search Color #fdcdc6",
+   "Search Color #333333",
+   "Search Color #541f0e",
+   "Search Color #666666",
+   "Search Color #ed796b",
+   "Search Color #795025"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Unknown",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/147"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 190"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "Krampus"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte (fetched 23 Dec 2026):
+erkaufsstelle der Postkarten war das 1907 errichtete Stadtlokal der Wiener Werkstätte am Graben 15 und gegenüber am Graben 16, aber auch die Filialen in Zürich und in Marienbad verkauften die Karten. Eine der teuersten in Mitteleuropa gehandelten Ansichtskarten (Krampus mit Kind) stammt aus der Wiener Werkstätte und wurde am 12. Oktober 2003 um 11.000 Euro versteigert. === Signaturen === Ein großer Teil der in der Wiener Werkstätte hergestellten oder von ih
+
+Evidence strings:
+Krampuskarte
+Eine der teuersten in Mitteleuropa gehandelten Ansichtskarten

@@ -1,0 +1,65 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226825/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 41. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #333333",
+   "Search Color #989898",
+   "Search Color #f58d2c",
+   "Search Color #593d1d",
+   "Search Color #fecea4",
+   "Search Color #00535a"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Friedrich König (1857—1941)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129043/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 48,8×64 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 73, Kat.-Nr. 28"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+Evidence strings:
+Plakat für die 41. Ausstellung der Secession
+Friedrich König (1857—1941)

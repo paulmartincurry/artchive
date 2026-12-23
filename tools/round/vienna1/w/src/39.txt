@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366910/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 105: \"Eine Badereise\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #75b9a0",
+   "Search Color #5385bd",
+   "Search Color #d63b2e",
+   "Search Color #795025",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Kalvach (1883—1932)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197383"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 9 cm",
+   "Breite 14 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 75"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Kalvach",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte (fetched 23 Dec 2026):
+Karten wurden ab 1908 fortlaufend nummeriert und werden heute von Sammlern hoch gehandelt. Die geschätzten Auflagen betrugen zwischen 200 und 1000 Stück. Die Karten wurden von 1908 bis 1915 gedruckt. Zentralverkaufsstelle der Postkarten war das 1907 errichtete Stadtlokal der Wiener Werkstätte am Graben 15 und gegenüber am Graben 16, aber auch die Filialen in Zürich und in Marienbad verkauften die Karten. Eine der teuersten in Mitteleuropa gehandelten Ansichtskarten (Krampus mit Kind) stammt aus der Wi
+
+Evidence strings:
+Eine Badereise
+Zentralverkaufsstelle der Postkarten war das 1907 errichtete Stadtlokal der Wiener Werkstätte am Graben 15

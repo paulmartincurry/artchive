@@ -1,0 +1,81 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229673/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Errichtung eines Rudolf von Habsburg Denkmals: Ein Abend im Wienerwald. Sommerfest am Kobenzl 5./6. Juni (2teilig)",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #d4c228",
+   "Search Color #77733d",
+   "Search Color #5a5528",
+   "Search Color #666666",
+   "Search Color #d87f2d"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Adolf Karpellus (1869—1919)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129157/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1909"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 124,8 cm",
+   "Breite 95,5 cm",
+   "Rahmenmaß 129×100×2,8 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 111, Kat.-Nr. 57"
+  ],
+  "Themes": [
+   "Public Festivals and Celebrations",
+   "Vienna Woods",
+   "Fine Arts",
+   "Media and Communication",
+   "Advertisment",
+   "Public Festivals and Celebrations",
+   "Nightlife",
+   "Habsburger",
+   "19th District: Döbling"
+  ],
+  "Subjects": [
+   "poster",
+   "man",
+   "woman",
+   "public festivities"
+  ],
+  "Iconclass Codes": [
+   "46B353",
+   "43A4"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Adolf Karpellus"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Adolf_Karpellus (fetched 23 Dec 2026):
+Adolf Karpellus (* 8. Jänner 1869 in Nowy Sącz, Österreich-Ungarn; † 18. Dezember 1919 in Wien) war ein österreichischer Maler und Illustrator. == Leben und Wirken == Adolf Karpellus war Sohn eines österreichischen Offiziers. Er studierte an der Akademie der bildenden Künste in Wien bei Christian Griepenkerl und Josef Mathias Trenkwald (Josef Matyáš Trenkwald) und an der Académie Julian in Paris. Seine Gebiete waren Port
+
+From https://de.wikipedia.org/wiki/Adolf_Karpellus (fetched 23 Dec 2026):
+Adolf Karpellus war Sohn eines österreichischen Offiziers. Er studierte an der Akademie der bildenden Künste in Wien bei Christian Griepenkerl und Josef Mathias Trenkwald (Josef Matyáš Trenkwald) und an der Académie Julian in Paris. Seine Gebiete waren Porträts, Landschaften, Stillleben (Blumenstücke) und Genreszenen. Zudem war er tätig als Postkartenmaler (Motive von Baumbach und Scheffel für Postkarten des Deutschen Schulvere
+
+Evidence strings:
+Errichtung eines Rudolf von Habsburg Denkmals: Ein Abend im Wienerwald
+Adolf Karpellus war Sohn eines österreichischen Offiziers
+an der Académie Julian in Paris

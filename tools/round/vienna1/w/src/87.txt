@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228076/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 23. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #fee6c7",
+   "Search Color #000000",
+   "Search Color #5a5528",
+   "Search Color #666666",
+   "Search Color #77733d",
+   "Search Color #989898",
+   "Search Color #205c31"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Leopold Stolba (1863—1929)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129077/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1905"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 97×65,5 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 69, Kat.-Nr. 24"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "trees"
+  ],
+  "Iconclass Codes": [
+   "25G3"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Leopold_Stolba (fetched 23 Dec 2026):
+zdorf; † 17. November 1929 in Wien) war ein österreichischer Maler, Grafiker, Zeichner und Plakatkünstler. Nach dem Besuch der Unterrealschule studierte Stolba von 1879 bis 1890 (mit Unterbrechungen) Bildhauerei an der Akademie der Bildenden Künste Wien bei Edmund von Hellmer und Carl Kundmann. Nach dem Studium unternahm er bis 1895 einige Studienreisen nach Italien. Stolba wurde in Wien als freischaffender Künstler tätig. Er schuf figurale Komposit
+
+From https://de.wikipedia.org/wiki/Leopold_Stolba (fetched 23 Dec 2026):
+ay: Ver Sacrum 1898–1903, Harenberg, Dortmund, 2. erg. Aufl. 1981. * Wladimir Aichelburg: 150 Jahre Künstlerhaus Wien 1861–2001, 1, 2003, S. 242, 318. * Gabriela Krist: Leopold Stolba (1863–1929) und seine Tunk- und Kleisterpapiere, Diss., Salzburg 1989. * * * == Weblinks == * Bernhard Denscher: Biografie Leopold Stolba ([https://www.austrianposters.at/2014/09/01/leopold-stolba/ Online]).
+
+Evidence strings:
+Plakat für die 23. Ausstellung der Secession
+Bildhauerei an der Akademie der Bildenden Künste Wien
+seine Tunk- und Kleisterpapiere

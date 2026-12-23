@@ -1,0 +1,75 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226851/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 2. Ausstellung der Secession (2-teilig)",
+ "F": {
+  "Color": [
+   "Search Color #00535a",
+   "Search Color #fee6c7",
+   "Search Color #77733d",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #bababa"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Joseph Maria Olbrich (1867—1908)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129050/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1898"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 174 cm",
+   "Breite 70 cm",
+   "Höhe×Breite×Tiefe 179,5×76,5×2 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "Secession",
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "61F(SECESSION)",
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Joseph Maria Olbrich"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Secession_Building (fetched 23 Dec 2026):
+The Secession Building () is a contemporary art exhibition hall in Vienna, Austria. It was completed in 1898 by Joseph Maria Olbrich as an architectural manifesto for the Vienna Secession, a group of rebel artists that seceded from the long-established fine art institution. ==Description== The building features the Beethoven Friez
+
+From https://en.wikipedia.org/wiki/Secession_Building (fetched 23 Dec 2026):
+e Beethoven Frieze by Gustav Klimt, one of the most widely recognized artworks of Secession style (a branch of Art Nouveau, also known as Jugendstil in Germany and Nordic countries). The building was financed by Karl Wittgenstein, the father of Ludwig Wittgenstein. The motto of the Secessionist movement is written above the entrance of the pavilion: "To every age its art, to every art its freedom" (). Below this is a sculpture of three gorgons representing pai
+
+Evidence strings:
+Plakat für die 2. Ausstellung der Secession
+It was completed in 1898 by Joseph Maria Olbrich
+financed by Karl Wittgenstein, the father of Ludwig Wittgenstein

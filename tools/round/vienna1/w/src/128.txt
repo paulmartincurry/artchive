@@ -1,0 +1,71 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226187/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Exposition des Beaux Arts Karlsbad Posthof",
+ "F": {
+  "Color": [
+   "Search Color #dcdcdc",
+   "Search Color #333333",
+   "Search Color #77733d",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #d87f2d",
+   "Search Color #5385bd"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Leopold Forstner (1878—1936)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129218"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1906"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95 cm",
+   "Breite 63 cm"
+  ],
+  "Literature": [
+   "Wien um 1900. Ausstellung veranstaltet vom Kulturamt der Stadt Wien (Katalog 14), Beiträge von: Franz Glück, 1964, Abb. S. Abb. 62, Kat.-Nr. 391"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Leopold Forstner"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Leopold_Forstner (fetched 23 Dec 2026):
+Leopold Forstner (* 2. November 1878 in Leonfelden, Oberösterreich; † 5. November 1936 in Stockerau) war ein Material-Künstler des Wiener Jugendstils, der insbesondere der Mosaik<nowiki/>technik zur Renaissance verhalf. == Leben == Forstner wurde als einziger Sohn des Tischlers Franz Forstner und seiner Frau Anna, geb. Kogseder, geboren. Drei seiner vier Schwestern starben be
+
+Evidence strings:
+Exposition des Beaux Arts Karlsbad Posthof
+insbesondere der Mosaik

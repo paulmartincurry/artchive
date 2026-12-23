@@ -1,0 +1,71 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/40113/), fetched 23 Dec 2026:
+{
+ "title": "Plakat der Eröffnungsausstellung des Hagenbunds 1902, Zedlitzgasse 6",
+ "F": {
+  "Color": [
+   "Search Color #0d3b5a",
+   "Search Color #feefdb",
+   "Search Color #77733d",
+   "Search Color #593d1d",
+   "Search Color #d87f2d",
+   "Search Color #989898",
+   "Search Color #bababa"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Christoph Reisser's Söhne",
+   "printing press",
+   "Heinrich Lefler (1863—1919)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "115067/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1902"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 57 cm",
+   "Breite 42,5 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 77, Kat.-Nr. 31",
+   "Wien um 1900. Ausstellung veranstaltet vom Kulturamt der Stadt Wien (Katalog 14), Beiträge von: Franz Glück, 1964, Kat.-Nr. 371"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Heinrich Lefler"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Heinrich_Lefler (fetched 23 Dec 2026):
+den Künste in München bei Nikolaus Gysis und Wilhelm von Diez. 1891 wurde er Mitglied der Gesellschaft bildender Künstler Österreichs, Künstlerhaus. 1900 war er ein Gründungsmitglied des Hagenbundes. Von 1900 bis 1903 war Lefler (unter der Direktion von Gustav Mahler) Ausstattungsleiter an der Wiener Hofoper. Von 1903 bis 1910 hatte er eine Professur an der Akademie der Bildenden Künste inne. (Für diese Professur hatte sich u. a. auch Gustav Klimt beworben.) Einer seiner Schüler an der Akademie war kurzf
+
+Evidence strings:
+Plakat der Eröffnungsausstellung des Hagenbunds 1902
+Von 1900 bis 1903 war Lefler (unter der Direktion von Gustav Mahler) Ausstattungsleiter an der Wiener Hofoper

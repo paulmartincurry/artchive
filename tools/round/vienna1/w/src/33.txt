@@ -1,0 +1,66 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366694/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 33: Scherzkarte",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #78211d",
+   "Search Color #666666",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Kalvach (1883—1932)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197335"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 14 cm",
+   "Breite 9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 56"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Kalvach",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+Sujets aus Wien, aber auch aus der Umgebung wie der Wachau, Mödling oder der Hinterbrühl. Da die Wiener Werkstätte Zweigstellen in Karlsbad und in Berlin betrieb, sind auch von dort Motive vorhanden. Häufig zu finden sind auch „Scherzkarten“ mit humorvollen Sujets und eine Reihe von Motiven und Serien, die sehr speziell sind: Von Moriz Jung etwa Männer mit Zigarre, oder Flugzeuge, die durch phantasievolle Gegenden sausen, oder auch seine
+
+Evidence strings:
+Scherzkarte
+Häufig zu finden sind auch „Scherzkarten“

@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/367105/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 734: Weihnachtskarte",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #593d1d",
+   "Search Color #77733d",
+   "Search Color #d87f2d",
+   "Search Color #44aa8b"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Susi Singer (-Schinnerl) (1891—1955)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197409"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography",
+   "printing"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×8,9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 238"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "female artists"
+  ],
+  "Subjects": [
+   "Christmas card"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Susi Singer (-Schinnerl)",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Susi_Singer (fetched 23 Dec 2026):
+Susi Singer, Susanne Singer, auch Selma Singer, Ehename Susi Schinnerl (* 27. Oktober 1891 als Selma Rosa Singer in Wien; † 24. Jänner 1955 in Los Angeles) war eine österreichisch-US-amerikanische Keramikerin. == Leben und Werk == Susi Singer studierte von 1905 bis 1915 an der Kunstschule 
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+ffler, der schon erwähnte Moriz Jung, József Divéky, Josef Hoffmann mit seinen Karten vom Cabaret Fledermaus oder Emil Hoppe mit vier Karten zur Kunstschau 1908 zu erwähnen. Und es gab vor allem auch Sujets von damals noch unbekannten jungen Künstlerinnen wie Susi Singer oder Mela Köhler. Die ersten Postkarten sind 1907 erschienen, die Produktion endete vorerst 1913. In den Jahren 1919/20 entstanden dann nochmal einige Motive. Zu erwähnen ist, dass sich vor allem die
+
+Evidence strings:
+* 27. Oktober 1891
+Sujets von damals noch unbekannten jungen Künstlerinnen wie Susi Singer

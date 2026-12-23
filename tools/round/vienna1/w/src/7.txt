@@ -1,0 +1,70 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366885/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 91: \"Varieténummer 7: Sepp und Kathi Steidler beliebte Hauskomiker\"",
+ "F": {
+  "Color": [
+   "Search Color #000000",
+   "Search Color #feefdb",
+   "Search Color #666666",
+   "Search Color #d4c228",
+   "Search Color #989898",
+   "Search Color #fecea4"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197374"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 71"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+8 an der Wiener Kunstgewerbeschule bei Carl Otto Czeschka, Bertold Löffler, Felician Myrbach und Alfred Roller. Sein als Holzschnitt ausgeführtes Porträt Kaiser Franz Josephs wurde 1914 preisgekrönt. Für das Cabaret Fledermaus gestaltete er ein Programmheft und ein Plakat. Jung arbeitete an der grafischen Gestaltung zahlreicher Zeitschriften mit, zum Teil unter den Pseudonymen Nikolaus Burger (eine Anspielung auf seinen Heimatort) und Simon Mölzlagl. Für die Wiener We
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+told Löffler, Felician Myrbach and Alfred Roller. During his studies he published a book of colored woodcuts of animals, Freunde geschnitten und gedruckt von Moriz Jung (Lipsia and Vienna, 1906), and in 1907 received a prestigious commission from the Wiener Werkstätte to create the poster for the newly opened Viennese "Cabaret Fledermaus". In 1907, whilst still a student at the Kunstgewerbeschule, Jung began contributing designs for the Wiener Werkstätte's 63 postcards which now form the bulk of his surviving works. Jung's career was 
+
+Evidence strings:
+Sepp und Kathi Steidler beliebte Hauskomiker
+Für das Cabaret Fledermaus gestaltete er ein Programmheft und ein Plakat
+in 1907 received a prestigious commission from the Wiener Werkstätte to create the poster for the newly opened Viennese "Cabaret Fledermaus"

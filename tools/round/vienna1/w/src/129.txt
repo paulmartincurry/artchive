@@ -1,0 +1,78 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229764/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Seebad Grado",
+ "F": {
+  "Color": [
+   "Search Color #fbf5c8",
+   "Search Color #989898",
+   "Search Color #f8e26c",
+   "Search Color #d87f2d",
+   "Search Color #bababa",
+   "Search Color #fecea4"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Josef Maria Auchentaller (1865—1949)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129165/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "graphic prints",
+   "lithography"
+  ],
+  "Date": [
+   "1906"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 62 cm",
+   "Breite 88,5 cm"
+  ],
+  "Literature": [
+   "Österreichische Riviera. Wien entdeckt das Meer, Christian Rapp; Nadia Rapp-Wimberger; Wien, 2013, S. 284, Abb. S. 282, Kat.-Nr. 9.0.1"
+  ],
+  "Themes": [
+   "Travel and Tourism",
+   "Recreation and Leisure",
+   "Advertisment",
+   "Media and Communication",
+   "Hotel and Restaurant Industry",
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "woman",
+   "poster",
+   "public baths"
+  ],
+  "Iconclass Codes": [
+   "46B353",
+   "31A5451"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Josef Maria Auchentaller"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Josef_Maria_Auchentaller (fetched 23 Dec 2026):
+lius Mayreder entstand die „Pension Fortino“, die von der Familie Auchentaller mit bewundernswertem Unternehmungsgeist geführt und bald zu einem beliebten Urlaubsziel des Wiener Großbürgertums wurde. Für Grado entwarf er 1906 das berühmte, bei A. Berger in Wien gedruckte Plakat Seebad Grado. Österreichisches Küstenland, ein gelungenes Beispiel eines Kunstwerks, in dem sich das Flair und die Stimmung des Jugendstils widerspiegeln. Von grundlegender Bedeutung sind auch Auchen
+
+From https://de.wikipedia.org/wiki/Josef_Maria_Auchentaller (fetched 23 Dec 2026):
+nd den Kindern Maria und Peter nach Grado, wo er entscheidend zum touristischen Aufschwung des Adriaseebads beitrug. Nach einem Entwurf des Architekten Julius Mayreder entstand die „Pension Fortino“, die von der Familie Auchentaller mit bewundernswertem Unternehmungsgeist geführt und bald zu einem beliebten Urlaubsziel des Wiener Großbürgertums wurde. Für Grado entwarf er 1906 das berühmte, bei A. Berger in Wien gedruckte Plakat Seebad Grado. Österreichisches Küstenland, ein 
+
+From https://en.wikipedia.org/wiki/Josef_Maria_Auchentaller (fetched 23 Dec 2026):
+eol (1898), Schott and Donnath, Kath Reiners Kneipp barley (1899), Continental pneumatic (1900), International Fisheries Exhibition, and G.A.S. Silver Jewelry Manufacturers (1902). ===Grado, Italy=== In 1903, he moved with his wife and children to Grado, Italy, seeking a better climate and financial stability. From 1904, the Auchentallers spent every summer in Grado, where they contributed significantly to the growth of tourism in the Adriatic seasi
+
+Evidence strings:
+Plakat: Seebad Grado
+Für Grado entwarf er 1906 das berühmte, bei A. Berger in Wien gedruckte Plakat
+die von der Familie Auchentaller mit bewundernswertem Unternehmungsgeist geführt
+In 1903, he moved with his wife and children to Grado

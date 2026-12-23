@@ -1,0 +1,75 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/818500/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 66: Nächtliches Gespräch",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #000000",
+   "Search Color #989898",
+   "Search Color #333333",
+   "Search Color #666666",
+   "Search Color #00535a"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "310983"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 65"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Media and Communication"
+  ],
+  "Subjects": [
+   "meeting, assembly"
+  ],
+  "Iconclass Codes": [
+   "46A632"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+er. Die ersten Postkarten sind 1907 erschienen, die Produktion endete vorerst 1913. In den Jahren 1919/20 entstanden dann nochmal einige Motive. Zu erwähnen ist, dass sich vor allem die frühen Karten ästhetisch stark an den japanischen Farbholzschnitt anlehnten, was die Farbkontraste, das Flächige und die Konturzeichnungen betrifft. Überspringe den Bilder Slider Emil Hoppe: Postkarte der Wiener Werkstätte Nr. 1: Gebäude der Kunstschau, 1908, Wien Museum Jos
+
+Evidence strings:
+Nächtliches Gespräch
+ästhetisch stark an den japanischen Farbholzschnitt anlehnten

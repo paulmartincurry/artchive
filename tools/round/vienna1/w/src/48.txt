@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2245628/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 457: Budapest, Monument St. Stephan",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #fee6c7",
+   "Search Color #989898",
+   "Search Color #593d1d",
+   "Search Color #77733d",
+   "Search Color #d4c228"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Franz Bernhard Kuhn (1889—1952)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311156"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×8,9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 167"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "monument, statue",
+   "equestrian statue"
+  ],
+  "Iconclass Codes": [
+   "25I152",
+   "46C1313"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Bernhard Kuhn",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Budapest, Monument St. Stephan

@@ -1,0 +1,66 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226576/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für eine Ausstellung der Secession (April - Mai 1919)",
+ "F": {
+  "Color": [
+   "Search Color #dcdcdc",
+   "Search Color #333333",
+   "Search Color #94c8bd",
+   "Search Color #77733d",
+   "Search Color #007a67",
+   "Search Color #28a4b3",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Richard Harlfinger (1873—1948)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129014/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1919"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63 cm",
+   "Breite 48 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Richard_Harlfinger (fetched 23 Dec 2026):
+ mit der Malerin und Kunstpädagogin Fanny Zakucka verheiratet. Ab 1913 gab Harlfinger Mal- und Zeichenkurse in der Privatschule Olga Mayr in Mödling. 1906 trat Harlfinger der Wiener Secession bei und wurde in den Jahren 1918 und 1919 deren Präsident. Ab 1917 lebte er in Wien und unterrichtete an der Wiener Frauenakademie, wo er bis zur Auflösung der Institution 1939 tätig war. Diese Auflösung war Teil der nationalsozialistischen Umstrukturierung
+
+Evidence strings:
+April - Mai 1919
+wurde in den Jahren 1918 und 1919 deren Präsident

@@ -1,0 +1,64 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/227157/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 15. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #f58d2c",
+   "Search Color #fecea4",
+   "Search Color #78211d",
+   "Search Color #989898",
+   "Search Color #44aa8b"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Adolf Boehm (Böhm) (1861—1927)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129062/3"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1902"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 95,2×31,8 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Adolf_Boehm_%28Maler%29 (fetched 23 Dec 2026):
+itgliederverzeichnis des Ausstellungskatalogs der 3. Jahresausstellung des Deutschen Künstlerbundes in Weimar. Er beteiligte sich dann am Aufbau des Klosterneuburger Künstlerbundes, der Klimt-Gruppe. Er war ein Förderer Egon Schieles. Von 1910 bis 1925 war er Professor für Akt- und Naturstudien an der Wiener Kunstgewerbeschule, zu seinen Schülern gehörte u. a. Gustav Kurt Beck. Er war kunstgewerblich auch in der Buchkunst, im Möb
+
+From https://de.wikipedia.org/wiki/Adolf_Boehm_%28Maler%29 (fetched 23 Dec 2026):
+usstellung des Deutschen Künstlerbundes in Weimar. Er beteiligte sich dann am Aufbau des Klosterneuburger Künstlerbundes, der Klimt-Gruppe. Er war ein Förderer Egon Schieles. Von 1910 bis 1925 war er Professor für Akt- und Naturstudien an der Wiener Kunstgewerbeschule, zu seinen Schülern gehörte u. a. Gustav Kurt Beck. Er war kunstgewerblich auch in der Buchkunst, im Möbeldesign und in der Herstellung von Keramiken tätig. In seinen Werken pflegte er einen ausgeprä
+
+Evidence strings:
+Plakat für die 15. Ausstellung der Secession
+Er war ein Förderer Egon Schieles
+Professor für Akt- und Naturstudien an der Wiener Kunstgewerbeschule

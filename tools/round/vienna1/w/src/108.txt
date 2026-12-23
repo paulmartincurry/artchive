@@ -1,0 +1,65 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/27570/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für eine Hagenbundausstellung mit den Kollektionen O. Laske, H. Révy, A. Seibold, Zedlitzgass 6",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #fee6c7",
+   "Search Color #d4c228",
+   "Search Color #5a5528",
+   "Search Color #acd0a9",
+   "Search Color #68ab59"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Ferdinand Michl (1877—1951)",
+   "Artist",
+   "Secession Ges.m.b.H.",
+   "Printer"
+  ],
+  "Inventory number": [
+   "202823"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1921"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 62,2 cm",
+   "Breite 47,4 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Ferdinand Michl"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Oskar_Laske (fetched 23 Dec 2026):
+Landschaften, Stadtplätze und Genreszenen. Als charakteristisch werden sein heiterer Erzählstil sowie seine farbintensive Malerei gewertet. Laske war ebenfalls als Grafiker und Buchillustrator tätig. Ab 1907 war er Mitglied des Hagenbundes, ab 1924 der Wiener Secession und ab 1928 des Künstlerhauses Wien und beteiligte sich an deren Ausstellungen. Während des Ersten Weltkriegs war er Offizier in Galizien und ab 1915 an der Isonzofront.
+
+Evidence strings:
+Kollektionen O. Laske, H. Révy, A. Seibold
+Ab 1907 war er Mitglied des Hagenbundes

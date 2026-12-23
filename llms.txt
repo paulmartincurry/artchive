@@ -4,8 +4,8 @@
 
 Iconic art and short, powerful writing for creative people.
 
-- 23,865 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,061 pieces of writing.
-- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,596 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- 24,090 artworks held by 756 museums, libraries, archives and collections, from 208 countries and territories, and 5,061 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 19,821 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://openartchive.com/?q=<words> opens the collection with that search.
 - Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
 - What you may do with the pictures and the words: https://openartchive.com/rights.html
@@ -265,7 +265,7 @@ Each opens the collection searched for those words.
 
 Each opens the collection searched for that movement.
 
-- [Academic art](https://openartchive.com/?q=Academic%20art): 1848–1895, 91 works
+- [Academic art](https://openartchive.com/?q=Academic%20art): 1848–1895, 92 works
 - [Aestheticism](https://openartchive.com/?q=Aestheticism): 1862–1884, 45 works
 - [Akan art](https://openartchive.com/?q=Akan%20art): 1675–1850, 26 works
 - [Amber and Jaipur school](https://openartchive.com/?q=Amber%20and%20Jaipur%20school): 1745–1815, 49 works
@@ -278,7 +278,7 @@ Each opens the collection searched for that movement.
 - [Ancient Roman art](https://openartchive.com/?q=Ancient%20Roman%20art): 15 BC–200, 136 works
 - [Armenian manuscript illumination](https://openartchive.com/?q=Armenian%20manuscript%20illumination): 1256–1637, 15 works
 - [Art Deco](https://openartchive.com/?q=Art%20Deco): 1917–1929, 40 works
-- [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau): 1894–1911, 229 works
+- [Art Nouveau](https://openartchive.com/?q=Art%20Nouveau): 1894–1911, 235 works
 - [Art of the American West](https://openartchive.com/?q=Art%20of%20the%20American%20West): 1832–1909, 77 works
 - [Arts and Crafts](https://openartchive.com/?q=Arts%20and%20Crafts%20movement): 1878–1919, 61 works
 - [Ashcan School](https://openartchive.com/?q=Ashcan%20School): 1902–1918, 89 works
@@ -317,7 +317,7 @@ Each opens the collection searched for that movement.
 - [Etching revival](https://openartchive.com/?q=Etching%20revival): 1852–1887, 16 works
 - [Ethiopian art](https://openartchive.com/?q=Ethiopian%20art): 1400–1700, 73 works
 - [Etruscan art](https://openartchive.com/?q=Etruscan%20art): 650 BC–150 BC, 16 works
-- [Expressionism](https://openartchive.com/?q=Expressionism): 1907–1924, 384 works
+- [Expressionism](https://openartchive.com/?q=Expressionism): 1907–1924, 387 works
 - [Fayum mummy portraits](https://openartchive.com/?q=Fayum%20mummy%20portraits): 100–227, 17 works
 - [Flemish Baroque](https://openartchive.com/?q=Flemish%20Baroque): 1607–1638, 133 works
 - [Florentine School](https://openartchive.com/?q=Florentine%20School): 1470–1495, 23 works
@@ -343,7 +343,7 @@ Each opens the collection searched for that movement.
 - [Islamic art](https://openartchive.com/?q=Islamic%20art): 1027–1888, 149 works
 - [Italian Renaissance](https://openartchive.com/?q=Italian%20Renaissance): 1425–1530, 69 works
 - [Jingdezhen porcelain](https://openartchive.com/?q=Jingdezhen%20porcelain): 1544–1765, 13 works
-- [Jugendstil](https://openartchive.com/?q=Jugendstil): 1896–1912, 39 works
+- [Jugendstil](https://openartchive.com/?q=Jugendstil): 1896–1912, 54 works
 - [Kalighat painting](https://openartchive.com/?q=Kalighat%20painting): 1875–1890, 28 works
 - [Kanō school](https://openartchive.com/?q=Kan%C5%8D%20school): 1590–1850, 50 works
 - [Kashan lustreware](https://openartchive.com/?q=Kashan%20lustreware): 1150–1300, 12 works
@@ -397,7 +397,7 @@ Each opens the collection searched for that movement.
 - [Photochrom](https://openartchive.com/?q=Photochrom): 1895–1901, 61 works
 - [Pictorialism](https://openartchive.com/?q=Pictorialism): 1898–1910, 92 works
 - [Plains art](https://openartchive.com/?q=Plains%20art): 1865–1900, 24 works
-- [Plakatstil](https://openartchive.com/?q=Plakatstil): 1909–1926, 49 works
+- [Plakatstil](https://openartchive.com/?q=Plakatstil): 1910–1926, 50 works
 - [Pointillism](https://openartchive.com/?q=Pointillism): 1886–1904, 46 works
 - [Pont-Aven School](https://openartchive.com/?q=Pont-Aven%20School): 1888–1898, 107 works
 - [Post-Impressionism](https://openartchive.com/?q=Post-Impressionism): 1887–1902, 268 works
@@ -425,7 +425,7 @@ Each opens the collection searched for that movement.
 - [Surimono](https://openartchive.com/?q=Surimono): 1810–1867, 24 works
 - [Surrealism](https://openartchive.com/?q=Surrealism): 1929–1930, 20 works
 - [Suzhou prints](https://openartchive.com/?q=Suzhou%20prints): 1698–1765, 17 works
-- [Symbolism](https://openartchive.com/?q=Symbolism): 1880–1910, 506 works
+- [Symbolism](https://openartchive.com/?q=Symbolism): 1880–1910, 508 works
 - [Sèvres porcelain](https://openartchive.com/?q=S%C3%A8vres%20porcelain): 1757–1827, 16 works
 - [Tabriz school](https://openartchive.com/?q=Tabriz%20school): 1335–1530, 22 works
 - [Tang sancai](https://openartchive.com/?q=Tang%20sancai): 700–1020, 27 works
@@ -439,7 +439,8 @@ Each opens the collection searched for that movement.
 - [Utagawa school](https://openartchive.com/?q=Utagawa%20school): 1828–1888, 259 works
 - [Utrecht Caravaggisti](https://openartchive.com/?q=Utrecht%20Caravaggisti): 1593–1628, 32 works
 - [Venetian school](https://openartchive.com/?q=Venetian%20school): 1500–1735, 108 works
-- [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1898–1915, 59 works
+- [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1899–1915, 96 works
 - [West Mexican shaft tomb art](https://openartchive.com/?q=West%20Mexican%20shaft%20tomb%20art): 0–500, 16 works
+- [Wiener Werkstätte](https://openartchive.com/?q=Wiener%20Werkst%C3%A4tte): 1907–1912, 81 works
 - [WPA Federal Art Project](https://openartchive.com/?q=WPA%20Federal%20Art%20Project): 1936–1941, 226 works
 - [Yōga](https://openartchive.com/?q=Y%C5%8Dga): 1894–1922, 13 works

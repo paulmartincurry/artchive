@@ -1,0 +1,64 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226704/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Secession Eröffnung Mitte November",
+ "F": {
+  "Color": [
+   "Search Color #593d1d",
+   "Search Color #feefdb",
+   "Search Color #989898",
+   "Search Color #77733d",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Alfred Roller (1864—1935)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129030"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1898"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 63,3×47,6 cm"
+  ],
+  "Literature": [
+   "Kraftflächen. Wiener Plakatkunst um 1900, Hauptautor: Ursula Storch (Hg.), 2003, Abb. S. 48, Kat.-Nr. 4"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Alfred Roller"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Alfred_Roller (fetched 23 Dec 2026):
+ierung wurde bis 1943 unverändert aufgeführt). 1909 kehrte er an die Kunstgewerbeschule als Direktor zurück und behielt diesen Posten bis 1934, bis zu seinem 70. Lebensjahr, ein Jahr später starb er. 1903 wurde er von Gustav Mahler an die Wiener Hofoper als Nachfolger von Heinrich Lefler geholt und reformierte in kongenialer Zusammenarbeit mit Mahler die szenische Kunst im Sinne der Idee des Gesamtkunstwerks (Zusammenwirken von Raum, Farbe und Licht
+
+Evidence strings:
+Plakat: Secession Eröffnung Mitte November
+1903 wurde er von Gustav Mahler an die Wiener Hofoper

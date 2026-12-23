@@ -1,0 +1,76 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2268618/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 859: Modekarte",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #78211d",
+   "Search Color #d87f2d",
+   "Search Color #ed796b",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Otto Lendecke (1886—1918)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311375"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 265"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna Workshop",
+   "Vienna around 1900",
+   "Fashion"
+  ],
+  "Subjects": [
+   "dress, gown",
+   "woman"
+  ],
+  "Iconclass Codes": [
+   "41D211"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Otto Lendecke",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+ischer Maler, und Illustrator. == Leben == Otto Lendecke wurde als Sohn von Otto Heinrich Moritz Lendecke und Maria Caroline Hailig von Hailingen geboren. Er schlug zunächst die Soldatenlaufbahn ein, schied aber 1909 als Offizier aus. Lendecke heiratete 1911 die Malerin Katharina von Szabo-Hindi, die Ehe wurde 1918 geschieden. Der Schauspieler Paul Henreid war ein Sohn seiner Schwester Marie Hernried, von der er eine Porzellanbüs
+
+From https://de.wikipedia.org/wiki/Otto_Lendecke (fetched 23 Dec 2026):
+zellanbüste modellierte. Seinen ersten öffentlichen Auftritt hatte er 1910 als Bildhauer mit einer Büste seiner Verlobten beim Salon der Société des Artistes Indépendants in Paris. Ebenfalls in Paris hatte er 1911 Kontakt zum Modeschöpfer Paul Poiret. Im selben Jahr traf Lendecke Josef Hoffmann, den künstlerischen Leiter der Wiener Werkstätte, für die er in unterschiedlicher Weise tätig war. Über Hoffmann, mit ihm verband ihn eine lebenslange Fre
+
+Evidence strings:
+Modekarte
+schied aber 1909 als Offizier aus
+hatte er 1911 Kontakt zum Modeschöpfer Paul Poiret

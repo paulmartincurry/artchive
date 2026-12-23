@@ -1,0 +1,71 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229569/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Schneebergbahn bei Wien",
+ "F": {
+  "Color": [
+   "Search Color #0d3b5a",
+   "Search Color #77733d",
+   "Search Color #fee6c7",
+   "Search Color #78211d",
+   "Search Color #fba86c",
+   "Search Color #989898",
+   "Search Color #d4c228"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Alfred Roller (1864—1935)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129135/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1898"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95 cm",
+   "Breite 63 cm"
+  ],
+  "Themes": [
+   "Travel and Tourism",
+   "Advertisment",
+   "traffic and transport"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Alfred Roller"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Schneeberg_Railway (fetched 23 Dec 2026):
+ain. == Location == Between Wiener Neustadt and Puchberg am Schneeberg (the main section) it runs as a standard gauge adhesion railway, and on the Puchberg am Schneeberg–Hochschneeberg extension as a narrow-gauge cog railway . The main section from Wiener Neustadt to Puchberg am Schneeberg had a branch to Wöllersdorf from the outset. The section built later from Sollenau to Feuerwerksanstalt (extension) is now closed and
+
+From https://en.wikipedia.org/wiki/Schneeberg_Railway (fetched 23 Dec 2026):
+k und der Presse. Die Bauarbeiten der Normalspurstrecke gingen zügig und ohne besondere Vorkommnisse voran, obwohl die Trassierung eine Steigung von 45 Promille beinhaltete. Die Stammstrecke wurde am 15. April 1897 im Zuge einer Festfahrt von Wiener Neustadt to Puchberg am Schneeberg eröffnet. Im Gegensatz zur Normalspur konnte mit dem Bauarbeiten der Zahnradbahn auf dem Hochschneeberg erst im Frühjahr 1896 beg
+
+From https://de.wikipedia.org/wiki/Alfred_Roller (fetched 23 Dec 2026):
+ierung wurde bis 1943 unverändert aufgeführt). 1909 kehrte er an die Kunstgewerbeschule als Direktor zurück und behielt diesen Posten bis 1934, bis zu seinem 70. Lebensjahr, ein Jahr später starb er. 1903 wurde er von Gustav Mahler an die Wiener Hofoper als Nachfolger von Heinrich Lefler geholt und reformierte in kongenialer Zusammenarbeit mit Mahler die szenische Kunst im Sinne der Idee des Gesamtkunstwerks (Zusammenwirken von Raum, Farbe und Licht
+
+Evidence strings:
+Plakat für die Schneebergbahn bei Wien
+narrow-gauge cog railway
+15. April 1897
+1903 wurde er von Gustav Mahler an die Wiener Hofoper

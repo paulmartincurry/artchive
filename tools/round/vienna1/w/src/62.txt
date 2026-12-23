@@ -1,0 +1,74 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/180861/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 838: Weihnachtskarte",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #94c8bd",
+   "Search Color #989898",
+   "Search Color #666666",
+   "Search Color #e84b34"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Arnold Nechansky (1888—1938)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/208"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 13,9×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 261"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "Christmas card",
+   "Christmas tree"
+  ],
+  "Iconclass Codes": [
+   "43A1211"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Arnold Nechansky",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Arnold_Nechansky (fetched 23 Dec 2026):
+Arnold Nechansky (* 17. März 1888 in Wien; † 25. März 1938 in Kitzbühel) war ein österreichischer Kunstgewerbler des Jugendstils. == Leben == Nechansky studierte von 1909 bis 1913 an der Wiener Kunstgewerbeschule unter Oskar Strnad, Adolf Boehm und Josef Hoffmann. 1914 gestaltete er den Empfangsraum des österreichischen Pavillons auf der Kölner Werkbundausstellung. 1919 wurde er an die Kunstgewerbe- und Handw
+
+From https://de.wikipedia.org/wiki/Arnold_Nechansky (fetched 23 Dec 2026):
+fmann. 1914 gestaltete er den Empfangsraum des österreichischen Pavillons auf der Kölner Werkbundausstellung. 1919 wurde er an die Kunstgewerbe- und Handwerkerschule Berlin-Charlottenburg berufen und leitete dort die Klasse für Metall- und Lederbearbeitung sowie die Vorbereitungsklasse für allgemeine Formgebung. Er gestaltete Keramiken für die Firma J. & L. Lobmeyr sowie Silber, Möbel, Stoffe und Porzellane für die Wiener Werkstätte. Einige seiner Mode
+
+Evidence strings:
+Nechansky studierte von 1909 bis 1913 an der Wiener Kunstgewerbeschule
+leitete dort die Klasse für Metall- und Lederbearbeitung

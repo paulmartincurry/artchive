@@ -1,0 +1,69 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2217699/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 409: Restaurant Staatsbahnhof, Wien X, Josef Pohl",
+ "F": {
+  "Color": [
+   "Search Color #593d1d",
+   "Search Color #feefdb",
+   "Search Color #78211d",
+   "Search Color #fba86c",
+   "Search Color #77733d",
+   "Search Color #989898",
+   "Search Color #28a4b3"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Gustav Kalhammer (1886—1919)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311135"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,4×9,1 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 153"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Hotel and Restaurant Industry"
+  ],
+  "Subjects": [
+   "restaurant"
+  ],
+  "Iconclass Codes": [
+   "43B311"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Gustav Kalhammer",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Restaurant Staatsbahnhof, Wien X, Josef Pohl
+Gustav Kalhammer (1886—1919)

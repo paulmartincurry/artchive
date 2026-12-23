@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/192563/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 339: \"Unblutige Jagd auf Giraffen\"",
+ "F": {
+  "Color": [
+   "Search Color #007079",
+   "Search Color #fee6c7",
+   "Search Color #333333",
+   "Search Color #5a5528",
+   "Search Color #aed5cf",
+   "Search Color #d87f2d",
+   "Search Color #92cce0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "119119/6"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×8,9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 134"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+lithographs, postcards and book images in a distinctive humorous, often bizarre, graphic style under tutors Carl Otto Czeschka, Bertold Löffler, Felician Myrbach and Alfred Roller. During his studies he published a book of colored woodcuts of animals, Freunde geschnitten und gedruckt von Moriz Jung (Lipsia and Vienna, 1906), and in 1907 received a prestigious commission from the Wiener Werkstätte to create the poster for the newly opened Viennese
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+ tutors Carl Otto Czeschka, Bertold Löffler, Felician Myrbach and Alfred Roller. During his studies he published a book of colored woodcuts of animals, Freunde geschnitten und gedruckt von Moriz Jung (Lipsia and Vienna, 1906), and in 1907 received a prestigious commission from the Wiener Werkstätte to create the poster for the newly opened Viennese "Cabaret Fledermaus". In 1907, whilst still a student at the Kunstgewerbes
+
+Evidence strings:
+Unblutige Jagd auf Giraffen
+he published a book of colored woodcuts of animals
+(Lipsia and Vienna, 1906)

@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2245616/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 443: Berlin, Friedrichsgracht",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #795025",
+   "Search Color #d87f2d",
+   "Search Color #fecea4",
+   "Search Color #989898",
+   "Search Color #75b9a0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Franz Bernhard Kuhn (1889—1952)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311146"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 163"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "canals, waters (in city)",
+   "bridge"
+  ],
+  "Iconclass Codes": [
+   "25I145",
+   "46C112"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Franz Bernhard Kuhn",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+stellt oder auch sehr ausgefallene Hutkreationen. Es gibt topografische Ansichten, darunter stark stilisierte Sujets aus Wien, aber auch aus der Umgebung wie der Wachau, Mödling oder der Hinterbrühl. Da die Wiener Werkstätte Zweigstellen in Karlsbad und in Berlin betrieb, sind auch von dort Motive vorhanden. Häufig zu finden sind auch „Scherzkarten“ mit humorvollen Sujets und eine Reihe von Motiven und Serien, die sehr speziell sind: Von Moriz Jung etwa Männer mit Zi
+
+Evidence strings:
+Berlin, Friedrichsgracht
+Da die Wiener Werkstätte Zweigstellen in Karlsbad und in Berlin betrieb

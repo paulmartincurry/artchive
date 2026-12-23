@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366871/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 82: \"Varieténummer 4: Bumbery Blads & Cie, Plastische Posen\"",
+ "F": {
+  "Color": [
+   "Search Color #d87f2d",
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #fecea4",
+   "Search Color #593d1d",
+   "Search Color #795025",
+   "Search Color #427eb0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197364"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard",
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 9 cm",
+   "Breite 14 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 69"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+ner Werkstätte war, dass die Kunstwerke ja extra für die Postkarten geschaffen wurden. Bis dahin gab es zwar Postkarten von Kunstwerken, also Reproduktionen, aber das ist etwas grundsätzlich Anderes. Man konnte auch zwei unterschiedliche Rahmen für die WW-Postkarten kaufen: einen schwarzen Holzrahmen und eine Billiglösung mit Glasscheibe, Karton und Klebeband. Und es gab etliche quadratische Motive: Das eignete sich auch für das Format der Tischkarten, die ebenfalls produziert wurden. Hergestellt wurden die Karten von der bereits erwähnten Druckerei Berge
+
+Evidence strings:
+Bumbery Blads & Cie, Plastische Posen
+Man konnte auch zwei unterschiedliche Rahmen für die WW-Postkarten kaufen: einen schwarzen Holzrahmen und eine Billiglösung mit Glasscheibe, Karton und Klebeband

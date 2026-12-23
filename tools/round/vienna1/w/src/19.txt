@@ -1,0 +1,72 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2258663/), fetched 23 Dec 2026:
+{
+ "title": "",
+ "F": {
+  "Color": [
+   "Search Color #aed5cf",
+   "Search Color #333333",
+   "Search Color #666666",
+   "Search Color #989898",
+   "Search Color #007a67"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311279"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×8,9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 226"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "dog"
+  ],
+  "Iconclass Codes": [
+   "34B11"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+t of the Wiener Werkstätte. ==Biography== Born in Nikolsburg in Moravia, Austria-Hungary (now Mikulov in the Czech Republic) in 1885, Jung attended the Kunstgewerbeschule in Vienna from 1901 to 1908, where he produced woodcuts, linocuts, lithographs, postcards and book images in a distinctive humorous, often bizarre, graphic style under tutors Carl Otto Czeschka, Bertold Löffler, Felician Myrbach and Alfred Roller. During his studies he published a book of colored woodcut
+
+Evidence strings:
+where he produced woodcuts, linocuts, lithographs, postcards and book images

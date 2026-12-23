@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/178535/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 99: Mutterglück",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #d63b2e",
+   "Search Color #d4c228",
+   "Search Color #82b872",
+   "Search Color #117b48"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Rudolf Kalvach (1883—1932)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/33"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9,1 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 73"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Rudolf Kalvach",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Rudolf_Kalvach (fetched 23 Dec 2026):
+eginn der insgesamt 16-teiligen Holzschnittserie Triester Hafenleben. An der Wiener Kunstgewerbeschule studierte er zuletzt bei Berthold Löffler. Im Juni 1908 absolvierte Rudolf Kalvach sein Studium. Am 21. April 1908 heirateten Rudolf Kalvach und Marie Klarer in Triest, wo vier Tage später ihre Tochter Olga zur Welt kam. Da Kalvachs Familie in Triest lebte, pendelte der Künstler regelmäßig zwischen Wien und der damals österreichischen Hafenstadt. Für die Kunstschau
+
+From https://de.wikipedia.org/wiki/Rudolf_Kalvach (fetched 23 Dec 2026):
+ der Wiener Kunstgewerbeschule studierte er zuletzt bei Berthold Löffler. Im Juni 1908 absolvierte Rudolf Kalvach sein Studium. Am 21. April 1908 heirateten Rudolf Kalvach und Marie Klarer in Triest, wo vier Tage später ihre Tochter Olga zur Welt kam. Da Kalvachs Familie in Triest lebte, pendelte der Künstler regelmäßig zwischen Wien und der damals österreichischen Hafenstadt. Für die Kunstschau 1908 in Wien entwarf Rudolf Kalvach sein berühmtes 
+
+Evidence strings:
+Mutterglück
+Am 21. April 1908 heirateten Rudolf Kalvach und Marie Klarer in Triest
+wo vier Tage später ihre Tochter Olga zur Welt kam

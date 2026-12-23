@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229934/), fetched 23 Dec 2026:
+{
+ "title": "Veranstaltungsplakat für einen \"Arnold Schönberg Abend\", Wiener Konzerthaus",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #541f0e",
+   "Search Color #ed796b",
+   "Search Color #d63b2e",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "printing press",
+   "Egge (Eugen) Sturm-Skrla (1894—1943)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129186/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1919"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 84 cm",
+   "Breite 58 cm"
+  ],
+  "Themes": [
+   "Music",
+   "3rd District: Landstraße"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Chamber_Symphony_No._1_%28Schoenberg%29 (fetched 23 Dec 2026):
+s baton. In 1913, Schoenberg again conducted the piece, as part of the famed Skandalkonzert, in which the heterodox tonalities of Schoenberg's Symphony and, more so, of his student Alban Berg's works incited the attendees to riot in protest and prematurely end the concert. Leopold Stokowski gave the work its US premiere with the Philadelphia Orchestra on 5 November 1915. The first British performance was on 6 May (or possibly on 16 April) 1921, at the Aeolian Hall, Lo
+
+Evidence strings:
+Arnold Schönberg Abend
+incited the attendees to riot in protest and prematurely end the concert

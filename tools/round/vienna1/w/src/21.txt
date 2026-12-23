@@ -1,0 +1,76 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/2258664/), fetched 23 Dec 2026:
+{
+ "title": "",
+ "F": {
+  "Color": [
+   "Search Color #427eb0",
+   "Search Color #ededed",
+   "Search Color #666666",
+   "Search Color #6abbd3",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "311280"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 227"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna Workshop",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "dog"
+  ],
+  "Iconclass Codes": [
+   "34B11"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+Moriz Jung (22 October 1885 – 11 March 1915) was an Austrian artist and graphic designer. He is best known for his work as part of the Wiener Werkstätte. ==Biography== Born in Nikolsburg in Moravia, Austria-Hungary (now Mikulov in the Czech Republic) in 1885, Jung attended the Kunstgewerbeschule in Vienna from 1901 to 1908, where he produced woodcuts, linocuts, lithographs, postcards and book images in a distinctive humorous, often bizarre, graph
+
+From https://de.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+ 1914 preisgekrönt. Für das Cabaret Fledermaus gestaltete er ein Programmheft und ein Plakat. Jung arbeitete an der grafischen Gestaltung zahlreicher Zeitschriften mit, zum Teil unter den Pseudonymen Nikolaus Burger (eine Anspielung auf seinen Heimatort) und Simon Mölzlagl. Für die Wiener Werkstätte entwarf er Postkarten und Bilderfolgen. Er starb als Soldat an der Karpatenfront. Der Kunstkritiker, Publizist, Verleger und Ausstellungsorganisator Arth
+
+Evidence strings:
+Born in Nikolsburg in Moravia, Austria-Hungary (now Mikulov in the Czech Republic)
+Nikolaus Burger (eine Anspielung auf seinen Heimatort)

@@ -1,0 +1,59 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/346410/), fetched 23 Dec 2026:
+{
+ "title": "Trabrennen im Prater - Eröffnungs-Meeting 1930 - Plakat",
+ "F": {
+  "Color": [
+   "Search Color #0d3b5a",
+   "Search Color #fee6c7",
+   "Search Color #f5d628",
+   "Search Color #d4c228",
+   "Search Color #795025",
+   "Search Color #989898",
+   "Search Color #73a0d1"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Jacob Weiner (1864—1940)",
+   "Printer"
+  ],
+  "Inventory number": [
+   "173434/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1930"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour print"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 93×60,5 cm"
+  ],
+  "Themes": [
+   "Prater",
+   "Sports",
+   "Animals",
+   "2nd District: Leopoldstadt"
+  ],
+  "Subjects": [
+   "poster",
+   "horse",
+   "wagon racing with two-wheeled vehicle, e.g.: chariot, sulky"
+  ],
+  "Iconclass Codes": [
+   "46B353",
+   "46C13141",
+   "43C21312"
+  ]
+ }
+}
+
+Evidence strings:
+Trabrennen im Prater - Eröffnungs-Meeting 1930

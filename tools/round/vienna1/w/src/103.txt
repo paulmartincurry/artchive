@@ -1,0 +1,59 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/27353/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die \"Graphische-Ausstellung und Kollektivausstellung Hans Hloucal\", Hagenbund, Zedlitzgasse 6",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #77733d",
+   "Search Color #007a67",
+   "Search Color #82b872",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Hans Hloucal (1888—1944)",
+   "Artist",
+   "Secession Ges.m.b.H.",
+   "Printer"
+  ],
+  "Inventory number": [
+   "200537/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "around",
+   "1924"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 68,4 cm",
+   "Breite 48 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Art of the Interwar Period",
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ]
+ }
+}
+
+Evidence strings:
+Kollektivausstellung Hans Hloucal

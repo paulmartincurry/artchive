@@ -1,0 +1,68 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179059/), fetched 23 Dec 2026:
+{
+ "title": "",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #0d3b5a",
+   "Search Color #82b872",
+   "Search Color #f5d628",
+   "Search Color #795025",
+   "Search Color #73a0d1"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Susi Singer (-Schinnerl) (1891—1955)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/163"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 9×14 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 212"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "female artists"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Susi Singer (-Schinnerl)",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Susi_Singer (fetched 23 Dec 2026):
+s. == Early life and education == Susi Singer was born Selma Rosa Singer in Vienna, Austria on October 26, 1894. Singer's childhood was fraught with the social and political tensions of that era, and she was partially disabled by a bone disease that had been exacerbated by malnutrition during and after World War I. However, Singer exhibited natural artistic talent from a young age, and she received a scholarship to study at the acclaimed Wi
+
+From https://en.wikipedia.org/wiki/Susi_Singer (fetched 23 Dec 2026):
+t era, and she was partially disabled by a bone disease that had been exacerbated by malnutrition during and after World War I. However, Singer exhibited natural artistic talent from a young age, and she received a scholarship to study at the acclaimed Wiener Werkstätte by the time she was seventeen. As a Viennese design community, the Wiener Werkstätte rejected mass production and favored a style of Modernism. Its founder, Joseph Hofmann, encouraged Singer to pursue the "applied art" of ceramic
+
+Evidence strings:
+she was partially disabled by a bone disease
+she received a scholarship to study at the acclaimed Wiener Werkstätte by the time she was seventeen

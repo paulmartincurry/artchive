@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/226984/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 7. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #e1f0dc",
+   "Search Color #333333",
+   "Search Color #593d1d",
+   "Search Color #77733d",
+   "Search Color #666666",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Josef Maria Auchentaller (1865—1949)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129054/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1900"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 185×95,5 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "1st District: Innere Stadt"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)",
+   "GND",
+   ":",
+   "Josef Maria Auchentaller"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Josef_Maria_Auchentaller (fetched 23 Dec 2026):
+ verließ sie aber 1905 gemeinsam mit den Künstlern der Klimt-Gruppe. Für diese Vereinigung, die den Beziehungen zwischen Wien und der zeitgenössischen Kunst eine völlig neue Ausrichtung geben sollte, gestaltete Auchentaller das Plakat und den Katalogumschlag der VII. Ausstellung (1900). Zur XIV. Secessionsausstellung (1902), auf der Max Klinger mit der Beethovenstatue vertreten war, schuf Auchentaller den großen Fries Freude schönen Götterfunken, der dem von Gustav Klimt realisiert
+
+Evidence strings:
+Plakat für die 7. Ausstellung der Secession
+gestaltete Auchentaller das Plakat und den Katalogumschlag der VII. Ausstellung (1900)
+185×95,5 cm

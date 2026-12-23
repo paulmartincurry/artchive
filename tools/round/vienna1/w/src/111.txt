@@ -1,0 +1,69 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/1284565/), fetched 23 Dec 2026:
+{
+ "title": "Plakat \"Shaw oder die Ironie\" - Vortrag Egon Friedell",
+ "F": {
+  "Color": [
+   "Search Color #d87f2d",
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #bababa",
+   "Search Color #593d1d",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Egon Schiele (1890—1918)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "304982"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 62,8×36,3 cm"
+  ],
+  "Inscription": [
+   "im Druck: S.10."
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "Sammlung Peschka"
+  ],
+  "Subjects": [
+   "head (human)",
+   "man",
+   "poster"
+  ],
+  "Iconclass Codes": [
+   "31A221",
+   "46B353"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Egon Schiele"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Egon_Friedell (fetched 23 Dec 2026):
+er seine Ausbildung in den Worten zusammen: === Berufliche Tätigkeiten === Ab 1906 trat er als Kabarettist und Conférencier in den Cabarets „Nachtlicht“ und „Hölle“ sowie im „Cabaret Fledermaus“ auf, dessen künstlerische Leitung er von 1908 bis 1910 übernahm. Felix Salten bemerkte: „Da stand nun Egon Friedell, Doktor der Philosophie, Hofnarr des Publikums und, wie die meisten Hofnarren, dem Gebieter weit überlegen.“ Gemeinsam mit Alfred Polgar veröffentl
+
+Evidence strings:
+Shaw oder die Ironie
+S.10.
+dessen künstlerische Leitung er von 1908 bis 1910 übernahm

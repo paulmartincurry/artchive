@@ -1,0 +1,84 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/329765/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 343: Erstbesteigung des Monte Domapozza in den Dolomiten",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #427eb0",
+   "Search Color #f58d2c",
+   "Search Color #989898",
+   "Search Color #593d1d",
+   "Search Color #333333",
+   "Search Color #28a4b3"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "165035"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing"
+  ],
+  "Dimensions": [
+   "Höhe 14 cm",
+   "Breite 9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Kunst fürs Kleinformat. Postkarten der Wiener Werkstätte”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 135"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "aircraft, aeroplane",
+   "mountains",
+   "mountain climbing, mountaineering"
+  ],
+  "Iconclass Codes": [
+   "46C36",
+   "25H11",
+   "43B16"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+ people." In 1914, he was called up for military service and in September was seriously injured in Galicia by a shot in the left thigh. As soon as he had recovered, he had to go back to the front and was killed in the winter-long Carpathian Battle on March 11, 1915, on the Manilowa Heights near the village of Łubne, south of Baligród. He was only 29 at the time but received recognition in numerous obituaries such as those in the Prager Tagblatt and Fremden-Blat
+
+From https://en.wikipedia.org/wiki/Moriz_Jung (fetched 23 Dec 2026):
+s soon as he had recovered, he had to go back to the front and was killed in the winter-long Carpathian Battle on March 11, 1915, on the Manilowa Heights near the village of Łubne, south of Baligród. He was only 29 at the time but received recognition in numerous obituaries such as those in the Prager Tagblatt and Fremden-Blatt newspapers. The latter said of him: "Jung was one of the most gifted caricaturists of the modern
+
+Evidence strings:
+Erstbesteigung des Monte Domapozza in den Dolomiten
+was killed in the winter-long Carpathian Battle on March 11, 1915
+He was only 29 at the time

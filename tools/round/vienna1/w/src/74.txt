@@ -1,0 +1,74 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/366778/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 40: Blumenkorb",
+ "F": {
+  "Color": [
+   "Search Color #333333",
+   "Search Color #feefdb",
+   "Search Color #82b872",
+   "Search Color #d4c228",
+   "Search Color #28a4b3",
+   "Search Color #989898",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Leopoldine Kolbe (1870—1912)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "197341"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1907"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "printing",
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 58"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "female artists"
+  ],
+  "Subjects": [
+   "flowers"
+  ],
+  "Iconclass Codes": [
+   "25G41"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Leopoldine_Kolbe (fetched 23 Dec 2026):
+rstellende Geometrie. In der Mal- und Zeichenschule von Franz Čižek war sie zwischen 1908 und 1912 provisorische Lehrerin. Für die Wiener Werkstätte (WW) fertigte Leopoldine Kolbe Postkartenentwürfe. Die sechs Karten zeigen florale Blumen- und Pflanzenarrangements in Körben und wurden als Werbematerial eingesetzt. Zum ersten Mal wurden die Karten auf dem Gartenfest der WW-Künstler am 6. und 7. Juni 1907 im Weyl’schen Dreher–Park verkauft. Die abgebildeten Blumenkörbe we
+
+From https://de.wikipedia.org/wiki/Leopoldine_Kolbe (fetched 23 Dec 2026):
+(WW) fertigte Leopoldine Kolbe Postkartenentwürfe. Die sechs Karten zeigen florale Blumen- und Pflanzenarrangements in Körben und wurden als Werbematerial eingesetzt. Zum ersten Mal wurden die Karten auf dem Gartenfest der WW-Künstler am 6. und 7. Juni 1907 im Weyl’schen Dreher–Park verkauft. Die abgebildeten Blumenkörbe werden gemeinhin von der Forschung als freie Interpretation der Produktlinien der Wiener Werkstätte, den Gitterkörben von Josef Hoffma
+
+Evidence strings:
+Blumenkorb
+Die sechs Karten zeigen florale Blumen- und Pflanzenarrangements in Körben
+auf dem Gartenfest der WW-Künstler am 6. und 7. Juni 1907

@@ -1,0 +1,70 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/229332/), fetched 23 Dec 2026:
+{
+ "title": "Plakat: Hotel Brioni",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #78211d",
+   "Search Color #333333",
+   "Search Color #d87f2d",
+   "Search Color #989898",
+   "Search Color #214e77",
+   "Search Color #427eb0"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Albert Berger (Kunstanstalt)",
+   "lithography institute",
+   "Alois Zapletal",
+   "Artist"
+  ],
+  "Inventory number": [
+   "129114/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 95,5 cm",
+   "Breite 58,5 cm"
+  ],
+  "Themes": [
+   "Hotel and Restaurant Industry",
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "woman",
+   "headscarf"
+  ],
+  "Iconclass Codes": [
+   "41D221(KOPFTUCH)"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+From https://en.wikipedia.org/wiki/Brijuni (fetched 23 Dec 2026):
+the Austrians built a strong fortress, "Fort Tegetthoff," on Veli Brijun Island Island, together with minor fortifications on some of the others. The Austro-Hungarian Navy abandoned the fortress, and in 1893 the Viennese business magnate Paul Kupelwieser bought the whole archipelago and began to create an exclusive beach resort. In 1900 Kupelwieser invited Robert Koch, the renowned microbiologist, to conduct his malaria eradication experiments on Brijuni. Koch and his associates
+
+From https://en.wikipedia.org/wiki/Brijuni (fetched 23 Dec 2026):
+of the others. The Austro-Hungarian Navy abandoned the fortress, and in 1893 the Viennese business magnate Paul Kupelwieser bought the whole archipelago and began to create an exclusive beach resort. In 1900 Kupelwieser invited Robert Koch, the renowned microbiologist, to conduct his malaria eradication experiments on Brijuni. Koch and his associates were successful, and in 1901 the island was declared malaria-free. The estate was supplemented with a harbour, water of the Istrian hills down under the sea, wonde
+
+Evidence strings:
+Plakat: Hotel Brioni
+in 1893 the Viennese business magnate Paul Kupelwieser bought the whole archipelago
+In 1900 Kupelwieser invited Robert Koch, the renowned microbiologist, to conduct his malaria eradication experiments

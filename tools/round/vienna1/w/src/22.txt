@@ -1,0 +1,73 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179085/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 678: Windhund",
+ "F": {
+  "Color": [
+   "Search Color #e1f0dc",
+   "Search Color #015c45",
+   "Search Color #44aa8b",
+   "Search Color #666666",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Moriz Jung (1885—1915)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/180"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1912"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,1×8,9 cm"
+  ],
+  "Info/Text": [
+   "Mehr dazu im Wien Museum Magazin-Beitrag",
+   "“Hochbegabt und voller Humor. Der Grafiker Moritz Jung”"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 226"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900"
+  ],
+  "Subjects": [
+   "dog"
+  ],
+  "Iconclass Codes": [
+   "34B11"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Moriz Jung",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+zumindest zwischen 600 und 1000 Karten von einem Motiv gedruckt. Motive, die gängiger waren, erlebten mehrere Auflagen. Die Karten hatten auch eine spezielle Rückseite mit dem Wiener Werkstätte-Logo, dem berühmten Doppel-W, gestaltet von Kolo Moser. Damit waren die Karten zugleich auch Werbemittel für die Wiener Werkstätte. Man darf übrigens nicht vergessen, dass Ansichtskarten nicht nur verschickt, sondern schon damals auch sehr häufig gesamme
+
+Evidence strings:
+Windhund
+dem berühmten Doppel-W, gestaltet von Kolo Moser

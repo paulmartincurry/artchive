@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/27314/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Ausstellung des Künstlerbundes Hagen im Künstlerhaus Göding (Mähren)",
+ "F": {
+  "Color": [
+   "Search Color #007079",
+   "Search Color #feefdb",
+   "Search Color #94c8bd",
+   "Search Color #989898",
+   "Search Color #333333",
+   "Search Color #d87f2d",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Ferdinand Michl (1877—1951)",
+   "Artist"
+  ],
+  "Inventory number": [
+   "200517/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1914"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63,1 cm",
+   "Breite 47,8 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Ferdinand Michl"
+  ]
+ }
+}
+
+From https://de.wikipedia.org/wiki/Hagenbund (fetched 23 Dec 2026):
+ch kein Zufall, dass sowohl 1911 als auch 1912 radikale junge Künstler wie Kokoschka, Kolig, Faistauer oder Schiele ausstellen durften. === Delogierung 1913 durch die Stadt Wien und Zeit bis 1920 === Die 1911 und 1912 gezeigten Werke vor allem von Kokoschka führten zu Negativreaktionen seitens der Funktionäre der Stadt Wien, die Gemeinde kündigte den Mietvertrag ab 1913 und der Hagenbund stand ohne eigenes Ausstellungshaus da. Eine unrühmliche Rolle soll in diesem Zusammenhang auch der Thronfolger Franz Ferdinand gespielt haben, der moderne Kunst völlig ablehnte. Di
+
+Evidence strings:
+Künstlerhaus Göding (Mähren)
+Die 1911 und 1912 gezeigten Werke vor allem von Kokoschka führten zu Negativreaktionen seitens der Funktionäre der Stadt Wien, die Gemeinde kündigte den Mietvertrag ab 1913

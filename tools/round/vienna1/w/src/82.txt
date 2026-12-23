@@ -1,0 +1,75 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/487642/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 289: Damenporträt",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #000000",
+   "Search Color #ededed",
+   "Search Color #d87f2d",
+   "Search Color #d63b2e",
+   "Search Color #77733d",
+   "Search Color #989898"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Egon Schiele (1890—1918)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "96726/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1910"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14×9 cm"
+  ],
+  "Literature": [
+   "Egon Schiele. Leben und Werk, Hauptautor: Alfred May (Hg.), 1968, S. 24, Kat.-Nr. 63",
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 120",
+   "Wien um 1900. Ausstellung veranstaltet vom Kulturamt der Stadt Wien (Katalog 14), Beiträge von: Franz Glück, 1964, S. 58, Kat.-Nr. 408"
+  ],
+  "Themes": [
+   "Fine Arts",
+   "Vienna around 1900",
+   "Vienna Workshop"
+  ],
+  "Subjects": [
+   "head-gear",
+   "woman",
+   "portrait"
+  ],
+  "Iconclass Codes": [
+   "41D221"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Egon Schiele",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+From https://magazin.wienmuseum.at/die-postkarten-der-wiener-werkstaette (fetched 23 Dec 2026):
+a in den Dolomiten, 1911, Wien Museum Springe zum Anfang des Bilder Slider PS Wer waren die wichtigsten Künstlerinnen und Künstler? US Am bekanntesten sind natürlich Oskar Kokoschka und Egon Schiele, wobei es von ihm nur drei Motive gab. Dann sind Bertold Löffler, der schon erwähnte Moriz Jung, József Divéky, Josef Hoffmann mit seinen Karten vom Cabaret Fledermaus oder Emil Hoppe mit vier Karten zur Kunstschau 1908 zu erwähnen. Und 
+
+Evidence strings:
+Damenporträt
+wobei es von ihm nur drei Motive gab

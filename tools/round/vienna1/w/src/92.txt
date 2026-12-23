@@ -1,0 +1,64 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/228049/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die 33. Ausstellung der Secession",
+ "F": {
+  "Color": [
+   "Search Color #fecea4",
+   "Search Color #015c45",
+   "Search Color #77733d",
+   "Search Color #5a5528",
+   "Search Color #117b48"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Otto Friedrich (1862—1937)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "printing press"
+  ],
+  "Inventory number": [
+   "129068/1"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1909"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63,1 cm",
+   "Breite 45,2 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Vienna around 1900",
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "the (nude) human figure; 'Corpo humano' (Ripa)"
+  ],
+  "Iconclass Codes": [
+   "31A"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Otto Friedrich",
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+Evidence strings:
+Plakat für die 33. Ausstellung der Secession

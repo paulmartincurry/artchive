@@ -1,0 +1,61 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/179020/), fetched 23 Dec 2026:
+{
+ "title": "Postkarte der Wiener Werkstätte Nr. 501: \"Der Wundervogel\"",
+ "F": {
+  "Color": [
+   "Search Color #feefdb",
+   "Search Color #333333",
+   "Search Color #d63b2e",
+   "Search Color #989898",
+   "Search Color #d4c228",
+   "Search Color #68ab59"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Josef (József) von Diveky (Divéky) (1887—1951)",
+   "Artist",
+   "Wiener Werkstätte",
+   "publishing house"
+  ],
+  "Inventory number": [
+   "101968/138"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "postcards"
+  ],
+  "Date": [
+   "1911"
+  ],
+  "Material": [
+   "paperboard"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe×Breite 14,4×9,3 cm"
+  ],
+  "Literature": [
+   "Postcards of the Wiener Werkstätte : A Catalogue Raisonné : Selections from the Leonard A. Lauder Collection, 2010, Abb. S. 179"
+  ],
+  "Themes": [
+   "Vienna Workshop",
+   "Fine Arts",
+   "Vienna around 1900",
+   "Childhood"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Josef (József) von Diveky (Divéky)",
+   "GND",
+   ":",
+   "Wiener Werkstätte"
+  ]
+ }
+}
+
+Evidence strings:
+Der Wundervogel

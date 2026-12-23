@@ -1,0 +1,63 @@
+Museum record (https://sammlung.wienmuseum.at/en/object/27309/), fetched 23 Dec 2026:
+{
+ "title": "Plakat für die Kunstausstellung des Wirtschaftsverbandes bildender Künstler, I., Maysederg. 4, 1917",
+ "F": {
+  "Color": [
+   "Search Color #fbf0a5",
+   "Search Color #593d1d",
+   "Search Color #ed796b",
+   "Search Color #989898",
+   "Search Color #78211d",
+   "Search Color #fdcdc6",
+   "Search Color #666666"
+  ],
+  "Artists/Producer": [],
+  "Name": [],
+  "Role": [
+   "Richard Harlfinger (1873—1948)",
+   "Artist",
+   "Albert Berger (Kunstanstalt)",
+   "Printer"
+  ],
+  "Inventory number": [
+   "200514/2"
+  ],
+  "Classification": [
+   "graphics, writings",
+   "Plakate"
+  ],
+  "Date": [
+   "1917"
+  ],
+  "Material": [
+   "paper"
+  ],
+  "Technique": [
+   "colour lithography"
+  ],
+  "Dimensions": [
+   "Höhe 63 cm",
+   "Breite 47,5 cm"
+  ],
+  "Themes": [],
+  "Exhibitions": [
+   "Fine Arts",
+   "1st District: Innere Stadt"
+  ],
+  "Subjects": [
+   "letters, alphabet, script"
+  ],
+  "Iconclass Codes": [
+   "49L1"
+  ],
+  "External Links": [
+   "GND",
+   ":",
+   "Albert Berger (Kunstanstalt)"
+  ]
+ }
+}
+
+Evidence strings:
+Kunstausstellung des Wirtschaftsverbandes bildender Künstler
+1917
