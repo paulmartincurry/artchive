@@ -176,7 +176,7 @@ C = [
  ('New Zealand', OC, r'New Zealand|Aotearoa|Māori|Maori'),
  ('Papua New Guinea', OC, r'Papua New Guinea|New Guinea|Sepik|New Ireland|New Britain|Massim|Trobriand|Admiralty Islands|Papuan Gulf|Huon Gulf|Bougainville|Abelam|Iatmul|Asmat'),
  ('Solomon Islands', OC, r'Solomon Islands'), ('Vanuatu', OC, r'Vanuatu|New Hebrides'), ('Fiji', OC, r'Fiji'),
- ('Samoa', OC, r'Samoa'), ('Tonga', OC, r'Tonga'), ('Cook Islands', OC, r'Cook Islands|Rarotonga'), ('New Caledonia', OC, r'New Caledonia|Kanak'),
+ ('American Samoa', OC, r'American Samoa'), ('Samoa', OC, r'Samoa'), ('Niue', OC, r'Niue\b'), ('Tonga', OC, r'Tonga'), ('Cook Islands', OC, r'Cook Islands|Rarotonga'), ('New Caledonia', OC, r'New Caledonia|Kanak'),
  ('Chile', LA, r'Easter Island|Rapa Nui'),
  ('United States', NA, r'Hawai'),
  ('Micronesia', OC, r'Caroline Island|Micronesia|Yap\b|Pohnpei|Chuuk'), ('Kiribati', OC, r'Kiribati|Gilbert Islands'), ('Nauru', OC, r'Nauru'), ('Tuvalu', OC, r'Tuvalu|Ellice Islands'), ('Marshall Islands', OC, r'Marshall Islands'),
@@ -217,6 +217,7 @@ OVERRIDE = {  # lines the rules get wrong, checked by hand
     'Europe (for the Ottoman market)': None, 'The Caucasus (Kazakh region)': None, 'South Georgia': None,
     'Carolingian, northern France': 'France', 'Carolingian, present-day France': 'France',
     'Byzantium, Russia, Moscow?, Byzantine period, 17th century': 'Russia', 'Magna Graecia (Southern Italy / Greece)': 'Italy',
+    'Samoa (American Samoa)': 'American Samoa',
     'Bath': 'United States',  # VAULT: The Schooner Jane of Bath, Maine (only 'Bath' line on 13 Dec 2026)
 }
 

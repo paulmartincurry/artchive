@@ -55,6 +55,7 @@ SHORT = {
     'Wellcome Collection, London': 'Wellcome Collection',
     'Lenbachhaus, Munich': 'Lenbachhaus',
     'Wien Museum, Vienna': 'Wien Museum',
+    'Museum of New Zealand Te Papa Tongarewa, Wellington': 'Te Papa',
     'Kunsthistorisches Museum, Vienna': 'Kunsthistorisches Museum',
     'National Galleries of Scotland, Edinburgh': 'National Galleries of Scotland',
     'Museo del Prado, Madrid': 'Museo del Prado',
