@@ -566,3 +566,14 @@ Moved word for word when CLAUDE.md reached 74,900 characters.
 - Reading Room: **retired 21 Nov 2026** (Paul: the Writing wall replaces it). The link and menu item are hidden; the view code was removed on 13 Dec 2026 (Housekeeping above; take it from git history before that date). What it held for the record: a book is one shelf in one mood. Titles are in `RR_BOOK_TITLES` in `index.html`. A mood with fewer than four pieces on a shelf joins the nearest mood's book on that shelf (`RR_NEAREST`); the pieces keep their own tags. There are no catch-all books.
 
 - (Next up, duplicate of Design principles) The maker-tool code behind `setLens()` is still in index.html, unreachable: strip it in its own careful pass.
+
+## Paul's five picks, 22 Dec 2026
+
+Paul answered the "decisions waiting on you" doc with "Go with all five". Launch work comes first; none of the five holds it up.
+
+- **Medium lines in American spelling.** `tools/notes/spelling/medium.py --apply` changed 874 medium lines (colour, aluminium, jewellery and so on) and kept each holder's own wording in `mediumOriginal`, which the build leaves out of the site files. Titles keep the holder's spelling. Because a search for "watercolour" and one for "watercolor" then gave different results, `SPELL_FOLD` in index.html (used by `normalizeSearchStr`) reads both spellings as one word.
+- **Grammar of Ornament, the held plate.** The plate the book calls "Savage Tribes No. 3" is on the site as Clubs, an Adze and a Paddle from the Pacific, Plate III (VAULT-24438). The book's title is in `titleOriginal` and the note names the three objects from the book's own list. Script and sources: `tools/round/design3/add_plate3.py`.
+- **`vectors.mjs --new`.** Keeps the meaning vectors already made and reads only works that have none; the neighbours are worked out again for every work, which takes about 17 minutes.
+- **The last 277 SMK and Taipei copies** wait until after launch.
+- **Te Papa key** and **the Vienna round** (Wien Museum and MAK): under way, logged when they land.
+- Running the round tools again also filled `place` on 629 "kinds" works that had none and movements on 32 of them.

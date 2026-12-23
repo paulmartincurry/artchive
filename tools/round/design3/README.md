@@ -34,7 +34,8 @@ Every plate carries `designShelf` (Ornament, Pattern, Colour plates). Verneuil i
 
 - Jones plates 1, 33, 40, 45: already on the site.
 - Jones plate 37: the scan shows the book gutter and a blank foot of the page.
-- Jones, "Savage Tribes No. 3": left out for its period title.
+- Jones, "Savage Tribes No. 3": left out for its period title, then added on 22 Dec 2026 on Paul's word as "Clubs, an Adze and a Paddle
+  from the Pacific, Plate III", with the book's title in `titleOriginal` (`add_plate3.py`).
 - Type specimens: the Commons category "Type specimens" is biology. Still needs a source.
 
 ## Checks
