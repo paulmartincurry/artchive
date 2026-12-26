@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "made": "2026-12-19T23:59:00Z",
+ "made": "2026-12-26T12:00:17Z",
  "letters": [
   {
    "date": "2026-12-29",
@@ -37,7 +37,8 @@
     "VAULT-872": "God sits enthroned between Mary and John the Baptist, with Adam and Eve at the edges and a crowd adoring a lamb below. Jodocus Vijd and his wife Lysbette paid for it, and it was installed in 1432. One panel, the Just Judges, was stolen in 1934. It is still missing.",
     "VAULT-904": "Two saints in gold lower a dead knight into his tomb, while above them his soul rises to Christ in swirling clouds. Two people to find: the priest who signed the contract in 1586 is at the right, reading, and the boy at the left is El Greco's son Jorge Manuel. It still hangs in the church it was made for.",
     "VAULT-2170": "A young mother cradles a sleeping child inside a golden patterned column, while an aged woman stands stooped beside them, covering her face. Klimt finished it in 1905 and showed it in Berlin that year as The Three Ages. He had been a founder of the Vienna Secession and its first president."
-   }
+   },
+   "intro": "Klimt laid real gold leaf over oil paint after seeing the mosaics at Ravenna. Whistler painted the gold sparks of a falling firework, went to court over the picture and came out bankrupt. For the last week of the year we pulled together works full of gold."
   },
   {
    "date": "2027-01-01",
@@ -46,7 +47,8 @@
     1931,
     1931
    ],
-   "why": "Public Domain Day and launch: the Class of 2027 lands this morning. If the round slips, swap to Theme: New Year."
+   "why": "Public Domain Day and launch: the Class of 2027 lands this morning. If the round slips, swap to Theme: New Year.",
+   "intro": "Work published in 1931 comes out of copyright in the United States this morning. It belongs to everyone now, so we are spending this letter in that one year."
   },
   {
    "date": "2027-01-05",
@@ -81,7 +83,8 @@
     "VAULT-1513": "Fireworks burst in the night sky over Ryōgoku Bridge and a river crowded with small boats. The print's date seal reads the eighth month of 1858. Hiroshige died that same year, aged 62, in the great cholera epidemic in Edo, and Hiroshige II finished the series.",
     "VAULT-3834": "Perseus grapples the coils of a dark sea serpent while Andromeda stands chained and naked beside them. In the year of this study, Morris's firm became Morris & Co. Burne-Jones designed stained glass for it, and later tapestries, to the end of his career.",
     "VAULT-928": "A woman in a striped robe sleeps on desert sand beside a mandolin and a water jug, while a lion sniffs at her under a full moon. Rousseau showed it in 1897 and tried to sell it to the mayor of his hometown. The mayor said no. Olga Guggenheim gave it to the Museum of Modern Art."
-   }
+   },
+   "intro": "Epiphany is on Wednesday, so this week we followed the blue. It is in a panel painted for King Richard II, on the walls of a chapel in Padua, and in the turban of the girl with the pearl."
   },
   {
    "date": "2027-01-08",
@@ -118,7 +121,8 @@
     "VAULT-16994": "The sixth day of Creation: God pulls Eve from Adam's side. It is the first of the 41 prints in Hans Holbein's Dance of Death.",
     "VAULT-11504": "A road runs into flat fields under a glowing pink dawn, with a single star still in the sky. It is the moment night gives way to day. Chełmoński lived in Paris until 1887, then settled at Kuklówka and turned more and more to landscape.",
     "VAULT-8305": "It belonged to Henry Probasco of Cincinnati by 1873, and it was sold with his collection in New York in 1877. Florence Lathrop Field gave it to the Art Institute in 1894."
-   }
+   },
+   "intro": "It is the first full week of the year, so this week we went back to the start. God pulls Eve from Adam's side, a sun comes up over Le Havre, and a king tells the White Rabbit where to begin."
   },
   {
    "date": "2027-01-12",
@@ -154,13 +158,46 @@
     "VAULT-13813": "This is a husu, a panel worn on the back of a Korean official's robe. The design showed rank. Four pairs of cranes were kept for a civil official.",
     "VAULT-21531": "Red roofs and rocks jut in jagged shapes against flat bright blue sea. Václav Špála went to Dalmatia in 1910 for medical treatment, and he painted a series of seaside landscapes there.",
     "VAULT-4670": "Red and black words of every size crash across the program for a small Dada evening. Van Doesburg and Schwitters printed it in 1922. That was the year Van Doesburg moved to Weimar to put his case to the Bauhaus."
-   }
+   },
+   "intro": "Kites go up across India this week for Makar Sankranti, so we went looking for red. One is a square Malevich called a peasant woman. One is a dragon Hokusai made for a festival float when he was past eighty."
   },
   {
    "date": "2027-01-15",
    "kind": "nation",
    "subject": "India",
-   "why": "Lohri, Makar Sankranti and Pongal fall this week."
+   "why": "Lohri, Makar Sankranti and Pongal fall this week.",
+   "intro": "Lohri, Makar Sankranti and Pongal all fall this week, so we spent it in India. We found an emperor on an hourglass throne, a tiger hunt you have to search for, and a line from Tagore about a bird that wishes it were a cloud.",
+   "ids": [
+    "LIT-4343",
+    "LIT-5213",
+    "LIT-4123",
+    "VAULT-1772",
+    "VAULT-467",
+    "VAULT-1671",
+    "VAULT-312",
+    "VAULT-466",
+    "VAULT-1653",
+    "VAULT-218",
+    "VAULT-320",
+    "VAULT-1776",
+    "VAULT-1662",
+    "VAULT-051",
+    "VAULT-1771"
+   ],
+   "notes": {
+    "VAULT-1772": "Jahangir sits on an hourglass throne and hands a book to a white-bearded Sufi shaikh, while kings wait below. Look at the lower left corner: Bichitr painted himself there, holding up a picture. His James I of England is copied from a portrait brought to the emperor as a gift.",
+    "VAULT-467": "A four-armed woman in a saffron robe stands on lotuses. Look at what she holds: a book, rice, cloth and prayer beads. She was first published unsigned, as the figure of the Mother. Tagore thought of calling it Mother of Bengal, and Sister Nivedita renamed it Bharat Mata.",
+    "VAULT-1671": "Look for the hunters. They are tiny, hidden with the tigers in a jungle that fills the whole picture. The tiger appears more than once: it mauls a servant on the right and charges Umed Singh, who is shooting from a platform, on the left. An inscription dates the hunt to 1787 and names the painter.",
+    "VAULT-312": "Four lions stand back to back on a round base carved with a wheel and animals. It was all cut from a single block, to top Ashoka's column at Sarnath. An engineer dug it out in 1904 to 1905. In 1947 it became the model for India's state emblem.",
+    "VAULT-466": "Shakuntala stops on a forest path and looks back, as if pulling a thorn from her foot, while her friends walk on. She is really looking for Dushyanta. Ravi Varma was fifty. He had opened a press to print cheap copies of his pictures, and by 1901 it was deep in debt.",
+    "VAULT-1653": "The many-armed Goddess rides a white lion into battle against an army of demons. The demon's name is written on the page, and the story is in the eighth chapter of the Devi Mahatmya. The museum points out that Hanuman, the monkey god, is fighting for her too.",
+    "VAULT-218": "A red tulip grows on a yellow ground with a small butterfly beside it. Mansur painted for the Mughal emperor Jahangir, who visited Kashmir in 1620. Around then he painted at least a hundred flowers from the valley. People still debate which species this tulip is.",
+    "VAULT-320": "Akbar holds court under a green canopy, ringed by courtiers, musicians and horses. This is from the official chronicle of his reign, which he commissioned himself. Its historian said it took seven years. At least forty-nine artists painted the original manuscript.",
+    "VAULT-1776": "Akbar stands in white with a golden halo, beside a lion and a calf lying peacefully together. There are cherubs in the clouds above. Govardhan's father had been a minor painter in the imperial workshop. Govardhan joined it under Akbar and was still working in the reign of Shah Jahan.",
+    "VAULT-1662": "A crowd of men, women and children stands on a hillside, pointing up at the eclipse. The back carries the seal of Abdur Rahman Chughtai, one of Pakistan's leading twentieth-century artists. It passed to his son Arif after he died in 1975, and the Freer acquired it in 2017.",
+    "VAULT-051": "Look under the dancer's foot. There is a small figure there, holding a serpent in his left hand and pointing up at Shiva with his right. The bronze stands 113 centimeters high. The Cleveland Museum of Art bought it in 1930 from C. T. Loo, a dealer in New York.",
+    "VAULT-1771": "Inayat Khan lies wasted on his cushions, the day before he died. Jahangir called him one of his closest servants, addicted to opium and wine. The emperor was so struck by his state that he ordered the court artists to record it. Balchand wrote his own name on the fold of the sheet over the bedpost."
+   }
   },
   {
    "date": "2027-01-19",
@@ -193,7 +230,8 @@
     "VAULT-2096": "The painting Anxiety dates from 1894. Two years later, in 1896, the year he moved to Paris, Munch made a lithograph and a woodcut of the same motif. This is the woodcut, an impression printed by Lassally in black ink on thin proofing paper.",
     "VAULT-199": "Saturn bites into the body of his son, gripping it in both hands. Goya painted it on the wall of his own dining room, one of six pictures there, in a house outside Madrid he bought in 1819. He titled none of them. They stayed on the plaster for fifty years, until Baron Émile d'Erlanger had them transferred to canvas and gave them to the Spanish state.",
     "VAULT-3623": "Manet drew this raven's head for the cover and bookplate of Mallarmé's 1875 French translation of Poe's The Raven."
-   }
+   },
+   "intro": "Edgar Allan Poe was born on this day in 1809. Manet drew the raven for a French edition of his poem, and Beardsley drew the black cat. This week we gave the color to the birds, and to the company they keep."
   },
   {
    "date": "2027-01-22",
@@ -230,13 +268,48 @@
     "VAULT-24199": "A man's bed tips and throws him out into the night, and he falls through the dark onto a weathervane. In the closing panel the dreamer wakes and regrets the Welsh rarebit, a cheese-on-toast dish. McCay used the same formula for Little Nemo.",
     "VAULT-13029": "A pale hand rises out of a dark swirl of ink, fingers spread, with a tangled shape writhing below. The gilt-edged sheet was taken from one of Hugo's albums, now in the Bibliothèque nationale de France. Hugo wrote the title himself, Le Rêve, along the bottom.",
     "VAULT-6653": "An angel tells the sleeping Pope Sergius that Bishop Lambert has been murdered and Hubert must replace him, and holds out Lambert's mitre and crozier. Now look in the far distance: on the steps of old Saint Peter's, Sergius hands them to Hubert."
-   }
+   },
+   "intro": "This week we went to sleep. A demon sits on a woman's chest, a lion sniffs at a sleeper in the desert, and a bed throws a man out into the night because of what he had for supper."
   },
   {
    "date": "2027-01-25",
    "kind": "nation",
    "subject": "Scotland",
-   "why": "Burns Night."
+   "why": "Burns Night.",
+   "intro": "Tonight is Burns Night. We have the poet himself, painted by a friend, and the words to Auld Lang Syne. Around him we put a skating minister, two fishwives and a king and queen found on the Isle of Lewis.",
+   "ids": [
+    "LIT-645",
+    "LIT-706",
+    "VAULT-21216",
+    "VAULT-21185",
+    "VAULT-802",
+    "VAULT-2753",
+    "VAULT-21228",
+    "VAULT-21202",
+    "VAULT-18620",
+    "VAULT-9256",
+    "VAULT-10989",
+    "VAULT-21194",
+    "VAULT-21196",
+    "VAULT-2974",
+    "VAULT-19291",
+    "VAULT-21281"
+   ],
+   "notes": {
+    "VAULT-21216": "This is Robert Burns, in a brown coat and striped waistcoat, looking aside. He became a close friend of the man painting him. Alexander Nasmyth gave up portraits completely in 1792 and turned to landscape.",
+    "VAULT-21185": "A minister in black glides on one skate across a gray frozen loch, hat on, arms folded. He is the Reverend Robert Walker, a friend of the painter, on Duddingston Loch. The picture dates from about 1795. It passed down through Walker's family, and practically nobody knew of it until 1949.",
+    "VAULT-802": "Two Newhaven fishwives pose outdoors beside a basket, in striped skirts, aprons and headscarves. They carried fish in creels to Edinburgh to sell. Hill was a painter and Adamson an engineer, and they made around 3,000 prints together in four years. It ended with Adamson's death in 1848.",
+    "VAULT-2753": "A crowned king sits with a sword across his knees, beside a queen with her hand to her cheek. Both are wide-eyed. They are two of 94 pieces found on the Isle of Lewis in 1831, most of them carved from walrus ivory. They are commonly thought to come from Trondheim in Norway.",
+    "VAULT-21228": "A man lies on a green bank above a loch, and a ghostly crowd fills the clouds and peaks above him. He is the poet of the title. Look beside him for his hat and an open book. John Faed had begun painting miniatures at nine.",
+    "VAULT-21202": "Here is the city from a hill in evening light: spires, a castle, monuments, people out strolling. David Roberts was born just outside Edinburgh and made his name with views of the Middle East. A visit home with the painter Clarkson Stanfield led to this one.",
+    "VAULT-18620": "The quarrel is over a changeling boy. Look for him hiding behind Titania. Paton painted it in 1849 from Act II of A Midsummer Night's Dream, and when it was shown in Edinburgh in 1850 it was called the painting of the season. Lewis Carroll counted 165 fairies in it.",
+    "VAULT-9256": "Staffa is an island in the Hebrides, off the west coast of Scotland, linked with the Gaelic hero Fingal. Turner went there in 1831. He painted the moment the low sun broke through the rain clouds.",
+    "VAULT-21194": "Sheep cross deep snow under bare trees, with a low orange sun behind them. Farquharson painted three versions of this scene, and this is the smallest. The image was used on Christmas cards for more than 30 years.",
+    "VAULT-21196": "The annual May fair at Pitlessie in Fife is packed with stalls, soldiers, children and animals. David Wilkie grew up in the village and painted this at 19. Its success let him move to London, where he was based for the rest of his career.",
+    "VAULT-2974": "Coburn had gone back to Edinburgh to make a series that would picture Robert Louis Stevenson's book about the city, Edinburgh: Picturesque Notes. This one was plate I of Camera Work, number 15, in July 1906. In the same period he began to study photogravure printing.",
+    "VAULT-19291": "Duncanson painted Loch Long after traveling to Scotland and Great Britain in 1865. He was one of the few nineteenth-century African American artists to receive international recognition.",
+    "VAULT-21281": "Pink peonies stand in a silver pot against wavy bands of orange and black. Mackintosh was born in Glasgow, and we know him first as an architect and designer. Later in life he grew disillusioned with architecture. He worked mostly in watercolor, often together with his wife, Margaret Macdonald."
+   }
   },
   {
    "date": "2027-01-29",
@@ -272,9 +345,10 @@
     "VAULT-212": "A towering rock face fills the scroll, with a thin waterfall at one side and a tiny packhorse train along the bottom. The scroll is over two meters tall. It may be the only surviving work by Fan Kuan. His signature is half hidden in the trees, and nobody found it until 1958.",
     "VAULT-276": "Dark granite peaks rise over mist drifting through pines, with a house among the trees. Jeong Seon painted it in late May 1751, in what is now central Seoul. South Korea made it a National Treasure in 1984. It was donated to the National Museum of Korea after 2020.",
     "VAULT-525": "Four wiry birds perch on a line above a hand crank. Klee had been teaching at the Bauhaus for a year when he made it. In 1933 the Nazis declared it degenerate and seized it from the Alte Nationalgalerie. In 1939 it sold to a Berlin dealer for $120, and the Museum of Modern Art bought it that same year."
-   }
+   },
+   "intro": "Parts of Chen Rong's dragon scroll are spattered with ink that was flung or blown onto the paper. Fan Kuan hid his name in the trees, and nobody found it until 1958. This week is all black, from a mountain painted about the year 1000 to Klee's four wiry birds."
   }
  ],
- "picked": "20 Dec 2026: ids are a hand-checked pool, best first; Fill it takes ten from it (no maker twice). India, Scotland and 1931 fill from the data, which matches exactly.",
+ "picked": "26 Dec 2026: India and Scotland now carry hand-checked pools too, and every letter has a draft opening. Fill it takes ten from a pool (no maker twice). 1931 fills from the data once the Class of 2027 lands.",
  "notesVoice": "Letter-only wording of each note: same facts as the site note, written as sharing (Paul, 20 Dec 2026). The site note is unchanged."
 }
