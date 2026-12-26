@@ -41,6 +41,12 @@ module.exports = async (d, parts, out) => {
     }
   });
 
+  await part('slowyes', async () => {   // iPhone Safari asks before it downloads; the page drops the file after 4 seconds (index.html, save())
+    if (!('promptWait' in d)) return;
+    for (const [w, t] of [[0, 'at once'], [8000, 'after 8 seconds']]) { await openWork('VAULT-049'); await tap(DL); await d.wait(900); d.promptWait = w; d.prompts.length = 0; const g = await newFile(45000, () => tap('.pv-dl [data-k=web]')); const p = d.prompts.length; let x = null; if (g) x = dims(g.f); rec('download', `saying yes to the prompt ${t}`, p ? !!(g && x[1] && x[3]) : null, { prompted: !!p, file: g && path.basename(g.f), px: x && x[1] + 'x' + x[2] }); await d.shot('slowyes-' + w); }
+    d.promptWait = 0;
+  });
+
   await part('save', async () => {
     await openWork('VAULT-554'); await tap(SV); await d.wait(800);
     const on = () => d.js(() => state.savedIds.has('VAULT-554'));

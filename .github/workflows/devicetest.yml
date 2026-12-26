@@ -19,7 +19,7 @@ jobs:
           - { engine: webkit-phone }
           - { engine: webkit-desktop }
           - { engine: safari }
-          - { engine: ios, parts: 'save download' }
+          - { engine: ios, parts: 'save download slowyes' }
           - { engine: ios, parts: 'studio canvas' }
     runs-on: macos-26
     timeout-minutes: 45
