@@ -186,7 +186,7 @@ def main():
             # A thin note or a short line makes a poor search snippet: add who, when and where.
             tail = ', '.join(x for x in ([title] if is_lit else []) + [maker, w.get('dateLabel'), None if is_lit else w.get('museum')] if x and x.lower() not in desc.lower())
             if tail:
-                desc = (desc.rstrip('.') + ('' if desc.rstrip()[-1:] in '!?' else '.') + f' {tail}.') if desc else tail
+                desc = (desc.rstrip('.').rstrip(' ,;:—–-') + ('' if desc.rstrip()[-1:] in '!?' else '.') + f' {tail}.') if desc else tail
         desc = snippet(desc)
         img = '' if is_lit else (w.get('imageUrl') or '')
         page_img = img if img.startswith('http') else ('../' + img if img else '')
