@@ -11,13 +11,17 @@ function dims(f) {   // width, height and kind from the file's own bytes
 }
 module.exports = async (d, parts, out) => {
   const R = []; const rec = (area, what, ok, note) => { R.push({ engine: d.name, area, what, ok, note: note == null ? '' : typeof note === 'string' ? note : JSON.stringify(note) }); console.log(`${ok === true ? 'PASS' : ok === false ? 'FAIL' : 'NOTE'} [${area}] ${what}${note == null ? '' : ' :: ' + (typeof note === 'string' ? note : JSON.stringify(note))}`); fs.writeFileSync(path.join(out, 'results.json'), JSON.stringify(R, null, 1)); };
-  const look = (s, txt, go) => d.js((s, txt, go) => { const e = [...document.querySelectorAll(s)].find(e => { const r = e.getBoundingClientRect(); return r.width && r.height && (!e.checkVisibility || e.checkVisibility()) && (!txt || (e.innerText || '').trim().toLowerCase().startsWith(txt.toLowerCase())); }); if (!e) return null; const r = e.getBoundingClientRect(), fixed = e.closest('.pv-ph-bar,.pv-rm-rail,.pv-rm-top,header,.pv-dl'), seen = r.top >= 60 && r.bottom <= innerHeight - 66; if (go && !seen && !fixed) e.scrollIntoView({ block: 'center' }); return [r.x + r.width / 2, r.y + r.height / 2, r.width, r.height, r.x, r.y, seen || !!fixed]; }, s, txt || '', !!go);
-  const box = async (s, txt) => { let b = await look(s, txt, 1); if (!b || b[6]) return b; for (let i = 0, y = null; i < 12; i++) { await d.wait(250); b = await look(s, txt); if (!b || b[5] === y) break; y = b[5]; } return b; };   // the page scrolls smoothly, so wait until it has stopped
+  const look = (s, txt, go) => d.js((s, txt, go) => {
+    const e = [...document.querySelectorAll(s)].find(e => { const r = e.getBoundingClientRect(); return r.width && r.height && (!e.checkVisibility || e.checkVisibility()) && (!txt || (e.innerText || '').trim().toLowerCase().startsWith(txt.toLowerCase())); }); if (!e) return null;
+    const hit = () => { const r = e.getBoundingClientRect(), h = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !!h && (e.contains(h) || h.contains(e) && h.tagName === 'LABEL'); };
+    if (go && !hit()) { let p = e.parentElement; while (p && !(p.scrollHeight > p.clientHeight + 4 && /auto|scroll/.test(getComputedStyle(p).overflowY))) p = p.parentElement; const r = e.getBoundingClientRect(), want = innerHeight - 90 - Math.min(r.height / 2, 60); if (p) p.scrollTo({ top: p.scrollTop + r.y + r.height / 2 - want, behavior: 'instant' }); else e.scrollIntoView({ block: 'center', behavior: 'instant' }); }
+    const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2, r.width, r.height, r.x, r.y, hit()]; }, s, txt || '', !!go);
+  const box = async (s, txt) => { let b = await look(s, txt, 1), y = null; for (let i = 0; b && i < 10 && b[5] !== y; i++) { y = b[5]; await d.wait(200); b = await look(s, txt); } if (b && !b[6]) console.log('  (covered: ' + s + ')'); return b; };   // measured until it has stopped moving
   const tap = async (s, txt) => { const b = await box(s, txt); if (!b) throw new Error('nothing to tap: ' + s + ' ' + (txt || '')); await d.tap([b[0], b[1]]); return b; };
   const until = async (fn, ms, ...a) => { const t = Date.now(); for (;;) { let v; try { v = await d.js(fn, ...a); } catch (e) { v = null; } if (v) return v; if (Date.now() - t > ms) return null; await d.wait(300); } };
   const newFile = async (ms, act) => { d.clearFiles(); await act(); const t = Date.now(); while (Date.now() - t < ms) { await d.wait(500); if (d.onPrompt) await d.onPrompt(); const f = d.files(); if (f.length) return { f: f[0], ms: Date.now() - t }; } return null; };
   const openWork = async (id) => { await d.goto('#w/' + id); const ok = await until((id) => window.__pvRestReady && document.getElementById('lightbox').classList.contains('open') && state.currentList[state.activeWorkIndex] && state.currentList[state.activeWorkIndex].id === id && document.getElementById('lbImage').naturalWidth > 0, 45000, id); await d.wait(1200); return ok; };
-  const DL = d.phone ? '.pv-ph-bar [data-k=dl]' : '#lbHighResLink', SV = d.phone ? '.pv-ph-bar [data-k=save]' : '#lbSaveBtn', ST = d.phone ? '.pv-ph-bar [data-k=studio]' : '#studioDoorBtn, .pv-sd-btn';
+  const DL = d.phone ? '.pv-ph-bar [data-k=dl]' : '#lbHighResLink', SV = d.phone ? '.pv-ph-bar [data-k=save]' : '#lbSaveBtn', ST = d.phone ? '.pv-ph-bar [data-k=studio]' : '.pv-sd-btn';
   const part = async (name, fn) => { if (parts.length && !parts.includes(name)) return; const t = Date.now(); try { await fn(); } catch (e) { rec(name, 'could not finish', null, String(e.message || e).slice(0, 300)); try { await d.shot(name + '-stuck'); } catch (x) {} } console.log(`  (${name}: ${Math.round((Date.now() - t) / 1000)} s)`); };
 
   await part('download', async () => {
@@ -65,8 +69,10 @@ module.exports = async (d, parts, out) => {
     const n0 = await d.js(() => state.savedIds.size); if (d.phone) { const tr = await box('.pv-rm-tg'); await d.tap(tr); await d.wait(800); await d.shot('studio-tray'); }
     await tap('.pv-rm-put'); await d.wait(1500); const n1 = await d.js(() => state.savedIds.size); rec('studio', 'Save this keeps the made picture', n1 === n0 + 1); await d.shot('studio-saved');
     await d.goto(''); await until(() => window.__pvRestReady, 40000); await d.wait(1000); rec('studio', 'the made picture survives a reload', await d.js((n) => state.savedIds.size === n && [...state.savedIds].some(i => /-MADE-/.test(i)) && (state.minedClips || []).some(c => /-MADE-/.test(c.id)), n1));
-    // details: draw a box with a finger
-    await openWork('VAULT-554'); await tap(ST); await d.wait(3000); await tap('.pv-rm-t[data-tool=details]'); await until(() => document.querySelector('.pv-details:not([hidden]) .pv-de-wrap img, .pv-details:not([hidden]) .pv-de-wrap canvas'), 15000); await d.wait(2500);
+    rec('studio', 'the original painting is still in the library after its made version was saved', await d.js(() => WORKS.some(w => w.id === 'VAULT-554')));
+    await d.goto('?q=nighthawks'); await until(() => window.__pvRestReady && state.currentList.length < 500, 30000); await d.wait(5000); await d.shot('studio-search-after'); rec('studio', 'and a search for it still finds it', await d.js(() => state.currentList.some(w => w.id === 'VAULT-554')), await d.js(() => { const m = /\d+ works?/.exec(document.body.innerText); return m && m[0]; }));
+    // details: draw a box with a finger, on another painting
+    await openWork('VAULT-049'); await tap(ST); await d.wait(3000); await tap('.pv-rm-t[data-tool=details]'); await until(() => document.querySelector('.pv-details:not([hidden]) .pv-de-wrap img, .pv-details:not([hidden]) .pv-de-wrap canvas'), 15000); await d.wait(2500);
     const w = await box('.pv-details:not([hidden]) .pv-de-wrap'); const a = [w[4] + w[2] * .45, w[5] + w[3] * .4], z = [w[4] + w[2] * .75, w[5] + w[3] * .85]; await d.drag(a, z, { n: 14 }); await d.wait(800); const bx = await d.js(() => JSON.stringify(pvDetails.boxes)); const B = JSON.parse(bx)[0]; rec('studio', 'Details: a dragged box lands where the finger went', !!B && Math.abs(B[0] - .45) < .05 && Math.abs(B[1] - .4) < .06 && Math.abs(B[2] - .75) < .05, bx); await d.shot('details-box');
   });
 
@@ -86,7 +92,9 @@ module.exports = async (d, parts, out) => {
     await d.drag(P(.68, .68), P(.3, .4), { n: 3, quick: 1 }); await d.wait(500); let p2 = (await S())[0]; rec('canvas', 'a fast flick keeps hold of it', near(p2.x, p1.x - .38, .05) && near(p2.y, p1.y - .28, .05), { to: [p2.x, p2.y], want: [+(p1.x - .38).toFixed(2), +(p1.y - .28).toFixed(2)] });
     // undo, redo
     console.log('  bar:', JSON.stringify(await d.js(() => [...document.querySelectorAll('.pv-cv-hist button')].map(b => b.dataset.a + (b.disabled ? ' off' : ' on') + [...'xy'].map(k => Math.round(b.getBoundingClientRect()[k]))))));
-    await tap('.pv-cut [data-a=undo]'); await d.wait(500); let u = (await S())[0]; rec('canvas', 'Undo steps back one move', near(u.x, p1.x, .01) && near(u.y, p1.y, .01), [u.x, u.y]);
+    await tap('.pv-cut [data-a=undo]'); await d.wait(500); let u = (await S())[0];
+    if (near(u.x, p2.x, .01)) { rec('canvas', 'the first tap on Undo right after a flick is heard', false, 'needed a second tap'); await tap('.pv-cut [data-a=undo]'); await d.wait(500); u = (await S())[0]; } else rec('canvas', 'the first tap on Undo right after a flick is heard', true);
+    rec('canvas', 'Undo steps back one move', near(u.x, p1.x, .01) && near(u.y, p1.y, .01), [u.x, u.y]);
     await tap('.pv-cut [data-a=redo]'); await d.wait(500); u = (await S())[0]; rec('canvas', 'Redo puts it back', near(u.x, p2.x, .01), [u.x, u.y]);
     await tap('.pv-cut [data-a=undo]'); await tap('.pv-cut [data-a=undo]'); await d.wait(600); u = (await S())[0]; rec('canvas', 'Undo twice returns to the start', near(u.x, p0.x, .01) && near(u.s, p0.s, .01), [u.x, u.y]);
     c = await C();
