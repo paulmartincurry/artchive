@@ -1,145 +1,170 @@
 {
- "week": "2026-12-20",
- "made": "2026-12-19T20:46:47Z",
+ "week": "2026-12-27",
+ "made": "2026-12-26T12:00:17Z",
  "letters": [
   {
    "kind": "colour",
-   "name": "Midnight blue",
-   "hex": "#1d2d50",
+   "name": "Gold leaf",
+   "hex": "#c9a23f",
    "ids": [
-    "VAULT-507",
-    "VAULT-898",
-    "VAULT-535",
-    "VAULT-3316",
-    "VAULT-426",
+    "LIT-1513",
+    "LIT-1639",
+    "VAULT-392",
+    "VAULT-185",
     "VAULT-381",
-    "VAULT-20654",
-    "VAULT-20802",
-    "VAULT-554",
-    "VAULT-20904",
-    "VAULT-1711",
-    "VAULT-6751",
-    "VAULT-135",
-    "VAULT-074",
-    "VAULT-1683",
-    "VAULT-2389",
-    "VAULT-3078",
-    "VAULT-4675",
-    "VAULT-2024",
-    "VAULT-2178",
-    "VAULT-2986"
+    "VAULT-2407",
+    "VAULT-7323",
+    "VAULT-2804",
+    "VAULT-8527",
+    "VAULT-084",
+    "VAULT-934",
+    "VAULT-872",
+    "VAULT-904",
+    "VAULT-2170",
+    "VAULT-391",
+    "VAULT-268",
+    "VAULT-2295"
    ],
-   "why": "The longest night is Monday, 21 December."
-  },
-  {
-   "kind": "theme",
-   "subject": "Snow",
-   "ids": [
-    "VAULT-7253",
-    "VAULT-2226",
-    "VAULT-2763",
-    "VAULT-1175",
-    "VAULT-7285",
-    "VAULT-2986",
-    "LIT-489",
-    "LIT-333",
-    "LIT-2603",
-    "VAULT-7227",
-    "VAULT-7222",
-    "VAULT-7182",
-    "VAULT-15330",
-    "VAULT-20732"
-   ],
-   "why": "Solstice week, and most of the country has its first real snow by now."
-  },
-  {
-   "kind": "nation",
-   "subject": "Norway",
-   "ids": [
-    "VAULT-2096",
-    "VAULT-389",
-    "LIT-2446",
-    "LIT-4641",
-    "VAULT-2817",
-    "VAULT-20732",
-    "VAULT-20744",
-    "VAULT-20738",
-    "VAULT-20740",
-    "VAULT-20748",
-    "VAULT-6628",
-    "VAULT-9516",
-    "VAULT-20741",
-    "VAULT-9573",
-    "VAULT-2754",
-    "VAULT-6751"
-   ],
-   "why": "Winter light: Munch, Dahl, Balke, Nansen's Farthest North."
+   "notes": {
+    "VAULT-392": "A couple embrace at the edge of a flowered meadow, wrapped in robes of gold. The gold is real: leaf, with silver and platinum, laid over the oil. Klimt took it up after seeing the Byzantine mosaics at Ravenna in 1903, and his father had been a gold engraver. The Austrian government bought the painting unfinished when it was shown in Vienna in 1908.",
+    "VAULT-185": "A white-bearded god crouches inside a blazing sun and reaches down with a golden compass to measure the void. Blake colored each print by hand, so no two are alike, and he made many. He tinted the last one in bed, only weeks before his death.",
+    "VAULT-381": "Golden sparks of a falling firework drift through blue-green smoke over dark water. The display was at Cremorne Gardens in London. This is the painting John Ruskin attacked in print and Whistler sued him over. Whistler won a farthing, and the costs left him bankrupt.",
+    "VAULT-2407": "This is the earliest known Western depiction of Christ dead on the cross. Gero, Archbishop of Cologne, commissioned it, and he died in 976. The gold sun behind the figure came much later: Canon Heinrich Mering gave it in 1683, along with the marble altar it stands in.",
+    "VAULT-7323": "The Mother of God presses her cheek to the Child's. Angelos Akotantos worked in Heraklion, on Crete, and was very wealthy. Much of what we know about him comes from his will of 1436. He painted the Virgin and Child in this pose many times; it came from Byzantine models.",
+    "VAULT-2804": "A nude girl with arms raised stands before a golden sun halo and a deep blue night sky. Gallen-Kallela made the gilded frame himself, as an altarpiece, and it served as one at his daughter's baptism. While he was painting it, in March 1895, his first child, Impi Marjatta, died of diphtheria.",
+    "VAULT-8527": "Napoleon sits facing us on his imperial throne, in red velvet and ermine, with a laurel wreath and a scepter in each hand. It hung at the Salon of 1806. Look at the shield at top right: it carries the arms of Italian states, so the picture may first have been meant for an Italian client. It went to the Invalides in 1832.",
+    "VAULT-084": "Mary and the Child sit enthroned between saints, with God the Father and angels above. Raphael was about twenty-one when he painted it for a convent in Perugia. The children are fully clothed, which the nuns may have asked for. J. Pierpont Morgan bought it for a record price.",
+    "VAULT-934": "A yellow Christ hangs on the cross in an autumn landscape, with three Breton women in white caps seated at its foot. Gauguin painted it at Pont-Aven in 1889. The winter before, he had left Van Gogh in Arles after little more than two months there.",
+    "VAULT-872": "God sits enthroned between Mary and John the Baptist, with Adam and Eve at the edges and a crowd adoring a lamb below. Jodocus Vijd and his wife Lysbette paid for it, and it was installed in 1432. One panel, the Just Judges, was stolen in 1934. It is still missing.",
+    "VAULT-904": "Two saints in gold lower a dead knight into his tomb, while above them his soul rises to Christ in swirling clouds. Two people to find: the priest who signed the contract in 1586 is at the right, reading, and the boy at the left is El Greco's son Jorge Manuel. It still hangs in the church it was made for.",
+    "VAULT-2170": "A young mother cradles a sleeping child inside a golden patterned column, while an aged woman stands stooped beside them, covering her face. Klimt finished it in 1905 and showed it in Berlin that year as The Three Ages. He had been a founder of the Vienna Secession and its first president.",
+    "VAULT-391": "Adele Bloch-Bauer sits almost dissolved in gold and silver patterns. Only her face and hands are painted naturally. Her husband ordered the portrait in 1903, and Klimt made over a hundred sketches before he finished it in 1907. The Nazis stole it in 1941. Her husband's niece won it back in 2006.",
+    "VAULT-268": "One massive, gnarled cypress spreads its dark branches across gold leaf, above blue rocks and water. The panels began as four sliding doors and were remounted later as screens, which helps explain the breaks in the image. Some scholars give it to Eitoku's younger brother.",
+    "VAULT-2295": "Huge blue-gray waves curl over on a gold ground, their crests like claws. Kōrin moved to Edo in 1704, where well-paid commissions were easier to find. There he studied ink paintings by the monks Sesshū and Sesson, and people see their influence in this screen. Ten years earlier his spending had forced him to pawn his things."
+   },
+   "intro": "Klimt laid real gold leaf over oil paint after seeing the mosaics at Ravenna. Whistler painted the gold sparks of a falling firework, went to court over the picture and came out bankrupt. For the last week of the year we pulled together works full of gold.",
+   "why": "New year, icons, Klimt. Goes out Tuesday the 29th."
   },
   {
    "kind": "year",
    "span": [
-    1893,
-    1893
+    1931,
+    1931
    ],
    "ids": [
-    "VAULT-262",
-    "VAULT-108",
-    "VAULT-386",
-    "VAULT-6751",
-    "VAULT-422",
-    "VAULT-349",
-    "VAULT-896",
-    "LIT-4445",
-    "VAULT-404",
-    "VAULT-424",
-    "VAULT-058",
-    "VAULT-1839",
-    "VAULT-3883",
-    "VAULT-401",
-    "VAULT-5840"
+    "VAULT-2041",
+    "VAULT-6399",
+    "VAULT-6379"
    ],
-   "why": "The year of The Scream, The Banjo Lesson and the Rouen Cathedrals."
+   "notes": {
+    "VAULT-2041": "Alfred Stieglitz was sixty-seven when he made this print in 1931. The next year he hung recent photographs of Georgia O'Keeffe in a forty-year retrospective of 127 of his works. This one came to the Art Institute of Chicago with the Alfred Stieglitz Collection.",
+    "VAULT-6399": "Crowds of shoppers fill a market street on the Lower East Side. Myers painted it in 1931, the year his Street Shrine won the Altman Prize. He won it again in 1937.",
+    "VAULT-6379": "Two faces break into angular planes of yellow, pink and black. The Corcoran Gallery of Art bought it in 1979 and showed it in Modernism: Designing a New World in 2007."
+   },
+   "intro": "Work published in 1931 comes out of copyright in the United States this morning. It belongs to everyone now, so we are spending this letter in that one year.",
+   "why": "Public Domain Day and launch, Friday the 1st. Only three works from 1931 are on the site today; the rest land that morning. If they slip, use New Year instead."
+  },
+  {
+   "kind": "theme",
+   "subject": "New Year",
+   "ids": [
+    "LIT-1696",
+    "LIT-3357",
+    "LIT-3179",
+    "LIT-537",
+    "VAULT-1515",
+    "VAULT-24403",
+    "VAULT-3107",
+    "VAULT-17747",
+    "VAULT-9746",
+    "VAULT-18787",
+    "VAULT-7525",
+    "VAULT-13250",
+    "VAULT-8946"
+   ],
+   "notes": {
+    "VAULT-1515": "Foxes gather at night under a big bare tree, with small flames glowing by their heads. More are crossing the dark fields behind. This is number 118 in One Hundred Famous Views of Edo. A wealthy priest paid for the whole series in advance. He was in love with the publisher's daughter.",
+    "VAULT-24403": "This is a New Year card cut from black paper: a small temple, a rocky crag and trees inside an oval wreath, with an eagle perched on top. Runge signed and dated it for 1 January 1800. His mother had taught him to cut silhouettes as a boy.",
+    "VAULT-3107": "A man and a woman kneel at low tables making prints for the New Year, with a large black screen of big characters behind them. Hokusai was in his mid-sixties. These prints, called surimono, asked a lot of the block cutter, above all in carving the poems in relief.",
+    "VAULT-17747": "A household gets ready for the New Year. Women chase rats with a broom, clean the tatami mats and fix paper lanterns. Look at the center, where a young man is being carried off.",
+    "VAULT-9746": "A grinning boy in a feathered hat and ragged finery holds up a tambourine. Luks painted him around the time of the exhibition of the Eight, the group who set themselves against careful academic drawing and modeling.",
+    "VAULT-18787": "A family gathers in a palace court, with children everywhere. Six French tapestries reached the Chinese court in 1766, and the Qianlong emperor then ordered his own in the French style from Suzhou. This one probably hung in the Hall of Cultivating the Mind in the Forbidden City.",
+    "VAULT-7525": "A town lies under a deep midnight sky. It is Abbeville in northern France, near where Cazin was born and where he spent his last decades. He had trained at the Free School of Drawing in Paris, which taught its students to draw from memory.",
+    "VAULT-13250": "The holiday is over. A discarded Christmas tree lies in the snow, among bare trees and wooden houses. Burchfield made this the same year as Church Bells Ringing, which has a Christmas tree in it too. Christmas was his favorite holiday."
+   },
+   "intro": "On the last night of the year, the foxes of Edo gather under one bare tree. That is Hiroshige. This week we pulled together the other ways people have seen a year out: scrubbing the house, cutting a card from black paper, ringing the bells.",
+   "why": "The stand-in for Friday if the 1931 works are late."
+  },
+  {
+   "kind": "nation",
+   "subject": "Japan",
+   "ids": [
+    "LIT-536",
+    "LIT-1966",
+    "LIT-4337",
+    "LIT-2865",
+    "VAULT-203",
+    "VAULT-201",
+    "VAULT-420",
+    "VAULT-265",
+    "VAULT-2284",
+    "VAULT-1499",
+    "VAULT-101",
+    "VAULT-206",
+    "VAULT-2300",
+    "VAULT-268",
+    "VAULT-2262"
+   ],
+   "notes": {
+    "VAULT-203": "Fuji's red-brown peak stands above white clouds. Look lower: red lightning flashes across the dark slopes. Hokusai was about seventy when the series came out. The blocks were damaged soon after, and a later printing changed the sky and added pine trees from a new block.",
+    "VAULT-201": "A giant skeleton reaches across two of the three sheets. Kuniyoshi set the scene in the ruined manor of the warlord Taira no Masakado, whose rebellion was put down in 939. The princess is Masakado's daughter. The man she is trying to frighten is the emperor's official, sent to look for surviving conspirators.",
+    "VAULT-420": "People in kimono stand in shadow outside a lit building, where courtesans sit behind red bars. Find the three lanterns: Ōi hid her name across them, marked O, i and Ei. She was Hokusai's daughter and worked beside him. Few of her works survive.",
+    "VAULT-265": "The wind god carries his bag of wind on the left. The thunder god, green, has a ring of drums on the right. Kōrin made the screens as a close copy of an earlier pair by Sōtatsu. A later owner painted flowers on the back, and the two sides have since been separated.",
+    "VAULT-2284": "A black rooster stands under a nandina bush heavy with red berries. Jakuchū began the series in 1758, at forty-two, in memory of his parents and his youngest brother. He finished thirty paintings of animals and plants, plus three of the Shaka Triad, and gave them all to the temple Shōkoku-ji.",
+    "VAULT-1499": "Look at the robe. The courtesan stands in for the goddess Benzaiten, and the other six Gods of Good Fortune are on what she wears, one of them reporting sins to Enma, King of Hell. The word for longevity runs across it in gold and silver. Kyōsai painted this composition again and again.",
+    "VAULT-101": "People hurry across a wooden bridge in heavy slanting rain, with one raft out on the river. Hiroshige began One Hundred Famous Views of Edo in 1856, the year he became a monk. A priest in love with the publisher's daughter paid for the series. Hiroshige died of cholera in 1858.",
+    "VAULT-206": "Three women crowd together in patterned kimonos, one holding a fan. They were a geisha and two teahouse waitresses known around Edo, and by tradition the waitresses were fifteen and sixteen. This first printing names all three. Only two copies of it are believed to survive.",
+    "VAULT-2300": "A circle, a triangle and a square, in ink, side by side. Sengai left no title and no inscription, only his signature. In English it is often called The Universe. He was a Rinzai monk who spent the second half of his life at Shōfuku-ji in Fukuoka, the first Zen temple in Japan.",
+    "VAULT-268": "One massive, gnarled cypress spreads its dark branches across gold leaf, above blue rocks and water. The panels began as four sliding doors and were remounted later as screens, which helps explain the breaks in the image. Some scholars give it to Eitoku's younger brother.",
+    "VAULT-2262": "A man stands on a rocky outcrop and casts his lines into the Fuji River at Kajikazawa. The first impressions were printed in blue alone. Color came later: a red jacket for the fisherman and his son, a green-to-yellow wash on the rocks and, in some, a streak of pink in the sky."
+   },
+   "intro": "Hokusai was about seventy when he put lightning at the foot of Mount Fuji. His daughter Ōi hid her name in three lanterns. This week we stayed in Japan, with them and with the witch, the rooster and the old pond.",
+   "why": "New Year is the big holiday there, and it is one of our deepest shelves."
   }
  ],
  "posts": {
   "colour": {
-   "name": "Midnight blue",
-   "hex": "#1d2d50",
+   "name": "Gold leaf",
+   "hex": "#c9a23f",
    "ids": [
-    "VAULT-507",
-    "VAULT-898",
-    "VAULT-535",
-    "VAULT-3316",
-    "VAULT-426",
+    "VAULT-392",
+    "VAULT-185",
     "VAULT-381",
-    "VAULT-20654",
-    "VAULT-20802",
-    "VAULT-554",
-    "VAULT-20904",
-    "VAULT-1711",
-    "VAULT-6751",
-    "VAULT-135",
-    "VAULT-074",
-    "VAULT-1683",
-    "VAULT-2389",
-    "VAULT-3078",
-    "VAULT-4675",
-    "VAULT-2024",
-    "VAULT-2178",
-    "VAULT-2986"
+    "VAULT-2407",
+    "VAULT-7323",
+    "VAULT-2804",
+    "VAULT-8527",
+    "VAULT-084",
+    "VAULT-934",
+    "VAULT-872",
+    "VAULT-904",
+    "VAULT-2170",
+    "VAULT-391",
+    "VAULT-268",
+    "VAULT-2295"
    ]
   },
   "lookcloser": {
-   "id": "VAULT-257",
-   "why": "Hundreds of small scenes in one panel; the series exists for this."
+   "id": "VAULT-904",
+   "why": "Two people to find: the priest who signed the contract, reading at the right, and the boy at the left, who is El Greco's son."
   },
   "deepcut": [
-   "VAULT-2226",
-   "VAULT-20738"
+   "VAULT-1515",
+   "VAULT-24403"
   ]
  },
  "pins": {
-  "count": 39,
+  "count": 35,
   "boards": [
    "Art Nouveau",
    "Art by color",
@@ -164,25 +189,26 @@
   {
    "h": "Searches that came up short",
    "items": [
-    "Only three searches were counted this month (William Blake, Virgil, cat), and all three came back strong. Nothing to fix yet."
+    "Santa Claus: only a few answers, led by the \"Is There a Santa Claus?\" letter. The picture people mean is Thomas Nast's Merry Old Santa Claus (1881), which is old enough to be free. A small round of Nast before next December would answer it.",
+    "Ten searches this week and that was the only gap. Ice skating, Sydney Parkinson, Christmas, dog, winter and the rest came back strong."
    ]
   },
   {
    "h": "Curator inbox",
    "items": [
-    "Mail to curator.theartchive@gmail.com isn't forwarded to your Gmail yet, so I can't see it. Turn on forwarding in that account and I'll watch it every Saturday."
+    "Nothing from readers, no rights mail, no creations this week."
    ]
   },
   {
    "h": "Public Domain calendar",
    "items": [
-    "Class of 2027 (died 1956): Emil Nolde, Lyonel Feininger, Alexander Rodchenko, Marie Laurencin and Josef Hoffmann for art; A. A. Milne, Walter de la Mare, Robert Walser, Bertolt Brecht, Gottfried Benn and P\u00edo Baroja for writing, plus Park Hon-young, Muhammad Husayn Haykal and K\u014dtar\u014d Takamura from outside Europe. The round lands 1 January."
+    "The Class of 2027 is ready and lands the morning of 1 January. The next check of the calendar is Saturday 2 January."
    ]
   },
   {
    "h": "The guard",
    "items": [
-    "Live on every pull request since today. First run on main passed."
+    "The last five runs on main all passed."
    ]
   }
  ]
