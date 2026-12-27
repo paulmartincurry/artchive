@@ -96,6 +96,36 @@
       const m = /^https:\/\/([^/]+)\//.exec(u), k = m && MAP[m[1]], b = k && base();
       return b ? b + k + '/' + u.slice(m[0].length) : u;
     };
+    /* When a museum's picture fails to load, the same <img> asks for our own copy, before the tile, the open work
+       or a strip hears of the failure (a tile whose picture fails is taken off the wall and out of search). If our copy
+       fails too, they hear of it as before (27 Dec 2026). */
+    let ids = null, idsN = -1; const dead = new Set();   // our copies that failed too
+    const idOf = function (img, u) {
+      const L = window.SEED_WORKS || [];
+      if (L.length !== idsN) {
+        ids = new Map(); idsN = L.length;
+        for (const w of L) if (/^VAULT-\d+$/.test(w.id)) for (const k of [w.thumbUrl, w.highResUrl, w.imageUrl]) if (k) ids.set(k, w.id);
+      }
+      const b = ids.has(u) ? null : img.closest('button[data-id^="VAULT-"]');   // a strip's small file has its own address
+      return ids.get(u) || (b && /^VAULT-\d+$/.test(b.dataset.id) ? b.dataset.id : null);
+    };
+    /* true when the failure is dealt with: our copy is on its way */
+    window.pvOurCopy = function (img) {
+      const u = img.getAttribute('src') || '';
+      if (!/^https:/.test(u)) return false;
+      if (u.startsWith(window.pvFiles + 'screen/')) {
+        if (!img.complete) return true;   // the museum file's failure, heard late: ours is still loading
+        dead.add(u); return false;
+      }
+      if (img.hasAttribute('srcset') && !img.dataset.fellBack) return false;   // setTileImage tries the holder's full file first
+      const id = idOf(img, u), ours = id && window.pvFiles + 'screen/' + id + '.webp';
+      if (!ours || dead.has(ours)) return false;
+      img.src = ours;
+      return true;
+    };
+    document.addEventListener('error', function (e) {
+      if (e.target && e.target.tagName === 'IMG' && window.pvOurCopy(e.target)) e.stopImmediatePropagation();
+    }, true);
   })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -5149,6 +5179,7 @@ html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
           }
         }
         img.addEventListener('error', () => {
+          if (window.pvOurCopy(img)) return;   // a tile lifted off the page while the wall is redrawn: the page's own listener can't hear it
           article.style.display = 'none';
           w._broken = true;
         });
