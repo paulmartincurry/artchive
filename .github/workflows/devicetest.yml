@@ -4,7 +4,7 @@ name: Device test
 on:
   push:
     branches: [claude/project-thread-rcac4l]
-    paths: ['tools/devicetest/**', '.github/workflows/devicetest.yml']
+    paths: ['tools/devicetest/run-all.txt']
 permissions:
   contents: read
 concurrency:
@@ -54,7 +54,7 @@ jobs:
           fi
           for p in ${{ matrix.parts || 'save download studio canvas' }}; do node run.js ${{ matrix.engine }} $p 2>&1 | tee -a walk.log || true; done
       - if: always()
-        run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null; du -sh tools/devicetest/out || true
+        run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null; true
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "${{ matrix.engine }}${{ matrix.parts && '-' || '' }}${{ matrix.parts }}", path: tools/devicetest/out, retention-days: 7 }
