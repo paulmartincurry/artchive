@@ -148,7 +148,11 @@ blind = len(fails) > 0.8 * max(1, len(res))
 def candidates(u):
     m = re.match(r'https://(\d)\.api\.artsmia\.org/(.*)', u)
     if m: return [f'https://{n}.api.artsmia.org/{m.group(2)}' for n in range(7) if str(n) != m.group(1)]
-    if u.startswith('https://cdn.loc.gov/service/'): return ['https://tile.loc.gov/storage-services/' + u[20:]]
+    # The Library's Cloudflare can hold a copy without the header for a year (27 Dec 2026); a ?v=2 asks for a fresh one.
+    if u.startswith('https://cdn.loc.gov/service/'):
+        t = 'https://tile.loc.gov/storage-services/' + u[20:]
+        return [t, t + '?v=2']
+    if u.startswith('https://tile.loc.gov/storage-services/') and '?' not in u: return [u + '?v=2']
     if u.startswith('http://'): return ['https://' + u[7:]]
     return []
 fixes = {}
@@ -206,7 +210,7 @@ if APPLY and fixes and not blind:
         if not c: continue
         oldu = w['imageUrl']; w['imageUrl'] = c
         if w.get('highResUrl') == oldu: w['highResUrl'] = c
-        note = f"Redraw check {today}: imageUrl moved from {oldu} to {c}, the same file from the holder's other server, which sends the CORS header the tools need."
+        note = f"Redraw check {today}: imageUrl moved from {oldu} to {c}, the same file at another address of the holder, which sends the CORS header the tools need."
         w['auditNote'] = (w.get('auditNote', '').rstrip() + ' ' + note).strip()
     open(P, 'w', encoding='utf8').write(raw[:a] + json.dumps(W, ensure_ascii=False, separators=(',', ':')) + raw[b:])
     print('applied', len(fixes), 'fixes to data/works.js; run tools/build_pages.py')
