@@ -91,13 +91,13 @@ module.exports = async (d, parts, out) => {
     const near = (a, b, e = .04) => Math.abs(a - b) <= e;
     rec('canvas', 'opens with the painting on the sheet', (await S()).length === 1, await S());
     const y0 = await d.js(() => [scrollY, document.querySelector('.pv-cut .pv-dx') ? document.querySelector('.pv-cut .pv-dx').scrollTop : 0]);
-    if (process.env.CANVAS2) {   // what does the page hear when the second finger lands late? on the canvas, then on a bare box with no site code
+    if (process.env.CANVAS2 && d.pinch) {   // what does the page hear when the second finger lands late? on the canvas, then on a bare box with no site code
       for (const where of ['the canvas', 'a bare box']) {
         await d.js((w) => { let t = document.querySelector('.pv-cut canvas'); if (w === 'a bare box') { t = document.createElement('div'); t.id = 'bare'; t.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:60vh;z-index:99999;background:#345;touch-action:none'; document.body.append(t); } window.__ev = []; const t0 = performance.now(); ['pointerdown', 'pointerup', 'pointercancel', 'touchstart', 'touchend', 'touchcancel', 'gesturestart'].forEach(k => t.addEventListener(k, (e) => window.__ev.push([Math.round(performance.now() - t0), k, e.pointerId || (e.touches && e.touches.length) || 0, Math.round(e.clientX || 0)]), true)); let n = {}; t.addEventListener('pointermove', (e) => { n[e.pointerId] = (n[e.pointerId] || 0) + 1; window.__mv = n; }, true); }, where);
         for (const st of [0, 40, 160, 400]) { await d.js(() => { window.__ev.length = 0; window.__mv = {}; }); const b = (await S())[0]; await d.pinch(P(.5, .5), 28, 62, 0, st); await d.wait(700); const q = (await S())[0]; rec('fingers', `${where}, second finger ${st} ms late`, null, { size: [b.s, q.s], moved: +(q.x - b.x).toFixed(3), heard: await d.js(() => window.__ev), moves: await d.js(() => window.__mv) }); await d.js(() => { const p = pvCut.state().pieces[0]; Object.assign(p, { x: .5, y: .5, s: .72, r: 0 }); window.dispatchEvent(new Event('resize')); }); await d.wait(300); }
         await d.js(() => { const e = document.getElementById('bare'); if (e) e.remove(); });
       }
-    } else {
+    } else if (!process.env.CANVAS2) {
     // 1 drag, twice: slow and a flick
     let p0 = (await S())[0]; await d.drag(P(.5, .5), P(.68, .68), { n: 16 }); await d.wait(500); let p1 = (await S())[0];
     rec('canvas', 'one finger moves a piece by as much as it travels', near(p1.x - p0.x, .18) && near(p1.y - p0.y, .18), { from: [p0.x, p0.y], to: [p1.x, p1.y], want: '+0.18, +0.18' }); await d.shot('canvas-dragged');

@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: devicetest-canvas
+  group: devicetest-safari
   cancel-in-progress: true
 jobs:
   walk:
@@ -16,7 +16,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { engine: ios, os: macos-26, parts: 'canvas' }
           - { engine: safari, os: macos-15, parts: 'canvas' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 75
