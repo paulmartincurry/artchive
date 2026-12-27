@@ -449,6 +449,17 @@
     cbody.querySelector('.pv-cut-res').addEventListener('error', (e) => { const b = e.target.closest && e.target.closest('button'); if (b) b.remove(); }, true);   // a picture that won't load can't come in either
     let qt = 0; const qel = cbody.querySelector('.pv-cut-q');
     qel.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { Q = qel.value.trim(); QN = 12; QL = null; results(); }, 220); });
+    /* typing (27 Dec 2026): on a phone the keyboard covers the page instead of shrinking it, so the search box sat under it.
+       While the box has the keyboard the panel is held to the part of the screen still in view (html.pv-typing, index.html). */
+    const VV = window.visualViewport, dx = root.querySelector('.pv-dx'), de = document.documentElement; let tt = 0;
+    const seen = () => { de.style.setProperty('--vv-top', VV.offsetTop + 'px'); de.style.setProperty('--vv-h', VV.height + 'px'); };
+    qel.addEventListener('focus', () => { clearTimeout(tt); if (!VV || !TOUCH || !matchMedia('(max-width: 720px)').matches || de.classList.contains('pv-typing')) return;
+      seen(); de.classList.add('pv-typing'); dx.scrollTop = 0; VV.addEventListener('resize', seen); VV.addEventListener('scroll', seen); });
+    const typed = () => { if (!de.classList.contains('pv-typing')) return; de.classList.remove('pv-typing'); VV.removeEventListener('resize', seen); VV.removeEventListener('scroll', seen);
+      dx.scrollTop += qel.getBoundingClientRect().top - root.querySelector('.pv-dx-pv').getBoundingClientRect().bottom - 12; };   // the results, just under the sheet
+    qel.addEventListener('blur', () => { clearTimeout(tt); tt = setTimeout(typed, 160); });   // after the tap that took the focus has landed
+    qel.addEventListener('keydown', (e) => { if (e.key === 'Enter' && TOUCH) qel.blur(); });
+    cbody.addEventListener('click', (e) => { if (e.target.closest('[data-add], [data-cut]')) qel.blur(); });   // a picked piece: show it on the sheet
     /* a result can be dragged to its place as well as tapped */
     const dropAt = (e) => { const r = cv.getBoundingClientRect(); return [clamp((e.clientX - r.left) / r.width, .02, .98), clamp((e.clientY - r.top) / r.height, .02, .98)]; };
     cbody.addEventListener('dragstart', (e) => { const b = e.target.closest && e.target.closest('.pv-cut-res button'); if (!b) return; DRAGGED = b.dataset.cut ? { id: b.dataset.cut, name: b.dataset.cutn } : { id: b.dataset.add }; e.dataTransfer.effectAllowed = 'copy'; e.dataTransfer.setData('text/plain', b.getAttribute('aria-label') || ''); });

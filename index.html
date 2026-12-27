@@ -4004,7 +4004,7 @@ html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
   </div>
 
 
-  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=75f1554ef8') + '"><\/script>');</script>
+  <script>/* wall.js from GitHub Pages on openartchive.com (20 Dec 2026, bandwidth: see pvDataHost) */document.write('<script src="' + window.pvDataUrl('data/wall.js?v=b34b83383e') + '"><\/script>');</script>
   <script id="pvRestLoader">
     // Wall first (3 Dec 2026): data/wall.js above holds the works the wall is likely to show first; the rest of the
     // library (data/rest.js) loads right after the wall is up and is merged in behind it (window.__pvAddRest).
@@ -5446,7 +5446,7 @@ html:root .pv-dx-side select[data-pszsel] { margin: -12px 0 0; }
     function parseAicRecord(rec, stream) {
       if (!rec || !rec.image_id) return null;
       const imgUrl = `https://www.artic.edu/iiif/2/${rec.image_id}/full/843,/0/default.jpg`;
-      const highResUrl = `https://www.artic.edu/iiif/2/${rec.image_id}/full/1686,/0/default.jpg`;
+      const highResUrl = `https://www.artic.edu/iiif/2/${rec.image_id}/full/3000,/0/default.jpg`;
 
       const title = (rec.title || '').trim();
       const classStr = rec.classification_title || '';
@@ -8020,9 +8020,10 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       function pushUnique(item) {
         if (!item || !item.id || seenIds.has(item.id)) return;
         const k = `${normalizeKey(item.title || '')}|${normalizeKey(item.artist || '')}`;
-        if (!item.isDetailClip && seenKeys.has(k)) return;
+        const kept = item.isDetailClip || item.isDetail;   // a made piece or a detail never stands in for the work it came from: brackets are stripped here, so "Nighthawks (Duotone)" was taking Nighthawks out of the library (27 Dec 2026)
+        if (!kept && seenKeys.has(k)) return;
         seenIds.add(item.id);
-        if (!item.isDetailClip) seenKeys.add(k);
+        if (!kept) seenKeys.add(k);
         merged.push(item);
       }
 
@@ -10572,7 +10573,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/lossy-page1-\d+px-[^/]+$/.test(u)) return w.highResUrl || null;   // Commons TIFF renderings: the stored 1,920 px file
     if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\//.test(u)) return null;   // already the original
     if (/iiifod\.npm\.gov\.tw/.test(u)) return w.highResUrl || null;
-    if (/www\.artic\.edu\/iiif\//.test(u)) return w.highResUrl || null;   // Chicago refuses anything over its public size (1,686 px or less): its full-size address is the big one (2 Dec 2026)   // Taipei refuses upscaling: its full file is the big one
+    if (/www\.artic\.edu\/iiif\//.test(u)) return w.highResUrl || null;   // Chicago gives at most 3,000 px on the long side and refuses more: its full-size address is the big one (27 Dec 2026)   // Taipei refuses upscaling: its full file is the big one
     if (/iiif\.discovernewfields\.org/.test(u)) return w.highResUrl || null;
     if (/risdmuseum\.cdn\.picturepark\.com\/d\//.test(u)) return w.highResUrl || null;   // RISD: the 3,000 px JPEG is the big one   // Newfields (IIIF 3) refuses upscaling: its full file is the big one
     if (/expodelivery\.bsz-bw\.de\/iiif\//.test(u)) return w.highResUrl || null;   // Karlsruhe: IIIF caps the pixel area, so 'max' is the big one
@@ -10821,6 +10822,21 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const nameOf = (w) => [w.title, /^maker unknown$/i.test(w.artist || '') ? '' : w.artist, w.dateLabel].filter(Boolean).join(', ').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140) || 'artchive';
     const big = (w, n) => { try { return window.pvBigSrc ? window.pvBigSrc(w, n) : null; } catch (e) { return null; } };
     const iiifBase = (u) => { const m = String(u || '').match(/^(.*?\/iiif\/.*?)\/(?:full|pct:[^/]+|\d+,\d+,\d+,\d+)\/[^/]+\/0\/(?:default|native)\.\w+$/); return m ? m[1] : null; };
+    // the size a IIIF address really hands over, from the holder's info.json: the part and size it asks for, held to the
+    // holder's own limits, never enlarged. The master's size alone promised 12,614 px where Chicago gives 3,000 (27 Dec 2026).
+    function given(u, j) {
+      const m = String(u || '').match(/\/(full|pct:[^/]+|\d+,\d+,\d+,\d+)\/([^/]+)\/0\/(?:default|native)\.\w+$/); if (!m || !j.width || !j.height) return null;
+      let W = j.width, H = j.height; const a = m[1].replace('pct:', '').split(',').map(Number), q = m[2].replace(/^\^/, '');
+      if (/^pct/.test(m[1])) { W *= a[2] / 100; H *= a[3] / 100; } else if (m[1] !== 'full') { W = Math.min(a[2], W - a[0]); H = Math.min(a[3], H - a[1]); }
+      let k = 1; const z = q.match(/^(!?)(\d*),(\d*)$/), pc = q.match(/^pct:([\d.]+)$/);
+      if (pc) k = pc[1] / 100; else if (z) k = Math.min(z[2] ? z[2] / W : 1, z[3] ? z[3] / H : 1);
+      const lim = Object.assign({}, ...[].concat(j.profile || []).filter(x => x && typeof x === 'object'), j);
+      if (lim.maxWidth) k = Math.min(k, lim.maxWidth / W, (lim.maxHeight || lim.maxWidth) / H);
+      if (lim.maxArea) k = Math.min(k, Math.sqrt(lim.maxArea / (W * H)));
+      const nga = /api\.nga\.gov\//.test(u), cap = /www\.artic\.edu\//.test(u) ? 3000 : nga ? 4096 : 0;   // Chicago's and the National Gallery's limits on the long side; their info.json doesn't say so
+      if (cap) k = Math.min(k, cap / Math.max(W, H));
+      k = Math.min(1, k); const r = v => nga ? Math.round(v) : Math.floor(v + 0.001); return [r(W * k), r(H * k)];
+    }
     function sizes(w) {
       const out = [], seen = new Set(), add = (k, label, url, note) => { if (url && !seen.has(url)) { seen.add(url); out.push({ k, label, url, note }); } };
       add('orig', 'Full size', w.highResUrl, "the holder's largest file");   // 11 Dec 2026, Paul: full-res first, one click
@@ -10852,7 +10868,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       const base = iiifBase(w.highResUrl) || iiifBase(w.imageUrl);
       if (base) fetch(base + '/info.json').then(r => r.ok ? r.json() : null).then(j => {
         if (!j || cur() !== w) return; const o = card.querySelector('[data-n="orig"]') || card.querySelector('[data-n="print"]');
-        if (o && j.width) o.textContent = j.width + ' × ' + j.height + ' px';
+        const g = o && given(iiifBase(w.highResUrl) ? w.highResUrl : big(w, 2), j); if (g) o.textContent = g[0] + ' × ' + g[1] + ' px';
       }).catch(() => {});
     }
     function copyCredit(w) {
@@ -10866,6 +10882,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     const ours = (w, k) => window.pvFiles && /^VAULT-\d+$/.test(w.id) ? window.pvFiles + (k === 'web' ? 'screen/' + w.id + '.webp' : 'vault/' + w.id + '.jpg') : null;
     async function save(url, name, alt) {
       const get = async (u) => {
+        u = u.replace('//images.metmuseum.org/', '//images2.metmuseum.org/');   // the Met forwards here, and only this address lets the page read the file (27 Dec 2026)
         const r = await fetch(u, { mode: 'cors' }); if (!r.ok) throw 0;
         if (+r.headers.get('content-length') > 150e6) throw 0;
         const b = await r.blob(); if (!/^image\//.test(b.type)) throw 0;
@@ -10876,7 +10893,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
         const ext = (b.type.split('/')[1] || 'jpg').replace('jpeg', 'jpg').replace(/\+.*/, '');
         const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name + '.' + ext;
         document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-        return true;
+        return await new Promise(res => { const i = new Image(); i.onload = () => res(i.naturalWidth + ' × ' + i.naturalHeight + ' px'); i.onerror = () => res(true); i.src = a.href; setTimeout(() => res(true), 3000); });   // the file's own size, for the button
       } catch (e) { window.open(url, '_blank', 'noopener'); return false; }   // neither the holder nor our copy answered: open the file instead
     }
     function open() { const w = cur(); if (!w || w.itemType === 'literature') return; lift(card, host); draw(); card.hidden = false; }
@@ -10889,7 +10906,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
       if (b.dataset.k === 'credit') { const n = b.querySelector('.pv-dl-n'); copyCredit(w).then(ok => { n.textContent = ok ? 'Copied' : 'Couldn\u2019t copy'; setTimeout(() => { n.textContent = 'C'; }, 1600); }); return; }
       const n = b.querySelector('.pv-dl-n'), was = n.textContent; n.textContent = 'Saving…';
       const ok = await save(b.dataset.u, nameOf(w) + (b.dataset.k === 'orig' ? '' : ' (' + b.dataset.k + ')'), ours(w, b.dataset.k));
-      n.textContent = ok ? 'Saved' : 'Opened'; setTimeout(() => { n.textContent = was; }, 1600);
+      n.textContent = ok ? 'Saved' : 'Opened'; setTimeout(() => { n.textContent = typeof ok === 'string' ? ok : was; }, 1600);   // once it has arrived the button says what arrived, whoever it came from
     });
     document.addEventListener('click', (e) => { if (e.isTrusted && !card.hidden && !card.contains(e.target) && e.target !== hi) card.hidden = true; });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) { e.stopPropagation(); card.hidden = true; } }, true);
@@ -11100,7 +11117,7 @@ blockquote{margin:0 0 14px;padding:0;font:italic 400 22px/1.35 'Cormorant Garamo
     document.body.appendChild(rs);
   }
 </script>
-<script id="pvDoors" data-jsv="ec3f05a46c">
+<script id="pvDoors" data-jsv="2e2ad086c9">
 // The doors (12 Dec 2026, the cleanup pass). Every tool room (Colours, Studio, Print, Details, Contact sheet, the
 // board canvas) lives in its own file under js/ and loads only when someone opens it. This block owns what has to be
 // there from the start: the icons in the open work's Share row, their tips, the Collage and Contact sheet buttons in Saved, the #studio and
@@ -11768,7 +11785,7 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
   .pv-ph-grab::before { content: ""; width: 38px; height: 4px; border-radius: 2px; background: var(--text-muted); opacity: .45; }
   .pv-ph-scrim { position: fixed; inset: 0; z-index: 3000; background: rgba(0, 0, 0, .42); animation: pvPhFade .25s ease; }
   html.pv-ph-sheeton .pv-ph-scrim { display: block; }
-  html.pv-ph-sheeton header { z-index: 3002 !important; transform: none !important; }   /* the filter panels live inside the header */
+  html.pv-ph-popon header { z-index: 3002 !important; transform: none !important; }   /* the filter panels live inside the header; Download and More don't, and must not lift it over the open work */
   .pv-ph-sheet:not([hidden]) { display: block; background: var(--bg-elevated, #141413); color: var(--text); }
   .pv-ph-sheet h3 { margin: 0 0 6px; font: 500 var(--fs-label)/1.2 var(--sans); letter-spacing: var(--ui-track); text-transform: uppercase; color: var(--text-muted); }
   .pv-ph-row { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--text); font: 400 var(--fs-body)/1.2 var(--sans); text-align: left; padding: 0; cursor: pointer; }
@@ -11800,6 +11817,13 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
   html.pv-in-room .pv-dx-pv { position: sticky; top: -14px; z-index: 3; background: var(--bg, #0b0b0c); padding: 14px 0 10px; margin-top: -14px; box-shadow: 0 10px 14px -10px rgba(0, 0, 0, .55); }
   html.pv-in-room .pv-dx-pv canvas { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
   html.pv-in-room .pv-de-wrap { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
+  html:root .pv-cut-q, html:root .pv-rm-ph input { font-size: 16px !important; }   /* under 16px Safari zooms the page when the box is touched, and stays zoomed: the tool bar slid off the bottom */
+  /* Canvas search with the keyboard up (27 Dec 2026): the panel takes exactly the screen the keyboard leaves, search box at
+     the top and results under it; the sheet and the tool bar come back when the keyboard goes (js/cut.js, typing) */
+  html.pv-in-room.pv-typing .pv-cut.pv-dip:not(.pv-sroom) { top: var(--vv-top, 0px); bottom: auto; height: var(--vv-h, 100%); z-index: 903; }
+  html.pv-in-room.pv-typing .pv-cut :is(.pv-dx-pv, .pv-st-title, .pv-st-tabs) { display: none; }
+  html.pv-in-room.pv-typing .pv-cut .pv-dx { padding-top: 0 !important; padding-bottom: 20px !important; }
+  html.pv-in-room.pv-typing .pv-cut .pv-cut-q { position: sticky; top: 0; z-index: 4; background: var(--bg, #0b0b0c); padding: 18px 0 12px; }
 }
 /* a finger gets an answer: controls dim and sink a little while pressed, with no grey flash and no double-tap zoom */
 @media (hover: none) and (pointer: coarse) {
@@ -11883,11 +11907,11 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
   // the scrim shows while any sheet is up; a tap on it closes the sheet
   const sheets = [];   // [element, close]
   const anyUp = () => phone() && sheets.some(([el]) => !el.hidden && el.isConnected && getComputedStyle(el).display !== 'none');
-  const syncScrim = () => html.classList.toggle('pv-ph-sheeton', anyUp());
+  const pop = document.getElementById('pvPop');
+  const syncScrim = () => { html.classList.toggle('pv-ph-sheeton', anyUp()); html.classList.toggle('pv-ph-popon', phone() && !!pop && !pop.hidden && getComputedStyle(pop).display !== 'none'); };
   function sheet(el, close, anywhere) { sheets.push([el, close]); grabbable(el, close, anywhere); new MutationObserver(syncScrim).observe(el, { attributes: true, attributeFilter: ['hidden', 'style'] }); }
   scrim.addEventListener('click', e => { e.stopPropagation(); for (const [el, close] of sheets) if (!el.hidden && getComputedStyle(el).display !== 'none') close(); syncScrim(); });
 
-  const pop = document.getElementById('pvPop');
   if (pop) sheet(pop, () => { const b = document.querySelector('#pvTools .pv-tool.is-open'); if (b) b.click(); else pop.hidden = true; syncScrim(); });
   const dl = document.querySelector('.pv-dl');
   if (dl) sheet(dl, () => { dl.hidden = true; syncScrim(); }, true);
