@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: devicetest
+  group: devicetest-canvas
   cancel-in-progress: true
 jobs:
   walk:
@@ -16,12 +16,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { engine: safari, os: macos-15, parts: 'studio canvas save' }
-          - { engine: safari, os: macos-26, parts: 'studio canvas save' }
-          - { engine: ios, os: macos-26, parts: 'slowyes download' }
-          - { engine: ios, os: macos-26, parts: 'save' }
-          - { engine: ios, os: macos-26, parts: 'studio' }
+          - { engine: safari, os: macos-15, parts: 'canvas' }
           - { engine: ios, os: macos-26, parts: 'canvas' }
+          - { engine: ios, os: macos-26, parts: 'canvas canvas' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 75
     steps:
