@@ -99,8 +99,8 @@
    "perVisitMB": 0.19,
    "note": "Over it, Hobby pauses the project for up to 30 days: the site goes dark. The limit is on the last 30 days, rolling, across every project on Paul's Vercel team (the homepage too). Hobby has no usage API (the connector's billing and observability calls need Pro), so the number is a reading taken from Vercel's Usage page through Paul's browser, kept in reading; between readings it is estimated as GoatCounter pageviews x perVisitMB, which misses bots and our own tools (20 Dec 2026: the estimate said under 1 GB, the page said 33).",
    "reading": {
-    "at": "2026-12-20",
-    "used": 33
+    "at": "2026-12-27",
+    "used": 34.83
    }
   },
   {
@@ -114,10 +114,10 @@
    "checked": "2026-12-20",
    "src": "https://vercel.com/docs/plans/hobby",
    "perVisit": 4,
-   "note": "First 1,000,000 CDN requests in the last 30 days. A reading from the Usage page, as above; the estimate between readings is pageviews x perVisit and undercounts.",
+   "note": "First 1,000,000 CDN requests in the last 30 days. A reading from the Usage page, as above; the estimate between readings is pageviews x perVisit and undercounts. 27 Dec 2026: 677,399, of which the old homepage path (project paulmartincurry) is 411,444 and ages out by about 19 Jan; openartchive itself runs about 30,000 a day before launch, mostly crawlers (SERanking backlinks alone was a quarter, now disallowed in robots.txt).",
    "reading": {
-    "at": "2026-12-20",
-    "used": 504000
+    "at": "2026-12-27",
+    "used": 677399
    }
   },
   {

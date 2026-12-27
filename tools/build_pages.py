@@ -518,7 +518,7 @@ footer a{{margin-left:10px}}
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         + ''.join(f'<url><loc>{u}</loc>{im}</url>\n' for u, im in rows) + '</urlset>\n')
-    open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
+    open(os.path.join(ROOT, 'robots.txt'), 'w').write('# Backlink-tool crawlers: no use to visitors, and every request counts against the free Vercel plan (27 Dec 2026).\nUser-agent: SERankingBacklinksBot\nUser-agent: SemrushBot\nDisallow: /\n\n' + f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
     print(len(works), 'pages')
 
 if __name__ == '__main__':
