@@ -158,6 +158,10 @@ What was built, from the usual phone patterns (Pinterest and Cosmos two-column g
 
 Tested in Chromium and WebKit emulation (iPhone SE, iPhone 15, Pixel 7, Galaxy S9+ at 320 px) with synthetic touches: sheets, the pull-down, the swipe, More's toggles and a desktop check at 1440 px. Not on a real phone.
 
+**Fixes from the Safari and phone test (27 Dec 2026).** (1) *Canvas search and the keyboard:* iPhone and Android lay the keyboard over the page instead of shrinking it, so the search box sat under it. While `.pv-cut-q` has the focus on a phone, js/cut.js puts `pv-typing` on `<html>` and keeps `--vv-top` and `--vv-h` at `visualViewport`'s box; the Canvas panel takes exactly that box, search at the top and results under it, and the sheet and tool bar come back 160 ms after the focus goes (after the tap that took it has landed). (2) *Sheets and the header:* only a filter panel lives inside the header, so only it raises the header (`pv-ph-popon`); Download and More use `pv-ph-sheeton` for the scrim alone.
+
+**What Full size says (27 Dec 2026).** The Download card reads a IIIF holder's info.json and works out what the stored address really returns (`given()`): the part asked for, the size asked for, the holder's limits, never enlarged. Chicago stops at 3,000 px on the long side and the National Gallery of Art at 4,096; neither says so in info.json, so both are written in. Once a file has arrived the button shows that file's own size, which matters when our vault copy stood in. Met files are fetched from `images2.metmuseum.org`, where images.metmuseum.org forwards, because only that address sends the CORS header.
+
 
 ## Moved from CLAUDE.md on 21 Dec 2026
 
