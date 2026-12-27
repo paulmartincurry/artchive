@@ -51,7 +51,7 @@ async function safari(out) {
   const list = () => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => !/\.download$|^\./.test(f)) : [];
   const info = { version: s.capabilities.browserVersion, build: s.capabilities['safari:platformBuildVersion'] }; console.log('Safari', JSON.stringify(info));
   return { name: 'real Safari ' + info.version, phone: false, wait: sleep, js,
-    goto: async (h) => { await call('POST', S + '/url', { url: 'about:blank' }); await call('POST', S + '/url', { url: SITE + h }); }, reload: () => call('POST', S + '/refresh', {}),
+    goto: async (h) => { await call('POST', S + '/url', { url: 'about:blank' }); await call('POST', S + '/url', { url: SITE + h }); }, reload: () => call('POST', S + '/refresh', {}), outside: (u) => call('POST', S + '/url', { url: u }),
     shot: async (n) => fs.writeFileSync(path.join(out, n + '.png'), Buffer.from(await call('GET', S + '/screenshot'), 'base64')),
     files: () => list().filter(f => !seen.has(f)).map(f => path.join(dir, f)), clearFiles: () => { seen = new Set(list()); },
     onPrompt: async () => { try { execSync(`screencapture -x "${out}/desktop-last.png"`); } catch (e) {} },

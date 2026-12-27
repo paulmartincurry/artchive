@@ -16,9 +16,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { engine: safari }
-          - { engine: webkit-desktop }
-    runs-on: macos-26
+          - { engine: safari, os: macos-26 }
+          - { engine: safari, os: macos-26-intel }
+          - { engine: safari, os: macos-15 }
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -54,4 +55,4 @@ jobs:
         run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null; true
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: "${{ matrix.engine }}${{ matrix.parts && '-' || '' }}${{ matrix.parts }}", path: tools/devicetest/out, retention-days: 7 }
+        with: { name: "${{ matrix.engine }}-${{ matrix.os }}", path: tools/devicetest/out, retention-days: 7 }
