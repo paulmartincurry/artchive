@@ -133,6 +133,16 @@
    "note": "First 10 GB free, then $0.0185 per GB-month; no hard cap, it just bills. 60 GB is Paul's budget (raised from 45 GB on 21 Dec 2026, when the bucket held 42 GB; about $0.93 a month at full). Operations (1M writes, 10M reads free a month) are not measured: the R2 key can't read Cloudflare's analytics."
   },
   {
+   "id": "cf_proxy",
+   "name": "Cloudflare: proxy and cache in front of openartchive.com",
+   "how": "weekly",
+   "state": true,
+   "bill": "free",
+   "checked": "2026-12-27",
+   "src": "https://developers.cloudflare.com/cache/",
+   "note": "Since 27 Dec 2026 (Paul's yes; Vercel was at 677K of 1M free requests) the apex and www records are proxied, so Cloudflare answers visitors and asks Vercel only on a miss. Free plan: no request or bandwidth cap. Cache Rules (Caching, Cache Rules): 'site: cache everything, origin sets the time' (all paths but /_bf/ and /.well-known/, timed by Vercel's CDN-Cache-Control: pages 5 minutes, /img/ 30 days) and 'site: work pages held 4 hours' (/w/). Zone settings changed with it: Browser Cache TTL respects the origin, Email Obfuscation off (it rewrites pages). SSL mode is Full. Check: `curl -sI https://openartchive.com/` says server: cloudflare and a second ask says cf-cache-status: HIT. To undo: DNS, Records, switch the two Vercel CNAMEs back to DNS only. Risks: a /w/ page shows a change up to 4 hours late (purge in Caching, Configuration if it matters); Vercel now renews its own certificate through the proxy and the nightly tls row sees Cloudflare's certificate instead, so if the site ever answers 525 or 526, switch the records to DNS only, let Vercel renew, switch back."
+  },
+  {
    "id": "cf_dns",
    "name": "Cloudflare: DNS for openartchive.com",
    "how": "weekly",
@@ -140,7 +150,7 @@
    "bill": "free",
    "checked": "2026-12-20",
    "src": "https://developers.cloudflare.com/dns/zone-setups/full-setup/",
-   "note": "Free plan zone in Paul's Cloudflare account since 20 Dec 2026 (nameservers becky and ian.ns.cloudflare.com, set at Vercel, the registrar; Vercel's Nameservers tab has Restore Original). Holds the apex and www records for Vercel (DNS only, not proxied), the Zoho MX, SPF, DKIM and DMARC records and the Search Console TXT. Free plan: 200 records. Check that dns.google still answers NS at cloudflare.com."
+   "note": "Free plan zone in Paul's Cloudflare account since 20 Dec 2026 (nameservers becky and ian.ns.cloudflare.com, set at Vercel, the registrar; Vercel's Nameservers tab has Restore Original). Holds the apex and www records for Vercel (proxied since 27 Dec 2026, see cf_proxy), the Zoho MX, SPF, DKIM and DMARC records and the Search Console TXT. Free plan: 200 records. Check that dns.google still answers NS at cloudflare.com."
   },
   {
    "id": "buttondown",
