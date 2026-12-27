@@ -16,10 +16,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { engine: webkit-desktop, os: macos-26, parts: 'studio canvas' }
-          - { engine: safari, os: macos-15, parts: 'save studio canvas' }
-          - { engine: ios, os: macos-26, parts: 'download slowyes' }
-          - { engine: ios, os: macos-26, parts: 'save studio' }
+          - { engine: safari, os: macos-15, parts: 'studio canvas save' }
+          - { engine: safari, os: macos-26, parts: 'studio canvas save' }
+          - { engine: ios, os: macos-26, parts: 'slowyes download' }
+          - { engine: ios, os: macos-26, parts: 'save' }
+          - { engine: ios, os: macos-26, parts: 'studio' }
           - { engine: ios, os: macos-26, parts: 'canvas' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 75
@@ -54,7 +55,7 @@ jobs:
           fi
           for p in ${{ matrix.parts || 'save download studio canvas' }}; do node run.js ${{ matrix.engine }} $p 2>&1 | tee -a walk.log || true; done
       - if: always()
-        run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null; true
+        run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null || true
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: "${{ matrix.engine }}${{ matrix.parts && '-' || '' }}${{ matrix.parts }}", path: tools/devicetest/out, retention-days: 7 }
+        with: { name: "${{ matrix.engine }}-${{ matrix.os }}${{ matrix.parts && '-' || '' }}${{ matrix.parts }}", path: tools/devicetest/out, retention-days: 7 }
