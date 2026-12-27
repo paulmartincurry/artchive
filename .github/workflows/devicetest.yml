@@ -48,7 +48,7 @@ jobs:
             nohup appium --address 127.0.0.1 --port 4723 --log-level info > /tmp/appium.log 2>&1 &
             for i in $(seq 40); do curl -s http://127.0.0.1:4723/status && break; sleep 1; done; head -c 1500 /tmp/appium.log
           fi
-(cd ../.. && python3 tools/works_join.py >/dev/null; nohup python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 3
+          (cd ../.. && nohup python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 3
           SITE=http://localhost:8765/ node kb.js 2>&1 | tee -a walk.log
       - if: always()
         run: mkdir -p tools/devicetest/out && (cp /tmp/appium.log tools/devicetest/out/; cp tools/devicetest/walk.log tools/devicetest/out/; cp /tmp/sd.log tools/devicetest/out/) 2>/dev/null || true

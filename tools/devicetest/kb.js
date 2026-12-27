@@ -15,3 +15,4 @@ let x=await m();say(x.typing&&x.q[0]>=x.off-1&&x.q[1]<=x.off+x.h&&x.val.length>1
 if(round===1){await tap('.pv-cut-res button');await d.wait(2500);await d.shot('5-picked');await tap('.pv-cut-lk .pv-dx-main');await until(()=>pvCut.state().pieces.length>1,30000)}else await d.hideKeys();
 await d.wait(2500);x=await m();say(!x.typing&&x.sheet[1]>100&&x.sheet[0]>=0&&x.off===0&&x.railSeen,'sheet and tool bar back, round '+round,x);await d.shot(round+'-6-after');}
 }catch(e){console.log('STOPPED',e.message);await d.shot('stuck').catch(()=>{})}process.exit(0)})().catch(e=>{console.log('STOPPED',e);process.exit(1)});
+// 2
