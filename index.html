@@ -11817,7 +11817,7 @@ html.pv-dragging,html.pv-dragging *{cursor:grabbing !important;user-select:none;
   html.pv-in-room .pv-dx-pv { position: sticky; top: -14px; z-index: 3; background: var(--bg, #0b0b0c); padding: 14px 0 10px; margin-top: -14px; box-shadow: 0 10px 14px -10px rgba(0, 0, 0, .55); }
   html.pv-in-room .pv-dx-pv canvas { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
   html.pv-in-room .pv-de-wrap { max-height: 40vh !important; width: min(100%, calc(40vh * var(--ar, 1))) !important; }
-  html:root .pv-cut-q, html:root .pv-rm-ph input { font-size: max(16px, var(--fs-read)) !important; }   /* under 16px Safari zooms the page when the box is touched, and stays zoomed: the tool bar slid off the bottom */
+  html:root .pv-cut-q, html:root .pv-rm-ph input { font-size: 16px !important; }   /* under 16px Safari zooms the page when the box is touched, and stays zoomed: the tool bar slid off the bottom */
   /* Canvas search with the keyboard up (27 Dec 2026): the panel takes exactly the screen the keyboard leaves, search box at
      the top and results under it; the sheet and the tool bar come back when the keyboard goes (js/cut.js, typing) */
   html.pv-in-room.pv-typing .pv-cut.pv-dip:not(.pv-sroom) { top: var(--vv-top, 0px); bottom: auto; height: var(--vv-h, 100%); z-index: 903; }
