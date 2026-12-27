@@ -1,5 +1,5 @@
 {
-"date": "2026-12-19",
+"date": "2026-12-27",
 "note": "Works whose picture the rooms cannot redraw, as of the date. Written by tools/sweep/redraw.py --save-baseline.",
 "failing": {
 "VAULT-046": "no picture (200 )",
