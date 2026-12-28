@@ -228,7 +228,7 @@
    "limit": 14,
    "unit": "days left",
    "bill": "free",
-   "note": "Vercel renews it on its own about 30 days out; under 14 days left means renewal failed."
+   "note": "Since 27 Dec 2026 visitors see Cloudflare's certificate (the site is proxied), which Cloudflare renews on its own; under 14 days left means renewal failed. Vercel's own certificate sits behind it and is not measured: see cf_proxy."
   },
   {
    "id": "mail_dns",
