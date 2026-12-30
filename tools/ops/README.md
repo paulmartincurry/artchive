@@ -23,6 +23,23 @@ warned. One list, three watchers, one screen.
 The Guard separately fails a pull request that makes the published site bigger while it is over the limit
 (`tools/guard/size.py`). The ops watch does not repeat that; it reports the same number nightly.
 
+## Clearing changed work pages
+
+Cloudflare holds everything under `/w/` for 7 days (30 Dec 2026, so the site stays under Vercel's free requests).
+Whoever changes an existing `w/` page clears it once the change is live:
+
+1. Note main's commit before the merge and after it. Wait for the GitHub Pages deploy of the merge to finish:
+   `gh api 'repos/paulmartincurry/artchive/actions/runs?branch=main&per_page=5'` shows "pages build and deployment"
+   completed with success for that commit.
+2. Wait 5 minutes more: Vercel holds a page that long, and clearing sooner stores the old page for another 7 days.
+3. `python3 tools/ops/purge.py <before> <after>` prints the changed and removed pages, 100 to a line. Send each line as
+   the body of `POST /zones/55ab4195849a5d34ef81b3fb99fdc584/purge_cache` with the Cloudflare connector's `execute`.
+   No connector in the run: tell Paul in one line which pages will be up to 7 days late.
+4. Ask for one of the pages with `curl -s` and check that the edit is there.
+
+New pages need nothing. Never purge everything or all of `/w/`: refilling about 29,000 pages costs that many Vercel
+requests. A change to thousands of pages ages out over the 7 days, except the ones whose edit matters right away.
+
 ## The weekly task, step by step
 
 1. Keys: copy `buttondown_key`, `goatcounter_token`, `r2_account`, `r2_key_id`, `r2_secret`, `si_key`,
