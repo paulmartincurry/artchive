@@ -75,6 +75,11 @@ python3 tools/build_pages.py && python3 tools/guard/check.py
 Then the headless page check from CLAUDE.md (Before pushing), a pull request, Guard green, merge. Log the round in
 docs/HISTORY.md and update the count in CLAUDE.md.
 
+**Last step, after the merge: clear the changed pages from Cloudflare** (30 Dec 2026; it holds work pages for 7 days).
+Follow tools/ops/README.md, Clearing changed work pages: wait for the Pages deploy, 5 minutes more, then
+`python3 tools/ops/purge.py <main before the merge> <main after>`. The 74 new pages need nothing. If the build touched
+thousands of older pages, clear only those whose words or picture changed for this round and let the rest age out.
+
 All of the above was rehearsed on a scratch copy on 19 Dec 2026 with every work let through (`--dry-apply`): see
 the rehearsal notes at the end.
 
