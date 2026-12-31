@@ -269,6 +269,18 @@
    "note": "Old links (/artchive/) redirect through it. Auto-renew is on and Squarespace charges $20 on 1 Apr 2027 (read from Paul's Squarespace account, 20 Dec 2026); domain lock and WHOIS privacy are on."
   },
   {
+   "id": "numbers",
+   "name": "Our own visit counts (Cloudflare Worker and D1): busiest day",
+   "how": "weekly",
+   "limit": 100000,
+   "unit": "requests/day",
+   "warn": 0.5,
+   "bill": "free (the free plan cannot bill)",
+   "checked": "2026-12-31",
+   "src": "https://developers.cloudflare.com/workers/platform/limits/",
+   "note": "Worker artchive-numbers and D1 database artchive-numbers (tools/numbers/README.md). D1's free plan also stops at 100,000 rows written and 5 million read a day, and at 500 MB a database. Past a limit only the counting stops, until midnight UTC; the site is not affected. The Saturday desk reads the use from Cloudflare (tools/numbers/robots.js) and weekly.py picks it up."
+  },
+  {
    "id": "zoho",
    "name": "Zoho Mail Lite (curator@)",
    "how": "date",

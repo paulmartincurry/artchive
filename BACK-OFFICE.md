@@ -14,6 +14,10 @@ A hidden page for running the Artchive. Five sections across the top, with the t
 
 Two accounts, about ten minutes in all. Both are free.
 
+## Numbers (our own counts, 31 Dec 2026)
+
+Nothing to set up. The **Numbers** page opens with the GoatCounter token you already pasted into Settings. Open the back office once on each phone or computer you use, and that browser's visits are left out as ours. What it counts and what it can't tell you: tools/numbers/README.md.
+
 ## 1. Visitors (GoatCounter)
 
 Counts visits and which works people open. No cookies, no banner needed.
