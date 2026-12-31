@@ -17,6 +17,19 @@ window.ARTCHIVE = {
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.setAttribute('data-goatcounter', 'https://' + c.goatcounter + '.goatcounter.com/count');
   document.head.appendChild(s);
+  // Which tools get used (Paul, 31 Dec 2026): events use/studio, use/canvas, use/download and use/save, each at most once a
+  // page load. Only the name of the tool goes, never the work. The pages call window.pvCount(); where counting is off it is not defined.
+  var used = {}, wait = [];
+  s.addEventListener('load', function () { wait.splice(0).forEach(gc); });
+  window.pvCount = function (k) {
+    if (used[k]) return; used[k] = 1;
+    var o = { path: 'use/' + k, title: k, event: true };
+    if (window.goatcounter && window.goatcounter.count) gc(o); else wait.push(o);
+  };
+  // Every file the site hands over leaves through a link with a download name, clicked by a person or by the code.
+  if (!/\/office/.test(location.pathname)) document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('a[download]')) window.pvCount('download');
+  }, true);
   // On the wall an opened work or a search only changes the address after # or ?q=, which GoatCounter does not see.
   // Count each opened work once, and each search (2+ letters) once it settles, as an event named search/<words>.
   var seenW = {}, seenQ = {}, qt = 0;
