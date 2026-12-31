@@ -153,6 +153,7 @@
     o = o || {};
     if (!TOOL[tool]) tool = 'looks';
     R.tool = tool; drawRail(); drawTop();
+    if (tool === 'collage' && window.pvCount) window.pvCount('canvas');
     const w = R.w, t = ++R.tok;
     R.switching++;
     try {
@@ -208,7 +209,7 @@
   // ---- open and close ----
   async function open(o) {
     o = o || {}; build();
-    if (!R.open) { R.fresh = true; R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
+    if (!R.open) { if (window.pvCount) window.pvCount('studio'); R.fresh = true; R.back = location.hash; mo.observe(document.body, { attributes: true, attributeFilter: ['hidden'], subtree: true }); }
     const w = o.w || (o.id && byId().get(o.id)) || null;
     if (w && w.sheet) o = { tool: 'collage', canvas: w };
     R.w = isArt(w) && !w.sheet ? w : null;   // only the work that was brought in; with none, the room asks
@@ -295,6 +296,7 @@
     if (r === 'empty') return flash('Add something first.');
     if (r === 'full') return flash('This browser is out of room. Remove a made piece or a detail from Saved and try again.');
     if (r === 'refused') return flash('Couldn’t save this one.');
+    if (window.pvCount) window.pvCount('save');
     drawTray(); drawTop(); btn.textContent = 'Saved'; clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = 'Save this'; }, 1600);
     if (mob()) flash('“' + r.title + '” is in Saved. Open it there to go on with it.');   // with the row in view, the new tile says it
   }
@@ -304,7 +306,7 @@
     try { r = R.tool === 'looks' ? (window.pvStudio.result && window.pvStudio.result()) : (window.pvVector.result && await window.pvVector.result()); } catch (e) { r = null; }
     if (!r || !r.cv) { flash(R.tool === 'looks' ? 'This picture’s host won’t let the browser redraw it, so it can’t be saved.' : 'Still tracing. Try again in a moment.'); return; }
     if (r.same) {   // nothing was changed: keep the work itself, not a copy of it called Original (21 Dec 2026)
-      state.savedIds.add(w.id); try { updateSavedCounter(); } catch (e) {}
+      state.savedIds.add(w.id); if (window.pvCount) window.pvCount('save'); try { updateSavedCounter(); } catch (e) {}
       drawTray(); drawTop(); flash('“' + w.title + '” is in Saved.'); return;
     }
     let c = r.cv; const k = Math.min(1, 1400 / Math.max(c.width, c.height));
@@ -318,7 +320,7 @@
       state.minedClips = [rec, ...(state.minedClips || [])];
       try { localStorage.setItem('archive_mined_clips_v1', JSON.stringify(state.minedClips)); }
       catch (er) { state.minedClips.shift(); flash('This browser is out of room. Remove a made piece or a detail from Saved and try again.'); return; }
-      WORKS = [rec, ...WORKS]; state.savedIds.add(rec.id);
+      WORKS = [rec, ...WORKS]; state.savedIds.add(rec.id); if (window.pvCount) window.pvCount('save');
       if (typeof updateSavedCounter === 'function') updateSavedCounter();
     } catch (e) { flash('Couldn’t keep that piece.'); return; }
     drawTray(); drawTop();
