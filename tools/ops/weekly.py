@@ -85,6 +85,16 @@ def main():
         add('buttondown', None, grade(n, rows['buttondown']), '' if n is None else '%d%% of the free plan' % round(100 * n / rows['buttondown']['limit']))
     except Exception: add('buttondown', None, 'unknown', 'no answer')
 
+    try:        # what the Saturday desk last read from Cloudflare (tools/numbers/robots.js)
+        import hashlib
+        k = hashlib.sha256(('artchive-numbers:' + key('goatcounter_token')).encode()).hexdigest()
+        rb = json.loads(get('https://openartchive.com/_n/extra', {'Authorization': 'Bearer ' + k})[1]).get('robots') or {}
+        u = rb.get('used'); share = max(u['requests'] / 1e5, u['written'] / 1e5, u['read'] / 5e6, u['mb'] / 500) if u else None
+        old = u and (NOW - datetime.datetime.fromisoformat(rb['at'].replace('Z', '+00:00'))).days > 15
+        add('numbers', None, 'unknown' if share is None or old else grade(share * rows['numbers']['limit'], rows['numbers']),
+            'the desk has not read it for two weeks' if old else '' if share is None else '%s of the nearest free limit' % ('under 1%' if share < .01 else '%d%%' % round(100 * share)))
+    except Exception: add('numbers', None, 'unknown', 'no answer')
+
     try:
         gb, n = r2_size()
         add('r2_size', round(gb, 2), grade(gb, rows['r2_size']), '%s objects; over 10 GB it bills $0.0185 a GB-month (about $%.2f a month now)' % (format(n, ','), max(0, gb - 10) * 0.0185))

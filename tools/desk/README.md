@@ -65,6 +65,12 @@ filled is left alone, and the desk says so in one line instead of offering it ag
 5. **Searches that came up short.** `python3 tools/desk/misses.py /tmp/desk`. Read the results and keep only real gaps.
    Each item names the search, what came up, and the small round that would answer it at the bar, or "nothing free
    exists" when that's the truth. A gap is never filled with weaker work.
+   **And the Numbers page** (31 Dec 2026; `tools/numbers/README.md`). With the Cloudflare connector, run
+   `tools/numbers/robots.js` as it stands through `execute` (skip it if the connector is not there). Then
+   `python3 tools/numbers/read.py 7`, and `read.py 28` for something to set it against, and leave two to four plain
+   sentences with `read.py --say "…" "…"`: what changed, the one thing worth a look, and what it suggests for a letter or
+   a post. Real counts, no percentages under 100 visits, "too early to say" when it is. It is for Paul to act on: change
+   nothing on the site because of it. The numbers never go in `desk/`, a commit or a pull request; those are public.
 6. **Curator inbox.** The daily inbox watch (`tools/inbox/README.md`) already sorts, labels and drafts the site's mail
    and tells Paul the same day when something needs him. Here, with the Gmail connector, only sum up the week:
    `label:open-artchive newer_than:8d`, one line each for Rights, Readers and Creations (Creations are the candidates

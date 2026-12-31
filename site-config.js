@@ -49,3 +49,12 @@ window.ARTCHIVE = {
   window.addEventListener('hashchange', look); window.addEventListener('popstate', look);
   window.addEventListener('load', function () { setTimeout(look, 1500); });
 })();
+
+// Our own counter (31 Dec 2026): numbers.js notes what a visit does and sends it to openartchive.com/_n/. No cookie, nothing
+// written to the visitor's device. The back office shows it under Numbers; tools/numbers/README.md says how it works.
+(function () {
+  var off = false; try { off = localStorage.getItem('artchiveNoCount') === '1' || window.top !== window; } catch (e) { off = true; }
+  if (off || location.hostname !== 'openartchive.com' || /\/office/.test(location.pathname)) return;
+  var s = document.createElement('script'); s.async = true; s.src = 'https://paulmartincurry.github.io/artchive/numbers.js?v=1';
+  document.head.appendChild(s);
+})();

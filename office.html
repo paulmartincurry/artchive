@@ -12,7 +12,7 @@
   The back office (10 Dec 2026). Opened by five quick clicks on the wordmark, behind a password curtain (only a hash is
   here; the repo is public, so the page holds nothing private). Keys, drafts and the issue log live only in the browser
   that typed them (localStorage), and every service it links to has its own login. Sections: Today, Letters, Posts,
-  Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check. office-ops.js draws the limits and bills table (the ops watch).
+  Health, Settings. office-kit.js holds the stats, the past letters, the post kit and the health check. office-ops.js draws the limits and bills table (the ops watch). office-numbers.js draws Numbers, our own visit counts.
 -->
 <style>
 :root { --bg:#0b0b0c; --bg-elevated:#131316; --text:#eceae4; --text-muted:#9e9a92; --text-faint:#86827a;
@@ -29,10 +29,10 @@ header { display:flex; align-items:baseline; gap:40px; padding-bottom:26px; bord
 .wm small { font-family:Inter,sans-serif; font-size:.62rem; letter-spacing:var(--track); color:var(--text-faint); margin-left:14px; }
 .cap { font-size:.66rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); }
 a.cap { text-decoration:none; } a.cap:hover { color:var(--text); }
-nav { display:flex; gap:28px; margin-left:auto; }
+nav { display:flex; gap:22px; margin-left:auto; }
 nav a { font-size:.68rem; letter-spacing:var(--track); text-transform:uppercase; color:var(--text-muted); text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; }
 nav a:hover { color:var(--text); } nav a.on { color:var(--text); border-bottom-color:var(--accent); }
-header .out { color:var(--text-faint); }
+header .out { color:var(--text-faint); white-space:nowrap; }
 @media (max-width:860px) { header { flex-wrap:wrap; gap:14px; } header .out { margin-left:auto; } nav { order:3; width:100%; margin:4px 0 0; gap:20px; overflow-x:auto; } }
 @media (max-width:480px) { .wm small { display:none; } nav { gap:16px; } nav a { font-size:.62rem; letter-spacing:.12em; } }
 h2 { font-family:var(--serif); font-weight:400; font-size:1.6rem; margin:80px 0 10px; }
@@ -240,14 +240,14 @@ html.locked #gate{display:flex}
 <div class="wrap">
 <header>
   <a class="wm" href="index.html">THE OPEN ARTCHIVE<small>BACK OFFICE</small></a>
-  <nav id="nav"><a href="#today">Today</a><a href="#calendar">Calendar</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
+  <nav id="nav"><a href="#today">Today</a><a href="#numbers">Numbers</a><a href="#calendar">Calendar</a><a href="#letters">Letters</a><a href="#posts">Posts</a><a href="#health">Health</a><a href="#places">Places</a><a href="#settings">Settings</a></nav>
   <a class="cap out" href="index.html">The wall</a>
 </header>
 
 <section class="sec" id="s-today">
   <div class="clock"><div class="t" id="clkT"></div><div class="when"><div class="d" id="clkD"></div><div class="note" id="clkN"></div></div></div>
   <div class="stats">
-    <div class="stat" id="cVisitors"><span class="cap">Visitors · 7 days</span><div class="big" id="vBig">–</div><div id="vSpark"></div><p id="vText"></p><div class="links" id="vLinks"></div></div>
+    <div class="stat" id="cVisitors"><a class="cap" href="#numbers">Visitors · 7 days</a><div class="big" id="vBig">–</div><div id="vSpark"></div><p id="vText"></p><div class="links" id="vLinks"></div></div>
     <div class="stat" id="cLetters"><a class="cap" href="#letters">Letters</a><div class="big" id="lBig">–</div><p id="lText"></p><p id="lLast"></p><div class="links" id="lLinks"></div></div>
     <div class="stat"><span class="cap">The site</span><div class="big" id="sBig">…</div><p id="sWords"></p><p id="sText"></p>
       <div class="links"><a class="cap" href="https://github.com/paulmartincurry/artchive" target="_blank" rel="noopener">GitHub</a><a class="cap" href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fopenartchive.com%2F" target="_blank" rel="noopener">Search Console</a><a class="cap" href="https://vercel.com/dashboard" target="_blank" rel="noopener">Vercel</a></div></div>
@@ -256,6 +256,8 @@ html.locked #gate{display:flex}
   <div class="desk" id="desk" hidden></div>
   <div class="tops" id="vTop"></div>
 </section>
+
+<section class="sec" id="s-numbers" hidden><div id="numbers"></div></section>
 
 <section class="sec" id="s-calendar" hidden><div id="cal"></div></section>
 
@@ -352,7 +354,7 @@ html.locked #gate{display:flex}
   <div class="stat"><span class="cap">Your visits</span><p>Leave this browser out of the count.</p><div class="row"><button id="noCount">Count my visits: on</button></div></div>
   <div class="stat"><span class="cap">Buttondown key</span><p>Sends drafts and shows the list. Kept in this browser.</p>
     <input id="bdKey" type="password" autocomplete="off" aria-label="Buttondown API key"><div class="row"><button id="bdSave">Keep</button><button id="bdForget" class="quiet">Forget</button></div><div class="msg" id="kMsg"></div></div>
-  <div class="stat"><span class="cap">GoatCounter token</span><p>Needs Read statistics. Kept in this browser.</p>
+  <div class="stat"><span class="cap">GoatCounter token</span><p>Needs Read statistics. Opens Numbers too. Kept in this browser.</p>
     <input id="gcKey" type="password" autocomplete="off" aria-label="GoatCounter API token"><div class="row"><button id="gcSave">Keep</button><button id="gcForget" class="quiet">Forget</button></div><div class="msg" id="gMsg"></div></div>
   <div class="stat"><span class="cap">Buffer key</span><p>Sends locked posts to Instagram, TikTok and Pinterest. Kept in this browser.</p>
     <input id="bfKey" type="password" autocomplete="off" aria-label="Buffer API key"><div class="row"><button id="bfSave">Keep</button><button id="bfForget" class="quiet">Forget</button></div><div class="msg" id="bMsg"></div></div>
@@ -370,7 +372,7 @@ html.locked #gate{display:flex}
   const link = (href, text) => `<a class="cap" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
   // ---- sections ----
-  const SECS = ['today', 'calendar', 'letters', 'posts', 'health', 'places', 'settings'];
+  const SECS = ['today', 'numbers', 'calendar', 'letters', 'posts', 'health', 'places', 'settings'];
   function go() { let h = (location.hash || '').slice(1); if (!SECS.includes(h)) h = 'today';
     SECS.forEach(x => { $('s-' + x).hidden = x !== h; });
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
@@ -545,18 +547,20 @@ html.locked #gate{display:flex}
     const re = state.kind === 'colour' && state.hex && wordsRe(state.hex, state.cname, 'gi'); if (!re) return txt(t);
     const col = readable(state.hex, L());
     return txt(String(t || '').replace(re, m => '\u0001' + m + '\u0002')).replace(/\u0001/g, `<span style="color:${col};">`).replace(/\u0002/g, '</span>'); }
+  // The link says which letter sent someone (Numbers, 31 Dec 2026): email apps give no source. A # part changes nothing on the page.
+  const from = u => u.includes('#') ? u : u + '#from=letter-' + (/\d+/.exec(state.iss || '') || [kNo()])[0];
   function inner(it, i, small, hero) {
     const w = byId[it.id], c = L(), d = det(w);
     const cap = `font-family:${SANS};font-size:${small ? 10 : 11}px;letter-spacing:2px;text-transform:uppercase;color:${c.cap};`;
     if (isLit(w)) {
       const tr = d.translator ? ` · tr. ${d.translator}` : '';
-      return `<a href="${esc(page(w))}" style="text-decoration:none;color:${c.ink};display:block;"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${tintQ(val(it, 'q', w.hook))}</div></a>
+      return `<a href="${esc(from(page(w)))}" style="text-decoration:none;color:${c.ink};display:block;"><div${ed('q:' + i)} style="font-family:${SERIF};font-style:italic;font-size:${hero ? 32 : 26}px;line-height:1.35;color:${c.ink};">${tintQ(val(it, 'q', w.hook))}</div></a>
         <div${ed('m:' + i)} style="${cap}margin-top:16px;">${txt(val(it, 'm', w.artist))}</div>
         <div${ed('c:' + i)} style="font-family:${SANS};font-size:13px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', w.title + (w.dateLabel ? ', ' + w.dateLabel : '') + tr))}</div>`;
     }
     const note = it.note && (it.n != null || lnote(it.id) || d.note) ? `<div${ed('n:' + i)} style="font-family:${SANS};font-size:${small ? 13 : 14}px;line-height:1.6;color:${c.soft};margin-top:12px;">${txt(val(it, 'n', lnote(it.id) || d.note))}</div>` : '';
-    return `<a href="${esc(page(w))}" style="text-decoration:none;"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
-      <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(page(w))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)} style="color:${c.ink};">${txt(val(it, 't', w.title))}</span></a></div>
+    return `<a href="${esc(from(page(w)))}" style="text-decoration:none;"><img src="${esc(img(w))}" width="${small ? 270 : 560}" alt="${esc(w.title + ', ' + w.artist)}" style="display:block;width:100%;max-width:${small ? 270 : 560}px;height:auto;border:0;"></a>
+      <div style="font-family:${SERIF};font-size:${hero ? 30 : small ? 18 : 22}px;line-height:1.2;color:${c.ink};margin-top:${small ? 12 : hero ? 22 : 18}px;"><a href="${esc(from(page(w)))}" style="color:${c.ink};text-decoration:none;"><span${ed('t:' + i)} style="color:${c.ink};">${txt(val(it, 't', w.title))}</span></a></div>
       <div${ed('m:' + i)} style="${cap}margin-top:8px;">${txt(val(it, 'm', w.artist + (w.dateLabel ? ' · ' + w.dateLabel : '')))}</div>
       <div${ed('c:' + i)} style="font-family:${SANS};font-size:${small ? 12 : 13}px;color:${c.faint};margin-top:4px;">${txt(val(it, 'c', [w.medium, w.museum].filter(Boolean).join(' · ')))}</div>${note}`;
   }
@@ -1024,6 +1028,7 @@ ${endMark()}
 </script>
 <script src="office-kit.js"></script>
 <script src="office-desk.js"></script>
+<script src="office-numbers.js"></script>
 <script src="office-film.js"></script>
 <script src="office-social.js"></script>
 <script src="office-cal.js"></script>
