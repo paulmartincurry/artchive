@@ -145,7 +145,8 @@ MAKER_KEYS = {'Christo and Jeanne-Claude': ['christo'], 'Tarsila do Amaral': ['t
 # Records that get no placard: the work is public domain and only this
 # photograph of it was not free, so "not free to use" would mislead.
 SKIP_IDS = {'VAULT-1794'}   # Sagrada Família, Interior Vaults
-SKIP_MAKERS = {'Antoni Gaudí (design)'}
+# Nolde and Rodchenko died in 1956: free by life plus 70 since 1 Jan 2027, with several works each on the site, so no "not free yet" card.
+SKIP_MAKERS = {'Antoni Gaudí (design)', 'Emil Nolde', 'Alexander Rodchenko'}
 
 FILM_RX = re.compile(r',\s*(?:Still|Publicity|Trailer|Frame|Press|Production|the Match Cut|the Final Frame|'
                      r'Welles and|Anthony Perkins)\b')

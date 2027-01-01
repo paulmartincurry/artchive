@@ -11,7 +11,7 @@
 #   python3 build.py --land     asks the museum and Commons now, writes held.json, keeps only what is free today
 #   python3 build.py --land --apply   the same, then merges into data/works.js (grow: pd2027) and saves 500 px copies in $PD_VIS/img
 #   python3 build.py --dry-apply      rehearsal on a scratch copy of the repo: merges all 74 with no gate (never on the real repo before 1 Jan)
-import json,re,sys,os,urllib.parse,urllib.request,datetime
+import json,re,sys,os,time,urllib.parse,urllib.request,datetime
 LAND='--land' in sys.argv; APPLY='--apply' in sys.argv
 DRYAPPLY='--dry-apply' in sys.argv   # scratch copies only: merge everything with no gate and no date check, to rehearse the pipeline
 assert not APPLY or LAND,'--apply needs --land'
@@ -47,9 +47,10 @@ assert len(I)==len({e['k'] for e in I})
 def era(y): return 'Ancient & Medieval' if y<1400 else '1400–1650' if y<1650 else '1650–1800' if y<1800 else '1800–1920' if y<=1920 else '1920–Now'
 LOOK={w.get('sourceUrl'):w for w in json.load(open(ROOT+'/data/look-archive.json'))['works']}
 ids={w['id'] for w in d}; slugs={w.get('slug') for w in d}
-nid=max(int(w['id'].split('-')[1]) for w in d if w['id'].startswith('VAULT') and w.get('grow')!='pd2027')+1
+nid=max(int(w['id'].split('-')[1]) for w in d if w['id'].startswith('VAULT'))+1
 nk=lambda t,a_: re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',t).lower())+'|'+re.sub(r'[^a-z0-9]','',a_.lower())
-KEYS={nk(w['title'],w.get('artist') or '') for w in d if w.get('grow')!='pd2027'}
+KEYS={nk(w['title'],w.get('artist') or '') for w in d}
+DONE={w['sourceUrl'] for w in d if w.get('grow')=='pd2027'}   # landed on an earlier run: left exactly as they are
 HOT={118978,59997,3295,180685,76240,44338,24962,22617,66139,107300,37273,8026,229011,199233,202405}   # placed higher on the wall
 
 def get(u,js=True):
@@ -75,14 +76,19 @@ def gate(e):
             if typ in THREE_D: return False,f'a {typ.lower()} object: waits for the museum to mark it public domain',r
             return True,'law',r
         return True,'',r
-    try: raw=get(f"https://commons.wikimedia.org/w/index.php?title=File:{urllib.parse.quote(e['f'])}&action=raw",js=False).decode()
-    except Exception as x: return False,f'Commons file did not answer ({x})',None
+    # 1 Jan 2027: index.php?action=raw answers 429 to cloud machines; the REST page endpoint answers between 429s
+    raw=None
+    for n in range(12):
+        try: raw=get(('https://commons.wikimedia.org/w/rest.php/v1/page/','https://api.wikimedia.org/core/v1/commons/page/')[n%2]+'File:'+urllib.parse.quote(e['f']))['source']; break
+        except Exception as x: why=x; time.sleep(5)
+    if raw is None: return False,f'Commons file did not answer ({why})',None
     if re.search(r'\{\{\s*(delete|copyvio|speedy|nld|npd|no permission)',raw,re.I): return False,'Commons file is up for deletion',None
     return True,'',None
 
 out=[];notes={};desc=[];bad=0
 os.makedirs(HERE+'/w/src',exist_ok=True); os.makedirs(HERE+'/w/notes',exist_ok=True)
 for e in I:
+    if (f"https://www.artic.edu/artworks/{e['k']}" if e['src']=='aic' else 'https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(e.get('f',''),safe=",()'!*")) in DONE: continue
     k=e['k']; o=e['o']; t=e['t']; artist=o['artist']; mm=e['mm']; y=e['y']; note=e['note']
     if e['src']=='aic':
         r=json.loads(open(f'{HERE}/rec/aic{k}.json',encoding='utf8').read()); url=f'https://www.artic.edu/artworks/{k}'; iid=r['image_id']
@@ -160,7 +166,7 @@ for e in I:
     if slug: w['slug']=slug
     if o.get('orig'): w['titleOriginal']=o['orig']
     if o.get('shelf'): w['designShelf']=[o['shelf']]
-    w['auditNote']=("Class of 2027 (Public Domain Day round), staged 19 Dec 2026 and landed on 1 Jan 2027: chosen by eye. Label details from "+how+'.'
+    w['auditNote']=(f"Class of 2027 (Public Domain Day round), staged 19 Dec 2026 and landed on {datetime.date.today().day} {datetime.date.today():%b %Y}: chosen by eye. Label details from "+how+'.'
         +(f" Back from the look-and-learn archive (data/look-archive.json), with its old id and page address." if lk else '')
         +(f" The year used for the timeline ({y}) is a rough placing within the date on the label." if str(y) not in e['dl'] else '')
         +" Image looked at larger than a thumbnail.")
@@ -186,7 +192,7 @@ if APPLY or DRYAPPLY:
         try: im=Image.open(io.BytesIO(get(u,js=False))).convert('RGB')
         except Exception as x: print('  no picture yet',w['id'],x); continue
         im.thumbnail((500,500)); im.save(f,quality=88)
-    d=[w for w in d if w.get('grow')!='pd2027']+out; open(P,'w',encoding='utf8').write(s[:a]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+s[b:])
+    d=d+out; open(P,'w',encoding='utf8').write(s[:a]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+s[b:])
     with open(VIS+'/desc/pd2027.jsonl','w') as f:
         for x in desc: f.write(json.dumps(x,ensure_ascii=False)+'\n')
     print('applied')
