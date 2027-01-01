@@ -4,8 +4,8 @@
 
 Iconic art and short, powerful writing for creative people.
 
-- 24,342 artworks held by 756 museums, libraries, archives and collections, from 210 countries and territories, and 5,061 pieces of writing.
-- Each artwork carries its holder's label (title, maker, date, medium, holder); 20,073 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
+- 24,411 artworks held by 756 museums, libraries, archives and collections, from 210 countries and territories, and 5,061 pieces of writing.
+- Each artwork carries its holder's label (title, maker, date, medium, holder); 20,142 also carry a short note written from a cited source. Each piece of writing is a pull quote taken word for word from a named edition.
 - Search: https://openartchive.com/?q=<words> opens the collection with that search.
 - Every work has its own page: https://openartchive.com/w/<name>.html, all listed in https://openartchive.com/sitemap.xml
 - What you may do with the pictures and the words: https://openartchive.com/rights.html
@@ -285,7 +285,7 @@ Each opens the collection searched for that movement.
 - [Bamboccianti](https://openartchive.com/?q=Bamboccianti): 1646–1661, 14 works
 - [Barbizon school](https://openartchive.com/?q=Barbizon%20school): 1842–1872, 81 works
 - [Baroque](https://openartchive.com/?q=Baroque): 1612–1695, 450 works
-- [Bauhaus](https://openartchive.com/?q=Bauhaus): 1920–1927, 26 works
+- [Bauhaus](https://openartchive.com/?q=Bauhaus): 1919–1927, 32 works
 - [Benin court art](https://openartchive.com/?q=Benin%20court%20art): 1555–1925, 27 works
 - [Biedermeier](https://openartchive.com/?q=Biedermeier): 1828–1870, 53 works
 - [Bikaner school](https://openartchive.com/?q=Bikaner%20school): 1610–1750, 19 works
@@ -307,7 +307,7 @@ Each opens the collection searched for that movement.
 - [Danish Golden Age](https://openartchive.com/?q=Danish%20Golden%20Age): 1821–1849, 27 works
 - [Deccan painting](https://openartchive.com/?q=Deccan%20painting): 1590–1710, 21 works
 - [Der Blaue Reiter (The Blue Rider)](https://openartchive.com/?q=Der%20Blaue%20Reiter%20%28The%20Blue%20Rider%29): 1911–1914, 73 works
-- [Die Brücke (The Bridge)](https://openartchive.com/?q=Die%20Br%C3%BCcke%20%28The%20Bridge%29): 1907–1914, 49 works
+- [Die Brücke (The Bridge)](https://openartchive.com/?q=Die%20Br%C3%BCcke%20%28The%20Bridge%29): 1907–1914, 52 works
 - [Diné weaving](https://openartchive.com/?q=Din%C3%A9%20weaving): 1857–1900, 27 works
 - [Dogon art](https://openartchive.com/?q=Dogon%20art): 1600–1925, 17 works
 - [Dutch Golden Age](https://openartchive.com/?q=Dutch%20Golden%20Age): 1628–1670, 295 works
@@ -318,7 +318,7 @@ Each opens the collection searched for that movement.
 - [Etching revival](https://openartchive.com/?q=Etching%20revival): 1852–1887, 16 works
 - [Ethiopian art](https://openartchive.com/?q=Ethiopian%20art): 1400–1700, 73 works
 - [Etruscan art](https://openartchive.com/?q=Etruscan%20art): 650 BC–150 BC, 16 works
-- [Expressionism](https://openartchive.com/?q=Expressionism): 1907–1924, 387 works
+- [Expressionism](https://openartchive.com/?q=Expressionism): 1907–1924, 408 works
 - [Fayum mummy portraits](https://openartchive.com/?q=Fayum%20mummy%20portraits): 100–227, 17 works
 - [Flemish Baroque](https://openartchive.com/?q=Flemish%20Baroque): 1607–1638, 133 works
 - [Florentine School](https://openartchive.com/?q=Florentine%20School): 1470–1495, 23 works
@@ -415,14 +415,14 @@ Each opens the collection searched for that movement.
 - [Rococo](https://openartchive.com/?q=Rococo): 1720–1780, 196 works
 - [Romanticism](https://openartchive.com/?q=Romanticism): 1799–1864, 526 works
 - [School of Paris](https://openartchive.com/?q=School%20of%20Paris): 1914–1923, 49 works
-- [Section d'Or](https://openartchive.com/?q=Section%20d%27Or): 1912–1917, 12 works
-- [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1928, 41 works
+- [Section d'Or](https://openartchive.com/?q=Section%20d%27Or): 1912–1919, 16 works
+- [Shin-hanga](https://openartchive.com/?q=Shin-hanga): 1910–1929, 42 works
 - [Sienese school](https://openartchive.com/?q=Sienese%20school): 1325–1506, 123 works
 - [Skagen Painters](https://openartchive.com/?q=Skagen%20Painters): 1877–1902, 38 works
 - [Spanish colonial art](https://openartchive.com/?q=Spanish%20colonial%20art): 1616–1793, 47 works
 - [Stieglitz circle](https://openartchive.com/?q=Stieglitz%20circle): 1909–1928, 36 works
 - [Straight photography](https://openartchive.com/?q=Straight%20photography): 1903–1943, 36 works
-- [Suprematism](https://openartchive.com/?q=Suprematism): 1915–1925, 17 works
+- [Suprematism](https://openartchive.com/?q=Suprematism): 1915–1925, 22 works
 - [Surimono](https://openartchive.com/?q=Surimono): 1800–1867, 26 works
 - [Surrealism](https://openartchive.com/?q=Surrealism): 1929–1930, 20 works
 - [Suzhou prints](https://openartchive.com/?q=Suzhou%20prints): 1698–1765, 17 works
@@ -440,7 +440,7 @@ Each opens the collection searched for that movement.
 - [Utagawa school](https://openartchive.com/?q=Utagawa%20school): 1828–1888, 267 works
 - [Utrecht Caravaggisti](https://openartchive.com/?q=Utrecht%20Caravaggisti): 1593–1628, 32 works
 - [Venetian school](https://openartchive.com/?q=Venetian%20school): 1500–1735, 108 works
-- [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1899–1915, 96 works
+- [Vienna Secession](https://openartchive.com/?q=Vienna%20Secession): 1899–1915, 99 works
 - [West Mexican shaft tomb art](https://openartchive.com/?q=West%20Mexican%20shaft%20tomb%20art): 0–500, 16 works
 - [Wiener Werkstätte](https://openartchive.com/?q=Wiener%20Werkst%C3%A4tte): 1907–1912, 81 works
 - [WPA Federal Art Project](https://openartchive.com/?q=WPA%20Federal%20Art%20Project): 1936–1941, 226 works

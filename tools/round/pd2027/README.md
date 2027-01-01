@@ -1,4 +1,20 @@
-# Class of 2027: Public Domain Day round (staged 19 Dec 2026, lands 1 Jan 2027)
+# Class of 2027: Public Domain Day round (staged 19 Dec 2026, landed 1 Jan 2027)
+
+## Status (1 Jan 2027)
+
+69 landed, 5 held (`held.json`): Hoffmann's Tall-Case Clock, Reclining Armchair, Chest for Photographs, Side Chair and
+Three-Piece Place Setting, because the Art Institute of Chicago had not marked them public domain that morning. None of
+its flat works was flagged yet either, so all 65 landed by law (The gate).
+
+**Still to do: run the land step again later in January**, and again whenever asked, until the five are in. A rerun
+leaves the landed works exactly as they are and adds only what is new; run the other Landing steps after it, with
+`vectors.mjs --new`. The steps the list below was missing: `tools/r2/mirror.py` (screen, vault, manifest), the object
+inventory (`tools/search/INVENTORY.md`), boxes (`tools/search/boxes.py`) and the Cutouts workflow.
+
+Put right on landing day: the two Frankenstein lobby cards had each other's file (the words for the laboratory sat on
+the torch card, and the reverse), and four Laurencin and Beerbohm notes or descriptions misread a detail. Commons'
+`action=raw` answers 429 to cloud machines, so the gate now asks its REST page endpoint and retries. The Met's
+`isPublicDomain` was still false on 488694 and 488577.
 
 Paul picked 1 January 2027, Public Domain Day, as the launch day (launch plan, 19 Dec 2026). This kit holds the art that
 becomes free that morning, checked and noted in advance, so the landing is mechanical. **Nothing here goes on the site
@@ -63,8 +79,9 @@ python3 tools/search/colour2.py /tmp/pdvis && python3 tools/search/merge_colour.
 python3 tools/medgroup.py --apply && python3 tools/places.py --apply && python3 tools/countries.py --apply
 python3 tools/movements/movements.py --apply && python3 tools/movements/world.py --apply && python3 tools/movements/label.py --apply
 (cd tools/search && npm ci) && (cd /tmp/pdvis && node /home/claude/artchive/tools/search/embed.mjs)
+mkdir -p /home/user/kw && ln -sfn /tmp/pdvis /home/user/kw/vis   # dedupe.py reads this path
 python3 tools/round/dedupe.py 0.88                         # repeat check; read the 'within' lines too
-node tools/search/vectors.mjs /tmp/pdvis                   # about 15 minutes
+node tools/search/vectors.mjs /tmp/pdvis --new             # only the new works' text, then the neighbours
 node tools/search/hubs.mjs
 python3 tools/taste/taste.py --apply
 python3 tools/placards.py --apply                          # placards are rebuilt from what is on the site

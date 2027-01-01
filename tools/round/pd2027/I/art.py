@@ -233,7 +233,7 @@ I.append(A(23513,'Self-Portrait','ca. 1904–06',1905,DW,
 I.append(A(87202,'Two Women with Vine Decoration','Undated (before 1926)',1915,DW,
  "A watercolor of two women with gold haloes under hanging blue vines, one in a yellow dress, the other seated with long dark hair falling over her bare shoulders, beside a blue cloth. Feel: decorative, calm, mysterious, soft.",
  'two women, haloes, vines, watercolor, saints, decorative, women artists',
- "Two women with gold haloes stand under hanging blue vines. During the First World War Laurencin lived in exile in Spain, having lost her French citizenship by marrying a German. The collector Robert Allerton gave this to the museum in 1926.",
+ "Two women with gold haloes, one standing and one seated, pose under hanging blue vines. During the First World War Laurencin lived in exile in Spain, having lost her French citizenship by marrying a German. The collector Robert Allerton gave this to the museum in 1926.",
  ['laspain',R(87202,"Given by Robert Allerton (1873–194), Chicago, to the AIC, 1926.")],'GD','Yearning'))
 I.append(A(28072,'Woman with Blue Kerchief','Undated (before 1926)',1920,DW,
  "A drawing of a young woman with long hair under a wide hat, a blue scarf at her throat, raising one hand, in charcoal and colored crayon. Feel: gentle, quiet, wistful, soft.",
@@ -241,9 +241,9 @@ I.append(A(28072,'Woman with Blue Kerchief','Undated (before 1926)',1920,DW,
  "A young woman in a wide hat and a blue scarf raises one hand. Laurencin signed it with her initials. She had shown with the Cubists at the Paris Salons from 1910 to 1912.",
  [R(28072,"Signed recto, lower right, in pen and brown ink: \"M.L.\""),'lasalon'],'MG','Yearning'))
 I.append(A(90500,'Portrait of the Artist','1927',1927,PR,
- "A black lithograph of Laurencin herself in a wide black hat and a striped collar, with pale eyes and a long neck. Feel: chic, cool, poised, soft.",
+ "A black lithograph of Laurencin herself in a wide black hat and striped sleeves, with dark eyes and a long neck. Feel: chic, cool, poised, soft.",
  'self-portrait, woman, hat, striped, lithograph, 1920s, women artists',
- "Laurencin shows herself in a wide black hat and a striped collar. Her work drew on the Cubists, and Georges Braque was a close friend.",
+ "Laurencin shows herself in a wide black hat and striped sleeves. Her work drew on the Cubists, and Georges Braque was a close friend.",
  ['labraque'],'MG','Yearning',dict(dims='Image: 37 × 28 cm')))
 I.append(A(104323,'Dancer Stepping to Her Right','1912',1912,DW,
  "A quick ink drawing on tan paper of a slim dancer in a small hat stepping sideways with her arms out. Feel: light, quick, graceful, sparse.",
@@ -251,9 +251,9 @@ I.append(A(104323,'Dancer Stepping to Her Right','1912',1912,DW,
  "A slim dancer in a small hat steps sideways with her arms out. Laurencin signed and dated the sheet 1912. Mrs. Potter Palmer II of Chicago owned it by 1938.",
  [R(104323,"Signed recto, lower left, in graphite: \"Marie Laurencin / 1912\""),R(104323,"Mrs. Potter Palmer II (née Pauline Kohlsaat; d. 1956), Chicago, by 1938")],'MG','Whimsy'))
 I.append(A(255716,'Song of Bilitis (Chanson de Bilitis)','1905',1905,PR,
- "A small color etching in brown and pink of two thin nude women leaning together, with a small animal at their feet. Feel: intimate, strange, soft, early.",
+ "A small color etching in brown and pink of two thin nude women leaning together in a kiss, with a small bird-shaped vessel on a stand beside them. Feel: intimate, strange, soft, early.",
  'nude, two women, bilitis, etching, aquatint, intimacy, women artists',
- "Two thin nude women lean together over a small animal. It is an early color etching, with aquatint and drypoint. Laurencin was born in Paris, where she lived most of her life.",
+ "Two thin nude women lean together and kiss beside a small bird-shaped vessel on a stand. It is an early color etching, with aquatint and drypoint. Laurencin was born in Paris, where she lived most of her life.",
  [R(255716,"Color etching and aquatint, with drypoint"),'laparis'],'MG','Yearning',dict(dims='Plate: 24 × 15.1 cm')))
 
 D.update(artist='Josef Hoffmann', region='Austria (Vienna)', mr='Europe')
@@ -389,9 +389,9 @@ I.append(A(186312,'Woman in a Hat','1913',1913,DW,
 
 D.update(artist='Max Beerbohm', region='United Kingdom (London)', mr='Europe')
 I.append(A(14402,'Burning Incense to Whistler','1892/1898',1895,DW,
- "A pen-and-ink caricature of a thin dandy with a mop of black hair and a monocle standing by a mantelpiece while a small round follower below sends up smoke; the words Monsieur le Disciple at top left. Feel: witty, spiky, elegant, mocking.",
+ "A pen-and-ink caricature of a thin dandy with a mop of black hair and a monocle standing with a cigarette while a small round follower below holds up a smoking cup; the words Monsieur le Disciple at top left. Feel: witty, spiky, elegant, mocking.",
  'caricature, whistler, dandy, cartoon, satire, ink drawing, disciple, incense',
- "A thin dandy stands at a mantelpiece while a small round follower sends up smoke. The words Monsieur le Disciple are written at top left. Everyone called Beerbohm simply Max, and he signed his drawings that way.",
+ "A thin dandy stands with a cigarette while a small round follower holds up a smoking cup. The words Monsieur le Disciple are written at top left. Everyone called Beerbohm simply Max, and he signed his drawings that way.",
  [R(14402,"Inscribed \"MONSIEUR / LE / DISCIPLE\""),'bemax'],'DH','Dark Humor'))
 I.append(A(31784,'Art Critics','1909',1909,DW,
  "A caricature in graphite and watercolor of five art critics in evening dress huddled in conversation, round heads and long coats, with handwriting at lower right. Feel: comic, gossipy, muted, sly.",
@@ -449,12 +449,12 @@ I.append(C('frank_teaser','Frankenstein (1931_teaser_poster_-_Style_B).jpg',"Fra
  "The Monster's head looms in orange and black over the words Warning! The Monster Is Loose! Karoly Grosz, Universal's art director, drew this teaser poster for the 1931 film. Jack Pierce did the Monster's makeup.",
  [W(FR,"Theatrical teaser poster by 1930s Universal art director"),W(FR,"The makeup for the monster was provided by Jack Pierce.")],'DB','Dread',dict(film='Frankenstein')))
 D.update(artist='Universal Pictures')
-I.append(C('frank_lab','Frankenstein1931Karloff.jpg','Frankenstein Lobby Card: The Laboratory','1931',1931,PO,
+I.append(C('frank_lab','Frankenstein1931CliveKarloff.jpg','Frankenstein Lobby Card: The Laboratory','1931',1931,PO,
  "A hand-colored lobby card: in a laboratory of coils, chains and machines, two men in work clothes bend over a body wrapped in bandages and strapped to a table. Caption: Frankenstein, The Man Who Made a Monster. Feel: eerie, electric, lurid, gothic.",
  'frankenstein, laboratory, mad scientist, monster, horror, lobby card, colin clive, 1931, universal',
  "Henry Frankenstein and his assistant bend over a bandaged body in the laboratory. Colin Clive and Boris Karloff led the cast, with Mae Clarke and Dwight Frye. Lobby cards like this hung in cinema foyers.",
  [W(FR,"Alongside Clive and Karloff, the film's cast also includes Mae Clarke, John Boles, Dwight Frye, and Edward Van Sloan.")],'DB','Dread',dict(film='Frankenstein')))
-I.append(C('frank_torch','Frankenstein1931CliveKarloff.jpg','Frankenstein Lobby Card: The Torch','1931',1931,PO,
+I.append(C('frank_torch','Frankenstein1931Karloff.jpg','Frankenstein Lobby Card: The Torch','1931',1931,PO,
  "A hand-colored lobby card: on a rocky hilltop at dusk, a man holds out a flaming torch toward the Monster, who looms on a rock opposite under a pink and orange sky. Feel: tense, gothic, fiery, dramatic.",
  'frankenstein, monster, boris karloff, torch, horror, lobby card, colin clive, 1931, universal',
  "Frankenstein faces his creature across the rocks, holding out a torch. Boris Karloff played the Monster. Variety called the film a Dracula plus.",

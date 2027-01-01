@@ -38,13 +38,13 @@ def there(i):
 
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument('models'); a.add_argument('out'); a.add_argument('--part', default='0/1'); a.add_argument('--threads', type=int, default=2); a.add_argument('--limit', type=int, default=0); a.add_argument('--new', action='store_true', help='skip works the bucket already has')
+    a.add_argument('models'); a.add_argument('out'); a.add_argument('--part', default='0/1'); a.add_argument('--threads', type=int, default=2); a.add_argument('--limit', type=int, default=0); a.add_argument('--new', action='store_true', help='skip works the bucket already has'); a.add_argument('--ids', default='', help='only these works, comma separated')
     a = a.parse_args(); k, n = map(int, a.part.split('/'))
     so = ort.SessionOptions(); so.intra_op_num_threads = a.threads
     enc = ort.InferenceSession(os.path.join(a.models, 'vision_encoder_q4.onnx'), so)
     dec = ort.InferenceSession(os.path.join(a.models, 'prompt_encoder_mask_decoder_q4.onnx'), so)
     boxes = json.load(open(os.path.join(ROOT, 'data', 'boxes.json')))['w']
-    ids = sorted(boxes, key=order())[k::n]
+    ids = [i for i in a.ids.split(',') if i in boxes] if a.ids else sorted(boxes, key=order())[k::n]
     done, t0 = 0, time.time()
     for i in ids:
         f = os.path.join(a.out, i + '.json')

@@ -289,6 +289,12 @@
 "n": 88
 },
 {
+"name": "Erik Axel Karlfeldt",
+"born": 1864,
+"died": 1931,
+"n": 87
+},
+{
 "name": "Jami",
 "born": 1414,
 "died": 1492,
@@ -2734,6 +2740,12 @@
 "n": 62
 },
 {
+"name": "City Lights",
+"maker": "Charlie Chaplin",
+"year": 1931,
+"n": 60
+},
+{
 "name": "The Birth of a Nation",
 "maker": "D. W. Griffith",
 "year": 1915,
@@ -4110,5 +4122,5 @@
 "n": 8
 }
 ],
-"_about": "Well-known makers and works the site does not have and that could be free (made in or before 1930, marked public domain, or by a maker born before 1850): a shopping list for future rounds, not checked. n = Wikipedia editions. Made by tools/placards.py."
+"_about": "Well-known makers and works the site does not have and that could be free (made in or before 1931, marked public domain, or by a maker born before 1850): a shopping list for future rounds, not checked. n = Wikipedia editions. Made by tools/placards.py."
 }
